@@ -1,0 +1,1727 @@
+{
+  "id": "2017-12-set2",
+  "title": "2017年12月英语四级真题（第2套）",
+  "year": 2017,
+  "month": 12,
+  "set": 2,
+  "audioPath": "audio/2017-12-set2.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to write a short essay on how to best handle the relationship between teachers and students. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "Teacher-student Relationship Is Never Complex\n\nThe relationship between teachers and students has been hotly discussed in recent years in China for more and more attention has been paid to education. Today I would like to share some tips on how to get along well with teachers from students' perspective.\n\nFirst and foremost, leave a good first impression on your teacher. As the saying goes, well begun is half done. A good first impression is important for teachers to remember your name among your fellow students. Secondly, study hard and be active in class. A student who loves study can definitely impress teachers deeply. Finally, keep contact with your teacher after.\n\nTo conclude, teacher-student relationship is never complex if you could have an excellent academic performance, be cooperative in class or make friends with your teacher.",
+    "sampleTranslation": "师生关系并不复杂\n\n由于人们对教育越来越关注，师生关系近几年来中国引起热议。今天，我想从学生角度分享几条关于如何与老师和睦相处的建议。\n\n首先，给老师留下良好的第一印象。常言道：良好的开端是成功的一半。良好的第一印象对于让老师从你的众多同学中记住你非常重要。第二，努力学习，在课堂上积极表现。一个热爱学习的学生一定会让老师印象深刻。最后，课下经常与老师沟通，这样你们就会成为朋友。\n\n总结而言，如果你学业表现良好、课上积极配合或与老师成为朋友，那么师生关系就绝对不会复杂。",
+    "scoringPoints": [
+      "此次话题师生关系贴近学生生活，因此写起来并不难。简单开篇之后，考生应该将重点放在第二段，给出处理",
+      "好师生关系的一些建议。当然，这个话题还可以从不同的角度入手，比如老师应该如何做，或者师生共同努力，等",
+      "等。考生应结合自己的实际情况，从自己最擅长的角度写，这样容易做到言之有物。本文仅从学生角度给出了三条",
+      "处理好师生关系的建议。"
+    ],
+    "usefulExpressions": []
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              164.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A New Jersey black bear that walks upright on its two back legs and has become a social media darling has re-emerged and has been captured on video months after its last sighting. The bear named Pedals was spotted in the town of Oak Ridge. In a video posted to Facebook featuring the bear, it appeared to be in relatively good health and was moving quickly. Pedals apparently has an injured leg or paw that doesn't allow it to walk comfortably on all fours according to experts. Lawrence Hajna, spokesman for the state Department of Environmental Protection, said officials expect the bear to make it through next winter. The bear first gained fame after it was spotted wandering around neighborhoods and was caught on videos that were posted on social media and shown on national television. Last year, supporters pushed for Pedals to be moved to a shelter, but New Jersey officials have said they won't allow the bear to be captured and transferred to the facility \"The bear would do better in its natural habitat and the agency would step in if its condition deteriorated,\" they said.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What is the probable reason the bear walks upright on its back legs?",
+                "options": {
+                  "A": "It tries to entertain its audience.",
+                  "B": "It tries to look into the distance.",
+                  "C": "It wants to catch people's attention.",
+                  "D": "It has got one of its limbs injured."
+                },
+                "answer": "D",
+                "analysis": "新闻中提到，根据专家的说法，Pedals 明显有一条腿或者爪子受伤，这导致它无法舒服地四肢着地行走，因此 答案为D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻中提到，根据专家的说法，Pedals 明显有一条腿或者爪子受伤，这导致它无法舒服地四肢着地行走，因此 答案为D。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "How is the bear first known to the public?",
+                "options": {
+                  "A": "It was spotted by animal protection officials.",
+                  "B": "It was filmed by a local television reporter.",
+                  "C": "Its videos were posted on social media.",
+                  "D": "Its picture won a photography prize."
+                },
+                "answer": "C",
+                "analysis": "新闻中提到，这头熊首次出名是因为它在居民区附近闲逛被人发现并且拍了视频上传到社交网站上，又在国家电视台播出。因此 答案为C。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻中提到，这头熊首次出名是因为它在居民区附近闲逛被人发现并且拍了视频上传到社交网站上，又在国家电视台播出。因此 答案为C。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              164.3,
+              284.0
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "It's not your imagination. Traffic in the US is actually getting worse. Americans drove more miles last year than any other year on record. The US Department of Transportation says Americans drove nearly 3,150 billion miles last year. That's about the same distance as 337 round trips from Earth to Pluto. The previous record was 3,003 billion miles in 2007, before the economic recession and high gas prices. The traffic increase comes at the same time as gas prices drop significantly. The current average gas price in the US is $1.71 per gallon. A year ago it was $2.31 per gallon and was often much higher in recent years. A transportation expert told the reporter that job growth likely plays a part as well, along with some people driving longer distances to and from work. And so all this means more traffic jams on the road. The Texas A&M Travel Institute found that rush-hour travelers spent an extra 42 hours on the road last year because of travel delays. Now, that is depressing.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3,
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What new record did the American drivers set last year?",
+                "options": {
+                  "A": "The distance travelled.",
+                  "B": "The incidence of road accidents.",
+                  "C": "The spending on gas.",
+                  "D": "The number of people travelling."
+                },
+                "answer": "A",
+                "analysis": "新闻开头部分提到，美国人去年的行车里程比以往有记录的任何一年都要多。因此 答案为A。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻开头部分提到，美国人去年的行车里程比以往有记录的任何一年都要多。因此 答案为A。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What is depressing according to the speaker?",
+                "options": {
+                  "A": "Fewer people are commuting.",
+                  "B": "Gas consumption is soaring.",
+                  "C": "Job growth is slowing down.",
+                  "D": "Rush-hour traffic is worsening."
+                },
+                "answer": "D",
+                "analysis": "新闻中提到，一位交通专家告诉记者说，工作数量的增长加上人们通勤距离的加长意味着路上会有更多的拥堵，德克萨斯州的A&M 交通协会发现，去年高峰时期由于交通延误，人们在路上要多花42 个小时的时间，而这令人很沮丧，因此 答案为D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻中提到，一位交通专家告诉记者说，工作数量的增长加上人们通勤距离的加长意味着路上会有更多的拥堵，德克萨斯州的A&M 交通协会发现，去年高峰时期由于交通延误，人们在路上要多花42 个小时的时间，而这令人很沮丧，因此 答案为D。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              284.0,
+              422.4
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A 16-year-old asked a stranger at a grocery store to buy him and his mother some food in exchange for carrying man's groceries to his car. What happened next will pull at your heartstrings. A wonderful bond formed between the two, and within a couple of weeks, the stranger, named White, helped raise $190,000 on a website to support the Memphis teenager and his disabled mother. \"When Chauncy approached me, it just pulled at my heart,\" White said. \"Here comes Chauncy, just trying to get food for him and his mom off the grace of other people. When I looked at him and saw what he was doing and what he was asking for, I said he was my hero.\" \"Chauncy is a top student who is doing his best to make it in a world with no money and very few resources,\" White explained on the crowd funding site. He wants to work and help his mother financially. \"It's so rare that we get an opportunity to affect so much change on one life,\" White wrote. \"I cannot thank you enough for caring about Chauncy. This is his big chance, and you're making it possible.\"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What did teenager Chauncy do at the grocery store to get some food?",
+                "options": {
+                  "A": "He told a stranger the sad story about himself.",
+                  "B": "He helped a stranger to carry groceries to his car.",
+                  "C": "He went up to a stranger and pulled at his sleeves.",
+                  "D": "He washed a stranger's car in return for some food."
+                },
+                "answer": "B",
+                "analysis": "新闻开头提到，一个16 岁的孩子在一家杂货店里请求一个陌生人给他和他的妈妈买一些食物，而作为交换，他会把这个陌生人的东西从杂货店搬运到他的车里。因此 答案为B。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻开头提到，一个16 岁的孩子在一家杂货店里请求一个陌生人给他和他的妈妈买一些食物，而作为交换，他会把这个陌生人的东西从杂货店搬运到他的车里。因此 答案为B。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What did the stranger do for Chauncy?",
+                "options": {
+                  "A": "He ordered a lot of food for his family.",
+                  "B": "He gave him a job at his own company.",
+                  "C": "He raised a large sum of money for him.",
+                  "D": "He offered him a scholarship for college."
+                },
+                "answer": "C",
+                "analysis": "新闻中提到，两个人之间产生了奇妙的联系，而且在几个星期的时间里，这个名为White 的陌生人在一个网站上筹集了19 万美元钱款用来帮助这个孟菲斯市的少年和他的残疾母亲。因此 答案为C。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻中提到，两个人之间产生了奇妙的联系，而且在几个星期的时间里，这个名为White 的陌生人在一个网站上筹集了19 万美元钱款用来帮助这个孟菲斯市的少年和他的残疾母亲。因此 答案为C。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What do we learn about Chauncy?",
+                "options": {
+                  "A": "He works hard to support his family.",
+                  "B": "He is an excellent student at school.",
+                  "C": "He is very good at making up stories.",
+                  "D": "He has been disabled since boyhood."
+                },
+                "answer": "B",
+                "analysis": "新闻中提到White 在众筹网站上写道：“Chauncy 是一个优等生，他一直尽自己最大的努力在美元钱和几乎美元资源的情况下取得成功。”因此 答案为B。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻中提到White 在众筹网站上写道：“Chauncy 是一个优等生，他一直尽自己最大的努力在美元钱和几乎美元资源的情况下取得成功。”因此 答案为B。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C), and D). Then mark the corresponding letter on Answer Sheet 1",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              422.4,
+              633.3
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "That was my last economics lecture of the week. And here is the weekend again.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "What are you up to tonight? I was just wondering if we could try out the new restaurant on Charles Street, then go on to Queen Victoria for a drink.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Sorry, I am heading home this weekend for my brother's 18th birthday.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Oh, that's great.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "All my relatives are gonna be there, as well as my brother's horrible friends of course. Listen, why don't you come along? Mom would be absolutely delighted to see you again. She is always asking after you.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Yes, I'd love to see her too.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "So please, do come. It would be great. Besides, with Jonathan's wild game to contain with, I would really welcome an ally.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "That sounds tempting. But I won't be ready till 5:00, as I've got my statistics seminar now. What time are you heading off?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Well, I was going to leave right away. However, I can hang around for you if you like. It just means that I'll need to change my ticket.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "But would that be too much trouble for you?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "No, not at all. I'll go to the station first, and see if I can get tickets for us on the 6:30 train. Then, you can drive me there. I'll text you when it's done.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Brilliant. Are you absolutely positive it's okay? I wouldn't want to impose.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Don't worry. You are most welcome to join our party. And as I always say, the more, the merrier.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Look, I'd better go, or I'll be late. So I'll meet you down at the station around 6:00?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Fine, see you later.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "What has the man just done?",
+                "options": {
+                  "A": "Attended an economics lecture.",
+                  "B": "Taken a walk on Charles Street.",
+                  "C": "Had a drink at Queen Victoria.",
+                  "D": "Had dinner at a new restaurant."
+                },
+                "answer": "A",
+                "analysis": "对话开头，男士说刚才是他本周最后一次经济学讲座。可知男士刚刚参加过一场经济学讲座，答案为A。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话开头，男士说刚才是他本周最后一次经济学讲座。可知男士刚刚参加过一场经济学讲座，答案为A。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "What is the man going to do this weekend?",
+                "options": {
+                  "A": "Treat a college friend to dinner.",
+                  "B": "Make preparations for a seminar.",
+                  "C": "Attend his brother's birthday party.",
+                  "D": "Visit some of his high school friends."
+                },
+                "answer": "C",
+                "analysis": "对话中，男士拒绝了女士的提议，说这周末是他弟弟的18 岁生日，因此要回家，故 答案为C。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话中，男士拒绝了女士的提议，说这周末是他弟弟的18 岁生日，因此要回家，故 答案为C。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "What does the man ask the woman to do?",
+                "options": {
+                  "A": "Gather statistics for his lecture.",
+                  "B": "Throw a surprise birthday party. - 1 -",
+                  "C": "Meet with Jonathan's friends on the weekend.",
+                  "D": "Join him in his brother's birthday celebration."
+                },
+                "answer": "D",
+                "analysis": "对话中，男士问女士要不要一起来（参加他弟弟的生日宴会），并且说自己的母亲见到她一定会很开心。因此 答案为D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：对话中，男士问女士要不要一起来（参加他弟弟的生日宴会），并且说自己的母亲见到她一定会很开心。因此 答案为D。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "How would they go to the man's home?",
+                "options": {
+                  "A": "By car.",
+                  "B": "By train.",
+                  "C": "By taxi.",
+                  "D": "By bus."
+                },
+                "answer": "B",
+                "analysis": "对话中，男士在邀请到女士去自己家之后说，要先去车站看看能否买到6 点半的火车票。对话最后女士征求男士的意见6 点左右在车站会合，男士表示同意，因此 答案为B。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：对话中，男士在邀请到女士去自己家之后说，要先去车站看看能否买到6 点半的火车票。对话最后女士征求男士的意见6 点左右在车站会合，男士表示同意，因此 答案为B。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              633.3,
+              807.7
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Hi, Jane. How is everything going?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "So far so good. I've just finished my last exam.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Good, the term is coming to an end. Do you think we should take a holiday overseas to relax and have fun? I've saved my tips for my waiter job these past few months and I should have enough by July.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12,
+                  13
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Yes, that's a wonderful idea. I've got a little put-aside for a rainy day, but I might need to earn a little more before we go. By the way, what's it like working in a restaurant?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Well, it's really tough, as working a ten-hour shift is like hell. I am not sure if it'll suit you, but it's pretty cool if your bosses are right. Do you think we should invite some others to come along?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Yes. We could ask Tom and Tracy if they are interested. I haven't been abroad for a long while. And it would be great to go somewhere by the sea. I can't wait. And, if Tom goes, we could go sailing. He has a lot of experience with boats. And it'll work out a lot cheaper to hire one if there's more of us to share the cost.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "So, that's a plan. We will save as much as we can and go sailing next July. Let's say Spain, or anywhere cheap we'll find.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "OK. But, first we'd better contact Tom and Tracy and see if they are up for it. If not, it will be better to join board.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "What does the man think of doing?",
+                "options": {
+                  "A": "Taking a vacation abroad.",
+                  "B": "Reviewing for his last exam.",
+                  "C": "Saving enough money for a rainy day.",
+                  "D": "Finding a better way to earn money."
+                },
+                "answer": "A",
+                "analysis": "对话中，男士提到学期要结束了，问女士是否认为他们应该去国外度假、休息放松一下。因此 答案为A。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话中，男士提到学期要结束了，问女士是否认为他们应该去国外度假、休息放松一下。因此 答案为A。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What has the man been doing for the past few months?",
+                "options": {
+                  "A": "Preparing for his final exams.",
+                  "B": "Negotiating with his boss for a raise.",
+                  "C": "Working part time as a waiter.",
+                  "D": "Helping the woman with her courses."
+                },
+                "answer": "C",
+                "analysis": "对话中男士提到，在过去的几个月里他已经攒下了做服务生挣得的小费。因此 答案为C。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话中男士提到，在过去的几个月里他已经攒下了做服务生挣得的小费。因此 答案为C。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "What does the woman say she needs to do before departure?",
+                "options": {
+                  "A": "Finish her term paper.",
+                  "B": "Save enough money.",
+                  "C": "Learn a little bit of Spanish.",
+                  "D": "Ask her parent's permission."
+                },
+                "answer": "B",
+                "analysis": "对话中，女士提到自己有一点储蓄以备不时之需，但在出发前可能还需要多挣一些。因此 答案为B。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：对话中，女士提到自己有一点储蓄以备不时之需，但在出发前可能还需要多挣一些。因此 答案为B。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "Why does the woman want to invite Tom?",
+                "options": {
+                  "A": "He has rich sailing experience.",
+                  "B": "He speaks Spanish fluently.",
+                  "C": "He is also eager to go to Spain.",
+                  "D": "He is easy to get along with."
+                },
+                "answer": "A",
+                "analysis": "对话中，男士问女士是否应该再叫几个人一起去，女士回答说可以问问Tom 和Tracy，并且提到如果Tom去，他们就可以进行帆船运动，Tom 有很多船上的经验。因此 答案为A。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话中，男士问女士是否应该再叫几个人一起去，女士回答说可以问问Tom 和Tracy，并且提到如果Tom去，他们就可以进行帆船运动，Tom 有很多船上的经验。因此 答案为A。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C), D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              807.7,
+              1029.0
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Most people know Marie Curie was the first woman to win the Nobel Prize, and the first person to win it twice. However, few people know that she was also the mother of a Nobel Prize winner. Irene Curie was born on September 12,1987. At the age of 10, Irene's talents and interest in mathematics were apparent. Irene entered Sevigne University in October,1914, to prepare for her degree in mathematics and physics. When World War I began, she left Sevigne University to help her mother, who was using X-ray facilities to help save the lives of wounded soldiers. Irene continued this work by developing X-ray facilities for military in France and Belgium. After the war she received a Military Medal for her work. In 1918, Irene became her mother's assistant at the Curie Institute. In December 1924, Frederic Joliot visited the Institute where he met Marie Curie. Frederic became one of her assistants and Irene taught him the techniques required to work with radioactivity. Irene and Frederic soon fell in love and got married on October 29,1926. Their daughter was born in 1927 and their son in 1932.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Like her mother, Irene combined family with career. Like her mother, Irene was awarded a Nobel Prize, along with her husband, Frederic, in 1935, for producing new radioactive elements. Unfortunately, also like her mother, she developed blood cancer because of her exposure to radiation. Irene Joliot-Curie died on March17,1956.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What does the speaker say about Marie Curie's daughter?",
+                "options": {
+                  "A": "She went to the same university as her mother.",
+                  "B": "She worked as a nurse in the First World War.",
+                  "C": "She won the Nobel Prize two times.",
+                  "D": "She was also a Nobel Prize winner."
+                },
+                "answer": "D",
+                "analysis": "短文开头提到，大多数人都知道Marie Curie 是第一位获得诺贝尔奖的女性，也是第一个获得两次诺贝尔奖的人，然而很少有人知道她也是一位诺贝尔奖得主的母亲。下文接着对Marie Curie 的女儿Irene 进行了介绍，因此 答案为D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文开头提到，大多数人都知道Marie Curie 是第一位获得诺贝尔奖的女性，也是第一个获得两次诺贝尔奖的人，然而很少有人知道她也是一位诺贝尔奖得主的母亲。下文接着对Marie Curie 的女儿Irene 进行了介绍，因此 答案为D。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "For what was Irene Curie awarded a Military Medal?",
+                "options": {
+                  "A": "She fought bravely in a series of military operations.",
+                  "B": "She developed X-ray facilities for military hospitals.",
+                  "C": "She helped to set up several military hospitals.",
+                  "D": "She made donations to save wounded soldiers."
+                },
+                "answer": "B",
+                "analysis": "短文中提到，一战爆发后，Irene Curie 离开了大学，帮母亲用X 射线设备拯救受伤士兵的生命。Irene Curie继续这项工作，为法国和比利时的军事医院研发X 射线设备。战争结束后，她获得一枚军功章，作为对她的工作的肯定。因此 答案为B。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文中提到，一战爆发后，Irene Curie 离开了大学，帮母亲用X 射线设备拯救受伤士兵的生命。Irene Curie继续这项工作，为法国和比利时的军事医院研发X 射线设备。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "In what way were Marie and Irene similar?",
+                "options": {
+                  "A": "Both died of blood cancer.",
+                  "B": "Both fought in World War I.",
+                  "C": "Both won military medals.",
+                  "D": "Both married their assistants."
+                },
+                "answer": "A",
+                "analysis": "短文最后提到，不幸的是，Irene 和她的母亲Marie 一样，由于暴露在辐射中而得了血癌，Irene 与1956 年3月17 日去世。因此 答案为A。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文最后提到，不幸的是，Irene 和她的母亲Marie 一样，由于暴露在辐射中而得了血癌，Irene 与1956 年3月17 日去世。因此 答案为A。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1029.0,
+              1214.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Have you ever heard of the Vikings? They were sea travelers from Norway. More than a thousand years ago, they made three important geographical discoveries. The Vikings' first major discovery occurred in the ninth century. A man called Naddod was on his way from Norway to the Faroe Islands, north of England, when his ship was caught in a storm. The storm blew the ship west for several days. When the weather cleared, Naddod found himself on the coast of a new land. Later, Viking travelers named it Iceland.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "In 982, a Viking called Eric the Red sailed west in search of new land. Five hundred miles west of Iceland, he and his men reached an icy rocky mass of land. They sailed around it until they reached the western side. Here, they found some green areas, so they named the island Greenland.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  20
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Then, in 1001, the Vikings made their most important discovery. The son of Eric the Red, named Leif Ericson, had heard rumors about land west of Greenland. He sailed west and soon found it. He and his men landed in three places. They called the first one Helluland, which means land of flat stones. The Vikings then sailed south and made their second landing. They named this place Markland. The third landing was at a place they called Vinland. Leif Ericson and his men were the first Europeans to walk on the shores of North America, almost 500 years earlier than Columbus.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What do we learn about the Vikings?",
+                "options": {
+                  "A": "They were the first settlers in Europe.",
+                  "B": "They were the conquerors of Norway.",
+                  "C": "They discovered Iceland in the ninth century.",
+                  "D": "They settled on a small island north of England."
+                },
+                "answer": "C",
+                "analysis": "短文中提到，维京人的第一个重大发现发生在9 世纪。一个名叫Naddod 的人要从挪威到英格兰北部的法罗群岛（Faroe Islands），但他的船遇到了暴风雨，被吹向了西方并行驶了几天，等天气晴朗之后，他们发现自己到了一片新陆地，之后维京人将其命名为Iceland。因此 答案为C。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文中提到，维京人的第一个重大发现发生在9 世纪。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What does the passage say about Greenland?",
+                "options": {
+                  "A": "It was some five hundred miles west of Norway.",
+                  "B": "It was covered with green most time of the year.",
+                  "C": "It was the Vikings' most important discovery.",
+                  "D": "It was a rocky mass of land covered with ice."
+                },
+                "answer": "D",
+                "analysis": "短文中提到，Eric the Red 和他的船员们在Iceland 以西500 里发现了一块结满了冰且到处都是岩石的陆地，他们绕着这块陆地航行抵达了它的西面，在这里他们发现了一些绿地，因此将它命名为Green land。因此 答案为D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文中提到，Eric the Red 和他的船员们在Iceland 以西500 里发现了一块结满了冰且到处都是岩石的陆地，他们绕着这块陆地航行抵达了它的西面，在这里他们发现了一些绿地，因此将它命名为Green land。因此 答案为D。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What does the speaker mainly talk about?",
+                "options": {
+                  "A": "The Vikings' ocean explorations.",
+                  "B": "The making of European nations.",
+                  "C": "The Vikings' everyday life.",
+                  "D": "The Europeans' Arctic discoveries."
+                },
+                "answer": "A",
+                "analysis": "短文从简单介绍维京人开始，引出了他们的三大重要地理发现，全篇以这三大发现展开描述。从短文中不难得出，维京人的三大发现均与海洋、航行和发现新陆地有关，因此可以概括为海洋探索，答案为A。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文从简单介绍维京人开始，引出了他们的三大重要地理发现，全篇以这三大发现展开描述。从短文中不难得出，维京人的三大发现均与海洋、航行和发现新陆地有关，因此可以概括为海洋探索，答案为A。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1214.3,
+              1405.4
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Where do you think you will be in ten years? It's difficult to know exactly where you will be and what you will be doing. But everyone dreams about the future. You might imagine the job you will get when you finish school. You may daydream about meeting your life partner or live in a big house by the sea.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "In my dreams, I would have twins, a boy and a girl. We would live in a large two-story house with floors and the staircase made of wood. Now, at the age of 46, I look back on those dreams and smile. Things haven't turned out exactly as I imagined. But I wouldn't change what I have now for that imaginary world. In college, I studied international business, and planned to enter a law school. In my third year of university, I realized that I didn't want to become a lawyer. I chose to become a language teacher. I did get married, but had more than two children. We had five. Do I live in the dream house with wooden floors? No, I don't. But I love my home and I wouldn't want to live in any other place. I believe that as a young person, it's important to dream and make plans. However, it's also important to realize that not all of your plans will turn out exactly as you wish. One of the biggest lessons I have learned in life is this: Be happy with what you have.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  23,
+                  24,
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What does the speaker think everyone tends to do?",
+                "options": {
+                  "A": "Work hard for a better life.",
+                  "B": "Make mistakes now and then.",
+                  "C": "Dream about the future.",
+                  "D": "Save against a rainy day."
+                },
+                "answer": "C",
+                "analysis": "短文开头部分，讲话者明确提到每个人都会梦想将来，因此 答案为C。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文开头部分，讲话者明确提到每个人都会梦想将来，因此 答案为C。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What does the speaker say he would refuse to do?",
+                "options": {
+                  "A": "Teach foreign languages for the rest of his life.",
+                  "B": "Change what he has for his past imaginary world.",
+                  "C": "Exchange his two-story house for a beach cottage.",
+                  "D": "Dwell on the dreams he had dreamed when young."
+                },
+                "answer": "B",
+                "analysis": "短文中，讲话者提到了自己对将来的梦想，也提到现实与梦想有所差别，但是讲话者明确说自己不会拿现在所拥有的一切去换取以前想象中的世界。因此 答案为B。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文中，讲话者提到了自己对将来的梦想，也提到现实与梦想有所差别，但是讲话者明确说自己不会拿现在所拥有的一切去换取以前想象中的世界。因此 答案为B。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "What did the speaker major in during the first two years of college?",
+                "options": {
+                  "A": "Criminal law.",
+                  "B": "City planning.",
+                  "C": "Oriental architecture.",
+                  "D": "International business. - 2 -"
+                },
+                "answer": "D",
+                "analysis": "短文中，讲话者提到他在大学时学的是国际商务，而且打算进入一个法学院，但是在大三的时候意识到自己不想成为一名律师。因此 答案为D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文中，讲话者提到他在大学时学的是国际商务，而且打算进入一个法学院，但是在大三的时候意识到自己不想成为一名律师。因此 答案为D。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What is one of the biggest lessons the speaker has learned in life?",
+                "options": {
+                  "A": "Dream and make plans.",
+                  "B": "Take things easy in life.",
+                  "C": "Be content with what you have.",
+                  "D": "Enjoy whatever you are doing."
+                },
+                "answer": "C",
+                "analysis": "短文最后，讲话者提到自己在生活中所学到的其中最重要的一点是：为你所拥有的感到快乐。因此 答案为C。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文最后，讲话者提到自己在生活中所学到的其中最重要的一点是：为你所拥有的感到快乐。因此 答案为C。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2",
+      "passage": "with a single line through the centre. You may not use any of the words in the bank more than once. Technological changes brought dramatic new options to Americans living in the 1990s. During this decade new forms of entertainment, commerce, research, and communication became commonplace in the U. S. The driving force behind much of this change was a(n) {{26}} popularly known as the Internet.\n\nThe Internet was developed during the 1970s by the Department of Defense. In the case of an attack, military advisers suggested the {{27}} of being able to operate one computer from another terminal. In the early days, the Internet was used mainly by scientists to communicate with other scientists. The Internet {{28}} under government control until 1984.\n\nOne early problem faced by Internet users was speed. Phone lines could only transmit information at a {{29}} rate. The development of fiber-optic(光纤) cables allowed for billions of bits of information to be received every minute. Companies like Intel developed faster microprocessors, so personal computers could process the {{30}} signals at a more rapid rate.\n\nIn the early 1990s, the World Wide Web was developed, in large part, for {{31}} purposes. Corporations created home pages where they could place text and graphics to sell products. Soon airline tickets, hotel {{32}}, and even cars and homes could be purchased online. Universities {{33}} research data on the Internet, so students could find {{34}} information without leaving their dormitories. Companies soon discovered that work could be done at home and {{35}} online, so a whole new class of telecommuters began to earn a living from home offices unshaven and wearing pajamas(睡衣).",
+      "passageZh": "技术变革为生活在20 世纪90 年代的美国人带来了巨大的全新选择。这十年里，娱乐、商业、研究和通讯的新形式在美国普及开来。这场变革背后的推动力是一个众所周知的新事物——因特网。\n\n20 世纪70 年代国防部开发了因特网。在遭到攻击的情况下，军事顾问提出了能从另一个终端操控一台计算机的优势。在因特网发展的初期，它主要被科学家用来与其他科学家交流。直到1984 年，因特网依然\n\n因特网用户早期面临的一个问题是网速。电话线路只能以有限的速度传输信息。光纤电缆的发展使得每分钟接收数十亿比特的信息成为可能。英特尔等公司开发出更快的微处理器，这样个人计算机能够以更快的速度处理输入的信号。\n\n20 世纪90 年代初，万维网被开发出来，在很大程度上是为了商业目的。企业制作主页，放上文字和图片以销售产品。很快，购买机票、预订旅馆、甚至购买汽车和房子都可以在网上进行。大学把研究数据发布到因特网上，学生不用离开宿舍就能找到有价值的信息。公司很快发现员工可以在家工作，通过网络提交任务，这样全新的远程办公族就出现了，他们不剃胡子、穿着睡衣在家办公。",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "advantage",
+          "pos": "n.",
+          "meaning": "优势；利益；有利条件；vi. 获利；vt. 有利于；使处于优势"
+        },
+        {
+          "letter": "B",
+          "word": "commercial",
+          "pos": "adj.",
+          "meaning": "商业的；营利的；靠广告收入的；n. 商业广告"
+        },
+        {
+          "letter": "C",
+          "word": "conservation",
+          "pos": "n.",
+          "meaning": "保存，保持；保护"
+        },
+        {
+          "letter": "D",
+          "word": "equipped",
+          "pos": "v.",
+          "meaning": "装备，配备"
+        },
+        {
+          "letter": "E",
+          "word": "incoming",
+          "pos": "n.",
+          "meaning": "收入，收益；所得"
+        },
+        {
+          "letter": "F",
+          "word": "innovation",
+          "pos": "n.",
+          "meaning": "创新，革新；新方法"
+        },
+        {
+          "letter": "G",
+          "word": "limited",
+          "pos": "adj.",
+          "meaning": "有限的；n. 高级快车"
+        },
+        {
+          "letter": "H",
+          "word": "local",
+          "pos": "adj.",
+          "meaning": "当地的，地方性的；局部的；局域的；本地通话的；（火车）慢车的；n. 当地人；附近的小酒馆；慢车；当地的分支机构；炒股散户；本地新闻；局部"
+        },
+        {
+          "letter": "I",
+          "word": "maintained",
+          "pos": "v.",
+          "meaning": "维持；继续；维修；主张；供养"
+        },
+        {
+          "letter": "J",
+          "word": "occupations",
+          "pos": "n.",
+          "meaning": "职业；占有；消遣；占有期"
+        },
+        {
+          "letter": "K",
+          "word": "posted",
+          "pos": "n.",
+          "meaning": "岗位；邮件；标杆；vt. 张贴；公布；邮递；布置；vi. 快速行进"
+        },
+        {
+          "letter": "L",
+          "word": "remained",
+          "pos": "v.",
+          "meaning": "保持；依然；留下；剩余；逗留；残存；n. 废语留待；余留"
+        },
+        {
+          "letter": "M",
+          "word": "reservations",
+          "pos": "n.",
+          "meaning": "预约，预订；保留"
+        },
+        {
+          "letter": "N",
+          "word": "submitted",
+          "pos": "v.",
+          "meaning": "使服从；主张；呈递；提交；vi. 服从，顺从"
+        },
+        {
+          "letter": "O",
+          "word": "valuable",
+          "pos": "adj.",
+          "meaning": "有价值的；贵重的；可估价的；n. 贵重物品"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "F",
+          "analysis": "名词辨析题。空格前为冠词a（n），空格后为过去分词短语popularly known as the Internet 作后置定语修饰该空，因此应填入可数名词单数。本段第一句指出，技术变革为美国人带来了巨大的全新选择，而空格所在句指出，这一变革背后的推动力是众所周知的_____因特网。由此可知，因特网在30 世纪90 年代的美国是新事物，故填入F）innovation“新事物，创新”。",
+          "analysisStructured": {
+            "conclusion": "选 F (innovation · n. 创新，革新；新方法)：名词辨析题。空格前为冠词a（n），空格后为过去分词短语popularly known as the Internet 作后置定语修饰该空，因此应填入可数名词单数。",
+            "locate": "第 26 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：名词 + [动词-ed 过去分词]（表被动“被挣得的钱”，与后面 adjusted 并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "A",
+          "analysis": "名词辨析题。空格位于冠词the 和介词of 之间，应填入名词。本句意为，在遭到攻击的情况下，军事顾问突出了能够从另一个终端操控一台计算机的______。由句意可知，这样的操作对终端所在地没有限制，具有一定的优势，因此应填入A）advantage“优势，优点”。",
+          "analysisStructured": {
+            "conclusion": "选 A (advantage · n. 优势；利益；有利条件；vi. 获利；vt. 有利于；使处于优势)：名词辨析题。空格位于冠词the 和介词of 之间，应填入名词。",
+            "locate": "第 27 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 advantage）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "L",
+          "analysis": "动词辨析题。分析句子结构可知，本空位于主语之后，缺少谓语，应填入动词。由句意可知，因特网到1984年一直由政府控制，应填入表示持续一段时间的动词，故答案是L）remained“继续，依然”。",
+          "analysisStructured": {
+            "conclusion": "选 L (remained · v. 保持；依然；留下；剩余；逗留；残存；n. 废语留待；余留)：动词辨析题。分析句子结构可知，本空位于主语之后，缺少谓语，应填入动词。",
+            "locate": "第 28 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 remained）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "G",
+          "analysis": "形容词辨析题。本空位于冠词a 和名词rate 之间，因此应填入形容词修饰rate。空格所在句的前一句提到，因特网用户早期面临的一个问题是网速，也就是说早期的因特网网速很慢。本句是对前一句的进一步解释，电话线路只能以_______速度传输信息。空格处应填入有“慢”含义的形容词，故答案是G）limited“有限的”。",
+          "analysisStructured": {
+            "conclusion": "选 G (limited · adj. 有限的；n. 高级快车)：形容词辨析题。本空位于冠词a 和名词rate 之间，因此应填入形容词修饰rate。",
+            "locate": "第 29 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 limited）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "E",
+          "analysis": "形容词辨析题。本空位于冠词the 和名词signals 之间，因此应填入形容词修饰signals。本句意为，英特尔等公司开发出更快的微处理器，这样个人计算机能够以更快的速度处理_______信号。空格所在句的前一句提到，光纤电缆可以让每分钟接收的信息以数十亿比特计，这就要求个人计算机能更快地处理这些接收的信号，故应填E）incoming“进来的，正来临的”。",
+          "analysisStructured": {
+            "conclusion": "选 E (incoming · n. 收入，收益；所得)：形容词辨析题。本空位于冠词the 和名词signals 之间，因此应填入形容词修饰signals。",
+            "locate": "第 30 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 incoming）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "B",
+          "analysis": "形容词辨析题。本空位于名词purposes 之前，应填入形容词作定语修饰purposes。由空格所在句的下一句可知，企业利用万维网创建主页以销售产品，由此可知万维网诞生之初是因为企业的需求，故应填入B）commercial“商业的”。",
+          "analysisStructured": {
+            "conclusion": "选 B (commercial · adj. 商业的；营利的；靠广告收入的；n. 商业广告)：形容词辨析题。本空位于名词purposes 之前，应填入形容词作定语修饰purposes。",
+            "locate": "第 31 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 commercial）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "M",
+          "analysis": "名词辨析题。该空位于hotel 之后，而且与airline tickets、cars and homes 构成主语，因此应填入名词。该句意为，很快，购买机票、______旅馆，甚至购买汽车和房子都可以在网上进行。结合日常生活，我们知道在网上可以预订宾馆房间，故空格处应填M）reservations“预订”。",
+          "analysisStructured": {
+            "conclusion": "选 M (reservations · n. 预约，预订；保留)：名词辨析题。该空位于hotel 之后，而且与airline tickets、cars and homes 构成主语，因此应填入名词。",
+            "locate": "第 32 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 reservations）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "K",
+          "analysis": "动词辨析题。分析句子结构可知，本空位于主语universities 和宾语research data 之间，因此应填入动词作谓语。本句意为，大学把研究数据______到因特网上，学生不用离开宿舍就能找到_______信息。由后半句可知，学校的数据放到网上，学生足不出户就能找到信息。因此本空应填入含有“上传”含义的动词，故 答案为K）posted“发布，张贴”。",
+          "analysisStructured": {
+            "conclusion": "选 K (posted · n. 岗位；邮件；标杆；vt. 张贴；公布；邮递；布置；vi. 快速行进)：动词辨析题。分析句子结构可知，本空位于主语universities 和宾语research data 之间，因此应填入动词作谓语。",
+            "locate": "第 33 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词原形/谓语]（从句缺真正能做谓语的动词，不能填 -ing）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "O",
+          "analysis": "形容词辨析题。本空位于不可数名词information 之前，应填入形容词作定语。由句意可知，学生足不出户就可以在网上查到学校发布的研究数据，而这些数据对他们来说肯定是有用的，因此应填入O）valuable“有价值的，珍贵的”。",
+          "analysisStructured": {
+            "conclusion": "选 O (valuable · adj. 有价值的；贵重的；可估价的；n. 贵重物品)：形容词辨析题。本空位于不可数名词information 之前，应填入形容词作定语。",
+            "locate": "第 34 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 valuable）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "N",
+          "analysis": "动词辨析题。分析句子结构可知，本空与and 前的done 是并列结构，和be 共同构成被动语态，因此应填入动词过去分词形式。本句意为，公司很快发现员工可以在家工作，然后通过网络______-，这样全新的远程办公族就出现了，他们不剃胡子，穿着睡衣在加办公。由此可知，员工可以在家办公，通过网络把完成的任务提交上司，因此应填入含有“上交”含义的动词，故 答案为N）submitted“提交”。",
+          "analysisStructured": {
+            "conclusion": "选 N (submitted · v. 使服从；主张；呈递；提交；vi. 服从，顺从)：动词辨析题。分析句子结构可知，本空与and 前的done 是并列结构，和be 共同构成被动语态，因此应填入动词过去分词形式。",
+            "locate": "第 35 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 submitted）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "The Health Benefits of Knitting",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "About 15 years ago, I was invited to join a knitting group. I agreed to give it a try.",
+          "zh": "大约15 年前，我被邀请加入编织小组。我同意试一试。"
+        },
+        {
+          "label": "B",
+          "en": "My mother had taught me to knit at 15, and I knitted in class throughout college and for a few years thereafter. Then decades passed without my touching a knitting needle. But within two Mondays in the group, I was hooked, not only on knitting but also on crocheting(钩织)，and I was on my way to becoming a highly productive crafter.",
+          "zh": "15 岁时，母亲曾教过我编织，大学期间我在课上编织过，毕业后的几年里，也一直在编织。然而几十年过去了，我再也没有碰过织针，但在两个周一参加了编织小组的活动后，我就被吸引了，不仅被编织吸引，而且还被钩织吸引了，我快要成为一个非常高产的手艺人了。"
+        },
+        {
+          "label": "C",
+          "en": "I've made countless baby blankets, sweaters, scarves, hats, caps for newborns. I take a knitting project with me - 3 -everywhere, especially when I have to sit still and listen. As I discovered in college, when my hands are busy, my mind stays focused on the here and now.",
+          "zh": "我编织了无数的婴儿毯、毛衣、围巾、帽子和婴儿帽。到哪儿都带着我的编织活，尤其当我需要坐着不动聆听的时候。正如我在大学时发现的那样，当我的双手忙碌时，我的头脑就会专注于当下。"
+        },
+        {
+          "label": "D",
+          "en": "It seems, too, that I'm part of a national renewal of interest in needle and other handicrafts(手工艺). The Craft Yarn Council reports that a third of women ages 25-35 now knit or crochet. Even men and schoolchildren are swelling the ranks, among them my friend's three small grandsons. Last April, the council created a \"Stitch Away Stress\" campaign in honor of National Stress Awareness Month. Dr. Herbert Benson, a pioneer in mind/body medicine and author of The Relaxation Response, says that the repetitive action of needlework can induce a relaxed stats like that associated with meditation(沉思)and yoga. Once you get beyond the initial learning curve, knitting and crocheting can lower heart rate and blood pressure.",
+          "zh": "似乎我也是全国性地对编织和其他手工艺重燃兴趣的一员。工艺纱理事会报告说，如今年龄在25 岁至35岁之间的女士中有三分之一的人在编织或钩织。甚至男士和中小学生也加入到这个大队伍中，其中就包括我朋友的三个小孙子。去年四月份，为了庆祝国家压力意识月，工艺纱理事会发起了一场“缝走压力”的活动。身心医学研究所的创始人、《放松反应》的作者。赫伯特·本森博士说，针线活儿的重复动作可以像深思和瑜伽那样产生放松的状态。一旦你超越了最初的学习曲线，编织和钩织就可以降低心率和血压。"
+        },
+        {
+          "label": "E",
+          "en": "But unlike meditation, craft activities result in tangible and often useful products that can enhance self-esteem. I keep photos of my singular accomplishments on my cellphone to boost my spirits when needed.",
+          "zh": "但与沉思不同的是，手艺活做出了有形且常常有用的物品，这些物品能增强自尊。我在手机里保留着自己非凡成就的照片，以便在需要时提振精神。"
+        },
+        {
+          "label": "F",
+          "en": "Since the 1990s, the council has surveyed hundreds of thousands of knitters and crocheters, who routinely list stress relief and creative fulfillment as the activities' main benefits. Among them is the father of a prematurely born daughter who reported that during the baby's five weeks in the intensive care unit, \"learning how to knit infant hats gave me a sense of purpose during a time that I felt very helpless. It's a hobby that I've stuck with, and it continues to help me cope with stress at work, provide a sense of order in hectic(忙乱的) days, and allow my brain time to solve problems.\"",
+          "zh": "自20 世纪90 年代以来，工艺纱理事会调查了成千上万的编织者和钩织者，他们经常把缓解压力和创造性满足列为这些活动的主要收获。他们中有一个女儿早产的父亲，他说孩子在重症监护病房的五个星期里，“在我觉得非常无助的时候，学者编织婴儿帽给了我一种目标感。这成了我一直在坚持的一个爱好，并且它仍帮助我应对工作中的压力，在忙碌的日子里提供一种秩序感，让我的大脑有时间解决问题。"
+        },
+        {
+          "label": "G",
+          "en": "A recent email from the yarn(纺纱) company Red Heart titled \"Health Benefits of Crocheting and Knitting\" prompted me to explore what else might be known about the health value of activities like knitting. My research revealed that the rewards go well beyond replacing stress and anxiety with the satisfaction of creation.",
+          "zh": "最近纱线公司Red Heart 发布了一封主题为“钩织和编织对健康的益处”的电子邮件，这封邮件促使我去探索编织之类的活动所带来的健康价值中还有什么其他需要了解的。我的研究表明，这些活动带来的回报远远超过了以创造的满足感来代替压力和焦虑。"
+        },
+        {
+          "label": "H",
+          "en": "For example, Karen Hayes, a life coach in Toronto, conducts knitting therapy programs, including Knit to Quit to help smokers give up the habit, and Knit to Heal for people coping with health crises, like a cancer diagnosis or serious illness of a family member. Schools and prisons with craft programs report that they have a calming effect and enhance social skills. And having to follow instructions on complex craft projects can improve children's math skills.",
+          "zh": "例如，多伦多的一名人生教练海伦·海耶斯实施了编织治疗方案，包括用“编织戒烟”方案来帮助抽烟者戒烟，“编织治疗”方案来帮助人们应对健康危机，比如癌症诊断或家庭成员的严重疾病。有手艺课程的学校和监狱报告说，这些课程能产生镇静的效果，并能提高社交技能。遵循复杂手艺课程的指导可以提高孩子的数学"
+        },
+        {
+          "label": "I",
+          "en": "Some people find that craftwork helps them control their weight. Just as it's challenging to smoke while knitting, when hands are holding needles and hooks, there's less snacking and mindless eating out of boredom.",
+          "zh": "一些人发现，手艺活可以帮助他们的控制体重。就像边编织边抽烟很困难一样，当手里拿着编织针和钩针时，就会减少因无聊而吃零食和瞎吃的可能性。"
+        },
+        {
+          "label": "J",
+          "en": "I've found that my handiwork with yarn has helped my arthritic(患关节炎的) fingers remain more dexterous(灵巧的) as I age. A woman encouraged to try knitting and crocheting after developing an autoimmune disease that caused a lot of hand pain reported on the Craft Yarn Council site that her hands are now less stiff and painful.",
+          "zh": "我发现，尽管不断变老，用纱线做手工使我患了关节炎的手指更加灵巧。一位女士在患了引发手部剧痛的自身免疫疾病以后，被鼓励尝试编织，她在工艺纱理事会的网站上汇报说，她的手现在不那么僵硬和疼痛了。"
+        },
+        {
+          "label": "K",
+          "en": "A 2009 University of British Columbia study of 38 women with an eating disorder who were taught to knit found that learning the craft led to significant improvements. Seventy-four percent of the women said the activity lessened their fears and kept them from thinking about their problem.",
+          "zh": "不列颠哥伦比亚大学2009 年研究了38 名学习编织的患有饮食失调症的女士，研究发现，学习这种手艺有效改善了饮食失调症。她们中74%的人表示，这项活动减轻了她们的恐惧，使她们不去想自己的疾病。"
+        },
+        {
+          "label": "L",
+          "en": "Betsan Corkhill, a wellness coach in Bath, England, and author of the book Knit for Health & Wellness, established a website, Stitchlinks, to explore the value of what she calls therapeutic knitting. Among her respondents, 54 percent of those who were clinically depressed said that knitting made them feel happy or very happy. In a study of 60 self-selected people with persistent pain, Ms. Corkhill and colleagues reported that knitting enabled them to redirect their focus, reducing their awareness of pain. She suggested that the brain can process just so much at once, and that activities like knitting and crocheting make it harder for the brain to register pain signals. Perhaps most exciting is research that suggests that crafts like knitting and crocheting may help to keep off a decline in brain function with age. In a 2011 study, researchers led Dr. Yonas Geda at the Mayo Clinic in Rochester interviewed a random(随机的) sample of 1,321 people ages 70-89, most of whom were cognitively(在认知方面) normal, about the cognitive activities they engaged in late in life. The study, published - 4 -in the Journal of Neuropsychiatry & Clinical Neurosciences, found that those who engaged in crafts like knitting and crocheting had a diminished chance of developing mild cognitive disorder and memory loss.",
+          "zh": "蓓塔森·科克希尔是一名来自英格兰巴斯的健康教练，同时也是《为健康和幸福编织》一书的作者，她创建了一个名为Stitchlinks 的网站，探索被她称之为编织治疗的价值。在他的受访者中，54%的临床抑郁症患者表示编织使他们感到高兴或非常高兴。科克希尔女士和同事对60 名自我报名称患有持续性疼痛的患者进行了一项研究，她们报告称编织使患者们能够重新调整自己的注意力，减少对疼痛的意识。她认为，大脑一次只能处理这么多事情，编织和钩织之类的活动是大脑很难注意到疼痛信号。也许最令人兴奋的是，研究表明诸如编织和钩织等手艺可能有助于防止因年龄增长导致的大脑功能退化。在2011 年的一项研究中，由罗切斯特市马友诊所的约纳斯·杰达博士带领研究人员随机采访了1，321 名年龄在70 岁至89 岁的人，他们中大部分人在认知方面是正常的，研究人员针对他们晚年从事的认知活动进行了访问。该研究发表在《精神医学与临床神经科学杂志》上，研究发现那些从事编织和钩织等手艺的人患轻度认知障碍和记忆力丧失可能性会降低。"
+        },
+        {
+          "label": "M",
+          "en": "Although it is possible that only people who are cognitively healthy would pursue such activities, those who read newspapers or magazines or played music did not show similar benefits. The researchers speculate that craft activities promote the development of nerve pathways in the brain that help to maintain cognitive health.",
+          "zh": "尽管只能认知健康的人才有可能从事这样的活动，但那些阅读报纸、杂志。或伴奏的人却没有表现出类似的好处。研究人员推测，手艺活动促进了大脑神经通路的发展，有助于保持认知健康。"
+        },
+        {
+          "label": "N",
+          "en": "In support of that suggestion, a 2014 study by Denise C. Park of the University of Texas at Dallas and colleagues demonstrated that learning to knit or do digital photography enhanced memory function in older adults. Those who engaged in activities that were not intellectually challenging either in a social group or alone, did not show such improvements.",
+          "zh": "为了支持这一建议，德克萨斯大学拉达拉斯分校的丹尼斯·C.帕克和他的同事于2014 年进行了一项研究，该研究证明，学习编织或数码摄影能增强老年人的记忆功能。那些参加非智力挑战活动的人，无论是社交团体还是孤身一人，都没有显示出这样的改善。"
+        },
+        {
+          "label": "O",
+          "en": "Given that sustained social contacts have been shown to support health and a long life, those wishing to maximize the health value of crafts might consider joining a group of like-minded folks. I for one try not to miss a single weekly meeting of my knitting group.",
+          "zh": "鉴于持续的社会交往已被证明有助于健康和长寿，那些希望最大程度发挥手工艺健康价值的人可以考虑加入感兴趣的小组。对我来说，我尽量不错过编织小组每周一次的活动。详解详析："
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "When the author was a college student, she found that knitting helped her concentrate.",
+          "answer": "C",
+          "evidenceQuote": "I take a knitting project with me - 3 -everywhere, especially when I have to sit still and listen.",
+          "analysis": "译文：当作者是一名大学生时，她发现编织有助于她集中注意力。定位：由题干中的college, found 和concentrate 定位到原文画线处。C) I’ve made countless baby blankets, sweaters, scarves,详解：C 段末句提到，正如我在大学时发现的那样，当我的双手忙碌时，我的头脑就会专注于当下。题干中的found 对应原文中的discovered; concentrate 对应stays focused on，题干是对定位句的同义转述，故 答案为C。",
+          "analysisStructured": {
+            "conclusion": "选 C：译文：当作者是一名大学生时，她发现编织有助于她集中注意力。定位：由题干中的college, found 和concentrate 定位到原文画线处。",
+            "locate": "文章 C) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "discovered",
+                "target": "found",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "Knitting can help people stay away from tobacco.",
+          "answer": "H",
+          "evidenceQuote": "For example, Karen Hayes, a life coach in Toronto, conducts knitting therapy programs, including Knit to Quit to help smokers give up the habit, and Knit to Heal for people coping with health crises, like a cancer diagnosis or serious illness of a family member.",
+          "analysis": "译文：编织可以帮助人们远离烟草。定位：由题干中的Knitting，help和tobacco 定位到原文画线处。H)For example Karen Hayes a life coach in Toronto conducts knitting therapy详解：H 段定位句前半句提到，多伦多的一名人生教练海伦·海耶斯实施了编织治疗方案，其中就包括用“编织戒烟”方案来帮助抽烟者戒烟。题干中的stay away from tobacco 对应原文中的give up the habit,题干是对定位句的概括归纳，故 答案为H。",
+          "analysisStructured": {
+            "conclusion": "选 H：译文：编织可以帮助人们远离烟草。定位：由题干中的Knitting，help和tobacco 定位到原文画线处。",
+            "locate": "文章 H) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "give up the habit",
+                "target": "stay away from tobacco",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "Even men and children are now joining the army of knitters.",
+          "answer": "D",
+          "evidenceQuote": "Even men and schoolchildren are swelling the ranks, among them my friend's three small grandsons.",
+          "analysis": "are now joining the army hand i crafts(手工艺). The Craft Yarn Council reports that a third of women ages 25-35 now译文：甚至男士和孩子也 three small grandsons. Last April the council created a “Stitch Away Stress” campaign in加入了编织者大军。 honor of National Stress Awareness Month. Dr. Herbert Benson a pioneer in mind/body定位：由题干中的men medicine and author of The Relax at i on Response, says that the repetitive action ofand children 和joining the needle work can induce a relaxed stats like that associated with meditation(沉思)and yoga.army 定位到原文画线处。 Once you get beyond the initial learning curve, knitting and crocheting can lower heart rate详解：D 段前三句提到，如今全国人都对编织和其他手艺重燃兴趣，不仅仅是女士对编织和钩织感兴趣，甚至男士和中小学生也在壮大这一队伍。题干中的men and children 对应原文中的men and schoolchildren；joining the army of knitters 对应原文中的swelling the ranks，题干是对定位句的同义转述，故 答案为D。",
+          "analysisStructured": {
+            "conclusion": "选 D：are now joining the army hand i crafts(手工艺). The Craft Yarn Council reports that a third of women ages 25-35 now译文：甚至男士和孩子也 three small grandsons. Last April the council created a “Stitch Away Stress” campaign in加入了编织者大军。",
+            "locate": "文章 D) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "men and schoolchildren",
+                "target": "men and children",
+                "note": "同义替换"
+              },
+              {
+                "source": "swelling the ranks",
+                "target": "joining the army of knitters",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "Being a member of a crafts group enhances one's health and prolongs one's life.",
+          "answer": "O",
+          "evidenceQuote": "Given that sustained social contacts have been shown to support health and a long life, those wishing to maximize the health value of crafts might consider joining a group of like-minded folks.",
+          "analysis": "译文：成为某个手工艺小组的成员可以增进健康，延长生命。定位：由题干中的crafts group 和health 定位到原文画线O) Given that sustained social contacts have been shown to详解：定位句提到，鉴于持续的社会交往已被证明有助于健康和长寿，那些希望最大程度发挥手工艺健康价值的人可以考虑加入感兴趣的小组。题干是对定位句的概括归纳，故 答案为O。",
+          "analysisStructured": {
+            "conclusion": "选 O：译文：成为某个手工艺小组的成员可以增进健康，延长生命。",
+            "locate": "文章 O) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "Knitting diverts people's attention from their pain.",
+          "answer": "L",
+          "evidenceQuote": "In a study of 60 self-selected people with persistent pain, Ms.",
+          "analysis": "译文：编织能转移 made them feel happy or very happy. In a study of 60 self-selected people with persistent pain Ms.人们对疼痛的注意 Corkhill and colleagues reported that knitting enabled them to redirect their focus, reducing their定位：由题干中的 like knitting and crocheting make it harder for the brain to register pain signals. Perhaps mostKnitting 和pain 定 exciting is research that suggests that crafts like knitting and crocheting may help to keep off a位到原文画线处。 decline in brain function with age. In a 2011 study researchers led Dr. Yonas Geda at the Mayo Clinic in Rochester interviewed a random(随机的) sample of 1 321 people ages 70-89 most of whom were cognitively(在认知方面) normal about the cognitive activities they engaged in late in详解：定位句提到，科克希尔女士和同事们研究发现，编织使人们能够重新调整自己的注意力，减少对疼痛的意识，编织和钩织之类的活动使大脑很难注意到疼痛信号。由此可知，编织能分散人们对疼痛的注意力，题干是对定位句的概括归纳，故 答案为L。",
+          "analysisStructured": {
+            "conclusion": "选 L：译文：编织能转移 made them feel happy or very happy. In a study of 60 self-selected people with persistent pain Ms.人们对疼痛的注意 Corkhill and colleagues reported that knitting enabled them to redirect their focus, reducing their定位：由题干中的 like knitting and crocheting make it harder for the brain to register pain signals. Perhaps mostKnitting 和pain 定 exciting is research that suggests that crafts like knitting and crocheting may help to keep off a位到原文画线处。",
+            "locate": "文章 L) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "The author learnt to knit as a teenager, but it was not until she was much older that she became keenly interested.",
+          "answer": "B",
+          "evidenceQuote": "My mother had taught me to knit at 15, and I knitted in class throughout college and for a few years thereafter.",
+          "analysis": "B)My mother had taught me to knit at 15, and I knitted in译文：作者在青少年时就学过编织，但是直到年长后，她才对编织非常感兴趣。定位：由题干中的knit as a teenager 和keenly interested定位到B 段。knitting but also on crocheting(钩织)，and I was on my way详解：定位段提到，作者在15 岁时曾学过编织，在大学期间及大学毕业后的几年里，也一直在编织，但在后来的几十年里再也没有碰过织针，直到在两个周一参加了编织小组的活动后，作者就被编织和钩织吸引了，快要成为一个非常高产的手艺人了。题干中的as a teenager 对应原文中的at 15；became keenly interested 对应原文中的was hooked，题干是对定位段的概括总结，故 答案为B。",
+          "analysisStructured": {
+            "conclusion": "选 B：B)My mother had taught me to knit at 15, and I knitted in译文：作者在青少年时就学过编织，但是直到年长后，她才对编织非常感兴趣。",
+            "locate": "文章 B) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "at 15",
+                "target": "as a teenager",
+                "note": "同义替换"
+              },
+              {
+                "source": "was hooked",
+                "target": "became keenly interested",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "When people are knitting, they tend to eat fewer snacks.",
+          "answer": "I",
+          "evidenceQuote": "Some people find that craftwork helps them control their weight.",
+          "analysis": "译文：当人们编织时，吃的零食往往会变少。定位：由题干中的knitting 和fewer snacks 定位到原文画线处。I）Some people find that craftwork helps them control their详解：I 段提到，一些人发现，手艺活可以帮助他们控制体重。就像边编织边抽烟很困难一样，当手里拿着编织针和钩针时，因无聊而吃零食和瞎吃就会减少。简言之，编织时，人们就会减少吃零食。题干中的eat fewer snacks对应原文中的less snacking and mindless eating，题干是对定位句的同义转述，故 答案为I。",
+          "analysisStructured": {
+            "conclusion": "选 I：译文：当人们编织时，吃的零食往往会变少。定位：由题干中的knitting 和fewer snacks 定位到原文画线处。",
+            "locate": "文章 I) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "less snacking and mindless eating",
+                "target": "eat fewer snacks",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "Survey findings show that knitting can help people relieve stress.",
+          "answer": "F",
+          "evidenceQuote": "Since the 1990s, the council has surveyed hundreds of thousands of knitters and crocheters, who routinely list stress relief and creative fulfillment as the activities' main benefits.",
+          "analysis": "译文：调查结果显示，编织可以帮助人们缓解压力。定位：由题干中的Survey 和relieve stress 定位到原文画线处。F) Since the 1990s, the council has surveyed hundreds of thousands of knitters and provide a sense of order in hectic(忙乱的) days and allow my brain time to solve详解：定位句提到，自20 世纪90 年代以来，工艺纱理事会调查了成千上万的编织者和钩织者，他们经常把缓解压力和创造性满足列为这些活动的主要收获。题干中的help…relieve stress 对应原文中的stress relief,题干是对定位句的同义转述，故 答案为F。",
+          "analysisStructured": {
+            "conclusion": "选 F：译文：调查结果显示，编织可以帮助人们缓解压力。定位：由题干中的Survey 和relieve stress 定位到原文画线处。",
+            "locate": "文章 F) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "stress relief",
+                "target": "relieve stress",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "According to a study, knitters and crocheters are less likely to suffer mild cognitive damage.",
+          "answer": "L",
+          "evidenceQuote": "The study, published - 4 -in the Journal of Neuropsychiatry & Clinical Neurosciences, found that those who engaged in crafts like knitting and crocheting had a diminished chance of developing mild cognitive disorder and memory loss.",
+          "analysis": "译文：一项研究发现， reducing their awareness of pain. She suggested that the brain can process just so much at once,编织者和钩织者遭受 and that activities like knitting and crocheting make it harder for the brain to register pain signals.轻度认知损害的可能 Perhaps most exciting is research that suggests that crafts like knitting and crocheting may help to性更低。 keep off a decline in brain function with age. In a 2011 study researchers led Dr. Yonas Geda at定位：由题干中的 the Mayo Clinic in Rochester interviewed a random(随机的) sample of 1,321 people ages 70-89,knitters and crocheters most of whom were cognitively(在认知方面) normal, about the cognitive activities they engaged damage 定位到原文画 found that those who engaged in crafts like knitting and crocheting had a diminished chance of线处。 developing mild cognitive disorder and memory loss.详解：定位句提到，研究发现那些从事编织和钩织等手工艺的人患轻度认知障碍和记忆力丧失的可能性会降低。题干中的are less likely to suffer…对应原文中的had a diminished chance of developing…,题干是对定位句的同义转述，故 答案为L。",
+          "analysisStructured": {
+            "conclusion": "选 L：译文：一项研究发现， reducing their awareness of pain. She suggested that the brain can process just so much at once,编织者和钩织者遭受 and that activities like knitting and crocheting make it harder for the brain to register pain signals.轻度认知损害的可能 Perhaps most exciting is research that suggests that crafts like knitting and crocheting may help to性更低。",
+            "locate": "文章 L) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "The products of knitting can increase one's sense of self-respect.",
+          "answer": "E",
+          "evidenceQuote": "But unlike meditation, craft activities result in tangible and often useful products that can enhance self-esteem.",
+          "analysis": "译文：编织的物品可以增强人们的自尊。定位：由题干中的products 和sense of self-respect 定位到原文画线处。E)But unlike meditation craft activities result in tangible and详解：定位句提到，与沉思不同的是，手艺活能做出有形且实用的物品，这些物品能增强自尊，由此可知，编织的物品可以增强自尊。题干中的increase one’s sense of self-respect 对应原文中的enhance self-esteem，故 答案为E。",
+          "analysisStructured": {
+            "conclusion": "选 E：译文：编织的物品可以增强人们的自尊。定位：由题干中的products 和sense of self-respect 定位到原文画线处。",
+            "locate": "文章 E) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "enhance self-esteem",
+                "target": "s sense of self-respect",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "Nobody really knows how big Lagos is. What's indisputable is that it's growing very quic Between now and 2050, the urban population of Africa could triple. Yet cities in sub-Saharan Africa not getting richer the way cities in the rest of the world have. Most urban Africans live in slums(贫民窟); migrants are often not much better off than they were in the countryside. Why?",
+            "The immediate problem is poverty. Most of Africa is urbanizing at a lower level of income than other regions of the world did. That means there's little money around for investment that would make cities liveable and more productive. Without upgrades and new capacity, bridges, roads and power systems are unable to cope with expanding populations. With the exception of South Africa, the only light rail metro system in sub-Saharan Africa is in Addis Ababa, Ethiopia. Traffic jam leads to expense and unpredictability, things that keep investors away.",
+            "In other parts of the world, increasing agricultural productivity and industrialization went together. More productive farmers meant there was a surplus that could feed cities; in turn, that created a pool of labour for factories. But African cities are different. They are too often built around consuming natural resources. Government is concentrated in capitals, so is the money. Most urban Africans work for a small minority of the rich, who tend to be involved in either cronyish(有裙带关系的)businesses or politics. Since African agriculture is still broadly unproductive, food is imported, consuming a portion of revenue.",
+            "So what can be done? Though African countries are poor, not all African cities are. In Lagos, foreign oil workers can - 5 -pay as much as $65,000 per year in rent for a modest apartment in a safe part of town. If that income were better taxed, it might provide the revenue for better infrastructure. If city leaders were more accountable to their residents, they might favour projects designed to help them more. Yet even as new roads are built, new people arrive. When a city's population grows by 5% a year, it is difficult to keep up."
+          ],
+          "paragraphsZh": [
+            "没有人真的知道拉各斯到底有多大。无可争议的是它在快速的增大。从现在到2050 年，非洲的城镇人口会激增到目前的三倍。尽管如此，撒哈拉沙漠以南地区的非洲城市并没有像世界其他地方的城市那样日益富有。绝大多数的非洲市民居住在贫民窟；移居到城市的人们的生活经常还不如在乡村的时候好。这是为什么？",
+            "当下的问题是贫穷。相对于世界其他地区，大多数非洲地区的城市化进程是在一个较低的收入水平上进行的。这意味着几乎没有什么钱可以用来投资那些使城市宜居和更具生产力的项目。但没有升级和新技能力的情况下，桥梁、道路以及电力系统很难满足不断增长的人口的需求。除了南非之外，撒哈拉沙漠以南地区只有埃塞俄比亚的亚迪斯亚贝巴有地铁轻轨系统。交通拥挤引起的成本上升以及不确定性等都让投资者望而却步。",
+            "在世界其他地方，不断提高的农业生产力和工业化进程是相辅相成的。高产的农民越多意味着有过剩的粮食供给城市；反过来，这又为工厂创造了大量的劳动力。但是非洲的城市不是这样的。它们大多是建立在消耗自然资源的基础上。政府多集中在首都城市，资金也是如此。大多数的非洲城镇居民为少数富人工作，而这些富人往往来自依靠裙带关系而发家的企业或在政界工作。由于非洲农业仍然普遍缺乏生产力，所以粮食是进口的，这消耗了国家部分收入。",
+            "那么，怎样才能改变这一状况呢？尽管非洲国家都比较贫穷，但是并不是所有的非洲城市都贫穷。在拉各斯，外国石油工人每年为了在该城市治安较好的位置租住一套普通的公寓，就要支付高达65,000 元的美金。如果对这笔收入征收更多的税，那将是改善基础设施的一个不错的资金来源。如果该城市的领导人对他们的市民会更加负责任的话，他们或许会更加支持那些来用来帮助市民们的项目。然而当修建新的公路时，人口就会增加。当城市的人口以每年5%的速度增加时，基础设施是很难跟得上的。"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What do we learn from the passage about cities in sub-Saharan Africa?",
+              "options": {
+                "A": "They have more slums than other cities in the world.",
+                "B": "They are growing fast without becoming richer.",
+                "C": "They are as modernized as many cities elsewhere.",
+                "D": "They attract migrants who want to be better off."
+              },
+              "answer": "B",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的cities in sub-Saharan Africa 定位到首段第四至五句：Yet cities in sub-Saharan Africa are not getting richer the way cities in the rest of the world have. Most urban Africans live in slums(贫民窟); migrants are often not much better off than they were in the countryside.【精析】推理判断题。文章开篇指出拉各斯在快速增大，并用数字突出其人口增长之快。但是定位句话锋一转，表明撒哈拉沙漠以南地区的非洲城市并没有像世界其他地方的城市那样日益富有。绝大多数的非洲城市人口居住在贫民窟。由此可见，以拉各斯为代表的撒哈拉沙漠以南的非洲城市虽然人口快速增长，但并没有变得更加富有，故 答案为B。",
+              "analysisStructured": {
+                "conclusion": "选 B：文章开篇指出拉各斯在快速增大，并用数字突出其人口增长之快。但是定位句话锋一转，表明撒哈拉沙漠以南地区的非洲城市并没有像世界其他地方的城市那样日益富有。",
+                "locate": "由题干中的cities in sub-Saharan Africa 定位到首段第四至五句：Yet cities in sub-Saharan Africa are not getting richer the way cities in the rest of the world have. Most urban Africans live in slums(贫民窟); migrants are often not much better off than they were in the countryside.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What does the author imply about urbanization in other parts of the world?",
+              "options": {
+                "A": "It benefited from the contribution of immigrants.",
+                "B": "It started when people's income was relatively high.",
+                "C": "It benefited from the accelerated rise in productivity.",
+                "D": "It started with the improvement of people's livelihood."
+              },
+              "answer": "B",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的urbanization in other parts of the world 定位到第二段第二句：Most of Africa is urbanizing at a lower level of income than other regions of the world did.【精析】推理判断题。定位句提到，相对于世界其他地区，大多数非洲地区的城市化进程是在一个较低的收入水平上进行的。反之，其他地区的城市化进程是在较高的收入水平上进行的，故 答案为B。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句提到，相对于世界其他地区，大多数非洲地区的城市化进程是在一个较低的收入水平上进行的。反之，其他地区的城市化进程是在较高的收入水平上进行的，故 答案为B。",
+                "locate": "由题干中的urbanization in other parts of the world 定位到第二段第二句：Most of Africa is urbanizing at a lower level of income than other regions of the world did.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 48,
+              "stem": "Why is sub-Saharan Africa unappealing to investors?",
+              "options": {
+                "A": "It lacks adequate transport facilities.",
+                "B": "The living expenses there are too high.",
+                "C": "It is on the whole too densely populated.",
+                "D": "The local governments are corrupted."
+              },
+              "answer": "A",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的unappealing to investors 定位到第二段末句：Traffic jam leads to expense and unpredictability things that keep investors away.【精析】推理判断题。定位句提到，交通拥挤引起的成本上升以及不确定性等都让投资者望而却步，且第二段第五句指出，除了南非之外，撒哈拉沙漠以南地区只有埃塞俄比亚的亚迪斯亚贝巴有地铁轻轨系统。由此可见。撒哈拉沙漠以南地区的城市的基础设施并不健全，无法跟人口扩张所带来的需求的增加，换言之，交通拥挤是该地区的短板，打消了投资者的投资念头，故 答案为A。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句提到，交通拥挤引起的成本上升以及不确定性等都让投资者望而却步，且第二段第五句指出，除了南非之外，撒哈拉沙漠以南地区只有埃塞俄比亚的亚迪斯亚贝巴有地铁轻轨系统。由此可见。",
+                "locate": "由题干中的unappealing to investors 定位到第二段末句：Traffic jam leads to expense and unpredictability things that keep investors away.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 49,
+              "stem": "In what way does the author say African cities are different?",
+              "options": {
+                "A": "They have attracted huge numbers of farm labourers.",
+                "B": "They still rely heavily on agricultural productivity.",
+                "C": "They have developed at the expense of nature.",
+                "D": "They depend far more on foreign investment."
+              },
+              "answer": "C",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的African cities 和 different 定位到第三段第三至四句：But African cities are different. They are too often built around consuming natural resources.【精析】实施细节题。第三段前两句提到，在世界其他地方，不断提高的农业生产力和工业化进程是相辅相成的。高产的农民越多意味着过剩的粮食供给城市；反过来，这样又为工厂创造了大量的劳动力。由此可见，在城镇化进程中，农业的基础作用十分重要。定位句提到，但是非洲的城市不同。它们大多是建立在消耗自然资源的基础之上，度 答案为C。",
+              "analysisStructured": {
+                "conclusion": "选 C：实施细节题。第三段前两句提到，在世界其他地方，不断提高的农业生产力和工业化进程是相辅相成的。",
+                "locate": "由题干中的African cities 和 different 定位到第三段第三至四句：But African cities are different. They are too often built around consuming natural resources.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What might be a solution to the problems facing African cities?",
+              "options": {
+                "A": "Lowering of apartment rent.",
+                "B": "Better education for residents.",
+                "C": "More rational overall planning.",
+                "D": "A more responsible government."
+              },
+              "answer": "D",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的a solution to the problems facing African cities 定位到第四段第五句：If city leaders were more accountable to their residents, they might favour projects designed to help them more.【精析】推理判断题。作者在第四段第一句提出问题：那么，怎样才能改变这一状况呢？接着提出了自己对这一问题的建议，一个是增加财政收入，另一个则是对领导人提出建议。定位句提到，如果该城市的领导人对他们的市民更加负责任的话，他们或许会更加支持那些用来帮助市民们的项目，故 答案为D。",
+              "analysisStructured": {
+                "conclusion": "选 D：作者在第四段第一句提出问题：那么，怎样才能改变这一状况呢？接着提出了自己对这一问题的建议，一个是增加财政收入，另一个则是对领导人提出建议。",
+                "locate": "由题干中的a solution to the problems facing African cities 定位到第四段第五句：If city leaders were more accountable to their residents, they might favour projects designed to help them more.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "For the past several decades, it seems there's been a general consensus on how to get ahead in America: Get a college education, find a reliable job, and buy your own home. But do Americans still believe in that path, and if they do, is it attainable?",
+            "The most recent National Journal poll asked respondents about the American dream, what it takes to achieve their goals, and whether or not they felt a significant amount of control over their ability to be successful. Overwhelmingly, the results show that today, the idea of the American dream—and what it takes to achieve it—looks quite different than it did in the late 20th century.",
+            "By and large, people felt that their actions and hard work—not outside forces—were the deciding factor in how their lives turned out. But respondents had decidedly mixed feelings about what actions make for a better life in current economy.",
+            "In the last seven years, Americans have grown more pessimistic about the power of education to lead to success. Even though they see going to college as a fairly achievable goal, a majority—52 percent—think that young people do not need a four-year college education in order to be successful.",
+            "Miguel Maeda, 42, who has a master's degree and works in public health, was the first in his family to go to college, which has allowed him to achieve a sense of financial stability his parents and grandparents never did.",
+            "While some, like Maeda, emphasized the value of the degree rather than the education itself, others still see college as a way to gain new perspectives and life experiences. - 6 -",
+            "Sixty-year-old Will Fendley, who had a successful career in the military and never earned a college degree, thinks \"personal drive\" is far more important than just going to college. To Fendley, a sense of drive and purpose, as well as an effective high-school education, and basic life skills, like balancing a checkbook, are the necessary ingredients for a successful life in America."
+          ],
+          "paragraphsZh": [
+            "在过去几十年里，关于如何在美国出人头地,似乎有一个共识：获得大学文凭，找一份稳定的工作，买一栋自己的房子。但是现在美国人还相信这个上升道路吗？如果相信，能实现吗？",
+            "最近一期的国家杂志就美国梦这一话题对受访者进行了民意调查，话题包括如何实现自己的目标，是否感觉对自己成功的能力有强大的控制力。结果显示，绝大多数人认为，当今人们对,美国梦的定义以及实现美国梦的途径都与二十世纪晚期人们的看法相去甚远。",
+            "总的来说，人们感觉他们的行动和努力（而非外部力量）是他们人生走向的决定性因素。但是，受访者很明显对于在当今的经济格局中哪些行为可以改善生活怀有复杂的心情。",
+            "在过去的七年中，美国人对知识改变命运的看法越来越悲观。即使他们认为读大学是很多人想要实现的目标。但是52%的人认为，年轻人要想成功并不需要四年的大学教育。",
+            "42 岁的米格尔·梅达拥有硕士学位，在公共健康部门工作，他是家里的第一个大学生，正是因为如此，他体会到了他的父母和祖父母从未体会到的经济稳定感。",
+            "虽然像梅达一样的人强调，学位的价值要高于教育本身，但其他人仍然认为，大学是一种获取新视野和生活经历的途径。",
+            "60 岁的威尔·芬德利曾在军队有着一份成功的职业，他从来没有上过大学，他认为，“自我驱动力”要比上大学重要的多。对芬德利而言，驱动力以及目标，再加上有效的高中教育和类似于平衡收支这样的基本生活技能，才是在美国拥有成功人生的必备要素。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "It used to be commonly acknowledged that to succeed in America, one had to have.",
+              "options": {
+                "A": "an advanced academic degree",
+                "B": "an ambition to get ahead",
+                "C": "a firm belief in their dream",
+                "D": "a sense of drive and purpose"
+              },
+              "answer": "A",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的used to be commonly acknowledged 和succeed in America 定位到第一段第一句：For the past several decades, it seems there’s been a general consensus on how to get ahead in America: Get a college education, find a reliable job, and buy your own home.【精析】实施细节题。定位句指出，在过去的几十年里，关于如何在美国出人头地似乎有一个共识：获得大学文凭，找一份稳定的工作，买一幢自己的房子。由此可知，上大学，找份稳定的工作，买房子曾是美国成功人士的标志，故 答案为A。",
+              "analysisStructured": {
+                "conclusion": "选 A：实施细节题。定位句指出，在过去的几十年里，关于如何在美国出人头地似乎有一个共识：获得大学文凭，找一份稳定的工作，买一幢自己的房子。",
+                "locate": "由题干中的used to be commonly acknowledged 和succeed in America 定位到第一段第一句：For the past several decades, it seems there’s been a general consensus on how to get ahead in America: Get a college education, find a reliable job, and buy your own home.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What is the finding of the latest National Journal poll concerning the American dream?",
+              "options": {
+                "A": "More and more Americans are finding it hard to realize.",
+                "B": "It remains alive among the majority of American people.",
+                "C": "Americans' idea of it has changed over the past few decades.",
+                "D": "An increasing number of young Americans are abandoning it."
+              },
+              "answer": "C",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的the finding of the latest National Journal poll 和the American dream 定位到第二段第二句：Overwhelmingly the results show that today the idea of the American dream—and what it takes to achieve it—looks quite different than it did in the late 20th century.【精析】推理判断题。文章第二段指出，最近一期的国家杂志就美国梦这一话题对受访者进行了民意调查，定位句指出，结果显示，绝大多数人认为，当今人们对美国梦的定义以及实现美国梦的途径与二十世纪晚期人们的看法相去甚远。换句话说，当今美国人对美国梦的看法已经发生了巨大的变化，故 答案为C。",
+              "analysisStructured": {
+                "conclusion": "选 C：文章第二段指出，最近一期的国家杂志就美国梦这一话题对受访者进行了民意调查，定位句指出，结果显示，绝大多数人认为，当今人们对美国梦的定义以及实现美国梦的途径与二十世纪晚期人们的看法相去甚远。换句话说，当今美国人对美国梦的看法已经发生了巨大的变化，故 答案为C。",
+                "locate": "由题干中的the finding of the latest National Journal poll 和the American dream 定位到第二段第二句：Overwhelmingly the results show that today the idea of the American dream—and what it takes to achieve it—looks quite different than it did in the late 20th century.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What do Americans now think of the role of college education in achieving success?",
+              "options": {
+                "A": "It still remains open to debate.",
+                "B": "It has proved to be beyond doubt.",
+                "C": "It is no longer as important as it used to be.",
+                "D": "It is much better understood now than ever."
+              },
+              "answer": "C",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的the role of college education in achieving success 定位到第四段：In the last seven years,Americans have grown more pessimistic about the power of education to lead to success. Even though they see going to college as a fairly achievable goal, a majority—52 percent—think that young people do not need a four-year college education in order to be successful.【精析】事实细节题。定位段提到，在过去的七年中，美国人对知识改变命运的看法越来越悲观。即使他们认为读大学是很多人想要实现的目标，但是52%的人认为，年轻人想要成功并不需要四年的大学教育。此外，文章在接下来的三段用米格尔·梅达和威尔·芬德利两个例子，对定位段的观点进行了论证，故 答案为C。",
+              "analysisStructured": {
+                "conclusion": "选 C：事实细节题。定位段提到，在过去的七年中，美国人对知识改变命运的看法越来越悲观。",
+                "locate": "由题干中的the role of college education in achieving success 定位到第四段：In the last seven years,Americans have grown more pessimistic about the power of education to lead to success. Even though they see going to college as a fairly achievable goal, a majority—52 percent—think that young people do not need a four-year college education in order to be successful.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 54,
+              "stem": "How do some people view college education these days?",
+              "options": {
+                "A": "It promotes gender equality.",
+                "B": "It needs to be strengthened.",
+                "C": "It adds to cultural diversity.",
+                "D": "It helps broaden their minds."
+              },
+              "answer": "D",
+              "evidencePara": 6,
+              "analysis": "【定位】由题干中的some people 和view college education these days 定位到第六段：While some, like Maeda,emphasized the value of the degree rather than the education itself, others still see college as a way to gain new perspectives and life experiences.【精析】推理判断题。本题提问在当今社会，一些人对于大学教育的看法。定位段指出，虽然像梅达一样的人强调，学位的价值要高于教育本身，但其他人仍然认为，大学是一种获取新视野和生活经历的途径。由此可见，当今社会中，一些人仍然认为大学教育是必不可少的一个过程，可以给人们带来新的视野和经历，故 答案为D。",
+              "analysisStructured": {
+                "conclusion": "选 D：本题提问在当今社会，一些人对于大学教育的看法。定位段指出，虽然像梅达一样的人强调，学位的价值要高于教育本身，但其他人仍然认为，大学是一种获取新视野和生活经历的途径。",
+                "locate": "由题干中的some people 和view college education these days 定位到第六段：While some, like Maeda,emphasized the value of the degree rather than the education itself, others still see college as a way to gain new perspectives and life experiences.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What is one factor essential to success in America, according to Will Fendley?",
+              "options": {
+                "A": "A desire to learn and to adapt.",
+                "B": "A strong sense of responsibility.",
+                "C": "A willingness to commit oneself.",
+                "D": "A clear aim and high motivation."
+              },
+              "answer": "D",
+              "evidencePara": 7,
+              "analysis": "【定位】由题干中的one factor essential to success 和Will Fendley 定位到文章最后一段末句：To Fendley, a sense of drive and purpose, as well as an effective high school education, and basic life skills, like balancing a check book, are the necessary ingredients for a successful life in America.【精析】推理判断题。定位句提到，对芬德利来说，驱动力以及目标，再加上有效的高中教育和类似于收支平衡这样的基本生活技能，才是在美国拥有成功人生的必备要素。由此可见，在芬德利的心目中，驱动力以及目标是至关重要的，故 答案为D。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句提到，对芬德利来说，驱动力以及目标，再加上有效的高中教育和类似于收支平衡这样的基本生活技能，才是在美国拥有成功人生的必备要素。由此可见，在芬德利的心目中，驱动力以及目标是至关重要的，故 答案为D。",
+                "locate": "由题干中的one factor essential to success 和Will Fendley 定位到文章最后一段末句：To Fendley, a sense of drive and purpose, as well as an effective high school education, and basic life skills, like balancing a check book, are the necessary ingredients for a successful life in America.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "华山位于华阴市，距西安120 公里。华山是秦岭的一部分，秦岭不仅分割陕南与陕北，也分隔华南与华北。与从前人们常去朝拜的泰山不同，华山过去很少有人光临，因为上山的道路极其危险。然而，希望长寿的人却经常上山，因为山上生长着许多草药，特别是一些稀有的药草。自上世纪90 年代安装缆车以来，参观人数大大增加。- 7 -",
+    "referenceEn": "Huashan(Mount Hua) is situated in Huayin City, 120 kilometers away from Xi'an. It is part of the Qinling Mountains, which divides not only Southern and Northern Shaanxi, but also South and North China. Unlike Taishan, which became a popular place of pilgrimage, Huashan was not well visited in the past because it is dangerous for the climbers to reach its summit. Huashan was also an important place frequented by immortality seekers, as many herbs grow there especially some rare ones. Since the installation of the cable cars in the 1990s, the number of visitors has increased significantly.",
+    "keyPhrases": [],
+    "analysis": ""
+  }
+}

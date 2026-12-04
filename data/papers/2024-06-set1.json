@@ -1,0 +1,1746 @@
+{
+  "id": "2024-06-set1",
+  "title": "2024年6月英语四级真题（第1套）",
+  "year": 2024,
+  "month": 6,
+  "set": 1,
+  "audioPath": "audio/2024-06-set1.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "Suppose your university is seeking students' opinions on whether university libraries should be open to the public. You are now to write an essay to express your view. You will have 30 minutesfor the task. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "University libraries are dedicated learning spaces, tailored to meet the academic needs of students. Opening them to the public risks compromising this exclusive environment, potentially limiting students' access to resources and quiet study areas. Moreover, public access introduces security concerns, such as the potential for theft, vandalism, or harassment, which could create an unsafe atmosphere for students.\n\nWhile promoting literacy is admirable, it should not come at the cost of students' learning opportunities or safety. Instead, universities can explore alternative ways to engage with the community, such as collaborating with local libraries to improve their services or organizing reading events that are open to the public. These initiatives can foster a culture of reading without compromising the integrity and safety of university libraries.\n\nIn conclusion, university libraries should remain exclusive to students to protect their learning environment and safety. Alternative methods should be explored to meet the reading needs of the wider community.",
+    "sampleTranslation": "生专属性，向公众开放会破坏学生这种专属环境。素，比如盗窃、故意破坏或骚扰。但不能以牺牲学生的学习机会或安提出高校可以用其他替代方式培养阅读文化，比如与当地图书馆合作改善服务，组织向公众开放的阅读大学生专属区域，以保护学生的学习环境和安全。广泛群体的阅读需求。\n\n大学图书馆是专门为满足学生的学术需求而量身定制的学习空间。向公众开放可能会损害这种专属环境，可能会限制学生获得资源和安静的学习区域。此外，公共访问带来了安全问题，例如可能发生盗窃、故意破坏或骚扰，这可能会给学生造成不安全的氛围。\n\n虽然提高公众读写能力令人钦佩，但不应以牺牲学生的学习机会或安全为代价。相反，大学可以探索与社区接触的其他方式，例如与当地图书馆合作改善服务，或组织向公众开放的阅读活动。这些举措可以在不损害大学图书馆完整性和安全性的情况下培养阅读文化。\n\n总之，为了保护学生的学习环境和安全，大学图书馆应该是学生的专属图书馆。应探索其他方法，以满足更广泛社区的阅读需求。老师说本套讲解视频中，老师教你选择论证型作文的写作技巧，讲解通过听力选项预测话题的答题技巧，带你学习四级阅读三种题型的解题技巧，教你在短时间内进行翻译的技巧，快来扫描二维码观看，一赌为快吧！",
+    "scoringPoints": [
+      "作文要求考生假设自己所在的高校正在就大学图书馆是否应当对公众开放向学生征求意见，考生应就此写一篇文章表达自己的观点",
+      "如果选择支持开放高校图书馆，那么可以提出如下理由：提高全民素质，利用高校资源惠及大众，让学生和大众有良好的互动机会等",
+      "如果持反对意见，可以从安全性、高校资源应确保满足学生的需求等方面加以论证"
+    ],
+    "usefulExpressions": [
+      "dedicated 专用的 potentially潜在地",
+      "tailoredto 为量身定制 vandalism故意破坏",
+      "compromise 损害，造成··.·的损害 harassment 骚扰",
+      "exclusive 专用的，独有的 literacy读写能力",
+      "at the cost of 以牺牲....·为代价",
+      "alternative 选择性的，替代性的",
+      "collaboratewith 与.....合作",
+      "integrity 完整性"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end ofeach news report, you will hear two or three questions. Both the news report and the questions will bespoken only once. Afier you hear a question, you must choose the best answer from the four choices marked A), B), C)and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              158.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Six people had to move away from their home to another place after a fire broke out in a building on Main Street Saturday, officials said. Firefighters responded to the three-story building shortly after 1 p.m. for a reported structure fire, according to Norwalk Deputy Fire Chief Adam Markowitz.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Markowitz said crews encountered heavy smoke coming from the second floor when they arrived. A team of about 25 firefighters then spent about 25 minutes extinguishing the flames. Officials described the structure as a mixed-use building that features commercial businesses on the first floor and residential on the second and third floors. Town records list four apartments in the building. Due to smoke and heat damage, the four apartments were declared uninhabitable, and the six residents had to move to another place, officials said. No injuries were reported in connection with the fire. The Norwalk Fire Marshal is investigating the cause and origin of the fire.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "Why did the six residents have to find another place to stay?",
+                "options": {
+                  "A": "Due to a fire alarm in their apartments.",
+                  "B": "Because of the smoke and heat damage",
+                  "C": "Due to the water used to extinguish the flames.",
+                  "D": "Becauseofthe collapse ofthe three-story building."
+                },
+                "answer": "B",
+                "analysis": "新闻末尾部分提到，官员们说，由于烟雾和高温的破坏，这四套公寓被宣布无法居住，六名居民不得不搬到其他地方。由此可知，选项B为正确答案。其余三个选项新闻中并未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻末尾部分提到，官员们说，由于烟雾和高温的破坏，这四套公寓被宣布无法居住，六名居民不得不搬到其他地方。由此可知，选项B为正确答案。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "为什么这六位居民不得不另寻住处？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What does the news report say the NorwalkFire Marshal is doing?",
+                "options": {
+                  "A": "Investigating the cause of the incident.",
+                  "B": "Helping search for the suspect of the crime.",
+                  "C": "Rescuing the businessmen trapped in the building.",
+                  "D": "Checking town records for the property developer."
+                },
+                "answer": "A",
+                "analysis": "新闻最后一句提到，诺沃克消防局局长正在调查起火原因，故选项A为正确答案。其余三个选项新闻中并未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻最后一句提到，诺沃克消防局局长正在调查起火原因，故选项A为正确答案。其余三个选项新闻中并未提及，可排除。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "新闻报道说诺沃克消防局局长正在做什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              158.5,
+              294.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A new study has cast doubt on historic research suggesting that the season or month of someone's birth is associated with an increased risk of certain mental health conditions. The study looks at symptoms of anxiety and season of birth and mental health diagnoses.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Researchers have suggested that such links could arise from various things. These include nutrient intake, sun exposure, climate, and disease exposure varying across the course of the year. However, evidence has been mixed. More recent studies have suggested that factors such as social class or economic background have more to do with these diagnoses than month of birth. Overall, the new study found no significant relationship between participants' month of birth and symptoms of depression or anxiety. There was some variability in some countries. In Poland, depressive symptoms fluctuated a little depending on birth month. In the Czech Republic, the same was true of anxiety symptoms. But on the whole, there was no systematic pattern.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What have a number of past studies found about season of birth?",
+                "options": {
+                  "A": "It plays a less important role in one's health than nutrient intake.",
+                  "B": "It impacts people's health to a lesser degree than sun exposure.",
+                  "C": "It is associated with people's mental health conditions",
+                  "D": "It is linked with older adults' symptoms ofdepression"
+                },
+                "answer": "C",
+                "analysis": "新闻中提到，过去的一些研究发现了出生季节与精神健康诊断之间的联系，故选项C为正确答案。选项A和B都是利用新闻中的细节信息设置的干扰项，新闻只提到了这些影响因素，但并未把出生季节和营养摄入、日晒的影响程度进行对比，故排除这两项。新闻中提到，老年人的焦虑和抑郁症状是由一项新研究进行调查的，而非过去的研究，故选项D可排除。4: What did the new study find about the relationship between participants' month of birth and symptoms of",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻中提到，过去的一些研究发现了出生季节与精神健康诊断之间的联系，故选项C为正确答案。选项A和B都是利用新闻中的细节信息设置的干扰项，新闻只提到了这些影响因素，但并未把出生季节和营养摄入、日晒的影响程度进行对比，故排除这两项。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "关于出生季节，过去的一些研究发现了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "depression?",
+                "options": {
+                  "A": "It was indefinite",
+                  "B": "It was systematic.",
+                  "C": "It was straightforward.",
+                  "D": "It was insignificant."
+                },
+                "answer": "D",
+                "analysis": "新闻中提到，最近更多的研究表明，与出生月份相比，社会阶层或经济背景等因素与这些（精神健康）诊断有更大的关系。新闻结尾部分提到，总体而言，新研究发现，参与者的出生月份与他们的抑郁或焦虑症状之间不存在显著的关系（found no significant relationship）。言外之意，二者之间有关系，但是微不足道，不足挂齿，选项D中的insignificant与原文中的no significant含义一致，故为答案。选项A具有一定的迷惑性，但要注意indefinite的含义是“不明确的，不清楚的”，如代人原文，指的是或许有关系，或许没有关系，这显然违背了原文的含义，故排除。新闻最后提到，一些国家的情况有所不同，但总体来说，没有发现系统性的模式，故【避错】排除B项“它是系统性的”。C项新闻中未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻中提到，最近更多的研究表明，与出生月份相比，社会阶层或经济背景等因素与这些（精神健康）诊断有更大的关系。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "关于参与者的出生月份与抑郁症症状之间的关系，这项新研究发现了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "排除B项“它是系统性的”。C项新闻中未提及，故排除"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              294.5,
+              429.7
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Genetic researchers in China have made a clone of a star police dog. The clone was born in a laboratory in Beijing in December. Tests show that the clone and her mother are almost identical genetically. The mother dog helped solve multiple murders and many other crimes. The clone has already performed better than traditionally bred dogs on several tests. If the clone continues to perform as well as expected, it could mean a huge reduction in the training time for police dogs, which usually takes about five years. The ultimate goal of scientists is to produce clones of talented police dogs that can be trained in months instead of years. However, this goal is not yet possible due to the current costs of the technology.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "This is not the first time a clone has been made of a star police dog. In South Korea, six clones began working with the police in 2008.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What do the researchers' testsshowaboutthecloneddog?",
+                "options": {
+                  "A": "It has helped solve several murder cases.",
+                  "B": "It has become a star police dog in Beijing",
+                  "C": "It has surpassed its mother in performance.",
+                  "D": "It has done better than naturally born dogs."
+                },
+                "answer": "D",
+                "analysis": "新闻开头提到，基因研究人员所做的试验表明，克隆犬和它母亲的基因几乎完全相同。在多项试验中，克隆犬的表现已经优于传统饲养的警犬。由此可知，选项D为正确答案。【避错】选项A“它帮助侦破了多起谋杀案”是克隆犬的母亲所为，故排除。其余两个选项新闻中并未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻开头提到，基因研究人员所做的试验表明，克隆犬和它母亲的基因几乎完全相同。在多项试验中，克隆犬的表现已经优于传统饲养的警犬。",
+                  "locate": "听力原文开头",
+                  "stemZh": "研究人员针对克隆犬的试验表明什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What is the scientists' purpose in cloning police dogs?",
+                "options": {
+                  "A": "To speed up investigation into criminal cases.",
+                  "B": "To test the feasibility of cloning technology.",
+                  "C": "To cut down training expenses",
+                  "D": "To reduce their training time."
+                },
+                "answer": "D",
+                "analysis": "新闻中提到，如果克隆犬继续保持预期的良好表现，那就意味着警犬的训练时间将大大缩短，训练警犬通常需要五年左右的时间。科学家们的终极目标是培育出几个月就能训练好的而不是几年才能训练好的克隆天才警犬。可见，科学家培育克隆犬是为了缩短训练的时间，故选项D为正确答案。其余三个选项新闻中并未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻中提到，如果克隆犬继续保持预期的良好表现，那就意味着警犬的训练时间将大大缩短，训练警犬通常需要五年左右的时间。科学家们的终极目标是培育出几个月就能训练好的而不是几年才能训练好的克隆天才警犬。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "科学家克隆警犬的目的是什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "Why does the news report say the scientists' goal is not yet possible?",
+                "options": {
+                  "A": "Cloning is too complicated a process",
+                  "B": "The technology is yet to be accepted",
+                  "C": "Cloning is ethically controversial.",
+                  "D": "The technology is too expensive."
+                },
+                "answer": "D",
+                "analysis": "新闻后面提到，由于目前的技术成本，科学家们的终极目标还无法实现，故选项D为正确答案。其余三个选项新闻中并未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻后面提到，由于目前的技术成本，科学家们的终极目标还无法实现，故选项D为正确答案。其余三个选项新闻中并未提及，可排除。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "为什么新闻报道说科学家的目标还不可能实现？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end ofeach conversation, you will hear four questions. Both the conversation and the questions will bespoken only once. After you hear a question, you",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              429.7,
+              646.2
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Tom, did you see the article online about the new TV series based on the book The Three Body Problem?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "A colleague mentioned the book, but I've been so busy writing my thesis that I haven't been able to read for pleasure in months.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Well, sounds like if you're going to read anything for fun, this is the book. It's written by a Chinese science fiction writer. I can't remember his name, but he's written three books in all, and The Three Body Problem is the first in the series. I don't want to say too much and spoil it for you, but it's definitely got some amazing technological and sociological concepts in it.:M",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "It does sound like it would suit my taste, but if they are making a TV series based on it now, I don't know if I should read the book or watch the show first.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "I think it's better to read the book first. It's rare for the show or movie to be better than the book. And then, you just end up ruining the book for yourself, if the show isn't very good.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "When is the show supposed to start? I'm a bit overwhelmed with the amount of data I still need to collect to finish my thesis. But I still need to relax sometimes.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "I can't remember exactly. It's pretty soon, and it's going to be quite long. There are 24 episodes. Well, maybe you could download an electronic copy of the book and try to read it before the show starts.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "That's a good idea. And then, maybe we can watch the series together. Thanks for the tip, Alice. ie",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "No problem.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "How did the man get to know about the book The Three Body Problem?",
+                "options": {
+                  "A": "He read it somewhere online.",
+                  "B": "He heard about it from a coworker.",
+                  "C": "He read an article reviewing it.",
+                  "D": "He watched a TV series based on it."
+                },
+                "answer": "B",
+                "analysis": "在对话一开始，女士问男士是否在网上看到关于根据《三体》一书改编的新电视剧的文章，男士说有同事提到过这本书，所以 答案为B项。【避错】其他三项都是利用对话中的细节信息设置的干扰项，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：在对话一开始，女士问男士是否在网上看到关于根据《三体》一书改编的新电视剧的文章，男士说有同事提到过这本书，所以 答案为B项。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "男士是怎么知道《三体》这本书的？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "What does the woman say she can't remember about the book's author?",
+                "options": {
+                  "A": "His publications.",
+                  "B": "His first book.",
+                  "C": "His address",
+                  "D": "His name."
+                },
+                "answer": "D",
+                "analysis": "解不在对话中，女士提到这本书是一位中国科幻小说家写的，她不记得他的名字了，所以 答案为D项。女士提及《三体》作者一共写了三本书，而《三体》是该系列的第一本，由此可【避错】排除A、B两项；C项在对话中未提及，故也排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：解不在对话中，女士提到这本书是一位中国科幻小说家写的，她不记得他的名字了，所以 答案为D项。女士提及《三体》作者一共写了三本书，而《三体》是该系列的第一本，由此可",
+                  "locate": "听力原文细节处",
+                  "stemZh": "关于这本书的作者，女士说她不记得什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "排除A、B两项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "排除A、B两项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "C项在对话中未提及，故也排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "Whatdoes theman have to do tofinishhis thesis?",
+                "options": {
+                  "A": "Collect a lot more data.",
+                  "B": "Relax a bit less often.",
+                  "C": "Clarify many new concepts",
+                  "D": "Read more reference books."
+                },
+                "answer": "A",
+                "analysis": "对话中男士提到自己还需要收集大量的数据来完成论文，有点忙不过来，所以 答案为A项。其他选项都是利用对话中的细节信息设置的干扰项，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话中男士提到自己还需要收集大量的数据来完成论文，有点忙不过来，所以 答案为A项。其他选项都是利用对话中的细节信息设置的干扰项，故均排除。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "男士要做什么才能完成论文？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "What will the man most probably do first after the conversation?",
+                "options": {
+                  "A": "Find out the show's most interesting episodes",
+                  "B": "Watch the series together with the woman.",
+                  "C": "Get an e-Copy of the book to read.",
+                  "D": "Check to see when the show starts."
+                },
+                "answer": "C",
+                "analysis": "在对话最后，女士建议男士可以下载这本书的电子版，尽量在开播前读完，男士认为这是个好主意，由此推知，对话结束后，男士最有可能先获取该书的电子版进行阅读，所以 答案为C项。男士在认为女士的建议是个好主意后提到，读完书后，也许他和女士可以一起看电视剧，故【避错】排除B项。对话中，男士问女士这部剧什么时候开播，女士回复说她记不清了，但很快就会开播，而且剧集很长，一共24集。除上述内容之外，对话中并未提及男士是否要找出该剧最有趣的那些集，也并未提及男士是否要查看该剧何时开播，故可排除A、D两项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：在对话最后，女士建议男士可以下载这本书的电子版，尽量在开播前读完，男士认为这是个好主意，由此推知，对话结束后，男士最有可能先获取该书的电子版进行阅读，所以 答案为C项。男士在认为女士的建议是个好主意后提到，读完书后，也许他和女士可以一起看电视剧，故",
+                  "locate": "听力原文细节处",
+                  "stemZh": "对话结束后，男士最有可能先做什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "对话中，男士问女士这部剧什么时候开播，女士回复说她记不清了，但很快就会开播，而且剧集很长，一共24集。除上述内容之外，对话中并未提及男士是否要找出该剧最有趣的那些集，也并未提及男士是否要查看该剧何时开播，故可排除A、D两项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "排除B项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "对话中，男士问女士这部剧什么时候开播，女士回复说她记不清了，但很快就会开播，而且剧集很长，一共24集。除上述内容之外，对话中并未提及男士是否要找出该剧最有趣的那些集，也并未提及男士是否要查看该剧何时开播，故可排除A、D两项"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              646.2,
+              823.5
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Hello, good afternoon. I have an inquiry to make. It's about the vegetarian food festival you are holding on the 19th of August at the Newcastle City Hall.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Yes, of course. My name's Philip. How can I help you?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "It says on your website that you are still looking for vendors, and I grow organic vegetables on my farm, as well as doing my own home baking. Would I be able to sell both the vegetables and items baked from them at the festival?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "That's exactly the type of thing we are looking for. We're getting close to the deadline, however. Do you prefer to fill out an application on the web, or to print it out and fill it in by hand and then post it back to us? Remember that you will have to have all your certificates to hand when you are filling out the forms, as the standards are high and they'll be carefully checked before anyone will be able to sell their produce at the event.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "I should be fine with doing it on your website, and I already have all my certificates, as we run a small farm shop too. But can you give me your details anyway?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Sure. Please address it to the Organic Organization, Vendor Applications, 112 Queens Road, Newcastle, Northumbria. The postcode is NU 29 3LJ. Remember that the closing date is next Tuesday, the 28th of June.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "That's absolutely wonderful. Thank you so much for your help. Goodbye.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "Why does the woman call the man?",
+                "options": {
+                  "A": "To check the prices of his farm produce.",
+                  "B": "To ask the way to the Newcastle City Hall.",
+                  "C": "To inquire about the vegetarian food festival.",
+                  "D": "To seekthe man's help with her work on the farm."
+                },
+                "answer": "C",
+                "analysis": "在对话一开始，女士对男士说她要咨询一个问题，是关于将于8月19日在纽卡斯尔市政厅举办的素食节，所以 答案为C项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：在对话一开始，女士对男士说她要咨询一个问题，是关于将于8月19日在纽卡斯尔市政厅举办的素食节，所以 答案为C项。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "女士为什么给男士打电话?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What is the man still looking for?",
+                "options": {
+                  "A": "Bakers.",
+                  "B": "Vendors",
+                  "C": "Vegetarians.",
+                  "D": "Organisers"
+                },
+                "answer": "B",
+                "analysis": "在对话中，女士提到男士公司的网站上说他们仍在寻找供应商，她询问男士她是否可以在素食节上销售蔬菜和用蔬菜烘焙的食品，男士回答说这些正是他们正在寻找的类型，由此可知，男士仍在寻找供应商，故 答案为B项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：在对话中，女士提到男士公司的网站上说他们仍在寻找供应商，她询问男士她是否可以在素食节上销售蔬菜和用蔬菜烘焙的食品，男士回答说这些正是他们正在寻找的类型，由此可知，男士仍在寻找供应商，故 答案为B项。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "男士仍在寻找什么?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "What does the man say they are getting close to?",
+                "options": {
+                  "A": "The issuing of certificates to vendors.",
+                  "B": "The completion of the baking task.",
+                  "C": "The festival they are organising.",
+                  "D": "The deadline for application."
+                },
+                "answer": "D",
+                "analysis": "在对话中，男士提到他们的截止日期快到了，所以 答案为D项。其他选项都是利用对话中的细节信息设置的干扰项，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：在对话中，男士提到他们的截止日期快到了，所以 答案为D项。其他选项都是利用对话中的细节信息设置的干扰项，故均排除。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "男士说他们正在接近什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What does the man finally ask the woman to remember?",
+                "options": {
+                  "A": "The closing date of submission.",
+                  "B": "The website of his company.",
+                  "C": "The details of the ceremony",
+                  "D": "The organiser'saddress"
+                },
+                "answer": "A",
+                "analysis": "在对话最后，男士提醒女士记住截止日期是下周二，6月28日。根据前面的对话内容可知，女士要赶在截止日期前填写并提交申请表，所以 答案为A项。对话中虽提及男士公司的网站和组织者的地址，但两者均不是男士最后提醒女士要记住的内容，故【避错】排除B、D两项；对话中并未提及ceremony，故排除C项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：在对话最后，男士提醒女士记住截止日期是下周二，6月28日。根据前面的对话内容可知，女士要赶在截止日期前填写并提交申请表，所以 答案为A项。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "男士最后让女士记住什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "排除B、D两项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "对话中并未提及ceremony，故排除C项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "排除B、D两项"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hearthre passages. At the end ofeach passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. Afteryou hear a question, you must choose the bestanswer from the four choices marked A), B), C)and D). Then mark the corresponding letter on Answer Sheet I with a single line through the centre",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              823.5,
+              1018.9
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Supporters call it \"wild camping\"; opponents call it \"illegal camping\". What both sides accept is that there has been a boom in the past few months, with increasing numbers of visitors pitching their tents on any bit of land they fancy in the UK. In part, this reflects the fact that official campsites have been wholly or partially closed, or are overflowing in a summer when fewer people are going abroad. It is also cheap, at a time when many are worried about what the economic future holds. But it may also be an expression of a desire for going outdoors-a response to the months of lockdown.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Most of the coverage of the boom in wild camping has been negative. Camping in public parks has now been banned for August and the early part of September because campers dump litter, human waste, and even their tents on the grassland. Similar action has been taken even in Scotland, where camping is usually permitted on most of its open land. Clearly there have to be rules. It would make sense that wild campers need to ask for permission to camp from landowners, especially outside Scotland, where the law is far more restrictive. It would be common sense for people to use small tents and leave no trace of their visit. They have been attracted by a patch of land this close to wilderness, and it is their responsibility to keep it that way.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  17,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "Why has wild camping become popularin the UK?",
+                "options": {
+                  "A": "Most scenic sites have been closed.",
+                  "B": "Access to official campsites is limited",
+                  "C": "Health experts advise going outdoors.",
+                  "D": "People have more time during the summer."
+                },
+                "answer": "B",
+                "analysis": "关于英国的野外露营变得流行，文章开头部分给出了以下原因：官方露营地已经全部或部分关闭，或者在出国人数减少的夏季，官方露营地人满为患；在许多人担心经济前景的时候，这也是一种成本低廉的选择；人们渴望户外活动——对数月隔离封锁的回应。由此可知，选项B与文章内容一致，因此为正确答案。选项A、C和D均不是野外露营变得流行的原因，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：关于英国的野外露营变得流行，文章开头部分给出了以下原因：官方露营地已经全部或部分关闭，或者在出国人数减少的夏季，官方露营地人满为患；在许多人担心经济前景的时候，这也是一种成本低廉的选择；人们渴望户外活动——对数月隔离封锁的回应。",
+                  "locate": "听力原文开头",
+                  "stemZh": "为什么在英国野外露营变得流行？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "Why is camping banned for part of the summer in public parks?",
+                "options": {
+                  "A": "It is strongly opposed by nearby residents",
+                  "B": "It leads to much waste of public money",
+                  "C": "It has caused environmental concerns",
+                  "D": "It has created conflicts among campers."
+                },
+                "answer": "C",
+                "analysis": "文章中提到，由于露营者将垃圾、人体排泄物甚至帐篷丢弃在草地上，8月和9月上旬英国已禁止在公共公园露营。选项C与文章内容一致，因此为正确答案。选项A、B和D文章中均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：文章中提到，由于露营者将垃圾、人体排泄物甚至帐篷丢弃在草地上，8月和9月上旬英国已禁止在公共公园露营。选项C与文章内容一致，因此为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "为什么夏季的部分时间禁止在公共公园露营？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What does the speaker suggest campers do?",
+                "options": {
+                  "A": "Look for open land in Scotland",
+                  "B": "Leave no trace of their camping",
+                  "C": "Avoid getting close to wilderness.",
+                  "D": "Ask for permission from authorities."
+                },
+                "answer": "B",
+                "analysis": "文章最后提到，按照常理，人们应该使用小型帐篷，并且在游玩后不留下任何痕迹。他们被一片如此接近荒野的土地所吸引，那么他们就有责任保持这片土地的原貌。选项B与文章内容一致，因此为正确答案。野外露营者需要征得土地所有者的许可才能露营，而不是征求当局的许可，故【避错】排除选项D。选项A和C文章中未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：文章最后提到，按照常理，人们应该使用小型帐篷，并且在游玩后不留下任何痕迹。他们被一片如此接近荒野的土地所吸引，那么他们就有责任保持这片土地的原貌。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "说话者建议露营者做什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1018.9,
+              1193.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Imagine boating down the Amazon River, minding your own business-calmly keeping an eye out for alarmingly large snakes-and a curious pink dolphin appears to swim alongside. While this may seem like a mythical creature, pink dolphins do exist in the Amazon region.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The Amazon river dolphin is a giant among its species. It can measure up to 2 meters long and weigh around 204 kilograms. Size isn't the only thing that sets the Amazon river dolphin apart. Thriving in South American rivers and temporary lakes caused by seasonal flooding, this freshwater dolphin is sometimes shockingly pink. Although born gray, males of the species are easily identified as they enter adulthood by a decisive pink shade. Their unusual coloring is believed to be the result of scar tissue from dolphin fights-whether playfighting or a serious bid for a mate. The deeper the pink, the more attractive the males are believed to be, and the older the male, the more pink it will have. heavy rains, rivers along the Amazon rainforest turn a pink shade, and with it male dolphins are harder to detect. The Amazon wetland system, fed by the Amazon River, is a crucial place for pink dolphins to breed, and since 2018 has been granted internationally protected status.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  20,
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What does thepassage say about pink dolphins?",
+                "options": {
+                  "A": "They outcompete mythical creatures.",
+                  "B": "They usually mind their own business.",
+                  "C": "They truly exist in the Amazonregion",
+                  "D": "They resemble alarmingly large snakes 淘宝：谈辰图书企业店"
+                },
+                "answer": "C",
+                "analysis": "文章中提到，虽然它可能看起来像是神话中的生物，但在亚马逊地区，粉红河豚确实存在。选项C与文章内容一致，故为正确答案。虽然A、B、D三项中的mythical creatures、mind...own business、alarmingly关（B项），故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：文章中提到，虽然它可能看起来像是神话中的生物，但在亚马逊地区，粉红河豚确实存在。选项C与文章内容一致，故为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "关于粉红河豚，文章说了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What is the unusual coloring of pink dolphins believed to originate in?",
+                "options": {
+                  "A": "Scar tissue from dolphins' fighting.",
+                  "B": "Skin infection from water pollution.",
+                  "C": "Unhealed wounds from snake bites.",
+                  "D": "Swimming along in seasonal floods."
+                },
+                "answer": "A",
+                "analysis": "文章中提到，河豚不同寻常的颜色被认为是在打斗时留下的疤痕组织——无论是嬉戏打斗还是争夺配偶的严肃竞争。选项A与文章内容一致，因此为正确答案。选项B、C和D文章中均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：文章中提到，河豚不同寻常的颜色被认为是在打斗时留下的疤痕组织——无论是嬉戏打斗还是争夺配偶的严肃竞争。选项A与文章内容一致，因此为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "粉红河豚不寻常的颜色被认为源自什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What has become of the Amazon wetland system since 2018?",
+                "options": {
+                  "A": "It has been shrinking at an astonishing pace.",
+                  "B": "It has been placed under international protection.",
+                  "C": "It has been appealing to both freshwater and sea dolphins",
+                  "D": "It has been abandoned as a battleground for male dolphins."
+                },
+                "answer": "B",
+                "analysis": "，文章中提到，由亚马逊河提供水源的亚马逊湿地系统是粉红河豚繁殖的重要区域，自2018年起，该湿地系统已被授予国际保护地位。选项B与文章内容一致，因此为正确答案。选项A、C和D文章中未提及，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：，文章中提到，由亚马逊河提供水源的亚马逊湿地系统是粉红河豚繁殖的重要区域，自2018年起，该湿地系统已被授予国际保护地位。选项B与文章内容一致，因此为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "自2018年以来，亚马逊湿地系统发生了什么变化？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1193.3,
+              1408.9
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "In a new Merrill Lynch/Age Wave survey, a full 70% of the early adults said they received financial support from their parents in the past year and 58% said they couldn't afford their current lifestyles without it. The most common types of financial support include cell phone plans, food, school costs and car expenses. Parental financial support of early adults, said Ken Dychtwald, CEO of Age Wave, is \"the new normal\". But 64% of the young adults surveyed said parents' financial support to children age 25 to 34 is \"a bad thing, because it makes those kids dependent. By contrast, only 29% thought supporting men and women age 18 to 24 is bad; the remaining 71% thought that assistance helps the adult children get ahead'. Dychtwald believes the young women and men surveyed were saying that by 25, younger adults ought to be financially independent. In fact, the respondents said, financial independence defines adulthood. \"Financial independence is something they were struggling with and challenged by. And it scared them a bit,\" Dychtwald said. One big reason they're struggling is attributed to college loans, of which the average amounts to $37,000. Many of the parents have taken on college loans for the kids, too, sometimes at the expense of their own finances. In the survey, 60% of early adults define financial success as being debt-free. Whether that's likely, or even possible, anytime soon, is anyone's guess.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23,
+                  24,
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "",
+                "options": {
+                  "A": "About 58%of young adults call parental support the new normal.",
+                  "B": "Most adult children enjoy increasing sources of financial support",
+                  "C": "A full 70%of the young adults cannot afford to buy a car by themselves.",
+                  "D": "Most early adults cannot sustain their lifestyles without parental support"
+                },
+                "answer": "D",
+                "analysis": "What do we learn from a new survey by Merrill Lynch/Age Wave?A)大约58%的年轻成年人把父母的支持称作“新常态”B)大多数成年子女享有越来越多来源的经济支持。C)整整70%的年轻成年人自己买不起车。D）若没有父母支持，大多数年轻成年人无法维持他们的生活方式。文章开头提到，在美林集团和年龄浪潮合作的一项新调查中，整整70%的年轻成年人表示，他们在过去一年里从父母那里获得了经济支持，58%的人表示如果没有父母的经济支持，他们无法负担目前的生活方式。选项D与文章内容一致，因此为正确答案。文章提及年龄浪潮首席执行官肯·迪奇瓦尔德表示，父母对年轻成年人的经济支持是“新常态”，故【避错】排除选项A。整整70%的年轻成年人在过去一年里从父母那里获得了经济支持，并非说70%的年轻成年人买不起车，由此可排除选项C。选项B文中未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：What do we learn from a new survey by Merrill Lynch/Age Wave?A)大约58%的年轻成年人把父母的支持称作“新常态”B)大多数成年子女享有越来越多来源的经济支持。C)整整70%的年轻成年人自己买不起车。",
+                  "locate": "听力原文开头",
+                  "stemZh": "我们从美林集团和年龄浪潮合作的一项新调查中了解到了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "Why did most young adults in the survey say financial support to children aged 25 to 34 is a bad thing?",
+                "options": {
+                  "A": "It renders them dependent.",
+                  "B": "It causes them to lose dignity.",
+                  "C": "It makes them mentally immature.",
+                  "D": "It hinders them from getting ahead."
+                },
+                "answer": "A",
+                "analysis": "文章中提到，64%的受访年轻成年人表示父母给25至34岁的子女提供经济支持是“一件坏事”，因为这会让这些子女产生依赖性。选项A与文章内容一致，因此为正确答案。选项D与文章内容相反，文章中说71%的人认为父母的经济援助“帮助成年子女获得成功”，故【避错】排除D。选项B、C文章中均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：文章中提到，64%的受访年轻成年人表示父母给25至34岁的子女提供经济支持是“一件坏事”，因为这会让这些子女产生依赖性。选项A与文章内容一致，因此为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "为什么调查中的大多数年轻成年人表示给25至34岁的子女提供经济支持是一件坏事？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "排除D"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "What did the respondents in the survey say regarding financial independence?",
+                "options": {
+                  "A": "It challenges one's willpower",
+                  "B": "It results from education.",
+                  "C": "It calls for due assistance.",
+                  "D": "It defines adulthood."
+                },
+                "answer": "D",
+                "analysis": "文章中提到，事实上，受访者表示，经济独立定义了成年。选项D与文章内容一致，因此为正确答案。选项A、B和C文章中均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：文章中提到，事实上，受访者表示，经济独立定义了成年。选项D与文章内容一致，因此为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "调查中的受访者对经济独立有何看法？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What is one big reason young adults are struggling?",
+                "options": {
+                  "A": "Current lifestyles",
+                  "B": "Poor budgeting.",
+                  "C": "College loans",
+                  "D": "Emergency expenses"
+                },
+                "answer": "C",
+                "analysis": "文章中提到，年轻成年人苦苦挣扎的一个重要原因是大学贷款，平均贷款额高达37,000美元。选项C与文章内容一致，因此为正确答案。文章开头提到，调查中58%的人表示如果没有父母的支持，他们无法负担目前的生活方式，但这是年轻成年人苦苦挣扎的一个表现，而不是原因，故【避错】排除选项A。选项B和D文章中均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：文章中提到，年轻成年人苦苦挣扎的一个重要原因是大学贷款，平均贷款额高达37,000美元。选项C与文章内容一致，因此为正确答案。",
+                  "locate": "听力原文开头",
+                  "stemZh": "年轻成年人正在挣扎的一个主要原因是什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one wordfor each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter:Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any ofthe words in the bank more than once.",
+      "passage": "It's well known that physical exercise is beneficial not just to physical health but also to mental health. Yet whereas most countries have {{26}} evidence-backed guidelines on the type and intensity of exercise {{27}} for various physical health benefits, such guidelines do not yet exist for exercise and mood. This is {{28}} due to a lack of necessary evidence. However, a new systematic review brings us usefully up-to-date on the current findings in this area. Before {{29}} into some of the key take-aways, an important {{30}} made in the review is between aerobic exercise and anaerobic. The former {{31}} such things as walking, jogging and cycling and means exercising in such a way that your body is able to use oxygen to burn fat for energy. In contrast, anaerobic exercise—such as lifting heavy weights—is of such {{32}} intensity that your body does not have time to use oxygen to create energy and so instead it breaksdown glucose(葡萄糖)in your blood or muscles.\n\nBeginning first with the influence of exercise intensity on the mood benefits of aerobic exercise, the researchers, led by John Chan at Shenzhen University, found {{33}} resultsfrom 19 relevant studies. Some 淘宝：谈辰图书企业店 favoured higher intensity, others low, while seven studies found that intensity made no {{34}} to mood benefits.\n\nIn relation to the intensity of anaerobic exercise, however, the results were far clearer—the optimum (最佳选择)for improving mood is {{35}} intensity, perhaps because low intensity is too dull while high intensity is too unpleasant",
+      "passageZh": "众所周知，体育锻炼不仅有益于身体健康，也有益于心理健康。然而，尽管大多数国家对各种身体健康益处所需的运动类型和强度都有详细的、有证据支持的指导方针，但目前还没有关于运动和情绪的指导方针。这在一定程度上是由于缺乏必要的依据。然而，一项新的系统综述为我们提供了该领域中有用的最新发现。\n\n在浏览一些关键要点之前，综述中提出的一个重要区别是有氧运动和无氧运动。前者包括散步、慢跑和骑自行车等运动，意思是你的身体以一种能够利用氧气燃烧脂肪以获取能量的方式进行锻炼。相反，无氧运动——比如举重——强度太大，你的身体没有时间利用氧气来产生能量，所以它反而会分解血液或肌肉中的葡萄糖。首先从有氧运动的运动强度对情绪益处的影响开始，由深圳大学的约翰·陈领导的研究人员从19项相关研究中发现了相互矛盾的结果。一些人喜欢高强度运动，另一些人则喜欢低强度运动，而有7项研究发现运动强度对情绪益处没有影响。然而，关于无氧运动的强度，研究结果要清楚得多——改善情绪的最佳选择是中等强度（运动），这可能是因为低强度太沉闷，而高强度太令人不快。",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "constitutes",
+          "pos": "v.",
+          "meaning": "组成，构成"
+        },
+        {
+          "letter": "B",
+          "word": "contradictory",
+          "pos": "adj.",
+          "meaning": "相互矛盾的，对立的"
+        },
+        {
+          "letter": "C",
+          "word": "decision",
+          "pos": "n.",
+          "meaning": "决定，块择"
+        },
+        {
+          "letter": "D",
+          "word": "detailed",
+          "pos": "v.",
+          "meaning": "包含；涉及"
+        },
+        {
+          "letter": "E",
+          "word": "difference",
+          "pos": "n.",
+          "meaning": "差异，不同之处"
+        },
+        {
+          "letter": "F",
+          "word": "dipping",
+          "pos": "v.",
+          "meaning": "浸，蘸；伸进，伸入"
+        },
+        {
+          "letter": "G",
+          "word": "distinction",
+          "pos": "n.",
+          "meaning": "差别，区分"
+        },
+        {
+          "letter": "H",
+          "word": "falling",
+          "pos": "adj.",
+          "meaning": "下降的，正在减少的v降落；进入某状态"
+        },
+        {
+          "letter": "I",
+          "word": "involves",
+          "pos": "v.",
+          "meaning": "包含；牵涉；使陷于；潜心于"
+        },
+        {
+          "letter": "J",
+          "word": "moderate",
+          "pos": "adj.",
+          "meaning": "中等的v缓和，使适中n.温和派"
+        },
+        {
+          "letter": "K",
+          "word": "notified",
+          "pos": "v.",
+          "meaning": "通报，告知"
+        },
+        {
+          "letter": "L",
+          "word": "partly",
+          "pos": "n.",
+          "meaning": "在某种程度上；部分地"
+        },
+        {
+          "letter": "M",
+          "word": "required",
+          "pos": "v.",
+          "meaning": "需要adj.必需的"
+        },
+        {
+          "letter": "N",
+          "word": "traditionally",
+          "pos": "adv.",
+          "meaning": "传统的；惯例的"
+        },
+        {
+          "letter": "O",
+          "word": "vigorous",
+          "pos": "adj.",
+          "meaning": "剧烈的；强度大的；强壮的；精力充沛的"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "D",
+          "analysis": "【语法判断】空格前是从句的谓语have，空格后是逗号和名词短语evidence-backed guidelines，由此可知，空格处应填入一个形容词或分词，与evidence-backed一起充当guidelines的定语。【语义判断】本段综合阐述目前关于运动强度、运动类型和情绪之间关系的研究成果。前后半句表意相反，后半句转折表述目前还没有关于运动与情绪的指导方针，前半句则表述目前存在有益于身体健康的运动类型和强度的指导方针，指导方针详细且有证据支持，故detailed符合语境。",
+          "analysisStructured": {
+            "conclusion": "选 D (detailed · v. 包含；涉及)：本段综合阐述目前关于运动强度、运动类型和情绪之间关系的研究成果。前后半句表意相反，后半句转折表述目前还没有关于运动与情绪的指导方针，前半句则表述目前存在有益于身体健康的运动类型和强度的指导方针，指导方针详细且有证据支持，故detailed符合语境。",
+            "locate": "空格前是从句的谓语have，空格后是逗号和名词短语evidence-backed guidelines，由此可知，空格处应填入一个形容词或分词，与evidence-backed一起充当guidelines的定语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 detailed）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "M",
+          "analysis": "【语法判断】空格前是名词短语the type and intensity of exercise，空格后是介词短语for various physical health benefits，由此可知，空格处应填入过去分词，充当the type and intensity of exercise的后置定语。【语义判断】此处阐述大多数国家已存在详细的、有证据支持的关于各种有益于身体健康所需的运动类型和强度的指导方针，故required符合语境。",
+          "analysisStructured": {
+            "conclusion": "选 M (required · v. 需要adj.必需的)：此处阐述大多数国家已存在详细的、有证据支持的关于各种有益于身体健康所需的运动类型和强度的指导方针，故required符合语境。",
+            "locate": "空格前是名词短语the type and intensity of exercise，空格后是介词短语for various physical health benefits，由此可知，空格处应填入过去分词，充当the type and intensity of exercise的后置定语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：名词 + [动词-ed 过去分词]（表被动“被挣得的钱”，与后面 adjusted 并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "L",
+          "analysis": "【语法判断】空格所在句子主系表结构完整，故空格处应填入二个副词，起修饰作用。【语义判断】上文提到“目前还没有关于运动和情绪的指导方针”，此处阐述原因，即“这由于缺乏必要的证据”，故partly符合语境。",
+          "analysisStructured": {
+            "conclusion": "选 L (partly · n. 在某种程度上；部分地)：上文提到“目前还没有关于运动和情绪的指导方针”，此处阐述原因，即“这由于缺乏必要的证据”，故partly符合语境。",
+            "locate": "空格所在句子主系表结构完整，故空格处应填入二个副词，起修饰作用。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 partly）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "F",
+          "analysis": "【语法判断】空格前是介词before，由此可知，空格处应填入一个名词或动名词，充当before的宾语。空格后是介词into，由此可知，空格处应填入动名词，且该词能与into构成合理的搭配。【语义判断】前文提及“一项新的系统综述为我们提供了该领域中有用的最新发现”，本段进一步阐述这一最新发现。该句意为“在一些关键要点之前，综述中提出的一个重要是有氧运动和无氧运动”。dip into意为“把手伸进；浏览”，故dipping符合语境。",
+          "analysisStructured": {
+            "conclusion": "选 F (dipping · v. 浸，蘸；伸进，伸入)：前文提及“一项新的系统综述为我们提供了该领域中有用的最新发现”，本段进一步阐述这一最新发现。该句意为“在一些关键要点之前，综述中提出的一个重要是有氧运动和无氧运动”。",
+            "locate": "空格前是介词before，由此可知，空格处应填入一个名词或动名词，充当before的宾语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 dipping）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "G",
+          "analysis": "【语法判断】空格前是an important，空格后是made in the review，为过去分词短语作后置定语，由此可知，空格处应填入一个名词。【语义判断】下文具体介绍了有氧运动和无氧运动的本质区别，故综述中应该是提到了二者的区别。故distinction符合语境。",
+          "analysisStructured": {
+            "conclusion": "选 G (distinction · n. 差别，区分)：下文具体介绍了有氧运动和无氧运动的本质区别，故综述中应该是提到了二者的区别。故distinction符合语境。",
+            "locate": "空格前是an important，空格后是made in the review，为过去分词短语作后置定语，由此可知，空格处应填入一个名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：名词 + [动词-ed 过去分词]（表被动“被挣得的钱”，与后面 adjusted 并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "D",
+          "analysis": "【语法判断】空格前是句子的主语The former，空格后是宾语such things as.…，由此可知，空格处应填入动词的第三人称单数，充当句子的谓语。【语义判断】空格前面的The former（前者）指代前一句中的aerobic exercise（有氧运动），本句中所列举的散步、慢跑、骑自行车都属于有氧运动的范畴，前后是所属关系，故involves符合语境。",
+          "analysisStructured": {
+            "conclusion": "选 D (detailed · v. 包含；涉及)：空格前面的The former（前者）指代前一句中的aerobic exercise（有氧运动），本句中所列举的散步、慢跑、骑自行车都属于有氧运动的范畴，前后是所属关系，故involves符合语境。",
+            "locate": "空格前是句子的主语The former，空格后是宾语such things as.…，由此可知，空格处应填入动词的第三人称单数，充当句子的谓语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 detailed）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "O",
+          "analysis": "【语法判断】空格前是限定词such，空格后是名词intensity，由此可知，空格处应填入一个形容词或分词，充当intensity的定语。【语义判断】与散步、慢跑、骑自行车等低强度的运动相比，举重则是一种高强度的运动，vigorous intensity意为“高强度”，故vigorous符合语境。",
+          "analysisStructured": {
+            "conclusion": "选 O (vigorous · adj. 剧烈的；强度大的；强壮的；精力充沛的)：与散步、慢跑、骑自行车等低强度的运动相比，举重则是一种高强度的运动，vigorous intensity意为“高强度”，故vigorous符合语境。",
+            "locate": "空格前是限定词such，空格后是名词intensity，由此可知，空格处应填入一个形容词或分词，充当intensity的定语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 vigorous）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "B",
+          "analysis": "【语法判断】空格所在句子主谓宾结构完整，空格前是谓语found，空格后是宾语results，由此可知，空格处要么应填入一个副词，修饰动词found，要么填入一个形容词或分词，修饰名词results。10四级2024.6（第一套）【语义判断】本段提及运动强度对有氧运动情绪影响的相关研究。首句提到从其益处开始研究，末尾提及研究结果显示无论高强度还是低强度，对情绪益处并无影响，这说明研究结果与一开始的预想相矛盾。因此contradictory符合语境。",
+          "analysisStructured": {
+            "conclusion": "选 B (contradictory · adj. 相互矛盾的，对立的)：本段提及运动强度对有氧运动情绪影响的相关研究。首句提到从其益处开始研究，末尾提及研究结果显示无论高强度还是低强度，对情绪益处并无影响，这说明研究结果与一开始的预想相矛盾。",
+            "locate": "空格所在句子主谓宾结构完整，空格前是谓语found，空格后是宾语results，由此可知，空格处要么应填入一个副词，修饰动词found，要么填入一个形容词或分词，修饰名词results。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主谓宾已完整 → 填 [副词]（句子不缺主干成分，只缺修饰动作的副词）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "E",
+          "analysis": "【语法判断】空格前是made no，空格后是介词to和名词短语mood benefits，由此可知，空格处应填入一个名词。高低对情绪益处并无影响。make no difference意为“没有区别，没有影响”，故difference符合语境。",
+          "analysisStructured": {
+            "conclusion": "选 E (difference · n. 差异，不同之处)：",
+            "locate": "空格前是made no，空格后是介词to和名词短语mood benefits，由此可知，空格处应填入一个名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 difference）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "J",
+          "analysis": "【语法判断】空格前是be动词is，空格后是名词intensity，由此可知，空格处要么应填入一个形容词或分词，充当intensity的定语，要么应填入一个副词，修饰be动词。【语义判断】本段阐述无氧运动的强度对情绪益处的影响。由下文“这可能是因为低强度太沉闷，而高强度太令人不快”可知，无氧运动中，中等强度是改善情绪的最佳选择，故moderate符合语境。[干扰项注释]A）constitutes（v.组成，构成）C)decision（n.决定，块择）H)falling（adj.下降的，正在减少的v降落；进入某状态）K）notified（v通报，告知）N)）traditionally（ady.传统上；习惯上）",
+          "analysisStructured": {
+            "conclusion": "选 J (moderate · adj. 中等的v缓和，使适中n.温和派)：本段阐述无氧运动的强度对情绪益处的影响。由下文“这可能是因为低强度太沉闷，而高强度太令人不快”可知，无氧运动中，中等强度是改善情绪的最佳选择，故moderate符合语境。",
+            "locate": "空格前是be动词is，空格后是名词intensity，由此可知，空格处要么应填入一个形容词或分词，充当intensity的定语，要么应填入一个副词，修饰be动词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 moderate）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by markingthe corresponding letter on Answer Sheet 2.",
+      "title": "Why DoAmericans Work So Much?",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "How will we all keep busy when we only have to work 15 hours a week? That was the question that worried the British economist John Maynard Keynes when he wrote his short essay\"Economic Possibilities for Our Grandchildren\"in 1930. Over the next century, he predicted, the economy would become so productive that people would barely need to work at all. For a while, it looked like Keynes was right. In 1930 the average working week was 47 hours in the United States. But by 1970, the number ofhours Americans worked on average had fallen to slightly less than 39.",
+          "zh": "等我们一周只需要工作15个小时的时候，我们还怎么保持忙碌状态？这是英国经济学家约翰·梅纳德·凯恩斯在1930年撰写短篇论文“我们后代在经济上的可能前景”时所担忧的问题。他预测，在接下来的一个世纪里，经济会变得非常高效（生产率更高），人们几乎不需要工作。有一段时间，看起来凯恩斯是对的。1930年，美国人平均每周的工作时间是47个小时。但到了1970年，美国人平均每周的工作时数已经下降到不足39个小时。"
+        },
+        {
+          "label": "B",
+          "en": "But then something changed. Instead of continuing to decline, the duration of the working week remained stable. It has stayed at just below 40 hours for nearly five decades. So what happened? Why are people workingjust as much today as in 1970?",
+          "zh": "但后来，情况发生了改变。每周工作时长不但没有继续下降，反而保持稳定。在近五十年的时间里，它一直保持在略低于40个小时。那么，到底发生了什么？为什么今天人们的工作时间和1970年一样多？如果凯恩斯对于科技提高经济生产力的预测是错误的，这个问题就不足为奇了。他认为经济生产力的提高会让人们的生活水平提高，“比今天高出四到八倍”。但凯恩斯预测得很准：科技确实让经济生产力大幅度提升了。根据哈佛的经济学者本杰明·M.弗里德曼的说法，美国的经济水平完全有可能在2029年达到凯恩斯预测的八倍增长，这距离当年凯恩斯能获取的最后数据的时间，正好是一个世纪。"
+        },
+        {
+          "label": "C",
+          "en": "There would be no mystery in this if Keynes had been wrong about the power of technology to increase the economy's productivity, which he thought would lead to a standard ofliving \"between four and eight times as high as it is today.\"But Keynes got that right:Technology has made the economy massively more productive. According to Benjamin M. Friedman, an economistat Harvard, the U.S.economy is right ontrack to reach Keynes's eight-fold(八倍)multiple by2029. That is a century after the last data Keynes wouldhave had access to.",
+          "zh": ""
+        },
+        {
+          "label": "D",
+          "en": "In a new paper, Friedman tries to figure out why that increased productivity has not translated into increased leisure time. Perhaps people just never feel materially satisfied, always wanting more money to buy the next 淘宝：谈辰图书企业店 new thing. This is a theory that appeals to many economists.\"This argument is, at best, far from sufficient,\" he writes. If that were the case, why did the duration of the working week decline in the first place?",
+          "zh": "在一篇新论文中，弗里德曼试图了解为什么产值的提升并未转化为更多的休息时间。可能是人们永远不会在物质上感到满足，总想要更多的钱去买下一样新东西。这种理论也吸引了很多经济学家。“这个论点，无论如何，证据也是不充分的，”他写道。如果是这样，为什么最开始工作周的时长会减少呢？E弗里德曼考虑的另一个理论是，在这个时代，社会环境能够提供的有效的人际关系机会越来越少，人们可能更加珍视在工作中的社交时间。这个理论是有一定依据的，因为很多人现在把同事当作朋友。但弗里德曼认为，这个理论的依据还远远不够确凿。许多员工表示，他们希望花更多的时间与家人在一起，而不是工作。此外，这一理论也不能解释20世纪70年代美国每周工作时长变化的趋势。"
+        },
+        {
+          "label": "E",
+          "en": "Another theory Friedman considers is that, in an era of ever fewer settings that provide effectiveopportunities for personal connections and relationships, people may place more value on the socializing that happens at work. There is support for this theory. Many people today consider colleagues as friends. But Friedman argues that the evidence for this theory is far from conclusive. Many workers report that they would like to spend more time with family, rather than at work. Furthermore, this theory cannot explain the change in trend in the U.S.working week in the 1970s.",
+          "zh": ""
+        },
+        {
+          "label": "F",
+          "en": "A third possibility proves more convincing for Friedman. That is:American inequality means that the gains of increasing productivity are not widely shared by everyone. In other words, most Americans are too poor to work less. Unlike the other two explanations Friedman considers, this one fits chronologically(按年代). Inequality declined in America during the period following World War II, along with the duration of the working week. But since the early 1970s it has risen dramatically.",
+          "zh": "对弗里德曼来说，第三种可能性更具有说服力。那就是，美国社会的不平等意味着生产力提高所带来的利益并未被所有人广泛共享。换言之，大多数美国人太贫穷，无法减少工作时间。与弗里德曼所考虑的其他两种解释不同，这一解释在时间顺序上（按年代）更符合逻辑。在二战结束后的那段时间里，随着每周工作时长的减少，美国社会的不平等程度下降了。但自20世纪70年代早期以来，美国社会的不平等程度却急剧上升。"
+        },
+        {
+          "label": "G",
+          "en": "Keynes's prediction of a shorter working week rests on the idea that the standard of living would continue rising for everyone. But Friedman says that this is not what has happened. Although Keynes's eight-fold figure holds up for the economy as a whole, it is not at all the case for the median(中位数的)American worker. For them, output by 2029 is likely to be around 3.5 times what it was when Keynes was writing. This is a bit below his four-to eight-fold predicted range",
+          "zh": "45]凯恩斯预测每周工作时长将会减少，这个预测是基于每个人的生活水平会持续提高的想法。但弗里德曼则表示实际情况并非如此。尽管凯恩斯预测的八倍增长对整个美国经济来说是成立的，但对中等水平的美国工人来说，却完全不是这样。对他们来说，到2029年，生产量可能只是凯恩斯写论文时的3.5倍。这比他预测的四到八倍的增长范围少了一些。"
+        },
+        {
+          "label": "H",
+          "en": "This can be seen in the median worker's income over this time period, complete with a shift in 1973 that fits in precisely with when the working week stopped shrinking. According to Friedman, between 1947 and 1973 the average hourly wage for normal workers (those who were not in management roles)in private industries other than agriculture nearly doubled in terms of what their money could buy. But by 2013 the average hourly wage for ordinary workers had fallen 5 percent from the 1973 level in terms of actual purchasing power. Thus, though American incomes may have gone up since 1973, the amount that American workers can actually buy with their money has gone down. For most Americans, then, the magic of increasing productivity stopped working around 1973. Thus, they had to keep working just as much in order to maintain their standard of living",
+          "zh": "从这一时期的工人收入中位数可以看出，1973年的转变正好与每周工作时间停止减少的时间相吻合。根据弗里德曼的说法，从1947年到1973年，农业以外的私营企业的普通工人（不担任管理职务的工人）的平均时薪的购买力几乎翻了一番。但到了2013年，普通工人的平均时薪的实际购买力与1973年相比下降了5%。因此，尽管美国人的收入自1973年以来可能有所增加，但是美国工人用他们的钱实际能买到的物品却减少了。对当时大部分美国人而言，提高生产力的魔力在1973年左右就不再起作用了。因此，为了维持生活水平，他们不得不继续努力工作。凯恩斯的预测是经济学家所说的技术性失业的一个非常乐观的版本。这种观点认为，由于机器可以做很多事情，对劳动力的需求会变得更小。在凯恩斯的设想中，由此产生的失业将以闲暇时间增加的形式或多或少均匀地分布在整个社会。但弗里德曼说，对美国人而言，现实要黑暗得多。在美国目前的劳动力市场上，数以百万计的人——那些技能较少、教育程度较低的人——正在寻找他们所能找到的任何工作，不管收入有多低。最近的一项民意调查证实了这一点，该调查发现，对于一半的小时工来说，他们最担心的不是工作太多，而是工作太少。这很可能不是因为他们太喜欢自己的工作。相反，我们可以认为这是因为他们需要钱。）这种解释留下了一个重要的问题。如果非常富有的人——那些自凯恩斯时代以来从生产力提高中获得高于平均水平收益的工作者——足够有钱，可以少工作，那么他们为什么还要继续工作这么久呢？（事实上，研究表明，美国收入最高的人往往在工作上付出的时间最多。）44]弗里德曼认为，对于许多高收入者来说，工作是一种热爱的劳动。他们正在做他们关心和感兴趣的工作，做更多的工作未必是一种负担。对他们来说，这甚至可能是一种乐趣。这些高收入者从他们的工作中获得意义，工作是他们如何看待自己的一个重要组成部分。当然，他们得到了一定程度的补偿，这让他们的付出变得值得。"
+        },
+        {
+          "label": "I",
+          "en": "What Keynes predicted was a very optimistic version of what economists call technological unemployment. This is the idea that less labor will be necessary because machines can do somuch. In Keynes's vision, the resulting unemployment would be distributed more or less evenly across society in the form of increased leisure. But Friedman says that, for Americans, reality is much darker. Americans now have a labor market in which millions of people—those with fewer skills and less education—are seeking whatever poorly paid work they can get. This is confirmed by a recent poll that found that, for half of hourly workers, their top concern is not that they work too much but that they work too little. This is most likely not because they like their jobs so much. Rather, we can assume it is because they need the money.",
+          "zh": ""
+        },
+        {
+          "label": "J",
+          "en": "This explanation leaves an important question. If the very rich—the workers who have reaped above-average gains from the increased productivity since Keynes's time—can afford to work less, why do they continue to work so much?(Indeed, research has shown that the highest earners in America tend to work the most.) 淘宝：谈辰图书企业店 Friedman believes that for many top earners, work is a labor oflove. They are doing work they care about and are interested in, and doing more of it is not necessarily a burden. For them, it may even be a pleasure. These top earners derive meaning from their jobs and work is an important part ofhow they think ofthemselves. And, of course, they are compensated for it at a level that makes it worth their while.",
+          "zh": ""
+        },
+        {
+          "label": "K",
+          "en": "Friedman concludes that the prosperity(繁荣)Keynes predicted is here. After all, the economy as a whole has grown even more brilliantly than he expected. But for most Americans, that prosperity is nowhere to be seen. And, as a result, neither are those shorter working weeks.",
+          "zh": "弗里德曼得出的结论是，凯恩斯预言的繁荣已经到来。毕竟，整个经济的增长比他预期的还要出色。但对于大多数美国人而言，这种繁荣却无影无踪。而且，每周工作时长变少也无从谈起。"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "Some people view socializing at the workplace as a chance to develop personal relationships.",
+          "answer": "E",
+          "evidenceQuote": "Another theory Friedman considers is that, in an era of ever fewer settings that provide effectiveopportunities for personal connections and relationships, people may place more value on the socializing that happens at work.",
+          "analysis": "【解析】E。由题干关键信息view..as a chance、socializing at the workplace和develop personal relationships定位到E段。E段前两句提到，弗里德曼考虑的另一个理论是，在这个时代，社会环境能够提供的有效的人际关系机会越来越少，人们可能更加珍视在工作中的社交时间。这个理论是有一定依据的，因为很多人现在把同事当作朋友。题干是对这两句的概括，其中socializing at the workplace与原文中的socializing that happens at work同义，view...as a chance对应原文中的place more value on，develop personal relationships对应原文中的consider colleagues as friends，故 答案为E。",
+          "analysisStructured": {
+            "conclusion": "选 E：E。由题干关键信息view..as a chance、socializing at the workplace和develop personal relationships定位到E段。",
+            "locate": "文章 E) 段",
+            "stemZh": "有些人把在工作场所的社交视为发展人际关系的机会。",
+            "paraphrases": [
+              {
+                "source": "place more value on",
+                "target": "as a chance",
+                "note": "同义替换"
+              },
+              {
+                "source": "consider colleagues as friends",
+                "target": "develop personal relationships",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "As ordinary American workers' average hourly pay had decreased despite increasing productivity, they had to work just as manyhours as before to keep their living standards.",
+          "answer": "H",
+          "evidenceQuote": "But by 2013 the average hourly wage for ordinary workers had fallen 5 percent from the 1973 level in terms of actual purchasing power.",
+          "analysis": "【解析】H。由题干关键信息ordinary American workers'’、average hourly pay、decreased和work just as manyhours as before定位到H段。H段提到，从1947年到1973年，美国普通工人的平均时薪的购买力几乎翻了12四级2024.6第一套）一番。但到了2013年，普通工人的平均时薪的实际购买力与1973年相比下降了5%。提高生产力的魔力在1973年左右就不再起作用了。为了维持生活水平，他们不得不继续努力工作。题干是对这几句的概括，其中ordinary American workers' average hourly pay与原文中的the average hourly wage for normal workers 同义，had decreased与原文中的had fallen同义，had to work just as manyhours as before与原文中的had to keep working just as much同义， to keep their living standards 与原文中的in order to maintain their standard of living同义，故 答案为H。",
+          "analysisStructured": {
+            "conclusion": "选 H：H。由题干关键信息ordinary American workers'’、average hourly pay、decreased和work just as manyhours as before定位到H段。",
+            "locate": "文章 H) 段",
+            "stemZh": "尽管生产力不断提高，但美国普通工人的平均时薪却在下降，他们不得不像以前一样工作很长时间来维持生活水平。",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "American workers' average weekly workingtime has not changed for nearly halfa century.",
+          "answer": "B",
+          "evidenceQuote": "But then something changed.",
+          "analysis": "【解析】B。由题干关键信息average weekly workingtime、has not changed和nearly halfa century定位到B段。B段前两句提到，（美国工人的）每周工作时长不但没有继续下降，反而保持稳定。在近五十年的时间里，它一直保持在略低于40个小时。题干是对这两句的概括，其中American workers’average weekly workingtime与原文中的the duration of the working week同义，has not changed与原文中的remained stable同义，for nearly halfa century与原文中的for nearly five decades同义（decade意为“十年”），故 答案为B。",
+          "analysisStructured": {
+            "conclusion": "选 B：B。由题干关键信息average weekly workingtime、has not changed和nearly halfa century定位到B段。",
+            "locate": "文章 B) 段",
+            "stemZh": "美国工人的每周平均工作时间近半个世纪都没有变化。",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "Friedman believes inequality in the U.S.largely explains why increasing productivity has not resulted in reduced working hours.",
+          "answer": "F",
+          "evidenceQuote": "That is:American inequality means that the gains of increasing productivity are not widely shared by everyone.",
+          "analysis": "【解析】F。由题干关键信息inequality in the U.S.、increasing productivity和has not resulted in定位到F段。F段前三句提到，对弗里德曼来说，第三种可能性更具有说服力。那就是，美国社会的不平等意味着生产力提高所带来的利益并未被所有人广泛共享。换言之，大多数美国人太贫穷，无法减少工作时间。题干是对这三句的概括，其中inequality in the U.S.与原文中的American inequality同义，increasing productivity has not resulted in reduced working hours对应原文中的the gains of increasing productivity are not widely shared by everyone和most Americans are too poor to work less，故 答案为F。",
+          "analysisStructured": {
+            "conclusion": "选 F：F。由题干关键信息inequality in the U.S.、increasing productivity和has not resulted in定位到F段。",
+            "locate": "文章 F) 段",
+            "stemZh": "弗里德曼认为，美国的不平等在很大程度上解释了为什么生产力的提高并没有导致工作时间的减少。",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "Many economists assume people's thirst for material things has prevented them from enjoying more leisure time.",
+          "answer": "D",
+          "evidenceQuote": "In a new paper, Friedman tries to figure out why that increased productivity has not translated into increased leisure time.",
+          "analysis": "【解析】D。由题干关键信息many economists、people's thirst for material things和leisure time定位到D段。D段前三句提到，在一篇新论文中，弗里德曼试图了解为什么产值的提升并未转化为更多的休闲时间。可能是人们永远不会在物质上感到满足，总想要更多的钱去买下一样新东西。这种理论也吸引了很多经济学家。题干是对这三句的概括，其中people's thirst for material things对应原文中的people just never feel materially satisfied， assume对应原文中的figure out why，has prevented them from enjoying more leisure time对应原文中的has not translated into increased leisure time，many economists是原词复现，故 答案为D。",
+          "analysisStructured": {
+            "conclusion": "选 D：D。由题干关键信息many economists、people's thirst for material things和leisure time定位到D段。",
+            "locate": "文章 D) 段",
+            "stemZh": "许多经济学家认为，人们对物质的渴望阻碍了他们享受更多的闲暇时间。",
+            "paraphrases": [
+              {
+                "source": "people just never feel materially satisfied",
+                "target": "people's thirst for material things",
+                "note": "同义替换"
+              },
+              {
+                "source": "figure out why",
+                "target": "assume",
+                "note": "同义替换"
+              },
+              {
+                "source": "has not translated into increased leisure time",
+                "target": "as prevented them from enjoying more leisure time",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "An economist'sprediction about a shorter average working week seemed to be correct for a time in the 20th century.",
+          "answer": "A",
+          "evidenceQuote": "In 1930 the average working week was 47 hours in the United States.",
+          "analysis": "答案解析A。由题干关键信息predict i on、a shorter average working week、correct和for a time定位到A段。A段提到，英国经济学家凯恩斯在1930年预测，在接下来的一个世纪里，经济会变得非常高效（生产率更高），人们几乎不需要工作。有一段时间，看起来凯恩斯是对的。美国人平均每周的工作时间在1930年是47个小时，但到了1970年，已经下降到不足39个小时。题干是对本段内容的概括，其中Aneconomist对应原文中的the British economist John Maynard Keynes, predict i on about a shorter average working week对应原文中的he predicted...people would barely need to work at all，correct与原文中的right同义，for a time对应原文中的For a while，in the 20th century对应原文中的in 1930和by 1970（1930是指20世纪30年代，1970同理），故 答案为A。",
+          "analysisStructured": {
+            "conclusion": "选 A：答案解析A。由题干关键信息predict i on、a shorter average working week、correct和for a time定位到A段。",
+            "locate": "文章 A) 段",
+            "stemZh": "答案解析A。",
+            "paraphrases": [
+              {
+                "source": "the British economist John Maynard Keynes",
+                "target": "Aneconomist",
+                "note": "同义替换"
+              },
+              {
+                "source": "For a while",
+                "target": "for a time",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "In the U.S.labor market, the primary concern ofpeople with less schooling and fewer skills is to secure any employment even if it is low-paid.",
+          "answer": "I",
+          "evidenceQuote": "Americans now have a labor market in which millions of people—those with fewer skills and less education—are seeking whatever poorly paid work they can get.",
+          "analysis": "【解析】I。由题干关键信息labor market、people with less schooling and fewer skills和low-paid定位到I段。I段第五句提到，在美国目前的劳动力市场上，数以百万计的人——那些技能较少、教育程度较低的人一正在寻找他们所能找到的任何工作，不管收入有多低。题干是对这句的同义转述，其中labor market是原词复现，people with less schooling and fewer skills对应原文中的those with fewer skills and less education，to secure any employment对应原文中的seeking...work they can get，even if it is low-paid对应原文中的whatever poorly paid，故 答案为I。",
+          "analysisStructured": {
+            "conclusion": "选 I：I。由题干关键信息labor market、people with less schooling and fewer skills和low-paid定位到I段。",
+            "locate": "文章 I) 段",
+            "stemZh": "在美国劳动力市场上，受教育程度较低、技能较少的人最关心的是找到一份工作，即使报酬很低。",
+            "paraphrases": [
+              {
+                "source": "those with fewer skills and less education",
+                "target": "people with less schooling and fewer skills",
+                "note": "同义替换"
+              },
+              {
+                "source": "whatever poorly paid",
+                "target": "even if it is low-paid",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "Keynes was right in predicting that technology would make the economy much more productive.",
+          "answer": "C",
+          "evidenceQuote": "There would be no mystery in this if Keynes had been wrong about the power of technology to increase the economy's productivity, which he thought would lead to a standard ofliving \"between four and eight times as high as it is today.\"But Keynes got that right:Technology has made the economy massively more productive.",
+          "analysis": "【解析】C。由题干关键信息right、predicting、technology和make the economy much more productive定位到C段。C段第二句提到，但凯恩斯预测得很准：科技确实让经济生产力大幅度提升了。题干是对这句的同义转述，其中Keynes was right与原文中的Keynes got that right同义，原文冒号后面的内容就是凯恩斯预测对了的内容：Technology has made the economy massively more productive, 题干中的technology would make the economy much more productive与这句原文同义，故 答案为C。",
+          "analysisStructured": {
+            "conclusion": "选 C：C。由题干关键信息right、predicting、technology和make the economy much more productive定位到C段。",
+            "locate": "文章 C) 段",
+            "stemZh": "凯恩斯正确地预测了技术将使经济的生产力大大提高。",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "Many ofthe highest earners have a keen interest in and love for what they are doing",
+          "answer": "J",
+          "evidenceQuote": "If the very rich—the workers who have reaped above-average gains from the increased productivity since Keynes's time—can afford to work less, why do they continue to work so much?(Indeed, research has shown that the highest earners in America tend to work the most.) 淘宝：谈辰图书企业店 Friedman believes that for many top earners, work is a labor oflove.",
+          "analysis": "【解析】J。由题干关键信息the highest earners、keen interest和love定位到J段。J段中间提到，弗里德曼认为，对于许多高收入者来说，工作是一种热爱的劳动。他们正在做他们关心和感兴趣的工作，做更多的工作未必是一种负担。题干是对这两句的概括，其中Many ofthe highest earners对应原文中的many top earners, have a keen interest in...what they are doing对应原文中的 They are doing work they care about and are interested in， love for what they are doing对应原文中的for many top earners work is a labor oflove，故 答案为J。",
+          "analysisStructured": {
+            "conclusion": "选 J：J。由题干关键信息the highest earners、keen interest和love定位到J段。",
+            "locate": "文章 J) 段",
+            "stemZh": "许多收入最高的人对自己所做的事情有着浓厚的兴趣和热爱。制人美文",
+            "paraphrases": [
+              {
+                "source": "many top earners",
+                "target": "Many ofthe highest earners",
+                "note": "同义替换"
+              },
+              {
+                "source": "They are doing work they care about and are interested in",
+                "target": "what they are doing",
+                "note": "同义替换"
+              },
+              {
+                "source": "for many top earners work is a labor oflove",
+                "target": "love for what they are doing",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "According to Keynes, there would be a shorter working week with everyone's standard of living continuing torise.",
+          "answer": "G",
+          "evidenceQuote": "Keynes's prediction of a shorter working week rests on the idea that the standard of living would continue rising for everyone.",
+          "analysis": "【解析】G。由题干关键信息Keynes、a shorter working week、the standard of living和continuing torise定位到G段。G段开头提到，凯恩斯预测每周工作时长将会减少，这种预测是基于每个人的生活水平会持续提高的想法。题干与这句同义，其中According to Keynes对应原文的Keynes's prediction of，a shorter working week为原词复现，with everyone's standard of living continuing torise与原文中的the standard of living would continue rising for everyone同义，故 答案为G。",
+          "analysisStructured": {
+            "conclusion": "选 G：G。由题干关键信息Keynes、a shorter working week、the standard of living和continuing torise定位到G段。",
+            "locate": "文章 G) 段",
+            "stemZh": "凯恩斯认为，随着每个人的生活水平不断提高，每周工作时间将缩短。",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Eachpassage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C)and D). You should decide on the best choice and mark the corresponding letter onAnswer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "Lao Zi once said,\"Care about what other people think and you will always be their prisoner.\"",
+            "People-pleasing, or seeking self-worth through others' approval, is unproductive and an exhausting way to go through life. Why do we allow what others think of us to have so much power over how we feel about ourselves? If it's true that you can't please all people all of the time, wouldn't it make sense to stop trying?",
+            "Unfortunately, sense often isn't driving our behavior. For social beings who desire love and belonging, wanting to be liked, and caring about the effect we have on others, is healthy and allows us to make connections. 淘宝：谈辰图书企业店 However, where we get into trouble is when our self-worth is dependent upon whether we win someone's approval or not.",
+            "This need to be liked can be traced back to when we were children and werecompletely dependent on others to take care of us:Small children are not just learning how to walk and communicate, they are alsotrying to learn how the world works. We learn about who we are and what is expected of us based on interactions with others so, to a four-year-old, if Mommy or Daddy doesn't like him or her, there is the danger that they will abandon them. We need to understand that when we desperately want someone to approveof us, it's being driven by that little kid part of us that is still terrified of abandonment.",
+            "As you become more capable of providing yourself with the approval you seek, your need for external validation will start to vanish, leaving you stronger, more confident, and yes, happier in your life. Imagine how much time we lose each moment we restrainour authentic selves in an effort to be liked.",
+            "If we base our worth on the opinions of others, we cheat ourselves of the power to shape our experiences and embrace life not only for others but also for ourselves, becauseultimately, there is no difference. So embrace the cliché(老话)and loveyourself as it's highly doubtful that you'll regret it."
+          ],
+          "paragraphsZh": [
+            "老子曾经说过：“在意别人怎么想，你将永远是他们的囚徒。",
+            "取悦他人，或者从他人的认可中寻求自我价值，是徒劳的，是一种令人疲惫的生活方式。为什么我们允许别人对我们的看法对我们自己的感受产生如此大的影响？如果你真的无法做到一直让所有人都满意，那么停止尝试不是更有道理吗？",
+            "遗憾的是，我们的行为往往不受理智的驱动。对于渴望爱和归属感的社会人而言，想要被人喜欢并且在意我们对他人的影响，这是健康的，可以让我们与他人建立人际关系。然而，当我们的自我价值取决于我们是否赢得了他人的肯定时，我们就会陷人困境。",
+            "这种被人喜欢的需要可以追溯到我们还是孩子的时候，那时我们完全依赖于别人对我们的照顾：小孩子不仅在学习如何走路和与人交流，他们还在努力了解世界是如何运作的。我们通过与他人的互动来了解自我，了14四级2024.6第一套:make sense有道理；合乎解他人对我们的期望，因此，对于一个四岁的孩子来说，如果妈妈或爸爸不喜欢自己，他们就有被抛弃的危险。我们需要明白，当我们迫切希望有人能够认可我们时，这是由我们内心那个仍然害怕被抛弃的小孩所推当你变得越来越有能力为自己提供你所寻求的认可时，你对外部认可的需求将开始消失，这会让你更加强大、自信，而且理所当然地，你的生活会更加快乐。",
+            "想象一下，每一次我们努力讨人喜欢而抑制真实的自我时，浪费了多少时光。",
+            "如果我们将自己的价值建立在他人的意见之上，我们就剥夺了自己塑造经历、拥抱生活的力量，不仅为他人，也为自己，因为归根结底，二者并没有区别。所以欣然接受这句老话并爱自己已吧，这样做你不太可能会"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What can we conclude from Lao Zi's quotation?",
+              "options": {
+                "A": "We should seethrough otherpeople's attempt to make a prisonerof us.",
+                "B": "We can never really please other people even if we try as hard as we can.",
+                "C": "We can never be truly free if taking to heart others' opinion of us.",
+                "D": "We should care about other people's view as much as they care about our own."
+              },
+              "answer": "C",
+              "evidencePara": 1,
+              "analysis": "根据题干关键词Lao Zi's quotation可以将答案定位到第一段。度恐慌的·abandonment n.抛弃·validationn.认可；确认·vanishvi.消失·restrainvt.抑制；限制；阻止·authentic adj.真实的；真的；可靠的·embracev拥抱；欣然接受·ultimatelyadv.最终· it's highly doubtful that...不太可能文章第一段指出，老子曾经说过：“在意别人怎么想，你将永远是他们的囚徒。”很明显，老子的意思是，让我们不要在意别人的看法，在意他人的看法就禁了自己。【避错】选项C与原文意思一致，故本题选C。选项A明显错误，原文中“囚徒”是一种比喻，意思是我们被别人的想法禁，不是别人真的企图把我们当囚徒。选项B与原文意思不一致，老子的话是让我们不要在乎别人的看法，不是说我们怎么努力都无法真正取悦别人。选项D与老子的话意思相反。",
+              "analysisStructured": {
+                "conclusion": "选 C：根据题干关键词Lao Zi's quotation可以将答案定位到第一段。",
+                "locate": "文章第 1 段",
+                "stemZh": "从老子的引语中我们可以得出什么结论？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What will happen if we base our self-worth on other people's approval?",
+              "options": {
+                "A": "Our desire to be loved will be fulfilled.",
+                "B": "Our life will be unfruitful and exhausting",
+                "C": "Our identity as social beings will be affected.",
+                "D": "Our sense of self will be sharpened and enhanced."
+              },
+              "answer": "B",
+              "evidencePara": 2,
+              "analysis": "根据题干关键词base our self-worth on other people's approval可以将答案定位到第二段第一句。第二段第一句指出，取悦他人，或者从他人的认可中寻求自我价值，是徒劳的，是一种令人疲惫的生活方式，换句话说，把自我价值建立在别人的认可之上，我们的生活将是徒劳和疲惫的，故本题选B。【避错】其他三项均与原文不符，都排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：根据题干关键词base our self-worth on other people's approval可以将答案定位到第二段第一句。",
+                "locate": "文章第 2 段",
+                "stemZh": "如果我们把自我价值建立在别人的认可之上，会发生什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What may account for our need to be liked or approved of?",
+              "options": {
+                "A": "Our desperate longing for interactions with others.",
+                "B": "Our understanding of the workings of the world.",
+                "C": "Our knowledge about the pain of abandonment.",
+                "D": "Our early childhood fear of being deserted."
+              },
+              "answer": "D",
+              "evidencePara": 4,
+              "analysis": "根据题干关键词account for our need to be liked or approved of可以将答案定位到第四段最后一句。题干中的account for与原文中的driven by对应。第四段最后一句指出，我们需要明白，当我们迫切希望有人能够认可我们时，这是由我们内心那个仍然害怕被抛弃的小孩所推动的，也就是说，小时候那种害怕被抛弃的感觉导致我们长大之后，希望能够被别人认可，故本题选D。选项中的fear of being deserted与原文中的terrified of abandonment属于同义替换。选项c比较容易误选，其中出现了定位句中的abandonment一词，但是文中说的是我们害怕被抛弃，并未提及我们对被抛弃之痛的认识，故排除。其他两个选项虽然含有原文词汇，但是表达的意思与原文不符，均排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：根据题干关键词account for our need to be liked or approved of可以将答案定位到第四段最后一句。题干中的account for与原文中的driven by对应。",
+                "locate": "文章第 4 段",
+                "stemZh": "什么或许可以解释我们需要被喜欢或被认可的原因？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What can we do when we become better able to provide ourselves with the desired approval?",
+              "options": {
+                "A": "Enjoy a happier life.",
+                "B": "Exercise self-restraint.",
+                "C": "Receive more external validation.",
+                "D": "Strengthen our power of imagination."
+              },
+              "answer": "A",
+              "evidencePara": 2,
+              "analysis": "定？根据题干关键词better able to provide ourselves with the desired approval可以将答案定位到倒数第二段第一句。题干中的better able to provide与原文中的more capable of providing属于同义替换。倒数第二段第一句指出，当你变得越来越有能力为自己提供你所寻求的认可时，你对外部认可的需求将开始消失，这会让你更加强大、自信，而且理所当然地，你的生活会更加快乐，故本题选A。本题如果找到了定位句，比较容易答对。其余三个选项原文未提及，均排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：定？根据题干关键词better able to provide ourselves with the desired approval可以将答案定位到倒数第二段第一句。",
+                "locate": "文章第 2 段",
+                "stemZh": "当我们能够更好地为自己提供自己想要的认可时，我们能做什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What does the author advise us to do in the last paragraph?",
+              "options": {
+                "A": "Embrace life for ourselves and for others.",
+                "B": "Base our worth on others' opinions.",
+                "C": "See our experiencesas assets.",
+                "D": "Love ourselves as we are"
+              },
+              "answer": "D",
+              "evidencePara": 6,
+              "analysis": "定？根据题干关键词advise us to do in the last paragraph可以将答案定位到最后一段，最后一句以so开头，是作者的建议。最后一句段最后一句指出，欣然接受这句老话并爱自己吧，这样做你不太可能会后悔。该句与全篇表达的意思一致，作者建议大家不要在乎别人的意见，要爱自己，故本题选D。选项B明显与全文表达的意思相反，比较容易排除。选项A和C在原文最后一段没有提及，也可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：定？根据题干关键词advise us to do in the last paragraph可以将答案定位到最后一段，最后一句以so开头，是作者的建议。",
+                "locate": "文章第 6 段",
+                "stemZh": "作者在最后一段建议我们做什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "Some people have said aging is more a slide into forgetfulness than a journey towards wisdom. However, a growing body of research suggests that late-in-life learning is possible. In reality, education does an aging brain good. 淘宝：谈辰图书企业店 Throughout life, people's brains constantly renovate themselves. In the late 1960s, British brain scientist Geoffrey Raisman spied growth in damaged brain regions ofrats through an electron microscope; their brains were forging new connections. This meant brains may change every time a person learns something new.",
+            "Of course, that doesn't mean the brain isn't affected by the effects of time. Just as height usually declines over the years, so does brain volume:Humans lose about 4 percent every decade starting in their 40s. But that reduction doesn't necessarily make people think slower; as long as we are alive and functioning, we can alter our brains with new information and experiences.",
+            "In fact, scientists now suspect accumulating novel experiences, facts, and skills can keep people's minds more flexible. New pathways can strengthen our ever-changing mental structure, even as the brain shrinks.",
+            "Conventional fixes like word puzzles and brain-training apps can contribute to mental durability. Even something as simple as taking a different route to the grocery store or going somewhere new on vacation can keep the brain healthy.",
+            "A desire for new life challenges can further boost brainpower. Research about aging adults who take on new enterprises shows improved function and memory as well as a reduced risk of mental disease. Openness— a characteristic defined by curiosity and a desire for knowledge—may also help folks pass brain tests. Some folks are born with this take-in-the-world atitude, but those who aren't as genetically gifted aren't necessarily out of luck. While genes can encourage an interest in doing new things, a 2012 study in the journal Psychology and Aging found completing reasoning tasks like puzzles and number games can enhance that desire for novel experiences, which can, in turn, refresh the brain. That's why brain scientist Richard Kennedy says \"It's not that old dogs can't learn new tricks. It's that maybe old dogs don't realize why they should.\""
+          ],
+          "paragraphsZh": [
+            "有些人说，衰老更像走向健忘的衰退过程，而不是通往智慧的旅程。然而，越来越多的研究表明，在晚年学习是有可能的。实际上，教育对正在变老的大脑来说是有好处的。在一生当中，人们的大脑不断地进行自我修复。在20世纪60年代后期，英国脑科学家杰弗里·雷斯曼通过电子显微镜在老鼠大脑的受损区域发现了生长的迹象；它们的大脑正在建立新的联系。这意味着每当一个人学习新东西时，他的大脑都可能会发生变化。",
+            "当然，这并不意味着大脑不受时间效果的影响。就像身高通常会随着时间的推移而变矮一样，大脑的体积也会随着时间的推移而减少：从40多岁开始，人的大脑的体积每十年就会减少约4%。但是这种减少不一定会让人们的思考速度变慢；只要我们还活着，大脑还在运转，我们就可以用新的信息和经历来改变我们的大脑。",
+            "实际上，科学家现在觉得，积累新的经历、知识和技能可以使人们的思维更加灵活。新的路径能够强化我们不断变化的脑部精神结构，即使大脑在萎缩。",
+            "传统的解决方案，如字谜游戏和脑力训练应用程序，可以提升脑部持久力。换一条不同的路线去杂货店，或去一个新的地方度假，即便是像这样简单的事情也可以保持大脑健康。对新的生活挑战的渴望可以进一步提高脑力。",
+            "对创办新企业的老年人的研究表明，他们的大脑功能和记忆力都得到了改善，同时患精神疾病的风险也降低了。开放性一种由好奇心和对知识的渴望所定义的特征——或许也可以16四级2024.6（第一套）帮助人们通过大脑测试。有些人天生就拥有这种接纳世界的态度，但那些天生不 ·boostbrainpower提升具备这一天赋的人也并不一定不走运。虽然基因会激起人们尝试一些新事物的兴脑力趣，但2012年发表在《心理学与衰老》杂志上的一项研究发现，完成拼图和数字游戏等推理任务可以增强人们对新体验的渴望，这反过来可以使大脑重新充满活力。这就是为什么脑科学家理查德·肯尼迪说：“不是老狗不能学习新把戏，而是老狗可能没有意识到它们为什么要这样做。”"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What do some people think of aging adults?",
+              "options": {
+                "A": "Their wisdom grows as time goes by.",
+                "B": "Their memory gradually deteriorates",
+                "C": "They can benefit from late-in-life learning.",
+                "D": "They are likely to have mental health issues."
+              },
+              "answer": "B",
+              "evidencePara": 1,
+              "analysis": "定？根据题干关键词Some people和aging adults可以将答案定位到第一段第一句。第一段第一句指出，有些人说，衰老更像走向健忘的衰退过程，而不是通往智慧的旅程。由此可知，有些人认为老年人的记忆力是逐渐下降的，故选项B正确。答对本题，大家需要能看懂more...than（与其说，不如说）这个句型，其中的forgetfulness如果不认识，可以根据构词法进行猜测，forget（忘记）+ful（容易.…………·的）+ness（名词后缀），合在一起就是“健忘”。【避错】选项A与原文意思相反，可以排除。选项C虽然出现了原文中的late-in-life learning，但是原文是说在晚年学习是有可能的，选项C含义与此不符，且文章并未提及它是一些人对老年人的看法，故排除。选项D文章中没有提及，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：定？根据题干关键词Some people和aging adults可以将答案定位到第一段第一句。",
+                "locate": "文章第 1 段",
+                "stemZh": "有些人对老年人的看法是什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What can we conclude from Geoffrey Raisman's finding?",
+              "options": {
+                "A": "Brain damage seriously hinders one'slearning.",
+                "B": "Brain power weakens slower than we imagine",
+                "C": "Brains can refresh and improve with learning.",
+                "D": "Brains forge connections under new conditions"
+              },
+              "answer": "C",
+              "evidencePara": 2,
+              "analysis": "根据题关键词Geoffrey Raisman's finding可以将答案定位到第二段第二句和第三句。第二段第二句指出，在20世纪60年代后期，英国脑科学家杰弗里·雷斯曼通过电子显微镜在老鼠大脑的受损区域发现了生长的迹象；它们的大脑正在建立新的联系。这句是实验的现象，下一句点出了实验的结论：这意味着每当一个人学习新东西时，他的大脑都可能会发生变化。这里虽然没有明确说具体的变化是什么，但是根据实验发现大脑有生长的迹象可知，大脑的变化是正向的。这与选项C表达的意思一致，通过学习大脑可以重新充满活力并改善，故C正确。另外，根据本段首句“在一生当中，人们的大脑不断地进行自我修复”也可以得出此结论。选项A和B原文没有提及，可以排除。选项D中出现了原文词汇forge connections，原文是说实验中老鼠受伤的大脑区域产生了新的联系，并不是实验得出结论——大脑在新的条件下建立联系，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：根据题关键词Geoffrey Raisman's finding可以将答案定位到第二段第二句和第三句。第二段第二句指出，在20世纪60年代后期，英国脑科学家杰弗里·雷斯曼通过电子显微镜在老鼠大脑的受损区域发现了生长的迹象；它们的大脑正在建立新的联系。",
+                "locate": "文章第 2 段",
+                "stemZh": "我们可以从杰弗里·雷斯曼的发现中得出什么结论？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What is one thing that helps maintain the health of our brain even as it shrinks?",
+              "options": {
+                "A": "Doing daily routines by conventional means.",
+                "B": "Avoiding worrying about our mental durability.",
+                "C": "Imitating old dogs' way of learning new tricks",
+                "D": "Approaching everyday tasks in novel ways."
+              },
+              "answer": "D",
+              "evidencePara": 4,
+              "analysis": "根据题干关键词maintain the health of our brain even as it shrinks可以将答案定位到第四段第二句。第四段第二句指出，新的路径能够强化我们不断变化的脑部精神结构，即使大脑在萎缩。这里的新路径具体指什么呢？可以继续往下读。第五段第二句指出，换一条不同的路线去杂货店，或去一个新的地方度假，即便是像这样简单的事情也可以保持大脑健康。对比四个选项，可知选项D“以新颖的方式处理日常事务”符合原文，为正确答案。选项A明显与原文意思相反，排除。选项B和C的说法原文都没有提及，均可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：根据题干关键词maintain the health of our brain even as it shrinks可以将答案定位到第四段第二句。第四段第二句指出，新的路径能够强化我们不断变化的脑部精神结构，即使大脑在萎缩。",
+                "locate": "文章第 4 段",
+                "stemZh": "即使在大脑萎缩的情况下，有助于维持我们大脑健康的一件事是什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What does the author say can contribute to the improvement of brain function?",
+              "options": {
+                "A": "Being curious and desiring knowledge.",
+                "B": "Being eager to pass brain tests at an old age.",
+                "C": "Rising to life's challenges and avoiding risks.",
+                "D": "Boosting immunity to serious mental diseases"
+              },
+              "answer": "C",
+              "evidencePara": 5,
+              "analysis": "根据题干关键词contribute to the improvement of brain function可以将答案定位到最后一段。最后一段前两句指出，渴望接受新的挑战，比如老年人创办新企业，对大脑功能的改善有所帮助。接下来继续指出，开放性——保持好奇心和对知识的渴望，也可以帮助人们通过大脑测试；最后指出，完成拼图和数字游戏等推理任务可以增强人们对新体验的渴望，这反过来可以使大脑重新充满活力。总结来看，接受新挑战、保持好奇心和求知欲、渴望新体验，这些都能使大脑重新充满活力，故选项A正确。【避错】选项C错在原文没有提及“规避风险”，虽然前半句迎接生活中的挑战是符合原文的，也不能选。选项B和D原文没有提及，排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：根据题干关键词contribute to the improvement of brain function可以将答案定位到最后一段。最后一段前两句指出，渴望接受新的挑战，比如老年人创办新企业，对大脑功能的改善有所帮助。",
+                "locate": "文章第 5 段",
+                "stemZh": "作者说什么有助于改善大脑功能？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What is the finding of the 2012 study in the journal Psychology and Aging?",
+              "options": {
+                "A": "Wishing to solve puzzles enhances one's reasoning power.",
+                "B": "Playingnumber games unexpectedly stimulates one's memory. 淘宝：谈辰图书企业店",
+                "C": "Desiring new experiences can help to renovate thebrain.",
+                "D": "Learning new tricks shouldnot beconfined to old dogs only."
+              },
+              "answer": "C",
+              "evidencePara": 5,
+              "analysis": "根据题干关键词2012 study in the journal Psychology and Aging可以将答案定位到最后一段倒数第二句。最后一段倒数第二句指出，2012年发表在《心理学与衰老》杂志上的一项研究发现，完成拼图和数字游戏等推理任务可以增强人们对新体验的渴望，这反过来可以使大脑重新充满活力（refresh the brain）。由此可知，研究发现，推理任务可以增强人们对新体验的渴望，这种对新体验的渴望又会帮助改善大脑，故选项C正确。选项C中的renovate与原文中的refresh是同义替换。【避错】其他三个选项都与原文不符，可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：根据题干关键词2012 study in the journal Psychology and Aging可以将答案定位到最后一段倒数第二句。",
+                "locate": "文章第 5 段",
+                "stemZh": "2012年发表在《心理学与衰老》杂志上的研究的发现是什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on AnswerSheet 2.",
+    "sourceZh": "四合院(siheyuan) 是中国一种传统的住宅建筑，其特点是房屋建造在一个院子的四周，将院子合围在中间。四合院通常冬暖夏凉，环境舒适，尤其适合大家庭居住。四合院在中国各地有多种类型，其中以北京的四合院最为典型。如今，随着现代城市的发展，传统的四合院已逐渐减少，但因其独特的建筑风格，四合院对中国文化的传承和中国历史的研究具有重要意义。淘宝：谈辰图书企业店",
+    "referenceEn": "传承inheritance Siheyuan is a kind of traditional Chinese residential building, which is characterized by houses built around a courtyard, enclosing the courtyard in the middle. Siheyuan is usually warm in winter and cool in summer, offering a parts of China, of which the most typical one is in Beijing. Nowadays, with the development of modern cities, the number of traditional Siheyuan has gradually decreased, but because of its unique architectural style, Siheyuan is of great significance to the inheritance of Chinese culture and the study of Chinese history.",
+    "keyPhrases": [],
+    "analysis": "1.第一句：“其特点是房屋建造在一个院子的四周，将院子合围在中间”是补充说明性的内容，可翻译为非限制性定语从句，即which is characterized by houses built around a court yard, enclosing the court yard in the middle，其中“特点是”翻译为短语is characterized by，“将合围在中间”在该定语从句中充当伴随状语，翻译成现在分词短语，即enclosing...in the middle。2.第二句：“尤其适合大家庭居住”起补充说明作用，翻译成形容词性短语，即especially suitable for large families to live in。3.第三句：“其中以北京的四合院最为典型”同样起补充说明作用，可翻译为非限制性定语从句，即of which the most typical one is in Beijing18四级2024.6第一套）4.第四句：本句较为复杂，分析句子结构可知，该句总体上是由“但”连接的两个转折关系的分句构成；第的建筑风格”的翻译，可采用Because of或due to等短语来表达，即Because of/due to its unique architectural style；“对中国文化的传承和中国历史的研究具有重要意义”翻译为is of great significance to the inheritance of Chinese culture and the study of Chinese history，“对·具有重要意义”应使用固定表达be of great significance to2024年6月大学英语四级考试Part I OListeningComprehension"
+  }
+}

@@ -1,0 +1,2515 @@
+{
+  "id": "2026-06-set1",
+  "title": "2026年6月英语四级真题（第1套）",
+  "year": 2026,
+  "month": 6,
+  "set": 1,
+  "audioPath": "audio/2026-06-set1.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "Suppose it is proposed that university students should be required to participate in at least one research project. You are now to write a response by stating what you think of the proposal in terms of its necessity and practicality. You will have 30 minutes to write the response. You should write at least 120 words but not more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "Nowadays, there is a proposal that university students should be required to participate in at least one research project. @As far as I am concerned, this proposal is both necessary and practical, and thus deserves full support.\n\nOn the one hand, research projects are essential for students' all-round development, which allow students to apply theoretical knowledge to real-world problems, helping them deepen their understanding of majors. Besides, participating in research projects helps cultivate critical thinking highly valued in the job market. On the other hand, the proposal is highly practical. ②Most universities are equipped with professional tutors, libraries and experimental facilities, which lay a solid foundation for implementing this idea.\n\nMost importantly, owing to the country's investment in various participate in such activities.\n\nOverall, taking everything into consideration, this proposal is well worth carrying out. ③It is time for us to find our strengths and develop our own superiority.",
+    "sampleTranslation": "如今，有一份提案称大学生应被要求至少参与一项研究项目。①在我看来，这一提案既有必要又切实可行，理应得到充一方面，研究项目对学生的全面发展至关重要，它们能让学生将理论知识应用于现实问题中，帮助他们加深对专业的理解。此外,参与研究项目有助于培养批判性思维，这正是就业市场高度重视的。另一方面，该提案具有很强的可行性。②大多数高校都配备了专业的导师、图书馆和实验设施，为实施这一提案奠定了坚实的基础。更重要的是，由于国家在各类研究项目上的投入，学生获得了更多参与这些总的来看，这项提案确实值得落实。③是时候找准我们的优势，打造属于自己的核心竞争力了。",
+    "scoringPoints": [
+      "作文要求围绕“大学生应被要求至少参与一项研究项目”这一校园提案展开论述。首段明确表达对该提案的",
+      "支持态度。主体段从“必要性”与“可行性”两个维度进行论证：一是聚焦该提案对学生全面发展的价值，论述研",
+      "究项目能深化学生对专业的理解以及培养批判性思维，以此证明该提案对学生成长的重要意义；二是聚焦实施该",
+      "提案的现实条件，从学校配置到国家投入两个层面展开叙述，表明该提案具备现实可行性。最后一段重申该提案",
+      "值得推行的结论，再以呼吁式表达收尾，传递“积极参与”的态度，呼应开头的支持立场，使文章结构更有层次。",
+      "·范文&译文·"
+    ],
+    "usefulExpressions": [
+      "participate in 参与；参加",
+      "all-round development 全面发展",
+      "theoretical knowledge 理论知识",
+      "critical thinking 批判性思维",
+      "experimental facilities 实验设施"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter On Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              417.1
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A man was left with a $1,000 bill, after his 6-year-old son ordered a virtual buffet of food from several restaurants last weekend. This led to a string of unexpected deliveries, and maybe a starring role in an advertisement campaign. Keith Stonehouse said the food piled up quickly at his home Saturday night after he let his son use his cell phone to play a game before bed.",
+                "zh": "上周末，一名男子6岁的儿子从多家餐厅点了一大堆犹如自助餐般的外卖食物，让他收到了一张高达1,000美元的账单。这不仅引发了一连串意想不到的外卖送货，甚至可能让这一家人登上广告宣传片的主角位置。基思·斯通豪斯说，周六晚上他在睡前把手机借给儿子玩游戏，结果家里很快堆满了外卖食物。",
+                "startSec": null,
+                "evidenceFor": [
+                  1
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "He said the youngster instead used his father's online food ordering account to order food from one restaurant after another. The boy's mother, Christine Stonehouse, said that the online food app has reached out to the family and offered them a $1,000 gift card. The company also is considering using the family in an online promotional campaign. Most of the food went into the family's refrigerators. They also invited some neighbors over to eat some of it. The father is planning to change his password.",
+                "zh": "他说，这个小家伙非但没玩游戏，反而用父亲的线上订餐账户在一家又一家餐厅不停下单。男孩的母亲克里斯汀·斯通豪斯说，这家外卖平台已经联系了他们一家，并赠送了一张1,000美元的礼品卡，公司还在考虑邀请他们参与线上推广活动。大部分食物都放进了家里的冰箱，他们还邀请了一些邻居过来一起吃。这位父亲正打算更改自己的密码。",
+                "startSec": null,
+                "evidenceFor": [
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "Why was Keith Stonehouse left with a $1,000 bill?",
+                "options": {
+                  "A": "He had bought meals with his online food ordering account.",
+                  "B": "His son had used his cell phone to pay for playing a game.",
+                  "C": "His son had ordered food from several restaurants.",
+                  "D": "He had dined out at a famous five-star restaurant."
+                },
+                "answer": "C",
+                "analysis": "答案为C)。句[1]提到,上周末，一名男子6岁的儿子从多家餐厅线上点了一堆食物，导致他收到了一张1000美元的账单。C)项是对录音中his 6-year-old son ordered a virtual buffet of food from several restaurants的同义转述，故为答案。【干扰项排除】录音中是他的儿子在线上订了食物，而不是他自己，故排除A)项；录音中表明他儿子付的是食物费用，而非“游戏费用”，故排除B)项；录音中未提及在五星级餐厅用餐，故排除D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：句[1]提到,上周末，一名男子6岁的儿子从多家餐厅线上点了一堆食物，导致他收到了一张1000美元的账单。",
+                  "locate": "听力原文关键句（Q1 对应处）",
+                  "stemZh": "为什么基思·斯通豪斯会收到一张1000美元的账单？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "与原文相反",
+                      "reason": "录音中是他的儿子在线上订了食物，而不是他自己，故排除A)项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "与原文相反",
+                      "reason": "录音中表明他儿子付的是食物费用，而非“游戏费用”，故排除B)项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "录音中未提及在五星级餐厅用餐，故排除D)项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What does the news report say Keith Stonehouse is planning to do?",
+                "options": {
+                  "A": "Teach his son a lesson",
+                  "B": "Change his password.",
+                  "C": "Ask his neighbors for help",
+                  "D": "Buy a bigger refrigerator."
+                },
+                "answer": "B",
+                "analysis": "词复现,故为答案。C）向他的邻居寻求帮助。D）买一个更大的冰箱。答案为B)。句[2]提到,这位父亲打算更改自己的密码。B)项是对录音中change his password的原【干扰项排除】A)项在录音中未提及,故排除;C)项是依据录音中的neighbors设置的干扰，但录音中说的是邀请一些邻居来吃饭，而不是向邻居寻求帮助，故排除;D)项是依据录音中的refrigerators设置的干扰，但录音中提到的是大部分食物都存进了家里的冰箱里，而非要买一个更大的冰箱，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：词复现,故为答案。C）向他的邻居寻求帮助。",
+                  "locate": "听力原文关键句（Q2 对应处）",
+                  "stemZh": "新闻报道提到基思·斯通豪斯打算做什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "A)项在录音中未提及,故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "与原文相反",
+                      "reason": "C)项是依据录音中的neighbors设置的干扰，但录音中说的是邀请一些邻居来吃饭，而不是向邻居寻求帮助，故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "与原文相反",
+                      "reason": "D)项是依据录音中的refrigerators设置的干扰，但录音中提到的是大部分食物都存进了家里的冰箱里，而非要买一个更大的冰箱，故排除"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              417.1,
+              534.4
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Animal behaviour experts looked at more than 100 research papers. They examined how visitors affected the behaviour of more than 250 species in zoos.",
+                "zh": "动物行为专家查阅了100多篇研究论文，研究了游客如何影响动物园内250多种动物的行为。",
+                "startSec": null,
+                "evidenceFor": [
+                  3
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "They found that elephants socialised more with each other during public feeding times. After public feeding times, they were more likely to search for food and less likely to be inactive. In the presence of many visitors, elephants were less likely to use repetitive behaviours which often indicate boredom.",
+                "zh": "他们发现，大象在公开投喂时段彼此间的社交互动明显增多；在公开投喂结束后，它们更倾向于觅食，较少处于静止不活跃的状态。在众多游客在场时，大象较少出现通常代表无聊的重复性行为。",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Visitors had a similar effect on some other species too, including polar bears, certain jungle cats and black-tailed plain dogs. Some animal species have been born and raised in zoos, and so have likely become used to the presence of humans. Zoo visitors are often aspects of zoo animals' environment that animals cannot control, and as such can be stressful, although some species appear to show good adaptability to the changing conditions of visitors.",
+                "zh": "游客对其他一些物种也有类似影响，包括北极熊、部分丛林猫以及黑尾草原犬鼠。部分动物物种是在动物园里出生并长大的，因此很可能已经习惯了人类的存在。动物园游客通常是动物无法控制的环境因素，因而可能带来压力，不过有些物种似乎对游客数量的变化表现出很强的适应能力。",
+                "startSec": null,
+                "evidenceFor": [
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What did animal behaviour experts do according to the news report?",
+                "options": {
+                  "A": "They examined how visitors affected animal behaviour in zoos.",
+                  "B": "They studied when the best time to feed animals in public was.",
+                  "C": "They studied how animals adapted themselves to life in zoos.",
+                  "D": "They examined what behaviours indicated animal boredom."
+                },
+                "answer": "A",
+                "analysis": "答案为A)。They examined how visitors affected the behaviour of more than250 species in zoos的同义转述，故为答案。【干扰项排除】录音中仅提到在投喂时段动物行为的变化,并未研究投喂的最佳时间，故排除B)项；录音仅提录音仅提到重复性行为通常代表动物无聊，但并未提到专家研究了哪些行为表明动物感到无聊，故排除D项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：They examined how visitors affected the behaviour of more than250 species in zoos的同义转述，故为答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "根据新闻报道，动物行为专家做了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "录音中仅提到在投喂时段动物行为的变化,并未研究投喂的最佳时间，故排除B)项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "录音仅提录音仅提到重复性行为通常代表动物无聊，但并未提到专家研究了哪些行为表明动物感到无聊，故排除D项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "Why have some animal species likely become used to the presence of humans?",
+                "options": {
+                  "A": "They socialise with zookeepers as well as with each other.",
+                  "B": "They show good adaptability to living with humans.",
+                  "C": "They have been kept as pets by humans.",
+                  "D": "They have been born and raised in zoos."
+                },
+                "answer": "D",
+                "analysis": "答案为D)。句[4]提到,部分动物物种是在动物园中出生并长大的,因此很可能已经习惯了人类的存在。D)项是对录音中have been born and raised in zoos的原词复现，故为答案。【干扰项排除】录音仅提到在公众喂食时段，大象之间的社交互动显著增加，但并未提到与动物饲养员进行社交，且这也并非部分动物物种习惯人类存在的原因，故排除A）项；“良好的适应能力”是动物习惯人类存在的表现,并非其原因,故排除B)项；录音未提到动物被人类作为宠物饲养，故排除C)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：句[4]提到,部分动物物种是在动物园中出生并长大的,因此很可能已经习惯了人类的存在。D)项是对录音中have been born and raised in zoos的原词复现，故为答案。",
+                  "locate": "听力原文关键句（Q4 对应处）",
+                  "stemZh": "为什么部分动物物种很可能已经习惯了人类的存在？",
+                  "paraphrases": [
+                    {
+                      "source": "have been born and raised in zoos",
+                      "target": "选项 D",
+                      "note": "原词复现"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "录音仅提到在公众喂食时段，大象之间的社交互动显著增加，但并未提到与动物饲养员进行社交，且这也并非部分动物物种习惯人类存在的原因，故排除A）项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "与原文相反",
+                      "reason": "“良好的适应能力”是动物习惯人类存在的表现,并非其原因,故排除B)项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "录音未提到动物被人类作为宠物饲养，故排除C)项"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              534.4,
+              693.4
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Denver is suspending its popular electric bike incentive program. The program was launched in April. It allowed Denver residents to apply for $400 in government funds before buying an electric bike from a participating shop. Residents who met certain income qualifications could qualify for $1,200. More than 3,000 Denver residents applied for incentives within the first 3 weeks.",
+                "zh": "丹佛市正暂停其大受欢迎的电动自行车补贴计划。该项目于今年4月启动，允许丹佛居民在合作车行购买电动自行车前申请400美元政府补贴，符合特定收入标准的居民最高可获得1,200美元补贴。项目上线仅三周，就有超过3,000名丹佛居民提交了申请。",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The city then changed the program to limit the number of applications each month. On Monday, the city announced the pause. \"We're honored to be a part of transforming the way Denver wants to move around,\" said Grace Rink, Denver's chief climate officer. \"We exhausted 3 years, worth of funding in 6 months.\" The city said the program has put 4,400 electric bikes on the streets of Denver and invested $8.6 million into the local economy. The city has provided 2,200 incentives to lower-income residents that represent 68% of the program funding. The city expects to resume the program early next year. It also plans design changes to make participation easier and increase access to the program.",
+                "zh": "市政府随后调整了项目规则，限制每月的申请人数，并于周一宣布暂停该项目。“我们很荣幸能参与改变丹佛市民的出行方式，”丹佛市首席气候官格蕾丝·林克说，“我们在6个月内就用光了原定3年的资金。”市政府表示，该项目已在丹佛街头投放了4,400辆电动自行车，为当地经济注入860万美元，其中向低收入居民发放了2,200笔补贴，占项目资金的68%。该市预计明年年初恢复该项目，并计划优化设计以降低参与门槛、扩大惠及面。",
+                "startSec": null,
+                "evidenceFor": [
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What is Denver doing with its popular electric bike incentive program?",
+                "options": {
+                  "A": "Adjusting it.",
+                  "B": "Suspending it.",
+                  "C": "Reevaluating it.",
+                  "D": "Expanding it."
+                },
+                "answer": "B",
+                "analysis": "答案为B)。句[5]提到,丹佛市正暂停其深受欢迎的电动自行车激励项目。B)项是对录音中suspending的原词复现，故为答案。【干扰项排除】录音提到，市政府随后调整了该项目，限制每月申请人数,周一，市政府宣布暂停该项目，因此调整只是项目暂停前的临时操作,并非丹佛市的核心举措，故排除A)项；C)项和D)项在录音中未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：句[5]提到,丹佛市正暂停其深受欢迎的电动自行车激励项目。B)项是对录音中suspending的原词复现，故为答案。",
+                  "locate": "听力原文关键句（Q5 对应处）",
+                  "stemZh": "丹佛市对其深受欢迎的电动自行车激励项目采取了什么行动？",
+                  "paraphrases": [
+                    {
+                      "source": "suspending",
+                      "target": "选项 B",
+                      "note": "原词复现"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "与原文相反",
+                      "reason": "录音提到，市政府随后调整了该项目，限制每月申请人数,周一，市政府宣布暂停该项目，因此调整只是项目暂停前的临时操作,并非丹佛市的核心举措，故排除A)项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "C)项和D)项在录音中未提及，故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "C)项和D)项在录音中未提及，故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "How did the electric bike incentive program benefit residents?",
+                "options": {
+                  "A": "They could buy an electric bike for $400 in April.",
+                  "B": "They could buy their first electric bike at a discount.",
+                  "C": "They could enjoy free after-sale service for their purchase.",
+                  "D": "They could get $1,200 from government funds if they qualified."
+                },
+                "answer": "D",
+                "analysis": "答案为D)。句[6]提到,符合特定收入条件的居民可申领1200美元补助。D项是对录音中Residents who met certain income qualifications could qualify for $1,200 的同义转述,故为答案。【干扰项排除】400美元是政府补贴金额，不是电动自行车的售价，且四月份是项目上线的时间，并非指在四月份才能低价买车，故排除A）项；录音未提到人们可以以折扣价购入自己的第一辆电动自行车或享受免费售后服务，故排除B)项和C)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：句[6]提到,符合特定收入条件的居民可申领1200美元补助。D项是对录音中Residents who met certain income qualifications could qualify for $1,200 的同义转述,故为答案。",
+                  "locate": "听力原文关键句（Q6 对应处）",
+                  "stemZh": "电动自行车激励项目是如何造福居民的？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "与原文相反",
+                      "reason": "400美元是政府补贴金额，不是电动自行车的售价，且四月份是项目上线的时间，并非指在四月份才能低价买车，故排除A）项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "录音未提到人们可以以折扣价购入自己的第一辆电动自行车或享受免费售后服务，故排除B)项和C)项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "录音未提到人们可以以折扣价购入自己的第一辆电动自行车或享受免费售后服务，故排除B)项和C)项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What does the city of Denver expect to do early next year?",
+                "options": {
+                  "A": "Put 400 more electric bikes on its streets.",
+                  "B": "Increase the program funding by 8 percent.",
+                  "C": "Resume its electric bike incentive program.",
+                  "D": "Invest millions of dollars into the local economy."
+                },
+                "answer": "C",
+                "analysis": "答案为C)。句[7]提到,该市预计将于明年年初恢复该项目。C)项是对录音中resume the program的同义转述，故为答案。【干扰项排除】录音仅提到“已经投放了4400辆电动自行车”，但并未提到要“再投放400辆电动自行车”，故排除A)项；B)项在录音中未提及，故排除；录音提到，该计划“已经为当地经济注入860万美元”，但这是往年的成果,而不是明年的计划,故排除D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：句[7]提到,该市预计将于明年年初恢复该项目。C)项是对录音中resume the program的同义转述，故为答案。",
+                  "locate": "听力原文关键句（Q7 对应处）",
+                  "stemZh": "丹佛市预计明年年初要做什么？",
+                  "paraphrases": [
+                    {
+                      "source": "resume the program",
+                      "target": "选项 C",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "录音仅提到“已经投放了4400辆电动自行车”，但并未提到要“再投放400辆电动自行车”，故排除A)项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "B)项在录音中未提及，故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "与原文相反",
+                      "reason": "录音提到，该计划“已经为当地经济注入860万美元”，但这是往年的成果,而不是明年的计划,故排除D)项"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter On Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              693.4,
+              909.7
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Hey, Mike, what do you think of the museum you visited today?",
+                "zh": "嗨，迈克，你觉得今天参观的博物馆怎么样？",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Hey, Sue. The museum is great. Very interesting. They have loads of stuff there on display. The primitive tools early humans used tell a lot about their life, but my favorite is the coin collection. They have some coins that are over 2,000 years old.",
+                "zh": "嗨，苏。那家博物馆太棒了，特别有趣，展品非常丰富。早期人类使用的原始工具能让我们了解很多他们的生活，不过我最喜欢的还是古钱币收藏，有些硬币已经有两千多年历史了。",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "That sounds cool.",
+                "zh": "听起来真酷。",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Yeah, what did you do today?",
+                "zh": "是啊，你今天去哪儿玩了？",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Kathy and I just wandered through the old city centre. The streets are narrow but beautiful with plenty of charm. We saw the Trevi Fountain, which is in all the guidebooks.",
+                "zh": "凯茜和我去逛了老城区。那里的街道狭窄但非常漂亮，充满魅力。我们还去了所有旅游指南里都会提到的特雷维喷泉。",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "How do you like it?",
+                "zh": "你觉得怎么样？",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "It's very pretty, but it was overcrowded with tourists.",
+                "zh": "非常美，不过游客实在太多了。",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Yeah, well, it's crowded everywhere. It is August, after all, the busiest month of the year.",
+                "zh": "是啊，哪儿都人山人海。毕竟现在是八月，一年中最繁忙的旅游季。",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Yes, it's like the whole world is here on holiday, including us. What will you do tomorrow?",
+                "zh": "没错，感觉全世界的人都在这儿度假，包括我们在内。你明天打算做什么？",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I haven't decided yet. I was thinking of doing what you did today-wandering the old streets and taking pictures. I was also thinking of visiting the square with the Spanish steps.",
+                "zh": "我还没决定呢。我本来想做你今天做的事——逛逛老街、拍拍照，也想去看看那个有西班牙阶梯的广场。",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "What is that? I haven't heard of it.",
+                "zh": "那是什么地方？我没听说过。",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "It's a square where on one side, there are some very wide steps with flowers that go up to a church. It's also in all the tourist guidebooks. It's very famous and pretty. I was also thinking of seeing that tomorrow.",
+                "zh": "那是一个广场，一侧有非常宽阔的台阶，摆满鲜花，一直通向一座教堂。所有的旅游指南上也都有它，非常有名也很漂亮。我明天也打算去看看。",
+                "startSec": null,
+                "evidenceFor": [
+                  10
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "It sounds very nice. Do you mind if Kathy and I join you tomorrow?",
+                "zh": "听起来真不错。你介意明天凯茜和我一起加入你吗？",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Not at all. I spent the whole day today pretty much alone. Doing tourist stuff with others would be a welcome change.",
+                "zh": "一点也不介意。我今天几乎是一个人逛了一整天，和大家一起观光换换感觉挺好的。",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Let me ask her first, but I'm sure she'll be up for it.",
+                "zh": "我先问问她，不过我肯定她会乐意去的。",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "Whatexhibits does the man like best in the museum he visited?",
+                "options": {
+                  "A": "The coin collection.",
+                  "B": "The primitive tools",
+                  "C": "The ancient ornaments.",
+                  "D": "The 2,000-year-old clothes."
+                },
+                "answer": "A",
+                "analysis": "答案为A)。句[8]男士提到,但他最喜欢的还是硬币收藏。A)项是对录音中the coin collection的原词复现，故为答案。【干扰项排除】录音中男士仅提到原始工具是展品之一，并未提到这是他最喜欢的展品，故排除B)项；C)项在录音中未提及，故排除；录音中提到，有些古钱币已经有两千多年的历史，而不是男士喜欢有两千年历史的衣物，故排除D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：句[8]男士提到,但他最喜欢的还是硬币收藏。A)项是对录音中the coin collection的原词复现，故为答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "男士在参观的博物馆里最喜欢哪些展品?",
+                  "paraphrases": [
+                    {
+                      "source": "the coin collection",
+                      "target": "选项 A",
+                      "note": "原词复现"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "录音中男士仅提到原始工具是展品之一，并未提到这是他最喜欢的展品，故排除B)项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "C)项在录音中未提及，故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "与原文相反",
+                      "reason": "录音中提到，有些古钱币已经有两千多年的历史，而不是男士喜欢有两千年历史的衣物，故排除D)项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "What does the woman say about the old city centre?",
+                "options": {
+                  "A": "It is charming with narrow but beautiful streets.",
+                  "B": "It attracts visitors from every corner of the world.",
+                  "C": "It has flowers displayed around the Trevi Fountain.",
+                  "D": "It is more attractive than the pictures in guidebooks"
+                },
+                "answer": "A",
+                "analysis": "答案为A)。句[9]女士提到,街道狭窄却美丽,颇具魅力。A)项中的charming是对录音中charm的同义转述，narrow but beautiful是原词复现，故为答案。【干扰项排除】录音中仅提到男士和女士都认为老城区游客太多了，但女士并未提到她认为老城区吸引着来自世界各地的游客，故排除B)项；录音中提到摆放着鲜花的是带有西班牙阶梯的广场，而非特雷维喷泉，C)项与录音内容不符，故排除；录音中并未对比实景和旅游指南中的图片,D)项属于无中生有，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：句[9]女士提到,街道狭窄却美丽,颇具魅力。A)项中的charming是对录音中charm的同义转述，narrow but beautiful是原词复现，故为答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "关于老城区,女士说了什么？",
+                  "paraphrases": [
+                    {
+                      "source": "charm",
+                      "target": "charming",
+                      "note": "同义替换"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "录音中仅提到男士和女士都认为老城区游客太多了，但女士并未提到她认为老城区吸引着来自世界各地的游客，故排除B)项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "与原文相反",
+                      "reason": "录音中提到摆放着鲜花的是带有西班牙阶梯的广场，而非特雷维喷泉，C)项与录音内容不符，故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "录音中并未对比实景和旅游指南中的图片,D)项属于无中生有，故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "What does the man say about the square with the Spanish steps?",
+                "options": {
+                  "A": "It is covered with wild grass.",
+                  "B": "It is very famous and pretty.",
+                  "C": "It is located away from an old church.",
+                  "D": "It is surrounded by Spanish-style houses."
+                },
+                "answer": "B",
+                "analysis": "答案为B)。句[10]男士提到，它非常著名且十分美丽。B)项是对录音中It is very famous and pretty的原词复现，故为答案。【干扰项排除】A)项和D)项在录音中未提及,故排除；录音中仅提到广场一侧有宽阔的台阶，可通向教堂，而非广场距离教堂很远，故排除C)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：句[10]男士提到，它非常著名且十分美丽。B)项是对录音中It is very famous and pretty的原词复现，故为答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "关于带有西班牙阶梯的广场，男士说了什么？",
+                  "paraphrases": [
+                    {
+                      "source": "It is very famous and pretty",
+                      "target": "选项 B",
+                      "note": "原词复现"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "A)项和D)项在录音中未提及,故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "与原文相反",
+                      "reason": "录音中仅提到广场一侧有宽阔的台阶，可通向教堂，而非广场距离教堂很远，故排除C)项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "A)项和D)项在录音中未提及,故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "What does the woman say she is going to do first?",
+                "options": {
+                  "A": "Ask Kathy what her plan is.",
+                  "B": "Tell Kathy Mike will join them.",
+                  "C": "Ask Kathy if she'd like to see the square.",
+                  "D": "Tell Kathy Mike would like to have a change."
+                },
+                "answer": "C",
+                "analysis": "答案为C)。录音中男士提到自己明天打算去参观带有西班牙阶梯的广场，随后女士询问自己与凯茜是否能够同行，并在句11表示，要先问问凯茜，但自己相信她一定会同意的。由此可知，女士会先询问凯茜是否想参观这个广场，C)项是对录音内容的同义转述，故为答案。【干扰项排除】女士首先要做的是询问凯茜是否想参观这个广场，并非询问凯茜的计划是什么，A)项与录音内容不符，故排除；录音中是女士和凯茜想要加入迈克的行程，并非告知凯茜迈克会加入她们，故排除B)项；D)项在录音中未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：录音中男士提到自己明天打算去参观带有西班牙阶梯的广场，随后女士询问自己与凯茜是否能够同行，并在句11表示，要先问问凯茜，但自己相信她一定会同意的。由此可知，女士会先询问凯茜是否想参观这个广场，C)项是对录音内容的同义转述，故为答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "女士说她打算首先做什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "与原文相反",
+                      "reason": "女士首先要做的是询问凯茜是否想参观这个广场，并非询问凯茜的计划是什么，A)项与录音内容不符，故排除"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "与原文相反",
+                      "reason": "录音中是女士和凯茜想要加入迈克的行程，并非告知凯茜迈克会加入她们，故排除B)项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "D)项在录音中未提及，故排除"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              909.7,
+              1100.9
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Can you give me advice about being successful at a new job? I start mine next week.",
+                "zh": "你能给我一些在新工作中取得成功的建议吗？我下周就要入职了。",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Sure. It's important not to undermine the significance of the first few days of your job, since this is the best time to create a solid first impression.",
+                "zh": "当然可以。千万不要低估入职头几天的重要性，因为那是建立良好第一印象的最佳时机。",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "That's a good point. I'll need to collaborate with my co-workers, and I'm very aware of just how important others are for my success at work.",
+                "zh": "说得很有道理。我需要和同事们协作，我也深知他人对我在工作上取得成功有多重要。",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "It's also important to understand your role thoroughly to gain a comprehensive picture of your job. The most important thing for you to do at first is to understand your role from multiple perspectives.",
+                "zh": "同样重要的是，要全面彻底地理解自己的岗位职责，对工作有整体把握。你一开始最该做的事就是从多个角度去理解自己的角色。",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Why is that?",
+                "zh": "为什么呢？",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well, what you do at work is not just limited to your job description. You need to consider how your work relates to other people within the organization.",
+                "zh": "因为你在工作中做的事并不仅限于职位说明书上的条款，你还需要思考自己的工作如何与公司里的其他人产生关联。",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Oh, right. So, for example, certain reports that I create at the end of the month may be used by a team in another department.",
+                "zh": "哦，明白了。打个比方，我月底做的某些报表可能会被其他部门的团队拿去使用。",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "That's right. And in that respect, it's also important to learn about the business to see the big picture.",
+                "zh": "正是如此。从这个角度来说，了解公司业务以看清大局同样很重要。",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "You mean like knowing about the history of the company?",
+                "zh": "你是说比如了解公司的发展历史吗？",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Kind of, but more like knowing the details of the products and services that the company exists to deliver. Learning about the business will give you a chance to understand how your role fits into the bigger picture.",
+                "zh": "有点类似，但更重要的是了解公司赖以生存的产品和服务细节。了解业务能让你看清自己的岗位如何融入公司整体大局。",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Okay. I'm feeling a bit uneasy about meeting my boss as well.",
+                "zh": "好的。另外，我对和老板见面也觉得有点紧张不安。",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "That's to be expected. However, it's crucial that you get to know the people who have decision-making authority to gain insight regarding how the business is run and decisions are made.",
+                "zh": "这很正常。不过，去认识那些拥有决策权的人非常关键，这能帮助你深入了解公司的运营方式以及决策是如何制定的。",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Great advice. Thanks!",
+                "zh": "太棒的建议，谢谢你！",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "What advice does the man want to get from the woman?",
+                "options": {
+                  "A": "How to fit into the bigger picture.",
+                  "B": "How to get on with colleagues.",
+                  "C": "How to create a solid first impression",
+                  "D": "How to succeed in a new job."
+                },
+                "answer": "D",
+                "analysis": "答案为D)。句[12]男士提到,您能给我一些在新工作中取得成功的建议吗？D)项是对录音中being successful at a new job的同义转述，故为答案。细节信息，并非男士想要获取建议的核心出发点，故均排除；B)项在录音中未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：句[12]男士提到,您能给我一些在新工作中取得成功的建议吗？D)项是对录音中being successful at a new job的同义转述，故为答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "男士想从女士那里得到什么建议?",
+                  "paraphrases": [
+                    {
+                      "source": "being successful at a new job",
+                      "target": "选项 D",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What does the woman say is the most important thing for the man to do at first?",
+                "options": {
+                  "A": "Get familiar with all the details of his job description.",
+                  "B": "Learn about the relations within the organization.",
+                  "C": "Recognize his own limitations and weaknesses.",
+                  "D": "Understand his role from various perspectives."
+                },
+                "answer": "D",
+                "analysis": "答案为D)。句[13]女士提到,你首先要做的最重要的事是从多个角度理解自身的职责。D)项是对录音中understand your role from multiple perspectives的同义转述，故为答案。【干扰项排除】录音中女士提到，你在工作中的任务并不仅限于职位描述中所列出的职责，故排除A)项；录音中女士提到男士要思考自己的工作如何与组织内的其他成员产生关联，而不是了解组织内部的关系，故排除B项;C)项在录音中未提及,故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：句[13]女士提到,你首先要做的最重要的事是从多个角度理解自身的职责。D)项是对录音中understand your role from multiple perspectives的同义转述，故为答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "女士认为男士首先要做的最重要的事是什么？",
+                  "paraphrases": [
+                    {
+                      "source": "understand your role from multiple perspectives",
+                      "target": "选项 D",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "录音中女士提到，你在工作中的任务并不仅限于职位描述中所列出的职责，故排除A)项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "与原文相反",
+                      "reason": "录音中女士提到男士要思考自己的工作如何与组织内的其他成员产生关联，而不是了解组织内部的关系，故排除B项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "C)项在录音中未提及,故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "What does the man say he is feeling a bit uneasy about?",
+                "options": {
+                  "A": "Learning history.",
+                  "B": "Meeting his boss.",
+                  "C": "Creating reports for other departments to use.",
+                  "D": "Leaving his coworkers in the present company."
+                },
+                "answer": "B",
+                "analysis": "答案为B)。句[14]男士提到,他对与上司见面也略感不安。B)项是对录音中meeting和 boss 的原词复现，故为答案。【干扰项排除】录音中提到，学习历史是了解公司业务结构的方法之一，并不是男士感到不安的事情，故排除A)项；录音中男士提到，自己每月末制作的某些报告可能会被其他部门的团队使用，但这并不是男士感到不安的事，故排除C)项；D)项在录音中未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：句[14]男士提到,他对与上司见面也略感不安。B)项是对录音中meeting和 boss 的原词复现，故为答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "男士表示自己对什么事略感不安？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "录音中提到，学习历史是了解公司业务结构的方法之一，并不是男士感到不安的事情，故排除A)项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "干扰项",
+                      "reason": "录音中男士提到，自己每月末制作的某些报告可能会被其他部门的团队使用，但这并不是男士感到不安的事，故排除C)项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "D)项在录音中未提及，故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What does the woman suggest the man do to gain insight about the running of the business?",
+                "options": {
+                  "A": "Get to know the decision-makers.",
+                  "B": "Acquire decision-making authority.",
+                  "C": "Promote its products and services",
+                  "D": "Observe its overall management."
+                },
+                "answer": "A",
+                "analysis": "答案为A)。句[15]女士提到，深人了解拥有决策权的人至关重要，这能帮你深人了解企业的运营方式及决策制定过程。A)项是对录音中get to know the people who have decision-making authority的同义转述，故为答案。【干扰项排除】录音中女士建议男士要了解那些拥有决策权的人,而不是让男士获得决策权,故排除B)项;C)项和D)项在录音中均未提及,故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：句[15]女士提到，深人了解拥有决策权的人至关重要，这能帮你深人了解企业的运营方式及决策制定过程。A)项是对录音中get to know the people who have decision-making authority的同义转述，故为答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "女士建议男士做什么以深入了解企业运营？",
+                  "paraphrases": [
+                    {
+                      "source": "get to know the people who have decision-making authority",
+                      "target": "选项 A",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "与原文相反",
+                      "reason": "录音中女士建议男士要了解那些拥有决策权的人,而不是让男士获得决策权,故排除B)项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "C)项和D)项在录音中均未提及,故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "C)项和D)项在录音中均未提及,故排除"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              1100.9,
+              1309.1
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Contrary to popular belief, consumers aren't as smart as they like to believe. Many consumers report comparing multiple competing brands and prices when evaluating a purchase. However, research indicates that this is not actually the case. What consumers really think or feel often contradicts what they say. A big reason is that they are driven by unconscious urges, the biggest of which is emotion. Emotion is what really drives the purchasing behaviors and also decision-making in general. Good marketers keep in mind this important fact all the time. And examples of emotion-based campaigns are everywhere. Think for a moment, what is actually being sold in most marketing campaigns? Luxury goods target our feelings of self-worth, acceptance, and status in the world. Communication devices excite us by offering a connection to friends, family, and a broader network of people.",
+                "zh": "与普遍看法相反，消费者其实并没有自己想象的那么精明。许多消费者声称在决定购买前会比较多个竞争品牌和价格，但研究表明事实并非如此。消费者真实的想法或感受往往与他们嘴上说的相矛盾，一个重要原因是他们受无意识冲动驱动，而其中最大的驱动力就是情感。情感才是真正左右购买行为乃至日常决策的因素。优秀的营销人员时刻牢记这一重要事实，以情感为导向的营销活动随处可见。不妨想一想，大多数营销活动真正在卖什么？奢侈品瞄准的是我们对自我价值、认同感和社会地位的渴望；通信设备则通过让我们与亲友及更广泛的人际网络保持联系而令我们兴奋。",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "And many other products, such as rings, target emotions related to love and relationships. As marketers, we should focus on the features of the product, but we must also sell the lifestyle and the feeling. The key is to highlight the emotional response a consumer will have by using the product.",
+                "zh": "还有许多其他产品——比如戒指——瞄准的是与爱情和亲密关系相关的情感。作为营销人员，我们固然要关注产品特性，但也必须同时推销生活方式和使用感受，关键在于突出消费者使用产品时会产生的情感共鸣。",
+                "startSec": null,
+                "evidenceFor": [
+                  18
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "To achieve the highest emotional response, we should target our consumer through many different senses. A lot of what drives consumers is subconscious behavior. But this isn't a bad thing. There's nothing manipulative about helping consumers achieve desired states of emotion.",
+                "zh": "为了唤起最强烈的情感反应，我们应该通过多种感官去触达消费者。驱动消费者的很大一部分因素是潜意识行为，但这并非坏事——帮助消费者达到理想的情绪状态本身并无任何操纵之意。",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What does research indicate about many consumers when they evaluate a purchase?",
+                "options": {
+                  "A": "They do not tell marketers their feeling about a product.",
+                  "B": "They do not compare competing brands and prices.",
+                  "C": "They are not hesitant to contradict themselves.",
+                  "D": "They are not sure what they really like to buy."
+                },
+                "answer": "B",
+                "analysis": "答案为B)。句[16]提到,许多消费者表示在评估购买时会比较多个竞争品牌及价格。然而,研究表明事实并非如此。消费者的实际想法或感受往往与其陈述内容相矛盾。B)项是对录音内容的概括转述，故为答案。【干扰项排除】A)项和D)项在录音中未提及,故排除；录音中仅提到消费者的实际想法或感受往往与其言辞相，而不是消费者会自相矛盾，故排除C)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：句[16]提到,许多消费者表示在评估购买时会比较多个竞争品牌及价格。然而,研究表明事实并非如此。",
+                  "locate": "听力原文关键句（Q16 对应处）",
+                  "stemZh": "研究表明，许多消费者在评估购买时会怎样？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "A)项和D)项在录音中未提及,故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "与原文相反",
+                      "reason": "录音中仅提到消费者的实际想法或感受往往与其言辞相，而不是消费者会自相矛盾，故排除C)项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "A)项和D)项在录音中未提及,故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What do good marketers keep in mind all the time?",
+                "options": {
+                  "A": "Consumers are often attracted by new products.",
+                  "B": "Consumers tend to make decisions on the spot.",
+                  "C": "Consumers find it hard to resist temptation",
+                  "D": "Consumers are actually driven by emotion."
+                },
+                "answer": "D",
+                "analysis": "答案为D)。句[17]提到,情感才是真正驱动购买行为及整体决策的关键因素。优秀的营销人员始终牢记这一重要事实。D)项是对录音中Emotion is what really drives the purchasing behaviors的同义转述，故为答案。【干扰项排除】A)项、B)项和C)项在录音中均未提及,故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：句[17]提到,情感才是真正驱动购买行为及整体决策的关键因素。优秀的营销人员始终牢记这一重要事实。",
+                  "locate": "听力原文关键句（Q17 对应处）",
+                  "stemZh": "优秀的营销人员始终牢记什么？",
+                  "paraphrases": [
+                    {
+                      "source": "Emotion is what really drives the purchasing behaviors",
+                      "target": "选项 D",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "A)项、B)项和C)项在录音中均未提及,故排除"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "A)项、B)项和C)项在录音中均未提及,故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "A)项、B)项和C)项在录音中均未提及,故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What should marketers do besides stressing the features of a product?",
+                "options": {
+                  "A": "Draw consumers' attention to the luxury goods symbolizing quality life.",
+                  "B": "Leave consumers the impression they are doing nothing manipulative.",
+                  "C": "Highlight the emotional response it will trigger in the consumer.",
+                  "D": "Remind consumers of the wide connections it can help to build."
+                },
+                "answer": "C",
+                "analysis": "答案为C)。句[18]提到,作为营销人员，我们应重点关注产品的特点，同时也要推销生活方式与使用感受。关键在于突出消费者使用该产品时会产生的情感反应。C)项是对录音中highlight the emotional response a consumer will have by using the product的同义转述，故为答案。【干扰项排除】A)项在录音中未提及，故排除；录音末尾提到，帮助消费者达到理想的情绪状态本身并不具有操纵性，而不是要给消费者留下并未操纵的印象，故排除B)项；录音中说的是通信设备帮助与亲友及更广泛的人群联系，而这并非是所有产品的作用,D)项表述有误，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：句[18]提到,作为营销人员，我们应重点关注产品的特点，同时也要推销生活方式与使用感受。关键在于突出消费者使用该产品时会产生的情感反应。",
+                  "locate": "听力原文关键句（Q18 对应处）",
+                  "stemZh": "除了强调产品的特点外，营销人员还应该做什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "A)项在录音中未提及，故排除"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "与原文相反",
+                      "reason": "录音末尾提到，帮助消费者达到理想的情绪状态本身并不具有操纵性，而不是要给消费者留下并未操纵的印象，故排除B)项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "与原文相反",
+                      "reason": "录音中说的是通信设备帮助与亲友及更广泛的人群联系，而这并非是所有产品的作用,D)项表述有误，故排除"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1309.1,
+              1484.9
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Plastics have for years been used to make nearly everything that surrounds us, but along the way they escaped the confines of packaging and objects and settled in the environment, the food we eat and the air we breathe. Americans are consuming and breathing in a lot of plastic. Based on available data, Americans take in an estimated 74,000 to 121,000 microplastic particles every year.",
+                "zh": "多年来，塑料被用来制造我们身边的几乎一切物品，但在此过程中，它们突破了包装与制品的边界，进入自然环境、我们吃的食物以及呼吸的空气中。美国人正在摄入并吸入大量塑料。根据现有数据，美国人每年估计会摄入74,000至121,000颗微塑料颗粒。",
+                "startSec": null,
+                "evidenceFor": [
+                  19
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "However, scientists believe the true number is probably much higher because for some likely sources of microplastics, there was no strong data available. Microplastics get into food and air in several ways. Many start off as part of larger plastic objects, which over time fragment into smaller and smaller pieces until they become tiny, 5 millimeters or less in diameter.",
+                "zh": "不过，科学家认为真实数字可能要高得多，因为某些潜在的微塑料来源目前尚无可靠数据。微塑料通过多种途径进入食物和空气：许多最初只是较大塑料制品的一部分，随着时间推移不断碎裂成越来越小的碎片，直到变成直径不超过5毫米的微小颗粒。",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "They are breathed in or consumed by animals that then become our food. The particles float through the air until people breathe them in. They also settle on the food that people eat. Data shows that for Americans, air, bottled water and seafood were the biggest sources for breathed in or consumed microplastics. Added sugars accounted for less, and salts, tap water and beer contributed minimal amounts. These estimates are conservative. The included foods only make up about 15% of the average American diet. It's not yet known how much plastic is contained in the remaining 85% of the typical diet.",
+                "zh": "它们会被动物吸入或吞食，而这些动物随后又成为我们的食物；颗粒也会漂浮在空气中被人类吸入，或者附着在人们食用的食物表面。数据显示，对美国人而言，空气、瓶装水和海鲜是吸入或摄入微塑料的最大来源；添加糖占比次之，而盐、自来水和啤酒的占比微乎其微。这些估算其实还很保守，因为纳入统计的食物只占普通美国人日常饮食的约15%，目前尚不清楚其余85%的典型饮食中究竟含有多少塑料。",
+                "startSec": null,
+                "evidenceFor": [
+                  20,
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What does the passage say about Americans?",
+                "options": {
+                  "A": "They are taking in a lot of plastic.",
+                  "B": "They are polluting the environment.",
+                  "C": "They consume much processed food.",
+                  "D": "They make everything with plastics."
+                },
+                "answer": "A",
+                "analysis": "答案为A)。句[19]提到,美国人正在摄人以及吸入大量塑料。A)项是对录音中consuming and breathing in a lot of plastic 的同义转述,故为答案。【干扰项排除】录音中仅提到塑料渗透到环境中，而不是美国人正在污染环境，B)项属于张冠李戴，故排除；C)项在录音中未提及，故排除；录音中提到，塑料被广泛用于制造我们周围几乎所有的物品，而非美国人用塑料制造一切,故排除D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：句[19]提到,美国人正在摄人以及吸入大量塑料。A)项是对录音中consuming and breathing in a lot of plastic 的同义转述,故为答案。",
+                  "locate": "听力原文关键句（Q19 对应处）",
+                  "stemZh": "关于美国人，篇章讲述了什么？",
+                  "paraphrases": [
+                    {
+                      "source": "consuming and breathing in a lot of plastic",
+                      "target": "选项 A",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "与原文相反",
+                      "reason": "录音中仅提到塑料渗透到环境中，而不是美国人正在污染环境，B)项属于张冠李戴，故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "C)项在录音中未提及，故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "与原文相反",
+                      "reason": "录音中提到，塑料被广泛用于制造我们周围几乎所有的物品，而非美国人用塑料制造一切,故排除D)项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What counted as the biggest sources for Americans breathing in or consuming microplastics?",
+                "options": {
+                  "A": "Beer, salts and added sugars.",
+                  "B": "Tap water and take-away food.",
+                  "C": "Food packages and plastic bags.",
+                  "D": "Air, bottled water and seafood."
+                },
+                "answer": "D",
+                "analysis": "答案为D)。句[20]提到,数据显示,对美国人而言,空气、瓶装水和海鲜是吸入或摄入微塑料的最大来源。D)项是对录音中air，bottled water and seafood的原词复现，故为答案。【干扰项排除】录音中提到,添加糖所占比例较低，且盐类、自来水和啤酒的贡献量极小，A)项和B)项与录音内容相悸，故排除；C)项在录音中均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：句[20]提到,数据显示,对美国人而言,空气、瓶装水和海鲜是吸入或摄入微塑料的最大来源。D)项是对录音中air，bottled water and seafood的原词复现，故为答案。",
+                  "locate": "听力原文关键句（Q20 对应处）",
+                  "stemZh": "美国人吸入或摄入微塑料的最大来源是什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "录音中提到,添加糖所占比例较低，且盐类、自来水和啤酒的贡献量极小，A)项和B)项与录音内容相悸，故排除"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "录音中提到,添加糖所占比例较低，且盐类、自来水和啤酒的贡献量极小，A)项和B)项与录音内容相悸，故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "C)项在录音中均未提及，故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What does the passage say is still unknown?",
+                "options": {
+                  "A": "How much plastic there is in the remaining 85% of Americans' typical diet.",
+                  "B": "What measures can be taken to prevent plastic objects from fragmenting",
+                  "C": "What harm microplastics may actually do to the average Americans.",
+                  "D": "How many ways there are for microplastics to get into food and air."
+                },
+                "answer": "A",
+                "analysis": "答案为A)。句[21]提到,目前尚不清楚典型饮食中其余85%包含多少塑料。A)项是对录音中how much plastic is contained in the remaining 85%of the typical diet的同义转述，故为答案。气中，但并未提到有多少种方式，故排除D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：句[21]提到,目前尚不清楚典型饮食中其余85%包含多少塑料。A)项是对录音中how much plastic is contained in the remaining 85%of the typical diet的同义转述，故为答案。",
+                  "locate": "听力原文关键句（Q21 对应处）",
+                  "stemZh": "篇章提到什么内容尚不清楚？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1484.9,
+              1690.7
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "People looking to stay well as they age may want to adopt a pet animal, according to new data from the University of Michigan National Poll on Healthy Aging. For the survey, researchers polled about 2,000 US adults from ages 50 to 80. 55% said they owned at least one pet. Dogs were the most common pet, followed by cats. But whatever the type of animal, the vast majority of owners said their pets boosted their mental and physical health. Nearly 90% of older pet owners said their animals helped them enjoy life and feel loved. Roughly 80% said their pets reduced stress, and almost three quarters said their pets provided a sense of purpose. However, people did report a few disadvantages to pet ownership.",
+                "zh": "密歇根大学全国健康老龄化民调的最新数据显示，希望随着年龄增长保持健康的人或许可以考虑领养一只宠物。这项调查走访了约2,000名50至80岁的美国成年人。55%的受访者表示自己至少养了一只宠物，狗是最常见的宠物，其次是猫。但无论养什么动物，绝大多数主人都表示宠物促进了他们的身心健康：近90%的老年养宠者称宠物帮他们享受生活、感受到被爱；约80%表示宠物减轻了压力；近四分之三表示宠物赋予了他们生活的目标感与使命感。不过，人们也确实提到养宠物的一些缺点。",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23,
+                  24
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "These included difficulty traveling and financial strains. 6% of pet owners said they'd fallen or injured themselves as a result of having a pet. Still, plenty of research has shown that just about anyone can benefit from their pet since animals can lower stress, reduce symptoms of depression and anxiety, and encourage physical activity. The new poll suggests that pet ownership may be especially beneficial for older adults, given how common loneliness and social isolation are within this age group. Human social support comes with a host of health benefits: less stress, lower rates of long-term disease, and more. And research shows that interacting with pets can bring many of the same benefits.",
+                "zh": "这些缺点包括出行不便和经济压力，还有6%的养宠者表示曾因养宠物而摔倒或受伤。尽管如此，大量研究表明几乎任何人都能从宠物身上受益，因为动物能缓解压力、减轻抑郁和焦虑症状并促进身体活动。这项新民调指出，鉴于孤独与社交孤立在老年群体中非常普遍，养宠物对老年人尤其有益。人与人之间的社会支持能带来诸多健康益处，如压力更低、慢性病发病率更低等，而研究表明与宠物互动也能带来许多同样的益处。",
+                "startSec": null,
+                "evidenceFor": [
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What did over half of the respondents say inthe survey?",
+                "options": {
+                  "A": "They planned to adopt a pet animal.",
+                  "B": "They kept not only a dog but a cat.",
+                  "C": "They had at least one pet.",
+                  "D": "They liked cats more than dogs."
+                },
+                "answer": "C",
+                "analysis": "答案为C)。句[22]提到,55%的受访者表示他们至少养了一只宠物。C)项是对录音中they owned at least one pet的同义转述，故为答案。【干扰项排除】录音中说的是55%的受访者表示他们至少养了一只宠物，并非打算领养一只宠物，A)项与录音内容不符，故排除；录音中并未提到受访者同时养狗和猫，故排除B)项；录音中并未比较受访者对猫狗的喜爱程度，故排除D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：句[22]提到,55%的受访者表示他们至少养了一只宠物。C)项是对录音中they owned at least one pet的同义转述，故为答案。",
+                  "locate": "听力原文关键句（Q22 对应处）",
+                  "stemZh": "超半数受访者在调查中说了什么？",
+                  "paraphrases": [
+                    {
+                      "source": "they owned at least one pet",
+                      "target": "选项 C",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "与原文相反",
+                      "reason": "录音中说的是55%的受访者表示他们至少养了一只宠物，并非打算领养一只宠物，A)项与录音内容不符，故排除"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "录音中并未提到受访者同时养狗和猫，故排除B)项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "录音中并未比较受访者对猫狗的喜爱程度，故排除D)项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What did most older pet owners in the survey say their pets provided?",
+                "options": {
+                  "A": "A sense of pride.",
+                  "B": "A sense of duty.",
+                  "C": "A sense of purpose.",
+                  "D": "A sense of security."
+                },
+                "answer": "C",
+                "analysis": "答案为C)。句[23]提到,近四分之三的受访者表示,他们的宠物提供了一种使命感。C)项是对录音中a sense of purpose的原词复现，故为答案。【干扰项排除】A)项、B)项和D)项在录音中均未提及,故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：句[23]提到,近四分之三的受访者表示,他们的宠物提供了一种使命感。C)项是对录音中a sense of purpose的原词复现，故为答案。",
+                  "locate": "听力原文关键句（Q23 对应处）",
+                  "stemZh": "调查中大多数年长的宠物主人表示他们的宠物提供了什么？",
+                  "paraphrases": [
+                    {
+                      "source": "a sense of purpose",
+                      "target": "选项 C",
+                      "note": "原词复现"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "A)项、B)项和D)项在录音中均未提及,故排除"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "A)项、B)项和D)项在录音中均未提及,故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "A)项、B)项和D)项在录音中均未提及,故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "What does the passage say people did report in the survey?",
+                "options": {
+                  "A": "A few problems with keeping big animals.",
+                  "B": "Some disadvantages related to pet ownership",
+                  "C": "A few cases of getting attacked by pet animals",
+                  "D": "Some conflicts with neighbors due to pet keeping."
+                },
+                "answer": "B",
+                "analysis": "答案为B)。句[24]提到,然而，人们确实报告了饲养宠物的一些缺点。B)项是对录音中a few disadvantages to pet ownership的同义转述，故为答案。【干扰项排除】录音中提到，饲养宠物存在一些缺点，但并未特指饲养大型动物，A)项缩小范围，故排除；录音中提到,6%的养宠者表示，自己因为饲养宠物摔倒或者受伤，而非宠物主动袭击，故排除C)项；D)项在录音中未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：句[24]提到,然而，人们确实报告了饲养宠物的一些缺点。B)项是对录音中a few disadvantages to pet ownership的同义转述，故为答案。",
+                  "locate": "听力原文关键句（Q24 对应处）",
+                  "stemZh": "篇章提到人们确实在调查中报告了哪些内容？",
+                  "paraphrases": [
+                    {
+                      "source": "a few disadvantages to pet ownership",
+                      "target": "选项 B",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "片面/答非所问",
+                      "reason": "录音中提到，饲养宠物存在一些缺点，但并未特指饲养大型动物，A)项缩小范围，故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "与原文相反",
+                      "reason": "录音中提到,6%的养宠者表示，自己因为饲养宠物摔倒或者受伤，而非宠物主动袭击，故排除C)项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "D)项在录音中未提及，故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What does research show interacting with pets can do?",
+                "options": {
+                  "A": "Reduce as many symptoms of depression as medical help.",
+                  "B": "Improve people's health as much as physical activities.",
+                  "C": "Lower older people's stress as effectively as exercising.",
+                  "D": "Bring many of the same benefits as human social support."
+                },
+                "answer": "D",
+                "analysis": "答案为D)。句[25]提到,人类社会支持能带来诸多健康益处：减轻压力、降低长期疾病的发病率等。研究还表明，与宠物互动可带来类似的诸多益处。D)项是对录音信息的概括转述，故为答案。【干扰项排除】录音中并未将与宠物互动的作用和医疗、体育、锻炼等内容进行对比,故排除A)项、B)项和C)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：句[25]提到,人类社会支持能带来诸多健康益处：减轻压力、降低长期疾病的发病率等。研究还表明，与宠物互动可带来类似的诸多益处。",
+                  "locate": "听力原文关键句（Q25 对应处）",
+                  "stemZh": "研究表明与宠物互动能带来哪些好处？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "录音中并未将与宠物互动的作用和医疗、体育、锻炼等内容进行对比,故排除A)项、B)项和C)项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "录音中并未将与宠物互动的作用和医疗、体育、锻炼等内容进行对比,故排除A)项、B)项和C)项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "干扰项",
+                      "reason": "录音中并未将与宠物互动的作用和医疗、体育、锻炼等内容进行对比,故排除A)项、B)项和C)项"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "One of the biggest controversies over the Industrial Revolution is how it affected the working class. The oldest debates were over whether the standards of living rose or fell. Those that believed they fell claimed that the capitalists {{26}} every ounce of surplus they could from the working class. Those that believed the standards of living rose claimed that the environment was consumer-friendly, with more and more goods {{27}} to the working class every year.\n\nToday's historians agree that overall, the standards of living {{28}} They do not agree, however, on when this improvement {{29}} \n\nIn an effort to solve this controversy, historians have attempted to define {{30}} what \"standard of living\" means. They all seem to agree that it should mean happiness, but happiness is impossible to measure. Instead, historians {{31}} use \"real income\" as the measure for the standards of living. Real income is money {{32}} and then adjusted according to the cost of living. However, it does not take into account unemployment, pollution, health, life expectancy, or free time.\n\nAfter {{33}} debate and analysis of the average income, historians have agreed to disagree on whether there was rapid or slow economic growth during the Industrial Revolution. Instead, they have decided to {{34}} how the Industrial Revolution was affected by other events. They have determined that the Industrial Revolution had an overall positive {{35}}, but it quite possibly was neutralized by negative events such as wars, high taxes, and rapid population growth.",
+      "passageZh": "工业革命最大的争议是它如何影响了工人阶级。最早的争论集中在生活水平是上升还是下降。认为生活水平下降的一方声称，资本家从工人阶级身上榨取了每一盎司能获得的剩余价值；而认为生活水平提高的一方则指出，当时的社会环境对消费者有利，工人阶级每年都能获得越来越多的商品。\n\n如今的历史学家普遍认为，总体而言，生活水平提高了。但他们对于这种提高究竟发生在何时仍存在分歧。存在分歧。\n\n为了解决这一争议，历史学家试图准确界定“生活水平”的含义。他们似乎都同意这应指幸福感，但幸福感却无法衡量。因此，历史学家通常以“实际收入”作为衡量生活水平的指标。实际收入是指扣除生活成本后的实际所得。然而,这种方法并未考虑失业、污染、健康状况、预期寿命以及闲暇时间等因素。\n\n在对平均收入进行了令人疲惫不堪的讨论和分析后，历史学家就工业革命期间经济增长是快速还是缓慢的问题无法达成共识。但他们决定说明工业革命是如何受到其他事件影响的。他们认为，工业革命总体上产生了积极影响，但这可能被战争、高税收以及人口快速增长等负面因素所抵消。",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "available",
+          "pos": "adj.",
+          "meaning": "可获得的，可购得的"
+        },
+        {
+          "letter": "B",
+          "word": "deteriorating",
+          "pos": "v.",
+          "meaning": "恶化，退化"
+        },
+        {
+          "letter": "C",
+          "word": "earned",
+          "pos": "v.",
+          "meaning": "挣得，赚得"
+        },
+        {
+          "letter": "D",
+          "word": "effect",
+          "pos": "n.",
+          "meaning": "影响,效果"
+        },
+        {
+          "letter": "E",
+          "word": "enhance",
+          "pos": "v.",
+          "meaning": "提高，增强"
+        },
+        {
+          "letter": "F",
+          "word": "exactly",
+          "pos": "adv.",
+          "meaning": "准确地，精确地"
+        },
+        {
+          "letter": "G",
+          "word": "exhausting",
+          "pos": "v.",
+          "meaning": "使筋疲力尽，使疲惫不堪"
+        },
+        {
+          "letter": "H",
+          "word": "experience",
+          "pos": "n./v.",
+          "meaning": "经验；经历"
+        },
+        {
+          "letter": "I",
+          "word": "increased",
+          "pos": "v.",
+          "meaning": "增加；提高"
+        },
+        {
+          "letter": "J",
+          "word": "interpret",
+          "pos": "v.",
+          "meaning": "诠释，说明，解释"
+        },
+        {
+          "letter": "K",
+          "word": "occurred",
+          "pos": "v.",
+          "meaning": "发生，出现"
+        },
+        {
+          "letter": "L",
+          "word": "peculiar",
+          "pos": "adj.",
+          "meaning": "奇怪的,不寻常的"
+        },
+        {
+          "letter": "M",
+          "word": "probably",
+          "pos": "adv.",
+          "meaning": "很可能，大概"
+        },
+        {
+          "letter": "N",
+          "word": "squeezed",
+          "pos": "v.",
+          "meaning": "榨取,勒索"
+        },
+        {
+          "letter": "O",
+          "word": "typically",
+          "pos": "adv.",
+          "meaning": "通常，一般"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "N",
+          "analysis": "答案为N）squeezed（v.榨取,勒索）【语法分析】空格位于that引导的宾语从句中，从句主语为the capitalists，空格后接宾语every ounce of surplus，句子缺少谓语动词,结合主句时态，此处应填入动词过去式。【语义判断】空格所在句指出，认为生活水平下降的一方声称，资本家从工人阶级身上每一盎司能获得的剩余价值。结合句意可知，本空应填含有“榨取”意义的动词,N）squeezed（榨取，勒索）符合文意，且该词能与from构成固定搭配squeeze...from..（从...榨取..）,故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 N (squeezed · v. 榨取,勒索)：空格所在句指出，认为生活水平下降的一方声称，资本家从工人阶级身上每一盎司能获得的剩余价值。",
+            "locate": "空格位于that引导的宾语从句中，从句主语为the capitalists，空格后接宾语every ounce of surplus，句子缺少谓语动词,结合主句时态，此处应填入动词过去式。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词过去式]（从句缺谓语动词，且上下文讲过去的事，用过去式）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "A",
+          "analysis": "答案为A）available（adj.可获得的，可购得的）【语法分析】空格位于“with+宾语+宾语补足语”结构中，空格处作宾语补足语来补充修饰其前名词goods,因此本空应填入形容词。【语义判断】空格所在句指出，而认为生活水平提高的一方则指出，当时的社会环境对消费者有利，工人阶级每年都越来越多的商品。结合句意可知，本空应填入含有“可获得的”意义的形容词,A）available（可获得的，可购得的）符合文意，且能构成固定搭配goodsavailabletosb.（某人可获得的商品），故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 A (available · adj. 可获得的，可购得的)：空格所在句指出，而认为生活水平提高的一方则指出，当时的社会环境对消费者有利，工人阶级每年都越来越多的商品。",
+            "locate": "空格位于“with+宾语+宾语补足语”结构中，空格处作宾语补足语来补充修饰其前名词goods,因此本空应填入形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：with + 名词 + [形容词]（补充说明“东西怎么样”，如 goods available to sb.）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "I",
+          "analysis": "答案为I）increased（v.增加；提高）【语法分析】空格位于that引导的宾语从句中,该从句主语为名词短语the standards of living，句子缺少谓语动词，结合上下文时态，此处应填入动词过去式。【语义判断】空格所在句指出，如今的历史学家普遍认为，总体而言，生活水平。后一句出现this improvement（这种提高），由此可判断本空应填入含有“增加，提高”意义的动词，I）increased（增加；提高）符合文意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 I (increased · v. 增加；提高)：空格所在句指出，如今的历史学家普遍认为，总体而言，生活水平。后一句出现this improvement（这种提高），由此可判断本空应填入含有“增加，提高”意义的动词，I）increased（增加；提高）符合文意，故为答案。",
+            "locate": "空格位于that引导的宾语从句中,该从句主语为名词短语the standards of living，句子缺少谓语动词，结合上下文时态，此处应填入动词过去式。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词过去式]（从句缺谓语动词，且上下文讲过去的事，用过去式）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "K",
+          "analysis": "答案为K）occurred（v.发生,出现）【语法分析】空格位于when引导的宾语从句中，从句主语为this improvement，从句缺少谓语动词，结合上下文时态，本空应填入动词过去式。【语义判断】空格所在句指出，但他们对于这种提高究竟在何时仍存在分歧。结合句意可知，本空应填入含有“发生”意义的动词，K）occurred（发生，出现）符合文意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 K (occurred · v. 发生，出现)：空格所在句指出，但他们对于这种提高究竟在何时仍存在分歧。结合句意可知，本空应填入含有“发生”意义的动词，K）occurred（发生，出现）符合文意，故为答案。",
+            "locate": "空格位于when引导的宾语从句中，从句主语为this improvement，从句缺少谓语动词，结合上下文时态，本空应填入动词过去式。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词过去式]（从句缺谓语动词，且上下文讲过去的事，用过去式）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "F",
+          "analysis": "答案为F）exactly（adv.准确地，精确地）【语法分析】句子主谓宾结构完整，空格前为动词define,因此本空应填入副词,用来修饰动词define。【语义判断】空格所在句指出，为了解决这一争议，历史学家试图界定“生活水平”的含义。结合语境可知，人们需要准确定义该词汇，因此本空应填入含有“准确地，精确地”意义的副词，F）exactly（准确地，精确地）符合文意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 F (exactly · adv. 准确地，精确地)：空格所在句指出，为了解决这一争议，历史学家试图界定“生活水平”的含义。结合语境可知，人们需要准确定义该词汇，因此本空应填入含有“准确地，精确地”意义的副词，F）exactly（准确地，精确地）符合文意，故为答案。",
+            "locate": "句子主谓宾结构完整，空格前为动词define,因此本空应填入副词,用来修饰动词define。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主谓宾已完整 → 填 [副词]（句子不缺主干成分，只缺修饰动作的副词）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "O",
+          "analysis": "答案为O)typically（adv.通常，一般）【语法分析】句子主谓宾结构完整，historians为主语，use为谓语动词，因此本空应填入副词，用来修饰谓语动词。【语义判断】空格所在句指出，因此，历史学家以“实际收入”作为衡量生活水平的指标。根据常识可知，“实际收入”是学界普遍使用的衡量指标,因此本空应填入含有“通常”意义的副词,O)typically(通常，一般)符合文意,故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 O (typically · adv. 通常，一般)：空格所在句指出，因此，历史学家以“实际收入”作为衡量生活水平的指标。根据常识可知，“实际收入”是学界普遍使用的衡量指标,因此本空应填入含有“通常”意义的副词,O)typically(通常，一般)符合文意,故为答案。",
+            "locate": "句子主谓宾结构完整，historians为主语，use为谓语动词，因此本空应填入副词，用来修饰谓语动词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主谓宾已完整 → 填 [副词]（句子不缺主干成分，只缺修饰动作的副词）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "C",
+          "analysis": "答案为C）earned（v.挣得，赚得）【语法分析】空格前为名词money，空格后为and then adjusted,由此可以判断,空格处也应填入一个动词过去分词，与and then adjusted共同作后置定语修饰名词money。【语义判断】空格所在句指出，实际收入是指扣除生活成本后的实际。根据常识可知收入是指通过劳动所挣得的钱，因此本空应填入含有“挣得”意义的动词过去分词，C）earned（挣得，赚得）符合文意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 C (earned · v. 挣得，赚得)：空格所在句指出，实际收入是指扣除生活成本后的实际。根据常识可知收入是指通过劳动所挣得的钱，因此本空应填入含有“挣得”意义的动词过去分词，C）earned（挣得，赚得）符合文意，故为答案。",
+            "locate": "空格前为名词money，空格后为and then adjusted,由此可以判断,空格处也应填入一个动词过去分词，与and then adjusted共同作后置定语修饰名词money。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：名词 + [动词-ed 过去分词]（表被动“被挣得的钱”，与后面 adjusted 并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "G",
+          "analysis": "答案为G）exhausting（adj.使人疲惫不堪的，令人筋疲力尽的)【语法分析】空格前为介词After.空格后为名词debate,因此本空应填入形容词作定语来修饰名词。【语义判断】空格所在句指出，在对平均收入进行了讨论和分析后，历史学家就工业革命期间经济增长是快速还是缓慢的问题无法达成共识。结合上下文可知，相关争论由来已久，这场辩论漫长且耗费精力，因此本空应填入含有“令人疲惫不堪的”意义的形容词,G）exhausting（使人疲惫不堪的，令人筋疲力尽的)符合文意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 G (exhausting · v. 使筋疲力尽，使疲惫不堪)：空格所在句指出，在对平均收入进行了讨论和分析后，历史学家就工业革命期间经济增长是快速还是缓慢的问题无法达成共识。",
+            "locate": "空格前为介词After.空格后为名词debate,因此本空应填入形容词作定语来修饰名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：After + [形容词] + 名词（修饰名词 debate，需要填形容词）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "J",
+          "analysis": "答案为J）interpret（v.诠释，说明,解释）【语法分析】空格前为动词decided和不定式符号to,空格后为how引导的宾语从句，decidetodosth.为固定搭配，因此本空应填入动词原形。【语义判断】空格所在句指出，但他们决定工业革命是如何受到其他事件影响的。结合句意可知，此处表达“分析、说明”相关问题的含义，因此本空应填入含有“诠释，说明”意义的动词，J)interpret(诠释，说明，解释）符合文意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 J (interpret · v. 诠释，说明，解释)：空格所在句指出，但他们决定工业革命是如何受到其他事件影响的。结合句意可知，此处表达“分析、说明”相关问题的含义，因此本空应填入含有“诠释，说明”意义的动词，J)interpret(诠释，说明，解释）符合文意，故为答案。",
+            "locate": "空格前为动词decided和不定式符号to,空格后为how引导的宾语从句，decidetodosth.为固定搭配，因此本空应填入动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：decide to + [动词原形]（看到不定式 to，后面直接填动词原形）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "D",
+          "analysis": "答案为D）effect（n.影响,效果）【语法分析】空格前为不定冠词an以及overall positive,因此本空应填入单数名词。【语义判断】空格所在句指出，他们认为，工业革命总体上产生了积极，但这可能被战争、高税收以及人口快速增长等负面因素所抵消。结合句意可知，本空应填入具有“影响”意义的名词,D)effect（影响，效果）符合文意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 D (effect · n. 影响,效果)：空格所在句指出，他们认为，工业革命总体上产生了积极，但这可能被战争、高税收以及人口快速增长等负面因素所抵消。结合句意可知，本空应填入具有“影响”意义的名词,D)effect（影响，效果）符合文意，故为答案。",
+            "locate": "空格前为不定冠词an以及overall positive,因此本空应填入单数名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：a / an + 形容词 + [单数名词]（缺中心名词作宾语）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "The Star Quality of New Zealand's Great Barrier Island",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "I was glad I had such terrible jetlag. Wide awake at 3:30am with our nine-year-old daughter on our lodge balcony, I stared for hours at the most incredible night sky I've ever seen before the dawn slowly started to rub out the stars on the horizon and the multiple shooting stars faded away.",
+          "zh": "我很庆幸自己患上了如此严重的时差反应。凌晨3：30，状态完全清醒，我和我们9岁的女儿一起在住所的阳台上，凝视了数小时我此生见过的最令人难以置信的夜空，直到黎明开始慢慢抹去地平线上的星星，多颗流星也逐渐消失。"
+        },
+        {
+          "label": "B",
+          "en": "We were going to my wife's big family reunion in Auckland, New Zealand, but when we found out that Great Barrier Island, just off the coast, had been recently awarded Dark Sky Sanctuary status-a typically remote area that has an \"exceptional or distinguished quality of starry nights\"--we thought it would be the perfect place to relax before our busy schedule. It's the first island and only the fourth location in the world to achieve this status.",
+          "zh": "我们原本是要去新西兰奥克兰参加我妻子盛大的家族聚会，但当我们发现就在海岸附近的大巴里尔岛最近获得了“国际暗夜保护区”认证——个通常偏远、拥有“非凡或卓越的星空夜景”的地区——我们认为这将是我们在繁忙行程开始前放松身心的完美之地。它是全球第一个获此认证的岛屿，也是全球仅有的第四个获此认证的地方。"
+        },
+        {
+          "label": "C",
+          "en": "After a 28-hour flight with two travel-sick children, our hearts sank when we saw the tiny twin engine 10-seater that was to take us the 90km across the Hauraki Gulf to Great Barrier Island. But we needn't have worried. Whether it was the gravity force of the plane climbing or the noise of the engine, it put our three-year-old daughter instantly to sleep until we bumped down on the grass at Claris Airport. Our first empty sick bag against all the odds... Things were looking up.",
+          "zh": "带着两个晕机的孩子，经历了28小时的飞行，当我们看到那架将载着我们跨越90千米、从豪拉基湾前往大巴里尔岛的小型双引擎10座飞机时，我们的心沉了下去。但我们本不必担心的。无论是飞机爬升时的重力作用还是引擎的噪音，都让我们三岁的女儿立刻入睡，直到我们在克拉里斯机场的草地上颠簸着陆。出乎意料的是，我们第一个呕吐袋竟然完全没用上情况开始好转了。"
+        },
+        {
+          "label": "D",
+          "en": "Great Barrier Island has no public facilities and the 950 people living there (though only about half no cash machines or banks. The police force comprises a husband and wife, and there's one postman. It's not just the lack of light but the lack of noise that's so delightful on this unique and gorgeous scene. It was first discovered by East Polynesians about 700 years ago and the Maori name for the island is Aotea. Captain Cook gave the island its European name, because it acts as a barrier between the Pacific and the Hauraki Gulf.",
+          "zh": "大巴里尔岛没有公共设施，住在那里的950人（虽然只有大约一半是永久居民）依靠太阳能和风能，以及瓶装煤气做饭。这里没有路灯。也没有自动取款机或银行。警察部队是由一对夫妇组成的，而这里只有一位邮递员。在这个独特而迷人的景点，令人愉悦的不仅是没有光污染，也没有噪音。大约700年前，东波利尼西亚人首次发现了这座岛屿，毛利人将这座岛命名为奥蒂亚。库克船长给了这座岛它的欧洲名字，因为它在太平洋和豪拉基湾之间起到了屏障的作用。"
+        },
+        {
+          "label": "E",
+          "en": "The climate here is subtropical (亚热带的) like Auckland's. The island boasts a beautiful wilderness with dense forests, glorious, unspoilt sandy beaches and plenty of bays and a few mountainous areas where there are good walking tracks among the wetlands and valleys. You can birdwatch, dive, surf and boat. The best beaches are on the eastern side of the island where the surf is better, too. The sheltered western side is where you'll find the best diving and boating. Lots of people come here for the fantastic fishing spots around the island. Like a lot of spots in New Zealand, there are whale-watching trips and you might just catch sight of sharks.",
+          "zh": "这里的气候和奥克兰一样是亚热带气候。这座岛拥有一片美丽的荒野，有茂密的森林、壮丽而未经破坏的沙滩，以及众多的海湾和儿处山区，在那边湿地和山谷之间有很好的步行道。你可以观鸟、潜水、冲浪和划船。最好的海滩在岛的东侧,那里冲浪也更好些。背风的西侧是你可以找到的最佳潜水和划船的地方。［38］许多人来这里是为了岛周围绝佳的钓鱼点。像新西兰的许多地方一样，这里有观鲸之旅，而且你可能会看到鲨鱼。"
+        },
+        {
+          "label": "F",
+          "en": "It's rare to find an island that really does feel undiscoveredbut this is it. When one of my wife's relations, who comes here regularly, found out that we'd been there, he whispered to us, only half-joking: \"Shh--don't tell anyone!\" The locals are a relaxed and friendly bunch-a lot of them told us that it's like what Waiheke Island (now in effect a suburb of Auckland) was in the 1970s when it was a commune of artists and people wanting to escape the city.",
+          "zh": "很难找到一个真正让人感觉未被发现的岛屿——但这里就是。当我妻子的一个经常来这里的亲戚发现我们去过后，他半开玩笑地压低声音对我们说：“嘘——别告诉任何人！”当地人随性、友善——他们中的许多人告诉我们，这里就像怀赫科岛（现在实际上是奥克兰的一个郊区）在1970年代时的样子,那时它是一个艺术家和想要逃离城市的人聚居的地方。"
+        },
+        {
+          "label": "G",
+          "en": "Our guide for some of our stay was the inestimable Hilde Hoven, a Dark Sky ambassador who runs Good Heavens with Deborah Kilgallon and Orla Cumisky. They bring their Dobsonian telescope and beanbags (it's hard work staring up wide-eyed in wonder without neck support) and, our elder daughter was glad to hear, hot chocolate to wherever you are on the island. \"It's odd but when the light readings were done,' said Hilde, explaining how the island was awarded its special status, \"they found there was more light pollution on the northern side coming from Fiji, which is about 3,000km away, than Auckland to the south. It's pretty dark!'",
+          "zh": "停留期间，我们的向导是令人钦佩的希尔德·霍文，一位暗夜协会的大使，她与黛博拉·基尔加伦和奥拉·库米斯基一起经营观星旅游公司GoodHeavens。他们把道布森望远镜和豆袋软椅（静大眼晴凝望天空而没有颈部支撑是很累的事儿)带到岛上的任何地方，还有热巧克力，大女儿听说这点后十分开心。［45］“很奇怪，但当进行光读数时，”希尔德说，她解释这座岛是如何获得其特殊地位的，“他们发现北面来自大约3000千米外的斐济的光污染比南面来自奥克兰的还要多。这里相当暗！”"
+        },
+        {
+          "label": "H",
+          "en": "Beginning their astronomical PowerPoint demonstration using a green laser pointer, Hilde and Orla showed us the Messier 4 spherical cluster (星团) with white dwarf stars (白矮星), Saturn and its rings, the Southern Cross and the Milky Way, which stretched across the sky. Our daughter was especially taken with Hilde's narrating of the Maori myth of Maui's fish hook to explain the shape of Scorpius. In the fable, Maui hauled the North Island of New Zealand from the bottom of the ocean with his hook.",
+          "zh": "希尔德和奥拉用绿色激光笔开始了他们的天文幻灯片演示，向我们展示了有白矮星的M4球状星团、土星及土星环、南十字座和横贯天空的银河。我们的女儿对希尔德讲述的毛利神话——用毛伊的鱼钩来解释天蝎座的形状——特别着迷。在这个神话中，半神英雄毛伊用他的鱼钩从海底钓起了新西兰北岛。"
+        },
+        {
+          "label": "I",
+          "en": "We stayed at Mount St Paul's Estate, a luxurious lodge run by the friendly Chris and Teara, both from Canada. Teara used to be a chef at the Langham in Auckland and so dinner, eaten around a huge circular table (made of one of the most ancient trees in the world), was every bit as mouth-watering as you'd expect. Eating pancakes on the balcony overlooking the unspoilt white sandy beach was a great way to start the day.",
+          "zh": "我们住在圣保罗山庄园，友善的加拿大夫妇克里斯和蒂拉经营着这家豪华旅馆。蒂拉曾是奥克兰朗廷酒店的厨师，所以围着一张巨大的圆桌（由世界上最古老的树木之一制成）享用的晚餐，正如你所期望的那样令人垂涎欲滴。在俯瞰未经破坏的白色沙滩的阳台上吃薄饼，是开始一天的美好方式。"
+        },
+        {
+          "label": "J",
+          "en": "Another highlight was an hour-long walk to Kaitoke hot pools in the centre of the island, through wetlands and a forest, where we whiled away a good hour sitting in the pools shaded from the heat by layers of delicate umbrella-like plants.",
+          "zh": "另一个亮点是步行一小时前往岛中心的凯多可温泉,穿过湿地和森林，我们在那里惬意地消磨了整整一个小时，坐在池子里，池子上方层层精致的伞状植物可以遮挡炎热。"
+        },
+        {
+          "label": "K",
+          "en": "We also loved visiting the potter (陶艺家) Sarah Harrison, who showed us round her studio at Shoal Bay harbour, and her many pots and jugs, plates and bowls and colourful mosaics (马赛克). In her work, she also uses a lot of materials found on the beach. Our elder daughter loved the gorgeous hidden pool at Medlands beach where the water is separated from the sea in a private rock pool. Other high points were the ancient pohutukawa trees and the incredible views of Okiwi Basin and Whangapoua beach from the top of Windy Canyon, just a 10-minute hike through a narrow valley up some steep wooden steps on the eastern side of the island.",
+          "zh": "我们也很喜欢拜访陶艺家莎拉·哈里森，她带我们参观了她在肖尔湾港口的工作室，以及她的许多罐子、壶、盘子和碗，还有色彩缤纷的马赛克。在她的作品中，她还使用了许多在海滩上找到的材料。我们的大女儿喜欢梅德兰兹海滩那个迷人的隐蔽水池，那里的水在一个私密的岩石池中与大海分隔开来。其他亮点包括古老的波胡图卡瓦树，以及从风峡谷顶部俯瞰奥基维盆地和旺加普阿海滩的令人难以置信的景色，只需步行10分钟，穿过狭窄的山谷，沿着岛东侧一些陡峭的木质台阶上去即可。"
+        },
+        {
+          "label": "L",
+          "en": "Apparently the island council turned down famous musician Paul McCartney's application to buy a property at Great Barrier Island because of the unwelcome attention he would have brought. You can see why he wanted to come here; equally, the island knows exactly what kind of star watching it prefers.",
+          "zh": "据说，岛议会拒绝了著名音乐家保罗·麦卡特尼购买大巴里尔岛房产的申请，因为他会带来那种不受欢迎的关注。你可以明白他为什么想来这里；同样，这座岛也非常清楚它更喜欢哪种观星方式。"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "The author's daughter slept throughout the last leg of their flight to Great Barrier Island.",
+          "answer": "C",
+          "evidenceQuote": "After a 28-hour flight with two travel-sick children, our hearts sank when we saw the tiny twin engine 10-seater that was to take us the 90km across the Hauraki Gulf to Great Barrier Island.",
+          "analysis": "【定位】根据题干中的关键词daughter slept和flight to Great Barrier Island 可定位到 C)段第 1、3句。【解析】答案为C)。该段第1、3句提到,带着两个晕机的孩子，经历了28小时的飞行，当我们看到那架将载着我们跨越90千米、从豪拉基湾前往大巴里尔岛的小型双引擎10座飞机时...·都让我们三岁的女儿立刻入睡，直到…·着陆。也就是说航程的最后一段是乘机从豪拉基湾前往大巴里尔岛，而且女儿登机后就睡着了，直到着陆。由此可知，题干是对该处信息的概括总结，题干中的daughter slept对应原文中的daughter instantly to sleep。",
+          "analysisStructured": {
+            "conclusion": "选 C：该段第1、3句提到,带着两个晕机的孩子，经历了28小时的飞行，当我们看到那架将载着我们跨越90千米、从豪拉基湾前往大巴里尔岛的小型双引擎10座飞机时...·都让我们三岁的女儿立刻入睡，直到…·着陆。",
+            "locate": "根据题干中的关键词daughter slept和flight to Great Barrier Island 可定位到 C)段第 1、3句。",
+            "stemZh": "在飞往大巴里尔岛的最后一段航程中，作者的女儿全程都在睡觉。",
+            "paraphrases": [
+              {
+                "source": "daughter instantly to sleep",
+                "target": "daughter slept",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "The lodge where the author stayed provided very delicious food.",
+          "answer": "I",
+          "evidenceQuote": "We stayed at Mount St Paul's Estate, a luxurious lodge run by the friendly Chris and Teara, both from Canada.",
+          "analysis": "【定位】根据题干中的关键词lodge、author stayed和delicious food可定位到I)段第1、2句。【解析】答案为I)。该段第1、2句提到,我们住在圣保罗山庄园，友善的加拿大夫妇克里斯和蒂拉经营着这家豪华旅馆享用的晚餐，正如你所期望的那样令人垂涎欲滴。由此可知，题干是对该处信息的同义转述，题干中的lodge和stayed是原词复现；very delicious food对应原文中的was every bit as mouth-watering.",
+          "analysisStructured": {
+            "conclusion": "选 I：该段第1、2句提到,我们住在圣保罗山庄园，友善的加拿大夫妇克里斯和蒂拉经营着这家豪华旅馆享用的晚餐，正如你所期望的那样令人垂涎欲滴。",
+            "locate": "根据题干中的关键词lodge、author stayed和delicious food可定位到I)段第1、2句。",
+            "stemZh": "作者入住的旅馆提供了非常美味的食物。",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "Many people are attracted to Great Barrier Island because of the incredible fishing sites around it.",
+          "answer": "E",
+          "evidenceQuote": "Lots of people come here for the fantastic fishing spots around the island.",
+          "analysis": "【定位】根据题干中的关键词people are attracted和incredible fishing sites可定位到E）段倒数第2句。【解析】答案为E)。该段倒数第2句提到,许多人来这里是为了岛周围绝佳的钓鱼点。由此可知，题干是对该句信息的同义转述,题干中的Many people are attracted 对应原文中的 Lots of people come here; because of the incredible fishing sites around it对应原文中的for the fantastic fishing spots around the island。",
+          "analysisStructured": {
+            "conclusion": "选 E：该段倒数第2句提到,许多人来这里是为了岛周围绝佳的钓鱼点。",
+            "locate": "根据题干中的关键词people are attracted和incredible fishing sites可定位到E）段倒数第2句。",
+            "stemZh": "许多人被大巴里尔岛吸引,因为该岛周围有极好的钓鱼场所。",
+            "paraphrases": [
+              {
+                "source": "Lots of people come here",
+                "target": "Many people are attracted",
+                "note": "同义替换"
+              },
+              {
+                "source": "for the fantastic fishing spots around the island",
+                "target": "because of the incredible fishing sites around it",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "A well-known artist failed to purchase a house on Great Barrier Island.",
+          "answer": "L",
+          "evidenceQuote": "Apparently the island council turned down famous musician Paul McCartney's application to buy a property at Great Barrier Island because of the unwelcome attention he would have brought.",
+          "analysis": "【定位】根据题干中的关键词well-known artist和failed to purchase a house可定位到L）段第1句。【解析】答案为L)。该段第1句提到,据说，岛议会拒绝了著名音乐家保罗·麦卡特尼购买大巴里尔岛房产的申请。由此可知，题干是对该句信息的同义转述，题干中的well-known artist对应原文中的famousmusicianPaulMcCartney;failed对应原文中的 turned down;purchase a house对应原文中的buy a property。",
+          "analysisStructured": {
+            "conclusion": "选 L：该段第1句提到,据说，岛议会拒绝了著名音乐家保罗·麦卡特尼购买大巴里尔岛房产的申请。",
+            "locate": "根据题干中的关键词well-known artist和failed to purchase a house可定位到L）段第1句。",
+            "stemZh": "一位著名艺术家未能购得大巴里尔岛上的一处房屋。",
+            "paraphrases": [
+              {
+                "source": "famousmusicianPaulMcCartney",
+                "target": "well-known artist",
+                "note": "同义替换"
+              },
+              {
+                "source": "turned down",
+                "target": "failed",
+                "note": "同义替换"
+              },
+              {
+                "source": "buy a property",
+                "target": "purchase a house",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "Unable to fall asleep after a long flight, the author was pleased to enjoy the most gorgeous view of the night sky in his life.",
+          "answer": "A",
+          "evidenceQuote": "Wide awake at 3:30am with our nine-year-old daughter on our lodge balcony, I stared for hours at the most incredible night sky I've ever seen before the dawn slowly started to rub out the stars on the horizon and the multiple shooting stars faded away.",
+          "analysis": "【定位】根据题干中的关键词Unable to fall asleep、the most gorgeous view和night sky可定位到A）段第2句。【解析】答案为A)。该段第2句提到,凌晨3:30,状态完全清醒，我和我们9岁的女儿一起在住所的阳台上，凝视了数小时我此生见过的最令人难以置信的夜空。由此可知，题干是对该句信息的同义转述，题干中的Unable to fall asleep对应原文中的Wide awake; the most gorgeous view of the night sky in his life 对应原文中的 the most incredible night sky I've ever seen。",
+          "analysisStructured": {
+            "conclusion": "选 A：该段第2句提到,凌晨3:30,状态完全清醒，我和我们9岁的女儿一起在住所的阳台上，凝视了数小时我此生见过的最令人难以置信的夜空。",
+            "locate": "根据题干中的关键词Unable to fall asleep、the most gorgeous view和night sky可定位到A）段第2句。",
+            "stemZh": "长途飞行后作者难以入眠，却因此有幸欣赏到了他一生中最壮丽的夜空美景。",
+            "paraphrases": [
+              {
+                "source": "Wide awake",
+                "target": "Unable to fall asleep",
+                "note": "同义替换"
+              },
+              {
+                "source": "the most incredible night sky I've ever seen",
+                "target": "e most gorgeous view of the night sky in his life",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "Great Barrier Island is compared to another island which attracted a lot of artists and people who wished to stay away from city life half a century ago.",
+          "answer": "F",
+          "evidenceQuote": "When one of my wife's relations, who comes here regularly, found out that we'd been there, he whispered to us, only half-joking: \"Shh--don't tell anyone!\" The locals are a relaxed and friendly bunch-a lot of them told us that it's like what Waiheke Island (now in effect a suburb of Auckland) was in the 1970s when it was a commune of artists and people wanting to escape the city.",
+          "analysis": "【定位】根据题干中的关键词 another island、a lot of artists 和 stay away from city life 和 half a century ago可定位到F)段最后一句。【解析】答案为F)。该段最后一句提到,这里就像怀赫科岛（现在实际上是奥克兰的一个郊区）在1970年代时的样子，那时它是一个艺术家和想要逃离城市的人聚居的地方。由此可知，题干是对该句信息的同义转述，题干中的is compared to another island对应原文中的it's like what Waiheke Island...was; artists and people who wished to stay away from city life对应原文中的artists and people wanting to escape the city;half a century ago对应原文中的 in the 1970s。",
+          "analysisStructured": {
+            "conclusion": "选 F：该段最后一句提到,这里就像怀赫科岛（现在实际上是奥克兰的一个郊区）在1970年代时的样子，那时它是一个艺术家和想要逃离城市的人聚居的地方。",
+            "locate": "根据题干中的关键词 another island、a lot of artists 和 stay away from city life 和 half a century ago可定位到F)段最后一句。",
+            "stemZh": "大巴里尔岛被比作另一座岛屿，那座岛屿在半个世纪前吸引了许多艺术家和希望远离城市生活的人。",
+            "paraphrases": [
+              {
+                "source": "artists and people wanting to escape the city",
+                "target": "and people who wished to stay away from city life",
+                "note": "同义替换"
+              },
+              {
+                "source": "in the 1970s",
+                "target": "half a century ago",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "One most memorable part of the author's visit to Great Barrier Island was a one-hour walk to its centre's hot springs.",
+          "answer": "J",
+          "evidenceQuote": "Another highlight was an hour-long walk to Kaitoke hot pools in the centre of the island, through wetlands and a forest, where we whiled away a good hour sitting in the pools shaded from the heat by layers of delicate umbrella-like plants.",
+          "analysis": "【定位】根据题干中的关键词most memorable、one-hour walk和hot springs可定位到J）段。【解析】答案为J)。该段提到,另一个亮点是步行一小时前往岛中心的凯多可温泉………。由此可知，题干是对该句信息的同义转述，题干中的most memorable对应原文中的highlight;a one-hour walk对应原文中的 an hour-long walk;its centre's hot springs 对应原文中的 hot pools in the centre of the island。",
+          "analysisStructured": {
+            "conclusion": "选 J：该段提到,另一个亮点是步行一小时前往岛中心的凯多可温泉………。",
+            "locate": "根据题干中的关键词most memorable、one-hour walk和hot springs可定位到J）段。",
+            "stemZh": "作者大巴里尔岛之行最难忘的一段经历是步行一小时去往岛中心的温泉。",
+            "paraphrases": [
+              {
+                "source": "highlight",
+                "target": "most memorable",
+                "note": "同义替换"
+              },
+              {
+                "source": "an hour-long walk",
+                "target": "a one-hour walk",
+                "note": "同义替换"
+              },
+              {
+                "source": "hot pools in the centre of the island",
+                "target": "its centre's hot springs",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "Great Barrier Island has officially been recognized for its extraordinary starry nights.",
+          "answer": "B",
+          "evidenceQuote": "We were going to my wife's big family reunion in Auckland, New Zealand, but when we found out that Great Barrier Island, just off the coast, had been recently awarded Dark Sky Sanctuary status-a typically remote area that has an \"exceptional or distinguished quality of starry nights\"--we thought it would be the perfect place to relax before our busy schedule.",
+          "analysis": "【定位】根据题干中的关键词officially been recognized和extraordinary starry nights可定位到B）段第1句。【解析】答案为B）。该段第1句提到，……但当我们发现就在海岸附近的大巴里尔岛最近获得了“国际暗夜保护区”认证——一个通常偏远、拥有“非凡或卓越的星空夜景”的地区……。由此可知，题干是对该句信息的同义转述，题干中的officially been recognized对应原文中的been recently awarded;extraordinary starry nights 对应原文中的exceptional or distinguished quality of starry nights。",
+          "analysisStructured": {
+            "conclusion": "选 B：该段第1句提到，……但当我们发现就在海岸附近的大巴里尔岛最近获得了“国际暗夜保护区”认证——一个通常偏远、拥有“非凡或卓越的星空夜景”的地区……。",
+            "locate": "根据题干中的关键词officially been recognized和extraordinary starry nights可定位到B）段第1句。",
+            "stemZh": "大巴里尔岛因其非凡的星空夜景而获得了官方认可。",
+            "paraphrases": [
+              {
+                "source": "been recently awarded",
+                "target": "officially been recognized",
+                "note": "同义替换"
+              },
+              {
+                "source": "exceptional or distinguished quality of starry nights",
+                "target": "extraordinary starry nights",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "Great Barrier Island is not connected to any public power supply lines.",
+          "answer": "D",
+          "evidenceQuote": "Great Barrier Island has no public facilities and the 950 people living there (though only about half no cash machines or banks.",
+          "analysis": "【定位】根据题干中的关键词not connected和public power supply lines可定位到D）段第1句。【解析】答案为D)。该段第1句提到,大巴里尔岛没有公共设施，住在那里的950人依靠太阳能和风能,以及瓶装煤气做饭。由此可知，题干是对该句信息的同义转述，题干中的 not connected to any public power supply lines对应原文中的no public facilities。",
+          "analysisStructured": {
+            "conclusion": "选 D：该段第1句提到,大巴里尔岛没有公共设施，住在那里的950人依靠太阳能和风能,以及瓶装煤气做饭。",
+            "locate": "根据题干中的关键词not connected和public power supply lines可定位到D）段第1句。",
+            "stemZh": "大巴里尔岛没有连接任何公共供电线路。",
+            "paraphrases": [
+              {
+                "source": "no public facilities",
+                "target": "not connected to any public power supply lines",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "It is strange that light pollution on Great Barrier Island mainly comes from a faraway island to the north",
+          "answer": "G",
+          "evidenceQuote": "\"It's odd but when the light readings were done,' said Hilde, explaining how the island was awarded its special status, \"they found there was more light pollution on the northern side coming from Fiji, which is about 3,000km away, than Auckland to the south.",
+          "analysis": "【定位】根据题干中的关键词strange、light pollution和a faraway island to the north可定位到G)段最后一句。【解析】答案为G)。该段最后一句提到，“很奇怪，但当进行光读数时，”希尔德说，她解释这座岛是如何获得其特殊地位的，“他们发现北面来自大约3000千米外的斐济的光污染比南面来自奥克兰的还要多。”也就是说，大巴里尔岛上的光污染主要来自北面的斐济岛屿。由此可知，题干是对该句信息的同义转述，题干中的It is strange对应原文中的It's odd;light pollution是原词复现;comes from a faraway island to the north对应原文中的on the northern side coming from Fiji, which is about3,000 km away。",
+          "analysisStructured": {
+            "conclusion": "选 G：该段最后一句提到，“很奇怪，但当进行光读数时，”希尔德说，她解释这座岛是如何获得其特殊地位的，“他们发现北面来自大约3000千米外的斐济的光污染比南面来自奥克兰的还要多。”也就是说，大巴里尔岛上的光污染主要来自北面的斐济岛屿。",
+            "locate": "根据题干中的关键词strange、light pollution和a faraway island to the north可定位到G)段最后一句。",
+            "stemZh": "奇怪的是，大巴里尔岛上的光污染主要来自北方一座遥远的岛屿。",
+            "paraphrases": [
+              {
+                "source": "It's odd",
+                "target": "It is strange",
+                "note": "同义替换"
+              },
+              {
+                "source": "on the northern side coming from Fiji",
+                "target": "comes from a faraway island to the north",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "Is organic food worth the higher price? It's the classic grocery store dilemma. On the one hand, your family dinner table deserves only the best. On the other hand, your wallet can only stretch so far.",
+            "Whether or not to buy organic is a personal decision, said Mike von Massow, professor of Food Agriculture.",
+            "Science won't give a clear-cut answer to the question of whether organic food is \"better.\" There are often trade-offs (权衡) and answers become less definitive depending on the product under consideration.",
+            "One thing is definitive: Organic and conventionally grown food are equally nutritious. From a nutrition point of view, there is no difference between organic and traditionally grown products.",
+            "Organic products don't necessarily have fewer pesticides (杀虫剂)in fact, they may have more. There is also no big difference between organic and non-organic products from a food-safety perspective. Even organic growers use pesticides. Testing shows little if any pesticide remains on conventionally grown products.",
+            "In fact, organic farmers often use larger quantities of pesticide because they can only use the natural variety of insect-killers. Chemical pesticides generally kill a much wider range of pests (害虫) than any single natural pesticide.",
+            "The use of animal waste in organic agriculture can also be a factor in the spread of bacteria like E. coli and salmonella. Over the past 10 years, Canada has seen more food-safety recalls for organic products, proportionally, than for conventional products.",
+            "On the whole, organic agriculture may have a smaller environmental footprint. That's mostly because the risk of groundwater contamination from organic farming is lower. Organic farmers never used neonics, the controversial pesticides that have been linked to shrinking bee populations worldwide.",
+            "Traditional agriculture has been making dramatic improvements\" to reduce its impact on the environment.",
+            "It isn't a black-and-white picture, though.",
+            "Organic farming is much less efficient when it comes to land use, although yields vary considerably depending on the crop.",
+            "On the other hand, advocates of organic farming argue yields and efficiency could be significantly improved if the food industry devoted as much research and money to organic farming as it does conventional agriculture"
+          ],
+          "paragraphsZh": [
+            "有机食品值得更高的价格吗？这是杂货店里经典的两难困境。一方面，家里的餐桌理应只摆上最好的食材。",
+            "但另一方面，你的钱包却未必撑得住，食品农业学教授迈克·冯·马索表示，是否购买有机食品是个人选择。",
+            "所考虑的产品而变得不那么确定。有一点是确定的：有机种植与传统种植的食品营养成分相当。",
+            "从营养学角度来看，有机产品与传统种植的产品并无差异。有机食品的杀虫剂未必更少——事实上，它们可能更多。",
+            "从食品安全角度来看，有机与非有机食品也没有明显差别。即便是有机种植者也会使用杀虫剂。检测显示，传统种植食品上的杀虫剂残留即便有也微乎其微。",
+            "事实上，有机农民往往会使用更多的杀虫剂，因为他们只能使用天然杀虫剂。化学杀虫剂的杀虫范围通常比任何一种天然杀虫剂都要广得多。",
+            "有机农业中动物粪便的使用，也可能成为大肠杆菌、沙门氏菌等细菌传播的诱因。在过去十年里，按比例计算，加拿大有机食品的食品安全召回事件比传统食品更多。",
+            "总体而言,有机农业的环境足迹可能更小。这主要是因为有机农业造成地下水污染的风险更低。",
+            "有机农民从不使用新烟碱类杀虫剂——这种争议性杀虫剂被认为与全球蜜蜂数量减少有关。",
+            "不过，这件事并非非黑即白。",
+            "有机农业的土地利用效率要低得多，尽管不同作物的产量差异很大。",
+            "另一方面，有机农业的支持者认为，如果食品行业能像对待传统农业一样，为有机农业投入同等的研究与资金，其产量和效率会得到大幅提升。"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What is the classic grocery store dilemma?",
+              "options": {
+                "A": "Whether or not one should eat organic food.",
+                "B": "Whether or not one can stretch their wallet far.",
+                "C": "Organic food costs more but it certainly tastes better.",
+                "D": "One wants the best food but their budget is limited."
+              },
+              "answer": "D",
+              "evidencePara": 1,
+              "analysis": "【定位】根据题干中的关键词classic grocery store dilemma可定位到第1段第2句。C）有机食品价格更高，但口感确实更好。D）人们想要最优的食材,却受限于预算。【解析】答案为D）。第1段第2句提到，这是杂货店里经典的两难困境。第3、4句对这个两难困境进行解释：一方面，家里的餐桌理应只摆上最好的食材。但另一方面，你的钱包却未必撑得住。D)项是对第3、4句的同义转述,其中 the best food 对应原文中的 only the best；budget is limited 对应原文中的wallet can only stretch so far。【干扰项排除】A)项未体现原文“想要好食材但预算有限”的核心矛盾，故排除；B项仅片面强调经济压力，",
+              "analysisStructured": {
+                "conclusion": "选 D：第1段第2句提到，这是杂货店里经典的两难困境。第3、4句对这个两难困境进行解释：一方面，家里的餐桌理应只摆上最好的食材。",
+                "locate": "根据题干中的关键词classic grocery store dilemma可定位到第1段第2句。",
+                "stemZh": "杂货店里经典的两难困境是什么？",
+                "paraphrases": [
+                  {
+                    "source": "only the best",
+                    "target": "the best food",
+                    "note": "同义替换"
+                  },
+                  {
+                    "source": "wallet can only stretch so far",
+                    "target": "budget is limited",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "A)项未体现原文“想要好食材但预算有限”的核心矛盾，故排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "片面/答非所问",
+                    "reason": "B项仅片面强调经济压力"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What do we learn about organic food from science?",
+              "options": {
+                "A": "Whether it is any better remains uncertain.",
+                "B": "Whether it is healthier is under consideration.",
+                "C": "Whether it is more nutritious than conventional food is arguable.",
+                "D": "Whether it is going to replace conventional food is still unclear."
+              },
+              "answer": "A",
+              "evidencePara": 3,
+              "analysis": "【定位】根据题干中的关键词organic food和science可定位到第3段第1句。【解析】答案为A）。第3段第1句提到，科学无法对“有机食品是否“更好，”这个问题给出明确答案。A)项是对该句的同义转述,其中Whether it is any better 对应原文中的whether organic food is“better”；remains uncertain对应原文中的won't give a clear-cut answer。【干扰项排除】原文说有机食品“是否更健康”这一问题没有确定结论，而不是“还在考虑”，B)项与原文不符，故排除；C)项与原文提到的“有机种植与传统种植的食品营养成分相当”矛盾，故排除；D)项中的“取代传统食品”在原文中未提及，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：第3段第1句提到，科学无法对“有机食品是否“更好，”这个问题给出明确答案。",
+                "locate": "根据题干中的关键词organic food和science可定位到第3段第1句。",
+                "stemZh": "从科学角度，我们能了解到关于有机食品的哪些信息？",
+                "paraphrases": [
+                  {
+                    "source": "won't give a clear-cut answer",
+                    "target": "remains uncertain",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "原文说有机食品“是否更健康”这一问题没有确定结论，而不是“还在考虑”，B)项与原文不符，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "C)项与原文提到的“有机种植与传统种植的食品营养成分相当”矛盾，故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "D)项中的“取代传统食品”在原文中未提及，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What does the passage say about organic and non-organic products as far as food safety is concerned?",
+              "options": {
+                "A": "Their difference is the conventions used to test them",
+                "B": "They differ in how much pesticide remains on them.",
+                "C": "One relies on pesticides whereas the other does not.",
+                "D": "There is no substantial difference between the two."
+              },
+              "answer": "D",
+              "evidencePara": 5,
+              "analysis": "【定位】根据题干中的关键词organic and non-organic products和food safety可定位到第5段第2句。【解析】答案为D)。第5段第2句提到,从食品安全角度来看，有机与非有机食品也没有明显差别。D)项是对该句的同义转述，其中no substantial difference对应原文中的no big difference。【干扰项排除】A)项中的“检测惯例”在文中未提及，故排除；原文只提到传统食品上残留的杀虫剂很少，并未提有机食品的残留量，故排除B)项；C)项与原文中提到的两类食品都使用杀虫剂相矛盾，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：第5段第2句提到,从食品安全角度来看，有机与非有机食品也没有明显差别。D)项是对该句的同义转述，其中no substantial difference对应原文中的no big difference。",
+                "locate": "根据题干中的关键词organic and non-organic products和food safety可定位到第5段第2句。",
+                "stemZh": "在食品安全方面，文章对有机食品和非有机食品有何说明？",
+                "paraphrases": [
+                  {
+                    "source": "no big difference",
+                    "target": "no substantial difference",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "A)项中的“检测惯例”在文中未提及，故排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "原文只提到传统食品上残留的杀虫剂很少，并未提有机食品的残留量，故排除B)项"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "C)项与原文中提到的两类食品都使用杀虫剂相矛盾，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What does the author say about organic farming?",
+              "options": {
+                "A": "It may be blamed for the shrinking bee populations in the world.",
+                "B": "It minimizes the use of controversial pesticides in its operations.",
+                "C": "It may impact the environment less than conventional farming",
+                "D": "It contaminates groundwater as much as conventional farming."
+              },
+              "answer": "C",
+              "evidencePara": 8,
+              "analysis": "【定位】根据题干中的关键词organic farming可定位到第8段第1句。C）它对环境的影响可能小于传统农业。D）它对地下水的污染程度与传统农业相当。【解析】答案为C)。第8段第1句提到,总体而言,有机农业的环境足迹可能更小。C)项是对该句的同义转述，其中impact the environment less对应原文中的have a smaller environmental footprint。【干扰项排除】A)项与原文“有机农民不使用争议性杀虫剂，该杀虫剂被认为与全球蜜蜂数量减少有关”矛盾，故排除；B)项表述不准确，原文是“从不使用”争议性杀虫剂，而非减少使用，故排除；D)项与原文“有机农业造成地下水污染的风险更低”矛盾，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：第8段第1句提到,总体而言,有机农业的环境足迹可能更小。C)项是对该句的同义转述，其中impact the environment less对应原文中的have a smaller environmental footprint。",
+                "locate": "根据题干中的关键词organic farming可定位到第8段第1句。",
+                "stemZh": "关于有机农业，作者给出了什么观点？",
+                "paraphrases": [
+                  {
+                    "source": "have a smaller environmental footprint",
+                    "target": "impact the environment less",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "A)项与原文“有机农民不使用争议性杀虫剂，该杀虫剂被认为与全球蜜蜂数量减少有关”矛盾，故排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "B)项表述不准确，原文是“从不使用”争议性杀虫剂，而非减少使用，故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "D)项与原文“有机农业造成地下水污染的风险更低”矛盾，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What do advocates of organic farming argue about its yields and efficiency?",
+              "options": {
+                "A": "They would increase quickly with the emergence of new technologies.",
+                "B": "They would improve remarkably with more research and investment.",
+                "C": "They would be achieved along with enormous health benefits.",
+                "D": "They would considerably lower the cost to the environment."
+              },
+              "answer": "B",
+              "evidencePara": 12,
+              "analysis": "【定位】根据题干中的关键词advocates和yields and efficiency可定位到最后一段。【解析】 答案为B。最后一段提到，另一方面，有机农业的支持者认为，如果食品行业能像对待传统农业一样,为有机农业投入同等的研究与资金，其产量和效率会得到大幅提升。B)项是对该句的同义转述，其中much research and money。【干扰项排除】原文仅提到“投入研究和资金”，未涉及新技术，故排除A)项；原文并未提及健康效益，故排除C)项;D)项并非支持者对产量和效率的观点，属于答非所问，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：最后一段提到，另一方面，有机农业的支持者认为，如果食品行业能像对待传统农业一样,为有机农业投入同等的研究与资金，其产量和效率会得到大幅提升。B)项是对该句的同义转述，其中much research and money。",
+                "locate": "根据题干中的关键词advocates和yields and efficiency可定位到最后一段。",
+                "stemZh": "有机农业的支持者针对其产量和效率提出了什么主张？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "原文仅提到“投入研究和资金”，未涉及新技术，故排除A)项"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "原文并未提及健康效益，故排除C)项"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "D)项并非支持者对产量和效率的观点，属于答非所问，故排除"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "It is still controversial whether we are fundamentally generous or selfish and whether these tendencies are shaped by our genes or environment.",
+            "Some evidence points to humans being born cooperative. At later stages in life we routinely work together to reach goals and help out in times of need.",
+            "Yet instances of selfish behavior are also plenty. One recent study tested people's willingness to set aside selfish interests to reach a greater good. It found that being selfish was more advantageous than cooperating. The benefit may be short-lived, however. Another study showed that players who cooperated did better in the long run.",
+            "It seems that human nature supports both pro-social and selfish traits (特征). Genetic studies have made some progress toward identifying their biological roots. By comparing identical twins, who share nearly 100 percent of their genes, and non-identical twins, who share about half, researchers have found overwhelming evidence for genetic effects on behaviors. In these twin studies, identical and non-identical twins are asked, for example, to split a sum of money with a peer. Such studies often also rely on careful psychological assessments and DNA analysis.",
+            "Other work highlights specific genes as key players. My colleagues and I recently identified a gene linked to altruistic (利他的) behavior and found that a particular variant of it was associated with more selfish behavior in preschoolers.",
+            "According to evolutionary scientists, cooperative behavior may have evolved first among relatives to promote the continuation of their genetic line. As communities diversified, mutual support could have broadened to include individuals not linked by blood. Another possibility is that humans cooperate to gain some advantage, such as boosting reputation. Finally, evolutionary processes take place at the group level. Groups of highly cooperative individuals have higher chances of survival because they can work together to reach goals that are unattainable to less cooperative groups.",
+            "Yet almost no behavior is entirely genetic, even among identical twins. Culture, schooling and parenting are important determinants of cooperation. Thus, the degree to which we act cooperatively or selfishly is unique to each individual and depends on a variety of genetic and environmental influences."
+          ],
+          "paragraphsZh": [
+            "我们本质上是慷慨还是自私，以及这些倾向是由基因还是环境塑造而成，目前仍存有争议。",
+            "一些证据指出，人类天生就具备合作意识。在人生的后期阶段中，我们会习惯性地为了达成目标而携手合作，并在他人有需要时伸出援手。",
+            "然而自私行为的事例同样大量存在。近期一项研究测试了人们放下私利以实现更大集体利益的意愿该研究发现，自私相较合作更有利。但这种益处可能十分短暂。另一项研究表明，选择合作的参与者长远来看表现更好。",
+            "人性似乎同时包含亲社会特征与自私特征。基因研究在探寻这些特征的生物学根源方面取得了一定进展。通过对比基因重合度接近百分之百的同卵双胞胎，以及基因重合度约为一半的异卵双胞胎，研究人员发现了压倒性的证据，证明基因会对行为产生影响。例如，在这类双胞胎研究中，同卵与异卵双胞胎均被要求和同伴分配一笔钱。此类研究通常还会依赖于细致的心理评估与基因分析。",
+            "其他研究强调特定基因起到关键作用。我和同事们近期发现了一种与利他行为相关的基因，并且发现该基因的一种特定变体，与学龄前儿童身上更多的自私行为存在关联。",
+            "根据进化领域科学家的观点，合作行为或许最初在亲属之间逐步形成，用以促进其基因谱系的延续。随着社群多元化，相互支持（范围）得以拓展，将无血缘关系的个体也包含在内。另一种可能性是，人类合作是为了获取某些优势，例如提升声望。最后，进化过程在群体层面发生。高度合作的群体拥有更高的生存概率，因为他们可以共同努力，达成那些合作度较低的群体无法实现的目标。",
+            "然而几乎没有行为是完全由基因决定的,即便在同卵双胞胎中。文化、学校教育以及家庭教育,是合作行为的重要决定因素。因此,每个人表现出合作或自私的程度都是独特的,取决于各类基因因素与环境因素的作用。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What is the finding of one recent study about being selfish?",
+              "options": {
+                "A": "It may bring certain benefits in the short term.",
+                "B": "It usually yields more disadvantages than advantages.",
+                "C": "It serves individual interest rather than a collective's.",
+                "D": "It may give way to cooperating in the long run."
+              },
+              "answer": "A",
+              "evidencePara": 3,
+              "analysis": "【定位】根据题干中的关键词One recent study和being selfish可定位到第3段第2、3句。【解析】该研究发现，自私相较合作更有利。第4句进一步提到,这种益处可能十分短暂。A)项是对第4句的同义转述。其中benefits为原词复现；in the short term对应原文中的be short-lived。【干扰项排除】原文只说短期内自私更有利，而非“通常弊大于利”，故排除B)项；原文未提及自私行为服务于个人利益，而非集体利益，故排除C)项；D）项是根据原文中的players who cooperated did better in the long run设置的干扰，但原文提到的是“选择合作的参与者长远来看表现更好”，并没有说自私行为会让位于（give way to）合作行为,D)项属于答非所问,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：该研究发现，自私相较合作更有利。第4句进一步提到,这种益处可能十分短暂。",
+                "locate": "根据题干中的关键词One recent study和being selfish可定位到第3段第2、3句。",
+                "stemZh": "近期一项关于自私行为的研究发现了什么？",
+                "paraphrases": [
+                  {
+                    "source": "be short-lived",
+                    "target": "in the short term",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "原文只说短期内自私更有利，而非“通常弊大于利”，故排除B)项"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "原文未提及自私行为服务于个人利益，而非集体利益，故排除C)项"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "片面/答非所问",
+                    "reason": "D）项是根据原文中的players who cooperated did better in the long run设置的干扰，但原文提到的是“选择合作的参与者长远来看表现更好”，并没有说自私行为会让位于（give way to）合作行为,D)项属于答非所问,故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What have researchers found by studying identical and non-identical twins?",
+              "options": {
+                "A": "They are overwhelmingly different in the amounts of genes.",
+                "B": "One's behavior is largely determined by their genetic traits.",
+                "C": "One's biological roots can be identified by their genes.",
+                "D": "They differ from each other in their behavior patterns."
+              },
+              "answer": "B",
+              "evidencePara": 4,
+              "analysis": "【定位】根据题干中的关键词researchers found和identical and non-identical twins可定位到第4段第3句。【解析】答案为B)。第4段第3句提到,在双胞胎研究中，研究人员发现了压倒性的证据，证明基因会对行为产生影响。B）项是对该句的同义转述，其中is largely determined by their genetic traits 对应原文中的genetic effects.【干扰项排除】A项是根据原文中share nearly 100 percent...about half设置的干扰，但原文提到的是双胞胎基因重合比例不同，并非基因数量差异巨大，故排除;C)项是根据原文中的progress toward identifying their biological roots设置的干扰，这里只提到有进展，并未提及通过基因识别生物学根源，故排除：文中未提及双胞胎行为模式各不相同,故排除D)项。",
+              "analysisStructured": {
+                "conclusion": "选 B：第4段第3句提到,在双胞胎研究中，研究人员发现了压倒性的证据，证明基因会对行为产生影响。B）项是对该句的同义转述，其中is largely determined by their genetic traits 对应原文中的genetic effects.",
+                "locate": "根据题干中的关键词researchers found和identical and non-identical twins可定位到第4段第3句。",
+                "stemZh": "研究人员通过研究同卵双胞胎与异卵双胞胎发现了什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "A项是根据原文中share nearly 100 percent...about half设置的干扰，但原文提到的是双胞胎基因重合比例不同，并非基因数量差异巨大，故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "C)项是根据原文中的progress toward identifying their biological roots设置的干扰，这里只提到有进展，并未提及通过基因识别生物学根源，故排除：文中未提及双胞胎行为模式各不相同,故排除D)项"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What did the author and colleagues identify in their recent research?",
+              "options": {
+                "A": "A gene-related selfish behavior in preschool children.",
+                "B": "Key factors that determine one's altruistic behavior.",
+                "C": "A specific gene associated with altruistic behavior.",
+                "D": "Roles played by genes in shaping one's character."
+              },
+              "answer": "C",
+              "evidencePara": 5,
+              "analysis": "根据题干中的关键词the author and colleagues identify可定位到第5段第2句。【解析】答案为C)。第5段第2句提到，“我”和同事们近期发现了一种与利他行为相关的基因。C)项是对该句的同义转述，其中gene和altruistic behavior为原词复现；associated with对应原文中的linked to。【干扰项排除】A)项是根据原文中selfish behavior in preschoolers设置的干扰，但原文提到的是该基因变体与学龄前儿童身上的自私行为存在关联，A)项将现象当作研究发现，故排除；B项是根据原文中a gene linked to altruistic behavior设置的干扰，但原文只是提到与利他行为相关的基因,并未提及它是决定利他行为的关键因素，故排除；原文讲的是基因与行为存在关联，而不是基因在塑造人的性格中所起到的作用，故排除D)项。",
+              "analysisStructured": {
+                "conclusion": "选 C：根据题干中的关键词the author and colleagues identify可定位到第5段第2句。【解析】答案为C)。",
+                "locate": "文章第 5 段",
+                "stemZh": "作者和其同事在近期研究中发现了什么？",
+                "paraphrases": [
+                  {
+                    "source": "linked to",
+                    "target": "associated with",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "偷换概念",
+                    "reason": "A)项是根据原文中selfish behavior in preschoolers设置的干扰，但原文提到的是该基因变体与学龄前儿童身上的自私行为存在关联，A)项将现象当作研究发现，故排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "B项是根据原文中a gene linked to altruistic behavior设置的干扰，但原文只是提到与利他行为相关的基因,并未提及它是决定利他行为的关键因素，故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "原文讲的是基因与行为存在关联，而不是基因在塑造人的性格中所起到的作用，故排除D)项"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What do we learn from evolutionary scientists about cooperative behavior?",
+              "options": {
+                "A": "It may have initially originated in individuals linked by blood.",
+                "B": "It may have caused the diversification of communities.",
+                "C": "It helps to build relationships among blood-related people.",
+                "D": "It guarantees the achievement of goals otherwise unattainable."
+              },
+              "answer": "A",
+              "evidencePara": 6,
+              "analysis": "【定位】根据题干中的关键词evolutionary scientists和cooperative behavior可定位到第6段第1句。【解析】 答案为A）。第6段第1句提到，根据进化领域科学家的观点，合作行为或许最初在亲属之间逐步形成。A）项是对该句的同义转述，其中initially originated对应原文中的evolved first;individuals linked by blood对应原文中的relatives。【干扰项排除】B）项是根据原文中communities diversified设置的干扰，但原文提到的是随着社群多元化，相互支持（范围）得以拓展,B)项颠倒逻辑关系，故排除；C)项是根据原文中among relatives设置的干扰，但原文指的是合作行为的起源，而不是有助于建立有血缘关系的人群之间的联系，故排除;D)项是根据原文中reach goals that are unattainable设置的干扰，但原文提到的是高度合作的群体拥有更高的生存概率，因此更有机会达成那些合作度较低的群体无法实现的目标，并非合作行为能确保实现原本无法达成的目标，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：第6段第1句提到，根据进化领域科学家的观点，合作行为或许最初在亲属之间逐步形成。",
+                "locate": "根据题干中的关键词evolutionary scientists和cooperative behavior可定位到第6段第1句。",
+                "stemZh": "从进化领域科学家的观点中，我们能了解到关于合作行为的哪些内容？",
+                "paraphrases": [
+                  {
+                    "source": "evolved first",
+                    "target": "initially originated",
+                    "note": "同义替换"
+                  },
+                  {
+                    "source": "relatives",
+                    "target": "individuals linked by blood",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "偷换概念",
+                    "reason": "B）项是根据原文中communities diversified设置的干扰，但原文提到的是随着社群多元化，相互支持（范围）得以拓展,B)项颠倒逻辑关系，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "C)项是根据原文中among relatives设置的干扰，但原文指的是合作行为的起源，而不是有助于建立有血缘关系的人群之间的联系，故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "D)项是根据原文中reach goals that are unattainable设置的干扰，但原文提到的是高度合作的群体拥有更高的生存概率，因此更有机会达成那些合作度较低的群体无法实现的目标，并非合作行为能确保实现原本无法达成的目标，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What can we infer from the last paragraph?",
+              "options": {
+                "A": "Cooperative behavior is evident among identical twins",
+                "B": "One is born either cooperative or non-cooperative",
+                "C": "Genes determine one's tendency to cooperate.",
+                "D": "Cooperative behavior may be cultivated."
+              },
+              "answer": "D",
+              "evidencePara": 7,
+              "analysis": "【定位】根据题干中的关键词the last paragraph可定位到最后一段。C）基因决定人的合作倾向。D）合作行为可以被培养。【解析】答案为D)。最后一段指出，几乎没有行为是完全由基因决定的……….文化、学校教育以及家庭教育，是合作行为的重要决定因素。由此可知，合作行为能够通过后天培养形成。D)项是对该段内容的合理推断。【干扰项排除】A）项是根据原文中even among identical twins设置的干扰，但原文提到的是同卵双胞胎的行为也并非完全由基因决定，而不是其合作行为表现明显，故排除；B)项与原文矛盾，文章最后一段明确指出合作行为取决于各类基因因素和环境因素的作用，而非天生就固定为合作或不合作，故排除；原文明确说明合作倾向是基因与环境共同作用的结果,并非单纯由基因决定，C)项表述片面,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：最后一段指出，几乎没有行为是完全由基因决定的……….文化、学校教育以及家庭教育，是合作行为的重要决定因素。由此可知，合作行为能够通过后天培养形成。",
+                "locate": "根据题干中的关键词the last paragraph可定位到最后一段。",
+                "stemZh": "我们能从最后一段推断出什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "A）项是根据原文中even among identical twins设置的干扰，但原文提到的是同卵双胞胎的行为也并非完全由基因决定，而不是其合作行为表现明显，故排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "B)项与原文矛盾，文章最后一段明确指出合作行为取决于各类基因因素和环境因素的作用，而非天生就固定为合作或不合作，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "原文明确说明合作倾向是基因与环境共同作用的结果,并非单纯由基因决定，C)项表述片面,故排除"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "中国有句老话：“一日为师，终身为父”。在中国人的观念里，老师不仅传授知识，更教给学生做人的道理。在古代，学生初次见老师时要举行隆重的仪式，足见老师地位之高。为弘扬尊师的优良传统，中国从1985年开始将每年的9月10日定为教师节。在这一天，学生以各种方式表达对老师的敬意。尊师是中华民族的传统美德，在当今社会得到了发扬光大。",
+    "referenceEn": "As an old Chinese saying goes, \" A teacher for a day is a father for a lifetime.\" In the mindset of Chinese people, a teacher not only imparts knowledge but also teaches students the principles of being a good person. In ancient times, students held a solemn ceremony when they first met their teachers, which fully shows the high status of teachers. Therefore, to promote the fine tradition of respecting teachers, China has designated September 10th as Teachers' Day since 1985. On this day, students express their respect for their teachers in various ways. Respecting teachers is a traditional virtue of the Chinese nation, which has been carried forward and greatly enhanced in today's society.",
+    "keyPhrases": [
+      "中国有句老话 As an old Chinese saying goes",
+      "教给学生做人的道理 teaches students the principles of being a good person",
+      "在古代 In ancient times",
+      "举行 hold",
+      "尊重老师 respect teachers",
+      "在这一天 Onthisday",
+      "以各种方式 invarious/differentways",
+      "中华民族 the Chinese nation",
+      "传统美德 traditional virtue"
+    ],
+    "analysis": "1.中国有句老话：“一日为师，终身为父”。句意分析本句描述的是普遍认可的真理，在英语中，表达语、科学事实或普遍真理时，通常使用一般现在时。中文原句无被动含义，因此译文使用主动语态。句子结构较为简单，顺译即可。关键词推敲“中国有句老话”可译为As an old Chinese saying goes或There is an old saying inChina；“一日为师，终身为父”是本句的翻译难点，该谚语的含义为“只教过自己一天的老师，也要一辈子当作父亲看待”，可简译为A teacher for a day is a father for a lifetime，也可以遵照其含义,译为 One who teaches you，even for a single day, deserves the lifelong respect you give your own father。2.在中国人的观念里，老师不仅传授知识，更教给学生做人的道理。句意分析本句描述的是普遍观念，属于客观表达，因此译文使用一般现在时。主语“老师”是动作（传授、教给)的执行者,因此译文使用主动语态。“在中国人的观念里”处理为介词短语作状语，置于句首。“不仅……….更..”使用“not only...but also...”结构。本句顺译即可。关键词推敲“在.·的观念里”可译为In the mindset/eyes/conception/perception of.；“传授知识”可译为impart knowledge或pass on knowledge；“教给学生做人的道理”中的“做人”不可直接译为being a human，在该则和智慧。因此“教给学生做人的道理”可译为teaches students the principles of being a good person。3.在古代，学生初次见老师时要举行隆重的仪式，足见老师地位之高。句意分析本句可拆分为两个逻辑层次。一是事实描述：在古代，学生初次见老师时要举行隆重的仪式；二是结论评述：足见老师地位之高。在翻译时，可将事实描述“在古代，仪式”作为主句，结论评述“足见老师地位之高”处理成which引导的非限制性定语从句，which指代前面的事实描述。由“在古代”“初次”可知，主句之高”并非仅指古代那种仪式下的短暂现象，而是一种普遍的社会观念和认知。即使在今天，我们谈论古代的事情，依然可以认为“尊敬老师、老师地位高”是一种跨时代的普遍道理，因此which引导的非限制性定语从句需使用一般现在时。关键词推敲“在古代”可译为In ancient times或Inoldentimes；“举行”译为hold即可；“隆重的仪式”可译为a solemn/grand/formal ceremony；“足见”可以理解为“完全可以看出/足以说明”，译为fullyshow/reflect/indicate/含有感叹语气的表达，即howhighteachers'statusis。4.为弘扬尊师的优良传统，中国从1985年开始将每年的9月10日定为教师节。句意分析由“从1985年开始”可知，动作从1985年开始，一直持续到现在，且可能继续下去，因此译文使用现在完成时更合适。如果用一般过去时，只表示“1985年那年定下了”，无法体现“从1985年开始一直延续到现动作的目的，因此处理为不定式短语作目的状语，置于句首。“中国从·………教师节”作为主句，“从1985年开始”为时间状语，置于句尾，其余成分顺译即可。在本句的译文最开头可加表示因果关系的逻辑关系词Therefore，使本句与第3句衔接更加紧密，清晰地表明，基于古代尊师的事实，所以现代采取了设立教师节的举措。关键词推敲“为...”可译为Todo...或In order to do...的优良传统”可译为the fine tradition of..;“尊师”即“尊重老师”,译为respect teachers；“从…（时间)开始”译为“since+时间点”；“将…定为..”可译为designate...as...或establish...as...或set...as...;“教师节”有固定的英文表达，即Teachers”Day。5.在这一天，学生以各种方式表达对老师的敬意。句意分析本句描述一个反复发生的规律性行为，即每年的教师节都是如此，因此译文使用一般现在时。主语“学生”是动作“表达”的执行者，因此译文使用主动语态即可。本句为简单句，译文可处理为“时间状语+主谓宾+方式状语”的结构。“在这一天”处理成介词短语作时间状语，置于句首；“学生”为主语；“表达”为谓语；“对老师的敬意”为宾语；“以各种方式”处理成介词短语作方式状语，置于句尾。关键词推敲“在这一天”译为On this day即可；“以各种方式”可译为in various/different ways或in a variety of6.尊师是中华民族的传统美德，在当今社会得到了发扬光大。句意分析本句拆分为两个逻辑层次。一是主信息陈述核心事实：尊师是中华民族的传统美德；二是补充信息进一步解释说明核心事实：在当今社会得到了发扬光大。因此，可将主信息“尊师是美德”作为主句，翻译成“主系表”结构。将补充信息“在当今社会得到了发扬光大”处理成which引导的非限制性定语从句，补充说明尊师这一传统美德在当今社会的发展情况。主句描述的是普遍事实，因此译文使用一般现在时。而which引导的非限制性定语从句强调从过去到现在这一美德得以延续和发展，且对当下有影响，因此该部分使用现在完成时更合适；“得到发扬光大”隐含“被（社会/人们）发扬光大”的含义，因此该部分需使用被动语态。关键词推敲“中华民族”译为the Chinese nation；“传统美德”可译为traditional virtue；“得到了发扬光大”应理carried forward and greatly enhanced。"
+  }
+}

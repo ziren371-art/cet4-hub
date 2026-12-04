@@ -1,0 +1,1610 @@
+{
+  "id": "2020-12-set3",
+  "title": "2020年12月英语四级真题（第3套）",
+  "year": 2020,
+  "month": 12,
+  "set": 3,
+  "audioPath": "audio/2020-12-set1.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to write on the topic Changes in the Way of Communication. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "The Changes in the Way of As the Internet and developing at an unprecedented communication witness great applications such as QQ and another and they have become an lives apparently.\n\nOn the one hand, we must benefits brought by technology, enjoy the real-time communication in a distant place. This brings us happiness compared with ancient friend three months later after he/she the other hand, it cannot be denied the Internet and the wide popularity blamed for the root of less social people. This can be best illustrated number of hours spent on WeChat, networking websites.\n\nIn brief, taking into account may reach the conclusion that the communication pose both opportunities our modern life. Only by making we benefit considerably. enormous adj. 巨大的 (1) There have been drastic changes in (2) …is totally different from what it (3) …is a double-edged sword. reasonable adj. 合理的 the way of… was in the past.",
+    "sampleTranslation": "",
+    "scoringPoints": [
+      "这篇作文要求考生以“沟通方式的变化”为题进行讨论。",
+      "第一段:描述现象并引出话题:网络和信息技术的发展改变了人们的沟通方式。",
+      "第二段:从正反两方面分析这种现象的利与弊:优点是可以与家人或朋友实时交流,方便省时;缺",
+      "点是易忽略面对面的社交,使现实中的沟通逐渐淡化。",
+      "第三段:总结全文并表明观点:应合理利用社交软件。"
+    ],
+    "usefulExpressions": []
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              145.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A poisonous fish which has Mediterranean, warn scientists. The concerns after the poisonous fish was eastern Mediterranean. Native to the fish has poisonous hooks and a painful rare, the stings can cause extreme Devil Firefish, is a highly invasive endanger other types of marine life. scientist says, \"The fish is spreading,",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What is reported in the news?",
+                "options": {
+                  "A": "Many people have been attacked by Devil Firefish.",
+                  "B": "The Mediterranean is a natural habitat of Devil Firefish.",
+                  "C": "Invasive species are driving away certain native species.",
+                  "D": "A deadly fish has been spotted in the Mediterranean waters."
+                },
+                "answer": "D",
+                "analysis": "A) Many people have been attacked byB) The Mediterranean is a natural Fire fish.C) Invasive species are driving awayD) A deadly fish has been spotted inwaters.: CBADB 11~15 : DBCAD: DACBCa sting strong enough to kill a human is invading the International Union for Conservation of Nature has raisedspotted in the waters around Turkey, Cyprus, and theSouth Pacific and Indian Ocean, the potentially deadly sting capable of killing people. Although fatal i ties arepain and stop people breathing. The fish, often known as species, [2]and environment a lists fear its arrival could After being spotted in the Mediterranean, a marine and that􀆳s a cause for concern.”新闻报道了什么?Devil Firefish. A) 很多人都被魔鬼火鱼袭击了。habitat of Devil B) 地中海是魔鬼火鱼的天然栖息地。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋certain native C) 入侵物种正在赶走某些本地物种。species.the Mediterranean D) 地中海水域发现了一种致命的鱼。解析:新闻开篇指出一种带刺的有毒鱼类正在入侵地中海水域,其毒性足以致人死亡。随后新闻提到这种鱼类的原产地,并指出这种鱼正在地中海水域扩散,令人担忧。可知,新闻主要报道了“在地中海水域发现的致命鱼类”,故答案选D)项。A)项在文中并未提及;魔鬼火鱼是外来入侵物种,因此B)项与新闻表述的意思相悖;C)项在新闻中缺乏依据,故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：A) Many people have been attacked byB) The Mediterranean is a natural Fire fish.C) Invasive species are driving awayD) A deadly fish has been spotted inwaters.: CBADB 11~15 : DBCAD: DACBCa sting strong enough to kill a human is invading the International Union for Conservation of Nature has raisedspotted in the waters around Turkey, Cyprus, and theSouth Pacific and Indian Ocean, the potentially deadly sting capable of killing people. Although fatal i ties arepain and stop people breathing. The fish, often known as species, [2]and environment a lists fear its arrival could After being spotted in the Mediterranean, a marine and that􀆳s a cause for concern.”新闻报道了什么?Devil Firefish. A) 很多人都被魔鬼火鱼袭击了。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "",
+                "options": {
+                  "A": "It could badly pollute the surrounding waters.",
+                  "B": "It could pose a threat to other marine species.",
+                  "C": "It could disrupt the food chains there.",
+                  "D": "It could add to greenhouse emissions."
+                },
+                "answer": "B",
+                "analysis": "What is the environment a list spread of Devil Firefish in theA) It could badly pollute theB) It could pose a threat to otherC) It could disrupt the foodD) It could add to greenhouse concerned about the 环保主义者对魔鬼火鱼在地中海的扩Mediterranean? 散有何担忧?waters. A) 它可能会严重污染周围的水域。surrounding 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋marine B) 它可能会对其他海洋物种构成威胁。species.chains there. C) 它可能会破坏那里的食物链。emissions. D) 它可能会增加温室气体的排放。解析:新闻结尾处提到,海洋专家称魔鬼火鱼正在地中海水域扩散,环保主义者担心这种鱼的到来可能危及其他的海洋生物。故答案选B)项。· · 2020-12四级试题(第1套)",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：What is the environment a list spread of Devil Firefish in theA) It could badly pollute theB) It could pose a threat to otherC) It could disrupt the foodD) It could add to greenhouse concerned about the 环保主义者对魔鬼火鱼在地中海的扩Mediterranean? 散有何担忧?waters. A) 它可能会严重污染周围的水域。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              145.8,
+              256.7
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Almost half the center of Paris mark World Car-Free Day. This is most polluted city in the world for a brief Car-Free Day last year. Hidalgo also has of every month, Paris clears traffic from streets will be closed to cars. It is Last year􀆳s car-free day showed a 40 according to an independent air pollution dropped by 50 percent in the city􀆳s center.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3,
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "",
+                "options": {
+                  "A": "Cars will not be allowed to enter the city.",
+                  "B": "Pedestrians will have free access to the city.",
+                  "C": "About half of its city center will be closed to cars.",
+                  "D": "Buses will be the only vehicles allowed on its streets."
+                },
+                "answer": "C",
+                "analysis": "What will happen on World Car-FreeA) Cars will not be allowed to enterB) Pedestrians will have free accessC) About half of its city center will beD) Buses will be the only vehicles allowed will be accessible only by foot or bicycle this Sunday toin response to rising air pollution that made Paris the time. Mayor Anne Hidalgo promoted the first World supported a “Paris Breathes” day. On the first Sunday eight lanes of the main road. [3]About 400 miles of expected to bring significant reduction in pollution levels.per cent drop in pollution levels in some parts of the city,monitor, reports The Guardian—and sound levelsin Paris? 世界无车日当天巴黎将发生什么?Daythe A) 汽车不准进城。city.to the B) 行人可以自由进入市内。city. 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋closed to cars. C) 市中心近一半的区域将禁止汽车通行。on its streets. D) 公共汽车将是唯一能上路的车辆。解析:新闻开篇提到,为纪念世界无车日,本周日巴黎市中心大约一半的道路仅允许步行或骑自行车通行。大约400英里的街道将禁止汽车通行。故答案选C)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：What will happen on World Car-FreeA) Cars will not be allowed to enterB) Pedestrians will have free accessC) About half of its city center will beD) Buses will be the only vehicles allowed will be accessible only by foot or bicycle this Sunday toin response to rising air pollution that made Paris the time. Mayor Anne Hidalgo promoted the first World supported a “Paris Breathes” day. On the first Sunday eight lanes of the main road. [3]About 400 miles of expected to bring significant reduction in pollution levels.per cent drop in pollution levels in some parts of the city,monitor, reports The Guardian—and sound levelsin Paris? 世界无车日当天巴黎将发生什么?Daythe A) 汽车不准进城。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "",
+                "options": {
+                  "A": "The unbearable traffic noise.",
+                  "B": "The worsening global warming.",
+                  "C": "The ever-growing cost of petrol.",
+                  "D": "The rising air pollution in Paris."
+                },
+                "answer": "D",
+                "analysis": "What motivated the mayor of Paris tofirst World Car-Free Day in her city?A) The unbearable traffic noise.B) The worsening global warming.C) The ever-growing cost of petrol.D) The rising air pollution in Paris.promote the 巴黎市长推广首个世界无车日的动机是什么?A) 难以忍受的交通噪音。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋B) 不断加剧的全球变暖。C) 持续上涨的汽油价格。D) 巴黎日益严重的空气污染。解析:新闻中提到,为了应对日益严重的空气污染,巴黎市长去年推广了首个世界无车日。故答案选D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：What motivated the mayor of Paris tofirst World Car-Free Day in her city?A) The unbearable traffic noise.B) The worsening global warming.C) The ever-growing cost of petrol.D) The rising air pollution in Paris.promote the 巴黎市长推广首个世界无车日的动机是什么?A) 难以忍受的交通噪音。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              256.7,
+              395.7
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A Philippine fisherman was feeling clear out his possessions and change locations. under his bed changed his life. The unidentified when his anchor got stuck on the rock while years ago. When he was forced to sell it, him that the 77-pound giant pearl that he􀆳d the biggest pearl in the world, which was which is currently on display in a New York smaller than the pearl that the fisherman just foot wide and 2.2 feet long is going to be before hopefully going on display to attract down on his luck when a house fire forced him to Then a good luck charm that he had kept man had fished out a giant pearl from the ocean sailing off the coastal island in the Philippines ten the shocked tourist agent at Puerto Princesca told kept hidden in his run-down wooden house was valued at 76 million pounds. The pearl of Allah museum only weighs pounds. That is times handed in. The monstrous pearl measured at one verified by local experts and international authorities more tourists in the little town.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "",
+                "options": {
+                  "A": "His house was burnt down in a fire.",
+                  "B": "Many of his possessions were stolen.",
+                  "C": "His good luck charm sank into the sea.",
+                  "D": "His fishing boat got wrecked on a rock."
+                },
+                "answer": "A",
+                "analysis": "What happened to the PhilippineA) His house was burnt down inB) Many of his possessions wereC) His good luck charm sank intoD) His fishing boat got wrecked fisherman one day? 菲律宾渔民某天怎么了?a fire. A) 他的房子被火烧毁了。stolen. 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 他的许多财物被盗了。the sea. C) 他的幸运符沉入了大海。on a rock. D) 他的渔船触礁失事了。解析:新闻开篇提到,一位菲律宾渔民感到不幸,因为房屋大火迫使他清理财产并搬家。可知,他的房子被大火烧毁了。故答案选A)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：What happened to the PhilippineA) His house was burnt down inB) Many of his possessions wereC) His good luck charm sank intoD) His fishing boat got wrecked fisherman one day? 菲律宾渔民某天怎么了?a fire. A) 他的房子被火烧毁了。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What was the fisherman forced to do?",
+                "options": {
+                  "A": "Change his fishing locations.",
+                  "B": "Find a job in a travel agency.",
+                  "C": "Sell the pearl he had kept for years.",
+                  "D": "Spend a few nights on a small island."
+                },
+                "answer": "C",
+                "analysis": "A) Change his fishing locations.B) Find a job in a travel agency.C) Sell the pearl he had kept for years.D) Spend a few nights on a small island.渔民被迫做什么?A) 改变了他的钓鱼地点。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 在旅行社找份工作。C) 卖掉他保存多年的珍珠。D) 在一个小岛上住几晚。解析:新闻中提到,渔民被迫卖掉十年前在菲律宾海岛沿岸捕鱼时打捞上来一颗大珍珠。故答案选C)项。新闻中提到的改变地点是居住地点,而非钓鱼地点,故排除A)项;B)项和D)项在新闻中均未提及,故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：A) Change his fishing locations.B) Find a job in a travel agency.C) Sell the pearl he had kept for years.D) Spend a few nights on a small island.渔民被迫做什么?A) 改变了他的钓鱼地点。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "",
+                "options": {
+                  "A": "His pearl could be displayed in a museum.",
+                  "B": "His monstrous pearl was extremely valuable.",
+                  "C": "The largest pearl in the world weighs 14 pounds.",
+                  "D": "A New York museum has the world's biggest pearl."
+                },
+                "answer": "B",
+                "analysis": "What did the fisherman learn fromA) His pearl could be displayedB) His monstrous pearl wasC) The largest pearl in the worldD) A New York museum has The The tourist agent? 渔民从旅游代理商处得到了什么信息?in a museum. A) 他的珍珠可能会陈列在博物馆里。valuable. 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 他那颗巨大的珍珠价值连城。extremely weighs 14 pounds. C) 世界上最大的珍珠重14磅。world􀆳s D) 纽约博物馆展出世界上最大的珍珠。biggest pearl.解析:新闻中提到,当渔民被迫卖掉珍珠的时候,旅游代理商非常震惊,告诉渔民他藏在家里的珍珠是世界上最大的珍珠,它非常值钱。故答案选B)项。新闻中提到,纽约博物馆展出的是“真主之珠”,故排除A)项;旅游代理商说该渔民的珍珠是世界上最大的,重77磅,故排除C)项和D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：What did the fisherman learn fromA) His pearl could be displayedB) His monstrous pearl wasC) The largest pearl in the worldD) A New York museum has The The tourist agent? 渔民从旅游代理商处得到了什么信息?in a museum. A) 他的珍珠可能会陈列在博物馆里。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversations and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              395.7,
+              616.5
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Mr. Smith, it􀆳s a pleasure meeting",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Nice to meet you, too. What can I",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well, I􀆳m here to show you what our 50 countries, offering different business history, and our clients include some",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Thank you, Mrs. Houston. I know would show me what you could do for",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "We advise businesses on all matters, business like yours could need. Smith, to tell me a little about could better respond as to how we you. do for you? firm can do for you. Astra Consultants has branches in over services. We are a global company with 75 years of of the world􀆳s largest companies. Astra Consultants is a famous company. But you said you me. Well, what exactly can your firm do for my company? from market analysis to legal issues, anything a Our firm offers expert advice. Could I ask you, Mr. your company and the challenges you face? That way I can help you.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Okay, sure. This is a family just over 100 people. We constructions. Our clients usually that􀆳s what we do in our factory. rising, and we􀆳re losing competitive",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "I see. That􀆳s very interesting. I analysis of your company, together we could offer the best advice on",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "",
+                "options": {
+                  "A": "It boasts a fairly long history.",
+                  "B": "It has over 50 business partners.",
+                  "C": "It has 75 offices around the world.",
+                  "D": "It produces construction materials."
+                },
+                "answer": "A",
+                "analysis": "What do we learn about the woman􀆳sA) It boasts a fairly long history.B) It has over 50 business partners.C) It has 75 offices around the world.D) It produces construction materials.business started by my grandfather in 1950. We employ manufacture and export stone for buildings and other want a special kind of stone cut in a special design. And[10]Our main challenge is that our national currency is advantage to stone producers in India.would suggest that you let us first conduct awith an analysis of your competitors in India. That way different ways forward for you.company? 关于女士的公司我们能了解到什么?A) 它拥有相当长的历史。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 它有超过50个商业伙伴。C) 它在全球有75个办事处。D) 它生产建筑材料。解析:对话开篇处,女士向男士介绍说自己所在的公司在50多个国家设有分公司,提供不同的商业服务,是一家拥有75年历史的跨国公司,客户包括一些世界级大公司。故答案选A)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：What do we learn about the woman􀆳sA) It boasts a fairly long history.B) It has over 50 business partners.C) It has 75 offices around the world.D) It produces construction materials.business started by my grandfather in 1950. We employ manufacture and export stone for buildings and other want a special kind of stone cut in a special design. And[10]Our main challenge is that our national currency is advantage to stone producers in India.would suggest that you let us first conduct awith an analysis of your competitors in India. That way different ways forward for you.company? 关于女士的公司我们能了解到什么?A) 它拥有相当长的历史。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "",
+                "options": {
+                  "A": "It was started by his father.",
+                  "B": "It has about 50 employees.",
+                  "C": "It is over 100 years old.",
+                  "D": "It is a family business."
+                },
+                "answer": "D",
+                "analysis": "What does the man say about hisA) It was started by his father.B) It has about 50 employees.C) It is over 100 years old.D) It is a family business.own company? 关于男士的公司,他说了什么?A) 它是由他的父亲创立的。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 该公司约有50名员工。C) 它有100多年的历史了。D) 它是一个家族企业。解析:对话中,男士介绍说自己的公司是一个家族企业,1950年由他的祖父创建,其员工有100",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：What does the man say about hisA) It was started by his father.B) It has about 50 employees.C) It is over 100 years old.D) It is a family business.own company? 关于男士的公司,他说了什么?A) 它是由他的父亲创立的。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "",
+                "options": {
+                  "A": "Outdated product design.",
+                  "B": "Loss of competitive edge.",
+                  "C": "Shortage of raw material supply.",
+                  "D": "Legal disputes in many countries."
+                },
+                "answer": "B",
+                "analysis": "What is the main problem withA) Outdated product design.B) Loss of competitive edge.C) Shortage of raw materialD) Legal disputes in many多人,主要制造和出口建筑类石料。故答案选D)项。the man􀆳s company? 男士公司的主要问题是什么?A) 过时的产品设计。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 竞争优势的丧失。C) 原材料供应不足。supply.countries. D) 在许多国家有法律纠纷。解析:对话中男士提到,自己公司主要面对的挑战是由于本国货币升值,公司和印度的石料制造商相比失去了竞争优势。故答案选B)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：What is the main problem withA) Outdated product design.B) Loss of competitive edge.C) Shortage of raw materialD) Legal disputes in many多人,主要制造和出口建筑类石料。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "",
+                "options": {
+                  "A": "Introducing innovative marketing strategies.",
+                  "B": "Seeking new ways to increase its exports.",
+                  "C": "Providing training for its staff members.",
+                  "D": "Conducting a financial analysis for it."
+                },
+                "answer": "D",
+                "analysis": "What does the woman suggest man􀆳s company?A) Introducing innovative marketingB) Seeking new ways to increaseC) Providing training for its staffD) Conducting a analysis to the 女士建议做什么来帮助男士的公司?doing helpA) 引入创新的营销策略。strategies. 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋its B) 寻找增加出口的新途径。exports.members. C) 为员工提供培训。for it. D) 为它做一个财务分析。解析:对话结尾处女士对男士公司提出了建议,即首先对男士的公司和其在印度的竞争对手一2020-12四级试题(第1套) · ·起做一个财务分析。故答案选D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：What does the woman suggest man􀆳s company?A) Introducing innovative marketingB) Seeking new ways to increaseC) Providing training for its staffD) Conducting a analysis to the 女士建议做什么来帮助男士的公司?doing helpA) 引入创新的营销策略。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              616.5,
+              807.1
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Wow, congratulations, Simon!",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Really? You think so?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Of course. I love it. It looks didn􀆳t, did you?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "No. I did it all by myself with a construction business, which was",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "I honestly am impressed. I weekend or something, but not a know where to start.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Well, for a while now, I􀆳ve and then, I􀆳d save a picture I pages. Since my overall style was wouldn􀆳t be too difficult. And sure",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Was it very expensive? I􀆳ve imagined",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Actually it was surprisingly put that extra money towards the materials from a recent project he",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Great. If you don􀆳t mind, I􀆳d thinking of renovating our sitting we􀆳d love to get some inspiration coffee early next week?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "",
+                "options": {
+                  "A": "She is a real expert at house decorations.",
+                  "B": "She is really impressed by the man's house.",
+                  "C": "She is well informed about the design business.",
+                  "D": "She is attracted by the color of the sitting room."
+                },
+                "answer": "B",
+                "analysis": "What do we learn about the womanA) She is a real expert at houseB) She is really impressed by theC) She is well informed about theD) She is attracted by the color of[12]The place looks absolutely amazing!like you had a professional interior designer. But you little help from my brother Greg. He􀆳s actually in thereally helpful.know I could probably repaint the walls in my house over afull renovation. Where did you get your ideas? I wouldn􀆳tbeen regularly buying home design magazines. Every nowliked. Believe it or not, I had a full notebook of magazine quite minimal, I thought and hoped a whole renovationenough, with Greg􀆳s help, it was very achievable.a project like this could be.affordable. I managed to sell a lot of my old furniture andnew material. Greg was also able to get some discount was working on as well.like to pick your brains a bit more. Jonathan and I areroom, not the whole house, not yet anyway. [15]Andfrom your experience. Are you free to come over for afrom the conversation? 从对话中我们对女士有什么了解?decorations. A) 她是房屋装饰方面的专家。man􀆳s house. 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 她对男士的房子印象深刻。business. C) 她对设计行业很了解。design the room. D) 她被客厅的颜色所吸引。sitting解析:对话开篇处提到女士的夸赞,根据后面的对话可以推测女士正在参观男士刚装修的房子。女士用amazing, I love房子印象深刻。故答案选B)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：What do we learn about the womanA) She is a real expert at houseB) She is really impressed by theC) She is well informed about theD) She is attracted by the color of[12]The place looks absolutely amazing!like you had a professional interior designer. But you little help from my brother Greg. He􀆳s actually in thereally helpful.know I could probably repaint the walls in my house over afull renovation. Where did you get your ideas? I wouldn􀆳tbeen regularly buying home design magazines. Every nowliked. Believe it or not, I had a full notebook of magazine quite minimal, I thought and hoped a whole renovationenough, with Greg􀆳s help, it was very achievable.a project like this could be.affordable. I managed to sell a lot of my old furniture andnew material. Greg was also able to get some discount was working on as well.like to pick your brains a bit more. Jonathan and I areroom, not the whole house, not yet anyway. [15]Andfrom your experience. Are you free to come over for afrom the conversation? 从对话中我们对女士有什么了解?decorations. A) 她是房屋装饰方面的专家。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "Where did the man get his ideas for the project?",
+                "options": {
+                  "A": "From a construction businessman.",
+                  "B": "From his younger brother Greg.",
+                  "C": "From home design magazines.",
+                  "D": "From a professional interior designer."
+                },
+                "answer": "C",
+                "analysis": "A) From a construction businessman.B) From his younger brother Greg.C) From home design magazines.D) From a professional interior designer.it等词表达对男士房子装修的称赞和喜爱,并表示对男士的男士对这个项目的想法来自哪里?A) 来自一个建筑商人。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 来自他弟弟Greg。C) 来自家居设计杂志。D) 来自专业室内设计师。解析:对话中女士问男士是从哪里获得的装修想法,男士说自己一直定期购买家居设计杂志,时常把自己喜欢的图片收藏起来。故答案选C)项。· · 2020-12四级试题(第1套)",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：A) From a construction businessman.B) From his younger brother Greg.C) From home design magazines.D) From a professional interior designer.it等词表达对男士房子装修的称赞和喜爱,并表示对男士的男士对这个项目的想法来自哪里?A) 来自一个建筑商人。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "",
+                "options": {
+                  "A": "The cost was affordable.",
+                  "B": "The style was fashionable.",
+                  "C": "The effort was worthwhile.",
+                  "D": "The effect was unexpected."
+                },
+                "answer": "A",
+                "analysis": "What did the man say about the completed?A) The cost was affordable.B) The style was fashionable.C) The effort was worthwhile.D) The effect was unexpected.he 关于他最近完成的项目,男士如何project recently评价?A) 费用是可以承受的。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋B) 风格时尚。C) 努力是值得的。D) 效果出乎意料。解析:对话中女士询问男士装修是否昂贵,男士说完全能负担得起。他卖掉了一些旧家具来买新材料,并且他弟弟还帮忙买到了一些打折的材料。故答案选A)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：What did the man say about the completed?A) The cost was affordable.B) The style was fashionable.C) The effort was worthwhile.D) The effect was unexpected.he 关于他最近完成的项目,男士如何project recently评价?A) 费用是可以承受的。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "",
+                "options": {
+                  "A": "She'd like him to talk with Jonathan about a new project.",
+                  "B": "She'd like to show him around her newly-renovated house.",
+                  "C": "She wants to discuss the house decoration budget with him.",
+                  "D": "She wants him to share his renovation experience with her."
+                },
+                "answer": "D",
+                "analysis": "Why does the woman invite theweek?A) She􀆳d like him to talk with project.B) She􀆳d like to show him around house.C) She wants to discuss thewith him.D) She wants him to share hiswith her.man to her house next 女士为什么邀请男士下周去她家?Jonathan about a new A) 她想让他和Jonathan谈一个新项目。her B) 她想带他参观她新装修的房子。newly-renovated 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋house decoration C) 她想与他讨论房屋装修预算。budgetrenovation D) 她想让男士与她分享装修经验。experience解析:对话的最后女士提到自己和Jonathan正在考虑翻新客厅,希望从男士的经验中获得灵感,并询问男士下周是否有时间来家里喝咖啡。可知,女士邀请男士去她家是希望男士能和她分享装修经验。故答案选D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：Why does the woman invite theweek?A) She􀆳d like him to talk with project.B) She􀆳d like to show him around house.C) She wants to discuss thewith him.D) She wants him to share hiswith her.man to her house next 女士为什么邀请男士下周去她家?Jonathan about a new A) 她想让他和Jonathan谈一个新项目。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passages and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              807.1,
+              1021.4
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Removing foreign objects from ears pounds a year, a study suggests. Children were of objects removed from noses and 85% from ears. removals took place between 2010 and 2016. children aged one to four were the most likely their nose. Five-to nine-year-olds come to most. Jewellery items accounted for up to 40% Paper and plastic toys were the items removed were also found in ears. According to children is generally attributed to curiosity. ears. This resulted in the accidental entry of has many weird stories about wonderful objects adults. Batteries can pose a particular danger. is why many toys contain warnings about small medical attention is important. and noses costs England almost three million responsible for the vast majority of cases—95% Every year an average of 1,218 nose and 2,479 ear According to England􀆳s Hospital Episode Statistics, to need help from doctors for a foreign object in the hospital with something in their ears the of cases in both the ears and noses of children. next most from noses. Cotton buds and pencils the study, the occurrence of foreign objects in Children have an impulse to explore their noses and foreign objects. Any ear, nose and throat surgeon found in the noses and ears of children and In all cases prevention is better than cure. This parts. Recognizing problems early and seeking",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "",
+                "options": {
+                  "A": "Paying hospital bills for emergency cases.",
+                  "B": "Doing research on ear, nose and throat diseases.",
+                  "C": "Removing objects from patients' noses and ears.",
+                  "D": "Providing routine care for small children."
+                },
+                "answer": "C",
+                "analysis": "What does England spend pounds on?A) Paying hospital bills forB) Doing research on ear,C) Removing objects fromD) Providing routine care foran annual three million 英格兰每年花300万英镑用于什么地方?cases. A) 支付急诊的医院账单。emergency 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋nose and throat diseases. B) 对耳鼻喉疾病进行研究。noses and ears. C) 将物体从病人鼻子和耳朵里取出。patients􀆳small children. D) 为幼儿提供日常护理。解析:短文开篇提到,一项研究显示,英格兰每年花费三百万英镑用于为患者取出塞入耳朵和鼻子中的异物。故答案选C)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：What does England spend pounds on?A) Paying hospital bills forB) Doing research on ear,C) Removing objects fromD) Providing routine care foran annual three million 英格兰每年花300万英镑用于什么地方?cases. A) 支付急诊的医院账单。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "Statistics?",
+                "options": {
+                  "A": "Children aged one to four are often more curious than older children.",
+                  "B": "Five-to nine-year-olds are the most likely to put things in their ears.",
+                  "C": "Many children like to put foreign objects in their mouths.",
+                  "D": "Many children like to smell things they find or play with."
+                },
+                "answer": "B",
+                "analysis": "What do we learn from England􀆳sA) Children aged one to fourthan older children.B) Five- to nine-year-olds are things in their ears.C) Many children like to put mouths.D) Many children like to smell play with.Hospital Episode 从英格兰的医院事件统计数据中我们可以了解到什么?are often more curious A) 一到四岁的孩子通常比大一点的孩子更有好奇心。the most likely to put B) 五到九岁的孩子最有可能把东西􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋塞进耳朵里。in their C) 许多孩子喜欢把异物放进嘴里。foreign objects things they find or D) 许多孩子喜欢闻他们发现或把玩的东西。解析:短文中提到,根据英格兰医院统计数据,一到四岁的孩子最有可能因鼻中塞入异物来找医生帮忙取出,五到九岁的孩子则最可能因耳朵里塞入异物去医院就诊。可知,五到九",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：What do we learn from England􀆳sA) Children aged one to fourthan older children.B) Five- to nine-year-olds are things in their ears.C) Many children like to put mouths.D) Many children like to smell play with.Hospital Episode 从英格兰的医院事件统计数据中我们可以了解到什么?are often more curious A) 一到四岁的孩子通常比大一点的孩子更有好奇心。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "",
+                "options": {
+                  "A": "They want to attract attention.",
+                  "B": "They tend to act out of impulse.",
+                  "C": "They are unaware of the potential risks.",
+                  "D": "They are curious about these body parts."
+                },
+                "answer": "D",
+                "analysis": "What is generally believedputting things in their ears orA) They want to attractB) They tend to act out ofC) They are unaware of theD) They are curious about岁的孩子最有可能把东西放到耳朵里。故答案选B)项。to account for children 一般认为造成孩子把异物塞进耳朵noses? 或鼻子里的原因是什么?attention. A) 他们想要引起注意力。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋B) 他们往往凭冲动行事。impulse.risks. C) 他们没有意识到潜在的风险。potential these D) 他们对这些身体部位很好奇。body parts.解析:短文中提到,根据研究,儿童往鼻子和耳朵里塞入异物通常是由于好奇,他们有探索自己鼻子和耳朵的冲动。故答案选D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：What is generally believedputting things in their ears orA) They want to attractB) They tend to act out ofC) They are unaware of theD) They are curious about岁的孩子最有可能把东西放到耳朵里。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1021.4,
+              1197.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Good morning. Today, I would like before that, let me introduce someone. This moved to New Zealand that she struggled to the courage to walk to the supermarket for down and unhappy, she was invited to join a involved and gave Leila a bicycle. as she cycled. The bicycle totally changed freedom. To date, ReBicycle has donated to talk to you about my charity ReBicycle. But is Leila Rahimi. She was so scared when she first leave the house and would spend days working up basic supplies. After a few months of being quite local bike club. At this time, ReBicycle got Within weeks, her depression had begun to ease her life, giving her hope and a true feeling of more than bikes to those in need, and is now expanding bike-riding lessons as demand but for almost no cost. The three hours language lessons, has been reduced to that we are urgently looking for more difficult for an adult, and this can take have some free time during the difference in someone􀆳s life.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  21,
+                  20,
+                  19
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "",
+                "options": {
+                  "A": "It gave her a used bicycle.",
+                  "B": "It paid for her English lessons.",
+                  "C": "It delivered her daily necessities.",
+                  "D": "It provided her with physical therapy."
+                },
+                "answer": "A",
+                "analysis": "What did ReBicycle do to help Leila a) It gave her a used bicycle.B) It paid for her English lessons.C) It delivered her daily necessities.D) It provided her with physical解析:短文开篇处介绍慈善团体ReBicycle,通过讲述Leilasoars. With a bike, newcomers here can travel farthera day, they used to spend walking to and from English just one hour. Our bike-riding lessons are so successful volunteers. Learning to ride a bike is almost always moredays and weeks, rather than hours. So if any of you weekend, please come join us at ReBicycle and make aRahimi? ReBicycle组织做了什么来帮助Leila Rahimi?A) 它给了她一辆二手自行车。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 它为她支付了英语课程费用。C) 它给她送生活日用品。D) 它为她提供了物理治疗。therapy.Rahimi搬家后面临的困境引出自行车俱乐部,当她受邀加入当地自行车俱乐部后,ReBicycle介入并送给她一辆二手自行车,Leila",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：What did ReBicycle do to help Leila a) It gave her a used bicycle.B) It paid for her English lessons.C) It delivered her daily necessities.D) It provided her with physical解析:短文开篇处介绍慈善团体ReBicycle,通过讲述Leilasoars. With a bike, newcomers here can travel farthera day, they used to spend walking to and from English just one hour. Our bike-riding lessons are so successful volunteers. Learning to ride a bike is almost always moredays and weeks, rather than hours. So if any of you weekend, please come join us at ReBicycle and make aRahimi? ReBicycle组织做了什么来帮助Leila Rahimi?A) 它给了她一辆二手自行车。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "",
+                "options": {
+                  "A": "Expanding bike-riding lessons.",
+                  "B": "Providing free public transport.",
+                  "C": "Offering walking tours to visitors.",
+                  "D": "Asking local people for donations."
+                },
+                "answer": "A",
+                "analysis": "What is ReBicycle doing to help those inA) expanding bike-riding lessons.B) Providing free public transport.C) Offering walking tours to visitors.D) Asking local people for donations.Rahimi由此获得帮助,生活得到改变。故答案选A)项。need? ReBicycle正在做什么来帮助那些需要帮助的人?A) 拓展自行车课程。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋B) 提供免费的公共交通。C) 为游客提供徒步旅行。D) 请当地居民捐赠。解析:短文中提到,ReBicycle已经为需要帮助的人捐赠了200多辆自行车,目前随着需求激增正在拓展自行车骑行课程。故答案选A)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：What is ReBicycle doing to help those inA) expanding bike-riding lessons.B) Providing free public transport.C) Offering walking tours to visitors.D) Asking local people for donations.Rahimi由此获得帮助,生活得到改变。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "ReBicycle?",
+                "options": {
+                  "A": "It is a sports club.",
+                  "B": "It is a language school.",
+                  "C": "It is a counseling center.",
+                  "D": "It is a charity organization."
+                },
+                "answer": "D",
+                "analysis": "What do we learn from the passageA) It is a sports club.B) It is a school.C) It is a counseling center.D) It is a charity organization.解析:短文开篇就提到ReBicycle是慈善组织。故答案选D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：What do we learn from the passageA) It is a sports club.B) It is a school.C) It is a counseling center.D) It is a charity organization.解析:短文开篇就提到ReBicycle是慈善组织。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1197.5,
+              1392.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Thanks to the International Space gravity on the human body, but have been studying how other species results are both interesting and humorous. designed cage to the International Space of the mice remotely from Earth via about 从文中我们能了解到关于ReBicycle的什 Station, we know quite a bit about the effects of low NASA scientists want to learn more. To that end, they deal with low gravity, specifically focusing on mice. The The scientists first sent some mice in a specially Station. The cage allowed them to study the behavior video. As you􀆳ll notice in the video, the mice definitely seem uncomfortable at the drifting within the small confines of the but without success. However, it􀆳s not remarkably well to their new environment they push themselves around the cage. day of the experiment shows the mice are seem to be enjoying it. Several of the mice The scientists wanted to see whether the they were observed doing on Earth. The routines intact, including cleaning themselves",
+                "zh": "A) 它是一个体育俱乐部。B) 它是一所语言学校。C) 它是一个咨询中心。D) 它是一个慈善组织。",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "",
+                "options": {
+                  "A": "How animals deal with lack of gravity.",
+                  "B": "How mice interact in a new environment.",
+                  "C": "How low gravity affects the human body.",
+                  "D": "How mice imitate human behavior in space."
+                },
+                "answer": "A",
+                "analysis": "What do NASA scientists want to learnA) How animals deal with lack of gravity.C) How low gravity affects the humanB) How mice interact in a new environment.D) How mice imitate human behavior beginning of the experiment. They move around clumsily,cage, and do their best to figure out which way is up,long before the mice begin to catch on. They adaptand even use the lack of gravity to their advantage asThat􀆳s when things really get wild. [24]The eleventh not just dealing with the gravity change but actually are observed running around the cage walls. [25]mice would continue doing the same kinds of activities study showed that the mice kept much of theirand eating when hungry.about? 美国航空航天局的科学家们想了解什么?A) 动物如何应对失重。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 低重力如何对人体产生影响。body.C) 老鼠如何在新环境中交流。in space. D) 老鼠如何在太空中模仿人类的行为。解析:短文开篇提到,人们通过国际空间站了解到低重力对人体的影响,但是美国航空航天局的科学家想进一步研究其他物种是如何应对低重力环境的。故答案选A)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：What do NASA scientists want to learnA) How animals deal with lack of gravity.C) How low gravity affects the humanB) How mice interact in a new environment.D) How mice imitate human behavior beginning of the experiment. They move around clumsily,cage, and do their best to figure out which way is up,long before the mice begin to catch on. They adaptand even use the lack of gravity to their advantage asThat􀆳s when things really get wild. [24]The eleventh not just dealing with the gravity change but actually are observed running around the cage walls. [25]mice would continue doing the same kinds of activities study showed that the mice kept much of theirand eating when hungry.about? 美国航空航天局的科学家们想了解什么?A) 动物如何应对失重。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "",
+                "options": {
+                  "A": "They found the space in the cage too small to stay in.",
+                  "B": "They found it difficult to figure out where they were.",
+                  "C": "They were not used to the low-gravity environment.",
+                  "D": "They were not sensitive to the changed environment."
+                },
+                "answer": "C",
+                "analysis": "What does the passage say beginning of the experiment?A) They found the space in theB) They found it difficult toC) They were not used to theD) They were not sensitive toabout the mice at the 关于实验初期的老鼠,这篇文章说了什么?too small to in. A) 它们觉得笼子里的空间太小了,cage stay􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 待不下去。out where were. B) 它们发现很难弄清自己在哪里。figure they environment. C) 它们不习惯低重力环境。low-gravitythe environment. D) 它们对变化后的环境并不敏感。changed解析:短文中提到,在实验初期老鼠显然是不自在的,它们笨拙地在笼子的小范围内漂移,竭尽全力也没法弄清楚方向。可知,老鼠在实验初期不习惯低重力环境。故答案选C)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：What does the passage say beginning of the experiment?A) They found the space in theB) They found it difficult toC) They were not used to theD) They were not sensitive toabout the mice at the 关于实验初期的老鼠,这篇文章说了什么?too small to in. A) 它们觉得笼子里的空间太小了,cage stay􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 待不下去。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "",
+                "options": {
+                  "A": "They continued to behave as they did in the beginning.",
+                  "B": "They already felt at home in the new environment.",
+                  "C": "They had found a lot more activities to engage in.",
+                  "D": "They tried everything possible to escape from the cage."
+                },
+                "answer": "B",
+                "analysis": "What was observed about theday of the experiment?A) They continued to behave asB) They already felt at home inC) They had found a lot moreD) They tried everything possible mice on the eleventh 在实验的第十一天,观察到了老鼠的什么情况?did in the A) 它们的表现仍和开始时一样。they beginning.the new environment. B) 它们在新环境中已经感觉像是在􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋家一样自在了。activities to in. C) 它们发现有更多的活动可以参与。engageto escape from the cage. D) 它们想尽一切办法尝试从笼子里逃出来。解析:短文中间部分提到,实验第11天,老鼠不仅能应对重力的变化,而且看起来享受着这一· · 2020-12四级试题(第1套)变化,科学家观察到一些老鼠在笼壁上跑步。可知,老鼠在实验的第11天已经适应了失重环境并感到自在。故答案选B)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：What was observed about theday of the experiment?A) They continued to behave asB) They already felt at home inC) They had found a lot moreD) They tried everything possible mice on the eleventh 在实验的第十一天,观察到了老鼠的什么情况?did in the A) 它们的表现仍和开始时一样。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "",
+                "options": {
+                  "A": "They changed their routines in space.",
+                  "B": "They began to eat less after some time.",
+                  "C": "They behaved as if they were on Earth.",
+                  "D": "They repeated their activities every day."
+                },
+                "answer": "C",
+                "analysis": "What did the scientists find about the experiment?A) They changed their routines inB) They began to eat less afterC) They behaved as if they wereD) They repeated their activities the mice from 科学家们从实验中发现了有关老鼠的什么情况?A) 它们在太空中改变了它们的日常生活。space. 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋some time. B) 一段时间后它们的进食开始减少。on Earth. C) 它们的举止行为和在地球上一样。D) 它们每天重复它们的活动。every day.解析:短文结尾处提到,研究人员想看看这些老鼠是否会继续做它们在地球上的那些活动。研究表明在太空中这些老鼠大部分的日常活动未受影响,包括自我清洁和饥饿时进食。可知,它们的举止行为和在地球上一样。故答案选C)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：What did the scientists find about the experiment?A) They changed their routines inB) They began to eat less afterC) They behaved as if they wereD) They repeated their activities the mice from 科学家们从实验中发现了有关老鼠的什么情况?A) 它们在太空中改变了它们的日常生活。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "The things people make, and the way they make them, determine how cities grow and decline, and influence how empires rise and fall. So, any disruption to the world's factories {{26}}. And that disruption is surely coming. Factories are being digitised, filled with new sensors and new computers to make them quicker, more {{27}}, and more efficient.\n\nRobots are breaking free from the cages that surround them, learning new skills and new ways of working. And 3D printers have long {{28}} a world where you can make anything, anywhere, from a computerised design. That vision is {{29}} closer to reality. These forces will lead to cleaner factories, producing better goods at lower prices, personalised to our individual needs and desires. Humans will be {{30}} many of the dirty，repetitive, and dangerous jobs that have long been a {{31}} of factory life.\n\nGreater efficiency {{32}} means fewer people can do the same work. Yet factory bosses in many developed countries are worried about a lack of skilled human workers—and see {{33}} and robots as a solution. But economist Helena Leurent says this period of rapid change in manufacturing is a {{34}} opportunity to make the world a better place. \" Manufacturing is the one system where you have got the biggest source of innovation, the biggest source of economic growth, and the biggest source of great jobs in the past. You can see it changing. That's an opportunity to {{35}} that system differently, and if we can, it will have tremendous significance.\"",
+      "passageZh": "人们制造的东西以及他们制造这些东西的方式,决定了城市的发展和衰落,也影响了帝国的2020-12四级试题(第3套) · ·兴衰。因此,任何对世界上工厂的破坏都很重要。这种破坏肯定会到来。工厂正在被数字化,里面充满了新传感器和新电脑使它们更快、更灵活、更高效。\n\n机器人正在从包围着它们的牢笼中挣脱出来,学习新的技能和新的工作方式。3D 打印机一直在向人们承诺一个这样的世界,在这个世界里,你可以在任何地方通过计算机化的设计做出任何东西。这一愿景正越来越接近现实。这些力量将带来更干净的工厂,以更低的价格生产更好的产品,个性化地满足我们个人的需求和愿望。人类将免于从事那些肮脏、重复和危险的工作,而这长期以来一直是工厂生活的特征。\n\n更高的效率不可避免地意味着更少的人可以做同样的工作。然而,许多发达国家的工厂老板担心缺乏熟练的人力工人,并将自动化和机器人视为解决方案。但经济学家海伦娜·洛兰特说,这段制造业快速变化的时期是一个让世界变得更美好的绝好机会。“制造业是一个体系,过去在这一体系中,它是创新的最大源泉,是经济增长的最大源泉,也是过去大量就业机会的最大来源。你可以看到它在变化。这是一个以不同的方式塑造这一体系的机会,如果我们能够做到,它将具有巨大的意义。”动词: B) concerns 使担心,使忧虑N) shape 形成(某种看法),影响(某事物的发展)O) spared 抽出(时间);幸免,使免受形容词: D) fantastic 极好的;很大的G) flexible 灵活的,可变通的副词: C) enormously 非常,极其",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "automation",
+          "pos": "n.",
+          "meaning": "自动化；自动操作"
+        },
+        {
+          "letter": "B",
+          "word": "concerns",
+          "pos": "v.",
+          "meaning": "影响，牵扯（某人）；关系到，涉及；使担心；n. 担心，忧虑；关爱，关心；关心的事，负责的事；关系；公司，企业；（非正式）复杂的物体"
+        },
+        {
+          "letter": "C",
+          "word": "enormously",
+          "pos": "adv.",
+          "meaning": "庞大的，巨大的；凶暴的，极恶的"
+        },
+        {
+          "letter": "D",
+          "word": "fantastic",
+          "pos": "adj.",
+          "meaning": "奇异的；空想的；异想天开的；古怪的；极好的，极出色的；不可思议的；不切实际的；（数量）极大的；n. 古怪的人；adv. 极其，非常"
+        },
+        {
+          "letter": "E",
+          "word": "fascinated",
+          "pos": "v.",
+          "meaning": "使着迷，使神魂颠倒；（尤指蛇）以眼神震慑（人或动物），使无法动弹"
+        },
+        {
+          "letter": "F",
+          "word": "feature",
+          "pos": "n.",
+          "meaning": "特色，特征；容貌；特写或专题节目；vi. 起重要作用；vt. 特写；以…为特色；由…主演"
+        },
+        {
+          "letter": "G",
+          "word": "flexible",
+          "pos": "adj.",
+          "meaning": "灵活的；柔韧的；易弯曲的"
+        },
+        {
+          "letter": "H",
+          "word": "inevitably",
+          "pos": "adv.",
+          "meaning": ""
+        },
+        {
+          "letter": "I",
+          "word": "interaction",
+          "pos": "n.",
+          "meaning": "相互作用，相互影响；交流；[数] 交互作用；互动"
+        },
+        {
+          "letter": "J",
+          "word": "leaning",
+          "pos": "n.",
+          "meaning": "倾斜,倾斜度,倚靠,倾向；adj. 瘦的,贫乏的,歉收的；vi. 倚靠,倾斜,依赖,倾向,偏向；vt. 使倾斜"
+        },
+        {
+          "letter": "K",
+          "word": "matters",
+          "pos": "n.",
+          "meaning": "物质；事件；vi. 有关系；要紧"
+        },
+        {
+          "letter": "L",
+          "word": "moving",
+          "pos": "v.",
+          "meaning": "移动；改变；进展；采取行动；搬家；调动；离开；感动；激起；促使；提议；走棋；快点；出售；n. 行动，举措；移动；改变；迁居；步骤；走棋"
+        },
+        {
+          "letter": "M",
+          "word": "promised",
+          "pos": "n.",
+          "meaning": "许诺，允诺；希望；vt. 允诺，许诺；给人以……的指望或希望；vi. 许诺；有指望，有前途"
+        },
+        {
+          "letter": "N",
+          "word": "shape",
+          "pos": "n.",
+          "meaning": "形状；模型；身材；具体化；vt. 形成；塑造，使成形；使符合；vi. 形成；成形；成长"
+        },
+        {
+          "letter": "O",
+          "word": "spared",
+          "pos": "adj.",
+          "meaning": "多余的,剩下的,高而瘦的人的,少量的,贫乏的,备用的；v. 节约,节省,不伤害,宽恕,分让,提供给某人"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "K",
+          "analysis": "特色,特征 I) interaction 相互作用N) shape 形状,外形E) fascinated 深深吸引,迷住J) leaning 倾斜;倚靠L) moving 移动;改变看法 M) promised 承诺E) fascinated 被迷住的,极感兴趣的L) moving 令人感动的;移动的H) inevitably 不可避免地,必然地空格所在句缺少谓语,因此应填入动词。空格所在句意为,任何对世界上工厂的破坏都很。空格前的So说明该句与前一句构成因果关系。前一句提到,人们制造的东西以及制造东西的方式十分重要,因此此处是说任何对世界上工厂的破坏也很“重要”,故选K)matters“重要,要紧”。",
+          "analysisStructured": {
+            "conclusion": "选 K (matters · n. 物质；事件；vi. 有关系；要紧)：特色,特征 I) interaction 相互作用N) shape 形状,外形E) fascinated 深深吸引,迷住J) leaning 倾斜;倚靠L) moving 移动;改变看法 M) promised 承诺E) fascinated 被迷住的,极感兴趣的L) moving 令人感动的;移动的H) inevitably 不可避免地,必然地空格所在句缺少谓语,因此应填入动词。",
+            "locate": "第 26 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 matters）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "G",
+          "analysis": "空格前为more,作them 的宾语补足语,因此应填入形容词。空格前的them 指的是Factories,工厂被数字化之后,利用电脑、传感器等可以提高生产率,因此空格处的形容词应该能反映“生产率提高”,故选G) flexible“灵活的,可变通的”。",
+          "analysisStructured": {
+            "conclusion": "选 G (flexible · adj. 灵活的；柔韧的；易弯曲的)：空格前为more,作them 的宾语补足语,因此应填入形容词。空格前的them 指的是Factories,工厂被数字化之后,利用电脑、传感器等可以提高生产率,因此空格处的形容词应该能反映“生产率提高”,故选G) flexible“灵活的,可变通的”。",
+            "locate": "第 27 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：with + 名词 + [形容词]（补充说明“东西怎么样”，如 goods available to sb.）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "M",
+          "analysis": "空格前为助动词have,因此应填入动词的-ed形式。根据下一句中提到的vision“愿景”可知,本句描述的世界还没有完全实现,因此空格处应填入能够表示未来意义的动词,故选M)promised“承诺”。",
+          "analysisStructured": {
+            "conclusion": "选 M (promised · n. 许诺，允诺；希望；vt. 允诺，许诺；给人以……的指望或希望；vi. 许诺；有指望，有前途)：空格前为助动词have,因此应填入动词的-ed形式。根据下一句中提到的vision“愿景”可知,本句描述的世界还没有完全实现,因此空格处应填入能够表示未来意义的动词,故选M)promised“承诺”。",
+            "locate": "第 28 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 promised）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "L",
+          "analysis": "空格前为is,因此应填入动词的-ing形式,构成现在进行时。句首的That vision指的是前一句中描述的未来世界,而由于技术的飞速发展,人们已经可以用3D 打印机制造很多东西,因此人们距离实现这一愿景越来越近。故选L) moving“移动,改变看法”。· · 2020-12四级试题(第3套)",
+          "analysisStructured": {
+            "conclusion": "选 L (moving · v. 移动；改变；进展；采取行动；搬家；调动；离开；感动；激起；促使；提议；走棋；快点；出售；n. 行动，举措；移动；改变；迁居；步骤；走棋)：空格前为is,因此应填入动词的-ing形式,构成现在进行时。句首的That vision指的是前一句中描述的未来世界,而由于技术的飞速发展,人们已经可以用3D 打印机制造很多东西,因此人们距离实现这一愿景越来越近。",
+            "locate": "第 29 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 moving）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "O",
+          "analysis": "空格前为will be,因此应填入动词或形容词。此处想表达的是,机器人可以做越来越多的工作,因此那些肮脏、重复和危险的工作就不需要人类来做了。故选O) spared“幸免,使免受”。",
+          "analysisStructured": {
+            "conclusion": "选 O (spared · adj. 多余的,剩下的,高而瘦的人的,少量的,贫乏的,备用的；v. 节约,节省,不伤害,宽恕,分让,提供给某人)：空格前为will be,因此应填入动词或形容词。此处想表达的是,机器人可以做越来越多的工作,因此那些肮脏、重复和危险的工作就不需要人类来做了。",
+            "locate": "第 30 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 spared）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "F",
+          "analysis": "空格前为冠词a,因此应填入名词的单数形式。空格前提到的“肮脏、重复和危险的工作”,这些都是工厂的“特点”。故选F) feature“特征,特色”。",
+          "analysisStructured": {
+            "conclusion": "选 F (feature · n. 特色，特征；容貌；特写或专题节目；vi. 起重要作用；vt. 特写；以…为特色；由…主演)：空格前为冠词a,因此应填入名词的单数形式。空格前提到的“肮脏、重复和危险的工作”,这些都是工厂的“特点”。",
+            "locate": "第 31 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 feature）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "H",
+          "analysis": "空格处位于主语和谓语动词之间,因此应填入副词。空格所在句意为,更高的效率意味着更少的人可以做同样的工作。可知,效率提高,意味着同样的工作需要的劳动力变少了,故选H) inevitably“不可避免地,必然地”。",
+          "analysisStructured": {
+            "conclusion": "选 H (inevitably · adv. )：空格处位于主语和谓语动词之间,因此应填入副词。空格所在句意为,更高的效率意味着更少的人可以做同样的工作。",
+            "locate": "第 32 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 inevitably）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "A",
+          "analysis": "空格前为动词see,作宾语,且与and后的robots为并列关系,因此应填入名词。空格所在句意为,许多发达国家的工厂老板担心缺乏熟练的人力工人,并将和机器人视为解决方案。空格处填入的名词应表示能够替代人类劳动力的意义,故选A) automation“自动化”。",
+          "analysisStructured": {
+            "conclusion": "选 A (automation · n. 自动化；自动操作)：空格前为动词see,作宾语,且与and后的robots为并列关系,因此应填入名词。空格所在句意为,许多发达国家的工厂老板担心缺乏熟练的人力工人,并将和机器人视为解决方案。",
+            "locate": "第 33 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 automation）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "D",
+          "analysis": "空格前为冠词a,空格后为名词opportunity,因此应填入形容词。根据文章末句提到的,这位经济学家认为制造业的变革具有巨大的意义可知,此处应填入一个表示“积极意义”的词,故选D) fantastic“极好的;很大的”。 E)但只能用来形容人,故排除。",
+          "analysisStructured": {
+            "conclusion": "选 D (fantastic · adj. 奇异的；空想的；异想天开的；古怪的；极好的，极出色的；不可思议的；不切实际的；（数量）极大的；n. 古怪的人；adv. 极其，非常)：空格前为冠词a,空格后为名词opportunity,因此应填入形容词。根据文章末句提到的,这位经济学家认为制造业的变革具有巨大的意义可知,此处应填入一个表示“积极意义”的词,故选D) fantastic“极好的;很大的”。",
+            "locate": "第 34 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 fantastic）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "N",
+          "analysis": "空格前为不定式符号to,空格后为名词词组that fascinated“着迷的,被迷住的”虽然也表示积极意义,system,因此应填入动词。空格后的that system 指的是manufacturing,由空格所在段前面的内容可知,制造业正在经历巨大的变革,这是一个重新塑造制造业的机会,因此应填入含有“塑造,改变”意思的动词,故选N) shape“塑造,形成(某种看法),影响(某事物的发展)”。",
+          "analysisStructured": {
+            "conclusion": "选 N (shape · n. 形状；模型；身材；具体化；vt. 形成；塑造，使成形；使符合；vi. 形成；成形；成长)：空格前为不定式符号to,空格后为名词词组that fascinated“着迷的,被迷住的”虽然也表示积极意义,system,因此应填入动词。",
+            "locate": "第 35 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：decide to + [动词原形]（看到不定式 to，后面直接填动词原形）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by making the corresponding letter on Answer Sheet 2.",
+      "title": "The History of the Lunch Box",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "It was made of shiny, bright pink plastic with a Little Mermaid sticker on the front, and I carried it with me nearly every single day. My lunch box was one of my first prized possessions, a proud statement to everyone in my kindergarten:\"l love Mermaid-Ariel on my lunch box.\"",
+          "zh": "它是由闪光的亮粉色塑料制成的,前面贴着小美人鱼的贴纸,我几乎每天都随身带着它。我的饭盒是我最初珍视的物品之一,是对幼儿园里每一个人骄傲的宣言:“我爱我饭盒上的美人鱼爱丽儿。”"
+        },
+        {
+          "label": "B",
+          "en": "That bulky container served me well through my first and second grades, until the live-action version of 101 Dalmatians hit theaters, and I needed the newest red plastic box with characters like Pongo and Perdita on the front. I know I'm not alone here—I bet you loved your first lunchbox, too.",
+          "zh": "那个笨重的饭盒在我上一二年级时很好地服务了我,直到真人版的《101忠狗》在剧院上映,我才需要一个最新的、正面有着彭哥和白佩蒂图案的红色塑料饭盒。我知道不只我一个人这样———我敢说你也很喜欢你的第一个饭盒。"
+        },
+        {
+          "label": "C",
+          "en": "Lunch boxes have been connecting kids to cartoons and TV shows and super-heroes for decades. But it wasn't always that way. Once upon a time, they weren't even boxes. As schools have changed in the past century, the midday meal container has evolved right along with them.",
+          "zh": "几十年来,饭盒已经将孩子们与卡通片、电视节目以及超级英雄联系在一起。但情况并非总是如此。曾经有一段时间,它们甚至都不是盒子。在过去的一个世纪里,随着学校发生改变,午餐容器也发生了演变。"
+        },
+        {
+          "label": "D",
+          "en": "Let's start back at the beginning of the 20th century—the beginning of the lunch box story, really. While there were neighborhood schools in cities and suburbs，one-room schoolhouses were common in rural areas. As grandparents have been saying for generations, kids would travel miles to school in the countryside (often on foot).",
+          "zh": "让我们回到20世纪初期———饭盒故事的开始,真的。虽然城市与郊区都有社区学校,但在乡村地区单间校舍是很常见的。正如祖辈们对后代说的那样,在乡下,孩子们需要(徒步)走数英里才能到达学校。"
+        },
+        {
+          "label": "E",
+          "en": "\"You had kids in rural areas who couldn't go home from school for lunch, so bringing your lunch wrapped in a cloth, in oiled paper, in a little wooden box or something like that was a very long-standing rural tradition,\" says Paula Johnson, head of food history section at the Smithsonian National Museum of American History in Washington, D.C.",
+          "zh": "华盛顿特区史密森美国历史博物馆的食物史部门的负责人宝拉·约翰逊说:“你的孩子在乡村,中午不能回家吃午饭,所以就会把午餐包在布、油纸或一个小木箱等类似的东西里带来学2020-12四级试题(第3套) · ·校。这在乡村是一个历史悠久的传统了。”"
+        },
+        {
+          "label": "F",
+          "en": "City kids, on the other hand, went home for lunch and came back. Since they rarely carried a meal, the few metal lunch buckets on the market were mainly for tradesmen and factory workers.",
+          "zh": "另一方面,城市里的孩子回家吃午饭再回来上课。由于他们很少带午饭,市场上极少的金属饭桶主要是卖给商人或工厂工人的。"
+        },
+        {
+          "label": "G",
+          "en": "After World War ll, a bunch of changes reshaped schools—and lunches. More women joined the workforce. Small schools consolidated into larger ones, meaning more students were farther away from home. And the National School Lunch Act in 1946 made cafeterias much more common. Still, there wasn't much of a market for lunch containers—yet. Students who carried their lunch often did so in a re-purposed bucket or tin of some kind.",
+          "zh": "第二次世界大战以后,一系列的变化重塑了学校———午餐也是如此。更多的女性加入工作行列。小的学校合并为更大的学校,这意味着更多的学生要离家更远。1946年颁布的《全国学校午餐法案》使得自助餐厅更为普及。尽管如此,饭盒还是没有太大的市场。带午餐的学生通常用一个重复利用的桶或罐之类的东西。"
+        },
+        {
+          "label": "H",
+          "en": "And then everything changed in the year of 1950. You might as well call it the Year of the Lunch Box, thanks in large part to a genius move by a Nashville-based manufacturer，Aladdin Industries. The company already made square metal meal containers, the kind workers carried, and some had started to show up in the hands of school kids.",
+          "zh": "而后在1950年,一切都变了。你或许也可以称之为饭盒之年。这在很大程度上要归功于位于纳什维尔的制造商阿拉丁工业公司的一个天才之举。该公司已经制作了工人们用的那种方形的金属饭盒,而且一些已经开始出现在学生们的手中。"
+        },
+        {
+          "label": "I",
+          "en": "But these containers were really durable, lasting years on end. That was great for the consumer, not so much for the manufacturer. So executives at Aladdin hit on an idea that would harness the newfound popularity of television. They covered lunch boxes with striking red paint and added a picture of TV and radio cowboy Hopalong Cassidy on the front.",
+          "zh": "但是这样的饭盒真的很耐用,可以用好多年。这对于消费者来说是件好事,但对于生产者来说却未必。所以阿拉丁的主管们想到了一个利用新兴的电视普及性的主意。他们在饭盒表面涂上醒目的红色,并在正面加了一张电视和广播里的牛仔霍帕隆·卡西迪的图片。"
+        },
+        {
+          "label": "J",
+          "en": "The company sold 600,000 units the first year. It was a major \"Ah-ha!\" moment, and a wave of other manufacturers jumped on board to capitalize on new TV shows and movies. \"The Partridge Family, the Addams Family, the Six Million Dollar Man, the Bionic Woman—everything that was on television ended up on a lunch box,\"says Allen Woodall. He's the founder of the Lunch Box Museum in Columbus, Georgia.\"It was a great marketing tool because kids were taking that TV show to school with them, and then when they got home they had them captured back on TV,\" he says.",
+          "zh": "公司第一年就卖出了60万个饭盒。这是一个令人惊喜的重大时刻,一波其他的生产商也纷纷加入,利用新的电视节目和电影赚钱。“鹧鸪家庭、亚当斯一家、无敌金刚、无敌女金刚———所有出现在电视上的都会出现在饭盒上,”艾伦·伍德尔说道。他是佐治亚州哥伦布市的饭盒博物馆创始人。他说:“这是一个很棒的销售工具,因为孩子们正带着电视节目去学校,然后当他们回到家时,又被电视节目所吸引。”"
+        },
+        {
+          "label": "K",
+          "en": "And yes, you read that right: There is a lunch box museum, right near the Chattahoochee River. Woodall has more than 2,000 items on display. His favorite? The Green Hornet lunch box, because he used to listen to the radio show back in the 1940s.",
+          "zh": "是的,你看到的没错:有一个饭盒博物馆,就在查塔胡奇河附近。伍德尔展出了两千多个饭盒。哪个是他最喜欢的呢? 青蜂侠饭盒,因为在20世纪40年代他经常收听这一广播节目。"
+        },
+        {
+          "label": "L",
+          "en": "The new trend was also a great example of planned obsolescence, that is, to design a product so that it will soon become unfashionable or impossible to use and will need replacing. Kids would beg for a new lunch box every year to keep up with the newest characters, even if their old lunchbox was perfectly usable.",
+          "zh": "这个新趋势也是计划性淘汰的一个好例子。也就是说,设计一款产品,使其很快变得过时或无法使用,因而需要被取代。孩子们每年都会央求买一个新的饭盒以期跟上最新的屏幕角色,即使他们的旧饭盒还很好用。"
+        },
+        {
+          "label": "M",
+          "en": "The metal lunch box craze lasted until the mid-1980s, when plastic took over. Two theories exist as to why. The first—and most likely—is that plastic had simply become cheaper. The second theory—possibly an urban myth—is that concerned parents in several states proposed bans on metal lunch boxes, claiming kids were using them as \"weapons\" to hit one another. There's a lot on the internet about a state-wide ban in Florida, but a few days worth of digging by a historian at the Florida State Historical Society found no such legislation. Either way, the metal lunch box was out.",
+          "zh": "对于金属饭盒的热潮一直持续到20世纪80年代中期,那时塑料饭盒开始流行起来。究其原因有两个理论。首先———也是最有可能的———就是塑料制品变得更便宜了。第二个理论———也可能是一个城市谬误———就是在几个州,一些忧心忡忡的父母提出禁止使用金属饭盒,声称孩子会将饭盒当作“武器”互相殴打。网上有很多关于佛罗里达州全州禁用的报道,但是佛罗里达州历史协会的一位历史学家经过几天的挖掘,发现并没有这样的立法。不管是出于哪种原因,金属饭盒过时了。"
+        },
+        {
+          "label": "N",
+          "en": "The last few decades have brought a new lunch box revolution, of sorts. Plastic boxes changed to lined cloth sacks, and eventually, globalism brought tiffin containers from India and bento boxes from Japan. Even the old metal lunch boxes have regained popularity. \"I don't think the heyday(鼎盛时期) has passed,\" says D.J. Jayasekara, owner and founder of lunchbox.com, a retailer in Pasadena, California. \"I think it has evolved. The days of the ready-made, 'you stick it in a lunchbox and carry it to school' are kind of done.\"",
+          "zh": "过去的几十年出现了一种新的饭盒革命。塑料饭盒变成了有衬布的袋子,最终,全球化还给我们带来了印度的午餐盒以及日本的便当盒。就连老式的金属饭盒也开始重新流行起来。“我不认为鼎盛时期已经过去了,”加利福尼亚州的帕萨迪纳市有一个叫lunchbox.com 的零售商,它的所有者和创始人D. J.贾亚赛克拉说。“我认为它已经进化了。那些现成的午餐,‘你把它放在饭盒里然后带到学校’的日子多少已经结束了。”"
+        },
+        {
+          "label": "O",
+          "en": "The introduction of backpacks changed the lunch box scene a bit, he adds. Once kids started carrying book bags，that bulky traditional lunch box was hard to fit inside.\"But you can't just throw a sandwich in a backpack,\" Jayasekara says. \"It still has to go into a container.\"That is, in part, why smaller and softer containers have taken off—they fit into backpacks.",
+          "zh": "他补充说,背包的出现略微改变了饭盒的情况。一旦孩子们开始背着书包,那种笨重的传统饭盒就很难放进书包里。“但是你不能把三明治直接扔进背包里,”贾亚赛克拉说,“它仍然需要被放在一个容器里。”从某种程度上说,这就是更小更软的容器受到人们欢迎的原因———它们适合放在背包里。"
+        },
+        {
+          "label": "P",
+          "en": "And don't worry—whether it's a plastic bento box or a cloth bag, lunch containers can still easily be covered with popular culture.\"We keep pace with the movie industries so we can predict which characters are going to be popular for the coming months,\"Jayasekara says. \" You know, kids are kids.\"",
+          "zh": "不要担心———不管是塑料便当盒还是布袋,午餐容器依旧可以很容易地被流行文化所涵盖。贾亚赛克拉说:“我们与电影行业保持同步,这样我们就可以预测未来几个月里哪些角色会流行起来。你知道的,孩子毕竟是孩子。”· · 2020-12四级试题(第3套)"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "Lunch containers were not necessary for school kids in cities.",
+          "answer": "F",
+          "evidenceQuote": "City kids, on the other hand, went home for lunch and came back.",
+          "analysis": "由题干中的关键词not necessary for school 在城市上学的孩子不需要饭盒。necessary和school kids in cities定位至F)段。该段提到,城市里的孩子回家吃午饭再回来上课。由于他们很少带午饭,市场上极少的金属饭桶主要是卖给商人或工厂工人的。题干中的school应;not necessary与they rarely",
+          "analysisStructured": {
+            "conclusion": "选 F：由题干中的关键词not necessary for school 在城市上学的孩子不需要饭盒。necessary和school kids in cities定位至F)段。",
+            "locate": "文章 F) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "Putting TV characters on lunch boxes proved an effective marketing strategy.",
+          "answer": "J",
+          "evidenceQuote": "He's the founder of the Lunch Box Museum in Columbus, Georgia.\"It was a great marketing tool because kids were taking that TV show to school with them, and then when they got home they had them captured back on TV,\" he says.",
+          "analysis": "由题干中的关键词TV characters,kids in cities与原文中的City kids相对carried a meal相对应,故答案选F)。proved 在饭盒上加电视人物被证明是一种有效的营销策略。Lunch boxes和effective marketing strategy定位至J)段末句。该句提到,这是一个很棒的销售工具,因为孩子们正带着电视节目去学校,然后当他们回到家时,又被电视节目所吸引。题干中的TV与原文中的TV show 相对应;effective对应,故答案选J)。",
+          "analysisStructured": {
+            "conclusion": "选 J：由题干中的关键词TV characters,kids in cities与原文中的City kids相对carried a meal相对应,故答案选F)。proved 在饭盒上加电视人物被证明是一种有效的营销策略。",
+            "locate": "文章 J) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "Smaller lunch boxes are preferred because they fit easily into backpacks.",
+          "answer": "O",
+          "evidenceQuote": "The introduction of backpacks changed the lunch box scene a bit, he adds.",
+          "analysis": "由题干中的关键词Smaller lunch marketing strategy与a great marketing tool相they 更小的饭盒更受欢迎,因为它们很容易被放进背包里。boxes和they fit easily into backpacks定位至O)段末句。该句提到,这就是更小更软的容器受到人们欢迎的原因———它们适合放在背包里。题干为此处内容的同义转述,故答案选O)。",
+          "analysisStructured": {
+            "conclusion": "选 O：由题干中的关键词Smaller lunch marketing strategy与a great marketing tool相they 更小的饭盒更受欢迎,因为它们很容易被放进背包里。",
+            "locate": "文章 O) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "Lunch boxes have evolved along with the transformation of schools.",
+          "answer": "C",
+          "evidenceQuote": "As schools have changed in the past century, the midday meal container has evolved right along with them.",
+          "analysis": "由题干中的关键词Lunch along with the 饭盒随着学校的转变而发展。boxes和the transformation of schools定位至C)段末句。该句提到,在过去的一个世纪里,随着学校发生改变,午餐容器也发生了演变。题干中的",
+          "analysisStructured": {
+            "conclusion": "选 C：由题干中的关键词Lunch along with the 饭盒随着学校的转变而发展。boxes和the transformation of schools定位至C)段末句。",
+            "locate": "文章 C) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "Around the beginning of the nineteen fifties, some school kids started to use metal meal containers.",
+          "answer": "H",
+          "evidenceQuote": "The company already made square metal meal containers, the kind workers carried, and some had started to show up in the hands of school kids.",
+          "analysis": "由题干中的关键词the nineteen along with分别与原文中的the midday meal container和them 相对应,故答案选C)。fifties some 大约在二十世纪五十年代初,一些学生开containers. 始使用金属饭盒。fifties和metal meal containers定位至H)段末句。该句提到,该公司已经制作了工人们用的那种方形的金属饭盒,而且一些已经开始出现在学生们的手中。而题干中的Around提到的in the year of",
+          "analysisStructured": {
+            "conclusion": "选 H：由题干中的关键词the nineteen along with分别与原文中的the midday meal container和them 相对应,故答案选C)。",
+            "locate": "文章 H) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "School kids are eager to get a new lunch box every year to stay in fashion.",
+          "answer": "L",
+          "evidenceQuote": "Kids would beg for a new lunch box every year to keep up with the newest characters, even if their old lunchbox was perfectly usable.",
+          "analysis": "由题干中的关键词School the beginning of the nineteen fifties与该段首句中1950相对应,故答案选H)。new lunch box 学校的孩子们每年都渴望得到一款新的饭盒来保持时尚。kids和a new lunch box every year定位至L)段末句。该句提到,孩子们每年都会央求买一个新的饭盒以期跟上最新的屏幕角色,即使他们的旧饭盒还很好用。题干中的school kids与原文中的Kids相对应;are eager to与would beg2020-12四级试题(第3套) · ·for相对应;stay in",
+          "analysisStructured": {
+            "conclusion": "选 L：由题干中的关键词School the beginning of the nineteen fifties与该段首句中1950相对应,故答案选H)。new lunch box 学校的孩子们每年都渴望得到一款新的饭盒来保持时尚。",
+            "locate": "文章 L) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "Rural kids used to walk a long way to school in the old days.",
+          "answer": "D",
+          "evidenceQuote": "While there were neighborhood schools in cities and suburbs，one-room schoolhouses were common in rural areas.",
+          "analysis": "由题干中的关键词Rural fashion与keep up with the newest characters相对应,故答案选L)。way to school in 过去农村孩子上学常常要走很长的路。kids和walk a long way to school定位至D)段末句。该句提到,正如祖辈们对后代说的那样,在乡下,孩子们需要(徒步)走数英里才能到达学校。题干中的used to walk a long故答案选D)。",
+          "analysisStructured": {
+            "conclusion": "选 D：由题干中的关键词Rural fashion与keep up with the newest characters相对应,故答案选L)。way to school in 过去农村孩子上学常常要走很长的路。",
+            "locate": "文章 D) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "The author was proud of using a lunch box in her childhood.",
+          "answer": "A",
+          "evidenceQuote": "My lunch box was one of my first prized possessions, a proud statement to everyone in my kindergarten:\"l love Mermaid-Ariel on my lunch box.\"",
+          "analysis": "由题干中的关键词the Way to school与原文中的travel miles to school相对应,lunch box in 作者对童年时用过饭盒感到自豪。author和using a lunch box in her childhood定位至A)段末句。该句提到,我的饭盒是我最初珍视的物品之一,是对幼儿园里每一个人骄傲的宣言:“我爱我饭盒上的美人鱼爱丽儿”。题干为此处内容的同义转述,故答案选A)。",
+          "analysisStructured": {
+            "conclusion": "选 A：由题干中的关键词the Way to school与原文中的travel miles to school相对应,lunch box in 作者对童年时用过饭盒感到自豪。",
+            "locate": "文章 A) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "The most probable reason for the popularity of plastic lunch boxes is that they are less expensive.",
+          "answer": "M",
+          "evidenceQuote": "The metal lunch box craze lasted until the mid-1980s, when plastic took over.",
+          "analysis": "由题干中的关键词Thethe popularity of 塑料饭盒受欢迎最有可能的原因是它们比are less expensive. 较便宜。most probable reason, plastic lunch boxes和less expensive定位至M)段。该段前半部分提到,对于金属饭盒的热潮一直持续到20世纪80年代中期,那时塑料饭盒开始流行起来。究其原因有两个理论。首先———也是最有可能",
+          "analysisStructured": {
+            "conclusion": "选 M：由题干中的关键词Thethe popularity of 塑料饭盒受欢迎最有可能的原因是它们比are less expensive. 较便宜。",
+            "locate": "文章 M) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "The durability of metal meal containers benefited consumers.",
+          "answer": "I",
+          "evidenceQuote": "But these containers were really durable, lasting years on end.",
+          "analysis": "由题干中的关键词The的———就是塑料制品变得更便宜了。题干中的The most probable reason与原文中的likely相对应; less expensive与cheaper相对应,故答案选M)。meal containers 金属饭盒的耐用性使消费者受益。durability of metal meal containers和consumers定位至I)段前两句。此处提到,但是这样的饭盒真的很耐用,可以用好多年。这对于消费者来说是件好事,但对于生产者来说却未必。题干中的durability 与原文中的durable相对应;consumers与the consumer相对应;benefited与great相对应,故答案选I)。",
+          "analysisStructured": {
+            "conclusion": "选 I：由题干中的关键词The的———就是塑料制品变得更便宜了。题干中的The most probable reason与原文中的likely相对应; less expensive与cheaper相对应,故答案选M)。",
+            "locate": "文章 I) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C)and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "A growing number of U.S. bike riders are attracted to electric bikes for convenience, health benefits and their fun factor. Although ebikes first appeared in the 90s, cheaper options and longer-lasting batteries are breathing new life into the concept.",
+            "Established bike companies and startups are embracing ebikes to meet demand. About 34 million ebikes were sold worldwide last year, according to data from eCycleElectric Consultants. Most were sold in Europe and China, where the bikes already have exploded in popularity. Recently, the U.s. market has grown to 263,000 bikes, a 25% gain from the prior year.",
+            "The industry is benefiting from improved batteries as suppliers over the years developed technology for laptops, smartphones and electric cars. In 2004, the price of batteries used on ebikes fell, spurring European sales.",
+            "But lower cost options are emerging, too. This month, three U.S. bikeshare companies, Motivate, LimeBike and Spin, announced electric bicycles will be added to their fleets. New York-based Jump Bikes is already operating an electric bikeshare in Washington，D.C.， and is launching in San Francisco Thursday. Rides cost $2 for 30 minutes.",
+            "The system works like existing dockless bikeshare systems, where riders unlock bikes through a smartphone app.\"This is the beginning of a long-term shift away from regular pedal(踏板) to electric bikes,\"said Jump Bikes CEO Ryan Rzepecki. \"When people first jump on an ebike, their face lights up. It's exciting and joyful in a way that you don't get from a regular bike.\"",
+            "Two years ago, CEO Chris Cocalis of Pivot Cycles, which sells high-end mountain bikes, found that U.S. bike shops weren't interested in stocking ebikes. Some retailers warned Cocalis that they'd drop the brand if it came out with an electric bike.",
+            "Now that sales are taking off, the vast majority of bike dealers are asking Cocalis when he'll make an ebike available. \"There's tremendous opportunity to get a generation of people for whom suffering isn't their thing,\" Cocalis said. \"Ebike riders get the enjoyable part of cycling without themassive suffering of climbing huge hills.\""
+          ],
+          "paragraphsZh": [
+            "越来越多的美国自行车骑手都被电动自行车所吸引,因为电动自行车方便、有益健康,而且有趣。尽管电动自行车早在90年代就出现了,但更便宜的价格和更耐用的电池给这一概念注入了新的活力。",
+            "老牌自行车公司和初创企业正在采用电动自行车来满足需求。据电动自行车咨询公司的数据表明,去年全球共售出约3,400万台电动自行车。大多数都是在欧洲和中国销售的,在这些国家,电动自行车已经大受欢迎。最近,美国市场已增长到26.3万辆自行车,比上一年增长了25%。",
+            "由于供应商多年来开发了用于笔记本电脑、智能手机和电动汽车的技术,电动自行车行业正受益于电池的改进。2004年,电动自行车上使用的电池价格下跌,刺激了它在欧洲的销量。",
+            "但是低成本的选择也正在出现。本月,三家美国共享自行车公司Motivate、LimeBike和· · 2020-12四级试题(第3套)Spin宣布他们的车队将增加电动自行车。总部位于纽约的Jump Bikes已经在华盛顿特区经营着一个电动自行车共享项目,并将于周四在旧金山推出。骑行30分钟收费2美元。",
+            "该系统的工作原理类似于现有的无桩共享自行车系统,骑车者可以通过智能手机应用程序解锁自行车。Jump Bikes首席执行官莱恩·雷兹皮茨基说:“这是从普通踏板向电动自行车的长期转变的开始。当人们第一次骑电动自行车时,他们的脸上神采飞扬。这种兴奋和快乐是骑普通自行车体会不到的。”",
+            "两年前,销售高端山地车的Pivot Cycles公司的首席执行官克里斯·科卡利斯发现,美国的自行车商店对储备电动自行车不感兴趣。一些零售商警告科卡利斯,如果他们品牌推出电动自行车,他们就放弃该品牌。",
+            "现在销量开始猛增,绝大多数自行车经销商都在问科卡利斯什么时候能提供电动自行车。“现在有绝佳的机会可以赢得这一代不喜欢吃苦的人,”科卡利斯说。“骑电动自行车的人可以享受骑自行车的乐趣,而不必忍受爬坡的巨大痛苦。”"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What do we learn from the passage about ebikes?",
+              "options": {
+                "A": "Their health benefits and fun values outweigh their cost.",
+                "B": "They did not catch public attention in the United States until the 1990s.",
+                "C": "They did not become popular until the emergence of improved batteries.",
+                "D": "Their widespread use is attributable to people's environmental awareness."
+              },
+              "answer": "C",
+              "evidencePara": 1,
+              "analysis": "What do we learn from theA) Their health benefits and their cost.B) They did not catch United States until theC) They did not become popular of improved batteries.D) Their widespread use is environmental awareness.passage about ebikes? 关于电动自行车我们能从文中了解到什么?fun values outweigh A) 它们的健康益处和娱乐价值超过了它们的成本。public attention in the B) 直到20世纪90年代它们才引起美􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋1990s. 国公众的关注。until the C) 直到改进电池的出现,它们才开始emergence流行。attributable to people􀆳s D) 它们的广泛使用归因于人们的环保意识。解析:根据题干关键词ebikes定位至首段第二句。该句提到,尽管电动自行车早在90年代就出现了,但更便宜的价格和更耐用的电池给这一概念注入了新的活力。可知,“直到改进电池的出现,它们才开始流行”,故答案选C)项。同时排除D)项;文章首句提到,越来越多的美国自行车骑手都被电动自行车所吸引,因为电动自行车方便、有益健康,而且有趣。但文中并未提到“它们的健康益处和娱乐价值超过了它们的成本”,故排除A)项;电动自行车早在90年代就出现了,但流行起来却是现在,故排除B)项。",
+              "analysisStructured": {
+                "conclusion": "选 C：What do we learn from theA) Their health benefits and their cost.B) They did not catch United States until theC) They did not become popular of improved batteries.D) Their widespread use is environmental awareness.passage about ebikes? 关于电动自行车我们能从文中了解到什么?fun values outweigh A) 它们的健康益处和娱乐价值超过了它们的成本。",
+                "locate": "文章第 1 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What brought about the boost in ebike sales in Europe at the beginning of the century?",
+              "options": {
+                "A": "Updated technology of bike manufacture.",
+                "B": "The falling prices of ebike batteries.",
+                "C": "Changed fashion in short-distance travel.",
+                "D": "The rising costs for making electric cars."
+              },
+              "answer": "B",
+              "evidencePara": 3,
+              "analysis": "What brought about the boost Europe at the beginning of theA) Updated technology of bikeB) The falling prices of ebikeC) Changed fashion in short-distanceD) The rising costs for making解析:根据题干关键词Europe和thein ebike sales in 是什么导致了本世纪初欧洲电动自行century? 车销量的增加?manufacture. A) 自行车制造技术的更新。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋batteries. B) 电池价格的下跌。travel. C) 短途旅行方式的改变。electric cars. D) 制造电动汽车的成本上升。beginning of the century定位至第三段。该段中提到,由于供应商多年来开发了用于笔记本电脑、智能手机和电动汽车的技术,电动自行车行业正受益于电池的改进。2004年,电动自行车上使用的电池价格下跌,刺激了它在欧洲的销量。可知,“电池价格的下跌”使电动自行车在欧洲的销量增加,故答案选B)项。2020-12四级试题(第3套) · ·其他三项在文中均未提及,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：What brought about the boost Europe at the beginning of theA) Updated technology of bikeB) The falling prices of ebikeC) Changed fashion in short-distanceD) The rising costs for making解析:根据题干关键词Europe和thein ebike sales in 是什么导致了本世纪初欧洲电动自行century? 车销量的增加?manufacture. A) 自行车制造技术的更新。",
+                "locate": "文章第 3 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What is the prospect of the bike industry according to Ryan Rzepecki?",
+              "options": {
+                "A": "More will be invested in bike battery research.",
+                "B": "The sales of ebikes will increase.",
+                "C": "It will profit from ebike sharing.",
+                "D": "It will make a difference in people's daily lives."
+              },
+              "answer": "D",
+              "evidencePara": 5,
+              "analysis": "What is the prospect of according to Ryan Rzepecki?A) More will be invested inB) The sales of ebikes willC) It will profit from ebikeD) It will make a difference in解析:根据题干定位至第五段。该段中提到,Jumpthe bike 莱恩·雷兹皮茨基认为自行车行业的industry前景如何?bike research. A) 自行车电池研究方面将投入更多资金。battery 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋increase. B) 电动自行车的销量将会增加。C) 它将从共享电动自行车中获利。sharing.lives. D) 改变人们的日常生活。people􀆳s daily Bikes首席执行官莱恩·雷兹皮茨基说:“这是从普通踏板向电动自行车的长期转变的开始。当人们第一次骑电动自行车时,他们的脸上神采飞扬。这种兴奋和快乐是骑普通自行车体会不到的”。可知,莱恩·雷兹皮茨基认为电动自行车会“改变人们的日常生活”,故答案选D)项。A)项和C)项在文中均未提及,故排除;B)项属过度推断,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：What is the prospect of according to Ryan Rzepecki?A) More will be invested inB) The sales of ebikes willC) It will profit from ebikeD) It will make a difference in解析:根据题干定位至第五段。",
+                "locate": "文章第 5 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What prevented Chris Cocalis from developing ebikes sooner?",
+              "options": {
+                "A": "Retailers' refusal to deal in ebikes.",
+                "B": "High profits from conventional bikes.",
+                "C": "Users' concern about risks of ebike riding.",
+                "D": "His focus on selling costly mountain bikes."
+              },
+              "answer": "A",
+              "evidencePara": 6,
+              "analysis": "What prevented Chris Cocalisebikes sooner?A) Retailers􀆳 refusal to deal inB) High profits from conventionalC) Users􀆳 concern about risksD) His focus on selling costly from 是什么阻止了克里斯· 科卡利斯更早developing的开发电动自行车?ebikes. A) 零售商拒绝经销电动自行车。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋bikes. B) 传统自行车的高利润。of ebike C) 用户担心骑电动自行车的风险。riding.mountain bikes. D) 他专注于销售昂贵的山地自行车。解析:根据题干定位至第六段。该段提到,两年前,销售高端山地车的Pivot Cycles公司的首席执行官克里斯·科卡利斯发现,美国的自行车商店对储备电动自行车不感兴趣。一些零售商警告科卡利斯,如果他们品牌推出电动自行车,他们就放弃该品牌。可知,“零售商拒绝经销电动自行车”阻止了克里斯·科卡利斯更早地开发电动自行车,故答案选A)项。其他三项在文中均未提及,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：What prevented Chris Cocalisebikes sooner?A) Retailers􀆳 refusal to deal inB) High profits from conventionalC) Users􀆳 concern about risksD) His focus on selling costly from 是什么阻止了克里斯· 科卡利斯更早developing的开发电动自行车?ebikes. A) 零售商拒绝经销电动自行车。",
+                "locate": "文章第 6 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What makes Chris Cocalis believe there is a greater opportunity for ebike sales?",
+              "options": {
+                "A": "The further lowering of ebike prices.",
+                "B": "The public's concern for their health.",
+                "C": "The increasing interest in mountain climbing.",
+                "D": "The younger generation's pursuit of comfortable riding."
+              },
+              "answer": "D",
+              "evidencePara": 7,
+              "analysis": "What makes Chris Cocalisgreater opportunity for ebikeA) The further lowering ofB) the public􀆳s concern forC) The increasing interest inD) The younger generation􀆳sriding.解析:题目就提问。根据题干关键词Chrisbelieve there is a 是什么让克里斯· 科卡利斯相信现在sales? 有更大的机会来销售电动自行车?ebike A) 电动自行车价格的进一步下调。prices.Their health. 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 公众对自身健康的关注。mountain C) 人们对爬山的兴趣日益增加。climbing.of comfortable D) 年轻一代对舒适骑行的追求。pursuitCocalis和a greater opportunity定位到末段。该段中提到,现在有绝佳的机会可以赢得这一代不喜欢吃苦的人,骑电动自行车的人可以享受骑自行车的乐趣,而不必忍受爬坡的巨大痛苦。可知,克里斯·科卡利斯认为电动自行车具有巨大前景是因为“年轻一代对舒适骑行的追求”,故答案选D)项。其他三项在文中均未提及,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：What makes Chris Cocalisgreater opportunity for ebikeA) The further lowering ofB) the public􀆳s concern forC) The increasing interest inD) The younger generation􀆳sriding.解析:题目就提问。",
+                "locate": "文章第 7 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "The terms \"global warming\" and \"climate change\" are used by many, seemingly interchangeably. But do they really mean the same thing?",
+            "Scientists shaped the history of the terms while attempting to accurately describe how humans continue to alter the planet. Later, political strategists adopted the terms to influence public opinion.",
+            "In 1975，geochemist Wallace Broecker introduced the term \"climate change\" in an article published by Science. In 1979, a National Academy of Sciences report used the term \"global warming\" to define increases in the Earth's average surface temperature, while \"climate change\" more broadly referred to the numerous effects of this increase，such as sea-level rise and ocean acidification(酸化).",
+            "During the following decades, some industrialists and politicians launched a campaign to sow doubt in the minds of the American public about the ability of fossil-fuel use, deforestation and other human activities to influence the planet's climate.",
+            "Word use played a critical role in developing that doubt. For example, the language and polls expert Frank Luntz wrote a memo encouraging the use of \"climate change\" because the phrase sounded less scary than \"global warming,\" reported the Guardian.",
+            "However, Luntz's recommendation wasn't necessary.A Google Ngram Viewer chart shows that by 1993 climate change was already more commonly used in books than global warming. By the end of the next decade both words were used more frequently, and climate change was used nearly twice as often as global warming.",
+            "NASA used the term \"climate change\" because it more accurately reflects the wide range of changes to the planet caused by increasing amounts of greenhouse gases in the atmosphere.",
+            "The debate isn't new. A century ago, chemist Svante Arrhenius started one of the first debates over the potential for humans to influence the planet's climate. Arrhenius calculated the capability of carbon dioxide to trap heat in the Earth's atmosphere, but other chemists disagreed. Some argued that humans werent producing enough greenhouse gases, while others claimed the effects would be tiny. Now, of course, we know that whatever you call it, human behavior is warming the planet, with grave consequences ahead."
+          ],
+          "paragraphsZh": [
+            "“全球变暖”和“气候变化”这两个术语被很多人使用,似乎是可以互换的。但它们的意思真的一样吗?· · 2020-12四级试题(第3套)",
+            "在试图准确地描述人类是如何持续改变地球的过程中,科学家们塑造了这些术语的历史。后来,政治策略家们采用这些术语来影响公众舆论。",
+            "1975年,地质学家华莱士·布勒克在《科学》杂志上发表的一篇文章中提出“气候变化”这一术语。1979年,一份美国国家科学院的报告使用了“全球变暖”这一术语来定义地球表面平均温度的升高,而“气候变化”更广泛地指代这种升高所导致的众多影响,比如海平面上升和海洋酸化。",
+            "&在之后的几十年中,一些工业家和政治家发起了一场运动,使美国公众的心里对化石燃料的使用、滥伐森林以及其他人类活动影响地球气候的能力产生怀疑。",
+            "措辞的使用在推动这种质疑的过程中起到了关键的作用。例如:据《卫报》报道,语言和民意测验专家弗兰克·伦茨曾写过一个备忘录,鼓励使用“气候变化”,因为这一说法听起来没有“全球变暖”那么可怕。",
+            "然而,伦茨的建议是没有必要的。谷歌公司书籍词频统计器的一张图表显示,到1993年,气候变化已经比全球变暖更普遍地出现在书籍中。到下个十年结束的时候,这两个词的使用会更加频繁,气候变化的使用频率几乎是全球变暖的两倍。",
+            "美国国家航空航天局使用“气候变化”这一术语,是因为它更准确地反映了由于大气中温室气体的不断增加而给地球带来的广泛变化。",
+            "这一争论并不新鲜。一个世纪以前,化学家斯凡特·阿伦尼乌斯发起了第一场关于人类是否有潜力影响地球气候的辩论。阿伦尼乌斯计算出了二氧化碳在地球大气中储存热量的能力,但其他化学家并不认同。一些人认为人类没有产生足够的温室气体,而另一些人则声称这种影响很小。当然,现在我们知道,不管你怎么称呼它,人类的行为正在使地球变暖,并面临着严"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "Why did politicians use the two terms \"global warming\" and \"climate change\"?",
+              "options": {
+                "A": "To sway public opinion of the impact of human activities on Earth.",
+                "B": "To more accurately describe the consequences of human activities.",
+                "C": "To win more popular votes in their campaign activities.",
+                "D": "To assure the public of the safety of existing industries."
+              },
+              "answer": "A",
+              "evidencePara": 1,
+              "analysis": "Why did politicians use the two warming” and “climate change”?A) To sway public opinion of the activities on Earth.B) To more accurately describe of human activities.C) To win more popular votes activities.D) To assure the public of the industries.解析:根据题干关键词politicians,terms “global 政治家们为什么使用“全球变暖”和“气候变化”这两个术语?impact of human A) 为了动摇公众对于人类活动影响地球的看法。the consequences B) 为了更准确地描述人类活动的后􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋果。in their campaign C) 为了在竞选活动中赢得更多的选票。safety of existing D) 为了向公众保证现存企业的安全性。two terms和“global warming” and “climate change”定位至文章的第一、二和四段。首段中引入这两个术语;第二段末句提到,政治策略家们采用这些术语来影响公众舆论;第四段中进一步提到,一些工业家和政治家发起了一场运动,使美国公众的心里对化石燃料的使用、滥伐森林以及其他人类活动影响地球气候的能力产生怀疑。可知,政治家们使用全球变暖和气候变化这两个术语是“为了动摇公众对于人类活动影响地球的看法”,故答案选A)项。 B)项是第七段中的accurately与末段中的consequences相杂糅,故排除;C)项和D)项在文中均未提及,故排除;",
+              "analysisStructured": {
+                "conclusion": "选 A：Why did politicians use the two warming” and “climate change”?A) To sway public opinion of the activities on Earth.B) To more accurately describe of human activities.C) To win more popular votes activities.D) To assure the public of the industries.解析:根据题干关键词politicians,terms “global 政治家们为什么使用“全球变暖”和“气候变化”这两个术语?impact of human A) 为了动摇公众对于人类活动影响地球的看法。",
+                "locate": "文章第 1 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 52,
+              "stem": "As used in a National Academy of Sciences report, the term \"climate change\" differs from \"global warming\" in that.",
+              "options": {
+                "A": "it sounds less vague",
+                "B": "it looks more scientific",
+                "C": "it covers more phenomena",
+                "D": "it is much closer to reality"
+              },
+              "answer": "C",
+              "evidencePara": 3,
+              "analysis": "As used in a National Academy of Sciences report, 美国国家科学院的一份报告中使用的􀪋􀪋􀪋2020-12四级试题(第3套) · ·the term “climate change” differ swarming” in that .A) it sounds less vagueB) it looks more scientificC) it covers more phenomenaD) it is much closer to reality解析:题目就提问。根据题干关键词National from “global “气候变化”这一术语与“全球变暖”的区别在于。A) 它听起来不那么含糊􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋B) 它看起来更科学C) 它涵盖了更多的现象D) 它更贴近现实Academy of Sciences定位至第三段第二句。该句提到,一份美国国家科学院的报告使用了“全球变暖”这一术语来定义地球表面平均温度的升高,而“气候变化”更广泛地指代这种升高所导致的众多影响,比如海平面上升和海洋酸化。可知,这两个术语的区别在于“全球变暖”表述了现象,而“气候变化”则表述了该现象所带来的后果,因此“气候变化”涵盖了更多的现象,故答案选C)项。其他三项在文中均未提及,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：As used in a National Academy of Sciences report, 美国国家科学院的一份报告中使用的􀪋􀪋􀪋2020-12四级试题(第3套) · ·the term “climate change” differ swarming” in that .A) it sounds less vagueB) it looks more scientificC) it covers more phenomenaD) it is much closer to reality解析:题目就提问。",
+                "locate": "文章第 3 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What did industrialists of the late 20th century resort to in order to mislead Americans?",
+              "options": {
+                "A": "Made-up survey results.",
+                "B": "Hired climate experts.",
+                "C": "False research findings.",
+                "D": "Deliberate choice of words."
+              },
+              "answer": "D",
+              "evidencePara": null,
+              "analysis": "What did industrialists of the late resort to in order to mislead Americans?A) Made-up survey results.B) Hired climate experts.C) False research findings.D) Deliberate choice of words.解析:根据题干关键词industrialists20th century 20世纪末,工业家用什么手段来误导美国人?A) 编造的调研结果。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋B) 聘请的气候专家。C) 错误的研究发现。D) 蓄意选择的说法。of the late 20th century和mislead Americans定位至第四五段。第四段中指出,一些工业家和政治家发起了一场运动,使美国公众的心里对化石燃料的使用、滥伐森林以及其他人类活动影响地球气候的能力产生怀疑。第五段首句又提到,措辞的使用在推动这种质疑的过程中起到了关键的作用;随后举例说明,“气候变化”这一说法听起来没有“全球变暖”那么可怕。可知,工业家们在遣词上作文章,从而误导民众的判断,故答案选D)项。其他三项在文中均未提及,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：What did industrialists of the late resort to in order to mislead Americans?A) Made-up survey results.B) Hired climate experts.C) False research findings.D) Deliberate choice of words.解析:根据题干关键词industrialists20th century 20世纪末,工业家用什么手段来误导美国人?A) 编造的调研结果。",
+                "locate": "原文定位段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 54,
+              "stem": "Why did NASA choose the term \"climate change\"?",
+              "options": {
+                "A": "To obtain more funds.",
+                "B": "For greater precision.",
+                "C": "For political needs.",
+                "D": "To avoid debate."
+              },
+              "answer": "B",
+              "evidencePara": 7,
+              "analysis": "Why did NASA choose change”?A) To obtain more funds.B) For greater precision.C) For political needs.D) To avoid debate.the term “climate 美国国家航空航天局为什么选择使用“气候变化”这一术语A) 为了获得更多的资金。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋B) 为了更准确。C) 出于政治需要。D) 为了避免争论。解析:根据题干关键词NASA 定位至第七段。该段提到,美国国家航空航天局使用“气候变化”这一术语,是因为它更准确地反映了由于大气中温室气体的不断增加而给地球带来的广泛变化。可知,选择“气候变化”这一术语的原因是“在涉及温室效应所引起的不良后果时,这一术语的表述更为准确”,故答案选B)项。其他三项均无法从文中得知是否",
+              "analysisStructured": {
+                "conclusion": "选 B：Why did NASA choose change”?A) To obtain more funds.B) For greater precision.C) For political needs.D) To avoid debate.the term “climate 美国国家航空航天局为什么选择使用“气候变化”这一术语A) 为了获得更多的资金。",
+                "locate": "文章第 7 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What is the author's final conclusion?",
+              "options": {
+                "A": "Global warming is the more accurate term.",
+                "B": "Accuracy of terminology matters in science.",
+                "C": "Human activities have serious effects on Earth.",
+                "D": "Politics interferes with serious scientific debate."
+              },
+              "answer": "C",
+              "evidencePara": 7,
+              "analysis": "What is the author􀆳s finalA) Global warming is theB) Accuracy of terminology· ·是美国国家航空航天局使用这一术语的原因,故排除。conclusion? 作者的最终结论是什么?more accurate term. 􀪋􀪋􀪋􀪋􀪋􀪋 A) 全球变暖是更准确的术语。matters in science. B) 科学中术语的准确性至关重要。2020-12四级试题(第3套)C) Human activities have seriousD) Politics interferes with serious解析:根据题干关键词The author􀆳seffects on Earth. C) 人类活动对地球有严重的影响。􀪋􀪋􀪋scientific debate. D) 政治干扰了严肃的科学辩论。final conclusion定位至文章末段。在该段中,作者概括性地介绍了对于术语的争论有史以来就存在。其中,末句提到,现在我们知道,不管你怎么称呼它,人类的行为正在使地球变暖,并面临着严重的后果。可知,作者认为无论采用哪个术语,人类的活动都正在给地球带来不好的后果,故答案选C)项。第七段首句中指出,“气候变化”这一术语可以更准确地反映温室气体对地球变化的影响,故排除A)项;B)项和D)项在文中均未提及,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：What is the author􀆳s finalA) Global warming is theB) Accuracy of terminology· ·是美国国家航空航天局使用这一术语的原因,故排除。",
+                "locate": "文章第 7 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "鱼是春节前夕餐桌上不可或缺的一道菜,因为汉语中“鱼”字的发音与“余”字的发音相同。正由于这个象征性的意义,春节期间鱼也作为礼物送给亲戚朋友。鱼的象征意义据说源于中国传统文化。中国人有节省的传统,他们认为节省得愈多,就感到愈为安全。今天,尽管人们愈来愈富裕了,但他们仍然认为节省是一种值得弘扬的美德。",
+    "referenceEn": "Fish is an indispensable dish on the dinner the pronunciation of the Chinese character for \"surplus\". It is due to this symbolic meaning friends during the Spring Festival. The traditional Chinese culture. The Chinese have more they save, the more secure they feel. an increasingly well-off life, they still regard",
+    "keyPhrases": [
+      "象征意义 symbolic",
+      "源于 originate",
+      "人们愈来愈富裕 people",
+      "安全 secure",
+      "值得弘扬的美德 a virtue worth promoting"
+    ],
+    "analysis": "此次翻译所考内容与中国人过春节送鱼的传统习惯有关。动词用is;“……的发音与……的发音相同”还可译为……sounds indispensable/necessary/essential;“一道菜”可译为a3. 第三句再次出现“象征意义”,可译为symbolicthat…或sth. is said to be/do…;“源于”可译为originate化”可译为traditional Chinese culture。还可译为It is a for Chinese people5. 第五句中的“人们愈来愈富裕”暗指人民生活富足,可译为people第一句中的fish作为名词既可以指“鱼”也可以指“鱼肉”,作为一道菜肴时为不可数名词,系like……;“不可或缺的”译为dish/delicacy;“余”可译为surplus。第二句中的“正由于这个象征性的意义”可以用“表原因的介词短语+名词短语”来翻译,即meaning;“作为礼物送给亲戚朋友”可译为be meaning/value;“据说”可译为句式it is saidfrom 或be derived from;“中国文第四句中包含三个分句,且第一个分句句意完整,可单独译为一句。“中国人有节省的传统”to save;“节省得愈多,就感到愈为安全”可译为more…;“安全”可译为secure,其比较级为securer或more secure。life;“值得弘扬的美德”可译为a virtue worth promoting 或a2020-12四级试题(第3套) · ·"
+  }
+}

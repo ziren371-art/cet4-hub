@@ -1,0 +1,1942 @@
+{
+  "id": "2023-06-set2",
+  "title": "2023年6月英语四级真题（第2套）",
+  "year": 2023,
+  "month": 6,
+  "set": 2,
+  "audioPath": "audio/2023-06-set2.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "Suppose the student union of your university is organizing an online discussion on interpersonal relationships. You are to write an essay on ways to maintain a warm and friendly relationship with your classmates and on the benefits of such a relationship. You will have 30 minutes for the task. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "Establishing and maintaining good interpersonal relationships is crucial for our lifelong success. Then, how can we build warm and friendly interpersonal relationships on campus?\n\nThe following principles might be of great significance. First of all, show empathy. In the face of challenges, or even conflicts in interpersonal interaction, we need to put ourselves in others' shoes and learn to get along with classmates with an inclusive and considerate mind. Besides, be honest and trustworthy, since it is not only a valuable quality, but also a magic weapon to unite people. Last but not least, listen patiently and express properly. Without either, it is quite difficult to achieve effective communication with each other. Nurturing harmonious interpersonal relationships is conducive to reducing stress, expanding interpersonal network, and enhancing team spirit. Therefore, it is well worth investing time and effort in cultivating and maintaining good interpersonal relationships on campus.",
+    "sampleTranslation": "【1】直接点题：良好的人际关系将让我们受益终身。 【2】通过疑问句过渡，引起下文。 【3】总说如下原则很重要。 [4]】[5][6] 使用 First of all,Besides 和Lastbutnotleast分层介绍维系良好人际关系的原则。 【4】原则1：要有同理心。 【5】原则2：诚实守信。 【6】原则3：既要耐心倾听，又要适当表达。 【7】陈述培养良好的人际关系的益处。 【8】呼应开头：重申建立人际关系的重要性。",
+    "scoringPoints": [
+      "第1段点明话题：建立并维系良好的人际关系的重要作用。",
+      "第2段具体论证：同学之间维持和谐友善关系的原则或技巧。",
+      "第3段结尾：陈述培养良好的人际关系的益处，并重申其重要性。"
+    ],
+    "usefulExpressions": [
+      "keepone'sword 遵守承诺",
+      "build up true friendship 建立真正的友谊",
+      "get along with 与......相处",
+      "for help 向某人求助",
+      "considerate 关切的，体贴的",
+      "harmony 融洽相处",
+      "tolerant 宽容的，容忍的",
+      "sincere 真诚的，诚愿的",
+      "reliable 可信赖的，可靠的"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              131.7
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Police have reported a man being bitten by a 4-foot snake when he lifted his toilet seat on Sunday morning: The snake was not poisonous, so the man did not have to go to the hospital, but his arm was medically treated at the scene. The police officer interviewed told news reporters the snake didn't belong to the man and it was unclear how it got into the apartment.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The snake was eventually captured by the local animal handlers and taken to an animal hospital afterward. It was being treated for an outer skin infection. It was unclear who the owner was. The snake may be taken to a local zoo for care if the owner does not come forward.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  2
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Over the years, other creatures like frogs and fish have found their way into toilets. But this was the first instance of a snake in recent years.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What do we learn from the police report?",
+                "options": {
+                  "A": "A man was bitten by a snake.",
+                  "B": "A man was taken to a hospital.",
+                  "C": "A man kept a 4-foot snake as a pet.",
+                  "D": "A man fell off his toilet seat."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。新闻开头指出，警方报告称，周日上午一名男子在提起马桶座圈时被一条4英尺长的蛇咬伤。由于蛇没有毒，男子未去医院。因此，答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻开头指出，警方报告称，周日上午一名男子在提起马桶座圈时被一条4英尺长的蛇咬伤。由于蛇没有毒，男子未去医院。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What does the report say was still unclear?",
+                "options": {
+                  "A": "Where the snake had been taken.",
+                  "B": "Whether the snake was infected.",
+                  "C": "How the snake was captured.",
+                  "D": "Who owned the snake."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。新闻中警方提到蛇并非男子所有，尚不清楚它是如何进入公寓的，下文进一步指出尚不清楚蛇的所有者是谁。因此,答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻中警方提到蛇并非男子所有，尚不清楚它是如何进入公寓的，下文进一步指出尚不清楚蛇的所有者是谁。因此,答案为D)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              131.7,
+              251.2
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Every week since last April, Andrea Belcher has been doing something slightly unusual and amusing when she takes out her trash.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "It all started off when a movie star shared a photo of herself putting her trash bins out in a ball gown. This inspired Andrea to get dressed up to take out the trash.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "She was too embarrassed to do it during the day. So one dark evening, she put on her black off-the-shoulder gown and put her trash bin out. Her daughter filmed it and the whole family laughed, but it seemed to go down well. The following weeks, she found other outfits in her dressing-up box, and dressed up as different characters and famous people, sharing her exploits on social media. Before long, people started offering up their own fancy dresses for her to wear. And before she knew it, she had done 20 weeks. Explaining why she has kept up the videos, Andrea explained how nice it was to have a little bit of fun and craziness that made people smile. Besides, it also helps to remind people in the community to put out their trash bins each week.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3,
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What has Andrea Belcher been doing since last April?",
+                "options": {
+                  "A": "Taking her trash out in fancy dresses.",
+                  "B": "Amusing herself by going to ball parties.",
+                  "C": "Sharing her photos with famous movie stars.",
+                  "D": "Posting her daughter's photos on social media."
+                },
+                "answer": "A",
+                "analysis": "细节推断题。新闻开头指出，自去年4月以来，安德里亚·贝尔彻每周都会在倒垃圾时做一些稍微不寻常和有趣的事情。接下来具体说明电影明星穿舞会礼服倒垃圾的照片激发了她的灵感，于是她晚上倒垃圾时会盛装打扮成不同的角色和名人并拍摄下来。由此可知，首句中不寻常和有趣的事指的就是盛装倒垃圾。因此,答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻开头指出，自去年4月以来，安德里亚·贝尔彻每周都会在倒垃圾时做一些稍微不寻常和有趣的事情。接下来具体说明电影明星穿舞会礼服倒垃圾的照片激发了她的灵感，于是她晚上倒垃圾时会盛装打扮成不同的角色和名人并拍摄下来。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "Why has Andrea Belcher kept up her videos?",
+                "options": {
+                  "A": "To make herself popular.",
+                  "B": "To amuse people.",
+                  "C": "To please her daughter.",
+                  "D": "To record her achievements."
+                },
+                "answer": "B",
+                "analysis": "细节推断题。新闻最后安德里亚解释了她为什么一直拍这些视频，她说能有一点乐趣和疯狂让人们微笑是很美好的事情。由此可知，她拍视频分享的原因是为了逗人们开心，因此 答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻最后安德里亚解释了她为什么一直拍这些视频，她说能有一点乐趣和疯狂让人们微笑是很美好的事情。由此可知，她拍视频分享的原因是为了逗人们开心，因此 答案为B)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              251.2,
+              396.4
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "No money but still hungry? No problem! Welcome to Frank's restaurant where customers are paying for meals and leaving receipts on a board. Anyone who is hungry and wants something to eat can take one, no questions asked and hand it to the staff for some food. The idea for the board of free meals started after a donor came in with $100 for each member of its staff. After two staffers returned to their share, there was $700 leftover according to Tarah Morris, the owner of the restaurant, so they decided to do something more by creating the board. The board of free meals inside the restaurant shows a host of potential meals already paid for by customers, each costing about s 10. The board has messages of kindness like, \"If you want more kindness in the world, put it here.\" The drive has been going on for two weeks and Morris said just under 50 customers have picked up a free meal. There have been no reports of anyone taking advantage of the situation. In fact, there are a lot more people giving tickets than receiving. It seems people want to help and are driven by helping others.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What can people do at Frank's restaurant?",
+                "options": {
+                  "A": "Eat as much as they want for $10.",
+                  "B": "Have a chance of winning a $100 prize.",
+                  "C": "Have a meal even if they have no money.",
+                  "D": "Get a free meal after answering some questions."
+                },
+                "answer": "C",
+                "analysis": "细节推断题。新闻开头提出，当顾客遇到没有钱却还饿的问题时欢迎光临弗兰克餐厅，这里的顾客正在付餐费，并在黑板上留下收据。任何饿了想吃东西的人都可以拿一个，不用过问，然后把它交给工作人员就能换取食物。由此可知，在弗兰克餐厅即使没有钱也能吃顿饭。因此，答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻开头提出，当顾客遇到没有钱却还饿的问题时欢迎光临弗兰克餐厅，这里的顾客正在付餐费，并在黑板上留下收据。任何饿了想吃东西的人都可以拿一个，不用过问，然后把它交给工作人员就能换取食物。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What does the owner of the restaurant say about the idea for the board of free meals?",
+                "options": {
+                  "A": "It was brought up by two staffers.",
+                  "B": "It helped to popularize her restaurant.",
+                  "C": "It originated from a donation to her staff.",
+                  "D": "It was suggested by some of her customers."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。新闻中提到据餐厅老板塔拉·莫里斯说，设立免费餐告示板的想法是在一位捐赠者为店里每位员工提供100美元后开始的，在两名员工退回他们的份额后，还剩下700美元，所以他们决定通过设立告示板来做更多的事情。由此可知，设立免费餐告示板源于捐献者对其员工的捐赠。因此,答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻中提到据餐厅老板塔拉·莫里斯说，设立免费餐告示板的想法是在一位捐赠者为店里每位员工提供100美元后开始的，在两名员工退回他们的份额后，还剩下700美元，所以他们决定通过设立告示板来做更多的事情。由此可知，设立免费餐告示板源于捐献者对其员工的捐赠。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What has happened at Frank's restaurant since the board of free meals was created?",
+                "options": {
+                  "A": "Fifty customers have offered donations.",
+                  "B": "More people have been giving than taking.",
+                  "C": "Many people have come to eat at the restaurant.",
+                  "D": "Most staffers have received messages of kindness."
+                },
+                "answer": "B",
+                "analysis": "细节推断题。新闻最后提到，免费餐告示板行动已经进行了两周，但是只有不到50名顾客免费用餐。目前还没有发现任何人利用这种情况占便宜。事实上，送收据的人比拿收据的人多得多，人们都乐于帮助别人。由此可知，给予的人比索取的人多。因此,答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻最后提到，免费餐告示板行动已经进行了两周，但是只有不到50名顾客免费用餐。目前还没有发现任何人利用这种情况占便宜。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversations and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              396.4,
+              633.3
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Welcome to our program, Friends and Relationships. Our guest today is psychologist Steve Pinker from McGill University.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Glad to be here, Jane.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Hi, Steve. Our question today is why friends suddenly disappear. They may block us on their social media accounts and stop responding to our emails. They simply vanish without a trace.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "The answer may lie in childhood, the way the person related to their mom and dad. It's related to their attachment styles.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Attachment styles?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Yeah. There are two different attachment styles: an anxious attachment style and an avoidant attachment style. When there is a relationship breakdown with their parents, children with an anxious attachment style scream and cry to get their parents to come back. But other children simply shut down and try to deal with their emotions by ignoring the situation. And these attachment styles carry on into adulthood.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Does avoidance reduce their stress levels?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Not really. Their stress levels are actually the same as those experienced by the children who yell and scream.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "And I assume both might be termed insecure.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Exactly. And it's a very insecure attachment.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "How does an insecure attachment affect relationships between friends, co-workers and romantic relationships? to panic. They're able to hear what the other person is saying and express their own feelings and thoughts effectively. However, an insecurely attached person won't. They might either attack you, get defensive, or just disappear from your life. To them, a difference, no matter how small in your eyes, signals the end of the relationship.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "That explains why they suddenly disappear.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "What do we learn about the man?",
+                "options": {
+                  "A": "He is a psychologist.",
+                  "B": "He is a famous writer.",
+                  "C": "He is a host for a TV program.",
+                  "D": "He is a primary school teacher."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。对话一开始，女士便介绍了男土，指出男士是今天节目的嘉宾，麦吉尔大学的心理学家史蒂夫·平克。由此可知,答案为A。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话一开始，女士便介绍了男土，指出男士是今天节目的嘉宾，麦吉尔大学的心理学家史蒂夫·平克。由此可知,答案为A。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "What are the speakers mainly talking about?",
+                "options": {
+                  "A": "Why social media accounts vanish without a trace.",
+                  "B": "Why parents raise their children in different ways.",
+                  "C": "Why people fail to respond to emails promptly.",
+                  "D": "Why friends break off contact all of a sudden."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。对话中女士向嘉宾介绍今天节目的话题是讨论为什么朋友会突然消失。男士下文回答道这可能和依恋风格有关，并展开了讨论。在对话的最后，女士提到这也解释了为什么朋友会突然消失。由此可知，两人就为什么朋友会突然消失这一话题展开讨论，因此 答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：对话中女士向嘉宾介绍今天节目的话题是讨论为什么朋友会突然消失。男士下文回答道这可能和依恋风格有关，并展开了讨论。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "How do children with an anxious attachment style react to a breakdown in their relationship with parents?",
+                "options": {
+                  "A": "They simply shut themselves down.",
+                  "B": "They avoid showing their emotions.",
+                  "C": "They scream to get their parents back.",
+                  "D": "They attempt to ignore the whole situation."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。男士提到，儿童与父母的关系有两种不同的依恋类型：焦虑型依恋和回避型依恋。当与父母的关系破裂时，焦虑型依恋的孩子们会以尖叫和哭泣的方式让父母回来。因此,答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：男士提到，儿童与父母的关系有两种不同的依恋类型：焦虑型依恋和回避型依恋。当与父母的关系破裂时，焦虑型依恋的孩子们会以尖叫和哭泣的方式让父母回来。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "What does the man say about insecurely attached people?",
+                "options": {
+                  "A": "They may regard any difference as the end of a relationship.",
+                  "B": "They are on better terms with friends and romantic partners.",
+                  "C": "They try to express their feelings and thoughts effectively.",
+                  "D": "They attach more value to their relationships with others."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。对话中男士提到，缺乏安全感的人要么攻击你来保护自己，要么就会从你的生活中消失。对他们来说，无论在你眼里看起来多小的变化,都预示着这段关系的结束。因此,答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话中男士提到，缺乏安全感的人要么攻击你来保护自己，要么就会从你的生活中消失。对他们来说，无论在你眼里看起来多小的变化,都预示着这段关系的结束。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              633.3,
+              830.2
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "I hear you're going to Japan soon.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Yes, that's right.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Could I ask you a favor?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Sure. What is it?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I was wondering if you could get me some jeans while you're there. I'll pay you back, of course.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "A pair of jeans? Okay. I don't see why not. But what's wrong with jeans here?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Well, I just love good jeans and Japan happens to make the best in the world. My friend brought me a pair from there five years ago, and they still look new.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Really? I had no idea Japan made jeans. I would have thought America made the best jeans because it's a typical American garment.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Yeah, I thought so too. But it turns out Japan still has some very old mills with the traditional weaving tools used to make jeans the original way. It's a slower process of making clothing. But the end result is surely superior. Also, the fabric they use is of a higher quality and the dyes are natural. They have a denser weave, and are more durable than any other jeans in the world.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "That sounds cool. What size do you want and how much are they?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I have a 34 waist and size 30 or 32 in length. Either is fine. They should be around $500. But make double certain they are made in Japan.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "$500? Boy, that's expensive. Do you typically spend that much on a pair of casual trousers?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "They are a little pricey, yes. But they are very special. Bear in mind, they will last me several years and they're very fashionable too. I think they're totally worth it.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "What makes the man choose to buy jeans made in Japan?",
+                "options": {
+                  "A": "Their price.",
+                  "B": "Their color.",
+                  "C": "Their quality.",
+                  "D": "Their design."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。男士得知女士要去日本，请女士帮忙买条牛仔裤，并解释说，他喜欢好的牛仔裤，而日本恰好是世界上做得最好的。因此，答案为C)“它们的质量”。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：男士得知女士要去日本，请女士帮忙买条牛仔裤，并解释说，他喜欢好的牛仔裤，而日本恰好是世界上做得最好的。因此，答案为C)“它们的质量”。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "Why is the woman puzzled by the man's request?",
+                "options": {
+                  "A": "Jeans are a typical American garment.",
+                  "B": ". America makes the best-known brands of jeans.",
+                  "C": "America has the best weaving tools in the world.",
+                  "D": "Jeans are available in a greater variety in America."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。对话中女士表示她不知道日本生产牛仔裤。她本来以为美国制造的牛仔裤是最好的，因为它是典型的美国服装。由此可知，答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话中女士表示她不知道日本生产牛仔裤。她本来以为美国制造的牛仔裤是最好的，因为它是典型的美国服装。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "What does the man say about the dyes of Japanese jeans?",
+                "options": {
+                  "A": "They are artificial.",
+                  "B": "They are natural.",
+                  "C": "They are unique.",
+                  "D": "They are special."
+                },
+                "answer": "B",
+                "analysis": "细节辨辨认题。男士认为日本生产的牛仔裤使用的面料质量更好，染料也是天然的。由此可知,答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：细节辨辨认题。男士认为日本生产的牛仔裤使用的面料质量更好，染料也是天然的。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What does the man say about Japanese jeans at the end of the conversation?",
+                "options": {
+                  "A": "They are for casual wearing.",
+                  "B": "They are popular with boys.",
+                  "C": "They are much too pricey.",
+                  "D": "They are worth the price."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。对话最后女士提到用500美元买一条牛仔裤太贵了，男士承认日本生产的牛仔裤价格高，但考虑到耐穿时尚，这个价格是值得的。因此,答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：对话最后女士提到用500美元买一条牛仔裤太贵了，男士承认日本生产的牛仔裤价格高，但考虑到耐穿时尚，这个价格是值得的。因此,答案为D)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passages and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              830.2,
+              1037.4
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Every time I walk out of a superhero movie, I feel the same way. I experience a sense of longing, realizing that there should be more in life. The desire for adventure is a human one. Superhero films capture this desire perfectly. The plot of each superhero film has become relatively predictable: the world is in peril, the world needs a hero, the hero is in peril, the hero resolves the peril, the hero saves the world. Each film has an attractive lead, several expensive explosions, a few jokes to lighten the mood, and numerous punches that land unrealistically well. Even though we basically know what will happen, we keep coming back for more. The elites of our society have rejected superhero films. They say the films lack any form of artistry. These movies are criticized as being too simple. But they give the fans what they want--entertainment. No matter the form in which they reveal themselves, hero stories will always be present in life. It's not just about being entertained, but also being inspired. One author has mentioned that women desire to play an irreplaceable role in a great adventure. \"Most young women want to be a part of something grand, something important.\" It seems clear that this principle applies to men, as well.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17,
+                  18
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "So next time you see your favorite superhero film, be entertained, but also be inspired. Let that small longing you feel motivate you to make a difference.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "How does the speaker feel every time he walks out of a superhero movie?",
+                "options": {
+                  "A": "He desires more in life.",
+                  "B": "He wants to see it again.",
+                  "C": "He feels as inspired as other audience members.",
+                  "D": "He longs to become a superstar himself."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。短文开头提到，每次“我”看完一部超级英雄电影，都有同样的感受：“我”体会到一种渴望，意识到生活中应该有更多。由此可知,答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文开头提到，每次“我”看完一部超级英雄电影，都有同样的感受：“我”体会到一种渴望，意识到生活中应该有更多。由此可知,答案为A)。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What does the passage say about the plot of all superhero movies?",
+                "options": {
+                  "A": "It is rather unrealistic.",
+                  "B": "It is extremely artistic.",
+                  "C": "It is somewhat complicated.",
+                  "D": "It is relatively predictable."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。短文中提到，每一部超级英雄电影的情节都变得相对可预测：世界处于危险之中，世界需要一位英雄,英雄危在旦夕,英雄化解了危险,英雄拯救了世界。因此,答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文中提到，每一部超级英雄电影的情节都变得相对可预测：世界处于危险之中，世界需要一位英雄,英雄危在旦夕,英雄化解了危险,英雄拯救了世界。因此,答案为D)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What do the elites of American society think of superhero movies?",
+                "options": {
+                  "A": "They are biased against women.",
+                  "B": "They are basically misleading.",
+                  "C": "They are full of shootings.",
+                  "D": "They are too simple."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。短文中提到，美国社会的精英们已经拒绝看超级英雄电影，他们说这些电影缺乏任何形式的艺术性，这些电影被批评过于简单。因此,答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。短文中提到，美国社会的精英们已经拒绝看超级英雄电影，他们说这些电影缺乏任何形式的艺术性，这些电影被批评过于简单。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1037.4,
+              1214.7
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Storytelling forges connections among people. When it comes to our countries, our communities, and our families, we understand instinctively that the stories we hold in common are an important part of the ties that bind.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "This understanding also holds true in the business world, where an organization's stories, and the stories its leaders tell, help solidify relationships in a way that factual statements don't. Good stories do more than create a sense of connection. They build familiarity and trust. They allow the listener to enter the story, making them more open to learning. Good stories can contain multiple meanings, so they're surprisingly economical in conveying complex ideas in graspable ways. And stories are more engaging than the recital of data points or a discussion of abstract ideas. Stories about professional mistakes and what leaders learned from them are another great avenue for learning. Because people identify so closely with stories, they can imagine how they would have acted in similar circumstances. They're able to work through situations in a way that's risk free. There are extra benefits for leaders: with a simple personal story, they can convey fundamental values. They can offer insight into the evolution of their own experience and knowledge, presenting themselves as more approachable and then they are more likely to inspire others to want to know more.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19,
+                  20,
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What does the passage say about storytelling?",
+                "options": {
+                  "A": "It can highlight leadership.",
+                  "B": "It can help connect people.",
+                  "C": "It is a means to inspire creative thinking.",
+                  "D": "It is an intuitive way to solidify friendship."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。短文开头提到，讲故事能建立人与人之间的联系。下文又提到，好的故事不仅能创造联系感，还能建立熟悉感和信任感。因此，答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文开头提到，讲故事能建立人与人之间的联系。下文又提到，好的故事不仅能创造联系感，还能建立熟悉感和信任感。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What can good stories do to listeners according to the passage?",
+                "options": {
+                  "A": "Allow them to recite data points.",
+                  "B": "Make them more open to learning.",
+                  "C": "Enable them to remember the main idea.",
+                  "D": "Stimulate them to engage in discussions."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。短文中提到，好的故事允许听众进入到故事中去，使他们更愿意学习。因此，答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文中提到，好的故事允许听众进入到故事中去，使他们更愿意学习。因此，答案为B)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What can leaders do with a simple personal story?",
+                "options": {
+                  "A": "Inspire listeners' imagination.",
+                  "B": "Enrich their own experience.",
+                  "C": "Convey fundamental values.",
+                  "D": "Explain insightful ideas."
+                },
+                "answer": "C",
+                "analysis": "细节推断题。短文末尾提到,对领导者来说还有额外的好处，通过一个简单的个人故事，他们可以传达基本的价值观。因此，答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文末尾提到,对领导者来说还有额外的好处，通过一个简单的个人故事，他们可以传达基本的价值观。因此，答案为C)。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1214.7,
+              1425.6
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "The U.S. was founded by successive waves of immigrants, and immigrants are still contributing to America todaystatistics prove it.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "On two key measures of financial performance, immigrants outperform native-born Americans. First, they are more likely to be entrepreneurs. From 1996 to 2016, the pace at which immigrants started businesses was double that of U.S.-born individuals. Immigrants aren't just becoming entrepreneurs more frequently. They're often succeeding. Over 40% of Fortune 500 companies had a founder who was either an immigrant or the child of one. Another key measure of financial strength is debt level. Immigrants do better in this area too. Immigrants use credit less often for purchasing cars, homes or starting businesses. This results in significantly lower levels of debt than native-born Americans. For example, 34% of Americans born in Latin America report no credit card or installment loan debt. This can be compared to just 19% of the general population. Why are immigrants doing so well? The values and habits they bring from their own homelands help explain some of the success.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  23,
+                  24,
+                  25
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Unemployment tends to be higher in developing countries. That means more people must become entrepreneurs. Credit is also scarcer in most developing countries. This means individuals must save more in order to achieve their goals, or they borrow money from friends and family rather than a bank. That means less debt and potentially better credit outcomes when they reach the U.S.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What does the passage say statistics prove?",
+                "options": {
+                  "A": "Immigrants outnumber U.S.-born Americans.",
+                  "B": "Immigrants have been contributing to the U.S.",
+                  "C": "Another wave of immigrants is hitting the U.S.",
+                  "D": "The number of immigrants to the U.S. is declining."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。短文开头提到，美国是由一波接一波的移民建立起来的，统计数据证明，移民至今仍在为美国做出贡献。因此,答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。短文开头提到，美国是由一波接一波的移民建立起来的，统计数据证明，移民至今仍在为美国做出贡献。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What do we learn about immigrants in the U.S., compared with native-born Americans?",
+                "options": {
+                  "A": "More of them expect their children to succeed in business.",
+                  "B": "They have fewer chances to be hired by U.S. companies.",
+                  "C": "They have founded most Fortune 500 companies.",
+                  "D": "More of them are successful business people."
+                },
+                "answer": "D",
+                "analysis": "细节推断题。短文中提到，在衡量财务表现的两个关键指标上，移民的表现优于土生土长的美国人。首先，他们更有可能成为企业家，从1996年到2016年，移民创业的速度是美国出生的人的两倍。除了频繁成为企业家，他们往往是成功的。因此，答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文中提到，在衡量财务表现的两个关键指标上，移民的表现优于土生土长的美国人。首先，他们更有可能成为企业家，从1996年到2016年，移民创业的速度是美国出生的人的两倍。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "What does the passage say about immigrants in the U.S., in terms of financial strength?",
+                "options": {
+                  "A": "They have higher installment loan debt than native-born Americans.",
+                  "B": "Nineteen percent of them borrow money from friends and family.",
+                  "C": "Their level of debt is lower than that of native-born Americans.",
+                  "D": "Thirty-four percent of them use credit for their daily purchases."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。短文中提到，衡量财务实力的另一个关键指标是债务水平。移民在这方面也做得更好。移民较少将信贷用于购买汽车、住房或创业。这导致债务水平明显低于土生土长的美国人。因此,答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文中提到，衡量财务实力的另一个关键指标是债务水平。移民在这方面也做得更好。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What do immigrants do to achieve their goals in the U.S.?",
+                "options": {
+                  "A": "Keep their traditional values and old habits.",
+                  "B": "Find employment in competitive businesses.",
+                  "C": "Borrow money from financial institutions.",
+                  "D": "Collaborate with native-born Americans."
+                },
+                "answer": "A",
+                "analysis": "细节推断题。短文最后解释了移民做得这么好的原因，他们从自己的祖国带来的价值观和习惯有助于解释这些成功。也就是说，移民为了在美国实现自己的目标，他们保留了自己传统的价值观和习惯。因此，答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文最后解释了移民做得这么好的原因，他们从自己的祖国带来的价值观和习惯有助于解释这些成功。也就是说，移民为了在美国实现自己的目标，他们保留了自己传统的价值观和习惯。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "Morocco is responding to increasing energy demands by setting up one of the largest solar plants in the world.\n\nThe Noor solar power station is {{26}} in the city of Ouarzazate and, once completed, will generate 580 million watts of electricity. The World Bank estimates it will serve 1.1 million people. It's {{27}} to be completed soon.\n\nMorocco's current energy comes {{28}} from imports. The nation hopes to get 50 percent of its energy from renewable sources by 2030. With demand for energy {{29}} at an annual rate of 7 percent, the new solar plant could be a {{30}} part of that goal.\n\n\"This makes Morocco a big {{31}} in the field of solar energy in the Arab region and the African continent. It could also be a forerunner for many other countries in the world that {{32}} on foreign imports of energy,\" said Ali Hajji, a solar energy specialist and engineering professor.\n\nExperts believe that the Middle East and North Africa have huge {{33}} for solar energy projects. This is partly because of adequate sunlight and partly because technology has become more {{34}} in the region.\n\n\"The last few years have seen a realization of {{35}} how competitive solar technologies can be,\" said Michael Taylor, a senior analyst at the International Renewable Energy Agency.",
+      "passageZh": "摩洛哥正在通过建设世界上最大的太阳能发电站之一来应对日益增长的能源需求。\n\n努奥太阳能发电站位于瓦尔扎扎特，一旦建成，将发电5.8亿瓦。世界银行估计，它将为110万人提供服务。预计不久后就会完工。\n\n摩洛哥目前的能源主要来自进口。该国希望到2030年，能有50%的能源来自可再生能源。随着能源需求以每年7%的速度增长，新的太阳能发电站可能是实现这一目标的关键部分。\n\n“这使摩洛哥成为阿拉伯地区和非洲大陆太阳能领域的一个重要先驱。对于世界上许多依赖外国进口能源的国家来说，这也可能是一个先例。”太阳能专家、工程学教授阿里·哈吉表示。\n\n专家认为，中东和北非在开发太阳能项目方面有巨大的潜力。部分原因在于充足的阳光，部分原因在于该地区的技术变得更便宜。\n\n“过去几年，人们确实意识到了太阳能技术的竞争力。”国际可再生能源机构高级分析师迈克尔·泰勒说。",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "affordable",
+          "pos": "adj.",
+          "meaning": "便宜的，价格合理的"
+        },
+        {
+          "letter": "B",
+          "word": "ancestor",
+          "pos": "n.",
+          "meaning": "祖宗，祖先"
+        },
+        {
+          "letter": "C",
+          "word": "crucial",
+          "pos": "adj.",
+          "meaning": "至关重要的，关键性的"
+        },
+        {
+          "letter": "D",
+          "word": "depend",
+          "pos": "v.",
+          "meaning": "依靠"
+        },
+        {
+          "letter": "E",
+          "word": "initial",
+          "pos": "n./adj.",
+          "meaning": "名字的首字母"
+        },
+        {
+          "letter": "F",
+          "word": "insist",
+          "pos": "v.",
+          "meaning": "坚决要求"
+        },
+        {
+          "letter": "G",
+          "word": "just",
+          "pos": "adj./adv.",
+          "meaning": "正义"
+        },
+        {
+          "letter": "H",
+          "word": "located",
+          "pos": "v./adj.",
+          "meaning": "把.安置在"
+        },
+        {
+          "letter": "I",
+          "word": "mostly",
+          "pos": "adv.",
+          "meaning": "主要地，通常"
+        },
+        {
+          "letter": "J",
+          "word": "operating",
+          "pos": "v.",
+          "meaning": "（使）运转，（使）工作"
+        },
+        {
+          "letter": "K",
+          "word": "perhaps",
+          "pos": "adv.",
+          "meaning": "可能，大概"
+        },
+        {
+          "letter": "L",
+          "word": "pioneer",
+          "pos": "n./v.",
+          "meaning": "先锋，先驱"
+        },
+        {
+          "letter": "M",
+          "word": "potential",
+          "pos": "n./adj.",
+          "meaning": "潜力"
+        },
+        {
+          "letter": "N",
+          "word": "rising",
+          "pos": "v.",
+          "meaning": "增加，增长"
+        },
+        {
+          "letter": "O",
+          "word": "scheduled",
+          "pos": "v.",
+          "meaning": "安排，预定"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "H",
+          "analysis": "【考点】语义理解题。【语法判断】空格前是系动词is,空格后是介词in，因此本空应填入一个词，构成短语be in.【语义判断】空格所在句指出，努奥太阳能发电站瓦尔扎扎特。由句意可知，本句介绍努奥太阳能发电站的位置，因此本空应填入含有“位于”意义的词，由此确定 答案为H）located。备选的其他项均没有此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 H (located · v./adj. 把.安置在)：空格所在句指出，努奥太阳能发电站瓦尔扎扎特。由句意可知，本句介绍努奥太阳能发电站的位置，因此本空应填入含有“位于”意义的词，由此确定 答案为H）located。",
+            "locate": "空格前是系动词is,空格后是介词in，因此本空应填入一个词，构成短语be in.",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v./adj.（本题选 located）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "O",
+          "analysis": "【考点】语义理解题。【语法判断】空格前是系动词is,空格后是todo不定式，因此本空应填入满足该结构的词。【语义判断】空格所在句的意思是：不久后就会完工。由句意可知，该太阳能发电站仍未完工，且像这样巨大的工程项目都有计划表，所以本空应填入表示“计划，安排”意义的词，由此确定 答案为O）scheduled。备选的其他选项均没有此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 O (scheduled · v. 安排，预定)：空格所在句的意思是：不久后就会完工。由句意可知，该太阳能发电站仍未完工，且像这样巨大的工程项目都有计划表，所以本空应填入表示“计划，安排”意义的词，由此确定 答案为O）scheduled。",
+            "locate": "空格前是系动词is,空格后是todo不定式，因此本空应填入满足该结构的词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 scheduled）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "I",
+          "analysis": "【考点】副词辨析题。【语法判断】空格前有动词comes，后面是介词短语，因此本空应填入副词。【语义判断】空格所在句的意思是：摩洛哥目前的能源来自进口。结合常识可知，摩洛哥国土面积较小，资源匮乏，因此其能源主要来自进口，所以本空应填入含有“主要地，多数地”意义的副词，由此确定 答案为I）mostly。备选的其他副词均没有此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 I (mostly · adv. 主要地，通常)：空格所在句的意思是：摩洛哥目前的能源来自进口。结合常识可知，摩洛哥国土面积较小，资源匮乏，因此其能源主要来自进口，所以本空应填入含有“主要地，多数地”意义的副词，由此确定 答案为I）mostly。",
+            "locate": "空格前有动词comes，后面是介词短语，因此本空应填入副词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 mostly）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "N",
+          "analysis": "【考点】语义理解题。【语法判断】空格所在的部分是With引导的复合结构，因此本空应填入动词的-ed形式、-ing形式或形容词。【语义判断】空格所在句的意思是：随着能源需求以每年7%的速度，新的太阳能发电站可能是实现这一目标的部分。本文第一段提到，摩洛哥正在通过建设世界上最大的太阳能发电站之一来应对日益增长的能源需求。由此可知，摩洛哥能源需求在增长，因此本空应填入含有“增长”意义的词，由此确定 答案为N）rising。其他备选项均没有此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 N (rising · v. 增加，增长)：空格所在句的意思是：随着能源需求以每年7%的速度，新的太阳能发电站可能是实现这一目标的部分。本文第一段提到，摩洛哥正在通过建设世界上最大的太阳能发电站之一来应对日益增长的能源需求。",
+            "locate": "空格所在的部分是With引导的复合结构，因此本空应填入动词的-ed形式、-ing形式或形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 rising）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "C",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前为不定冠词a，后面是名词part,因此本空应填入形容词。【语义判断】空格所在句的意思是：随着能源需求以每年7%的速度增长，新的太阳能发电站可能是实现这一目标的部分。文章第一段提到，摩洛哥正在通过建设世界上最大的太阳能发电站之一来应对日益增长的能源需求，因此太阳能发电站对实现这一目标至关重要，所以本空应填入含有“重要的”意义的形容词，由此确定 答案为C）crucial。备选的其他形容词均没有此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 C (crucial · adj. 至关重要的，关键性的)：空格所在句的意思是：随着能源需求以每年7%的速度增长，新的太阳能发电站可能是实现这一目标的部分。",
+            "locate": "空格前为不定冠词a，后面是名词part,因此本空应填入形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：a / an + 形容词 + [单数名词]（缺中心名词作宾语）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "L",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前有不定冠词a和形容词big，后面是介词词组，因此本空应填入名词。【语义判断】空格所在句的意思是：这使摩洛哥成为阿拉伯地区和非洲大陆太阳能领域的一个重要。下一句提到，这也可能是一个先例，该句中的主语It指的是摩洛哥，由also可知本空所填的词应与forerunner同义，因此本空应填入含有“先锋，先驱”意义的名词，由此确定 答案为L）pioneer。备选的其他名词均没有此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 L (pioneer · n./v. 先锋，先驱)：空格所在句的意思是：这使摩洛哥成为阿拉伯地区和非洲大陆太阳能领域的一个重要。",
+            "locate": "空格前有不定冠词a和形容词big，后面是介词词组，因此本空应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：a / an + 形容词 + [单数名词]（缺中心名词作宾语）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "D",
+          "analysis": "【考点】动词辨析题。【语法判断】空格所在部分是由that引导的定语从句，其先行词是countries，that在定语从句中作主语，因此本空应填入动词作定语从句的谓语。【语义判断】空格所在句的意思是：对于世界上许外国进口能源的国家来说，这也可能是一个先例。第三段第一句提到,摩洛哥目前的能源主要来自外国进口，因此它是一个依赖外国进口能源的国家。由此可知，本空应填入含有“依赖”意义的动词，而且该动词可与on搭配，由此确定 答案为D）depend。备选的其他动词均没有此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 D (depend · v. 依靠)：空格所在句的意思是：对于世界上许外国进口能源的国家来说，这也可能是一个先例。第三段第一句提到,摩洛哥目前的能源主要来自外国进口，因此它是一个依赖外国进口能源的国家。",
+            "locate": "空格所在部分是由that引导的定语从句，其先行词是countries，that在定语从句中作主语，因此本空应填入动词作定语从句的谓语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 depend）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "M",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前有形容词huge，后面是介词词组，因此本空应填入名词。【语义判断】空格所在句的意思是：专家认为，中东和北非在开发太阳能项目方面有巨大的而下一句指出这些地区阳光充足，而这是发展太阳能项目的利好条件，说明中东和北非适合开发太阳能项目，因此本空应填入含有“可能性，潜力”意义的名词，由此确定 答案为M）potential。备选的其他名词均没有此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 M (potential · n./adj. 潜力)：空格所在句的意思是：专家认为，中东和北非在开发太阳能项目方面有巨大的而下一句指出这些地区阳光充足，而这是发展太阳能项目的利好条件，说明中东和北非适合开发太阳能项目，因此本空应填入含有“可能性，潜力”意义的名词，由此确定 答案为M）potential。",
+            "locate": "空格前有形容词huge，后面是介词词组，因此本空应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：形容词 + [名词]（形容词后面缺被修饰的名词）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "A",
+          "analysis": "【考点】形容词辨析题。A】【语法判断】空格前有系动词become，因此本空应填入形容词。【语义判断】空格所在句的意思是：部分原因在于充足的阳光，部分原因在于该地区的技术变得更。空格处应该是指与adequate sunlight一样的开发太阳能项目的利好条件。将备选的形容词代人句中，只有affordable符合句意，有利于太阳能项目的开发，由此确定 答案为A）affordable。",
+          "analysisStructured": {
+            "conclusion": "选 A (affordable · adj. 便宜的，价格合理的)：空格所在句的意思是：部分原因在于充足的阳光，部分原因在于该地区的技术变得更。空格处应该是指与adequate sunlight一样的开发太阳能项目的利好条件。",
+            "locate": "空格前有系动词become，因此本空应填入形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：to be + [形容词]（系动词 be 后接形容词；to be exact = 确切地说）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "G",
+          "analysis": "【考点】副词辨析题。【语法判断】空格前有of,空格及其后的从句作of的宾语，而how引导的从句成分完整，因此本空应填入副词作状语。【语义判断】空格所在句的意思是，过去几年，人们意识到了太阳能技术的竞争力。本句意在强调人们对太阳能技术重视，因此本空应填入表示强调意义的副词，由此确定 答案为G）just。备选的其他副词均没有此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 G (just · adj./adv. 正义)：空格所在句的意思是，过去几年，人们意识到了太阳能技术的竞争力。本句意在强调人们对太阳能技术重视，因此本空应填入表示强调意义的副词，由此确定 答案为G）just。",
+            "locate": "空格前有of,空格及其后的从句作of的宾语，而how引导的从句成分完整，因此本空应填入副词作状语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj./adv.（本题选 just）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by making the corresponding letter on Answer Sheet 2.",
+      "title": "New Formula One Chief Hopes to Grab Americans' Attention",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "For the past four decades, the leader of Formula One car racing, one of the biggest annual sporting series in the world, was Bernie Ecclestone, a former motorcycle parts dealer who built it into an international presence essentially on his own.",
+          "zh": "在过去的四十年中，世界上最大的年度体育系列赛之一，一级方程式赛车的领导人一直都是伯尼·埃克莱斯顿。他曾是一名摩托车零件经销商，基本上凭一已之力将其打造成了一项国际赛事。"
+        },
+        {
+          "label": "B",
+          "en": "A skilled backroom operator who speaks without a filter, Ecclestone said often that in his opinion, the sport was at its best when he was allowed to act as \"a dictator.\"",
+          "zh": "作为一个熟练的幕后操作者，埃克莱斯顿说话不加掩饰，他经常说，在他看来，只有他被允许扮演“独裁者”时，这项运动才会处于鼎盛时期。这之后，福克斯广播公司和直播电视集团有限公司的前高管蔡斯·凯里被任命接替埃克莱斯顿，并试图在企业管理、企业影响力和企业目标这三个方面进行革新。蔡斯·凯里自己也承认他不是一个狂热的赛车迷。"
+        },
+        {
+          "label": "C",
+          "en": "Yet now the dictator is gone. After an American company, Liberty Media, acquired the Formula One competition recently, Chase Carey—a former executive with Fox Broadcasting Company and DirecTV who by his own admission is not a fierce racing fan—was named to replace Ecclestone and to try to renovate the organization's management, reach and ambition.",
+          "zh": ""
+        },
+        {
+          "label": "D",
+          "en": "Among the goals, Carey said in an interview on Tuesday, is one that just about every global sport seems interested in chasing: increasing interest in the United States. \"People have said we're going to \"Americanize' it,\" Carey said. \"And we're not going to do that totally. But realistically, there are some elements of Americanization that the sport could use.\"",
+          "zh": "凯里在周二的一次采访中说，他的其中一个目标就是：让美国人对这项运动感兴趣。当然，几乎全球所有体育运动都有这种追求。凯里说：“别人说我们要把这项运动美国化”，我们不会完全那么做。但实际上，这项运动确实可以使用一些美国化的元素。”虽然一级方程式在世界上大部分地区都有大量观众，但许多美国体育迷都把它当作另一项赛车运动，而不是纳斯卡车赛。一级方程式车队在世界各地的赛道上驾驶着技术先进得多的赛车——不仅在像马来西亚、摩纳哥、新加坡和阿拉伯联合酉长国等地举行的大型赛事中进行比赛，也在像英国银石赛道和意大利蒙扎赛道等有丰富传统的赛道上进行比赛。"
+        },
+        {
+          "label": "E",
+          "en": "While Formula One commands enormous audiences throughout much of the world, many American sports fans know it as that other motorsport, the one that is not Nascar (纳斯卡车赛). Formula One teams race far more technologically advanced vehicles around tracks all over the world-in magnificent events in places like Malaysia, Monaco, Singapore and the United Arab Emirates, and on tradition-rich tracks like Silverstone in England and Monza in Italy too.",
+          "zh": ""
+        },
+        {
+          "label": "F",
+          "en": "The series has an annual race in Austin, Texas. But within \"a few years,\" Carey said, he plans to bring another to a destination American city, like New York, Los Angeles, Miami or Las Vegas. Carey's ambitious plan is two-fold: first, change the business model of Formula One, which he said was a \"one-man show\" under Ecclestone that had a largely narrow vision when it came to negotiating partnership deals; and second, alter the way fans experience the sport, both in person and remotely, so that connections between the audience and people within the series are easier to make.",
+          "zh": "该系列赛每年在德克萨斯州的奥斯汀举行一次比赛。但凯里说，在“几年内”，他计划把另一场年度赛事带到一个美国城市，比如纽约、洛杉矶、迈阿密或拉斯维加斯。凯里雄心勃勃的计划分为两部分：首先，改变一级方程式的商业模式。依他所说，这项运动之前只是埃克莱斯顿领导下的一场“独角戏”，在商谈合作协议方面，视野非常狭隘；其次，改变粉丝体验这项运动的方式，无论是近距离观赛还是远程视听体验，这样才更容易建立观众和赛事参与者之间的联系。"
+        },
+        {
+          "label": "G",
+          "en": "Increased digital access for fans, a more behind-the-scenes experience for broadcast viewers and innovation in areas like virtual reality-what is it like to speed around a track inside a Ferrari?-are among the possibilities. \"The sport has clearly been underserved,\" Carey said. \"It doesn't do anything digitally. There's no marketing. It doesn't tell any stories. The goal in this is to make the fans connect to the live experience as much as possible, and the tools you have to do that, we're not using at all.\"",
+          "zh": "为粉丝增加数字观赛渠道，为广播观众提供更多的幕后体验，并在虚拟现实等领域进行创新——坐在法拉利里绕赛道飞驰是什么感觉？一这些都有可能实现。凯里说：“这项运动显然被服务的并不到位，它还没有通过数字媒体做过任何活动。也没有营销，也不讲任何故事。我们的目标是让粉丝尽可能多地与现场体验联系起来，而我们有用来做这件事的工具，却根本没有使用过。”"
+        },
+        {
+          "label": "H",
+          "en": "The larger question, though, is a familiar one: Is there room for Formula One in the ever-crowded sports landscape of the United States? Opinions vary, particularly because viewing habits among consumers continue to evolve. John Bloom, a professor at Shippensburg University who has studied American sports history, said the biggest challenge for any sport trying to increase its presence in the United States was framing itself in a way that had lasting appeal. \"Sports generally become popular in some way because they establish a narrative,\" Bloom said. \"When I think of motorsports in the U.S., what we all think of is Nascar, and the narrative of Nascar is sort of rural, white, working-class Americans, mostly in the South, connecting with the atmosphere of those races. That's the narrative. When I think of the narrative of Formula One, it's a very different kind of audience.\"",
+          "zh": "然而，更大的问题是一个老问题：在日益拥挤的美国体育界，一级方程式还有立足之地吗？对此，人们各持已见，尤其是因为消费者的观看习惯在不断演变。西彭斯堡大学研究美国运动史的教授约翰·布卢姆表示，对于任何试图在美国增加影响力的体育运动来说，它要面对的最大的挑战就是以一种具有持久吸引力的方式来塑造自己。布卢姆说：“运动在某种程度上之所以受欢迎，是因为它们在建立一种叙事。当我想到美国的赛车运动时，我们都会想到纳斯卡车赛。纳斯卡车赛的叙事，有点像美国乡村中工薪阶层的白人，大多在南方，这与那群人的氛围建立了一种联系。这就是叙事。当我想到一级方程式的叙事时，受众群体就很不一样。”凯里提到，这种差异非常显著。虽然就美国的发展而言，有些人可能会立即将一级方程式与纳斯卡车赛联系起来，但凯里表示，一级方程式的品牌调研显示，两者几乎没有交集。相反，一级方程式的粉丝是赛车外，纳斯卡车赛的粉丝群体与一级方程式的粉丝群体非常不同。纳斯卡车赛的粉丝群体非常有地区性，而一级方程式则是一个全球著名的明星品牌。这些一级方程式赛车是些会让你感到震惊和敬畏的机器。”"
+        },
+        {
+          "label": "I",
+          "en": "That difference, Carey said, is significant. While some might immediately link Formula One to Nascar in terms of American growth, Carey said Formula One's brand research had indicated there was very little crossover; rather, Formula One fans generally cite other so-called elite events, like Wimbledon or the Ryder Cup, as competitions they enjoy. \"Other than they're both cars, the Nascar fan base is a very different fan base,\" Carey said. \"It's a very regional fan base. Formula One is a global, famous brand of stars. These are machines that shock and awe you.\"",
+          "zh": ""
+        },
+        {
+          "label": "J",
+          "en": "Carey's background is in deal making and innovation. At Fox Broadcasting Company, he was a top advisor for years, known for his skill in helping to lead the launch of the company into sports, as well as the start of Fox News Channel. After going to DirecTV, he positioned the satellite provider as a mainstream option in millions of households.",
+          "zh": "凯里的职业经历中包括交易和创新。在福克斯广播公司，他多年来一直担任高级顾问，在这期间，他曾帮助引领该公司进入体育领域，并创办福克斯新闻频道，这些技能都令他声名鹊起。在加入直播电视集团有限公司后，他又将这家卫星电视提供商定位为数百万家庭的主流选择。现在，在美国自由媒体集团斥资44亿美元收购一级方程式赛事后，他有责任让投资获得回报。InVivo媒体集团的高管帕特里克·克雷克斯说：“我认为他们可以在美国建设一级方程式赛事。”克雷克斯在福克斯广播公司工作了25年，于2016年离职，曾担任福克斯体育的高级经理。“人们不再改进自己的车了。他们不再想要这种联系了。这关乎技术和突破极限。这关乎速度、关乎危险、关乎风险。一级方程式赛事比任何其他系列赛都更具这些特点。”"
+        },
+        {
+          "label": "K",
+          "en": "Now, after Liberty Media paid $4.4 billion to acquire Formula One, he is charged with making the investment pay off. \"I think they can build Formula One in the U.S.,\" said Patrick Crakes, an executive at In Vivo Media Group who spent 25 years at Fox Broadcasting Company before leaving in 2016 as a senior manager at Fox Sports. \"People don't work on their cars anymore. They don't want that connection anymore. It's about technology and pushing the limits. It's about speed, danger and risk. And Formula One has that more than any other racing series.\"",
+          "zh": ""
+        },
+        {
+          "label": "L",
+          "en": "That is what hooked Carey, and he said he thought his experience was not unusual. He recalled attending Formula One's Monaco race last year and being overwhelmed by the ceremony leading up to the event, the way the race charmed the city for days ahead of the start. In his mind, it felt like a Super Bowl （超级碗橄榄球赛).",
+          "zh": "这就是吸引凯里的原因，他表示他认为自己的经历其实很常见。他回忆起去年观看了一级方程式摩纳哥站的比赛，比赛前的仪式就令他大吃一惊，同样让他感到吃惊的是，开赛前几天，这个比赛已经让这座城市都跟着沸腾了起来。在他看来，这就像是一场超级碗橄榄球赛。"
+        },
+        {
+          "label": "M",
+          "en": "Then, on race day, he watched as the cars rocketed out of a tunnel and went screaming toward a tight turn with the city's harbor and the Mediterranean Sea in the background framing the scene. He was fascinated. \"You can't help but be awed,\" he said, \"and I think that feeling can be translated to the viewer.\"",
+          "zh": "比赛当日，他看到赛车冲出隧道，呼啸着冲向一个急转弯，背景则是城市的港口和地中海。他被这个场景迷住了。“你会不由自主地感到敬畏，”他说，“我认为那种感觉可以传达给观众。”"
+        },
+        {
+          "label": "N",
+          "en": "He added: \"The broader sport is a little too inward-looking, and we need to be more open. In some ways, I'm glad to be coming from the outside. The guys who are in the sport forever are sitting there saying: 'We can't do that. We can't do that because it's never been done that way.\"",
+          "zh": "他补充道：“这种广泛的运动有点过于关注自身了，我们需要更加开放。在某些方面，我很高兴我是圈外的人。那些一直参与这项运动的人，只会坐在那里说：我们不能那样做。我们不能那样做，因为以前从来没这么做过。\"”"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "Chase Carey believes greater use should be made of digital technology to make Formula One more accessible to its fans.",
+          "answer": "G",
+          "evidenceQuote": "Increased digital access for fans, a more behind-the-scenes experience for broadcast viewers and innovation in areas like virtual reality-what is it like to speed around a track inside a Ferrari?-are among the possibilities.",
+          "analysis": "【定位】由题干中的digital technology以及accessible to its fans定位到文章G)段第一句和最后一句。【精析】细节归纳题。定位句指出，为粉丝增加数字观赛渠道，为广播观众提供了更多的幕后体验，并在虚拟现实等领域进行创新，目标是让粉丝尽可能多地与现场体验联系起来。题干中的greater use对应定位句中的Increased，题干中的accessible对应定位句中的access，故 答案为G)。",
+          "analysisStructured": {
+            "conclusion": "选 G：定位句指出，为粉丝增加数字观赛渠道，为广播观众提供了更多的幕后体验，并在虚拟现实等领域进行创新，目标是让粉丝尽可能多地与现场体验联系起来。",
+            "locate": "由题干中的digital technology以及accessible to its fans定位到文章G)段第一句和最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "Increased",
+                "target": "greater use",
+                "note": "同义替换"
+              },
+              {
+                "source": "access",
+                "target": "accessible",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "Chase Carey was deeply impressed by the ceremony preceding last year's Monaco race.",
+          "answer": "L",
+          "evidenceQuote": "He recalled attending Formula One's Monaco race last year and being overwhelmed by the ceremony leading up to the event, the way the race charmed the city for days ahead of the start.",
+          "analysis": "【定位】由题干中的ceremony和Monaco race定位到文章L)段第二句。【精析】同义转述题。定位句指出，他回忆起去年观看了一级方程式摩纳哥站的比赛，比赛前的仪式就令他大吃一惊。题干中的deeply impressed对应定位句中的overwhelmed，题干中的preceding对应定位句中的leading up to，故 答案为L)。",
+          "analysisStructured": {
+            "conclusion": "选 L：定位句指出，他回忆起去年观看了一级方程式摩纳哥站的比赛，比赛前的仪式就令他大吃一惊。题干中的deeply impressed对应定位句中的overwhelmed，题干中的preceding对应定位句中的leading up to，故 答案为L)。",
+            "locate": "由题干中的ceremony和Monaco race定位到文章L)段第二句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "overwhelmed",
+                "target": "deeply impressed",
+                "note": "同义替换"
+              },
+              {
+                "source": "leading up to",
+                "target": "preceding",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "One of Chase Carey's goals is to make Formula One more appealing to Americans.",
+          "answer": "D",
+          "evidenceQuote": "Among the goals, Carey said in an interview on Tuesday, is one that just about every global sport seems interested in chasing: increasing interest in the United States.",
+          "analysis": "【定位】由题干中的goals和more appealing to Americans定位到文章D)段第一句。【精析】同义转述题。定位句指出，凯里的其中一个目标就是：让美国人对这项运动感兴趣。题干中的more appealing对应定位句中的increasing interest，题干中的Americans对应定位句中的in the United States，题干是对定位句的同义转述，故 答案为D)。",
+          "analysisStructured": {
+            "conclusion": "选 D：定位句指出，凯里的其中一个目标就是：让美国人对这项运动感兴趣。",
+            "locate": "由题干中的goals和more appealing to Americans定位到文章D)段第一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "increasing interest",
+                "target": "more appealing",
+                "note": "同义替换"
+              },
+              {
+                "source": "in the United States",
+                "target": "Americans",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "A former motorbike parts dealer led Formula One for the past forty years.",
+          "answer": "A",
+          "evidenceQuote": "For the past four decades, the leader of Formula One car racing, one of the biggest annual sporting series in the world, was Bernie Ecclestone, a former motorcycle parts dealer who built it into an international presence essentially on his ",
+          "analysis": "【定位】由题干中的former motorbike parts dealer定位到文章A)段。【精析】细节归纳题。定位段指出，在过去的四十年中，世界上最大的年度体育系列赛之一，一级方程式赛车的领导人一直都是伯尼·埃克莱斯顿。他曾是一名摩托车零件经销商，基本上凭一已之力将其打造成了一项国际赛事。题干中的A former motorbike parts dealer对应定位段中的a former motorcycle parts dealer，题干中的 forty years 对应定位段中的four decades，故 答案为A）。",
+          "analysisStructured": {
+            "conclusion": "选 A：定位段指出，在过去的四十年中，世界上最大的年度体育系列赛之一，一级方程式赛车的领导人一直都是伯尼·埃克莱斯顿。他曾是一名摩托车零件经销商，基本上凭一已之力将其打造成了一项国际赛事。",
+            "locate": "由题干中的former motorbike parts dealer定位到文章A)段。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "Chase Carey thought the audience of Formula One could be made to share his feeling about the race.",
+          "answer": "M",
+          "evidenceQuote": "Then, on race day, he watched as the cars rocketed out of a tunnel and went screaming toward a tight turn with the city's harbor and the Mediterranean Sea in the background framing the scene.",
+          "analysis": "【定位】由题干中的audience和share his feeling定位到文章M)段末句。【精析】同义转述题。定位句指出，“你会不由自主地感到敬畏，”他说，“我认为这种感觉可以传达给观众。”题干中的audience对应定位句中的viewer，题干中的share his feeling对应定位句中的be translated to，题干是对定位句的同义转述，故 答案为M)。",
+          "analysisStructured": {
+            "conclusion": "选 M：定位句指出，“你会不由自主地感到敬畏，”他说，“我认为这种感觉可以传达给观众。",
+            "locate": "由题干中的audience和share his feeling定位到文章M)段末句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "viewer",
+                "target": "audience",
+                "note": "同义替换"
+              },
+              {
+                "source": "be translated to",
+                "target": "share his feeling",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "Chase Carey used to serve as a top advisor for a major broadcasting company.",
+          "answer": "J",
+          "evidenceQuote": "At Fox Broadcasting Company, he was a top advisor for years, known for his skill in helping to lead the launch of the company into sports, as well as the start of Fox News Channel.",
+          "analysis": "【定位】由题干中的top advisor和Broadcasting Company定位到文章J)段第二句。【精析】同义转述题。定位句指出，在福克斯广播公司，他多年来一直担任高级顾问。题干中的top advisor在定位句中直接出现，题干中的major broadcasting company对应定位句中的Fox Broadcasting Company，题干是对定位句的同义转述，故 答案为J）。",
+          "analysisStructured": {
+            "conclusion": "选 J：定位句指出，在福克斯广播公司，他多年来一直担任高级顾问。",
+            "locate": "由题干中的top advisor和Broadcasting Company定位到文章J)段第二句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "Fox Broadcasting Company",
+                "target": "major broadcasting company",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "Chase Carey intends to make connections easier between the audience and the Formula One racers.",
+          "answer": "F",
+          "evidenceQuote": "Carey's ambitious plan is two-fold: first, change the business model of Formula One, which he said was a \"one-man show\" under Ecclestone that had a largely narrow vision when it came to negotiating partnership deals; and second, alter the way fans experience the sport, both in person and remotely, so that connections between the audience and people within the series are easier to make.",
+          "analysis": "【定位】由题干中的 connections、easier 和audience定位到文章F)段末句。【精析】同义转述题。定位句指出，凯里的计划之一是改变粉丝体验这项运动的方式，无论是近距离观赛还是远程视听体验，这样才更容易建立观众和赛事参与者之间的联系。题干中的easier在定位句中直接出现，题干中的the Formula One racers对应定位句中的people within the series，题干是对定位句的同义转述，故 答案为F）。",
+          "analysisStructured": {
+            "conclusion": "选 F：定位句指出，凯里的计划之一是改变粉丝体验这项运动的方式，无论是近距离观赛还是远程视听体验，这样才更容易建立观众和赛事参与者之间的联系。",
+            "locate": "由题干中的 connections、easier 和audience定位到文章F)段末句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "people within the series",
+                "target": "the Formula One racers",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "The new leader of Formula One admitted he was not super interested in car racing.",
+          "answer": "C",
+          "evidenceQuote": "After an American company, Liberty Media, acquired the Formula One competition recently, Chase Carey—a former executive with Fox Broadcasting Company and DirecTV who by his own admission is not a fierce racing fan—was named to replace Ecclestone and to try to renovate the organization's management, reach and ambition.",
+          "analysis": "【定位】由题干中的not super interested in car racing定位到文章C)段第二句。【精析】细节归纳题。定位句指出，一家美国公司最近收购了一级方程式赛事。在这之后，蔡斯·凯里被任命接替埃克莱斯顿，并试图在企业管理、企业影响力和企业目标这三个方面进行革新。蔡斯·凯里自己也承认他不是一个狂热的赛车迷。题干中的The new leader of Formula One对应定位句中的 Chase Carey...was named to replace Ecclestone，题干中的admitted对应定位句中的admission，题干中的not super interested in car racing对应定位句中的not a fierce racing fan，故 答案为C)。",
+          "analysisStructured": {
+            "conclusion": "选 C：定位句指出，一家美国公司最近收购了一级方程式赛事。在这之后，蔡斯·凯里被任命接替埃克莱斯顿，并试图在企业管理、企业影响力和企业目标这三个方面进行革新。",
+            "locate": "由题干中的not super interested in car racing定位到文章C)段第二句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "admission",
+                "target": "admitted",
+                "note": "同义替换"
+              },
+              {
+                "source": "not a fierce racing fan",
+                "target": "not super interested in car racing",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "People's opinions differ as to whether Formula One can be promoted in the U.S.",
+          "answer": "H",
+          "evidenceQuote": "When I think of the narrative of Formula One, it's a very different kind of audience.\"",
+          "analysis": "【定位】由题干中的opinions和whether Formula One can be promoted定位到文章H)段第一、二句。【精析】同义转述题。定位句指出，在日益拥挤的美国体育界，一级方程式还有立足之地吗？对此，人们各持已见。题干中的opinions differ对应定位句中的Opinions vary，题干中的be promoted in the U.S.对应定位句中的room for Formula One in the ever-crowded sports landscape of the United States，题干是对定位句的同义转述，故 答案为H)。",
+          "analysisStructured": {
+            "conclusion": "选 H：定位句指出，在日益拥挤的美国体育界，一级方程式还有立足之地吗？对此，人们各持已见。",
+            "locate": "由题干中的opinions和whether Formula One can be promoted定位到文章H)段第一、二句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "Opinions vary",
+                "target": "opinions differ",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "Compared with other racing series, Formula One focuses more on speed and involves more danger.",
+          "answer": "K",
+          "evidenceQuote": "And Formula One has that more than any other racing series.\"",
+          "analysis": "【定位】由题干中的speed和danger定位到文章K)段倒数第一、二句。【精析】同义转述题。定位句指出，这关乎速度、关乎危险、关乎风险。一级方程式赛事比任何其他系列赛都更具这些特点。题干中的Compared with other racing series对应定位句中的more than any other racing series，题干是对定位句的同义转述，故 答案为K)。",
+          "analysisStructured": {
+            "conclusion": "选 K：定位句指出，这关乎速度、关乎危险、关乎风险。一级方程式赛事比任何其他系列赛都更具这些特点。",
+            "locate": "由题干中的speed和danger定位到文章K)段倒数第一、二句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "more than any other racing series",
+                "target": "Compared with other racing series",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C)and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "Supermarkets have long been suffering as one of the thinnest-margined businesses in existence and one of the least-looked-forward-to places to work or visit. For more than a decade, they have been under attack from e-commerce giants, blamed for making Americans fat, and accused of contributing to climate change.",
+            "Supermarkets can technically be defined as giants housing 15,000 to 60,000 different products. The revolutionary idea of a self-service grocery, where people could hunt and gather food from aisles rather than asking a clerk to fetch items from behind a counter, first came about in America. There is some debate about which was the very first, but over the years a consensus has built around King Kullen Supermarket, founded in New York in 1930.",
+            "For some 300 years, Americans had fed themselves from small stores and public markets. Shopping for food involved mud, noisy chickens, clouds of flies, nasty smells, bargaining, and getting short-changed. The supermarket imitated the Fordist factory, with its emphasis on efficiency and standardization, and reimagined it as a place to buy food. Supermarkets may not feel cutting-edge now, but they were a revolution in distribution at the time. They were such strange marvels that, on her first official state visit to the United States in 1957, Queen Elizabeth II insisted on an impromptu (即兴的)tour of a suburban-Maryland Giant Food.",
+            "The typical supermarket layout has barely changed over the past 90 years. Most stores open with flowers, fruit and vegetables at the front as a breath of freshness to arouse our appetite. Meanwhile, they keep the milk, eggs, and other daily basics all the way back so you'll travel through as much of the store as possible, and be tempted along the way.",
+            "In the early days, as the supermarket multiplied, so did our suspicion of it. We have long feared that this \"revolution in distribution\" uses corporate black magic on our appetite. The book The Hidden Persuaders, published in 1957, warned that supermarkets were putting women in a \"hypnoidal trance (催眠恍惚状态),\" causing them to wander aisles bumping into boxes and \"picking things off shelves at random.\""
+          ],
+          "paragraphsZh": [
+            "长期以来，超市一直是现存利润最微薄的行业之一，也是人们最不期待去工作和光顾的地方之一。十多年来，超市一直受到了来自电子商务巨头的冲击，被指责不但造成了美国人发胖，还加剧了气候变化。",
+            "从技术上讲，超市可以被定义为容纳15，000至60,000种不同商品的巨型商店。自助式杂货店这一革命性想法最早起源于美国，在这里，人们可以自己从货架上挑选、收集食物，而不必让店员从柜台后取货。关于到底哪家超市是第一家一直存在争议，但多年来，人们已经达成共识，认为金库伦超市是第一家超市，该超市于1930年在纽约成立。",
+            "在长达300年的时间里，美国人一直在小商店和公共市场购物。人们买菜需要穿过泥泞的道路，听着鸡群嗪亮的啼鸣，苍蝇瑜作响，忍受着难闻的气味，讨价还价，有时甚至还会遭遇找零不足的情况。超市模仿了福特主义工厂的理念，注重效率和标准化,并将其重新构想为购买食物的场所。尽管如今超市可能已不再具备前沿感，但在当时，超市可是销售领域的一场革命。超市可谓是奇特的创举，甚至在1957年，女王伊丽莎白二世首次对美国进行正式国事访问时，她坚持要即兴参观一家位于马里兰郊区的巨型食品店。",
+            "过去90年来，典型的超市布局几乎没有太大变化。大多数超市都会在门口陈列鲜花、水果和蔬菜，给人们带来一股清新的气息，唤起我们的食欲。与此同时，超市还将牛奶、鸡蛋等其他日常必需品摆放在最内侧，这样顾客需要穿过商店中尽可能多的区域，途中很可能会受到各种诱惑。",
+            "早期，随着超市的增加，我们对它的怀疑也在增加。我们长期以来一直担心这种“分销革命”会利用企业的黑魔法来操纵我们的欲望。1957年出版的《隐藏的劝说者》一书警告称，超市让女人陷人了“催眠您状态”，这使她们在货架间漫无目的地何并“随机从货架上挑选商品”。"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What problem have supermarkets been facing?",
+              "options": {
+                "A": "They are actually on the way to bankruptcy.",
+                "B": "They have been losing customers and profits.",
+                "C": "They are forced to use e-commerce strategies.",
+                "D": "They have difficulty adapting to climate change."
+              },
+              "answer": "B",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的problem和facing定位到第一段。【精析】细节辨认题。定位段提到，长期以来，超市一直都是利润最微薄的行业之一，也是人们最不期待去工作和光顾的地方之一。十多年来，超市一直受到了来自电子商务巨头的冲击，被指责不但造成了美国人发胖，还加剧了气候变化。由此可知，超市的顾客和利润一直在减少，故 答案为B)。【避错】首段第一句指出，超市长期以来一直都是利润最微薄的行业之一，第二句提到，超市受到来自电子商务巨头的冲击，但并没有表明超市因此走向破产，A)项为过度推理，故排除。首段第二句提到，超市一直受到了来自电子商务巨头的冲击，而非超市被迫采用电子商务策略，故排除C)。首段第二句提到，人们指责超市加剧了气候变化，而非超市很难适应气候变化，故排除D）。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位段提到，长期以来，超市一直都是利润最微薄的行业之一，也是人们最不期待去工作和光顾的地方之一。十多年来，超市一直受到了来自电子商务巨头的冲击，被指责不但造成了美国人发胖，还加剧了气候变化。",
+                "locate": "由题干中的problem和facing定位到第一段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "偷换概念",
+                    "reason": "首段第一句指出，超市长期以来一直都是利润最微薄的行业之一，第二句提到，超市受到来自电子商务巨头的冲击，但并没有表明超市因此走向破产，A)项为过度推理，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "首段第二句提到，超市一直受到了来自电子商务巨头的冲击，而非超市被迫采用电子商务策略，故排除C)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "首段第二句提到，人们指责超市加剧了气候变化，而非超市很难适应气候变化，故排除D）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What does the passage say about the idea of a self-service grocery?",
+              "options": {
+                "A": "It was put forward by King Kullen.",
+                "B": "It originated in the United States.",
+                "C": "It has been under constant debate.",
+                "D": "It proves revolutionary even today."
+              },
+              "answer": "B",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的the idea of a self-service grocery定位到第二段第二句。【精析】细节辨认题。定位句提到，自助式杂货店这个想法最早起源于美国，故 答案为B）。【避错】第二段末句提到，人们达成共识，认为纽约的金库伦超市是第一家超市，而非自助杂货店的想法由金库伦超市提出，故排除A)。第二段末句提到，关于到底哪家超市是第一家一直存在争议，而非自助杂货店的想法存在争议，故排除C)。第三段第四句指出，在当时，超市可是销售领域的一场革命，而非在当下该想法也被证明具有革命性，故排除D)。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句提到，自助式杂货店这个想法最早起源于美国，故 答案为B）。",
+                "locate": "由题干中的the idea of a self-service grocery定位到第二段第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "第二段末句提到，人们达成共识，认为纽约的金库伦超市是第一家超市，而非自助杂货店的想法由金库伦超市提出，故排除A)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "第二段末句提到，关于到底哪家超市是第一家一直存在争议，而非自助杂货店的想法存在争议，故排除C)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "第三段第四句指出，在当时，超市可是销售领域的一场革命，而非在当下该想法也被证明具有革命性，故排除D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What did supermarkets do by adopting the Fordist factory approach?",
+              "options": {
+                "A": "They modernized traditional groceries in many ways.",
+                "B": "They introduced cutting-edge layout of their stores.",
+                "C": "They improved the quality of the food they sold.",
+                "D": "They revolutionized the distribution of goods."
+              },
+              "answer": "D",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的Fordist factory approach定位到第三段第三、四句。【精析】细节辨认题。定位句指出，超市模仿了福特主义工厂的理念，注重效率和标准化，并将其重新构想为购买食物的场所。尽管如今超市可能已不再具备前沿感，但在当时，超市可是销售领域的一场革命。由此可知，超市通过采用福特工厂的方法，将其应用到购买食物的场景中，由此改变了食物的销售方式，故 答案为D）。【避错】定位句只是指出超市模仿了福特工厂的模式，把它想象成购物的地方，改变了销售方式，而非超市通过模仿了福特工厂的模式，对传统杂货店进行了现代化改造，现代化改造是比改变食物的销售方式更为宽泛的概念，故排除A）。文中并未提到“它们采用了最先进的店面布局”和“改善了食品质量”，故排除B)和C)。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句指出，超市模仿了福特主义工厂的理念，注重效率和标准化，并将其重新构想为购买食物的场所。尽管如今超市可能已不再具备前沿感，但在当时，超市可是销售领域的一场革命。",
+                "locate": "由题干中的Fordist factory approach定位到第三段第三、四句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "定位句只是指出超市模仿了福特工厂的模式，把它想象成购物的地方，改变了销售方式，而非超市通过模仿了福特工厂的模式，对传统杂货店进行了现代化改造，现代化改造是比改变食物的销售方式更为宽泛的概念，故排除A）"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "文中并未提到“它们采用了最先进的店面布局”和“改善了食品质量”，故排除B)和C)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "文中并未提到“它们采用了最先进的店面布局”和“改善了食品质量”，故排除B)和C)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What is the typical supermarket layout intended to do?",
+              "options": {
+                "A": "Arouse customers' appetite to buy flowers, fruit and vegetables.",
+                "B": "Provide customers easy access to items they want to buy.",
+                "C": "Induce customers to make more unplanned purchases.",
+                "D": "Enable customers to have a more enjoyable shopping experience."
+              },
+              "answer": "C",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的typical supermarket layout intended to do定位到第四段。【精析】推理判断题。定位段指出，典型的超市布局会在前面设有鲜花、水果和蔬菜，唤起我们的食欲。将牛奶、鸡蛋等其他日常基本商品都放置在最内侧，顾客需要穿过尽可能多的区域才能购买到必须要买的日用品，从而在途中受到诱惑，增加更多的非计划购买，故 答案为C）。【避错】第四段第二句指出，超市通常将鲜花、水果和蔬菜放在前部以吸引顾客的注意，但这不是布局的主要目的。这样布局是为了在进入超市时，能给顾客带来一股新鲜感，而不是唤起顾客只购买鲜花、水果、蔬菜的欲望，故排除A）。第四段第三句指出，超市还将牛奶、鸡蛋等其他日常必需品摆放在最内侧，这样顾客需要穿过整个商店才能买到必需品，如果超市为客户提供方便，让他们买到想买的商品，应该把必需品放置在超市的人口处，由此可知，超市布局不是为了给客户提供方便，让他们买到想买的商品，故排除B）。第四段第三句提到，超市的布局是为了增加更多的非计划购买，而不是为了提供愉快的购物体验，故排除D。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位段指出，典型的超市布局会在前面设有鲜花、水果和蔬菜，唤起我们的食欲。将牛奶、鸡蛋等其他日常基本商品都放置在最内侧，顾客需要穿过尽可能多的区域才能购买到必须要买的日用品，从而在途中受到诱惑，增加更多的非计划购买，故 答案为C）。",
+                "locate": "由题干中的typical supermarket layout intended to do定位到第四段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "第四段第二句指出，超市通常将鲜花、水果和蔬菜放在前部以吸引顾客的注意，但这不是布局的主要目的。这样布局是为了在进入超市时，能给顾客带来一股新鲜感，而不是唤起顾客只购买鲜花、水果、蔬菜的欲望，故排除A）"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "第四段第三句指出，超市还将牛奶、鸡蛋等其他日常必需品摆放在最内侧，这样顾客需要穿过整个商店才能买到必需品，如果超市为客户提供方便，让他们买到想买的商品，应该把必需品放置在超市的人口处，由此可知，超市布局不是为了给客户提供方便，让他们买到想买的商品，故排除B）"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "第四段第三句提到，超市的布局是为了增加更多的非计划购买，而不是为了提供愉快的购物体验，故排除D"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What have people long feared about supermarkets?",
+              "options": {
+                "A": "They use tricky strategies to promote their business.",
+                "B": "They are going to replace the local groceries entirely.",
+                "C": "They apply corporate black magic to the goods on display.",
+                "D": "They take advantage of the weaknesses of women shoppers."
+              },
+              "answer": "A",
+              "evidencePara": 5,
+              "analysis": "【定位】由题干中的long feared about supermarkets定位到最后一段第二句。【精析】推理判断题。定位句指出，人们长期以来一直担心这种“分销革命”会利用企业的黑魔法来操纵他们的欲望。下一句以女性逛超市，经常漫无目的地排，随机购物为例，说明超市用策略增加入们的消费。由此可见，人们一直担心超市用策略推销自己的生意，故 答案为A)。【避错】文中并没有明确提到人们担心超市会完全取代当地杂货店，故排除B）。定位句指出，人们长期以来一直担心这种“分销革命”会利用企业的黑魔法来操纵他们的欲望，而非担心企业的黑魔法用在产品的展示上，故排除C)。文章末段提到了人们对超市的担忧，并以女性在超市购物为例进行说明，但没有明确提及超市利用女性顾客的弱点，故排除D)。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句指出，人们长期以来一直担心这种“分销革命”会利用企业的黑魔法来操纵他们的欲望。下一句以女性逛超市，经常漫无目的地排，随机购物为例，说明超市用策略增加入们的消费。",
+                "locate": "由题干中的long feared about supermarkets定位到最后一段第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "文中并没有明确提到人们担心超市会完全取代当地杂货店，故排除B）"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "定位句指出，人们长期以来一直担心这种“分销革命”会利用企业的黑魔法来操纵他们的欲望，而非担心企业的黑魔法用在产品的展示上，故排除C)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "文章末段提到了人们对超市的担忧，并以女性在超市购物为例进行说明，但没有明确提及超市利用女性顾客的弱点，故排除D)"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "The traditional school year, with three months of vacation every summer, was first implemented when America was an agricultural society and the summer months were needed for farm work. Since then, we've completely changed as a nation. Students no longer spend summers farming, but they aren't in school, either. The average American student receives 13 weeks off from school each calendar year-with about 11 of those during the summer. Few other countries have more than seven weeks off in a school calendar.",
+            "With the U.S. lagging behind other countries in academics, it's time to consider year-round schooling. One benefit of this change is that students will not fall victim to the \"summer slide,\" or the well-documented phenomenon where students forget some of the knowledge they have acquired when too much time is taken off from school. Decades of research shows that it can take from 8 to 13 weeks at the beginning of every school year for students to get back to where they were before the summer holiday.",
+            "But year-round schooling isn't just about academics. Teachers and students experience a closer relationship in year-round schools than they do in traditional schools and, in the absence of any long-term break, students do not feel detached from the school environment. These closer bonds and greater attachment pay off. Research shows that students in year-round schools are more self-confident and feel more positive about their schooling experience.",
+            "But don't kids need time to relax? Some childhood development experts believe that time off from school is vital to healthy development as kids are not designed to spend so much of their time inside classrooms and the summer break provides a perfect opportunity to get outside. The problem with this argument is that most children aren't playing outside or even spending time with other kids. While some children visit summer camps, most stay at home, watching TV or playing games on electronic devices, which hardly benefits them.",
+            "The U.S. has changed from a farming economy to a knowledge-and innovation-based economy, so it makes sense for the school year to change as well."
+          ],
+          "paragraphsZh": [
+            "传统的学年，每年夏天有三个月的假期，最初是在美国还是农业社会时实施的，夏季的几个月需要从事农场工作。从那时起，作为一个国家，我们完全改变了。学生们不再用暑假种地，但他们也不在学校。普通的美国学生每年都可以获得13周的假期，其中大约11周是在夏季。很少有其他国家每年会放超过7周的假期。",
+            "由于美国在学术上落后于其他国家，是时候考虑一下全年制学校教育了。这种改变的一个好处是，学生们不会成为“夏季滑坡”的受害者，这是一种有证据证明的现象，即当学生们离开学校的时间太长时，他们会忘记一些已经学过的知识。几十年的研究表明，每学年开始时，学生们可能需要8到13周的时间才能回到暑假前的状态。",
+            "但是全年制学校教育并不仅仅关于学术。相较于传统的学校，在全年制学校里，老师和学生会形成更密切的关系，并且，在没有任何长期假期的情况下，学生们不会感到与学校环境脱节。这种更为亲密的联系和更强的依恋是有益的。研究表明，全年制学校的学生们更加自信，对他们的校园体验有更积极的态度。",
+            "但是学生们不需要时间去放松吗？一些儿童发展专家认为，放假对孩子的健康发展至关重要，因为孩子们不适合在教室里花那么多时间，而暑假提供了一个外出的绝佳机会。这种观点的问题在于，大多数孩子都不出去玩，甚至不花时间和其他孩子在一起。虽然有些孩子参加夏令营，但大多数孩子待在家里看电视或玩电子游戏，这对他们几乎没有好处。",
+            "美国已经从农业国家转变为以知识和创新为基础的经济体，因此改变学年也是有意义的。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "Why did America's traditional school year have a three-month summer vacation?",
+              "options": {
+                "A": "Students needed to help with farm work.",
+                "B": "Students needed time to learn necessary farming skills.",
+                "C": "The agricultural society then attached less importance to academics.",
+                "D": "America lagged behind other countries in making a scientific school calendar."
+              },
+              "answer": "A",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的a three-month summer vacation定位到首段第一句。【精析】细节辨认题。定位句指出，传统的学年，每年夏天有三个月的假期，最初是在美国还是农业社会时实施的，夏季的几个月需要从事农场工作，故 答案为A)。【避错】文中未提及B)“学生们需要时间去学习必要的农业技能”、C)“当时的农业社会对学术不太重视”和D)“美国在制订科学的校历方面落后于其他国家”，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句指出，传统的学年，每年夏天有三个月的假期，最初是在美国还是农业社会时实施的，夏季的几个月需要从事农场工作，故 答案为A)。",
+                "locate": "由题干中的a three-month summer vacation定位到首段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What benefit will year-round schooling bring students in addition to improving their learning?",
+              "options": {
+                "A": "It will help them get back to where their lessons started.",
+                "B": "It will enable them to absorb what they have learned.",
+                "C": "It will familiarize them with the school environment.",
+                "D": "It will strengthen their relationship with teachers."
+              },
+              "answer": "D",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的benefit和year-round schooling定位到第三段首句。【精析】细节辨认题。第二段主要论述了全年制学校教育在学术方面的好处，第三段则补充说明其在其他方面的益处。第三段第二句中提到，相较于传统的学校，在全年制学校里，老师和学生会形成一种更为亲密的关系，故 答案为D。【避错】“它会帮助他们回到课程开始的地方”属于学术方面的好处，故排除A)。文中未提及“它会让他们吸收所学的知识”，故排除B)。第三段提到，在没有任何长期假期的情况下，学生们不会感到与学校环境脱节，这并不意味着“它会让他们熟悉学校环境”,故排除C)。",
+              "analysisStructured": {
+                "conclusion": "选 D：第二段主要论述了全年制学校教育在学术方面的好处，第三段则补充说明其在其他方面的益处。第三段第二句中提到，相较于传统的学校，在全年制学校里，老师和学生会形成一种更为亲密的关系，故 答案为D。",
+                "locate": "由题干中的benefit和year-round schooling定位到第三段首句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "“它会帮助他们回到课程开始的地方”属于学术方面的好处，故排除A)"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "文中未提及“它会让他们吸收所学的知识”，故排除B)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "第三段提到，在没有任何长期假期的情况下，学生们不会感到与学校环境脱节，这并不意味着“它会让他们熟悉学校环境”,故排除C)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What do some childhood development experts believe about the long summer vacation?",
+              "options": {
+                "A": "It meets students' need to study on their own.",
+                "B": "It enables students to learn about the outside world.",
+                "C": "It satisfies students' desire to stay longer at home.",
+                "D": "It contributes to students' healthy growth."
+              },
+              "answer": "D",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的childhood development experts定位到第四段第二句。【精析】细节辨认题。定位句指出，一些儿童发展专家认为，放假对孩子的健康发展至关重要，因为孩子们不适合在教室里花那么多时间，而暑假提供了一个外出的绝佳的机会，故 答案为D。【避错】文中未提及“它满足了学生独立学习的需求”，故排除A）。虽然定位句中提到了暑假可以提供一个外出的绝佳的机会，但最终目的是确保学生健康成长，而非了解外面的世界，故排除B)。第四段提及大部分学生会在暑期待在家里，但这是一种不好的现象，故排除C)。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句指出，一些儿童发展专家认为，放假对孩子的健康发展至关重要，因为孩子们不适合在教室里花那么多时间，而暑假提供了一个外出的绝佳的机会，故 答案为D。",
+                "locate": "由题干中的childhood development experts定位到第四段第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "文中未提及“它满足了学生独立学习的需求”，故排除A）"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "虽然定位句中提到了暑假可以提供一个外出的绝佳的机会，但最终目的是确保学生健康成长，而非了解外面的世界，故排除B)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "第四段提及大部分学生会在暑期待在家里，但这是一种不好的现象，故排除C)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What is the argument against the experts' idea of a long summer vacation?",
+              "options": {
+                "A": "It does little good to most students.",
+                "B": "It benefits few students playing outside.",
+                "C": "It leads students to neglect their studies.",
+                "D": "It makes students addicted to computer games."
+              },
+              "answer": "A",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的the argument against the experts'”idea定位到第四段第三、四句。【精析】细节辨认题。定位句指出，这种观点的问题在于，大多数孩子都不出去玩，甚至不花时间和其他孩子在一起。虽然有些孩子参加夏令营，但大多数孩子待在家里看电视或玩电子游戏，这对他们几乎没有好处。因此，答案为A)。【避错】“它有利于极少的在户外玩耍的孩子”是支持专家观点的论据，与题干不符，故排除B)。“它导致学生忽略学业”和“它让学生沉迷于电脑游戏”是对定位段中“大多数孩子待在家里看电视或玩电子游戏”的过度推断，故排除C)和D)。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句指出，这种观点的问题在于，大多数孩子都不出去玩，甚至不花时间和其他孩子在一起。虽然有些孩子参加夏令营，但大多数孩子待在家里看电视或玩电子游戏，这对他们几乎没有好处。",
+                "locate": "由题干中的the argument against the experts'”idea定位到第四段第三、四句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "“它有利于极少的在户外玩耍的孩子”是支持专家观点的论据，与题干不符，故排除B)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "偷换概念",
+                    "reason": "“它导致学生忽略学业”和“它让学生沉迷于电脑游戏”是对定位段中“大多数孩子待在家里看电视或玩电子游戏”的过度推断，故排除C)和D)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "偷换概念",
+                    "reason": "“它导致学生忽略学业”和“它让学生沉迷于电脑游戏”是对定位段中“大多数孩子待在家里看电视或玩电子游戏”的过度推断，故排除C)和D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What does the author think of the traditional school year in the U.S. today?",
+              "options": {
+                "A": "Well-grounded.",
+                "B": "Culture-bound.",
+                "C": "Outdated.",
+                "D": "Welcomed."
+              },
+              "answer": "C",
+              "evidencePara": 5,
+              "analysis": "【定位】由题干中的the traditional school year in the U.S.today和题文同序原则定位到最后一段。【精析】观点态度题。定位段指出，美国已经从农业国家转变为以知识和创新为基础的经济体，因此改变学年也是有意义的。言外之意是传统学年的设置是过时的，故 答案为C)。【避错】文中未提及A)“有充分依据的”、B）“受文化限制的”和D)“受欢迎的”，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：观点态度题。定位段指出，美国已经从农业国家转变为以知识和创新为基础的经济体，因此改变学年也是有意义的。",
+                "locate": "由题干中的the traditional school year in the U.S.today和题文同序原则定位到最后一段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "改革开放40多年以来,中国政府对高等教育越来越重视,高等教育已经进入稳步发展阶段。高校学生总数已接近4,700万人,位居世界第一。随着我国经济的快速发展,人民生活水平不断提高,越来越多的人渴望接受高等教育。我国高校的数量和学科专业持续增加,招生人数逐年上升,教学质量也在不断改进,为更多年轻人创造了接受高等教育的机会。",
+    "referenceEn": "Formorethan40yearssince the reform and opening up policy was adopted，theChinese government has attached more and more importance tohigher education, which has entered a stage of steady development. The total number of university students has reached nearly 47 million, ranking first in the world. With the rapid development of China's economy and the, continuous improvement of Chinese people's living standards, an increasing number of people are eager to receive higher education. The number of universities and disciplines in China have been on the increase, the number of enrollments is rising year by year, and the teaching quality is improving, creating opportunities for more young people to receive higher education.",
+    "keyPhrases": [
+      "学术成就 academic achievement",
+      "学术研究 academic research",
+      "学士学位 bachelor'sdegree",
+      "硕士学位 master'sdegree",
+      "学分 credit",
+      "课程表 classschedule",
+      "研讨会 seminar",
+      "学科领域 disciplinaryfield",
+      "课堂互动 classroom interaction"
+    ],
+    "analysis": "1.第一句中，由“已经”可知，本句时态应用现在完成时。“改革开放40多年以来”可处理为被动语态，即For more than4oyearssincethereformand opening up policy was adopted,也可译为 Since the adoption of the reform and opening up policy more than 40 years ago。第二、三分句均包含“高等教育”一词，可以将第二个分句作为主句，用which引导非限制性定语从句，指代第三个分句中的“高等教育”；“越来越重视”可译为2.第二句较短，可以将第一个分句作为主句，将第二个分句处理为现在分词结构作伴随状语。“高校学生”可译为-university/college students；“4，700万”可译为47million，翻译时要注意数词表达的准确性；“位居世界第一”可译为 ranking first in the world/topping the world。3.第三句的内容是对客观事实的陈述，因此时态应用一般现在时。“随着我国经济的快速发展，人民生活水平不断提高”可处理为with复合结构。“经济的快速发展”具有名词词性，所以在翻译其并列内容“人民生活水平不断提高”时，可进行名词化处理，即the continuous improvement of Chinese people's living standards;“越来越多的”可译为 an increasing number of/more and more.4.第四句较长，可以将前三个分句处理为并列句,最后一个分句处理为现在分词结构作伴随状语。“我国高校的数量和学科专业”可译为The number of universities and disciplines；持续增加可译为have been on the increase。“招生人数逐年上升”可直译为the number of enrollments is rising year by year，也可用 students 作主语，即 more and more students are enrolled year by year。“为更多年轻人创造了接受高等教育的机会”可直译为creating opportunities for more young people to receive higher education。"
+  }
+}

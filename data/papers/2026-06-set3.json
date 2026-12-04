@@ -1,0 +1,2377 @@
+{
+  "id": "2026-06-set3",
+  "title": "2026年6月英语四级真题（第3套）",
+  "year": 2026,
+  "month": 6,
+  "set": 3,
+  "audioPath": "audio/2026-06-set2.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "Suppose you are invited to put forward a proposal to the university on how to make studentsf campus life easier. You are now to write an essay to make your proposal. You will have 30 minutes to write the essay. You should write at least 120 words but not more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "Recently, thetopic of how to make students' campus life easier has been brought into the limelight. @ From my perspective, three practical measures can be taken to achieve this goal.\n\nFirstly, I suggest that the university optimize the campus are usually located far from dormitories, wasting plenty of commuting time. If the university introduces free shuttle buses, this problem will be solved effectively. Secondly, it is high time to integrate scattered campus services into a unified digital platform.\n\nCurrently, students have to switch between multiple apps when registering for courses, taking leave, and paying fees. Thus, a one-stop online platform will reduce unnecessary trouble. Finally, the school needs to set up a tutorial center to offer academic assistance, which will relieve study pressure. In this way, students can easily ask teachers for help or join study groups.\n\nAll in all, a good university ought to remove meaningless obstacles, making students' campus life more convenient and pleasant. ③Therefore, I strongly recommend that the university take these measures.",
+    "sampleTranslation": "最近,如何让学生的校园生活更加轻松这一话题备受关注。①在我看来，要实现这一目标，可以采取以下三项切实可行的举措。首先，我建议学校优化校内交通系统。②众所周知，教学楼与宿舍普遍距离较远，浪费了大量的通勤时间。如果学校引入免费的班车，该问题便能得到有效解决。其次，是时候将分散的校园服务整合至统一的数字化平台了。如今，学生办理注册课程、请假、缴费业务时，需要在多个应用程序之间来回切换。因此，搭建一站式线上平台能够减少不必要的麻烦。最后，学校需要设立一个辅导中心提供学业帮扶，这将缓解学业压力。如此一来，学生可以轻松向老师求助或加入学习小组。总而言之，一所优秀的高校应当扫清无意义的阻碍，让学生的校园生活更加便捷、舒心。③因此，我强烈建议校方推行",
+    "scoringPoints": [
+      "作文围绕“如何使学生的校园生活更轻松”展开论述。首段交代学校面向学生征集优化校园生活的建议，同时",
+      "引出下文三项针对性改进措施。主体段分点提出具体优化建议：一是针对教学楼与宿舍距离较远、通勤耗时的问",
+      "题，建议增设免费班车，完善校内交通配套；二是针对多平台办事烦琐的问题，建议搭建一站式在线服务平台；三是",
+      "针对学生缺少稳定学业帮扶渠道的问题，建议设立辅导中心。最后一段重申扫清无意义阻碍、完善校园生活配套十",
+      "分必要的核心观点，以呼吁式语句收尾，倡导校方落实文中提出的各项改进措施，首尾立场呼应，文章结构完整。",
+      "范文&译文·"
+    ],
+    "usefulExpressions": [
+      "commutingtime 通勤时间",
+      "shuttlebus 通勤班车",
+      "online platform 在线平台",
+      "tutorialcenter 辅导中心"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter On Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              154.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A 104-year-old woman is selling the house she has lived in since she was two years old. [1JNancy Gifford was born months after the end of the First World War and spent 102 years living in her three-bedroom house in the Somerset Village of Street. She is now putting it on the market, having lived in it through the Second World War and the invention of television. Her family bought the house for 200 pounds in 1921. And it is now priced at some 170,000 pounds. According to the Bank of England's inflation calculator, 200 pounds in 1921 would be worth 7,750 pounds today. According to the estate agent, the house was built in 1882 and originally featured a well for the entire road. Except for some changes in the toilet and wash area, much of the house remains the same. Mrs Gifford is selling the house and moving to a nursing home in nearby Glastonbury because of her health.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What does the news report sayaboutNancyGifford?",
+                "options": {
+                  "A": "She was born months after the end of World War I.",
+                  "B": "She has been living in her house throughout her life.",
+                  "C": "She suffered a great deal during the Second World War.",
+                  "D": "She is a 102-year-old woman living in Somerset Village"
+                },
+                "answer": "A",
+                "analysis": "答案为A)。句[1]提到,南希·吉福德出生于第一次世界大战结束数月之后。A项对应录音内容，故为答案。其中was born months after the end of为录音原词复现，World War I对应录音中的the First World War。【干扰项排除】录音开头提到南希·吉福德正在出售她从两岁起就一直居住的房子，而非一生都住在这栋房子里，故排除B）项；录音只提到南希·吉福德在这栋房子里经历了第二次世界大战（having lived in it through the Second World War），但并未提及她在第二次世界大战期间遭受了很多苦难，C)项属于无中生有，故排除；D)项中的102年是南希·吉福德在房子里居住的时长，且录音开头点明她是104岁（A 104-year-old woman）,D）项与录音内容不符，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：句[1]提到,南希·吉福德出生于第一次世界大战结束数月之后。A项对应录音内容，故为答案。",
+                  "locate": "听力原文关键句（Q1 对应处）",
+                  "stemZh": "关于南希·吉福德，新闻报道中提到了什么？",
+                  "paraphrases": [
+                    {
+                      "source": "the First World War",
+                      "target": "World War I",
+                      "note": "同义替换"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "与原文相反",
+                      "reason": "录音开头提到南希·吉福德正在出售她从两岁起就一直居住的房子，而非一生都住在这栋房子里，故排除B）项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "录音只提到南希·吉福德在这栋房子里经历了第二次世界大战（having lived in it through the Second World War），但并未提及她在第二次世界大战期间遭受了很多苦难，C)项属于无中生有，故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "与原文相反",
+                      "reason": "D)项中的102年是南希·吉福德在房子里居住的时长，且录音开头点明她是104岁（A 104-year-old woman）,D）项与录音内容不符，故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "WhyisMrsGifford selling the house?",
+                "options": {
+                  "A": "She has been persuaded by the estate agent.",
+                  "B": "She needs the money badly for her health.",
+                  "C": "She is leaving Glastonbury Village",
+                  "D": "She is moving to a nursing home."
+                },
+                "answer": "D",
+                "analysis": "答案为D)。句[2]提到，吉福德夫人打算卖掉房子，搬到附近格拉斯顿伯里的一家养老院，原因是她的身体状况不佳。D)项是对录音中moving to a nursing home的原词复现,故为答案。【干扰项排除】录音未提及房产经纪人劝她卖房，故排除A)项；录音只提到健康问题是她搬家的原因，但未提及她因为健康问题而急需用钱，B)项属于过度解读，故排除；格拉斯顿伯里是养老院所在地，她是搬去这里，而非离开，C)项与录音内容相，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：句[2]提到，吉福德夫人打算卖掉房子，搬到附近格拉斯顿伯里的一家养老院，原因是她的身体状况不佳。D)项是对录音中moving to a nursing home的原词复现,故为答案。",
+                  "locate": "听力原文关键句（Q2 对应处）",
+                  "stemZh": "吉福德夫人为何要出售这栋房子？",
+                  "paraphrases": [
+                    {
+                      "source": "moving to a nursing home",
+                      "target": "选项 D",
+                      "note": "原词复现"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "录音未提及房产经纪人劝她卖房，故排除A)项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "录音只提到健康问题是她搬家的原因，但未提及她因为健康问题而急需用钱，B)项属于过度解读，故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "与原文相反",
+                      "reason": "格拉斯顿伯里是养老院所在地，她是搬去这里，而非离开，C)项与录音内容相，故排除"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              154.8,
+              265.0
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "The navy rescued a man who survived 24 days floating in the sea on a boat by eating tomato sauce and vegetable powder. The man, 47, wrote the word HELP in English on the boat, which was key to his rescue. The man told authorities that his experience began in December when currents swept the sailboat out to sea while he was making repairs. To survive, the man collected rainwater with a cloth. He had to constantly remove water from the boat to prevent it from sinking. He also tried to light a fire to send a distress signal without success. Finally, a plane passed by and he signaled with a mirror. He said the navy told him that he was spotted when the plane passed again. The sailboat was abandoned at sea when the man was picked up by a nearby merchant ship. He was found in good health but had lost weight.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3,
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What does the news report say was key to the man's rescue?",
+                "options": {
+                  "A": "The navy's timely arrival.",
+                  "B": "His rich sailing experience",
+                  "C": "The word HELP written on the boat.",
+                  "D": "His use of a mirror to send a signal."
+                },
+                "answer": "C",
+                "analysis": "答案为C)。句[3]提到，这名47岁男子在船上写下了英文单词“HELP”,这成为他获救的关键。C)项是对录音中wrote the word HELP in English on the boat的同义转述，故为答案。【干扰项排除】海军是最终实施救援的一方，但录音并未说海军及时抵达是男子获救的关键，故排除A)项；录音未提及男子有丰富的航海经验，故排除B）项；利用镜子发出信号是男子中途尝试的求救手段，但这只是辅助行为，不是他获救的关键，故排除D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：句[3]提到，这名47岁男子在船上写下了英文单词“HELP”,这成为他获救的关键。C)项是对录音中wrote the word HELP in English on the boat的同义转述，故为答案。",
+                  "locate": "听力原文关键句（Q3 对应处）",
+                  "stemZh": "新闻报道称，什么对该男子的获救起到了关键作用？",
+                  "paraphrases": [
+                    {
+                      "source": "wrote the word HELP in English on the boat",
+                      "target": "选项 C",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "海军是最终实施救援的一方，但录音并未说海军及时抵达是男子获救的关键，故排除A)项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "录音未提及男子有丰富的航海经验，故排除B）项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "片面/答非所问",
+                      "reason": "利用镜子发出信号是男子中途尝试的求救手段，但这只是辅助行为，不是他获救的关键，故排除D)项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What do we learn about the man when he was rescued?",
+                "options": {
+                  "A": "He lost all consciousness.",
+                  "B": "He was in good condition.",
+                  "C": "He was too distressed to pick himself up.",
+                  "D": "He entirely abandoned himself to despair."
+                },
+                "answer": "B",
+                "analysis": "答案为B)。句[4]提到,他被发现时健康状况良好,但体重减轻了。B)项是对录音中was found in good health的同义转述，故为答案。【干扰项排除】录音未提及他失去意识以及悲痛消沉,A)项和C)项属于无中生有，故均排除；录音提到男子尝试多种求救方法：在船上写下英文单词HELP（wrote the word“HELP”in English on the boat）、用布收集雨水（collected rainwater with a cloth）、生火发出求救信号（light a fire to send a distress signal）以及用镜子发出信号（signaled with a mirror）,这一系列自救行为表明他并非陷人绝望，故排除D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：句[4]提到,他被发现时健康状况良好,但体重减轻了。B)项是对录音中was found in good health的同义转述，故为答案。",
+                  "locate": "听力原文关键句（Q4 对应处）",
+                  "stemZh": "我们可以了解到这名男子获救时的什么信息？",
+                  "paraphrases": [
+                    {
+                      "source": "was found in good health",
+                      "target": "选项 B",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "录音未提及他失去意识以及悲痛消沉,A)项和C)项属于无中生有，故均排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "录音未提及他失去意识以及悲痛消沉,A)项和C)项属于无中生有，故均排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "与原文相反",
+                      "reason": "录音提到男子尝试多种求救方法：在船上写下英文单词HELP（wrote the word“HELP”in English on the boat）、用布收集雨水（collected rainwater with a cloth）、生火发出求救信号（light a fire to send a distress signal）以及用镜子发出信号（signaled with a mirror）,这一系列自救行为表明他并非陷人绝望，故排除D)项"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              265.0,
+              415.1
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "The board of Denver public schools is set to close several elementary and middle schools to make up for a decreased budget caused by declining enrollment. The specific schools will be announced in the coming days, a district spokesperson said. The school board approved criteria to close schools with fewer than 215 students, as well as schools with fewer than 275 students and a projected decline in enrollment. In the next three years, the district expects to enroll 3,000 fewer elementary and middle school students, it said. 3,000 students may not seem like that many students, but to a budget where you're receiving per-pupil funding, that's about 36 million dollars, district spokesperson Scott Bribble said. \" We know that there are impacts and it's heartbreaking and difficult work, [7jbut in order for the district to stay out of debt, it's a step that needs to be taken,\" he said. The district said the decreased budget means it cannot provide the same mental health supports, social and emotional services or specialized programming to schools with lower enrollments.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  6
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What do we learn about the elementary and middle schools to be closed in Denver?",
+                "options": {
+                  "A": "Their efforts to provide social services have been ignored.",
+                  "B": "They have been criticized by the Denver school board.",
+                  "C": "They have taken various steps to get more funding.",
+                  "D": "Their enrollment has been on a noticeable decline."
+                },
+                "answer": "D",
+                "analysis": "答案为D)。句[5]提到,丹佛公立学校董事会计划关闭几所小学和中学,以弥补因入学人数下降而导致的预算减少。由此可知,丹佛将要关闭的小学和中学的人学人数已出现下降趋势。D)项是对录音中declining enrollment的同义转述，故为答案。【干扰项排除】录音提到的是预算减少意味着无法再提供同样的心理健康支持、社交和情感服务（the decreased budget means it cannot provide the same mental health supports, social and emotional services）,并非学校为提供社会服务所做的努力被忽视了,故排除A)项;B)项和C)项在录音中均未提及,故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：句[5]提到,丹佛公立学校董事会计划关闭几所小学和中学,以弥补因入学人数下降而导致的预算减少。由此可知,丹佛将要关闭的小学和中学的人学人数已出现下降趋势。",
+                  "locate": "听力原文关键句（Q5 对应处）",
+                  "stemZh": "关于在丹佛将要关闭的小学和中学，我们了解到了什么？",
+                  "paraphrases": [
+                    {
+                      "source": "declining enrollment",
+                      "target": "选项 D",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "与原文相反",
+                      "reason": "录音提到的是预算减少意味着无法再提供同样的心理健康支持、社交和情感服务（the decreased budget means it cannot provide the same mental health supports, social and emotional services）,并非学校为提供社会服务所做的努力被忽视了,故排除A)项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "B)项和C)项在录音中均未提及,故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "B)项和C)项在录音中均未提及,故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What does the Denver district expect to do in the next three years?",
+                "options": {
+                  "A": "Approve criteria for closing schools with decreased funding.",
+                  "B": "Enroll 3,000 fewer elementary and middle school students.",
+                  "C": "Decide which elementary and middle schools to close.",
+                  "D": "Alter its per-pupil funding policy on a rational basis."
+                },
+                "answer": "B",
+                "analysis": "答案为B)。句[6]提到,该校区表示,在未来三年内,预计小学和中学的入学人数将减少3000人。B）项是对录音中enroll 3 000 fewer elementary and middle school students的原词复现，故为答案。【干扰项排除】录音中提到学校董事会通过了关闭学校的标准（The school board approved criteria to close schools）,这是已经发生了的事情，而非未来三年内会发生，A)项时间范围错误，故排除；录音中明确提到具体关停学校名单会在未来几天公布（The specific schools will be announced in the coming days），而不是未来三年才决",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：句[6]提到,该校区表示,在未来三年内,预计小学和中学的入学人数将减少3000人。B）项是对录音中enroll 3 000 fewer elementary and middle school students的原词复现，故为答案。",
+                  "locate": "听力原文关键句（Q6 对应处）",
+                  "stemZh": "丹佛校区预计在未来三年内会怎样?",
+                  "paraphrases": [
+                    {
+                      "source": "enroll 3 000 fewer elementary and middle school students",
+                      "target": "选项 B",
+                      "note": "原词复现"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "与原文相反",
+                      "reason": "录音中提到学校董事会通过了关闭学校的标准（The school board approved criteria to close schools）,这是已经发生了的事情，而非未来三年内会发生，A)项时间范围错误，故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "Why are some schools in Denver to be closed according to the district spokesperson?",
+                "options": {
+                  "A": "To enable the district to remain competitive.",
+                  "B": "To avoid a negative impact on its economy.",
+                  "C": "To keep the district free of debt",
+                  "D": "To obtain the expected funding"
+                },
+                "answer": "C",
+                "analysis": "答案为C)。录音开头提到了丹佛校区计划关闭一些小学和中学,其后丹佛校区发言人在句[7]明确提到,为了让校区不陷入债务,这是必须采取的一步。必须采取的一步（a step that needs to be taken）即关闭一些学校。由此可知,C)项是对录音中in order for the district to stay out of debt的同义转述，故为答案。【干扰项排除】“让校区保持竞争力”和“当地经济”在录音中均未提及，故排除A)项和B)项；录音表明生源减少会导致拔款变少，“获取预期的经费”与录音逻辑相反，故排除D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：录音开头提到了丹佛校区计划关闭一些小学和中学,其后丹佛校区发言人在句[7]明确提到,为了让校区不陷入债务,这是必须采取的一步。必须采取的一步（a step that needs to be taken）即关闭一些学校。",
+                  "locate": "听力原文开头",
+                  "stemZh": "根据校区发言人的说法，丹佛的一些学校为什么要关闭？",
+                  "paraphrases": [
+                    {
+                      "source": "in order for the district to stay out of debt",
+                      "target": "选项 C",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "“让校区保持竞争力”和“当地经济”在录音中均未提及，故排除A)项和B)项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "“让校区保持竞争力”和“当地经济”在录音中均未提及，故排除A)项和B)项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "与原文相反",
+                      "reason": "录音表明生源减少会导致拔款变少，“获取预期的经费”与录音逻辑相反，故排除D)项"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter On Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              415.1,
+              621.1
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Good afternoon, Theater Bookings International. My name's Philip. How may I help you today?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Oh, good afternoon. My name is Helen. [ 8jI've been trying to book tickets for the musical Cats in London on the evening of May the 28th. But I can't get the computer to accept my card payment. I've tried three times, but it just doesn't want to take it.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "That's okay, madam. I can book it and take the payment over the phone if that's not a problem for you.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "That would be wonderful. I'm not very good with computers. [9jMy husband usually does all of these things, but he is in Italy on a business trip until next Thursday. And I know how quickly these things can sell out.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "They do indeed, madam. Firstly, can you confirm that it's the performance of Cats on May the 28th at the Lion Theatre in London at 7:30 p.m?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Yes, that's the one and I will need two tickets, please, not too close to the front.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Actually, all the tickets at the front are already sold out anyway, but I can offer you two upstairs near the middle. I assume that you don't want to be too high up.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Oh, my goodness, no. [11jI'm scared of heights, and you can never see anything if you are too high up anyway.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "No problem, madam. I'll reserve those for you now. And all we need after that is the details of your card number and your forename, and then we are done.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "Why does the woman call the man?",
+                "options": {
+                  "A": "To book tickets for a musical.",
+                  "B": "To enquire about the price of cats.",
+                  "C": "To pay for her afternoon flight to London.",
+                  "D": "To have her personal computer repaired."
+                },
+                "answer": "A",
+                "analysis": "答案为A)。女士在句[8]中提到,她一直在试着预订伦敦音乐剧《猫》在5月28日晚上的门票，但电脑就是不接受她的银行卡付款。她已经试了三次了，但就是不能扣款。由此可知，女士订票失败，给男士打电话是为了预定一场音乐剧的门票。A)项是对录音中to book tickets for the musical Cats的同义转述,故为答案。【干扰项排除】 Cats是音乐剧的名称,不是动物猫咪,B)项曲解了单词在录音中的含义,故排除；录音未提及女士飞往伦敦的航班，故排除C)项；女士的电脑只是支付失败，录音中未提及找人修理她的个人电脑，故排除D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：女士在句[8]中提到,她一直在试着预订伦敦音乐剧《猫》在5月28日晚上的门票，但电脑就是不接受她的银行卡付款。她已经试了三次了，但就是不能扣款。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "?女士为什么给男士打电话？",
+                  "paraphrases": [
+                    {
+                      "source": "to book tickets for the musical Cats",
+                      "target": "选项 A",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "C",
+                      "tag": "干扰项",
+                      "reason": "Cats是音乐剧的名称,不是动物猫咪,B)项曲解了单词在录音中的含义,故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "女士的电脑只是支付失败，录音中未提及找人修理她的个人电脑，故排除D)项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "What do we learn about the woman'shusband?",
+                "options": {
+                  "A": "He frequents the Lion Theatre.",
+                  "B": "He knows how to sell things well.",
+                  "C": "He is a computer science expert.",
+                  "D": "He is away on a business trip."
+                },
+                "answer": "D",
+                "analysis": "答案为D)。女士在句[9]提到,这些事情通常都是她丈夫做的,但他现在在意大利出差，下周四才回来。D)项是对录音中he is in Italy on a business trip的同义转述,故为答案。【干扰项排除】A)项和C)项在录音中均未提及,故排除;B)项是根据录音中女士提到的And I know how东西,故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：女士在句[9]提到,这些事情通常都是她丈夫做的,但他现在在意大利出差，下周四才回来。D)项是对录音中he is in Italy on a business trip的同义转述,故为答案。",
+                  "locate": "听力原文关键句（Q9 对应处）",
+                  "stemZh": "关于女士的丈夫，我们可以了解到什么？",
+                  "paraphrases": [
+                    {
+                      "source": "he is in Italy on a business trip",
+                      "target": "选项 D",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "A)项和C)项在录音中均未提及,故排除"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "B)项是根据录音中女士提到的And I know how东西,故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "A)项和C)项在录音中均未提及,故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "What does the man say about the tickets at the front?",
+                "options": {
+                  "A": "They are sold at a discount.",
+                  "B": "They are in low demand",
+                  "C": "They are no longer available.",
+                  "D": "They are not too expensive."
+                },
+                "answer": "C",
+                "analysis": "答案为C)。句[10]明确提到,前排的所有票都已经卖完了。C)项是对录音内容的同义转述,故为答案。其中no longer available对应录音中的sold out。【干扰项排除】录音未提及前排的票是否打折以及价格高低，故排除A)项和D)项；前排的票全部卖完，说明需求很高,B)项表述与录音相反,故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：句[10]明确提到,前排的所有票都已经卖完了。C)项是对录音内容的同义转述,故为答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "关于前排的票,男士提到了什么？",
+                  "paraphrases": [
+                    {
+                      "source": "sold out",
+                      "target": "no longer available",
+                      "note": "同义替换"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "录音未提及前排的票是否打折以及价格高低，故排除A)项和D)项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "与原文相反",
+                      "reason": "前排的票全部卖完，说明需求很高,B)项表述与录音相反,故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "录音未提及前排的票是否打折以及价格高低，故排除A)项和D)项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "What does the woman say she is scared of?",
+                "options": {
+                  "A": "Heights.",
+                  "B": "Circus.",
+                  "C": "Wild animals.",
+                  "D": "Dark nights."
+                },
+                "answer": "A",
+                "analysis": "各 答案为A)。女士在句[11]中明确提到她害怕高处。A)项是录音中heights的原词复现,故为答案。【干扰项排除】录音未提及马戏团、野生动物以及漆黑的夜晚，故排除B)项、C)项和D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：各 答案为A)。女士在句[11]中明确提到她害怕高处。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "女士说她害怕什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "录音未提及马戏团、野生动物以及漆黑的夜晚，故排除B)项、C)项和D)项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "录音未提及马戏团、野生动物以及漆黑的夜晚，故排除B)项、C)项和D)项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "录音未提及马戏团、野生动物以及漆黑的夜晚，故排除B)项、C)项和D)项"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              621.1,
+              801.9
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Hi, John. Why haven't you answered my text messages lately?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Oh, I didn't know you had sent any. I turned off my phone almost a week ago and haven't turned it back on since then.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Why would you do something like that when our phones make our lives so much more convenient?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "[ 13J Well, I downloaded an app that recorded how much time I spent on my phone, and I was shocked to realize I was using my phone an average of eight hours a day. And on my worst day, I used it for twelve hours.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Were you addicted to mobile phone games? I had a friend who was, and he sometimes played them all day and into the night.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "No, my problem was I was spending too much time on social media, messaging friends, and commenting on other people's posts.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "I do all of that too, as well as shopping online, and paying for everything with my phone. That is really why I don't see how anyone could live without a mobile phone. How do you buy things or communicate with your friends?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Since I've stopped using my phone, I go to physical stores and pay in cash. I've actually met friends for meals at cafes and restaurants.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "[15JThat's great for you. But my friends and family don't live in this city, so we can't see each other often. And I don't have any choice but to chat with them online.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "Why hasn't the man answered the woman's text messages lately?",
+                "options": {
+                  "A": "He finds it bothersome to reply.",
+                  "B": "He has switched off his phone.",
+                  "C": "He hasn't got the time to text back.",
+                  "D": "He doesn't know how to respond."
+                },
+                "answer": "B",
+                "analysis": "答案为B)。句[12-1]中,女士问男士最近为什么一直不回她的短信。男士在句[12-2]中回答道：“我差不多一周前就把手机关机了，从那以后就一直没再开机。”由此可知，B）项是对录音内容的同义转述，其中switched off对应录音中的turned off,故为答案。【干扰项排除】A)项和C)项在录音中均未提及,故排除；男士是没看到短信，而不是不知道如何回复，故排除D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：句[12-1]中,女士问男士最近为什么一直不回她的短信。男士在句[12-2]中回答道：“我差不多一周前就把手机关机了，从那以后就一直没再开机。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "这位男士最近为什么没有回复这位女士的短信？",
+                  "paraphrases": [
+                    {
+                      "source": "turned off",
+                      "target": "switched off",
+                      "note": "同义替换"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "A)项和C)项在录音中均未提及,故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "A)项和C)项在录音中均未提及,故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "与原文相反",
+                      "reason": "男士是没看到短信，而不是不知道如何回复，故排除D)项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What was the man shocked to realize after he downloaded the app?",
+                "options": {
+                  "A": "His lack of sufficient sleep at night.",
+                  "B": "His addiction to mobile phone games.",
+                  "C": "His excessive use of the mobile phone",
+                  "D": "His high frequency of surfing the net."
+                },
+                "answer": "C",
+                "analysis": "答案为C)。男士在句[13]中提到,他下载了一个应用,能记录他在手机上花了多少时间,然后他震惊地意识到，他平均每天使用手机长达八个小时。最糟糕的一天是他使用了十二个小时。由此可知，男士震惊地意识到他过度使用手机。C)项是对录音内容的正确推断,故为答案。【干扰项排除】录音未提及男士的夜间睡眠情况，故排除A)项；录音中，男士明确否定自己沉迷于手机游戏，B)项与录音内容相悸，故排除；让男士震惊的是他使用手机的时长，而非上网频率，故排除D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：男士在句[13]中提到,他下载了一个应用,能记录他在手机上花了多少时间,然后他震惊地意识到，他平均每天使用手机长达八个小时。最糟糕的一天是他使用了十二个小时。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "这位男士下载了应用之后，震惊地意识到了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "录音未提及男士的夜间睡眠情况，故排除A)项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "录音中，男士明确否定自己沉迷于手机游戏，B)项与录音内容相悸，故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "与原文相反",
+                      "reason": "让男士震惊的是他使用手机的时长，而非上网频率，故排除D)项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "Whatdidthemanspendmuchtimedoingwithhisphone?",
+                "options": {
+                  "A": "Shopping online and paying for his purchases",
+                  "B": "Communicating with friends on social media.",
+                  "C": "Exploring whatever content to his liking.",
+                  "D": "Sharing and posting pictures and videos."
+                },
+                "answer": "B",
+                "analysis": "答案为B)。句[14]提到,男士花了太多时间在社交媒体上,给朋友发消息，以及评论别人的帖子。B）项是对录音内容的同义转述，故为答案。其中Communicating with friends对应录音中的messaging friends on social media为原词复现。【干扰项排除】网上购物和线上付款是女士的行为，与男士无关，A)项混淆主体，故排除；C)项和D)项在录音中均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：句[14]提到,男士花了太多时间在社交媒体上,给朋友发消息，以及评论别人的帖子。B）项是对录音内容的同义转述，故为答案。",
+                  "locate": "听力原文关键句（Q14 对应处）",
+                  "stemZh": "男士在手机上花费很多时间做什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "偷换概念",
+                      "reason": "网上购物和线上付款是女士的行为，与男士无关，A)项混淆主体，故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "C)项和D)项在录音中均未提及，故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "C)项和D)项在录音中均未提及，故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "Why does the woman say she has to use her mobile phone?",
+                "options": {
+                  "A": "She prefers chatting with others online to meeting them.",
+                  "B": "There are few physical stores near where she lives.",
+                  "C": "Ordering meals online is a great convenience to her.",
+                  "D": "She needs to talk with her friends and family far away."
+                },
+                "answer": "D",
+                "analysis": "答案为D)。女士在句[15]中说道：“那对你来说挺好的。但我的朋友和家人都不住在这个城市，所以我们没法经常见面。我别无选择，只能和他们在线聊天。”由此可知，女士需要使用手机与朋友和家人聊天。D）项是对录音内容的概述，故为答案。【干扰项排除】女士并未提到自己更喜欢线下见面还是在线上聊天，故排除A)项；“实体店”和“线上点餐”在录音中均未提及,故排除B)项和C)项",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：女士在句[15]中说道：“那对你来说挺好的。但我的朋友和家人都不住在这个城市，所以我们没法经常见面。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "女士为什么说她不得不使用手机？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "女士并未提到自己更喜欢线下见面还是在线上聊天，故排除A)项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "“实体店”和“线上点餐”在录音中均未提及,故排除B)项和C)项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "“实体店”和“线上点餐”在录音中均未提及,故排除B)项和C)项"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              801.9,
+              1018.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "If US workers want to switch jobs, they'd better do it now. Last year, job switchers earned far higher wage increases than those staying in their jobs, but the gap is now closing.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "A three-month moving average of annual wage increases from the Atlanta Federal Reserve Bank's wage tracker shows that US job switchers got the highest wage increase last July, when the measure touched 8.5 percent. Since then, it has gone up and down, and has been going steadily down since November. The gap in wage gains between people who switched jobs and those who stayed in their jobs is now closing. On average, people who changed jobs have almost always gotten better pay raises than those who stayed, but in the past the difference was usually around one percentage point. In July, though, the gap widened to 2.6 percentage points. But now wage growth is slowing down for everyone, and job switchers are getting smaller wage bumps in their new jobs. At the moment, those who change jobs get an average 7.3% raise every year, while those who stay get a 5.4% raise. That suggests the demand for workers has reached or is at least nearing its peak. The labor market is likely cooling, because even a shortage of workers isn't overcoming the historic imbalance between employers and employees in the US: the volume of income that workers take home as a proportion of what the US economy produces is still falling.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What does the passage say about the gap in wage gains between job switchers and those who stay in their jobs?",
+                "options": {
+                  "A": "It is now narrowing.",
+                  "B": "It keeps increasing.",
+                  "C": "It has remained huge.",
+                  "D": "It will soon disappear."
+                },
+                "answer": "A",
+                "analysis": "答案为A)。句[16]提到,跳槽者与留职者之间的薪资增长差距正在收窄。A)项是对录音中the gap...is now closing的同义转述，故为答案。【干扰项排除】录音明确提到薪资增长差距正在收窄,并非持续增大或一直很大,B)项和C)项与录音内容相，故均排除；录音中未提到该差距会很快消失，故排除D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：句[16]提到,跳槽者与留职者之间的薪资增长差距正在收窄。A)项是对录音中the gap...is now closing的同义转述，故为答案。",
+                  "locate": "听力原文关键句（Q16 对应处）",
+                  "stemZh": "关于跳槽者和留职者之间的薪资增长差距，篇章表述了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "与原文相反",
+                      "reason": "录音明确提到薪资增长差距正在收窄,并非持续增大或一直很大,B)项和C)项与录音内容相，故均排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "与原文相反",
+                      "reason": "录音明确提到薪资增长差距正在收窄,并非持续增大或一直很大,B)项和C)项与录音内容相，故均排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "录音中未提到该差距会很快消失，故排除D)项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What do we learn about wage growth now?",
+                "options": {
+                  "A": "It is fluctuating between 5-7%.",
+                  "B": "It is slowing down for everyone",
+                  "C": "It is faster for those who stay in their jobs.",
+                  "D": "It is inadequate for dealing with inflation."
+                },
+                "answer": "B",
+                "analysis": "答案为B)。句[17]提到7月，这一差距扩大至2.6个百分点，但现如今所有人的薪资增长都在放缓，跳槽者在新岗位上能拿到的加薪幅度也缩水了。B)项是对录音中wage growth is slowing down for everyone的原词复现，故为答案。【干扰项排除】录音中提到的5.4%、7.3%分别是留职者和跳槽者的年均加薪比例，并非薪资增长在5%-7%之间波动，故排除A)项；录音提到跳槽者年均加薪7.3%，而留职者仅5.4%。因此，留职者薪资增速更慢，C)项与录音内容相悖，故排除;D)项在录音中未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：句[17]提到7月，这一差距扩大至2.6个百分点，但现如今所有人的薪资增长都在放缓，跳槽者在新岗位上能拿到的加薪幅度也缩水了。B)项是对录音中wage growth is slowing down for everyone的原词复现，故为答案。",
+                  "locate": "听力原文关键句（Q17 对应处）",
+                  "stemZh": "我们现在对薪资增长有什么了解？",
+                  "paraphrases": [
+                    {
+                      "source": "wage growth is slowing down for everyone",
+                      "target": "选项 B",
+                      "note": "原词复现"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "与原文相反",
+                      "reason": "录音中提到的5.4%、7.3%分别是留职者和跳槽者的年均加薪比例，并非薪资增长在5%-7%之间波动，故排除A)项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "与原文相反",
+                      "reason": "录音提到跳槽者年均加薪7.3%，而留职者仅5.4%。因此，留职者薪资增速更慢，C)项与录音内容相悖，故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "D)项在录音中未提及，故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "Whatisthelabormarketlikelydoingaccordingtothepassage?",
+                "options": {
+                  "A": "Booming.",
+                  "B": "Stabilizing.",
+                  "C": "Struggling.",
+                  "D": "Cooling."
+                },
+                "answer": "D",
+                "analysis": "答案为D)。句[18]提到,劳动力市场可能正在降温。D)项是对录音中cooling的原词复现,故为答案。【干扰项排除】A)项、B)项和C)项在录音中均未提及,故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：句[18]提到,劳动力市场可能正在降温。D)项是对录音中cooling的原词复现,故为答案。",
+                  "locate": "听力原文关键句（Q18 对应处）",
+                  "stemZh": "根据篇章内容，劳动力市场可能有什么变化？",
+                  "paraphrases": [
+                    {
+                      "source": "cooling",
+                      "target": "选项 D",
+                      "note": "原词复现"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "A)项、B)项和C)项在录音中均未提及,故排除"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "A)项、B)项和C)项在录音中均未提及,故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "A)项、B)项和C)项在录音中均未提及,故排除"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1018.3,
+              1191.6
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Highly processed foods-the kinds made with lots of sugar, fat and saltmake up as much as sixty percent of the average American diet, but a new study shows that their low price and convenience come at a cost to health. The study found that when people ate a highly processed diet, they consumed about five hundred more calories per day than they did when they ate a less processed diet. They also gained two pounds over two weeks even though both weren't healthy. Other research has linked them to a higher risk of cancer and obesity. What was unexpected was that sugar, fat and salt didn't seem to be what caused people to overeat. This is the first trial that demonstrates that there is something about highly processed foods independent of those nutrients that causes people to overeat. The study also found that when eating a highly processed diet, people ate faster. This could be one reason why they gained more weight. Highly processed food tends to be softer, which makes it easier to chew and swallow. One theory is that if you're eating more quickly, you're not giving your gut enough time to signal to your brain that you've had enough calories and that you're full. By the time the brain gets that signal, you've already overeaten.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19,
+                  20,
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What does anewstudy show about highly processed foods?",
+                "options": {
+                  "A": "They have smaller amounts of nutrients than unprocessed diets.",
+                  "B": "Their contribution to calorie consumption is hard to determine.",
+                  "C": "They account for nearly half of the average American diet.",
+                  "D": "Their low price and convenience negatively impact health."
+                },
+                "answer": "D",
+                "analysis": "答案为D)。句[19]提到,但一项新研究表示,这些食品（即深加工食品)低廉的价格和便捷性却是以健康为代价。D)项是对录音中their low price and convenience come at a cost to health的同义转述,故为答案。【干扰项排除】录音未对比深加工食品与未加工食品的营养含量，故排除A)项；录音提到，人们食用深加工食品时，每日摄入的热量会多出约500卡路里，因此，热量摄人可以量化判定,B）项中hard to determine（难以判定）与录音内容不符，故排除；录音提到，深加工食品占普通美国人日常饮食的60%（sixty percent），而非“占普通美国人日常饮食的一半”,故排除C)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：句[19]提到,但一项新研究表示,这些食品（即深加工食品)低廉的价格和便捷性却是以健康为代价。D)项是对录音中their low price and convenience come at a cost to health的同义转述,故为答案。",
+                  "locate": "听力原文关键句（Q19 对应处）",
+                  "stemZh": "一项新研究对深加工食品有何发现?",
+                  "paraphrases": [
+                    {
+                      "source": "their low price and convenience come at a cost to health",
+                      "target": "选项 D",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "录音未对比深加工食品与未加工食品的营养含量，故排除A)项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "与原文相反",
+                      "reason": "录音提到，人们食用深加工食品时，每日摄入的热量会多出约500卡路里，因此，热量摄人可以量化判定,B）项中hard to determine（难以判定）与录音内容不符，故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "与原文相反",
+                      "reason": "录音提到，深加工食品占普通美国人日常饮食的60%（sixty percent），而非“占普通美国人日常饮食的一半”,故排除C)项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What are highly processed foods linked to according to other research?",
+                "options": {
+                  "A": "A strong desire to overeat.",
+                  "B": "A lack of nutrients like fiber.",
+                  "C": "A higher risk of cancer and obesity.",
+                  "D": "A greater intake of sugar and salt."
+                },
+                "answer": "C",
+                "analysis": "答案为C)。句[20]提到,其他研究已将其与更高的癌症和肥胖风险联系起来。C)项是录音中a higher risk of cancer and obesity的原词复现，故为答案。【干扰项排除】A)项、B)项和D)项所表述的内容均不属于题干中其他研究的结论,故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：句[20]提到,其他研究已将其与更高的癌症和肥胖风险联系起来。C)项是录音中a higher risk of cancer and obesity的原词复现，故为答案。",
+                  "locate": "听力原文关键句（Q20 对应处）",
+                  "stemZh": "其他研究将深加工食品与什么联系在一起？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "A)项、B)项和D)项所表述的内容均不属于题干中其他研究的结论,故排除"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "A)项、B)项和D)项所表述的内容均不属于题干中其他研究的结论,故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "A)项、B)项和D)项所表述的内容均不属于题干中其他研究的结论,故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What do people tend to do when eating highly processed foods?",
+                "options": {
+                  "A": "Eat more quickly.",
+                  "B": "Feel full sooner.",
+                  "C": "Chew thoroughly.",
+                  "D": "Swallow bit by bit."
+                },
+                "answer": "A",
+                "analysis": "答案为A)。句[21]提到,研究还发现，食用深加工食品时，人们的进食速度更快。A项是对录音中people ate faster的同义转述，故为答案。【干扰项排除】录音提到，如果你吃得太快，肠道就没有足够的时间向大脑传递已经摄入足够热量、感到饱腹的信号。由此可知，人们在食用深加工食品时，大脑接收饱腹信号滞后，不会更早地感到饱，B）项与录音信息相悸，故排除；录音提到，深加工食品通常质地较软，更容易咀嚼和吞咽，因此人们不会“仔细咀嚼”或“小口慢咽”，故排除C)项和D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：句[21]提到,研究还发现，食用深加工食品时，人们的进食速度更快。A项是对录音中people ate faster的同义转述，故为答案。",
+                  "locate": "听力原文关键句（Q21 对应处）",
+                  "stemZh": "人们在食用深加工食品时倾向于做什么？",
+                  "paraphrases": [
+                    {
+                      "source": "people ate faster",
+                      "target": "选项 A",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "录音提到，如果你吃得太快，肠道就没有足够的时间向大脑传递已经摄入足够热量、感到饱腹的信号。由此可知，人们在食用深加工食品时，大脑接收饱腹信号滞后，不会更早地感到饱，B）项与录音信息相悸，故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "干扰项",
+                      "reason": "录音提到，深加工食品通常质地较软，更容易咀嚼和吞咽，因此人们不会“仔细咀嚼”或“小口慢咽”，故排除C)项和D)项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "录音提到，深加工食品通常质地较软，更容易咀嚼和吞咽，因此人们不会“仔细咀嚼”或“小口慢咽”，故排除C)项和D)项"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1191.6,
+              1402.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "[ 22j Women continue to spend more time than men taking care of children and doing chores around the house. This is generally attributed to backward thinking and conservative values, but new research shows that such differences could be linked to differences in the preferences of males and females. The new study looked at how men and women were dividing work at home and why they divided it that way. In general, both men and women took more responsibility for tasks they liked. For example, men liked yard care and home maintenance more than women. They leaned toward wanting primary responsibility for such tasks. The researchers stated that differences in enjoyment of household and childcare tasks matched how men and women chose to split tasks. The researchers added that there was not a single childcare task that men liked more than women. Keep in mind, however, that as with any research on group differences, there were large within-group differences. The study's authors concluded that differences in men's and women's time spent on childcare and household tasks do not mean dissatisfaction. The authors noted that previous research revealed gender differences in attitudes towards family and career. These differences appear as early as six years old: girls that age already show more interest in helping and caring for others than boys do, and they already exhibit a greater orientation toward family versus career.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  23,
+                  24,
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "How do people generally account for differences between men and women in the amount of time spent on",
+                "options": {
+                  "A": "By attributing them to current cultural influences.",
+                  "B": "By attributing them to conservative thinking.",
+                  "C": "In terms of new genetic findings.",
+                  "D": "In terms of personal preferences."
+                },
+                "answer": "B",
+                "analysis": "答案为B)。句[22]提到,女性在照顾孩子和做家务方面所花的时间仍比男性多。这通常被归因于落后的观念与保守的价值观。B）项是对录音中attributed to...conservative values的同义转述，故为答案。【干扰项排除】A)项和C)项在录音中未提及,故均排除；个人喜好是这项新研究得出的结论,并非人们以往普遍持有的看法,故排除D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：句[22]提到,女性在照顾孩子和做家务方面所花的时间仍比男性多。这通常被归因于落后的观念与保守的价值观。",
+                  "locate": "听力原文关键句（Q22 对应处）",
+                  "stemZh": "人们通常如何解释男女在做家务时间上的差异？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "A)项和C)项在录音中未提及,故均排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "A)项和C)项在录音中未提及,故均排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "与原文相反",
+                      "reason": "个人喜好是这项新研究得出的结论,并非人们以往普遍持有的看法,故排除D)项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "Whatdidmenleantowarddoing according to the new study?",
+                "options": {
+                  "A": "Sharing with women the chores they see necessary.",
+                  "B": "Dividing housework that is demanding for women.",
+                  "C": "Performing household tasks that they enjoy.",
+                  "D": "Doing tasks that are physically challenging"
+                },
+                "answer": "C",
+                "analysis": "答案为C)。句[23]提到,总体而言,男性和女性都会主动多承担自己喜欢做的家务。举例来说,相比女性，男性更喜欢打理庭院和维护房屋，并倾向于希望对这些家务承担主要责任。C)项是对录音中took more responsibility for tasks they liked的同义转述，故为答案。【干扰项排除】A)项在录音中未提及，故排除；录音中只是举例男性偏爱庭院打理、房屋维护,不能等同于男性倾向于分担繁重的家务或是偏爱体力上具有挑战性的家务,B)项和D)项属于主观断,故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：句[23]提到,总体而言,男性和女性都会主动多承担自己喜欢做的家务。举例来说,相比女性，男性更喜欢打理庭院和维护房屋，并倾向于希望对这些家务承担主要责任。",
+                  "locate": "听力原文关键句（Q23 对应处）",
+                  "stemZh": "根据这项新研究，男性倾向于做什么？",
+                  "paraphrases": [
+                    {
+                      "source": "took more responsibility for tasks they liked",
+                      "target": "选项 C",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "A)项在录音中未提及，故排除"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "片面/答非所问",
+                      "reason": "录音中只是举例男性偏爱庭院打理、房屋维护,不能等同于男性倾向于分担繁重的家务或是偏爱体力上具有挑战性的家务,B)项和D)项属于主观断,故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "片面/答非所问",
+                      "reason": "录音中只是举例男性偏爱庭院打理、房屋维护,不能等同于男性倾向于分担繁重的家务或是偏爱体力上具有挑战性的家务,B)项和D)项属于主观断,故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "What should we keep in mind as regards any research on group differences?",
+                "options": {
+                  "A": "The large within-group differences.",
+                  "B": "The great similarities across groups.",
+                  "C": "The researchers' subjective biases.",
+                  "D": "The noticeable overgeneralizations"
+                },
+                "answer": "A",
+                "analysis": "答案为A)。句[24]提到，不过我们需要记住，如同任何关于群体差异的研究一样，各群体内部存在较大差异。A）项是对录音中large within-group differences的原词复现，故为答案。【干扰项排除】录音中明确提到，群体内部存在较大差异，而非群体之间高度相似,B)项与录音内容相，故排除;C)项和D)项在录音中未提及,故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：句[24]提到，不过我们需要记住，如同任何关于群体差异的研究一样，各群体内部存在较大差异。A）项是对录音中large within-group differences的原词复现，故为答案。",
+                  "locate": "听力原文关键句（Q24 对应处）",
+                  "stemZh": "针对任何有关群体差异的研究，我们应记住什么？",
+                  "paraphrases": [
+                    {
+                      "source": "large within-group differences",
+                      "target": "选项 A",
+                      "note": "原词复现"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "与原文相反",
+                      "reason": "录音中明确提到，群体内部存在较大差异，而非群体之间高度相似,B)项与录音内容相，故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "C)项和D)项在录音中未提及,故均排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "C)项和D)项在录音中未提及,故均排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What did previous research reveal about gender differences in attitudes toward family and career?",
+                "options": {
+                  "A": "They seem to be universal.",
+                  "B": "They impact people's whole life.",
+                  "C": "They shape one's role in society.",
+                  "D": "They appear at an early age."
+                },
+                "answer": "D",
+                "analysis": "答案为D)。句[25]提到，作者指出以往的研究揭示了对待家庭和事业的态度存在性别差异。这种差异早在六岁时就出现了。D)项是对录音中appear as early as six years old的同义转述,故为答案。【干扰项排除】A)项和C)项在录音中未提及,故均排除；录音中只提到这种差异在六岁时就出现了,并未提及这种差异会影响人们的一生，B项属于过度延伸，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：句[25]提到，作者指出以往的研究揭示了对待家庭和事业的态度存在性别差异。这种差异早在六岁时就出现了。",
+                  "locate": "听力原文关键句（Q25 对应处）",
+                  "stemZh": "以往的研究揭示了对待家庭和事业的态度存在怎样的性别差异？",
+                  "paraphrases": [
+                    {
+                      "source": "appear as early as six years old",
+                      "target": "选项 D",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "A)项和C)项在录音中未提及,故均排除"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "录音中只提到这种差异在六岁时就出现了,并未提及这种差异会影响人们的一生，B项属于过度延伸，故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "A)项和C)项在录音中未提及,故均排除"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list o f choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any o f the words in the bank more than once.",
+      "passage": "Junk-food lovers who try to cut back on fries or chocolate may experience symptoms similar to drug withdrawal, a new study suggests.\n\nResearchers found that people attempting to cut down on eating highly processed foods experience some of the same {{26}} and psychological symptoms-such as mood swings, anxiety, headaches and poor sleep-as those {{27}} smoking cigarettes or using drugs, according to the study. The new study {{28}} the first evidence that these withdrawal-like symptoms can occur when people cut down on highly processed foods, said lead study author Erica Schulte. Based on the participants9 self-reported symptoms, withdrawal symptoms were {{29}} more intense between the second and fifth days after attempting to reduce junk-fbod consumption, which {{30}} the time span people live through during drug withdrawal. The idea that food may be addictive after \"heavy\" use by some individuals is a {{31}} subject, Schulte said. Although prior studies in animals and humans have shown some biological and behavioral similarities between substance-use disorders and addictive-like consumption of highly processed foods, no studies have looked at whether reducing junk food can {{32}} withdrawal symptoms in people, she noted. Raising {{33}} that people may experience irritability (烦躁) or headaches when cutting down on junk food can help individuals {{34}} coping strategies in advance, Schulte noted. The findings may also {{35}} light on the barriers people face when changing eating habits-barriers that may play a role in people dropping out of treatments, she said. ・2026年6 月四级真题(第三套)・",
+      "passageZh": "一项新研究显示，喜欢垃圾食品的人在尝试减少食用薯条或巧克力时，可能会出现类似戒断药物的症状。\n\n该研究称，研究人员发现，试图减少摄入精加工食品的人，会经历一些与27]戒断吸烟或吸毒的人相似的身体和心理症状，例如情绪波动、焦虑、头痛和睡眠质量下降。\n\n该研究的主要作者埃里卡·舒尔特表示，这项新研究首次提供了证据，表明当人们减少摄入精加工食品时，可能出现类似戒断反应的症状。\n\n根据参与者自述的症状，尝试减少垃圾食品摄人后的第二天到第五天，戒断症状291明显加剧，这一时间跨度与人们经历药物戒断的阶段相吻合。\n\n舒尔特表示，某些人在“大量”摄人食物后可能产生成瘾性，这一观点是一个有争议的话题。尽管此前在动物和人类身上的研究已显示出物质使用障碍与精加工食品的成瘾性摄人之间存在某些生物学相似性和行为相似性，但她指出，尚无研究探讨过减少垃圾食品摄入是否可能321引发人们的戒断症状。舒尔特指出，提高人们对减少摄入垃圾食品时可能出现烦躁或头痛等反应的331认识，有助于个人提前厂341准备应对策略。她提到，这些发现也可能揭示人们在改变饮食习惯时所面临的障碍——而这些障碍可能导致人们中途放弃治疗。",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "awareness",
+          "pos": "n.",
+          "meaning": "认识，意识"
+        },
+        {
+          "letter": "B",
+          "word": "canceling",
+          "pos": "v.",
+          "meaning": "取消；终止"
+        },
+        {
+          "letter": "C",
+          "word": "controversial",
+          "pos": "adj.",
+          "meaning": "有争议的，引发争论的"
+        },
+        {
+          "letter": "D",
+          "word": "emptiness",
+          "pos": "n.",
+          "meaning": "空虚；空地"
+        },
+        {
+          "letter": "E",
+          "word": "monstrous",
+          "pos": "adj.",
+          "meaning": "巨大的；庞大骇人的"
+        },
+        {
+          "letter": "F",
+          "word": "offers",
+          "pos": "n./v.",
+          "meaning": "主动提议；出价"
+        },
+        {
+          "letter": "G",
+          "word": "parallels",
+          "pos": "v.",
+          "meaning": "与…..相似，比得上"
+        },
+        {
+          "letter": "H",
+          "word": "permanently",
+          "pos": "adv.",
+          "meaning": "永久地"
+        },
+        {
+          "letter": "I",
+          "word": "physical",
+          "pos": "adj.",
+          "meaning": "身体的"
+        },
+        {
+          "letter": "J",
+          "word": "prepare",
+          "pos": "v.",
+          "meaning": "使做好准备，把.预备好"
+        },
+        {
+          "letter": "K",
+          "word": "prospects",
+          "pos": "n.",
+          "meaning": "前景；希望"
+        },
+        {
+          "letter": "L",
+          "word": "quitting",
+          "pos": "v.",
+          "meaning": "戒掉，停止"
+        },
+        {
+          "letter": "M",
+          "word": "shed",
+          "pos": "v.",
+          "meaning": "把光照到....上"
+        },
+        {
+          "letter": "N",
+          "word": "significantly",
+          "pos": "adv.",
+          "meaning": "显著地，明显地"
+        },
+        {
+          "letter": "O",
+          "word": "trigger",
+          "pos": "n./v.",
+          "meaning": "扳机；诱因"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "I",
+          "analysis": "答案为I）physical（adj.身体的）【语法分析】空格前为the same,空格后为并列连词and,其后是形容词psychological,因此本空应填入形容词，与psychological并列修饰名词symptoms。【语义判断】空格所在句指出，研究人员发现，试图减少摄入精加工食品的人，会经历一些与吸烟或吸毒的人相似的和心理症状，例如情绪波动、焦虑、头痛和睡眠质量下降。句中出现两类并列症状，一类对应心理层面，另一类对应身体层面，因此本空应填入含有“身体的”意义的形容词，I）physical（身体的）符合文意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 I (physical · adj. 身体的)：空格所在句指出，研究人员发现，试图减少摄入精加工食品的人，会经历一些与吸烟或吸毒的人相似的和心理症状，例如情绪波动、焦虑、头痛和睡眠质量下降。",
+            "locate": "空格前为the same,空格后为并列连词and,其后是形容词psychological,因此本空应填入形容词，与psychological并列修饰名词symptoms。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 physical）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "L",
+          "analysis": "答案为L）quitting（v.戒掉，停止）【语法分析】空格前为代词those，空格后为or连接的并列结构 smoking cigarettes 和using drugs,因此本空应填入现在分词，构成现在分词短语作后置定语修饰those。【语义判断】空格所在句指出，研究人员发现，试图减少摄人精加工食品的人，会经历一些与吸烟或吸毒的人相似的身体和心理症状，例如情绪波动、焦虑、头痛和睡眠质量下降。根据上文提及的drug withdrawal（戒断药物）可知,此处描述的是戒掉香烟、毒品的人群，因此本空应填入具有“戒掉”含义的现在分词,L）quitting（戒掉，停止）符合文意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 L (quitting · v. 戒掉，停止)：空格所在句指出，研究人员发现，试图减少摄人精加工食品的人，会经历一些与吸烟或吸毒的人相似的身体和心理症状，例如情绪波动、焦虑、头痛和睡眠质量下降。",
+            "locate": "空格前为代词those，空格后为or连接的并列结构 smoking cigarettes 和using drugs,因此本空应填入现在分词，构成现在分词短语作后置定语修饰those。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：名词 + [动词-ed 过去分词]（表被动“被挣得的钱”，与后面 adjusted 并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "F",
+          "analysis": "答案为F）offers（v.提供,给予）【语法分析】空格前为句子的主语The new study，是单数名词，空格后为名词短语the first evidence作宾语，句子缺少谓语，因此本空应填入动词第三人称单数形式。【语义判断】空格所在句指出，该研究的主要作者埃里卡·舒尔特表示，这项新研究首次据，表明当人们减少摄人精加工食品时，可能出现类似戒断反应的症状。由句意可知，这项研究给出或提供了相关证据，因此本空应填入含有“提供，给予”含义的动词第三人称单数形式，F）offers（提供，给予）符合文意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 F (offers · n./v. 主动提议；出价)：空格所在句指出，该研究的主要作者埃里卡·舒尔特表示，这项新研究首次据，表明当人们减少摄人精加工食品时，可能出现类似戒断反应的症状。",
+            "locate": "空格前为句子的主语The new study，是单数名词，空格后为名词短语the first evidence作宾语，句子缺少谓语，因此本空应填入动词第三人称单数形式。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n./v.（本题选 offers）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "N",
+          "analysis": "答案为N）significantly（ady.显著地，明显地）【语法分析】空格前为系动词were，空格后为形容词比较级more intense作表语，句子成分完整，因此本空应填入副词修饰形容词。【语义判断】空格所在句指出，根据参与者自述的症状，尝试减少垃圾食品摄入后的第二天到第五天，戒断症状加剧，这一时间跨度与人们经历药物戒断的阶段。由句意可知，所填词应为修饰症状加剧程度的副词，N）significantly（显著地，明显地）符合文意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 N (significantly · adv. 显著地，明显地)：空格所在句指出，根据参与者自述的症状，尝试减少垃圾食品摄入后的第二天到第五天，戒断症状加剧，这一时间跨度与人们经历药物戒断的阶段。由句意可知，所填词应为修饰症状加剧程度的副词，N）significantly（显著地，明显地）符合文意，故为答案。",
+            "locate": "空格前为系动词were，空格后为形容词比较级more intense作表语，句子成分完整，因此本空应填入副词修饰形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：to be + [形容词]（系动词 be 后接形容词；to be exact = 确切地说）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "G",
+          "analysis": "答案为G）parallels（v.与………..相似,比得上）【语法分析】空格位于which引导的非限制性定语从句中，which指代前文整个时间段，作主语，是单数概念，空格后为名词短语the time span作宾语，从句缺少谓语，因此本空应填入动词第三人称单数形式。【语义判断】引空格所在句指出，根据参与者自述的症状，尝试减少垃圾食品摄入后的第二天到第五天，戒断症状明显加剧，这一时间跨度与人们经历药物戒断的阶段。由句意可知，戒垃圾食品不适的时长和戒毒的时长相近、对应，因此本空应填入含有“与.….相似”含义的动词第三人称单数形式，G）parallels（与…相似，比得上）符合文意,故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 G (parallels · v. 与…..相似，比得上)：引空格所在句指出，根据参与者自述的症状，尝试减少垃圾食品摄入后的第二天到第五天，戒断症状明显加剧，这一时间跨度与人们经历药物戒断的阶段。",
+            "locate": "空格位于which引导的非限制性定语从句中，which指代前文整个时间段，作主语，是单数概念，空格后为名词短语the time span作宾语，从句缺少谓语，因此本空应填入动词第三人称单数形式。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 parallels）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "C",
+          "analysis": "答案为C）controversial（adj.有争议的，引发争论的)【语法分析】空格前为不定冠词a，空格后为名词subject,因此本空应填入形容词修饰名词subject。【语义判断】空格所在句指出，舒尔特表示，某些人在“大量”摄入食物后可能产生成瘾性，这一观点是一个话题。后文提到目前还没有相关研究佐证该观点，说明这个观点尚有争论，因此本空应填入含有“有争议的”含义的形容词，)controversial（有争议的，引发争论的）符合文意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 C (controversial · adj. 有争议的，引发争论的)：空格所在句指出，舒尔特表示，某些人在“大量”摄入食物后可能产生成瘾性，这一观点是一个话题。",
+            "locate": "空格前为不定冠词a，空格后为名词subject,因此本空应填入形容词修饰名词subject。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：a / an + 形容词 + [单数名词]（缺中心名词作宾语）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "O",
+          "analysis": "答案为O)trigger（v.引发,触发）【语法分析】空格前为情态动词can，空格后为名词短语withdrawal symptoms作宾语，因此本空应填入动词原形。【语义判断】空格所在句指出，尽管此前在动物和人类身上的研究已显示出物质使用障碍与精加工食品的成瘾性摄入之间存在某些生物学相似性和行为相似性，但她指出，尚无研究探讨过减少垃圾食品摄人是否可能人们的戒断症状。由句意可知，此处讨论减少垃圾食品摄入是否会引发戒断不适，因此本空应填入含有“引发”含义的动词原形，O）trigger（引发，触发）符合文意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 O (trigger · n./v. 扳机；诱因)：空格所在句指出，尽管此前在动物和人类身上的研究已显示出物质使用障碍与精加工食品的成瘾性摄入之间存在某些生物学相似性和行为相似性，但她指出，尚无研究探讨过减少垃圾食品摄人是否可能人们的戒断症状。",
+            "locate": "空格前为情态动词can，空格后为名词短语withdrawal symptoms作宾语，因此本空应填入动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：decide to + [动词原形]（看到不定式 to，后面直接填动词原形）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "A",
+          "analysis": "答案为A）awareness（n.认识，意识）【语法分析】空格前为动名词Raising，空格后为that引导的同位语从句，因此本空应填入名词，作Raising的宾语。【语义判断】空格所在句指出，舒尔特指出，提高人们对减少摄入垃圾食品时可能出现烦躁或头痛等反应的，有助于个人提前应对策略。结合句意和常识可知，此处表示提高人们的意识，A）awareness（认识，意识）符合文意，故为答案。raiseawareness为固定搭配，意为“提高意识”。",
+          "analysisStructured": {
+            "conclusion": "选 A (awareness · n. 认识，意识)：空格所在句指出，舒尔特指出，提高人们对减少摄入垃圾食品时可能出现烦躁或头痛等反应的，有助于个人提前应对策略。结合句意和常识可知，此处表示提高人们的意识，A）awareness（认识，意识）符合文意，故为答案。",
+            "locate": "空格前为动名词Raising，空格后为that引导的同位语从句，因此本空应填入名词，作Raising的宾语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 awareness）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "J",
+          "analysis": "答案为J）prepare（v.使做好准备，把….预备好)【语法分析】空格前为help individuals，空格后为名词短语coping strategies，因此本空应填入动词原形，构成helpsb.do sth.的固定搭配。【语义判断】空格所在句指出，舒尔特指出，提高人们对减少摄入垃圾食品时可能出现烦躁或头痛等反应的认识.有助于个人提前应对策略。这里表示人们提前筹备以应对不适，因此本空应填入含有“预备好”含义的动词原形,J）prepare（使做好准备，把·.·预备好)符合文意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 J (prepare · v. 使做好准备，把.预备好)：空格所在句指出，舒尔特指出，提高人们对减少摄入垃圾食品时可能出现烦躁或头痛等反应的认识.有助于个人提前应对策略。这里表示人们提前筹备以应对不适，因此本空应填入含有“预备好”含义的动词原形,J）prepare（使做好准备，把·.·预备好)符合文意，故为答案。",
+            "locate": "空格前为help individuals，空格后为名词短语coping strategies，因此本空应填入动词原形，构成helpsb.do sth.的固定搭配。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 prepare）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "M",
+          "analysis": "答案为M）shed（v.把光照到…上）【语法分析】空格前为情态动词may和副词also,空格后为名词light,因此本空应填入动词原形。【语义判断】空格所在句指出，她提到，这些发现也可能人们在改变饮食习惯时所面临的障碍一而这些障碍可能导致人们中途放弃治疗。shed light on为固定搭配，表示阐明，揭示”，M）shed（把光照到...上）符合文意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 M (shed · v. 把光照到....上)：空格所在句指出，她提到，这些发现也可能人们在改变饮食习惯时所面临的障碍一而这些障碍可能导致人们中途放弃治疗。shed light on为固定搭配，表示阐明，揭示”，M）shed（把光照到...上）符合文意，故为答案。",
+            "locate": "空格前为情态动词may和副词also,空格后为名词light,因此本空应填入动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 shed）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "Giving a better phone interview",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "These days, phone interviews are an unavoidable part of the job interview process, and fbr good reason: They save time and effort. But that doesn't mean that phone calls require zero energy on the part of the candidate. Many companies treat phone screening as the official first round of the hiring process. That means candidates are expected to go into them prepared with as much information as possible about the company, position, and their own skills and strengths.",
+          "zh": "如今，电话面试是求职面试过程中不可避免的一部分，这有充分的理由：它们省时又省力。但这并不意味着电话面试不需要求职者付出任何精力。许多公司将电话筛选视为正式招聘过程的第一轮。这意味着求职者应为此提前做好准备，尽可能多地了解公司、职位以及自身的技能和优势。要谈论你的个人生活。LithkoContracting的校园人才专家麦肯齐·罗克说：“［44-2]电话面试的重点在于了解候选人的专业经验和职业目标。招聘人员试图判断他们是否是某个职位最合适的人选，而了解他们的个人生活对此并无帮助。例如，当被问及你五年里的打算时，我们不想听到你希望结婚或买新房。这很好，但与专业无关。”"
+        },
+        {
+          "label": "B",
+          "en": "A big mistake people often make is talking about their personal lives. Don't talk about your personal life unless you're directly asked a question about what you like to do in your off-hours. uThe point of a phone interview is to fbcus on getting to know a candidate's professional experience and goals/9 says Mckenzie Roark, campus talent specialist at Lithko Contracting. \"A recruiter is trying to see if they are the best fit fbr a role, and learning about their personal life doesn't help. For example, when asked where you see yourself in five years, we don't want to know that you hope to be married or that you want to buy a new house. That is nice, but that isn't relative to anything professional.\"",
+          "zh": ""
+        },
+        {
+          "label": "C",
+          "en": "It might be tempting to cross something off your to-do list while on a phone interview, but recruiters and hiring managers can easily tell if your attention is elsewhere. Many interviewers are annoyed to see people who decide to multitask while on the phone interview. There are candidates who wash dishes, go fbr walks, or do grocery shopping during the interview. Needless to say, this doesn't reflect well on your level of interest in the position you're interviewing for.",
+          "zh": "在电话面试期间划掉待办清单上的某件事可能很诱人，但招聘人员和招聘经理很容易觉察出你的注意力是否在别处。许多面试官对于在电话面试中一心多用的人感到反感。有些应聘者会在面试期间洗碗、散步或采购杂货。不用说，这并不能很好地反映你对所面试职位的兴趣程度。"
+        },
+        {
+          "label": "D",
+          "en": "The question regarding pay is also best avoided. To be frank, it's simply too early in the process fbr you to be the one who brings up salary expectations. \"Chances are if a candidate is participating in a phone interview, this is the first time they have talked with the company, and the first call isn't the appropriate time to talk about 'what's in it for you,'\" says Justina Stmad, the Talent Acquisition Manager fbr Shiftgig. \"Trust me, if you are a great candidate and make it to the next step, the hiring team is going to be very transparent about what's in it fbr you later on.\"",
+          "zh": "关于薪资的问题,最好同样不要提及。坦率地说，在这个阶段由你提出薪资期望还为时过早。Shiftgig的人才招聘经理贾斯蒂娜·斯特纳德说：“如果一个候选人正在参加电话面试，这很可能是他们第一次与该公司交谈，而第一次通话不是谈论“你能从中得到什么，的合适时机。相信我，如果你是一名优秀的候选人并晋级下一轮，招聘团队后续会在待遇方面非常坦诚。”"
+        },
+        {
+          "label": "E",
+          "en": "\"After wrapping up a phone interview, it is typical that the interviewer will ask the candidate if they have any questions. I can't stress this enough: ALWAYS ask questions/9 says Roark. \"If we have had a great phone interview and then we wrap up and they don't have any questions fbr me, it pretty much ruins the whole ・2026年6 月四级真题(第三套)・ interview. It tells me that the candidate is uninterested in the role, which in reality might not be the case at she notes. But surely, if you're interested in a job, you can think of something to ask your interviewer.",
+          "zh": "“结束电话面试后，面试官通常会询问候选人是否有问题。这一点我再怎么强调都不过分：一定要提问，”罗克说。“如果我们进行了一场非常顺利的电话面试，但结束时他们没有任何问题问我,这几乎会毁掉整场面试。这让我觉得候选人对该职位不感兴趣，而实际情况可能并非如此，”她指出。但是，如果你确实对一份工作感兴趣，你总能想出一些问题来问你的面试官。"
+        },
+        {
+          "label": "F",
+          "en": "It seems basic, but surprisingly, a lot of people are late to phone interviews. ''About a quarter of the people with whom I schedule phone interviews aren't on time,\" says Sophie Cikovsky, who handles U.S. recruiting for Infinite Global. \"While this bothers me personally, ifs also indicative of someone who isn't very detail-oriented/9 she explains. a'In order to identify this early in the hiring process, I started asking all candidates a few years ago to call me as opposed to calling them at an agreed-upon time. That way, if I hear from them at 1:13 p.m. or 12:49 p.m. instead of our planned 1:00 p.m. interview time, I have an early indicator that they might not be a great",
+          "zh": "这一点看起来是基本常识，但令人惊呀的是，很多人参加电话面试时会迟到。负责InfiniteGlobal美国区招聘的索菲·西科夫斯基说：“在我安排电话面试的人中，大约有四分之一不准时。”她解释道：“这不仅让我个人很困扰，也表明这个人不够注重细节。”“为了在招聘过程的初期就发现这一点，我从几年前就开始要求所有候选人在约定时间给我打电话，而不是由我给他们打电话。这样一来，［43]如果我在下午1：13或12：49接到他们的电话，而不是我们计划好的下午1:00,我就能提前得到一个信号——对方可能并不合适。”"
+        },
+        {
+          "label": "G",
+          "en": "\"Make sure you test your headset and connection before dialing in,\" recommends Roark, \"There is nothing more frustrating for a recruiter who has a structured interview guide in place having to repeatedly ask the same question over and over because they could not understand your answer due to dropped signals.^^ Test­ call a friend beforehand, or even call yourself from a landline if necessary; it will take less than a minute.",
+          "zh": "“［40】在拨入电话之前，请务必测试好你的耳机和连接状态，”罗克建议道。“对于已经制定了结构化面试指南的招聘人员来说，没有什么比因为信号中断听不懂你的回答，因此需要反复问同一个问题更令人丧的了。”提前给朋友打个测试电话，必要时甚至可以用座机打给自己；这用不了一分钟。达迪斯说：“面试可能充满压力，有时这种压力会表现为说话太快、声音太大、与面试官抢话，或者在面试官实际上还没有说完问题的时候就试图回答。不要这样做。”自信和出出逼人之间有很大的区别，面试官总能分辨出来。"
+        },
+        {
+          "label": "H",
+          "en": "You might be eager to get your point across or talk about your experience, but interrupting the interviewer is awkward and rude. \"Interviewing can be stressful, and sometimes that stress manifests itself in speaking too fast, speaking too loud, talking over the interviewer, or attempting to answer the interviewer^ question before they have actually finished asking the question/9 says Chris Dardis, a recruiting expert \"Don't do this.\" There9s a big difference between being assertive (自信的)and being aggressive, and interviewers can always recognize it.",
+          "zh": ""
+        },
+        {
+          "label": "I",
+          "en": "It's tough not to say things like \"um J \"uh J and \"like\" in everyday speech, but these verbal habits become much more pronounced when speaking on the phone, says Dardis. \"In face-to-face interviews, they9re not as noticeable, because there are other things like your hair, suit, or body language to distract people?9 But in a phone interview, the only thing you have to go on is what you say and how you say it. \"That's why it's so important to eliminate these words from your speech when doing a phone interview.",
+          "zh": "在日常对话中不说“嗯”、“”和“就像”这样的词很难，但达迪斯表示，这些口头禅在打电话时会变得更加明显。“在面对面面试中，它们没有那么明显，因为还有其他东西——比如你的发型、着装或肢体语言，都可以分散人们的注意力。”但在电话面试中，对方只能通过你说的话和说话的方式来了解你。“正因如此，在电话面试时把这些词从你的发言里去掉，就特别重要。”"
+        },
+        {
+          "label": "J",
+          "en": "Not knowing anything about the company or job you're interviewing for is way more obvious than you'd think. \"Many people think that they don't have to put as much effort into researching the role or the company/9 says Steve Pritchard, an HR consultant. And if you have your laptop in front of you during the interview to do a few quick searches, they won't know the difference, right? Not exactly. \"Seasoned interviewers will know whether an interviewee is researching while on the phone. The interviewer can often even hear the typing as they ask the question/9 he adds.",
+          "zh": "对面试的公司或职位一无所知比你想象的要明显得多。人力资源顾问史蒂夫·普里查德说：“许多人认为他们不必在调查职位或公司上投入太多精力。”如果你在面试期间把笔记本电脑放在面前，快速搜索一下，他们不会发现的，对吧？那可未必。“［37]经验丰富的面试官会知道应聘者是否在打电话时查资料。面试官甚至经常能听到他们在提问时对面敲键盘的声音，”他补充道。"
+        },
+        {
+          "label": "K",
+          "en": "\"The key to success during a phone interview is clear and concise answers/9 says Dardis. \"People's attention spans tend to be shorter over the phone. You don't want your future employer to lose interest in the conversation.\" He recommends practicing answers to questions you know will be asked ahead of time in order to be clear on what you're going to say. That way, you can prevent talking in an aimless manner.",
+          "zh": "“［42]】电话面试成功的关键在于回答清晰简洁，”达迪斯说。“人们在电话中的注意力持续时间往往较短。你不想看到未来的雇主对谈话失去兴趣。”他建议提前练习那些已知会被问到的问题，明确自己要说什么。这样一来，你就可以避免漫无目的地交谈。"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "Interviewees are advised not to ask questions about pay during a phone interview.",
+          "answer": "D",
+          "evidenceQuote": "\"Chances are if a candidate is participating in a phone interview, this is the first time they have talked with the company, and the first call isn't the appropriate time to talk about 'what's in it for you,'\" says Justina Stmad, the Talent Acquisition Manager fbr Shiftgig.",
+          "analysis": "【定位】根据题干中的关键词not to ask questions和pay可定位到D)段。【解析】答案为D)。该段第1句提到,关于薪资的问题,最好同样不要提及。由此可知，题十是对该句信息的同义转述，题干中的not to ask questions对应原文中的 The question... is also best avoided;pay是原词复现。",
+          "analysisStructured": {
+            "conclusion": "选 D：该段第1句提到,关于薪资的问题,最好同样不要提及。由此可知，题十是对该句信息的同义转述，题干中的not to ask questions对应原文中的 The question... is also best avoided;pay是原词复现。",
+            "locate": "根据题干中的关键词not to ask questions和pay可定位到D)段。",
+            "stemZh": "建议求职者不要在电话面试中询问薪资问题。",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "Experienced interviewers will know if an applicant is searching fbr information online while talking on the phone.",
+          "answer": "J",
+          "evidenceQuote": "\"Seasoned interviewers will know whether an interviewee is researching while on the phone.",
+          "analysis": "【定位】根据题干中的关键词Experienced interviewers和 searching for information online 可定位到 J)段。【解析】答案为J)。该段第5句提到,经验丰富的面试官会知道应聘者是否在打电话时查资料。由此可知，题干是对该句信息的同义转述，题干中的Experienced interviewers对应原文中的Seasoned interviewers;题干中的is searching for对应原文中recruit［ri'kruit］v.吸收;招募indicator［indikeita（r）］n.标志；迹象dialin拨landline［laendlain」n.（电话的）陆地线路，陆线，固网manifest［'manifest］v.表明，清楚显示distract[dr'straekt]】v.转移；分散；使分心seasoned［'siznd】adj.富有经验的；老于此道的span［spaen］n.持续时间；跨度答案详解的 is researching。",
+          "analysisStructured": {
+            "conclusion": "选 J：该段第5句提到,经验丰富的面试官会知道应聘者是否在打电话时查资料。",
+            "locate": "根据题干中的关键词Experienced interviewers和 searching for information online 可定位到 J)段。",
+            "stemZh": "经验丰富的面试官能察觉到求职者是否在通话时上网搜索信息。",
+            "paraphrases": [
+              {
+                "source": "Seasoned interviewers",
+                "target": "Experienced interviewers",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "Many employers regard the phone interview as the first step of the official recruiting process.",
+          "answer": "A",
+          "evidenceQuote": "Many companies treat phone screening as the official first round of the hiring process.",
+          "analysis": "【定位】根据题干中的关键词Many employers、the first step和official recruiting process 可定位到A)段。【解析】答案为A)。该段第3句提到，许多公司将电话筛选视为正式招聘过程的第一轮。由此可知，题干是对该句信息的同义转述，题干中的Many employers对应原文中的Many companies；题干中的regard the phone interview as对应原文中的treat phone screening as;题干中的 the first step of the official recruiting process对应原文中的the official first round of the hiring process。",
+          "analysisStructured": {
+            "conclusion": "选 A：该段第3句提到，许多公司将电话筛选视为正式招聘过程的第一轮。",
+            "locate": "根据题干中的关键词Many employers、the first step和official recruiting process 可定位到A)段。",
+            "stemZh": "许多雇主将电话面试视为正式招聘流程的第一步。",
+            "paraphrases": [
+              {
+                "source": "Many companies",
+                "target": "Many employers",
+                "note": "同义替换"
+              },
+              {
+                "source": "treat phone screening as",
+                "target": "regard the phone interview as",
+                "note": "同义替换"
+              },
+              {
+                "source": "the official first round of the hiring process",
+                "target": "the first step of the official recruiting process",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "Applicants who don't ask questions at the end of an interview most probably ruin their chance of getting the position.",
+          "answer": "E",
+          "evidenceQuote": "\"If we have had a great phone interview and then we wrap up and they don't have any questions fbr me, it pretty much ruins the whole ・2026年6 月四级真题(第三套)・ interview.",
+          "analysis": "【定位】到E）段。【解析】答案为E）。该段第3句提到，如果我们进行了一场非常顺利的电话面试，但结束时他们没有任何问题问我，这几乎会毁掉整场面试。由此可知,题干是对该句信息的同义转述，题干中的don't ask questions 对应原文中的 don't have any questions;题干中的 at the end of 对应原文中的wrap up;题干中的 ruin their chance of getting the position对应原文中的ruins the whole interview。",
+          "analysisStructured": {
+            "conclusion": "选 E：该段第3句提到，如果我们进行了一场非常顺利的电话面试，但结束时他们没有任何问题问我，这几乎会毁掉整场面试。",
+            "locate": "到E）段。",
+            "stemZh": "市面试结束时求职者如果不提出问题，很可能错失获得该职位的机会。",
+            "paraphrases": [
+              {
+                "source": "don't have any questions",
+                "target": "don't ask questions",
+                "note": "同义替换"
+              },
+              {
+                "source": "wrap up",
+                "target": "at the end of",
+                "note": "同义替换"
+              },
+              {
+                "source": "ruins the whole interview",
+                "target": "ruin their chance of getting the position",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "The interviewee should test their phone connection before they call the interviewer. • 2026年6 月四级真题(第三套)-",
+          "answer": "G",
+          "evidenceQuote": "\"Make sure you test your headset and connection before dialing in,\" recommends Roark, \"There is nothing more frustrating for a recruiter who has a structured interview guide in place having to repeatedly ask the same question over and over ",
+          "analysis": "【定位】根据题干中的关键词test their phone connection和before they call可定位到G)段。【解析】答案为G)。该段第1句提到，在拨人电话之前，请务必测试好你的耳机和连接状态。由此可知,题干是对该句信息的同义转述，题干中的test their phone connection 对应原文中的test your...connection;题干中的before they call the interviewer对应原文中的before dialing in。",
+          "analysisStructured": {
+            "conclusion": "选 G：该段第1句提到，在拨人电话之前，请务必测试好你的耳机和连接状态。",
+            "locate": "根据题干中的关键词test their phone connection和before they call可定位到G)段。",
+            "stemZh": "求职者在致电面试官前应测试电话连接状态。",
+            "paraphrases": [
+              {
+                "source": "before dialing in",
+                "target": "before they call the interviewer",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "It is annoying to the interviewer to find the applicant doing other tasks while being interviewed.",
+          "answer": "C",
+          "evidenceQuote": "Many interviewers are annoyed to see people who decide to multitask while on the phone interview.",
+          "analysis": "【定位】根据题干中的关键词annoying、doing other tasks 和being interviewed 可定位到C)段。【解析】答案为C)。该段第2句提到,许多面试官对于在电话面试中一心多用的人感到反感。由此可知，题干是对该句信息的同义转述，题干中的annoying对应原文中的annoyed；题干中的doing other tasks对应原文中的multitask。",
+          "analysisStructured": {
+            "conclusion": "选 C：该段第2句提到,许多面试官对于在电话面试中一心多用的人感到反感。由此可知，题干是对该句信息的同义转述，题干中的annoying对应原文中的annoyed；题干中的doing other tasks对应原文中的multitask。",
+            "locate": "根据题干中的关键词annoying、doing other tasks 和being interviewed 可定位到C)段。",
+            "stemZh": "面试的时候，面试官如果发现求职者同时在做其他事情，会感到恼火。",
+            "paraphrases": [
+              {
+                "source": "annoyed",
+                "target": "annoying",
+                "note": "同义替换"
+              },
+              {
+                "source": "multitask",
+                "target": "doing other tasks",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "To pass a phone interview, the most important thing is to answer questions clearly and concisely.",
+          "answer": "K",
+          "evidenceQuote": "\"The key to success during a phone interview is clear and concise answers/9 says Dardis.",
+          "analysis": "【定位】根据题干中的关键词the most important thing和clearly and concisely可定位到K）段。【解析】答案为K)。该段第1句提到，电话面试成功的关键在于回答清晰简洁。由此可知，题干是对该句信息的同义转述，题干中的the most important thing对应原文中的The key to success;题干中的answer questions clearly and concisely对应原文中的 clear and concise answers。",
+          "analysisStructured": {
+            "conclusion": "选 K：该段第1句提到，电话面试成功的关键在于回答清晰简洁。",
+            "locate": "根据题干中的关键词the most important thing和clearly and concisely可定位到K）段。",
+            "stemZh": "要要通过电话面试，最重要的一点是回答清晰简洁。",
+            "paraphrases": [
+              {
+                "source": "The key to success",
+                "target": "the most important thing",
+                "note": "同义替换"
+              },
+              {
+                "source": "clear and concise answers",
+                "target": "answer questions clearly and concisely",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "If you fail to call the interviewer on time, they might not see you as a suitable candidate.",
+          "answer": "F",
+          "evidenceQuote": "\"While this bothers me personally, ifs also indicative of someone who isn't very detail-oriented/9 she explains. a'In order to identify this early in the hiring process, I started asking all candidates a few years ago to call me as opposed to calling them at an agreed-upon time.",
+          "analysis": "【定位】根据题干中的关键词fail to call the interviewer on timenot see you 和 suitable candidate可定位到F)段。【解析】答案为F)。该段最后一句提到,如果我在下午1：13或12：49接到他们的电话，而不是我们计划好的下午1：00，我就能提前得到一个信号——对方可能并不合适。由此可知,题干是对该句信息的概括总结，题干中的fail to call the interviewer on time对应原文中的 at 1:13p.m.or12:49p.m.instead of...interview time；题干中的might not see you as a suitable candidate 对应原文中的 might not be a great fit。",
+          "analysisStructured": {
+            "conclusion": "选 F：该段最后一句提到,如果我在下午1：13或12：49接到他们的电话，而不是我们计划好的下午1：00，我就能提前得到一个信号——对方可能并不合适。",
+            "locate": "根据题干中的关键词fail to call the interviewer on timenot see you 和 suitable candidate可定位到F)段。",
+            "stemZh": "如果未能准时致电面试官，对方可能会认为你不是合适人选。",
+            "paraphrases": [
+              {
+                "source": "might not be a great fit",
+                "target": "might not see you as a suitable candidate",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "Applicants should avoid talking about their personal lives if the interviewer has only asked about their professional background and goals.",
+          "answer": "B",
+          "evidenceQuote": "Don't talk about your personal life unless you're directly asked a question about what you like to do in your off-hours. uThe point of a phone interview is to fbcus on getting to know a candidate's professional experience and goals/9 says Mckenzie Roark, campus talent specialist at Lithko Contracting.",
+          "analysis": "【定位】根据题干中的关键词avoid talking、personal lives 和 professional background and goals 可定位到B)段。【解析】答案为B)。该段第2句提到，除非被直接问到你在业余时间喜欢做什么，否则不要谈论你的个人生活；第3句又提到，电话面试的重点在于了解候选人的专业经验和职业目标。由此可知，题干是对该处信息的同义转述，题干中的avoid talking about their personal lives对应原文中的Don't talk about your personal life；题干中的professional background and goals对应原文中的professional experience and goals",
+          "analysisStructured": {
+            "conclusion": "选 B：该段第2句提到，除非被直接问到你在业余时间喜欢做什么，否则不要谈论你的个人生活；第3句又提到，电话面试的重点在于了解候选人的专业经验和职业目标。",
+            "locate": "根据题干中的关键词avoid talking、personal lives 和 professional background and goals 可定位到B)段。",
+            "stemZh": "如果面试官只问了专业背景与职业目标，求职者应避免谈论个人生活。",
+            "paraphrases": [
+              {
+                "source": "Don't talk about your personal life",
+                "target": "avoid talking about their personal lives",
+                "note": "同义替换"
+              },
+              {
+                "source": "professional experience and goals",
+                "target": "professional background and goals",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "It is impolite for an interviewee to interrupt the interviewer in the phone conversation.",
+          "answer": "H",
+          "evidenceQuote": "You might be eager to get your point across or talk about your experience, but interrupting the interviewer is awkward and rude.",
+          "analysis": "【定位】根据题干中的关键词impolite和interrupt the interviewer可定位到H)段。【解析】答案为H)。该段第1句提到,打断面试官是尴尬且不礼貌的。由此可知，题干是对该句信息的同义转述，题干中的impolite对应原文中的rude；题干中的interrupt the interviewer对应原文中的 interrupting the interviewer。",
+          "analysisStructured": {
+            "conclusion": "选 H：该段第1句提到,打断面试官是尴尬且不礼貌的。由此可知，题干是对该句信息的同义转述，题干中的impolite对应原文中的rude；题干中的interrupt the interviewer对应原文中的 interrupting the interviewer。",
+            "locate": "根据题干中的关键词impolite和interrupt the interviewer可定位到H)段。",
+            "stemZh": "电话交谈中打断面试官是失礼的行为。",
+            "paraphrases": [
+              {
+                "source": "rude",
+                "target": "impolite",
+                "note": "同义替换"
+              },
+              {
+                "source": "interrupting the interviewer",
+                "target": "interrupt the interviewer",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each o f them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "Disgust is a universal human emotion. One type of disgust is called physical disgust, which protects us from eating or touching things that could be dangerous for us, such as raw meat or insects. Children experience physical disgust from a very early age, but do not achieve an understanding of the concept until they are around four years old.",
+            "Some researchers maintain that there is another type of disgust, called moral disgust, that protects us from engaging in activities that can be perceived as morally wrong. Examples of moral disgust are stealing, lying or cheating.",
+            "However, not all academics think that moral disgust really exists. Some say that when we refer to disgust in relation to moral issues, we are using disgust as a metaphor (隐喻), and what we are feeling is in reality anger.",
+            "If moral disgust appears quite late in development, it makes sense to think that there is actually a social component to it. Children learn about emotions in many different ways. Of special relevance are parents-children conversations about emotions. Indeed, children whose parents talk about emotions often have a better emotional understanding than children whose parents do not discuss emotions often.",
+            "However, there are no studies that have examined how parents and children talk about disgust. This is what we set up to examine in our study.",
+            "We asked 68 English-speaking mothers and their four-, six-or eight-year-old children to discuss some stories about moral and physical disgust. Our preliminary findings show mothers and children do talk about disgust, but mainly about physical disgust and not so much about moral disgust.",
+            "When we asked mothers and children to discuss moral issues, such as whether it is OK to play with a child who has stolen someone else's snack, they linked this type of moral wrongdoing with the emotion of anger and not disgust.",
+            "Does this mean that moral disgust does not exist? Some researchers suggest moral disgust exists in adults. Our findings suggest that moral disgust is either understood at a later age or is only used metaphorically, if at all, in children as old as eight years."
+          ],
+          "paragraphsZh": [
+            "厌恶是人类共有的一种情绪。1其中一类叫作生理厌恶，这种情绪能让我们避开食用或触碰生肉、昆虫等可能危害健康的东西。孩子很小就会产生生理厌恶，但要到四岁左右，才能真正理解这一概念。",
+            "一些研究者认为,还存在另一种厌恶情绪,叫作道德厌恶，它能约束我们不去做那些会被视作违背道德的事。偷窃、撒谎、欺骗，都是会引发道德厌恶的行为。",
+            "但并非所有学者都认可道德厌恶真实存在。一些学者认为，我们谈及道德相关问题时所说的厌恶，只是把这个词当作一种隐喻，我们当下真实感受到的情绪其实是愤怒。",
+            "如果道德厌恶在人的成长过程中出现得很晚，那就说明这种情绪具备社会属性。孩童会通过多种途径认知各类情绪。其中亲子间关于情绪的沟通尤为关键。事实上，父母经常与其谈论情绪的孩子，对情绪的理解能力远高于很少开展这类沟通的孩子。",
+            "但目前暂无研究调查过亲子之间如何谈论“厌恶”这种情绪。这也是我们本次研究想要探究的内容。",
+            "我们邀请了68名母语为英语的母亲，以及她们四岁、六岁或八岁的孩子，让母亲和孩子共同讨论涉及道德厌恶与生理厌恶的小故事。初步研究结果显示：母亲和孩子之间确实会聊到厌恶情绪，但大多是围绕生理厌恶，极少谈及道德厌恶",
+            "我们让母亲和孩子探讨道德类问题，例如：能不能和偷了别人零食的小朋友一起玩要。面对这类不道德行为,母亲和孩子产生的情绪都是愤怒,而非厌恶。",
+            "这是否意味着道德厌恶这种情绪并不存在？部分研究者认为成年人身上存在道德厌恶。而我们的研究结果表明，要么年龄更大些道德厌恶才能被理解，要么即便到了8岁，也只会以隐喻的方式来使用，如果他们能理解的话。"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What does the passage tell us about physical disgust?",
+              "options": {
+                "A": "It is an emotion as contrasted with thoughts.",
+                "B": "It is a concept beyond children's understanding.",
+                "C": "It is a mechanism to keep us from being harmed.",
+                "D": "It is an experience gained from any form of danger. ・2026年6 月四级真题(第三套)・"
+              },
+              "answer": "C",
+              "evidencePara": 1,
+              "analysis": "【定位】根据题干中的关键词physical disgust可定位到第1段第2句。C）它是一种保护人们免受伤害的机制。D）它是人们从各类危险中获取的体验。【解析】答案为C)。第1段第2句提到,其中一类叫作生理厌恶，这种情绪能让我们避开食用或触碰生肉、昆虫等可能危害健康的东西。C)项是对该句的同义转述。其中keep us from being harmed对应原文protects us from... that could be dangerous for us.【干扰项排除】A)项在文中未提及，故排除;B）项是根据原文do not achieve an understanding of the concept设置的干扰,但原文说的是孩子在四岁左右才能真正理解这一概念,并非理解不了,故排除;D)项是根据原文things that could be dangerous for us设置的干扰，但原文是说生理厌恶是用来规避危险事物的保护机制，并非从各类危险中获取的体验，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：第1段第2句提到,其中一类叫作生理厌恶，这种情绪能让我们避开食用或触碰生肉、昆虫等可能危害健康的东西。C)项是对该句的同义转述。",
+                "locate": "根据题干中的关键词physical disgust可定位到第1段第2句。",
+                "stemZh": "这篇文章向我们介绍了关于生理厌恶的哪些内容？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "A)项在文中未提及，故排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "B）项是根据原文do not achieve an understanding of the concept设置的干扰,但原文说的是孩子在四岁左右才能真正理解这一概念,并非理解不了,故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "D)项是根据原文things that could be dangerous for us设置的干扰，但原文是说生理厌恶是用来规避危险事物的保护机制，并非从各类危险中获取的体验，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 47,
+              "stem": "How do some researchers perceive moral disgust?",
+              "options": {
+                "A": "It tends to appear in various forms of wrongdoing.",
+                "B": "It is just as annoying to people as physical disgust.",
+                "C": "It is a term used by common folk to describe anger.",
+                "D": "It stops people from doing anything morally wrong."
+              },
+              "answer": "D",
+              "evidencePara": 2,
+              "analysis": "【定位】根据题干中的关键词Some researchers和perceive moral disgust可定位到第2段第1句。C）它是普通人用来描述愤怒的术语。D）它能阻止人们做出任何不道德行为。【解析】答案为D)。第2段第1句提到，一些研究者认为,还存在另一种厌恶情绪，叫作道德厌恶，它能约束我们不去做那些会被视作违背道德的事。D)项是对该句的同义转述，其中stops people from doing anything morally wrong 对应原文 protects us from engaging in activities that can be perceived as morally wrong。【干扰项排除】原文中提到，错误行为（如偷窃、撒谎）是引发道德厌恶的原因，而不是道德厌恶这种情绪本身的表现形式，故排除A)项；原文并未对比人们对生理厌恶与道德厌恶的反感程度，故排除B)项；原文说的是一些学者认为人们所说的道德厌恶其实是愤怒，而不是普通人用该词描述愤怒，故排除C)项。",
+              "analysisStructured": {
+                "conclusion": "选 D：第2段第1句提到，一些研究者认为,还存在另一种厌恶情绪，叫作道德厌恶，它能约束我们不去做那些会被视作违背道德的事。",
+                "locate": "根据题干中的关键词Some researchers和perceive moral disgust可定位到第2段第1句。",
+                "stemZh": "一些研究者如何看待道德厌恶？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "原文中提到，错误行为（如偷窃、撒谎）是引发道德厌恶的原因，而不是道德厌恶这种情绪本身的表现形式，故排除A)项"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "原文并未对比人们对生理厌恶与道德厌恶的反感程度，故排除B)项"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "原文说的是一些学者认为人们所说的道德厌恶其实是愤怒，而不是普通人用该词描述愤怒，故排除C)项"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 48,
+              "stem": "Why does moral disgust appear quite late in children's development?",
+              "options": {
+                "A": "It needs to be learnt through social interactions.",
+                "B": "They have little control over its learning process.",
+                "C": "It is too complex for them to acquire.",
+                "D": "Their parents seldom talk about emotions."
+              },
+              "answer": "A",
+              "evidencePara": 4,
+              "analysis": "【定位】根据题干中的关键词appear quite late和children's development可定位到第4段第1-3句。【解析】 答案为A）。第4段第1-3句提到,如果道德厌恶在人的成长过程中出现得很晚，那就说明这种情绪具备社会属性。孩童会通过多种途径认知各类情绪。其中亲子间关于情绪的沟通尤为关键。A）项是对该信息的同义转述，其中learnt through social interactions对应原文 social component和parents-children conversations。【干扰项排除】B）项是根据原文Children learn about emotions设置的干扰，但原文说的是儿童习得情绪，而非无法掌控过程，故排除；原文仅点明道德厌恶具备社会属性，并未说明该情绪过于复杂、难以习得，故排除C)项；D项是根据原文parents talk about emotions设置的干扰，但原文是指亲子情绪交流会影响情绪认知，并非原因，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：第4段第1-3句提到,如果道德厌恶在人的成长过程中出现得很晚，那就说明这种情绪具备社会属性。孩童会通过多种途径认知各类情绪。",
+                "locate": "根据题干中的关键词appear quite late和children's development可定位到第4段第1-3句。",
+                "stemZh": "为什么道德厌恶在儿童成长发育阶段出现得很晚？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "B）项是根据原文Children learn about emotions设置的干扰，但原文说的是儿童习得情绪，而非无法掌控过程，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "原文仅点明道德厌恶具备社会属性，并未说明该情绪过于复杂、难以习得，故排除C)项"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "D项是根据原文parents talk about emotions设置的干扰，但原文是指亲子情绪交流会影响情绪认知，并非原因，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What did the author and his colleagues want to examine in their experiment?",
+              "options": {
+                "A": "What parents tell children against moral wrongdoing.",
+                "B": "What parents and children link moral wrongdoing to.",
+                "C": "How moral disgust is seen by children aged 4, 6 and 8.",
+                "D": "How disgust is discussed between parents and children."
+              },
+              "answer": "D",
+              "evidencePara": 5,
+              "analysis": "【定位】根据题干中的关键词the author and his colleagues和examine可定位到第5段。【解析】答案为D）。第5段提到，但目前暂无研究调查过亲子之间如何谈论“厌恶”这种情绪。这也是我们本次研究想要探究的内容。D）项是对该信息的同义转述，其中How disgust is discussed between parents and children对应原文 how parents and children talk about disgust。【干扰项排除】A)项是根据原文moral wrongdoing设置的干扰，但实验重点不是父母的告诚话语，故排除；B）项是根据原文将不道德行为与惯怒情绪联系在一起设置的干扰，这并非实验研究初衷，故排除；原文仅研究关于厌恶的对话，并未专门调研低龄儿童对道德厌恶的看法，故排除C)项。",
+              "analysisStructured": {
+                "conclusion": "选 D：第5段提到，但目前暂无研究调查过亲子之间如何谈论“厌恶”这种情绪。这也是我们本次研究想要探究的内容。",
+                "locate": "根据题干中的关键词the author and his colleagues和examine可定位到第5段。",
+                "stemZh": "作者和他的同事们想通过实验探究什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "A)项是根据原文moral wrongdoing设置的干扰，但实验重点不是父母的告诚话语，故排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "B）项是根据原文将不道德行为与惯怒情绪联系在一起设置的干扰，这并非实验研究初衷，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "原文仅研究关于厌恶的对话，并未专门调研低龄儿童对道德厌恶的看法，故排除C)项"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What can we infer about moral disgust from the author and his colleagues9 findings?",
+              "options": {
+                "A": "It is a notion hardly comprehensible to children.",
+                "B": "It rarely exists in children younger than eight.",
+                "C": "It is a term most parents use when talking to children.",
+                "D": "It exists in adults with a strong sense of justice."
+              },
+              "answer": "A",
+              "evidencePara": 8,
+              "analysis": "【定位】根据题干中的关键词moral disgust和findings可定位到最后一段最后一句。【解析】答案为A）。最后一段最后一句提到,要么年龄更大些道德厌恶才能被理解，要么即便到了8岁，也只会以隐喻的方式来使用,如果他们能理解的话。A)项是对该句的同义转述,其中hardly comprehensible to children对应原文 is either understood at a later age or is only used metaphorically...o【干扰项排除】B)项是依据文中儿童理解道德厌恶年龄偏晚设置的干扰，但原文并未表明8岁以下儿童几乎不存在该情绪，表述过于绝对，故排除；原文明确提到亲子间极少谈及道德厌恶，C)项与原文相，故排除；原文仅说明成年人身上存在道德厌恶，并未限定正义感强的成年人，D)项属于过度解读，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：最后一段最后一句提到,要么年龄更大些道德厌恶才能被理解，要么即便到了8岁，也只会以隐喻的方式来使用,如果他们能理解的话。",
+                "locate": "根据题干中的关键词moral disgust和findings可定位到最后一段最后一句。",
+                "stemZh": "根据作者及其同事的研究结果，关于道德厌恶我们可以推断出什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "B)项是依据文中儿童理解道德厌恶年龄偏晚设置的干扰，但原文并未表明8岁以下儿童几乎不存在该情绪，表述过于绝对，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "原文明确提到亲子间极少谈及道德厌恶，C)项与原文相，故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "偷换概念",
+                    "reason": "原文仅说明成年人身上存在道德厌恶，并未限定正义感强的成年人，D)项属于过度解读，故排除"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "After finding out details about a stranger, we mistakenly think that they also know about us. As a result, we act more honestly around them, according to a recent study in Nature.",
+            "Past research has found that we tend to assume social relationships are reciprocal (相互的). Most of the time, this assumption is accurate: someone you think of as a friend will usually consider you a friend too. But sometimes our social ties are more one-sided: for example, you might learn something about a stranger who doesn't know you at all. Researchers Anuj Shah and Michael LaForest wondered whether our tendency to believe that social ties are reciprocal could lead us to mistakenly feel that a stranger does actually know us.",
+            "In a series of lab-based studies, this is exactly what the researchers found. When we know about strangers, we erroneously think they also know about us. But the really interesting finding came when the researchers stepped out of the lab, to conduct a field experiment. The team developed leaflets (传单)containing fairly ordinary information about local community police officers, such as their favourite food, hobbies, or reasons for joining the police force. They then sent out these leaflets to every apartment in a number of housing developments in disadvantaged areas. The officers themselves also dropped off cards to local residents containing similar information.",
+            "Two months later, the researchers surveyed residents at these housing developments as well as control areas that did not receive leaflets or outreach cards. Residents were asked to imagine that they had committed a crime and how likely it would be that local officers would find out about it. They also rated how well the officers in the area knew them.",
+            "The team found that residents of the developments that had received the leaflets believed it more likely that local officers would find out about illegal activity than residents of the control areas. Even more strikingly, the team found that immediately after the leaflet distribution, there were fewer criminal complaints and arrests in the areas around the developments that had received the leaflets than around the control developments. - 2026年6 月四级真题(第三套)・"
+          ],
+          "paragraphsZh": [
+            "发表于《自然》杂志的一项近期研究发现，当我们了解到一个陌生人的详细信息后，会误以为对方也了解我们。",
+            "因此，在这类人面前，我们会表现得更加诚实。以往研究发现，人们倾向于认为社会关系是相互的。大多数情况下，这种假设是准确的：你把某人当作朋友，对方通常也会把你当作朋友。然而，有时我们的社会关系却更为单向化：例如，你可能了解到一个陌生人的情况，而对方却对你一无所知。研究人员阿努杰·沙阿和迈克尔·拉福雷斯特想弄清楚：我们倾向于相信社会关系是相互的这一观念，是否会导致我们错误地觉得一个陌生人实际上也了解自己。",
+            "通过一系列实验室研究，研究人员发现事实确实如此。当我们了解陌生人时，我们会错误地认为他们也了解我们。54]不过，真正有趣的发现出现在研究人员走出实验室、开展实地实验之时。研究团队制作了一些传单，上面印有当地社区警察的一些普通信息，例如他们最喜欢的食物、兴趣爱好或者加入警队的原因等。",
+            "随后，他们将这些传单发放到多个经济条件较差社区的每一户公寓中。与此同时，这些警察还亲自向当地居民投递了内容相似的卡片。两个月后，研究人员对这些社区以及未收到传单或宣传卡片的对照社区的居民进行了调查。",
+            "研究人员要求居民设想自己犯下了一项罪行，并评估当地警察发现此事的可能性有多大。同时，居民还需要评价自己已认为当地警察对他们了解到了什么程度。值得注意的是，研究团队还发现，在传单发放后不久,那些收到传单的社区周边地区的犯罪投诉和逮捕案件数量，都"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What is the finding of a recent study in Nature?",
+              "options": {
+                "A": "People are more honest with those who know them than with total strangers.",
+                "B": "People we want to have detailed information about are keen to know about us.",
+                "C": "People who get to know about a person wrongly assume the person knows them too.",
+                "D": "People who are familiar with each other tend to behave honestly in their everyday dealings."
+              },
+              "answer": "C",
+              "evidencePara": 1,
+              "analysis": "【定位】根据题干中的关键词a recent study in Nature可定位到第1段。【解析】答案为C)。第1段第1句提到,发表于《自然》杂志的一项近期研究发现，当我们了解到一个陌生人的详细信息后,会误以为对方也了解我们。C)项是对该句的同义转述,其中get to know about a person对应原文中的 finding out details about a stranger;wrongly assume the person knows them too 对应原文中的 mistakenly think that they also know about us。【干扰项排除】A)项是依据文中的we act more honestly around them设置的干扰，但文中说的是由于“误以为对方了解自己，因此会表现得更加诚实”，而不是“对了解自己的人比对完全陌生的人更诚实”，故排除；B）项是依据文中的After finding out details about a stranger设置的干扰，但文中说的是“我们了解到一个陌生人的详细信息后”，而不是“我们想深入了解的人也渴望了解我们”，故排除；D)项是依据文中we act more honestly around them设置的干扰，但文中说的是人们会“在这类人面前表现得更加诚实”，而不是“彼此熟悉的人在日常交往中往往表现得更诚实”，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：第1段第1句提到,发表于《自然》杂志的一项近期研究发现，当我们了解到一个陌生人的详细信息后,会误以为对方也了解我们。",
+                "locate": "根据题干中的关键词a recent study in Nature可定位到第1段。",
+                "stemZh": "《自然》杂志近期发表的一项研究发现了什么？",
+                "paraphrases": [
+                  {
+                    "source": "finding out details about a stranger",
+                    "target": "get to know about a person",
+                    "note": "同义替换"
+                  },
+                  {
+                    "source": "mistakenly think that they also know about us",
+                    "target": "wrongly assume the person knows them too",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "A)项是依据文中的we act more honestly around them设置的干扰，但文中说的是由于“误以为对方了解自己，因此会表现得更加诚实”，而不是“对了解自己的人比对完全陌生的人更诚实”，故排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "B）项是依据文中的After finding out details about a stranger设置的干扰，但文中说的是“我们了解到一个陌生人的详细信息后”，而不是“我们想深入了解的人也渴望了解我们”，故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "D)项是依据文中we act more honestly around them设置的干扰，但文中说的是人们会“在这类人面前表现得更加诚实”，而不是“彼此熟悉的人在日常交往中往往表现得更诚实”，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What does the passage say about the assumption that social relationships are reciprocal?",
+              "options": {
+                "A": "It is more the exception than the rule.",
+                "B": "It does not hold true in every situation.",
+                "C": "It does not apply to complex relationships.",
+                "D": "It is more accurate in one-sided social ties."
+              },
+              "answer": "B",
+              "evidencePara": 2,
+              "analysis": "【定位】根据题干中的关键词assumption、social relationships和reciprocal可定位到第2段。【解析】答案为B)。第2段第1-3句提到,以往研究发现，人们倾向于认为社会关系是相互的。大多数情况下，这种假设是准确的：你把某人当作朋友，对方通常也会把你当作朋友。然而，有时我们的社会关系却更为单向化：例如，你可能了解到一个陌生人的情况，而对方却对你一无所知。B)项是对以上信息的概括转述，其中does not hold true in every situation 对应原文中的 Most of the time this assumption is accurate 和 sometimes our social ties are more one-sided。【干扰项排除】A项是依据文中this assumption is accurate设置的干扰，但文中说的是“大多数情况下,这种假设是准确的”，而不是“它更多是一种例外，而不是普遍规律”，故排除；文中并未讨论这种假设是否适用于复杂的关系，故排除C)项;D)项是依据文中our social ties are more one-sided设置的干扰，但文中说的是“有时社会关系更为单向化”，因此这一假设就不成立了，而不是“在单向社会关系中，它更加准确”，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：第2段第1-3句提到,以往研究发现，人们倾向于认为社会关系是相互的。大多数情况下，这种假设是准确的：你把某人当作朋友，对方通常也会把你当作朋友。",
+                "locate": "根据题干中的关键词assumption、social relationships和reciprocal可定位到第2段。",
+                "stemZh": "关于“社会关系是相互的”这一假设，文章说了什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "A项是依据文中this assumption is accurate设置的干扰，但文中说的是“大多数情况下,这种假设是准确的”，而不是“它更多是一种例外，而不是普遍规律”，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "文中并未讨论这种假设是否适用于复杂的关系，故排除C)项"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "D)项是依据文中our social ties are more one-sided设置的干扰，但文中说的是“有时社会关系更为单向化”，因此这一假设就不成立了，而不是“在单向社会关系中，它更加准确”，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What did Anuj Shah and Michael LaForest want to find out about the belief that social relationships are reciprocal?",
+              "options": {
+                "A": "Whether it may resolve misunderstandings about social ties.",
+                "B": "Whether it could help develop one's relationships with strangers.",
+                "C": "Whether it could help strengthen interpersonal relationships.",
+                "D": "Whether it may lead to false assumptions about a stranger."
+              },
+              "answer": "D",
+              "evidencePara": 2,
+              "analysis": "【定位】根据题干中的关键词Anuj Shah、Michael LaForest和reciprocal可定位到第2段最后一句。【解析】答案为D)。第2段最后一句提到，研究人员阿努杰·沙阿和迈克尔·拉福雷斯特想弄清楚：我们倾向于相信社会关系是相互的这一观念，是否会导致我们错误地觉得一个陌生人实际上也了解自己。D)项是对该句的概括转述，其中false assumptions about a stranger对应原文中的mistakenly feel that a stranger does actually know us。【干扰项排除】A)项属于无中生有,文中没有提到这种观念是否能够化解社会关系中的误解，故排除；B)项属于无中生有，文中没有讨论这种观念是否有助于人与陌生人建立关系，故排除；文中没有提到这种观念是否有助于加强人际关系，故排除C)项。",
+              "analysisStructured": {
+                "conclusion": "选 D：第2段最后一句提到，研究人员阿努杰·沙阿和迈克尔·拉福雷斯特想弄清楚：我们倾向于相信社会关系是相互的这一观念，是否会导致我们错误地觉得一个陌生人实际上也了解自己。",
+                "locate": "根据题干中的关键词Anuj Shah、Michael LaForest和reciprocal可定位到第2段最后一句。",
+                "stemZh": "关于“社会关系是相互的”这一观念，阿努杰·沙阿和迈克尔·拉福雷斯特想探究什么？",
+                "paraphrases": [
+                  {
+                    "source": "mistakenly feel that a stranger does actually know us",
+                    "target": "false assumptions about a stranger",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "A)项属于无中生有,文中没有提到这种观念是否能够化解社会关系中的误解，故排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "B)项属于无中生有，文中没有讨论这种观念是否有助于人与陌生人建立关系，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "文中没有提到这种观念是否有助于加强人际关系，故排除C)项"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 54,
+              "stem": "When did Anuj Shah and Michael LaForest find something really interesting in their research?",
+              "options": {
+                "A": "During lab-based studies.",
+                "B": "During a field experiment.",
+                "C": "While investigating local residents5 crime.",
+                "D": "While talking to police officers nearby."
+              },
+              "answer": "B",
+              "evidencePara": 3,
+              "analysis": "【定位】根据题干中的关键词really interesting可定位到第3段第3句。【解析】答案为B)。第3段第3句提到，不过，真正有趣的发现出现在研究人员走出实验室、开展实地实验之时。B)项是对该句的同义转述,其中During a field experiment对应原文中的when...to conduct a field experiment。【干扰项排除】A)项是依据文中In a series of lab-based studies，this is exactly what the researchers found设置的干扰，但文中说的是“实验室研究验证了研究假设”，而真正有趣的发现出现在后面的实地实验中，故排除；C)项是依据文中Residents were asked to imagine that they had committed a crime设置的干扰，但文中只是让居民设想自己犯下罪行，而不是调查当地居民的犯罪情况，故排除；D)项属于无中生有，文中没有提到研究人员与附近警察交谈,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：第3段第3句提到，不过，真正有趣的发现出现在研究人员走出实验室、开展实地实验之时。B)项是对该句的同义转述,其中During a field experiment对应原文中的when...to conduct a field experiment。",
+                "locate": "根据题干中的关键词really interesting可定位到第3段第3句。",
+                "stemZh": "阿努杰·沙阿和迈克尔·拉福雷斯特是在什么时候发现真正有趣的研究结果的？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "A)项是依据文中In a series of lab-based studies，this is exactly what the researchers found设置的干扰，但文中说的是“实验室研究验证了研究假设”，而真正有趣的发现出现在后面的实地实验中，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "C)项是依据文中Residents were asked to imagine that they had committed a crime设置的干扰，但文中只是让居民设想自己犯下罪行，而不是调查当地居民的犯罪情况，故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "D)项属于无中生有，文中没有提到研究人员与附近警察交谈,故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What happened in the areas around the housing developments subjected to the studies?",
+              "options": {
+                "A": "They saw fewer crimes than the control developments.",
+                "B": "They witnessed a swifter elimination of illegal activities.",
+                "C": "Local police responded more quickly to criminal complaints than before.",
+                "D": "Local police related better to residents there than to those in other areas."
+              },
+              "answer": "A",
+              "evidencePara": 5,
+              "analysis": "【定位】根据题干中的关键词areas around the housing developments可定位到最后一段最后一句。C）当地警方对犯罪投诉的响应速度比以前更快。D）当地警方与居民之间的关系比其他地区的居民关系更加融洽。【解析】答案为A)。最后一段最后一句提到,更值得注意的是,研究团队还发现,在传单发放后不久,那些收到传单的社区周边地区的犯罪投诉和逮捕案件数量，都少于对照社区周边地区。A)项是对该句的概括转述，其中fewer crimes对应原文中的fewer criminal complaints and arrests。【干扰项排除】B)项是依据文中的fewer criminal complaints and arrests设置的干扰，但文中说的是犯罪投诉和逮捕案件数量更少”，而不是“违法活动被更迅速地消除”，故排除；文中没有提到当地警方对犯罪投诉的响应速度比以前更快，故排除C)项;D)项是依据文中的They also rated how well the officers in the area knew them设置的干扰，但文中只是调查居民认为警方对自己了解的程度，并未说明当地警方与居民之间的关系比其他地区更加融洽，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：最后一段最后一句提到,更值得注意的是,研究团队还发现,在传单发放后不久,那些收到传单的社区周边地区的犯罪投诉和逮捕案件数量，都少于对照社区周边地区。",
+                "locate": "根据题干中的关键词areas around the housing developments可定位到最后一段最后一句。",
+                "stemZh": "在研究涉及的住宅区周边地区出现了什么情况？",
+                "paraphrases": [
+                  {
+                    "source": "fewer criminal complaints and arrests",
+                    "target": "fewer crimes",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "B)项是依据文中的fewer criminal complaints and arrests设置的干扰，但文中说的是犯罪投诉和逮捕案件数量更少”，而不是“违法活动被更迅速地消除”，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "文中没有提到当地警方对犯罪投诉的响应速度比以前更快，故排除C)项"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "片面/答非所问",
+                    "reason": "D)项是依据文中的They also rated how well the officers in the area knew them设置的干扰，但文中只是调查居民认为警方对自己了解的程度，并未说明当地警方与居民之间的关系比其他地区更加融洽，故排除"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "在中国传统文化中，亲朋好友之间互赠礼物是人际交往的一种重要礼也(e tiq u ette)。赠送礼物不仅是物质的馈赠，更是情感的表达，是维系人际关系的重要纽带。一份精心挑选、符合接受者喜好的礼物，往往能加深彼此的感情。中国人遵循“礼尚往来” ( mutually exchanging courtesies ) 的传统，接受礼物时会表达谢意，并适时回赠礼物，以增进彼此的融洽关系。・2026年6 月四级真题(第三套)・",
+    "referenceEn": "In traditional Chinese culture, exchanging gifts among friends and relatives is an important etiquette in interpersonal communication. Giving gifts is not merely a material offering but also an expression of emotion, serving as an important bond that maintains interpersonal relationships. Therefore, a carefully selected gift that caters to the recipient's preferences can often deepen mutual affection. The Chinese follow the tradition of \" mutually exchanging courtesies\": when receiving a gift, they express gratitude and return a gift at an appropriate time, so as to enhance the harmonious relationship with one another. In traditional Chinese culture, giving gifts to friends and relatives is an important etiquette in people's communication. Giving gifts is not only to give things, but also to express our love, which is important to maintain relationships. Thus, if you carefully prepare a gift for your friend and he loves it, your relationship can become closer. Chinese people follow the tradition of \" mutually exchanging courtesies\". When they receive a gift, they express thanks and give a gift back at a proper time to keep their good relationships.",
+    "keyPhrases": [
+      "中国传统文化 traditional Chinese culture",
+      "亲朋好友 friendsand",
+      "互赠礼物 exchangegifts",
+      "人际交往 interpersonal",
+      "赠送礼物 givinggifts",
+      "物质的馈赠 a material offering",
+      "维系人际关系 maintain/sustain interpersonal relationships",
+      "纽带 bond",
+      "精心挑选 carefully selected/chosen",
+      "接受者 recipient"
+    ],
+    "analysis": "1.在中国传统文化中，亲朋好友之间互赠礼物是人际交往的一种重要礼节（etiquette）。句意分析本句描述的是客观事实，不是过去、现在或未来的具体事件，因此译文使用一般现在时。“是”表明该句使用系表结构，为主动语态。本句为“地点状语+主系表”结构。“在中国传统文化中”处理为介词短语作地点状语，限定互赠礼物的文化背景；“亲朋好友之间互赠礼物”为主语，其中核心表达为“互赠礼物”，处理为动名词，“亲朋好友之间”处理为介词短语作后置定语，修饰“互赠礼物”；“是”为系动词；“人际交往的一种重要礼节”为表语，其中“一种重要礼节”为核心表达，“人际交往的”可以理解为“在人际交往方面”，处理为介词短语作后置定语，修饰“礼节”。关键词推敲“中国传统文化”译为traditional Chinese culture；“亲朋好友”即“朋友和亲戚”，可译为friends and relatives；“互赠礼物”可译为exchange gifts或give gifts to each other；“人际交往”可译为interpersonal communication。2.赠送礼物不仅是物质的馈赠，更是情感的表达，是维系人际关系的重要纽带。句意分析本句描述的是“赠送礼物”这一行为的本质属性和社会功能，因此译文使用一般现在时。三个“是”表明该句使用系表结构，为主动语态。本句由三个分句组成，分句一和分句二描述的是赠送礼物的本质属性，属于一个意群，分句三是对赠送礼物的社会功能的描述，属于一个独立的意群。因此可以将分句一、二作为主句，其中“不仅...,更...”用not only...but also...结构；分句三处理成现在分词短语作伴随状语，对主句进行补充说明，其主干为“是重要纽带”，“维系人际关系”可处理为定语从句，修饰“纽带”。关键词推敲“赠送礼物”可译为Giving gifts；“物质的馈赠”可译为a material offering；“情感的表达”可译为an expression of emotion；“维系人际关系”可译为maintain/sustain interpersonal relationships；“纽带”可译为bond。3.一份精心挑选、符合接受者喜好的礼物，往往能加深彼此的感情。句意分析本句描述的是礼物对人的情感产生的普遍作用，属于客观事实，因此译文使用一般现在时。主语“礼物”发出“加深”这个动作，因此译文使用主动语态。分析句子结构可知，本句为“主谓宾”结构，主语“一份精心挑选、符合接受者喜好的礼物”较长，可以将“一份精心挑选的礼物”作为主语核心词，将“符合接受者喜好”处理为定语从句，修饰“一份精心挑选的礼物”；“能加深”为谓语；“彼此的感情”为宾语。本句为复合句，翻译时需注意定语从句的处理。分析句子间的逻辑关系可知，本句与第2句暗含因果逻辑关系。第2句为“因”，本句为“果”，因此，可以在本句译文的句首添加表示因果关系的逻辑关系词,如Therefore,Thus或As a result。关键词推敲“精心挑选”可译为carefully selected/chosen；“符合….喜好”可译为catertosomeone'spreferences或suitsomeone's preferences；“接受者”可译为recipient或receiver；“加深彼此的感情”可译为deepen mutual affection。4.中国人遵循“礼尚往来”（mutually exchanging courtesies）的传统，接受礼物时会表达谢意，并适时回赠礼物，以增进彼此的融洽关系。句意分析本句描述的是中国人的常规文化习惯和普遍行为模式，译文使用一般现在时即可。主语“中国人”是动作“遵循、接受、表达、回赠”的执行者，因此使用主动语态。分析句子结构可知，本句为复合句，句子主干为“中国人遵循“礼尚往来”的传统”，可处理为“主谓宾”结构；“接受………·，并适时……….”是对句子主干中的“礼尚往来”这一行为的具体解释，可用冒号引出，该部分无主语，在翻译时需要添加主语，再由前面的“中国人”可知，该部分的主语也是“中国人”，为了避免主语重复出现，可以使用人称代词they；“以增进彼此的融洽关系”是“礼尚往来”这一行为的目的，处理为目的状语。关键词推敲“中国人”可译为The Chinese，作整体概念；“遵循….的传统”可译为follow the tradition of..;“接受礼物”可译为receive a gift；“表达谢意”可译为express/show gratitude；“适时”即“在合适的时间”，可译为at an appropriate time或 at a proper time；“回赠礼物”可译为return a gift或give a gift in return；“增进彼此的融洽关系”可译为enhance/strengthen the harmonious relationship with one another。"
+  }
+}

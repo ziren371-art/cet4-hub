@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light" data-font-size="md">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232453c4'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='system-ui,sans-serif' font-size='28' font-weight='800'%3E4%E7%BA%A7%3C/text%3E%3C/svg%3E" />
+  <title>CET-4 真题研习社 · 大学英语四级刷题与精听平台</title>
+  <script>
+    // Apply saved theme & font size before first paint to avoid flash
+    (function () {
+      try {
+        var raw = localStorage.getItem('cet4_hub_v1');
+        if (raw) {
+          var st = JSON.parse(raw);
+          if (st && (st.theme === 'light' || st.theme === 'sepia' || st.theme === 'dark')) {
+            document.documentElement.dataset.theme = st.theme;
+          }
+          if (st && (st.fontSize === 'sm' || st.fontSize === 'md' || st.fontSize === 'lg' || st.fontSize === 'xl')) {
+            document.documentElement.dataset.fontSize = st.fontSize;
+          }
+        }
+      } catch (_) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/layout.css" />
+  <link rel="stylesheet" href="./styles/components.css" />
+</head>
+<body>
+  <div id="app-shell" class="app-shell">
+    <header id="app-header" class="app-header" role="banner"></header>
+    <main id="app-main" class="app-main" role="main">
+      <div class="loading-screen">
+        <div class="spinner" aria-hidden="true"></div>
+        <p class="text-muted">正在加载四级真题索引…</p>
+      </div>
+    </main>
+  </div>
+
+  <div id="toast-root" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+  <div id="modal-root" aria-live="assertive"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

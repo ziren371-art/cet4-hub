@@ -1,0 +1,1941 @@
+{
+  "id": "2021-06-set2",
+  "title": "2021年6月英语四级真题（第2套）",
+  "year": 2021,
+  "month": 6,
+  "set": 2,
+  "audioPath": "audio/2021-06-set2.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 80 minutes to write an essay titled \"Is technology making people lazy?\". The statement given below is for your reference. You should write at least wor words but no more than 180 words. Many studies claim that computers distract people, make them lazy thinkers and even lower their work efficiency.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "Is technology making people lazy? Is technology making people lazy? This is quite an interesting question many people might never think of. After making people lazy. \"\n\nA famous saying goes that laziness promotes the advances of technology. In turn, advanced technology makes people become lazier-after. replacing -human -beings-to -do-what-they should have done. For example, with the help of. robots, people can clean their houses without even moving their butts. With the advent of computers, the situation is going from bad to worse. Many studies claim that computers distract people, make them lazy thinkers and even lower their work efficiency. Maybe that's why many people are hopping from one website to another, having no idea of what they are doing. To conclude, technology makes people lazy. Mankind need to be aware of not becoming the slave of technology.",
+    "sampleTranslation": "【1】利用问句开篇引出话题,同时让读者产生兴趣。 【2】提出论点:科技正在让人们变懒。 【3】用相关谚语增强文章的辨识度,脱颖而出。 【4】用 For example举例证明自己的观点。 【5]利用题目给出的科学证据增强说服力。 【6】得出结论并提出建议。",
+    "scoringPoints": [
+      "第1段引出话题，表明观点：科技让人变得懒惰吗？答案是肯定的。",
+      "第2段具体论证“科技使人变懒”：有句名言说“懒惰推动了科技的进步”反过来，科技进步也让人变懒。使用题目中提供的科学研究证据进一步论证，并作出解释。",
+      "第3段得出结论并提出建议：科技让人变懒，人类需要注意不要成为科技的奴隶。"
+    ],
+    "usefulExpressions": [
+      "driverless car 无人驾驶汽车",
+      "double-edged sword 双刃剑",
+      "prevalent 流行的，普遍的",
+      "reveal 揭露;显露",
+      "innovation 创新",
+      "initiate 开始实施，发起",
+      "laboratory 实验室",
+      "hand over to machines 移交给机器",
+      "leisure 空闲,闲暇",
+      "ridiculous 荒唐的,可笑的",
+      "laborious 费劲的,耗时费力的",
+      "ethical 关于伦理的",
+      "security 安全工作；保障",
+      "lifestyle 生活方式"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              159.6
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "An 8l-year-old man ended up in Germany by accident after trying to get from Newcastle, Great Britain, to Rome, Italy. The old age pensioner was on a mission to see the Pope, who is head of the Catholic Church, and decided to make his way there by car.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  2,
+                  1
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "He was surprised when his GPS system told him he had arrived, although there were no signs of any of the famous buildings or architecture.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The man parked but didn't put on the handbrake of his car properly.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "His car rolled backwards, and in a striking display of irony, hit a sign saying \"Rom\"-the small town in North Germany he had mistakenly plugged into the GPS system.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Police said that the car had come to a halt after hitting the sign, 'but did not appear to be seriously damaged, although an ambulance was called to check on the pensioner.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The man, who lives in the UK and is originally Italian, might have been confused by the fact that Rome is written \"Roma\" in Italian and \"Rom\" in German.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What did the old age pensioner plan to do?",
+                "options": {
+                  "A": "See the Pope.",
+                  "B": "Go to Newcastle.",
+                  "C": "Travel to Germany.",
+                  "D": "Tour an Italian city."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。新闻开头指出，一名 81 岁的老人试图从英国纽卡斯尔去意大利罗马，他是为了去见天主教会的教皇。因此,答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻开头指出，一名 81 岁的老人试图从英国纽卡斯尔去意大利罗马，他是为了去见天主教会的教皇。因此,答案为A)。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What finally happened to the old man?",
+                "options": {
+                  "A": "He was taken to hospital in an ambulance.",
+                  "B": "His car hit a sign and was badly damaged.",
+                  "C": "His GPS system went out of order.",
+                  "D": "He ended up in the wrong place."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。新闻开头提到，老人试图从英国纽卡斯尔去意大利罗马,却最终意外地到了德国。由此可知，他最终到错了地方,故 答案为D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻开头提到，老人试图从英国纽卡斯尔去意大利罗马,却最终意外地到了德国。由此可知，他最终到错了地方,故 答案为D）。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              159.6,
+              280.7
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "2. What finally happened to the old man?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "D）【精析】细节辨认题。新闻开头提到，老人试图从 英国纽卡斯尔去意大利罗马,却最终意外地到了德 国。由此可知，他最终到错了地方,故答案为D）。 Glasgow has pledged to become the first. carbon neutral city in the UK. The city's council and ScottishPower have announced a range of strategies in an attempt to reduce carbon emissions ahead of the new national target of 2045.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "ScottishPower and Glasgow City Councilto make Glasgow the UK's first net-zero cityis a very welcome step. Reaching our goals will need exactly this kind of partnership approachwith government, business, local authorities and citizens all playing their part. \" Speaking ahead of the All Energy Conference being held in Glasgow, ScottishPower chief executive Keith Anderson said: \"We have a large supply of renewable energy on our doorstep and one of the only two low emission zones in action across the UK: Now, we need to invest in the technologies and programmes that transform the rest of Glasgow's econiomy and make us net zero before anyone else.\"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What do we learn from the news report?",
+                "options": {
+                  "A": "Scotland will reach the national target in carbon emissions reduction ahead of schedule.",
+                  "B": "Glasgow City Council has made a deal with ScottishPower on carbon emissions.",
+                  "C": "Glasgow has pledged to take the lead in reducing carbon emissions in the UK.",
+                  "D": "First Minister Nicola Sturgeon urged ScottishPower to reduce carbon emissions."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。新闻开头提到,格拉斯哥承诺要成为英国第一个碳中和城市,并通过一系列的措施减少碳排放。因此,答案为 C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻开头提到,格拉斯哥承诺要成为英国第一个碳中和城市,并通过一系列的措施减少碳排放。因此,答案为 C)。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What did ScottishPower's 'chief executive say ahead of the All Energy Conference?",
+                "options": {
+                  "A": "Glasgow needs to invest in new technologies to reach its goal.",
+                  "B": "Glasgow is going to explore new sources of renewable energy.",
+                  "C": "Stricter regulation is needed in transforming Glasgow's economy.",
+                  "D": "It's necessary to create more low-emission zones as soon as possible."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。新闻中提到,苏格兰电力公司的首席执行官在能源大会之前提出他们需要投资技术和项目来实现格拉斯哥其他地区的经济转型。因此,答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻中提到,苏格兰电力公司的首席执行官在能源大会之前提出他们需要投资技术和项目来实现格拉斯哥其他地区的经济转型。因此,答案为A)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              280.7,
+              429.7
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A Japanese IT firm has officially introduced an \"office cat\" policy to combat the stressful environment of the workplace..",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "A total of nine furry friends freely wander around in the office and do whatever their little hearts desire. Hidenobu Fukuda, who heads the firm, introduced the pet policy, upon request from one of his employees, allowing staff to bring their own cats to work.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Employee'Eri Ito is grateful for their animals' comforting ways. \"Cats are sleeping just beside us. It's healing.\" she said. Not only does Fukuda encourage bringing cats to. the job, but he also encourages his employees to rescue cats from overpopulated shelters or streets. He gives 5,000 yen, about 45 US dollars a month to those who rescue a cat.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  6
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "While the positives are many, there are still some obstacles. \"Sometimes a cat will walk on a phone and cut off the call, or they shut down the computers by walking onto the off switch.\" Ito says. Still, cats in the workplace have been a tremendous success for the company. The policy has led to various other companies doing the same.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What do we learn from the news report about the Japanese IT firm?",
+                "options": {
+                  "A": "It donates money to overpopulated animal shelters.",
+                  "B": "It permits employees to bring cats into their office.",
+                  "C": "It gives 5,000 yen to employees who keep pet cats.",
+                  "D": "It allows workers to do whatever their hearts desire."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。新闻开头提到，日本一家 IT公司正式推出了一项“办公室猫”政策，以改善紧张的工作环境。根据这一政策,这家公司允许员工把自己的猫带进办公室,因此答案为 B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻开头提到，日本一家 IT公司正式推出了一项“办公室猫”政策，以改善紧张的工作环境。根据这一政策,这家公司允许员工把自己的猫带进办公室,因此答案为 B)。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What does Fukuda encourage his employees to do?",
+                "options": {
+                  "A": "Keep cats off the street.",
+                  "B": "Rescue homeless cats.",
+                  "C": "Volunteer to help in animal shelters.",
+                  "D": "Contribute to a fund for cat protection."
+                },
+                "answer": "B",
+                "analysis": "细节推断题。新闻中提到福田不仅鼓励员工带着猫工作,还鼓励员工从动物数量过多的动物收容所或大街上救助猫。此处在收容所和大街上的猫都可以理解为无家可归的猫，因此 答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻中提到福田不仅鼓励员工带着猫工作,还鼓励员工从动物数量过多的动物收容所或大街上救助猫。此处在收容所和大街上的猫都可以理解为无家可归的猫，因此 答案为B)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What does the news report say about the firm's policy?",
+                "options": {
+                  "A": "It has contributed tremendously to the firm's fame.",
+                  "B": "It has helped a lot to improve animals' well-being.",
+                  "C": "It has led some other companies to follow suit.",
+                  "D": "It has resulted in damage to office equipment."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。新闻最后肯定了“办公室猫”政策的积极影响,认为带猫上班对于公司来说是一项巨大的成功,其他公司也纷纷效仿这一政策,因此答案为 C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻最后肯定了“办公室猫”政策的积极影响,认为带猫上班对于公司来说是一项巨大的成功,其他公司也纷纷效仿这一政策,因此答案为 C)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions wili be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              429.7,
+              641.4
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Has Jimmy been coming in lately?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "No, I haven't seen him around. Why? Has he been causing any trouble?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Not that I know of. But I need to see him, because my friends and I lent him some money last month. We haven't heard from him since. I heard he comes here a lot, so I thought I'd come in and check with you.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Well, that's funny. Some other fellow came in asking for Jimmy just yesterday, a real nervous, pushy type of fellow, saying he needed Jimmy for some study project they were working on.. But I can't quite remember what it was all about. Is this a lot of money we're talking about here?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "No, just 60 pounds between the three of us, but still a bit too much to just let go. He told us he'd got into an accident. Nothing serious, mind you, but he damaged someone's car and wanted to get some money together to make up for the damage he'd caused.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Hmm, isn't that sort of thing usually covered by insurance? And then, if you still wanted to give money as some sort of apology or something, he probably shouldn't have to go around borrowing it from people.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "You think Jimmy's just making it all up? See, I did think it was a bit weird for him to be asking for money for that sort of thing. And his story was a bit vague to begin with. But I thought maybe he doesn't want his parents to know about what happened. So he'd rather come to us and keep things quiet. Anyway, Jimmy is a good guy. So we didn't make a fuss about it.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "What does the man want to do?",
+                "options": {
+                  "A": "Find out where Jimmy is.",
+                  "B": "Borrow money from Jimmy.",
+                  "C": "Make friends with Jimmy.",
+                  "D": "Ask Jimmy what is to be done."
+                },
+                "answer": "A",
+                "analysis": "细节推断题。对话开头，男士向女士询问吉米的下落,并向女士解释自己和朋友借给吉米一些钱,但是已经一个月没有他的消息了。由此可知,男士是在找吉米，因此 答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话开头，男士向女士询问吉米的下落,并向女士解释自己和朋友借给吉米一些钱,但是已经一个月没有他的消息了。由此可知,男士是在找吉米，因此 答案为A)。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "What do we learn about the man who came to see the woman yesterday?",
+                "options": {
+                  "A": "He was unsure what kind of fellow Jimmy was.",
+                  "B": "He was working on a study project with Jimmy.",
+                  "C": "He wanted to make a sincere apology to Jimmy.",
+                  "D": "He wanted to invite her to join in a study project."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。对话中,女士了解男士的来意后，向他提起昨天也有人来找吉米,那个人和吉米正在做一个研究项目,因此 答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：对话中,女士了解男士的来意后，向他提起昨天也有人来找吉米,那个人和吉米正在做一个研究项目,因此 答案为B)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "What did Jimmy say happen to him one day?",
+                "options": {
+                  "A": "He got a ticket for speeding.",
+                  "B": "He got his car badly damaged.",
+                  "C": "He was involved in a traffic accident.",
+                  "D": "He had an operation for his injury."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。对话中,男士提及吉米曾告诉他自己出了车祸,C)选项中的 was involved in有“卷人,涉及”之意,和原文表达相符,因此答案. 为 C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话中,男士提及吉米曾告诉他自己出了车祸,C)选项中的 was involved in有“卷人,涉及”之意,和原文表达相符,因此答案. 为 C)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "Why did Jimmy borrow money according to the man?",
+                "options": {
+                  "A": "He needed to make some donation to charity.",
+                  "B": "He found the 60 pounds in his pocket missing.",
+                  "C": "He wanted to buy a gift for his mother's birthday.",
+                  "D": "He wanted to conceal something from his parents."
+                },
+                "answer": "D",
+                "analysis": "目的原因题。对话末尾男士分析了吉米借钱的原因,虽然有点奇怪,但是他认为吉米是不想让自己的父母知道发生了什么事,D)选项中的conceal 表示“隐瞒”，和原文表达相符，因此答案为 D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：目的原因题。对话末尾男士分析了吉米借钱的原因,虽然有点奇怪,但是他认为吉米是不想让自己的父母知道发生了什么事,D)选项中的conceal 表示“隐瞒”，和原文表达相符，因此答案为 D)。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              641.4,
+              826.4
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Hi, Max. How are you? Listen. I wanted to ask you about ordering shopping online. I've never done it before and I know that you've been doing it for ages.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Sure: I love getting my shopping delivered. It makes life so much simpler-no carrying heavy shopping bags in the rain, or trying to park the car on those huge supermarket car parks then not being able to find it again after you come out of the shops.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "But there must be some problems. I mean, how do you know that you won't get bad fruit, or that the eggs won't be broken?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Oh, come on. The food is exactly the same as the stuff you buy.in a conventional shop. They aren't going. to deliver you food that is out of date. And if you get a broken egg, well, that could happen in a conventional shop, too. If anything is really 'wrong, you can just take photographs of the damage, and they will give you the money back or replace the item.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": ". How about delivery fees? Is it not more expensive to get everything.delivered?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I actually found that it was cheaper for me, as I live quite far away from my local supermarket. So with the deliveries, I'm actually saving on petrol.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "I've never thought of that. If you aren't driving your own car, then you are saving on fuel. Right, you've convinced me. I'm going to go on the computer now and give it a try. So, which supermarket do you think is the best to order from?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Oh, no. That's definitely up to you. Otherwise, we'll be here all day.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "What did the woman want to 'ask Max about?",
+                "options": {
+                  "A": "Shopping delivery.",
+                  "B": "Shopping online.",
+                  "C": "Where he goes shopping.",
+                  "D": "How often he does shopping."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。对话开头女士开门见山,直接表明自己想咨询网上购物的相关问题,因此答案为 B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：对话开头女士开门见山,直接表明自己想咨询网上购物的相关问题,因此答案为 B)。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What does.the man.think:is. a problem with shopping in supermarkets?",
+                "options": {
+                  "A": "Searching in the aisles.",
+                  "B": "Dealing with the traffic.",
+                  "C": "Driving too long a distance.",
+                  "D": "Getting one's car parked."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。对话中男士向女士介绍网上购物使自己的生活变得简单,不需要在雨中提沉重的购物袋,也不用面对费力把车停到大超市停车场后,购物出来找不到车的窘境，对比四个选项,D)选项符合原文的表达,因此 答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：对话中男士向女士介绍网上购物使自己的生活变得简单,不需要在雨中提沉重的购物袋,也不用面对费力把车停到大超市停车场后,购物出来找不到车的窘境，对比四个选项,D)选项符合原文的表达,因此 答案为D)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "What is the woman's concern about shopping Oonline?",
+                "options": {
+                  "A": "The after-sales service.",
+                  "B": "The replacement policy.",
+                  "C": "The quality of food products.",
+                  "D": "The damage to the packaging."
+                },
+                "answer": "C",
+                "analysis": "细节推断题。对话中,女士认为网上购物会有一些问题，询问男士怎么知道自己不会收到坏水果或者收到碎鸡蛋。由此可知,女士担心网上购物会出现食品质量问题,因此 答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话中,女士认为网上购物会有一些问题，询问男士怎么知道自己不会收到坏水果或者收到碎鸡蛋。由此可知,女士担心网上购物会出现食品质量问题,因此 答案为C)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What does the man find about shopping online?",
+                "options": {
+                  "A": "It saves money.",
+                  "B": "It offers more choice.",
+                  "C": "It increases the joy of shopping.",
+                  "D": "It is less time-consuming."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。对话末尾,女士询问男士快递费用,担心网上购物花费高。男士表示网上购物对他来说更便宜,因为他住得离超市比较远，用快递的方式可以省下油费,因此答案为 A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话末尾,女士询问男士快递费用,担心网上购物花费高。男士表示网上购物对他来说更便宜,因为他住得离超市比较远，用快递的方式可以省下油费,因此答案为 A)。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A ), B ), C ) and D ). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              826.4,
+              1036.4
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A recent study found that 10 percent of British children suffer from math anxiety. This means they have overwhelming negative emotions towards the subject, ranging from rage to despair:: Other emotions triggered by math include feelings of tension and frustration. Physical symptoms include a racing heart or struggling to catch breath.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The phenomenon of math anxiety is characterized as a general sense of feeling that the subject is hard compared_with-other.subjects leading-to-a subsequent lack-or-loss-of-confidence. Researchers said they investigated individuals' attitudes towards mathematics because of what could be referred to as a mathematics crisis in the UK. There's a widespread misunderstanding that only low performing children suffer from math anxiety. People automatically assume children are anxious about math because they are poor achievers..",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  17
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "In fact, more than three quarters of children with high levels of math anxiety are normal to high achievers.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Probably their math anxiety will go unnoticed because their performance is good. But in the long term their performance is negatively affected.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "So the real danger here is that children who. will completely able to do math at a normal level may keep away from it because they feel anxious.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Math anxiety can severely disrupt students' performance in the subject in both primary and secondary school. But importantly--and surprisingly--this new study suggests that the majority of students experiencing math anxiety have normal to high math ability.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What did a recent study find about some British children?",
+                "options": {
+                  "A": "They have little talent for learning math.",
+                  "B": "They need medical help for math anxiety.",
+                  "C": "They need extra help to catch up in the math class.",
+                  "D": "They have strong negative emotions towards math."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。短文开头指出，最近的一项研究发现,10%的英国儿童患有数学焦虑。这意味着他们对这门学科有着从愤怒到绝望的强烈的消极情绪，由数学触发的情绪还包括紧张和沮丧,体征表现为心跳加速或呼吸困难。因此,答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文开头指出，最近的一项研究发现,10%的英国儿童患有数学焦虑。这意味着他们对这门学科有着从愤怒到绝望的强烈的消极情绪，由数学触发的情绪还包括紧张和沮丧,体征表现为心跳加速或呼吸困难。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What is the widespread misunderstanding about. math anxiety?",
+                "options": {
+                  "A": "It will gradually pass away without teachers' help.",
+                  "B": "It affects low performing children only.",
+                  "C": "It is related to a child's low intelligence.",
+                  "D": "It exists mostly among children from poor families."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。短文中提到,有一种普遍的误解认为只有表现不佳的儿童才会患上数学焦虑,因此答案为 B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文中提到,有一种普遍的误解认为只有表现不佳的儿童才会患上数学焦虑,因此答案为 B)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What does the passage say about British 'students with math anxiety?",
+                "options": {
+                  "A": "Most of them have average to strong math ability.",
+                  "B": "Most of them get timely help from their teachers.",
+                  "C": "They will regain confidence with counselling.",
+                  "D": "They are mostly secondary school students."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。短文最后提到，一项新研究表明,大多数经历数学焦虑的学生，其数学能力正常或高于正常水平，即大多数有数学焦虑的学生有较强的数学能力，因此 答案为A）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文最后提到，一项新研究表明,大多数经历数学焦虑的学生，其数学能力正常或高于正常水平，即大多数有数学焦虑的学生有较强的数学能力，因此 答案为A）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1036.4,
+              1216.7
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "People spend a lot of time using phones and computers. Much of that time is devoted to text messages and social media. But many people choose to spend their time playing computer games. For years, parents and teachers have worried that these games might be addictive. And now, the World Health Organization has recognized addiction to computer games as a disease. The organization explains that this decision reflects general agreement among experts around the world that some people have a problem computer games a priority over' their responsibilities. They may play games instead of attending school, or work, or socializing:- According to the World Health Organization experts, people's use of computer games is different from their use of the Internet, social media and online shopping. These experts claim there is not sufficient data to indicate that people's reliance on those other activities is an addiction. But they argue that playing computer games to access is different. This behavior can become a disorder. To meet the new definition for addiction, the behavior must damage a person's relationships or performance at school or work, and this must last for at least a year. Still not all behavior experts agree. Some argue that there's not enough research on the subject. Thus, they claim it is too early to call computer game addicvion a disorder.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19,
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What conclusion has the World Health Organization come to recently?",
+                "options": {
+                  "A": "Social media addiction is a threat to our health.",
+                  "B": "Too many people are addicted to smartphones.",
+                  "C": "Addiction to computer games is a disease.",
+                  "D": "Computer games can be rather addictive."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。短文开头指出，人们花大量时间玩手机和电脑游戏，家长和老师担心这些游戏会使人上瘾；接着指出，世界卫生组织已经认定电脑游戏成瘾是-种疾病。因此答案为 C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文开头指出，人们花大量时间玩手机和电脑游戏，家长和老师担心这些游戏会使人上瘾；接着指出，世界卫生组织已经认定电脑游戏成瘾是-种疾病。因此答案为 C)。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What is said of people with addictive behavior?",
+                "options": {
+                  "A": "They prioritize their favored activity over what they should do.",
+                  "B": "They do their favored activity whenever and wherever possible.",
+                  "C": "They are unaware of the damage their behavior is doing to them.",
+                  "D": "They are unable to get rid of their addiction without professional help."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。短文提到,世界卫生组织指出，世界各地专家普遍认为有些人对于玩游戏会表现出一种缺乏控制的行为模式，他们把电脑游戏置于自己的责任之上，他们可能只玩游戏，而不去上学、工作或社交。A）选项中的favored activity对应文中的 computer games，选项中what they should do 则对应 their responsibilities,因此答案为 A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文提到,世界卫生组织指出，世界各地专家普遍认为有些人对于玩游戏会表现出一种缺乏控制的行为模式，他们把电脑游戏置于自己的责任之上，他们可能只玩游戏，而不去上学、工作或社交。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What do some behavior experts think of addiction to computer games?",
+                "options": {
+                  "A": "It may be less damaging than previously believed.",
+                  "B": "There will never be agreement on its harm to people.",
+                  "C": "It may prove to be beneficial to developing creativity.",
+                  "D": "There is not enough evidence to classify it as a disease."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。短文最后指出,并非所有行为专家都同意电脑游戏成瘾是种疾病的说法,有些人认为这方面的研究还不够,他们认为将电脑游戏成瘾称为一种疾病还为时过早。因此 答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文最后指出,并非所有行为专家都同意电脑游戏成瘾是种疾病的说法,有些人认为这方面的研究还不够,他们认为将电脑游戏成瘾称为一种疾病还为时过早。因此 答案为D)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1216.7,
+              1423.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Maybe you carry the most powerful passport in the world, or perhaps the rarest passport. Whatever the case, your passport will likely be one of four colors: red, blue, green or black, although there are slight variations. Switzerland's passport is dark red, for example, while most European countries prefer a shade of red. That's almost brown. There are no official rules regarding passport colors, but countries follow a certain set of norms when designing them. The International Civil Aviation Organization, which works to define the principles of air travel, suggests that countries use a suitable type, size and style for official documents like passports. should be able to be read by a machine at temperatures ranging from 10 degrees Celsius to 50 degrees Celsius, under the conditions where the air can be extremely dry or moist.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Despite these existing recommendations, there is nothing regarding the cover color. Why? Simply put, countries stick to darker and more conservative colors because they appear more official. And they can also hide dirt and wear. While there's little innovation when it comes to passport cover color, the same cannot be said for the pages. The passports of many countries can take images of their well-known geographical features and wildlife, which also function as security features as some are only visible under a special light.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  24,
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What do we learn about most European passports?",
+                "options": {
+                  "A": "They are relatively uniform in color and design.",
+                  "B": "They appear more formal than other passports.",
+                  "C": "They are a shade of red bordering on brown.",
+                  "D": "They vary in color from country to country."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。短文开头提到,各国护照以红色、蓝色、绿色或黑色为主,接着举例指出多数欧洲国家的护照更喜欢使用近似棕色的红色，因此答案为 C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文开头提到,各国护照以红色、蓝色、绿色或黑色为主,接着举例指出多数欧洲国家的护照更喜欢使用近似棕色的红色，因此答案为 C)。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What does the passage say about the design of passports?",
+                "options": {
+                  "A": "They must endure wear and tear.",
+                  "B": "They look more official.",
+                  "C": "They must be made from a rare material.",
+                  "D": "They are easily identifiable."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。短文提到,对于护照的颜色没有官方规定，但是各国在设计护照时会遵循一定的标准,因此答案为 D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文提到,对于护照的颜色没有官方规定，但是各国在设计护照时会遵循一定的标准,因此答案为 D）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "Why are dark colors chosen for passport covers?",
+                "options": {
+                  "A": "",
+                  "B": "",
+                  "C": "",
+                  "D": ""
+                },
+                "answer": "B",
+                "analysis": "目的原因题。短文提到,各个国家坚持护照封面使用深色和更保守的颜色，因为它们看起来更正式,因此 答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：目的原因题。短文提到,各个国家坚持护照封面使用深色和更保守的颜色，因为它们看起来更正式,因此 答案为B)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What is one special function of the images inside many passports?",
+                "options": {
+                  "A": "For beauty.",
+                  "B": "For variety.",
+                  "C": "For visibility.",
+                  "D": "For security."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。短文最后提到,许多国家的护照上可以使用本国著名的地理特征和野生动物的图像,这些图像可以作为安全特征，因为有些图像只有在特殊的光线下才能看到，因此答案为 D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文最后提到,许多国家的护照上可以使用本国著名的地理特征和野生动物的图像,这些图像可以作为安全特征，因为有些图像只有在特殊的光线下才能看到，因此答案为 D)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. &eh choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "Social isolation poses more health risks than obesity or smoking 15 cigarettes a day, according to research published by Brigham Young University. The {{26}} is that loneliness is a huge, if silent, risk factor.\n\nLoneliness affects physical health in two ways. First, it produces stress hormones that can lead to many health problems. Second, people who live alone are less likely to go to the doctor {{27}}, to 四级2021年6月 26\n\nexercise or to eat a healthy diet.\n\nPublic health experts in many countries are {{28}} how to address widespread loneliness in our society. Last year Britain even appointed a minister for loneliness. \"Loneliness {{29}} almost every one of us at some point,\" its minister for loneliness Baroness Barran said. \"It can lead to very serious health {{30}} for individuals who become isolated and disconnected.\"\n\nBarran started a \"Let's Talk Loneliness\" campaign that {{31}} difficult conversations across Britain. He is now supporting \" {{32}} benches,\" which are public seating areas where people are encouraged to go and chat with one another. The minister is also {{33}} to stop public transportation from being cut in ways that leave people isolated.\n\nMore than one-fifth of adults in both the United States and Britain said in a 2018 {{34}} that they\n\noften or always feel lonely. More than half of American adults are unmarried, and researchers have found that even among those who are married, 30% of relationships are {{35}} strained. A quarter of Americans now live alone, and as the song says, one is the loneliest number.",
+      "passageZh": "杨百翰大学公布的一项研究显示，与社会隔绝带来的健康风险比肥胖或每天吸 15支烟更大。这意味着孤独是一个巨大的风险因素,尽管它是无声的。\n\n孤独从两个方面影响身体健康。第一，它会产生能导致许多健康问题的压力荷尔蒙。第二,独居的人不太可能去看医生,不太可能去锻炼,也不太可能有健康的饮食。\n\n许多国家的公共卫生专家正在讨论如何解决社会中普遍存在的孤独问题。去年,英国甚至任命了一巴隆尼斯·巴伦说，“对于变得孤立和与世隔绝的人来说,它会导致非常严重的健康后果。”\n\n巴伦发起了一个名为“让我们谈谈孤独”的活动,在全英国引发了艰难的对话。他现在支持“友好长椅”,这是一种公共座位区,鼓励人们去那里互相聊天。这位部长还在努力阻止公共交通中断，以免人们被孤立。\n\n在2018年的一项调查中,美国和英国超过五分之一的成年人表示,他们经常或总是感到孤独。超过一半的美国成年人是未婚的,研究人员发现,即使是那些已婚人士，也有 30%的人关系非常紧张。现在有四分之一的美国人是独居的，正如那首歌里唱的那样，一是最孤独的数字。",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "abruptly",
+          "pos": "adv.",
+          "meaning": "突然地"
+        },
+        {
+          "letter": "B",
+          "word": "appointments",
+          "pos": "n.",
+          "meaning": "预约"
+        },
+        {
+          "letter": "C",
+          "word": "consequences",
+          "pos": "n.",
+          "meaning": "结果"
+        },
+        {
+          "letter": "D",
+          "word": "debating",
+          "pos": "v.",
+          "meaning": "讨论，辩论"
+        },
+        {
+          "letter": "E",
+          "word": "dimensions",
+          "pos": "n.",
+          "meaning": "维度"
+        },
+        {
+          "letter": "F",
+          "word": "friendly",
+          "pos": "adj.",
+          "meaning": "友好的"
+        },
+        {
+          "letter": "G",
+          "word": "hindered",
+          "pos": "v.",
+          "meaning": "阻碍，妨碍"
+        },
+        {
+          "letter": "H",
+          "word": "idiom",
+          "pos": "n.",
+          "meaning": "习语，成语"
+        },
+        {
+          "letter": "I",
+          "word": "implication",
+          "pos": "n.",
+          "meaning": "含意"
+        },
+        {
+          "letter": "J",
+          "word": "pushing",
+          "pos": "v.",
+          "meaning": "推动，推进"
+        },
+        {
+          "letter": "K",
+          "word": "severely",
+          "pos": "adv.",
+          "meaning": "十分严重地"
+        },
+        {
+          "letter": "L",
+          "word": "sparked",
+          "pos": "v.",
+          "meaning": "引发"
+        },
+        {
+          "letter": "M",
+          "word": "splitting",
+          "pos": "v.",
+          "meaning": "分裂，分开"
+        },
+        {
+          "letter": "N",
+          "word": "survey",
+          "pos": "n./v.",
+          "meaning": "调查"
+        },
+        {
+          "letter": "O",
+          "word": "touches",
+          "pos": "n./v.",
+          "meaning": "触摸"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "I",
+          "analysis": "【考点】名词辨析题。【语法判断】空格位于定冠词 The 之后，因此空格处需要填入名词。因为空格后的系动词is是单数，因此本空应填入不可数名词或可数名词单数形式。【语义判断】本句意为：孤独是一个巨大的风险因素,尽管它是无声的。由上一句可知，与社会隔绝带来的健康风险比肥胖或每天吸 15支烟更大,这说明孤独是一个巨大的险因素，因此空格处应填入含有“说明，表明”意义的名词，故本题答案为 I）implication。在备选项中,H）idiom和 N）survey 不符合语义,因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 I (implication · n. 含意)：本句意为：孤独是一个巨大的风险因素,尽管它是无声的。由上一句可知，与社会隔绝带来的健康风险比肥胖或每天吸 15支烟更大,这说明孤独是一个巨大的险因素，因此空格处应填入含有“说明，表明”意义的名词，故本题答案为 I）implication。",
+            "locate": "空格位于定冠词 The 之后，因此空格处需要填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 implication）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "B",
+          "analysis": "【考点】名词辨析题。.【语法判断】空格位于 the doctor 之后,推测空格所填词应为名词，且与,the doctor 构成名词词组。【语义判断】本句意为：独居的人不太可能去医生。由句意可知，独居的人不太可能去看医生。the doctor appointments 意为“就诊预约”,而 go to the doctor appointments 是固定表达,意为“去看医生”,故本题答案为 B）appointments。",
+          "analysisStructured": {
+            "conclusion": "选 B (appointments · n. 预约)：本句意为：独居的人不太可能去医生。由句意可知，独居的人不太可能去看医生。",
+            "locate": "空格位于 the doctor 之后,推测空格所填词应为名词，且与,the doctor 构成名词词组。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 appointments）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "D",
+          "analysis": "．【考点】动词辨析题。--－D)-【语法判断}-分析句子结构可知,空格位于-are-之-后,空格后面为“how+不定式”结构,相当于名词性从句，因此空格处需要填入动词的分词形式，与are共同构成句子的谓语。【语义判断】本句意为：许多国家的公共卫生专家正在如何解决社会中普遍存在的孤独问题。由前两段可知,孤独带来很多危害,那么专家们需要研究如何解决这一问题，因此空格处应填入含有或接近“研究”意义的动词。备选词中只有D）debating\"讨论\"词义最接近,故为本题答案。",
+          "analysisStructured": {
+            "conclusion": "选 D (debating · v. 讨论，辩论)：本句意为：许多国家的公共卫生专家正在如何解决社会中普遍存在的孤独问题。由前两段可知,孤独带来很多危害,那么专家们需要研究如何解决这一问题，因此空格处应填入含有或接近“研究”意义的动词。",
+            "locate": "第 28 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 debating）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "O",
+          "analysis": "【考点】动词辨析题。【语法判断】空格位于名词Loneliness 之后，而且本句缺少谓语动词，因此空格处需要填入动词的第三人称单数形式。【语义判断】备选词中只有 Otouches 符合语法要求,将它代人句中，则句意为“几乎每个人在某个时刻都会感到孤独”,符合文义，因此本题答案为 O) touches.",
+          "analysisStructured": {
+            "conclusion": "选 O (touches · n./v. 触摸)：备选词中只有 Otouches 符合语法要求,将它代人句中，则句意为“几乎每个人在某个时刻都会感到孤独”,符合文义，因此本题答案为 O) touches.",
+            "locate": "空格位于名词Loneliness 之后，而且本句缺少谓语动词，因此空格处需要填入动词的第三人称单数形式。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n./v.（本题选 touches）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "C",
+          "analysis": "【考点】名词辨析题。.【语法判断】分析句子结构可知,句子主干为主谓宾结构,且宾语不完整。health 与空格所填词构成名词词组，作句子的宾语。health是名词作定语，空格处所填词作为宾语中心词也应该是名词。【语义判断】本句意为：对于变得孤立和与世隔绝的人来说，它会导致非常严重的健康由第一段可知,孤独带来很大的健康风险,那么自然会引起严重的健康后果，因此空格处应填入含有“结果，后果”意义的名词，故本题 答案为C) consequences。",
+          "analysisStructured": {
+            "conclusion": "选 C (consequences · n. 结果)：本句意为：对于变得孤立和与世隔绝的人来说，它会导致非常严重的健康由第一段可知,孤独带来很大的健康风险,那么自然会引起严重的健康后果，因此空格处应填入含有“结果，后果”意义的名词，故本题 答案为C) consequences。",
+            "locate": "分析句子结构可知,句子主干为主谓宾结构,且宾语不完整。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 consequences）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "L",
+          "analysis": "【考点】动词辨析题。【语法判断】分析句子结构可知,空格所在的定语从句缺少谓语，因此空格处需要填入动词。主句是一般过去时,所以从句也应该为过去时。·【语义判断】本句意为：巴伦发起了一个名为“让我们谈谈孤独”的活动，在全英国艰难的对话。由句意可知，该活动让人们开始谈论孤独，也就是所谓的“艰难的对话”，因此空格处应填入含有“引起，激起”意义的词，故本题答案--. -为L)-sparked。- -",
+          "analysisStructured": {
+            "conclusion": "选 L (sparked · v. 引发)：本句意为：巴伦发起了一个名为“让我们谈谈孤独”的活动，在全英国艰难的对话。由句意可知，该活动让人们开始谈论孤独，也就是所谓的“艰难的对话”，因此空格处应填入含有“引起，激起”意义的词，故本题答案--. -为L)-sparked。",
+            "locate": "分析句子结构可知,空格所在的定语从句缺少谓语，因此空格处需要填入动词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 sparked）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "F",
+          "analysis": "【考点】形容词辨析题。【语法判断】分析句子结构可知，本句成分完整，空格位于名词 benches 之前,因此空格处需要填入形容词。【语义判断】分析句意可知，所谓的“benches\"就是人们可以互相聊天的公共座位区域，因此空格处应填入含有积极意义的形容词，以体现出 benches 的积极作用，故本题 答案为F）friendly。备选项中只有一个形容词,也可以由此确定答案。",
+          "analysisStructured": {
+            "conclusion": "选 F (friendly · adj. 友好的)：分析句意可知，所谓的“benches\"就是人们可以互相聊天的公共座位区域，因此空格处应填入含有积极意义的形容词，以体现出 benches 的积极作用，故本题 答案为F）friendly。备选项中只有一个形容词,也可以由此确定答案。",
+            "locate": "分析句子结构可知，本句成分完整，空格位于名词 benches 之前,因此空格处需要填入形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 friendly）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "J",
+          "analysis": "【考点】语义理解题。【语法判断】空格位于 is 之后,因此空格处需要填入形容词或动词的分词形式。【语义判断】本句意为：这位部长还阻止公共交通中断，以免人们被孤立。本句中的The minister 指的就是英国负责孤独问题的部长，这是他为了减少孤独而采取的另外一项措施，因此空格处应填入含有或接近“试图,努力”意义的词,故本题答案为 J）pushing。",
+          "analysisStructured": {
+            "conclusion": "选 J (pushing · v. 推动，推进)：本句意为：这位部长还阻止公共交通中断，以免人们被孤立。本句中的The minister 指的就是英国负责孤独问题的部长，这是他为了减少孤独而采取的另外一项措施，因此空格处应填入含有或接近“试图,努力”意义的词,故本题答案为 J）pushing。",
+            "locate": "空格位于 is 之后,因此空格处需要填入形容词或动词的分词形式。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 pushing）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "N",
+          "analysis": "【考点】名词辨析题。【语法判断】空格位于a 2018 之后,因此空格处需要填入可数名词的单数形式。【语义判断】本句意为:在2018 年的一项中,美国和英国超过五分之一的成年人表示，他们经常或总是感到孤独。由句意可知,空格处应填入含有“研究，调查”意义的名词，故本题 答案为N) survey.",
+          "analysisStructured": {
+            "conclusion": "选 N (survey · n./v. 调查)：本句意为:在2018 年的一项中,美国和英国超过五分之一的成年人表示，他们经常或总是感到孤独。由句意可知,空格处应填入含有“研究，调查”意义的名词，故本题 答案为N) survey.",
+            "locate": "空格位于a 2018 之后,因此空格处需要填入可数名词的单数形式。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n./v.（本题选 survey）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "K",
+          "analysis": "【考点】副词辨析题。【语法判断】空格位于系动词 are 和形容词strained之间，且句子成分完整，因此需要填入副词。【语义判断】本句意为：即使是那些已婚人士，也有30%的人关系紧张。由句意可知,空格处应填入表示程度的副词，故本题 答案为K）severely。另外一个备选副词A）abruptly 不能表示程度,因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 K (severely · adv. 十分严重地)：本句意为：即使是那些已婚人士，也有30%的人关系紧张。由句意可知,空格处应填入表示程度的副词，故本题 答案为K）severely。",
+            "locate": "空格位于系动词 are 和形容词strained之间，且句子成分完整，因此需要填入副词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：to be + [形容词]（系动词 be 后接形容词；to be exact = 确切地说）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. &eh paragraph is marked with a letter. Ans^r the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "What happens when a language has no words for numbers?",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "Numbers do not exist in all cultures. There are numberless hunter-gatherers in Amazonia, living along branches of the world's largest river tree. Instead of using words for precise quantities, these people rely exclusively on terms similar to \"a few\" or \"some. \" In contrast, our own lives are governed by numbers. As you read this, you are likely aware of what time it is, how old you are, your checking account balance, your weight and so on. The exact numbers we think with impact everything in our lives.",
+          "zh": "数字并不是存在于所有文化中。在亚马孙流域,无数以采集狩猎为生的人沿着世界上流域面积最大的河流的支流生活。这些人不使用精确的数量词语，而只使用类似“少量”或“一些”这样的词汇。相比之下,我们自己的生活是被数字支配的。就在你读这篇文章的时候，你很可能知道现在是几点了,你多大了,你的支票账户余额,你的体重等等。我们思考所用的确切的数字影响着我们生活中的一切。"
+        },
+        {
+          "label": "B",
+          "en": "But, in a historical sense, number-conscious people like us are the unusual ones. For the bulk of our species' approximately 200,000-year lifespan, we had no means of precisely representing quantities. What's more, the 7,000 or so languages that exist today vary dramatically in how they utilize numbers.",
+          "zh": "但是，从历史意义来看,像我们这样有数字意识的人类是不寻常的。在人类大约 20 万年的生命中,我们大部分时间没有办法精确地表示数量。而且,在目前现存的大约7,000 种语言中,如何使用数字也存在巨大差异。"
+        },
+        {
+          "label": "C",
+          "en": "Speakers of anumeric, or numberless, languages offer a window into how the invention of numbers reshaped the human experience. Cultures without numbers, or with only one or two precise numbers, include the Munduruku and Pirahã in Amazonia. Researchers have also studied some adults in Nicaragua who were never taught number words. Without numbers, healthy human adults struggle to precisely distinguish and recall quantities as low as four. In an experiment, a researcher will place nuts into a can one at a time and then remove them one by one. The person watching is asked to signal when all the nuts have been removed. Responses suggest that anumeric people have some trouble keeping track of how many nuts remain in the can, even if there are only four or five in total.",
+          "zh": "不懂数字的人或使用无数字语言的人提供了一个窗口，让我们了解数字的发明是如何重塑人类体验的。那些没有数字的文化,或是仅有一两个精确数字的文化，包括亚马孙流域的蒙杜鲁库和皮拉哈。研究人员还研究了尼加拉瓜一些从未学过数字单词的成年人。在没有数字的情况下，健康的成年人很难精确区分和回忆低至4 的数量。在一项实验中,研究人员一次一个地把坚果放进罐子里,然后一个一个地把它们取出来。当所有的坚果都被取出后,观看的人被要求发出信号。他们的反应表明,没有数字概念的人很难记住罐子里还有多少坚果,尽管总数只有四个或五个。上的区分,尽管这些对于你我这样的人而言是非常自然的事情。虽然世界上只有一小部分语言是没有数字或接近没有数字的，但它们证明了数字词汇不是人类的通用词汇。境。当我还是孩子的时候,我和不懂数字的人共同生活过一段时间，他们是居住在黑色迈西河两岸的皮拉哈人。像其他外来者一样,我不断被他们对于我们共同的生态环境的强大理解力所折服。然而不懂数字的人在需要精确区分数量的任务前苦苦挣扎。或许这并不令人惊。毕竟,如果不数数,有谁能说出树上到底有七个还是八个椰子呢？这些看似非常简单的区别在不懂数字的人眼里是很难辩别的。"
+        },
+        {
+          "label": "D",
+          "en": "This and many other experiments have led to a simple conclusion:When people do not have number words, they struggle to make quantitative distinctions that probably seem natural to someone like you or me. While only a small portion, of the world's languages are anumeric or nearly anumeric, they demonstrate that number words are not a human universal.",
+          "zh": ""
+        },
+        {
+          "label": "E",
+          "en": "It is worth stressing that these anumeric people are cognitively (在认知方面) normal, well-adapted to the surroundings they have dominated for centuries. As a child, I spent some time living with anumeric people, the Piraha who live along the banks of the black Maici River. Like other outsiders, I was continually impressed by their superior understanding of the ecology we shared. Yet numberless people struggle with tasks that require precise discrimination between quantities. Perhaps this should be unsurprising. After all, without counting, how can someone tell whether there are, say, seven or eight coconuts (椰子) in a tree? Such seemingly straightforward distinctions become blurry through numberless eyes.",
+          "zh": ""
+        },
+        {
+          "label": "F",
+          "en": "This conclusion is echoed by work with anumeric children in industrialized societies. Prior to being spoon-fed number words, children can only approximately discriminate - quantities beyond three. We must be handed the cognitive tools of numbers before we can consistently and easily recognize higher quantities. In fact, acquiring the exact meaning of number words is a painstaking process that takes children years. Initially, kids learn numbers much like they learn letters. They recognize that numbers are organized sequentially, but have little awareness of what each individual number means. With time, they start to understand that a given number represents a quantity greater by one than the number coming before it. This \"successor principle\" is part of the foundation of our numerical (数字的)cognition, but requires extensive practice to understand.",
+          "zh": "这一结论得到了对工业化社会中的无数字概念的儿童的研究的响应。在被填鸭式教授数字之前,孩子们只能大致区分超过3的数量。我们必须掌握数字的认知工具，才能持续且容易地辨认出更大的数量。事实上,习得数字单词的确切含义是一个艰苦的过程,需要花费孩子们很多年的时间。最初的时候，孩子们学习数字就像他们学习字母一样。他们意识到数字是按照顺序排列的，但是却对每个单字大 1。这种“顺序原理”是我们数字认知的基础的一部分，但是需要大量的练习去理解。"
+        },
+        {
+          "label": "G",
+          "en": "None of us, then, is really a\"numbers person.\" We are not born to handle quantitative distinctions skillfully. In the absence of the cultural traditions that fill our lives with numbers from infancy, we would all struggle with even basic quantitative distinctions. Number words and their written forms transform our quantitative reasoning as they are introduced into our cognitive experience by our parents, peers and school teachers. The process seems so normal that we sometimes think of it as a natural part of growing up, but it is not. Human brains come equipped with certain quantitative instincts that are refined with age, but these instincts are very limited.",
+          "zh": "我们中没有人是真正的“数字人”。我们不是天生就能够熟练地进行数量区分。如果没有从婴儿期就灌输数字概念的文化传统,我们都要为甚至基本的数量区分而挣扎。当数字词汇和它们的书面形式被我们的父母、同龄人和学校老师引入我们的认知经验时，它们改变了我们对数量的推理。这个过程是如此寻常，以至于我们有时候认为这就是成长中一个很自然的部分，但事实并非如此。人类的大脑天生具备某种定量本能,随着年龄的增长会不断完善，但是这种本能是有限的。"
+        },
+        {
+          "label": "H",
+          "en": "Compared with other mammals, our numerical instincts are not as remarkable as many assume. We even share some basic instinctual quantitative reasoning with distant non-mammalian relatives like birds. Indeed, work with some other species suggests they too can refine their quantitative thought if they are introduced to the cognitive power tools we call numbers.",
+          "zh": "和其他哺乳动物相比,我们的数字本能并不像很多人想象的那样非凡。我们甚至与鸟类等非哺乳动物远亲共享一些基本的定量推理本能。事实上，对一些其他物种的研究表明,如果引入我们称之为数字的认知能力工具，它们也能够完善它们的量化思维。所以，我们最开始是如何创造了这些“非自然”的数字的呢？确切地说,答案就在你的指尖。世界上的大部分语言使用以10、20 或5为基数的数字系统。也就是说,这些小一些的数字是大一些的数字的基础。英语就是以10为基数或者说是十进制的一种语言,如14(4+10)和31(3×10+1)就是很好的证明。我们说十进制的语言,因为我们祖先的语言——原始印欧语系,是以十进制为基础的。原始印欧语系是十进制的原因是，在很多文化中,我们祖先的手作为一种途径，让人们理解了“一只手上的五根手指和另一只手上的五根手指是等量的”。这种瞬间的想法被用语言表达出来并代代相传。这就是为什么在很多种语言中,数字“5”都来源于“手”这个词。因此,很多的数字系统都是两个重要因素的副产品：人类的语言能力和我们关注于自己的手和手指的倾向。这种对手工的依赖——作为人类用两条腿直立行走的间接副产物——在大多数的文化中帮助产生了数字,但并非所有的文化都是如此。"
+        },
+        {
+          "label": "I",
+          "en": "So, how did we ever invent\"unnatural\" numbers in the first place? The answer is, literally, at your fingertips. The bulk of the world's languages use base-10, base-20 or base-5 number systems. That is, these smaller numbers are the basis of larger numbers. English is a base-10 or decimal (十进制的) language, as evidenced by words like 14 (\"four\"+\"10\") and 31 (\"three\" X \"10\"+\"one\"). We speak a decimal language because an ancestral tongue, proto-Indo-European, was decimally based. Proto-IndoEuropean was decimally oriented because, as in so many cultures, our ancestors' hands served as the gateway to the realization that\"five fingers on one hand is the same as five fingers on the other. \" Such momentary thoughts were represented in words and passed down across generations. This is why the word\"five\" in many languages is derived from the word for\"hand.\" Most number systems, then, are the by-product of two key factors: the human capacity for language and our inclination for focusing on our hands and fingers. This manual fixation—an indirect by-product of walking upright on two legs— has helped yield numbers in most cultures, but not all.",
+          "zh": ""
+        },
+        {
+          "label": "J",
+          "en": "Cultures without numbers also offer insight into the cognitive influence of particular numeric traditions. Consider what time it is. Your day is ruled by minutes and seconds, but these concepts are not real in any physical sense and are nonexistent to numberless people. Minutes and seconds are the verbal and written representations of an uncommon base-60 number system used in ancient Mesopotamia. They reside in our minds, numerical artifacts (人工制品)that not all humans inherit conceptually.",
+          "zh": "没有数字的文化也提供了对特定数字传统的认知影响的洞察。思考一下现在几点了。你的每一天都是被分分秒支配的,但是这些概念在任何物理意义上并不存在，同时对于不懂数字的人来说也并不存在。分和秒是古代美索不达米亚使用的一种罕见的以60 为基数的数字系统的口头和书面的表达方式。它们存在于我们的头脑中,并不是所有人都能从概念上继承的数字人工制品。"
+        },
+        {
+          "label": "K",
+          "en": "Research on the language of numbers shows, more and more, that one of our species' key characteristics is tremendous linguistic (语言的)and cognitive diversity. If we are to truly understand how much our cognitive lives differ cross-culturally, we must continually explore the depths of our species' linguistic diversity.",
+          "zh": "起越来越多的数字语言方面的研究表明,我们人类的一个最重要的特点是在语言和认知方面的多样性。如果我们想真正理解我们的认知生活在不同文化中有多么不同,我们就必须持续地探索人类语言多样性的深度。"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "It is difficult for anumeric people to keep track of the change in numbers even when the total is very small.",
+          "answer": "C",
+          "evidenceQuote": "Responses suggest that anumeric people have some trouble keeping track of how many nuts remain in the can, even if there are only four or five in total.",
+          "analysis": "【定位】由题干中的 anumeric people. 和 keep track of 定位到文章 C)段最后一句。【精析】同义转述题。定位句提到,他们的反应表明,没有数字概念的人很难记住罐子中还有多少坚果，尽管总数只有四个或五个。题干中的anumeric people 和 keep track of 和原文表达方式完全一致,且题干中的 change in numbers 对应原文中的 how many nuts remain in the can,故答案为 C)。",
+          "analysisStructured": {
+            "conclusion": "选 C：定位句提到,他们的反应表明,没有数字概念的人很难记住罐子中还有多少坚果，尽管总数只有四个或五个。",
+            "locate": "由题干中的 anumeric people. 和 keep track of 定位到文章 C)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "how many nuts remain in the can",
+                "target": "change in numbers",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "Human numerical instincts are not so superior to those of other mammals as is generally believed.",
+          "answer": "H",
+          "evidenceQuote": "Compared with other mammals, our numerical instincts are not as remarkable as many assume.",
+          "analysis": "【定位】由题干中的Human numerical instincts 和other mammals 定位到文章 H)段第一句。【精析】同义转述题。定位句指出，和其他哺乳动物相比,我们的数字本能并不像很多人想象的那样非凡。题干中的 Human numerical instincts 和other mammals 和文中所述一致，且题干中的superior to 对应原文中的 remarkable,题干中的as is generally believed 对应原文中的 as many assume,故答案为 H)。",
+          "analysisStructured": {
+            "conclusion": "选 H：定位句指出，和其他哺乳动物相比,我们的数字本能并不像很多人想象的那样非凡。",
+            "locate": "由题干中的Human numerical instincts 和other mammals 定位到文章 H)段第一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "remarkable",
+                "target": "superior to",
+                "note": "同义替换"
+              },
+              {
+                "source": "as many assume",
+                "target": "as is generally believed",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "The author emphasizes being anumeric does not affect one's cognitive ability.",
+          "answer": "E",
+          "evidenceQuote": "It is worth stressing that these anumeric people are cognitively (在认知方面) normal, well-adapted to the surroundings they have dominated for centuries.",
+          "analysis": "【定位】由题干中的 anumeric 和 cognitive ability定位到文章E)段第一句。【精析】细节辨辨认题。定位句提到，值得强调的是，这些不懂数字的人在认知方面是正常的，很好地适应了他们统治了几个世纪的环境。题干中的not affect one's cognitive ability 对应原文中的cognitively normal,故答案为 E)。",
+          "analysisStructured": {
+            "conclusion": "选 E：细节辨辨认题。定位句提到，值得强调的是，这些不懂数字的人在认知方面是正常的，很好地适应了他们统治了几个世纪的环境。",
+            "locate": "由题干中的 anumeric 和 cognitive ability定位到文章E)段第一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "cognitively normal",
+                "target": "not affect one's cognitive ability",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "In the long history of mankind, humans who use numbers are a very small minority.",
+          "answer": "B",
+          "evidenceQuote": "What's more, the 7,000 or so languages that exist today vary dramatically in how they utilize numbers.",
+          "analysis": "【定位】由题干中的 In the long history of mankind 定位到文章 B)段第一句。【精析】同义转述题。定位句提到,从历史意义来看,像我们这样对数字有意识的人类是不寻常的。题干中的 In the long history of mankind 对应原文中的 in a historical sense，题干中的 a very small minority 对应原文中的 the unusual ones。故 答案为B)。",
+          "analysisStructured": {
+            "conclusion": "选 B：定位句提到,从历史意义来看,像我们这样对数字有意识的人类是不寻常的。",
+            "locate": "由题干中的 In the long history of mankind 定位到文章 B)段第一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "in a historical sense",
+                "target": "In the long history of mankind",
+                "note": "同义替换"
+              },
+              {
+                "source": "the unusual ones",
+                "target": "a very small minority",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "An in-depth study of differences between human languages contributes to a true understanding of cognitive differences between cultures.",
+          "answer": "K",
+          "evidenceQuote": "If we are to truly understand how much our cognitive lives differ cross-culturally, we must continually explore the depths of our species' linguistic diversity.",
+          "analysis": "【定位】由题干中的 differences between human languages 和 cognitive differences between cultures 定位到文章 K)段最后一句。【精析】同义转述题。定位句提到,如果我们想真正理解我们的认知生活在不同文化中有多么不同,我们就必须持续地探索人类语言多样性的深度。题干中的differences between human languages 对应原文中的 our species'’ linguistic diversity,题干中的 cognitive differences between cultures 对应原文中的 how much ouir cognitive lives differ cross-culturally,故答案为 K)。",
+          "analysisStructured": {
+            "conclusion": "选 K：定位句提到,如果我们想真正理解我们的认知生活在不同文化中有多么不同,我们就必须持续地探索人类语言多样性的深度。",
+            "locate": "由题干中的 differences between human languages 和 cognitive differences between cultures 定位到文章 K)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "how much ouir cognitive lives differ cross-culturally",
+                "target": "cognitive differences between cultures",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "A conclusion has been drawn from many experiments that anumeric people have a hard time distinguishing quantities.",
+          "answer": "D",
+          "evidenceQuote": "This and many other experiments have led to a simple conclusion:When people do not have number words, they struggle to make quantitative distinctions that probably seem natural to someone like you or me.",
+          "analysis": "【定位】由题干中的 many experiments 和 a hard time distinguishing quantities 定位到文章D)段第一句。【精析】同义转述题。定位句提到,这个实验和许多其他的实验得出了一个简单的结论：当人们没有数字词汇时,他们很难进行数量上的区分,尽管这些对于你我这样的人而言是非常自然的事情。题干中的 experiments 和 conclusion 均和原文一致。题干中的 anumeric people 对应原文中的people do not have number words,题干中的 have a hard time distinguishing quantities 对应原文中的 struggle to make quantitative distinctions,故答案为 D)。",
+          "analysisStructured": {
+            "conclusion": "选 D：定位句提到,这个实验和许多其他的实验得出了一个简单的结论：当人们没有数字词汇时,他们很难进行数量上的区分,尽管这些对于你我这样的人而言是非常自然的事情。题干中的 experiments 和 conclusion 均和原文一致。",
+            "locate": "由题干中的 many experiments 和 a hard time distinguishing quantities 定位到文章D)段第一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "people do not have number words",
+                "target": "anumeric people",
+                "note": "同义替换"
+              },
+              {
+                "source": "struggle to make quantitative distinctions",
+                "target": "have a hard time distinguishing quantities",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "Making quantitative distinctions is not an inborn skill.",
+          "answer": "G",
+          "evidenceQuote": "None of us, then, is really a\"numbers person.\" We are not born to handle quantitative distinctions skillfully.",
+          "analysis": "【定位】由题干中的Making quantitative distinctions 和 not an inborn skill 定位到文章G)段第二句。【精析】同义转述题。定位句提到,我们不是天生就能够熟练地进行定量区分。题干中的 Making quantitative distinctions 对应原文中的 handle quantitative distinctions,题干中的 not an inborn skill 对应原文中的 are not born to,故答案为 G)。",
+          "analysisStructured": {
+            "conclusion": "选 G：定位句提到,我们不是天生就能够熟练地进行定量区分。",
+            "locate": "由题干中的Making quantitative distinctions 和 not an inborn skill 定位到文章G)段第二句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "handle quantitative distinctions",
+                "target": "Making quantitative distinctions",
+                "note": "同义替换"
+              },
+              {
+                "source": "are not born to",
+                "target": "not an inborn skill",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "Every aspect of our lives is affected by numbers.",
+          "answer": "A",
+          "evidenceQuote": "The exact numbers we think with impact everything in our lives.",
+          "analysis": "【定位】由题干中的 Every aspect of our lives 和numbers 定位到文章 A)段最后三句。【精析】同义转述题。定位句提到,我们的生活是被数字支配的。就在你读这篇文章的时候，你很可能知道现在是几点了，你多大了，你的支票账户余额，你的体重等等。我们思考所用的确切的数字影响着我们生活中的一切。题干中的 Every aspect of our lives 对应原文中的 everything in our lives，故 答案为A）。",
+          "analysisStructured": {
+            "conclusion": "选 A：定位句提到,我们的生活是被数字支配的。就在你读这篇文章的时候，你很可能知道现在是几点了，你多大了，你的支票账户余额，你的体重等等。",
+            "locate": "由题干中的 Every aspect of our lives 和numbers 定位到文章 A)段最后三句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "everything in our lives",
+                "target": "Every aspect of our lives",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "Larger numbers are said to be built upon smaller numbers.",
+          "answer": "I",
+          "evidenceQuote": "That is, these smaller numbers are the basis of larger numbers.",
+          "analysis": "【定位】由题干中的 larger numbers 和 smaller numbers 定位到文章 I)段第四句。【精析】同义转述题。定位句提到,这些小一些的数字是大一些的数字的基础。题干中的 larger numbers 和 smaller numbers 均和原文一致,题干中的 to be built upon 对应原文中的 are the basis of,故 答案为I)。",
+          "analysisStructured": {
+            "conclusion": "选 I：定位句提到,这些小一些的数字是大一些的数字的基础。题干中的 larger numbers 和 smaller numbers 均和原文一致,题干中的 to be built upon 对应原文中的 are the basis of,故 答案为I)。",
+            "locate": "由题干中的 larger numbers 和 smaller numbers 定位到文章 I)段第四句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "are the basis of",
+                "target": "to be built upon",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "It takes great efforts for children to grasp the concept of number words.",
+          "answer": "F",
+          "evidenceQuote": "In fact, acquiring the exact meaning of number words is a painstaking process that takes children years.",
+          "analysis": "【定位】由题干中的 takes great efforts for children 和 grasp the concept of number words 定位到文章 F)段最后一句。【精析】细节辨辨认题。定位句提到,这种“顺序原理”是我们数字认知的基础之一，但是需要大量的练习去理解。题干中的 takes great efforts 对应原文中的 requires extensive practice,题干中的 the concept of number words 对应原文中的 the foundation of our numerical cognition,故答案为 F)。",
+          "analysisStructured": {
+            "conclusion": "选 F：细节辨辨认题。定位句提到,这种“顺序原理”是我们数字认知的基础之一，但是需要大量的练习去理解。",
+            "locate": "由题干中的 takes great efforts for children 和 grasp the concept of number words 定位到文章 F)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "requires extensive practice",
+                "target": "takes great efforts",
+                "note": "同义替换"
+              },
+              {
+                "source": "the foundation of our numerical cognition",
+                "target": "the concept of number words",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is fallowed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "Sugar shocked. That describes the reaction of many Americans this week following revelations that, 50 years ago, the sugar industry paid Harvard scientists for research that shifted the focus away from sugar's role in heart disease — and put the spotlight (注意的中心) squarely on dietary fat.",
+            "What might surprise consumers is just how many present-day nutrition studies are still funded by the food industry. Nutrition scholar Marion Nestle of New York University spent a year informally tracking industry-funded studies on food. \"Roughly 90% of nearly 170 studies favored the sponsor's interest,\" Nestle tells us. Other systematic reviews support her conclusions.",
+            "For instance, studies funded by Welch Foods-the brand behind Welch's 100% Grape Juice-found that drinking Concord grape juice daily may boost brain function. Another, funded by Quaker Oats, concluded, as a Daily Mail story put it, that \"hot oatmeal (燕麦粥)breakfast keeps you full for longer.\"",
+            "Last year, The New York Times revealed how Coca-Cola was funding well-known scientists and organizations promoting a message that, in the battle against weight gain, people should pay more attention to exercise and less to what they eat and drink. Coca-Cola also released data detailing its funding of several medical institutions and associations between 2010 and 2015.",
+            "\"It's certainly a problem that so much research in nutrition and health is funded by industry,\" says Bonnie Liebman, director of nutrition at the Center for Science in the Public Interest. \"When the food industry pays for research, it often gets what it pays for.\" And what it pays for is often a pro-industry finding.",
+            "Given thisenv ironment， consumers should.be skeptical(怀疑的)when reading the latest finding in nutrition science and ignore the latest study that pops up on your news feed. \"Rely on health experts who've reviewed all the evidence,\" Liebman says, pointing to the official government Dietary Guidelines,",
+            "which are based on reviews of hundreds of studies.",
+            "\"And that expert advice remains pretty simple,\" says Nestle. \"We know what healthy diets are lots of vegetables, not too much junk food, balanced calories. Everything else is really difficult to do experimentally. \""
+          ],
+          "paragraphsZh": [
+            "糖震惊。这描述了本周许多美国人对于下面这个被揭露的真相的反应：50年前，制糖业资助哈佛大学科学家将研究重心从糖在心脏病中的影响,完全转移到了膳食脂肪。令消费者惊诉的是,现在有多少营养研究仍是由食品工业资助的。",
+            "纽约大学的营养学家玛丽恩·内斯特尔花了一年的时间非正式地跟踪了各种工业资助的食品研究。内斯特尔告诉我们：“在将近170 项研究中,大约有 90%的研究会偏祖赞助商的利益。”其他系统的研究综述也支持她的结论。",
+            "例如，韦尔奇食品公司——韦尔奇百分百葡萄汁背后的品牌——资助的研究发现，每天喝康科德葡萄汁有助于增强大脑功能。另一家由桂格燕麦公司资助的研究总结道，正如《每日邮报》的故事所说，“早餐吃热燕麦粥能让你保持更长时间的饱腹感。",
+            "”去年，《纽约时报》披露了可口可乐公司资助知名科学家以及组织来宣传一个信息，在对抗增重的斗争中，人们应该更加注意锻炼，少关注饮食。可口可乐公司还公布了2010年至2015年期间，资助数家医疗机构和协会的详细数据。",
+            "“如此多的营养和健康研究都是由工业界资助的,这当然是个问题，\"公共利益科学中心的营养主任邦妮：利伯曼说。“食品工业为研究提供资金时,通常会得到相应的回报。”他们所支付的往往是一个利于推动该行业发展的发现。",
+            "鉴于这种环境，消费者在阅读营养科学的最新发现时应持怀疑态度,并且忽略新闻推送上弹出的最新研究。“信赖那些已经审阅了所有证据的健康专家，”利伯曼如是说，她指的是政府官方的饮食指南，该指南是基于对数百项研究的回顾。",
+            "“专家的建议仍然很简单，”内斯特尔说，“我们知道什么是健康饮食——多吃蔬菜,少吃垃圾食品,平衡热量。",
+            "其他一切都很难通过实验来完成。”"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What did Harvard scientists do 50 years ago?",
+              "options": {
+                "A": "They raised public awareness of the possible causes of heart disease.",
+                "B": "They turned public attention away from the health risks of sugar to fat.",
+                "C": "They placed the sugar industry in the spotlight with their new findings.",
+                "D": "They conducted large-scale research on the role of sugar in people's health."
+              },
+              "answer": "B",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的 Harvard scientists 和 50 years ago 定位到首段第二句。【精析】细节辨认题。定位句指出,50 年前,制糖业资助哈佛大学科学家将研究重心从糖在心脏病中的影响,转移到了膳食脂肪。由此可见，他们把公众的注意力从糖的健康风险转移到脂肪上，故答案为 B)。【避错】文中并未提到50 年前,科学家的研究提高了公众对心脏病可能病因的认识,故排除A)。根据定位句可知，他们的发现使人们关注了膳食脂肪,而非制糖业，故排除C)。文中未提到哈佛大学科学家对糖在心脏病中的影响的研究程度和规模,故排除 D)。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句指出,50 年前,制糖业资助哈佛大学科学家将研究重心从糖在心脏病中的影响,转移到了膳食脂肪。由此可见，他们把公众的注意力从糖的健康风险转移到脂肪上，故答案为 B)。",
+                "locate": "由题干中的 Harvard scientists 和 50 years ago 定位到首段第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "文中并未提到50 年前,科学家的研究提高了公众对心脏病可能病因的认识,故排除A)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "根据定位句可知，他们的发现使人们关注了膳食脂肪,而非制糖业，故排除C)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "文中未提到哈佛大学科学家对糖在心脏病中的影响的研究程度和规模,故排除 D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What does Marion Nestle say about present-day nutrition studies?",
+              "options": {
+                "A": "They took her a full year to track and analyze.",
+                "B": "Most of them are based on systematic reviews.",
+                "C": "They depend on funding from the food industries.",
+                "D": "Nearly all of them serve the purpose of the funders."
+              },
+              "answer": "D",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的 Marion Nestle 和 present-day nutrition studies 定位到第二段。【精析】推理判断题。定位段第二、三句提到,纽约大学的营养学家玛丽恩·内斯特尔花了一年的时间非正式地跟踪了各种工业资助的食品研究。她指出,在将近170项研究中，大约有90%的研究都会偏祖赞助商的利益。其他系统的研究综述也支持她的结论。由此可知，几乎所有的营养研究都是为资助者服务的,D)中的 Nearly all of them 对应原文中的 Roughly 90% of nearly 170 studies,故答案为 D)。【避错】文章第二段第二句提到，玛丽恩·内斯特尔花了一年的时间跟踪了各种工业资助的食品研究。但是并没有提到是否进行了分析，故排除A)。第二段第三句指出，其他系统的研究综述也支持内斯特尔的结论。而非当今的营养研究是基于系统综述,故排除B)。第二段第一句提到,令消费者惊呀的是，现在有很多营养研究仍是由食品工业资助的。而非当今的营养研究必须依赖食品工业资助，C)项为过度推断,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位段第二、三句提到,纽约大学的营养学家玛丽恩·内斯特尔花了一年的时间非正式地跟踪了各种工业资助的食品研究。她指出,在将近170项研究中，大约有90%的研究都会偏祖赞助商的利益。",
+                "locate": "由题干中的 Marion Nestle 和 present-day nutrition studies 定位到第二段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "文章第二段第二句提到，玛丽恩·内斯特尔花了一年的时间跟踪了各种工业资助的食品研究。但是并没有提到是否进行了分析，故排除A)"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "第二段第三句指出，其他系统的研究综述也支持内斯特尔的结论。而非当今的营养研究是基于系统综述,故排除B)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "第二段第一句提到,令消费者惊呀的是，现在有很多营养研究仍是由食品工业资助的。而非当今的营养研究必须依赖食品工业资助，C)项为过度推断,故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What did Coca-Cola-funded studies claim?",
+              "options": {
+                "A": "Exercise is more important to good health than diet.",
+                "B": "Choosing what to eat and drink is key to weight control.",
+                "C": "Drinking Coca-Cola does not contribute to weight gain.",
+                "D": "The food industry plays a major role in fighting obesity."
+              },
+              "answer": "A",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的 Coca-Cola-funded studies 定位到第四段第一句。A）·精析】细节辨辨认题。定位句指出，去年，《纽约时报》披露了可口可乐公司资助知名科学家以及组织来宣传一个信息，在对抗增重的斗争中，人们应该更加注意锻炼，少关注饮食。由此可见，由可口可乐公司资助的研究声称锻炼对于身体健康比饮食更重要，故 答案为A)。【避错】定位句指出，研究声称锻炼比饮食更重要。B)表述与定位句相矛盾,故排除。文章并未提及喝可口可乐不会增加体重,故排除C)。文章未提及食品工业在对抗肥胖方面起着重要作用，故排除。",
+              "analysisStructured": {
+                "conclusion": "正确答案为 A。",
+                "locate": "由题干中的 Coca-Cola-funded studies 定位到第四段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "文章并未提及喝可口可乐不会增加体重,故排除C)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What does Liebman say about industry-funded research?",
+              "options": {
+                "A": "It simply focuses on nutrition and health.",
+                "B": "It causes confusion among consumers.",
+                "C": "It rarely results in objective findings.",
+                "D": "It runs counter to the public interest."
+              },
+              "answer": "C",
+              "evidencePara": 5,
+              "analysis": "【定他】由题干中的Liebman 和 industry-funded research 定位到第五段。【精析】推理判断题。第五段第二、三句提到,利伯曼认为“食品工业为研究提供资金时，通常会得到相应的回报。”他们所支付的往往是一个利于推动该行业的发展的发现。由此可见，由食品工业资助的研究,其结果并不客观,故 答案为C)。【避错】文中并没有提及这些研究只关注营养和健康，A)为无中生有,故排除。定位段指出,这些研究的结果大多有利于推动该行业的发展，而非这些结果会对大众造成混乱,B)为过度推断,故排除。文章并未提及利伯曼认为这些研究结果会损害公众利益,故排除 D)。",
+              "analysisStructured": {
+                "conclusion": "选 C：【定他】由题干中的Liebman 和 industry-funded research 定位到第五段。【精析】推理判断题。",
+                "locate": "文章第 5 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "文章并未提及利伯曼认为这些研究结果会损害公众利益,故排除 D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What is the author's advice to consumers?",
+              "options": {
+                "A": "Follow their intuition in deciding what to eat.",
+                "B": "Be doubtful of diet experts' recommendations.",
+                "C": "Ignore irrelevant information on their news feed.",
+                "D": "Think twice about new nutrition research findings."
+              },
+              "answer": "D",
+              "evidencePara": 6,
+              "analysis": "【定位】由题干中的 author's advice to consumers定位到第六段第一句。【精析】推理判断题。定位句指出，鉴于这种环境，消费者在阅读营养科学的最新发现时应持怀凝态度，并且忽略新闻推送上弹出的最新研究。由此可见，作者的建议是对新的营养研究成果三思而后行，D）中的 Think twice 对应原文中的skeptical,故 答案为D)。【避错】文章末段最后两句提到，我们知道什么是健康饮食——多吃蔬菜，少吃垃圾食品，平衡热量。其他一切都很难通过实验来完成。这句话的意思是其他应该怎么做其实很难通过实验的方式验证，而非建议读者要靠直觉，A)为过度推断，故排除。定位句指出，要对新的研究结果持怀疑的态度，而非对饮食专家的建议持怀疑态度，故排除B）。定位句指出，消费者应忽略新闻推送的最新研究，而非忽略无关信息，故排除C)。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句指出，鉴于这种环境，消费者在阅读营养科学的最新发现时应持怀凝态度，并且忽略新闻推送上弹出的最新研究。由此可见，作者的建议是对新的营养研究成果三思而后行，D）中的 Think twice 对应原文中的skeptical,故 答案为D)。",
+                "locate": "由题干中的 author's advice to consumers定位到第六段第一句。",
+                "stemZh": "",
+                "paraphrases": [
+                  {
+                    "source": "skeptical",
+                    "target": "Think twice",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "定位句指出，要对新的研究结果持怀疑的态度，而非对饮食专家的建议持怀疑态度，故排除B）"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "定位句指出，消费者应忽略新闻推送的最新研究，而非忽略无关信息，故排除C)"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "Success was once defined as being able to stay at a company for a long time and move up the corporate ladder. The goal was to reach the top, accumulate wealth and retire to a life of ease. My father is a successful senior executive. In 35 years, he worked for only three companies.",
+            "When I started my career, things were already different. If you weren't changing companies every three or four years, you simply weren't getting ahead in your career. But back then, if you were a consultant or freelancer (自由职业者), people would wonder what was wrong with you. They would assume you had problems getting a job.",
+            "Today, consulting or freelancing for five businesses at the same time is a badge of honor. It shows how valuable an individual is. Many companies now look to these \"ultimate professionals\" to solve problems their full-time teams can't. Or they save money by hiring \"top-tier (顶尖的)experts\" only for particular projects.",
+            "Working at home or in cafes, starting businesses of their own, and even launching business ventures that eventually may fail, all indicate \"initiative,\" \"creativity,\" and \"adaptability,\" which are desirable qualities in today's workplace. Most important, there is a growing recognition that people who balance",
+            "work and play, and who work at what they are passionate about, are more focused and productive, delivering greater value to their clients.",
+            "Who are these people? They are artists, writers, programmers, providers of office services and career advice. What's needed now is a marketplace platform specifically designed to bring freelancers and clients together. Such platforms then become a place to feature the most experienced, professional, and creative talent. This is where they conduct business, where a sense of community reinforces the culture and values of the gig economy (零工经济)，and where success is rewarded with good reviews that encourage more business.",
+            "Slowly but surely, these platforms create a bridge between traditional enterprises and this emerging economy. Perhaps more important, as the global economy continues to be disrupted by technology and other massive change, the gig economy will itself become an engine of economic and social transformation."
+          ],
+          "paragraphsZh": [
+            "成功曾经被定义为能在一家公司任职很长时间并获得晋升。目的是到达高位，积累财富,退休后安度晚年。我的父亲就是一名成功的高管。35 年来,他只在三家公司任职。",
+            "当我开始我的职业生涯时,事情已经不同了。如果你不是每三四年就换一家公司,那么就说明你并未在职业生涯中前进。但是在那个时候，如果你是一名顾问或自由职业者，人们就会认为你有问题。",
+            "他们会认为你在找工作方面有困难。现如今，能够同时为五家企业做咨询或做自由职业者是荣耀的象征。这能说明一个人的价值所在。很多公司如今都指望这些“最出色的专业人士”来解决他们全职团队无法解决的问题。",
+            "或者他们通过仅为特殊项目雇用“顶尖专家”来节省资金。在家或是在咖啡厅工作，自己创业，甚至发起最终可能会失败的商业风投，都表明了“主动性”“创造力”和“适应性”,这些都是现如今的职场非常需要的品质。",
+            "最重要的是,越来越多的人意识到那些能够平这些人是谁呢？",
+            "他们是艺术家、作家、程序员、提供办公服务和职业建议的人。目前需要的是一个专门为集合自由职业者和客户而搭建的职场平台。这样的平台将成为最具经验、最专业和最有创造力的人才的聚集地。这就是他们经营业务的地方,在这里，社区意识会强化这种零工经济的文化和价值,在这里，成功会得到良好的评价，从而催生更多的业务。",
+            "虽然漫长但非常确定的是,这些平台在传统企业和这一新兴经济之间架起了一座桥梁。或许更重要的是,随着全球经济持续受到科技和其他重大改变的干扰,零工经济本身将会成为经济和社会转型的引擎。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What does the author use the example of his father to illustrate?",
+              "options": {
+                "A": "How long people took to reach the top of their career.",
+                "B": "How people accumulated wealth in his father's time.",
+                "C": "How people viewed success in his father's time.",
+                "D": "How long people usually stayed in a company."
+              },
+              "answer": "C",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的 the example of his father 定位到第一段。【精析】推理判断题。定位段指出,成功曾经被定义为能在一家公司任职很长时间并获得晋升。目的是到达高位，积累财富，退休后安度晚年。第三、四句提到了作者父亲的亲身经历，用以说明该段前两句的内容，即在其父辈的年代，人们对于成功的定义是怎样的,故答案为 C)。【避错】文章首段虽然提及了在作者父辈的年代，人们会在一家公司中努力晋升并积累财富，但并未提及晋升的年限问题以及积累财富的方式，故排除 A)和 B)。该段虽然提到了作者父亲任职的时间，但是并不能代表所有人的情况,故排除D)。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位段指出,成功曾经被定义为能在一家公司任职很长时间并获得晋升。目的是到达高位，积累财富，退休后安度晚年。",
+                "locate": "由题干中的 the example of his father 定位到第一段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "文章首段虽然提及了在作者父辈的年代，人们会在一家公司中努力晋升并积累财富，但并未提及晋升的年限问题以及积累财富的方式，故排除 A)和 B)"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "文章首段虽然提及了在作者父辈的年代，人们会在一家公司中努力晋升并积累财富，但并未提及晋升的年限问题以及积累财富的方式，故排除 A)和 B)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "该段虽然提到了作者父亲任职的时间，但是并不能代表所有人的情况,故排除D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 52,
+              "stem": "Why did people often change jobs when the author started his career?",
+              "options": {
+                "A": "It was considered a fashion at that time.",
+                "B": "It was a way to advance in their career.",
+                "C": "It was a response to the changing job market.",
+                "D": "It was difficult to keep a job for long."
+              },
+              "answer": "B",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的 often change jobs 和 the author started his career 定位到第二段第一、二句。【精析】细节辨认题。定位句提到，当作者开始他的职业生涯时,事情已经不同了。如果你不是每三四年就换一家公司，那么就说明你并未在职业生涯中前进。由此可知，人们频繁换工作是为了促进职业发展，故 答案为B)。【避错】A)项提及的时尚问题,在定位段中并无体现,故排除。C)项提及不断变化的就业市场,同样在第二段中没有涉及,故排除。D)项指出长久地坚持一份工作很难,文中无此类表述,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句提到，当作者开始他的职业生涯时,事情已经不同了。如果你不是每三四年就换一家公司，那么就说明你并未在职业生涯中前进。",
+                "locate": "由题干中的 often change jobs 和 the author started his career 定位到第二段第一、二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "A)项提及的时尚问题,在定位段中并无体现,故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "C)项提及不断变化的就业市场,同样在第二段中没有涉及,故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "D)项指出长久地坚持一份工作很难,文中无此类表述,故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What does the author say about people now working for several businesses at the same time?",
+              "options": {
+                "A": "They are often regarded as most treasured talents.",
+                "B": "They are able to bring their potential into fuller play.",
+                "C": "They have control over their life and work schedules.",
+                "D": "They feel proud of being outstanding problem solver."
+              },
+              "answer": "A",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的 working for several businesses at the same time 定位到第三段第一句。【精析】细节辨认题。定位句指出,现如今，能够同时为五家企业工作是荣耀的象征。接下来的一句指出这能说明一个人的价值所在。也就是说,能同时为多家企业工作的人通常是有价值的人才，故 答案为A)。【避错】第三段并未提及能同时为多家企业工作的人是否充分发挥了他们的潜力，故排除 B)。第四段虽然提到了能够平衡工作和娱乐的人，但我们无法得知这些人是不是同时为多家企业工作的人,故排除C)。文中并未提及人们是否为自己能出色地解决问题而自豪，故排除D)。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句指出,现如今，能够同时为五家企业工作是荣耀的象征。接下来的一句指出这能说明一个人的价值所在。",
+                "locate": "由题干中的 working for several businesses at the same time 定位到第三段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "第三段并未提及能同时为多家企业工作的人是否充分发挥了他们的潜力，故排除 B)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "第四段虽然提到了能够平衡工作和娱乐的人，但我们无法得知这些人是不是同时为多家企业工作的人,故排除C)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "文中并未提及人们是否为自己能出色地解决问题而自豪，故排除D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What have businesses come to recognize now?",
+              "options": {
+                "A": "Who is capable of solving problems with ease.",
+                "B": "How people can be more focused and productive.",
+                "C": "What kind of people can contribute more to them.",
+                "D": "Why some people are more passionate about work."
+              },
+              "answer": "C",
+              "evidencePara": 4,
+              "analysis": "【定位】 由题干中的 businesses 和 recognize 定位到第四段第二句。【精析】细节辨认题。定位句提到,越来越多的人意识到那些能够平衡工作和娱乐的人，以及做自己喜爱的工作的人，会更加专注和高效，从而为他们的客户提供更大的价值,故 答案为C)。【避错】文中未提及A)谁能够轻松解决问题,故排除。定位句虽然提到了能够平衡工作和娱乐的人会更加专注和高效，但强调的是这类人能够为企业带来价值,而不是人们如何更加专注和高效，故排除B)。文中并未提及为什么有些人对工作更热情,故排除D)。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句提到,越来越多的人意识到那些能够平衡工作和娱乐的人，以及做自己喜爱的工作的人，会更加专注和高效，从而为他们的客户提供更大的价值,故 答案为C)。",
+                "locate": "由题干中的 businesses 和 recognize 定位到第四段第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "定位句虽然提到了能够平衡工作和娱乐的人会更加专注和高效，但强调的是这类人能够为企业带来价值,而不是人们如何更加专注和高效，故排除B)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "文中并未提及为什么有些人对工作更热情,故排除D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What does the author say about the gig economy?",
+              "options": {
+                "A": "It may force companies to reform their business practice.",
+                "B": "It may soon replace the traditional economic model.",
+                "C": "It will drive technological progress on a global scale.",
+                "D": "It will bring about radical economic and social changes."
+              },
+              "answer": "D",
+              "evidencePara": 7,
+              "analysis": "【定值】根据选项内容和题文同序原则定位到最后一段末句。【精析】细节辨认题。定位句指出,或许更重要的是，随着全球经济持续受到科技和其他重大改变的干扰,零工经济本身将会成为经济和社会转型的弓擎,故 答案为D)。【避错】文中没有提及它可能迫使公司改变运营方式,故排除 A)。结合文章大意,零工经济仍在发展阶段,并不会很快替代传统经济，故排除B)。文中只提及了零工经济对经济和社会的影响，未提及其对技木的影响,故排除C)。",
+              "analysisStructured": {
+                "conclusion": "选 D：【定值】根据选项内容和题文同序原则定位到最后一段末句。【精析】细节辨认题。",
+                "locate": "文章第 7 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "文中没有提及它可能迫使公司改变运营方式,故排除 A)"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "结合文章大意,零工经济仍在发展阶段,并不会很快替代传统经济，故排除B)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "文中只提及了零工经济对经济和社会的影响，未提及其对技木的影响,故排除C)"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "普洱(Pu'er)茶深受中国人喜爱。最好的普洱茶产自云南的西双版纳(Xishuangbanna)，那里的气候和环境为普洱茶树的生长提供了最佳条件。普洱茶颜色较深，味道与其他许多茶截然不同。普洱茶泡(brew)的时间越长越有味道。许多爱喝茶的人尤其喜欢其独特的香味和口感。普洱茶含有多种有益健康的元素，常饮普洱茶有助于保护心脏和血管，还有减肥、消除疲劳和促进消化的功效。",
+    "referenceEn": "Pu'er tea is hugely popular among Chinese, the best of which is.. native to Xishuangbanna, Yunnan Province, where climate and environment are the best for the growth of Pu'er tea trees. The tea takes on a darker color and a markedly flavor different: from many other types of tea. The longer the tea is brewed, the better it tastes. Its unique aroma and taste are especially adored by its lovers. With numerous elements that promote good health, the tea helps regular drinkers with weight loss, recovery from fatigue and digestion, as well as protection of the heart and blood vessels.",
+    "keyPhrases": [
+      "黑茶 dark tea",
+      "生普洱 raw Pu'er",
+      "紧压茶 compressed tea",
+      "茶砖 tea brick",
+      "紫砂壶 purple clay teapot",
+      "醒茶 awaken the tea",
+      "储存环境 storage environment",
+      "成功的年份 vintage year"
+    ],
+    "analysis": "1．第一、二句介绍了人们对普洱茶的喜爱和普洱茶的种植情况。为了使句式更加多样,可将两句合译为一句。将“普洱茶深受中国人喜爱”作为主句，翻译“最好的普洱茶最佳条件”时承接上句，可使用“f +引导的定语从句。2．第三句介绍普洱茶的色泽和味道。本句难点在于如何确定主谓结构，如果将“颜色”和“味道”分别作主语，则翻译就会成为“The color of Pu'er tea is comparatively dark and the taste is quite different from many other types of tea.”。如果以“普洱茶”为主语,统领“颜色较深”take on 作为谓语动词。3.第四句中的\"越..越.....\"可以使用 the more.··the more.·.句型。4．第五句可以使用主动语态与原文对应,译为“Its lovers enjoy the uniquefragrance and taste in particular.”。站在语篇的角度上，本段落以“普洱茶”为主题,除本句之外的每个句子都是以“普洱茶”为主语。为保证5．第六句介绍普洱茶对人体的好处,其中暗含着因果关系，前因后果。因此可以将“普洱茶含有多种有益健康的元素”翻译为 because/as 等引导的原因状语从句,即 As.the.tea.contains.many healthy elements.....此处也可译为 because of/thanks to 接名词短语构成原因状语，即Because of the numerous whole some elements..·。也可以使用介词"
+  }
+}

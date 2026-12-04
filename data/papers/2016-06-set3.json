@@ -1,0 +1,1747 @@
+{
+  "id": "2016-06-set3",
+  "title": "2016年6月英语四级真题（第3套）",
+  "year": 2016,
+  "month": 6,
+  "set": 3,
+  "audioPath": "audio/2016-06-set1.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to write a letter to express your thanks to your parents or any other family member upon making a memorable achievement. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "Dear Dad, With Father's Day approaching, I'm writing this letter to give my thanks and love to you for supporting me in serving as a volunteer for teaching in a rural area,\n\nwhich is a memorable achievement in my life. Firstly of all, thank you for your trust that I can take good made the experience possible. Secondly, I'd like to thank you for your encouragement when I was frustrated with the tough living conditions there. What you told me about learning from hardships not only made me ashamed of myself but also inspired me to persist. Last but not least, thank you for your immediate visit at the news that I fell ill during the service. Not until that time did I realize how important I am in your heart. I became much more mature after this voluntary experience. More importantly, I got to know what a great father I have. Thank you for teaching me to grow up. Love you!\n\nYours, Lucy",
+    "sampleTranslation": "名师点评 【1】书信的称呼。 【2】四级考试时间均在父亲节前后，适时选择这样的开头，可以让阅卷老师眼前一亮。 【3】与题目要求中的amemorable achievement呼应。 【457】从三方面具体阐述感谢的原因。 【6】使用主语从句和not only.·.but also...句式，使句式丰富。 【8】More importantly强调并体现了父女亲情。 【9】落款。",
+    "scoringPoints": [
+      "第1段：开门见山感谢父亲对自己农村支教行为的支持。",
+      "第2段：从三方面具体感谢父亲对自己农村支教这件事的支持。",
+      "第3段：说明这段经历对自己的影响，并再次感谢父亲。"
+    ],
+    "usefulExpressions": [
+      "acknowledgment 感谢",
+      "grateful 感激的",
+      "intimate 亲密的",
+      "unconditional 无条件的",
+      "motivation 动机",
+      "obtain 取得，获得",
+      "endeavor 努力",
+      "considerate 体贴的",
+      "make sacrifice 做出牺牲",
+      "side with 支持"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              178.7
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "The International Labour Organization says the number of people without jobs is increasing. In its latest update on global employment trends, the agency says projections of the number of unemployed people this year range from 210 million to nearly 240 million people. The report warns that 200 million poor workers are at risk of joining the ranks of people living on less than two dollars per day in the past three years. The Director-General of the International Labour Organization Juan Somavia notes that some countries have taken measures to address the effects of the global crisis. However, he points out that many countries have not done so. And based on past experiences, it takes four to five years after economic recovery for unemployment to return to pre-crisis levels. Mr. Somavia says the International Labour Organization is proposing a global job's agreement to deal with unemployment. \"Its key objective is to place at the center of recovery efforts, measures that would generate higher levels of employment and provide basic social protection for the most vulnerable. \"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What is the news report mainly about?",
+                "options": {
+                  "A": "The International Labour Organization's key objective.",
+                  "B": "The basic social protection for the most vulnerable.",
+                  "C": "Rising unemployment worldwide.",
+                  "D": "Global economic recovery."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。新闻的主旨大意一般出现在新闻的开头，由新闻首句可知，国际劳工组织称失业人数正在增加，随后具体说明今年全球失业人数预计在2.1亿至近2.4亿之间。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。新闻的主旨大意一般出现在新闻的开头，由新闻首句可知，国际劳工组织称失业人数正在增加，随后具体说明今年全球失业人数预计在2.1亿至近2.4亿之间。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What does Juan Somavia, Director-General of the International Labour Organization say?",
+                "options": {
+                  "A": "Many countries have not taken measures to create enough jobs.",
+                  "B": "Few countries know how to address the current economic crisis.",
+                  "C": "Few countries have realised the seriousness of the current crisis.",
+                  "D": ""
+                },
+                "answer": "A",
+                "analysis": "细节推断题。新闻中提到国际劳工组织总干事 Juan Somavia 指出，有些国家已经开始处理全球危机带来的影响，即解决失业问题，但很多国家还没有进行这项工作。换言之，很多国家尚未采取措施解决失业问题。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻中提到国际劳工组织总干事 Juan Somavia 指出，有些国家已经开始处理全球危机带来的影响，即解决失业问题，但很多国家还没有进行这项工作。换言之，很多国家尚未采取措施解决失业问题。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              178.7,
+              312.7
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Big fast food chains in New York City have started to obey a first-of-its-kind rule requiring them to post calorie counts right on the menu. Cathy Nonas is with the New York City Department of Health. \"We wanted to give people an opportunity to actually see the calories before they purchase the food and make a decision, an informed decision that if they want to make the healthier choice, if they want to eat fewer calories, they can. And we expect this will have a huge impact on obesity. And of course, if it has an impact on obesity, it will have an impact on diabetes and heart disease and high blood pressure.\" The new rules were introduced as part of an anti-obesity campaign that also includes a recent citywide ban on artificial trans-fats in restaurant food. The menu rule only applies to restaurants that serve standardised portion sizes and have fifteen or more locations nationwide.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Starting last Saturday, chains big enough to fall under the rule will face penalties of up to 2 000 dollars for not showing calorie information in a prominent spot on their menus, preferably next to the price.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What are big fast food chains in New York City required to do according to the new rule?",
+                "options": {
+                  "A": "Serve standardised food nationwide.",
+                  "B": "Put calorie information on the menu.",
+                  "C": "Increase protein content in the food.",
+                  "D": "Offer convenient food to customers."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。新闻首句提到，纽约市的快餐连锁店必须遵守一项全新的规定，即把食物卡路里的含量标注在菜单上。随后，新闻指出这样做的目的以及违背这一规定会受到什么样的惩罚。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。新闻首句提到，纽约市的快餐连锁店必须遵守一项全新的规定，即把食物卡路里的含量标注在菜单上。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What will happen to big restaurant chains that violate the new rule?",
+                "options": {
+                  "A": "They will be fined.",
+                  "B": "They will be closed.",
+                  "C": "They will get a warning.",
+                  "D": "They will lose customers."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。新闻最后提到，规模足够大的快餐连锁店必须遵守在菜单明显位置标注食物卡路里含量的规定，否则就会面临最高2000美元的罚款。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。新闻最后提到，规模足够大的快餐连锁店必须遵守在菜单明显位置标注食物卡路里含量的规定，否则就会面临最高2000美元的罚款。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              312.7,
+              476.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Almost all companies recognize the importance of innovation today, but not many are able to integrate innovation into their business. A commentary in the Shanghai Daily points out that innovation doesn't mean piles of documents. It is something more practical. The article says many people tend to assume that innovation just means creating something new, but actually it's more than that. It's an attitude of doing things. A company should find ways to innovate not just in products but also in functions, business models and processes. The article cites the global giant Procter & Gamble as an example, saying a real innovative company should develop an innovation culture and use it as a primary tool for success. Procter & Gamble has a \"Corporate Innovation Fund\" which offers big rewards for high-risk ideas that succeed. It also has a special innovation facility for its employees. Sometimes its employees are released from their daily jobs for weeks and spend their time interacting in the innovation facility instead. In conclusion, the article says innovative ideas alone do not ensure success. It's pointless unless there is a repeatable process in place to turn inspiration into financial performance.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What is the problem with many companies according to the news report?",
+                "options": {
+                  "A": "Inability to implement their business plans.",
+                  "B": "Inability to keep turning out novel products.",
+                  "C": "Lack of a successful business model of their own.",
+                  "D": "Failure to integrate innovation into their business."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。新闻首句提到，许多公司都意识到创新的重要性，但很少有公司能把创新真正融入到商业实践中。D）项中的“Failure to integrate...”是原文“not many are able to integrate.·.”的同义转述，故为正确答案。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。新闻首句提到，许多公司都意识到创新的重要性，但很少有公司能把创新真正融入到商业实践中。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What do many people tend to think of innovation?",
+                "options": {
+                  "A": "It is the secret to business success.",
+                  "B": "It is the creation of something new.",
+                  "C": "It is a magic tool to bring big rewards.",
+                  "D": "It is an essential part of business culture."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。《上海日报》的一则评论指出，创新不是纸上谈兵，而是实践。很多人认为创新就是制作出新奇的产品，事实上这是远远不够的。由此可知,B)“创新就是制造出新奇的产品为正确答案。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。《上海日报》的一则评论指出，创新不是纸上谈兵，而是实践。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What does the company Procter & Gamble owe its success to?",
+                "options": {
+                  "A": "Its hardworking employees.",
+                  "B": "Its flexible promotion strategy.",
+                  "C": "Its innovation culture.",
+                  "D": "Its willingness to make investments."
+                },
+                "answer": "C",
+                "analysis": "细节推断题。《上海日报》的评论援引了宝洁公司（Procter＆Gamble)的创新经验，一家真正创新的公司应该发展一种创新型的文化，并将它作为成功的首要工具。由此推测,宝洁公司将其成功归功于其创新型文化。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：《上海日报》的评论援引了宝洁公司（Procter＆Gamble)的创新经验，一家真正创新的公司应该发展一种创新型的文化，并将它作为成功的首要工具。由此推测,宝洁公司将其成功归功于其创新型文化。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              476.5,
+              709.1
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "So, Lyndsay, do you like to text message on your cell phone?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Yeah, I text message a lot.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I don't do it so much. I prefer to make a call if I'm in a hurry.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Yeah, I go both ways. Sometimes I don't really want to talk to the person. I just want to ask them one question, so it's much easier for me just to text message. If I call them, I'll have to have a long conversation.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Yeah, I can see what you mean. But I get off the phone pretty quickly when I call. I'm not a big talker.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Yeah, that's true. You don't talk a lot.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "So are you fast at writing the messages with your thumb?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well, when I first got a cell phone, I was so slow. I thought I would never text message. But then people kept text messaging me, so I felt obliged to learn how to text message. So now I'm pretty fast. What about you?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Actually I have the opposite problem. (1o)When I first got my cell phone, I thought it was so cool to text message all my friends who have one, and I was pretty fast with my thumb then. But it seems like now I don't use it so much. I've gotten slower actually. they text message a lot. But I asked my father if he texted messages, and guess what he said?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "What?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "He said he'd never text message. He thinks it's very childish and unprofessional to text message.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Yeah, I can see what he means. It's considered pretty informal to text message someone.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "What does the man say about himself?",
+                "options": {
+                  "A": "He's got addicted to technology.",
+                  "B": "He is not very good at socializing.",
+                  "C": "He is crazy about text-messaging.",
+                  "D": "He does not talk long on the phone."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。男士询问女士是否喜欢发短信，女士回答说喜欢；男士表达了相反的态度，他遇到紧急事情喜欢打电话，并且他打电话用时也不会太长。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。男士询问女士是否喜欢发短信，女士回答说喜欢；男士表达了相反的态度，他遇到紧急事情喜欢打电话，并且他打电话用时也不会太长。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "What does the woman tend to do while she is on the phone?",
+                "options": {
+                  "A": "Talk big.",
+                  "B": "Talk at length.",
+                  "C": "Gossip a lot.",
+                  "D": "Forget herself."
+                },
+                "answer": "B",
+                "analysis": "细节推断题。对话中女士说有时候她不想打电话,她只想问对方一个问题,因此发短信较为便捷简单，如果给他们打电话，她会不得不说好长时间。由此推测，女士打电话时经常会说很长时间。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：对话中女士说有时候她不想打电话,她只想问对方一个问题,因此发短信较为便捷简单，如果给他们打电话，她会不得不说好长时间。由此推测，女士打电话时经常会说很长时间。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "Why did the man text message all his friends when he first got his cell phone?",
+                "options": {
+                  "A": "He thought it was cool.",
+                  "B": "He needed the practice.",
+                  "C": "He wanted to stay connected with them.",
+                  "D": "He had an urgent message to send."
+                },
+                "answer": "A",
+                "analysis": "信息明示题。对话中男士说自己拥有第一部手机的时候，喜欢给朋友发短信，因为这样感觉很酷。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：信息明示题。对话中男士说自己拥有第一部手机的时候，喜欢给朋友发短信，因为这样感觉很酷。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "What does the woman's father think of text-messaging?",
+                "options": {
+                  "A": "It poses a challenge to seniors.",
+                  "B": "It saves both time and money.",
+                  "C": "It is childish and unprofessional.",
+                  "D": "It is cool and convenient."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。对话末尾，女士表示她的父亲从来不发短信，他认为发短信既幼稚又不正式。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。对话末尾，女士表示她的父亲从来不发短信，他认为发短信既幼稚又不正式。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              709.1,
+              901.5
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Good morning, Mr. Johnson. How can I help you?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Well, I'd like to talk to you about Tim Bond, the department manager.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "What seems to be the problem?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Well, ever since Sandra left the department, I feel like I've been targeted to do all her work as well as mine. I'm expected to attend too many meetings and I seem to be spending a lot of my time doing unnecessary paperwork.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "I'm sorry to hear that.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "And, on top of that, I'd specifically asked if I could leave early last Friday as I'd done a lot of overtime during the week. But that afternoon, even though I'd finished my assigned work, I was told to help other colleagues finish their work, too.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "But surely that's a positive sign showing that Mr. Bond has a lot of trust in you.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Yes, but other colleagues get to leave early, and they don't have such a lot of work to do.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "So you feel he's been making unrealistic demands on you?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Yes, absolutely.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Have you approached Mr. Bond about this particular problem?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I've tried, but it seems like he just has no time for me.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well, at this stage, it would be better if you approached him directly. If nothing else, showing that you've tried to solve the problem yourself, before you take it further, makes it clear that you're not just a complainer. Why don't you send an email requesting a meeting with him in private?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Hmm, I'd be a bit worried about his reaction. But anyway I'll send him an email to request a meeting, and I'll see what happens from there. Thanks for your advice.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Good luck. And let us know the outcome.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "What do we learn about the man from the conversation?",
+                "options": {
+                  "A": "He wants to change his job assignment.",
+                  "B": "He is unhappy with his department manager",
+                  "C": "He thinks he deserves extra pay for overtime.",
+                  "D": "He is often singled out for criticism by his boss."
+                },
+                "answer": "",
+                "analysis": "细节推断题。对话开头部分，男士说想跟女士谈谈关于部门经理Tim Bond的事情,接着男士谈到了经理让他做很多额外的工作，如开会、写材料等。由此推断,男士对部门经理 Tim Bond 不满意。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 ：对话开头部分，男士说想跟女士谈谈关于部门经理Tim Bond的事情,接着男士谈到了经理让他做很多额外的工作，如开会、写材料等。由此推断,男士对部门经理 Tim Bond 不满意。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What is the man's chief complaint?",
+                "options": {
+                  "A": "His workload was much too heavy.",
+                  "B": "His immediate boss did not trust him.",
+                  "C": "His colleagues often refused to cooperate.",
+                  "D": "His salary was too low for his responsibility."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。男士向女士抱怨了很多事情，如开会、写材料、帮别人干活等。但最重要的是周五他已经做完了所有的工作想提前离开时，经理却让他帮助其他同事工作。由此可知，男士抱怨的主要问题是工作任务重。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。男士向女士抱怨了很多事情，如开会、写材料、帮别人干活等。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "How does the woman interpret the fact that the man was asked to help his colleagues with their work?",
+                "options": {
+                  "A": "He never knows how to refuse.",
+                  "B": "He is always ready to help others",
+                  "C": "His boss has a lot of trust in him.",
+                  "D": "His boss has no sense of fairness."
+                },
+                "answer": "C",
+                "analysis": "观点态度题。男士跟女士抱怨部门经理Tim Bond的种种问题，女士却认为，这也说明了经理对他特别信任。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：观点态度题。男士跟女士抱怨部门经理Tim Bond的种种问题，女士却认为，这也说明了经理对他特别信任。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What did the woman advise the man to do?",
+                "options": {
+                  "A": "Put all his complaints in writing.",
+                  "B": "Wait and see what happens next.",
+                  "C": "Learn to say no when necessary.",
+                  "D": "Talk to his boss in person first."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。对话末尾，女士建议男士不要仅仅抱怨，而是发电子邮件约时间与部门经理Tim Bond 见面,进行面对面的交谈。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。对话末尾，女士建议男士不要仅仅抱怨，而是发电子邮件约时间与部门经理Tim Bond 见面,进行面对面的交谈。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              901.5,
+              1111.0
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "The massive decline in sleep happened so slowly and quietly that few seemed to notice the trend. Was it because of the growing attraction of the Internet, video games and endless TV channels? Never disconnecting from work? No matter how it happened, millions of Americans are putting their health, quality of life and even length of life in danger.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "New evidence shows why getting enough sleep is a top priority. Some 40% of Americans get less than seven hours of shut-eye on weeknights. \"The link between sleep and health, and bad sleep and disease is example, sleep duration has declined from some eight hours in the 1950s to seven in recent years. At the same time, high blood pressure has become an increasing problem. Blood pressure and heart rate are typically at their lowest levels during sleep. People who sleep less tend to have higher blood pressure, heart attack, diabetes, weight gain and other problems.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  17,
+                  18
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Sleeping better may help fight off illness. \"When people are sleep-deprived, there are higher levels of stress hormones in their bodies, which can decrease immune function,\" says Doctor Felice of Northwestern University in Chicago. A university of Chicago study shows people who sleep well live longer. So say good night sooner and it may help you stay active and vital to a ripe old age.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What is the speaker mainly talking about?",
+                "options": {
+                  "A": "The importance of sleep to a healthy life.",
+                  "B": "Reasons for Americans' decline in sleep.",
+                  "C": "Some tips to improve the quality of sleep.",
+                  "D": "Diseases associated with lack of sleep."
+                },
+                "answer": "A",
+                "analysis": "综合理解题。短文首先说明了睡眠时间减少的问题,并列举了睡眠时间减少的原因,接着提到新的证据说明为何足够的睡眠非常重要，并用两位教授的话和芝加哥一所大学的研究论证了这一点。由此可知,短文的主要内容是睡眠对于健康生活的重要作用。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：综合理解题。短文首先说明了睡眠时间减少的问题,并列举了睡眠时间减少的原因,接着提到新的证据说明为何足够的睡眠非常重要，并用两位教授的话和芝加哥一所大学的研究论证了这一点。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What do we learn from the talk about today's Americans?",
+                "options": {
+                  "A": "They are more health-conscious.",
+                  "B": "They are changing their living habits.",
+                  "C": "They get less and less sleep.",
+                  "D": "They know the dangers of lack of sleep."
+                },
+                "answer": "C",
+                "analysis": "细节推断题。短文首先阐明了人们睡眠减少的事实，随后以美国人的睡眠时间为例进行说明。20世纪50年代，人们的平均睡眠时间是8小时，近几年平均睡眠时间是7小时，40%的美国人睡眠时间甚至不足7小时。由此可知，当今美国人的睡眠时间越来越少。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文首先阐明了人们睡眠减少的事实，随后以美国人的睡眠时间为例进行说明。20世纪50年代，人们的平均睡眠时间是8小时，近几年平均睡眠时间是7小时，40%的美国人睡眠时间甚至不足7小时。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What does the speaker say will happen to people who lack sleep?",
+                "options": {
+                  "A": "Their weight will go down.",
+                  "B": "Their mind function will deteriorate.",
+                  "C": "Their work efficiency will decrease.",
+                  "D": "Their blood pressure will rise."
+                },
+                "answer": "D",
+                "analysis": "细节推断题。短文中提到血压和心率在睡眠时最低，睡眠少的人往往会得高血压、心脏病、糖尿病,并有体重增加以及其他问题。由此推断，缺少睡眠的人血压会升高。¥5",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文中提到血压和心率在睡眠时最低，睡眠少的人往往会得高血压、心脏病、糖尿病,并有体重增加以及其他问题。由此推断，缺少睡眠的人血压会升高。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1111.0,
+              1282.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Parents and teachers will tell you not to worry when applying for a place at university, but in the same breath we'll remind you that it is the most important decision of your life. The first decision is your choice of course. It will depend on what you want to get out of university, what you are good at and what you enjoy. The next decision is where to apply. Aim high but within reason. Do you have the right combination of subjects and are your expected grades likely to meet entry requirements? The deadline is January 15th. But it is best to submit your application early because universities begin work as soon as forms start rolling in. The most important part of the application is the much feared personal statement. This is your chance to convey boundless enthusiasm for the subject. So economy of expression is foremost. Omit dull and ineffective generalities and make sure you give concrete examples.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19,
+                  20
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Admissions officers read every personal statement that arrives. It is not convincing if you say you have chosen the subject because you enjoy it. You have to get across what it is about a particular area that has inspired you. They will look for evidence that you have reflected and thought about the subject. Applicants should be honest. There is no point saying you run marathons if you are going to be out of breath arriving at the interview on the second floor.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What is the first decision you should make in preparing to apply for a place at university?",
+                "options": {
+                  "A": "How much you can afford to pay.",
+                  "B": "What course you are going to.choose.",
+                  "C": "Which university you are going to apply to.",
+                  "D": "When you are going to submit your application."
+                },
+                "answer": "B",
+                "analysis": "信息明示题。短文开头指出，申请大学是人生最重要的块择，其中首要的决定是根据自己的期望、特长和喜好选择什么样的课程。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：信息明示题。短文开头指出，申请大学是人生最重要的块择，其中首要的决定是根据自己的期望、特长和喜好选择什么样的课程。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What is the most important part of the application?",
+                "options": {
+                  "A": "The list of courses studied.",
+                  "B": "The full record of scores.",
+                  "C": "The references from teachers.",
+                  "D": "The personal statement."
+                },
+                "answer": "D",
+                "analysis": "信息明示题。短文中间提到，申请大学最重要的一个环节是令人担心的个人陈述。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：信息明示题。短文中间提到，申请大学最重要的一个环节是令人担心的个人陈述。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What must applicants do in their personal statements?",
+                "options": {
+                  "A": "Specify what they would like to do after graduation.",
+                  "B": "Describe in detail how much they would enjoy studying.",
+                  "C": "Indicate they have reflected and thought about the subject.",
+                  "D": ""
+                },
+                "answer": "C",
+                "analysis": "事实细节题。短文提到，个人陈述是最重要的大学申请材料，为了更有说服力，你得阐述清楚该学科中的哪个特殊地方激发了你的兴趣，他们将会寻找你对这门课程有所思考的证据。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。短文提到，个人陈述是最重要的大学申请材料，为了更有说服力，你得阐述清楚该学科中的哪个特殊地方激发了你的兴趣，他们将会寻找你对这门课程有所思考的证据。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1282.8,
+              1498.1
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "It is usually agreed that a German, Carl Benz, built the first motor car in 1885. It was actually a tricycle with a petrol motor at the rear. Soon, members of the Royal family and other wealthy people took up motoring as a sport. Many of the early cars had two seats. There were no petrol pumps and few garages, so every driver had to be his own engineer for the frequent breakdowns.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "By 1905, cars began to look like cars of today, with headlamps, windscreen, rubber tyres and number plates. Henry Ford's Model T introduced in America in 1909 was cheaper because it was made on the assembly line. It brought cars closer towards the reach of ordinary people. With the popularity of the car, registration became a must in 1903 with the Motor Car Act. Competency tests were introduced in 1935. Today, the legal driving age for a car in the UK is 17. You are not allowed to drive a car unsupervised until you have passed a driving test. In 1958, Britain celebrated the opening of its first motorwaythe Preston Bypass. Until then, no one really understood what a motorway was, not even the laborers who were building it. The bypass hailed a new era in motor travel and was greeted with excitement and optimism. Service stations came with the motorway and the legend of the transport cafe was born. Of course, the service station has diversified greatly. But whether it's an English-cooked breakfast or a coffee and a sandwich, one thing has remained the same: the prices.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  24,
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What does the speaker say about the first motor car?",
+                "options": {
+                  "A": "It was equipped with rubber tyres.",
+                  "B": "It was built in the late 19th century.",
+                  "C": "It was purchased by the Royal family.",
+                  "D": "It was designed by an English engineer."
+                },
+                "answer": "B",
+                "analysis": "细节推断题。短文开篇介绍了第一辆汽车的信息：Carl Benz于1885年建造了第一辆三轮汽车。由此可知,B)“它建造于19世纪末期”为正确答案。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文开篇介绍了第一辆汽车的信息：Carl Benz于1885年建造了第一辆三轮汽车。由此可知,B)“它建造于19世纪末期”为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What was the problem with the early cars in Britain?",
+                "options": {
+                  "A": "They consumed lots of petrol.",
+                  "B": "They took two passengers only.",
+                  "C": "They were difficult to drive.",
+                  "D": "They often broke down."
+                },
+                "answer": "D",
+                "analysis": "细节推断题。短文介绍了英国早期汽车的基本情况：大多有两个座位;没有加油泵；修理厂很少，驾驶人只能自己修理经常出现的各种故障。由此可知，早期的汽车经常出故障。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文介绍了英国早期汽车的基本情况：大多有两个座位;没有加油泵；修理厂很少，驾驶人只能自己修理经常出现的各种故障。由此可知，早期的汽车经常出故障。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "Why did Henry Ford's Model T cars cost less?",
+                "options": {
+                  "A": "They were produced on the assembly line.",
+                  "B": "They were built with less costly materials.",
+                  "C": "They were modeled after British cars.",
+                  "D": "They were made for ordinary use."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。短文在中间部分提到，福特T型汽车于1909年在美国诞生，因为是流水作业线生产，所以汽车价格便宜。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。短文在中间部分提到，福特T型汽车于1909年在美国诞生，因为是流水作业线生产，所以汽车价格便宜。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What do we learn about the Preston Bypass?",
+                "options": {
+                  "A": "It made news all over the world.",
+                  "B": "It was built for the Royal family.",
+                  "C": "It marked a new era in motor travel.",
+                  "D": "It attracted large numbers of motorists."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。短文末尾提到，1958年英国修建了第一条高速公路，这条高速公路具有划时代意义，它开启了汽车旅行的新纪元。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。短文末尾提到，1958年英国修建了第一条高速公路，这条高速公路具有划时代意义，它开启了汽车旅行的新纪元。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "Contrary to popular belief, older people generally do not want to live with their children. Moreover, most adult children {{26}} every bit as much care and support to their aging parents as was the case in the \"good old days\"，and most older people do not feel {{27}}\n\nAbout 80% of people 65 years and older have living children, and about 90% of them have {{28}} contact with their children. About 75% of elderly parents who don, t go to nursing homes live within {{30}} minutes of at least one of their children.\n\nHowever, {{29}} having contact with children does not guarantee happiness in old age. In fact, some research has found that people who are most involved with their families have the lowest spirits. This research may be 30, however, as ill health often makes older people more {{31}} and thereby\n\nincreases contact with family members. So it is more likely that poor health, not just family involvement, {{32}} spirits.\n\nIncreasingly, researchers have begun to look at the quality of relationships, rather than at the frequency of contact, between the elderly and their children. If parents and children share interests and values and agree on childrearing practices and religious {{33}}, they are likely to enjoy each other, s\n\ncompany. Disagreements on such matters can {{34}} cause problems. If parents are angered by their daughter, s divorce, dislike her new husband, and disapprove of how she is raising their grandchildren, {{35}} are that they are not going to enjoy her visits.\n\n四级2016年6月 49",
+      "passageZh": "和流行观点相反的是，老年人通常不愿意和子女共同生活。而且，大多数的成年子女都会给他们年迈\n\n65岁及65岁以上的人中，约有80%的老人有子女在世，并且他们当中约有90%的人和子女有着密切的联系。不去养老院的年迈的父母中，约有75%的入住在距离子女30分钟路程内的地方。\n\n然而，仅仅是和子女保持联系并不能保证老年人的幸福。事实上，某项研究发现,那些和家人关系最紧密的老人情绪最为低落。然而，这种研究也许存在偏颇，但由于糟糕的身体状况往往会让老年人更加依赖家人，从而跟家人的联系也会增多。因此,更有可能是因为欠佳的身体状况，而不仅是家庭关系，抑制了情绪。\n\n研究者们越来越多地开始关注年迈父母和子女之间的家庭关系的质量，而不是联系的频繁程度。如果父母和子女拥有同样的兴趣和价值观，并且在子女抚养和宗教信仰方面达成共识，他们可能去享受彼此的陪伴。可以理解的是，在这些事情上的观念不一致会引发问题。如果父母为女儿的离婚而感到生气，不喜欢她的新丈夫，并且不赞成她的育儿方式，老人不喜欢女儿的探访也是有可能的事情。答案详解",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "abandoned",
+          "pos": "v.",
+          "meaning": "遗弃；离开；放弃；终止；陷入；n. 放任，狂热"
+        },
+        {
+          "letter": "B",
+          "word": "advanced",
+          "pos": "adj.",
+          "meaning": "先进的；高级的；晚期的；年老的；v. 前进；增加；上涨（advance的过去式和过去分词形式）"
+        },
+        {
+          "letter": "C",
+          "word": "biased",
+          "pos": "adj.",
+          "meaning": "有偏见的，偏向一方的"
+        },
+        {
+          "letter": "D",
+          "word": "chances",
+          "pos": "n.",
+          "meaning": "机会，际遇；运气，侥幸；可能性；vt. 偶然发生；冒……的险；vi. 碰巧；偶然被发现；adj. 意外的，偶然的，碰巧的"
+        },
+        {
+          "letter": "E",
+          "word": "commitment",
+          "pos": "n.",
+          "meaning": "承诺，保证；委托；承担义务；献身；花费金钱、时间、人力等"
+        },
+        {
+          "letter": "F",
+          "word": "dampens",
+          "pos": "",
+          "meaning": ""
+        },
+        {
+          "letter": "G",
+          "word": "dependent",
+          "pos": "adj.",
+          "meaning": "依靠的；从属的；取决于…的；n. 依赖他人者；受赡养者"
+        },
+        {
+          "letter": "H",
+          "word": "distant",
+          "pos": "adj.",
+          "meaning": "遥远的；冷漠的；远隔的；不友好的，冷淡的"
+        },
+        {
+          "letter": "I",
+          "word": "frequent",
+          "pos": "adj.",
+          "meaning": "频繁的；时常发生的；惯常的；vt. 常到，常去；时常出入于"
+        },
+        {
+          "letter": "J",
+          "word": "fulfillment",
+          "pos": "n.",
+          "meaning": ""
+        },
+        {
+          "letter": "K",
+          "word": "grant",
+          "pos": "v.",
+          "meaning": "（合法地）授予，允许；（勉强）承认，同意；n. （政府）拨款，补助金；授予，给予；合法转让，正式授予"
+        },
+        {
+          "letter": "L",
+          "word": "merely",
+          "pos": "adv.",
+          "meaning": "仅仅，只不过；只是"
+        },
+        {
+          "letter": "M",
+          "word": "provide",
+          "pos": "v.",
+          "meaning": "提供；规定；准备；装备；vi. 规定；抚养；作准备"
+        },
+        {
+          "letter": "N",
+          "word": "understandably",
+          "pos": "adv.",
+          "meaning": ""
+        },
+        {
+          "letter": "O",
+          "word": "unrealistically",
+          "pos": "adv.",
+          "meaning": ""
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "M",
+          "analysis": "【考点】动词辨析题。【语法判断】空格前面是主语most adult children，后面为名词 every bit as much care and support,因此可知空格处需要填入谓语动词。【语义判断】本句提到，大多数成年子女都会给年迈的父母尽可能多的关爱和照顾，推测该动词应该是有“提供”的意思，备选项中只有provide符合句意。备选动词中，grant具有较强干扰，但grant多用于正式场合，表示“准予”，可排除。",
+          "analysisStructured": {
+            "conclusion": "选 M (provide · v. 提供；规定；准备；装备；vi. 规定；抚养；作准备)：本句提到，大多数成年子女都会给年迈的父母尽可能多的关爱和照顾，推测该动词应该是有“提供”的意思，备选项中只有provide符合句意。备选动词中，grant具有较强干扰，但grant多用于正式场合，表示“准予”，可排除。",
+            "locate": "空格前面是主语most adult children，后面为名词 every bit as much care and support,因此可知空格处需要填入谓语动词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 provide）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "A",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前面是系动词，因此空格处需要填入形容词。【语义判断】空格前面的分句指出，大多数的成年」29．【考点】副词辨析题。子女都会给他们年迈的父母提供尽可能多的关爱和照顾。而空格所在分句指出，而且大部分老年人并不会感觉到。因为空格处所在分句的含义与空格前分句意思一致，由此确定abandoned为本题答案，意思为“被遗弃的”。",
+          "analysisStructured": {
+            "conclusion": "选 A (abandoned · v. 遗弃；离开；放弃；终止；陷入；n. 放任，狂热)：空格前面的分句指出，大多数的成年」29．【考点】副词辨析题。子女都会给他们年迈的父母提供尽可能多的关爱和照顾。",
+            "locate": "空格前面是系动词，因此空格处需要填入形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：to be + [形容词]（系动词 be 后接形容词；to be exact = 确切地说）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "L",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前面是have，后面为contact，因此空格处需要填入形容词，用来修饰后面的【语义判断】选项中在语义上能与contact搭配的只有frequent“频繁的”一词，意指“经常联系”填入文中指父母与孩子有联系，满足前后半句的递进关系。因此空格处需要填入frequent。【语法判断】空格后为完整的句子，因此可推断空格处应填入副词。【语义判断】上一段强调与孩子的联系，而由本段首句的转折词However可知，此处是否定与孩子联系的作用,结合本段最后一句的 not just family involvement可知，空格处的词应跟 just近义，选项中的merely仅仅”符合要求，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 L (merely · adv. 仅仅，只不过；只是)：选项中在语义上能与contact搭配的只有frequent“频繁的”一词，意指“经常联系”填入文中指父母与孩子有联系，满足前后半句的递进关系。因此空格处需要填入frequent。",
+            "locate": "空格前面是have，后面为contact，因此空格处需要填入形容词，用来修饰后面的",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 merely）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "",
+          "analysis": "",
+          "analysisStructured": {
+            "conclusion": "正确答案为 。",
+            "locate": "第 29 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "C",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前面是maybe，因此空格处需要填入形容词。【语义判断】本句中的This research是指上一句提到的 some research“某项研究”，由转折词however可知,本句是对该项研究的否定，空格处应填入消极意义的词，选项中biased“有偏见的”符合要求，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 C (biased · adj. 有偏见的，偏向一方的)：本句中的This research是指上一句提到的 some research“某项研究”，由转折词however可知,本句是对该项研究的否定，空格处应填入消极意义的词，选项中biased“有偏见的”符合要求，故为答案。",
+            "locate": "空格前面是maybe，因此空格处需要填入形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 biased）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "G",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前面是 makes older people more，因此空格处需要填入一个形容词，且为多音节形容词，和more构成比较级。【语义判断】空格位于 and前，可以根据 and 后的句意“从而增多了他们和家庭成员的联系”以及thereby推测前半句应该表达老年人“很需要家人的照顾”的意思，因此，空格处填入dependent。",
+          "analysisStructured": {
+            "conclusion": "选 G (dependent · adj. 依靠的；从属的；取决于…的；n. 依赖他人者；受赡养者)：空格位于 and前，可以根据 and 后的句意“从而增多了他们和家庭成员的联系”以及thereby推测前半句应该表达老年人“很需要家人的照顾”的意思，因此，空格处填入dependent。",
+            "locate": "空格前面是 makes older people more，因此空格处需要填入一个形容词，且为多音节形容词，和more构成比较级。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 dependent）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "F",
+          "analysis": "【考点】动词辨析题。【语法判断】空格后面是名词，而且that弓引导的整个句子中缺少谓语，因此空格处需要填入动词作谓语。【语义判断】结合常识可知，生病会让情绪低落，故填入dampens\"抑制”。本句的总结与本段首句呼应，即身体欠佳也会影响情绪，降低幸福感。",
+          "analysisStructured": {
+            "conclusion": "选 F (dampens ·  )：结合常识可知，生病会让情绪低落，故填入dampens\"抑制”。本句的总结与本段首句呼应，即身体欠佳也会影响情绪，降低幸福感。",
+            "locate": "空格后面是名词，而且that弓引导的整个句子中缺少谓语，因此空格处需要填入动词作谓语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词原形/谓语]（从句缺真正能做谓语的动词，不能填 -ing）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "E",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前面是形容词religious，因此空格处需要填入名词。【语义判断】备选项中，只有commitment 可与religious 搭配，religious commitment意为“宗教信仰”。因此，答案为 commitment。",
+          "analysisStructured": {
+            "conclusion": "选 E (commitment · n. 承诺，保证；委托；承担义务；献身；花费金钱、时间、人力等)：备选项中，只有commitment 可与religious 搭配，religious commitment意为“宗教信仰”。因此，答案为 commitment。",
+            "locate": "空格前面是形容词religious，因此空格处需要填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：形容词 + [名词]（形容词后面缺被修饰的名词）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "N",
+          "analysis": "【考点】副词辨析题。【语法判断】空格前面是can，后面为动词短语cause problems，因此空格处需要填入副词。【语义判断】上句从正面论述，如果父母和子女在兴趣、价值观等方面看法相同，他们会很乐意有彼此的陪伴；本句从反面论述，如果看法不一致，就会造成问题。选项中，只有understandably“可理解地”符合语境，填入文中指父母与子女的看法不一致就会产生问题是很容易理解的事。",
+          "analysisStructured": {
+            "conclusion": "选 N (understandably · adv. )：上句从正面论述，如果父母和子女在兴趣、价值观等方面看法相同，他们会很乐意有彼此的陪伴；本句从反面论述，如果看法不一致，就会造成问题。选项中，只有understandably“可理解地”符合语境，填入文中指父母与子女的看法不一致就会产生问题是很容易理解的事。",
+            "locate": "空格前面是can，后面为动词短语cause problems，因此空格处需要填入副词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 understandably）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "D",
+          "analysis": "【考点】名词辨析题。【语法判断】空格后面的are表明空格处需要填入名词复数作主语。【语义判断】根据空格前后文的语境：如果父母为女儿的离婚而感到生气，不喜欢她的新丈夫，并且不赞成她抚养孩子的方式，那么老人不喜欢女儿的探访也是情理之中的事情。空格处需要填入的名词应该能表达“可能性”，所以应填入chances。chances are that...为固定搭配，意为“.....·是很有可能的”。",
+          "analysisStructured": {
+            "conclusion": "选 D (chances · n. 机会，际遇；运气，侥幸；可能性；vt. 偶然发生；冒……的险；vi. 碰巧；偶然被发现；adj. 意外的，偶然的，碰巧的)：根据空格前后文的语境：如果父母为女儿的离婚而感到生气，不喜欢她的新丈夫，并且不赞成她抚养孩子的方式，那么老人不喜欢女儿的探访也是情理之中的事情。空格处需要填入的名词应该能表达“可能性”，所以应填入chances。",
+            "locate": "空格后面的are表明空格处需要填入名词复数作主语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 chances）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet2. Could Food Shortages Bring Down Civilization?",
+      "title": "",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "For many years I have studied global agricultural, population, environmental and economic trends and their interactions. The combined effects of those trends and the political tensions they generate point to the breakdown of governments and societies. Yet I, too, have resisted the idea that food shortages could bring down not only individual governments but also our global civilization.",
+          "zh": "许多年来，我一直研究全球农业、人口、环境和经济趋势以及它们之间的相互作用。这些趋势所形成的共同影响以及它们产生的政治关系紧张局势，最终导致政府和社会的瓦解。然而，也是我，曾经抵制这样一种观点，即粮食短缺不仅会让个别政府垮台，也会摧毁我们的全球文明。"
+        },
+        {
+          "label": "B",
+          "en": "I can no longer ignore that risk. Our continuing failure to deal with the environmental declines that are undermining the world food economy forces me to conclude that such a collapse is possible.",
+          "zh": "我不能再忽视这种风险。我们在处理逐渐损害全球食物经济的环境恶化问题方面的持续失利迫使我做出结论，那就是这样的一种摧毁是可能的。"
+        },
+        {
+          "label": "C",
+          "en": "As demand for food rises faster than supplies are growing, the resulting food-price inflation puts severe stress on the governments of many countries. Unable to buy grain or grow their own, hungry people take to the streets. Indeed, even before the steep climb in grain prices in 2008, the number of failing states was expanding. If the food situation continues to worsen, entire nations will break down at an ever increasing rate. In the 20th century the main threat to international security was superpower conflict； today it is failing states.",
+          "zh": "粮食越来越供不应求，随之而来的粮食价格的上涨给很多国家的政府带来了巨大的压力。由于没法买到粮食，或是没法耕种，饥饿的人们上街游行抗议。事实上，甚至在2008年粮食价格升之前，粮食短缺的国家数量就在增加。如果粮食问题继续恶化，所有国家瓦解的速度将会越来越快。20世纪，国际安全的主要威胁是超级大国间的冲突；如今却是那些因粮食短缺而引发政局不稳的国家。"
+        },
+        {
+          "label": "D",
+          "en": "States fail when national governments can no longer provide personal security, food security and basic social services such as education and health care. When governments lose their control on power, law and order begin to disintegrate. After a point, countries can become so dangerous that food relief workers are no longer safe and their programs are halted. Failing states are of international concern because they are a source of terrorists, drugs, weapons and refugees (难民)，threatening political stability everywhere.",
+          "zh": "当国家政府不再保障个人安全、食品安全以及诸如教育和健康保健等基本社会服务时，国家就会政局不稳。政府失去了它们对政权的控制，法律和秩序就会开始瓦解。在临界点之后，国家会变得非常危险，连赈济粮灾的工作人员也得不到安全保障，赈灾项目也会被迫停止。政局不稳的国家会受到国际关注，因为它们是恐怖分子、毒品、武器和难民的来源地，这会威胁到各地的政局稳定。"
+        },
+        {
+          "label": "E",
+          "en": "The surge in world grain prices in 2007 and 2008—and the threat they pose to food security-has a different, more troubling quality than the increases of the past. During the second half of the 20th century, grain prices rose dramatically several times. In 1972, for instance, the Soviets, recognizing their poor harvest early, quietly cornered the world wheat market. As a result, wheat prices elsewhere more than doubled, pulling rice and corn prices up with them. But this and other price shocks were event-driven-drought in the Soviet Union, crop-shrinking heat in the U.S. Corn Belt. And the rises were short-lived： prices typically returned to normal with the next harvest.",
+          "zh": "和以往的价格上涨相比，2007年和2008年的全球粮食价格的疯涨以及它们给粮食安全带来的威胁有所不同，更令人不安。20世纪下半叶，粮食价格有几次疯涨。例如：1972年，苏联政府很早就意识到它们的粮食会歉收，便暗中垄断了全球小麦市场。结果，其他地区的小麦价格涨了一倍多，使得大米和玉米的价格也随之抬高。但是这次和其他几次粮食价格上涨都是事出有因的——苏联是因为干旱、美国是因为高温导致玉米种植地带农作物减产。这种上涨是短暂的：随着下次收获，价格通常会回归正常。"
+        },
+        {
+          "label": "F",
+          "en": "In contrast, the recent surge in world grain prices is trend-driven, making it unlikely to reverse without a reversal in the trends themselves. On the demand side, those trends include the ongoing addition of more than 70 million people a year, a growing number of people wanting to move up the food chain to consume highly grain-intensive meat products, and the massive diversion (转向)of U.S. grain to the production of bio-fuel. 四级2016年6月 50",
+          "zh": "此次不同，最近的全球粮食价格的上涨是受趋势影响，除非趋势本身反转，否则价格不可能逆转。在需求方面，这些趋势包括每年新增人口逾7，000万；越来越多的人想进入食物链的顶端，想吃消耗更多粮食的肉制品；而且美国正在将大量的粮食投入到生物燃料的生产当中。"
+        },
+        {
+          "label": "G",
+          "en": "As incomes rise among low-income consumers, the potential for further grain consumption is huge. But that potential pales beside the never-ending demand for crop-based fuels. A fourth of this year, s U. S. grain harvest will go to fuel cars.",
+          "zh": "随着低收入消费者的工资上涨，未来粮食需求是巨大的，但和依赖粮食生产的生物燃料永无止境的需求相比，就微不足道了。今年，美国粮食收成的四分之一将会用作汽车燃料。"
+        },
+        {
+          "label": "H",
+          "en": "What about supply? The three environmental trends-the shortage of fresh water, the loss of topsoil and the rising temperatures-are making it increasingly hard to expand the world, s grain supply fast enough to keep up with demand. Of all those trends, however, the spread of water shortages poses the most immediate threat. The biggest challenge here is in irrigation, which consumes 70% of the world, s fresh water. Millions of irrigation wells in many countries are now pumping water out of underground sources faster than rainfall can refill them. The result is falling water tables (地下水位)in countries with half the world, s people, including the three big grain producers-China, India and the U.S.",
+          "zh": "那么供给如何呢？淡水短缺、表层土流失以及温度上升这三个环境趋势使得快速扩大全球粮食供给以满足需求越来越困难。然而,在所有的这些趋势中，水匮乏的蔓延是最为紧迫的威胁。其中最大的挑战在于灌溉，因为灌溉要消耗70%的全球淡水。在很多国家，数以百万计的灌溉水井正从地下水源抽取水，而抽水速度要快于降雨的补充速度。结果是，拥有全世界一半人口的那些国家的地下水位降低，其中包括三大粮食生产国——中国、印度和美国。"
+        },
+        {
+          "label": "I",
+          "en": "As water tables have fallen and irrigation wells have gone dry, China, s wheat crop, the world, s largest, has declined by 8% since it peaked at 123 million tons in 1997. But water shortages are even more worrying in India. Millions of irrigation wells have significantly lowered water tables in almost every state.",
+          "zh": "中国是全球最大的小麦生产国，1997年的产量曾达到1.23亿吨。但由于地下水位下降以及灌溉用井干，小麦产量已经下降了8%。但是印度的水债乏更加令人担心。几乎每一个邦，数以百方计的灌溉井的地下水位都大大地降低了。随着全球食品安全的恶化，个别国家只顾一已私利的行为实际上正在让很多国家的问题更加恶化。这种趋势始于2007年。当时，像俄罗斯和阿根廷等主要小麦出口国限制或是禁止小麦出口，以求增加本国的粮食供给，从而降低国内的粮食价格。越南禁止出口长达数月之久，也是出于同样原因。这样的举动也许可以消除出口国居民的恐惧，但是却给那些一向依赖出口国剩余粮食的进口国带来了恐慌。"
+        },
+        {
+          "label": "J",
+          "en": "As the world, s food security falls to pieces, individual countries acting in their own self-interest are actually worsening the troubles of many. The trend began in 2007, when leading wheat-exporting countries such as Russia and Argentina limited or banned their exports, in hopes of increasing local food supplies and thereby bringing down domestic food prices. Vietnam banned its exports for several months for the same reason. Such moves may eliminate the fears of those living in the exporting countries, but they are creating panic in importing countries that must rely on what is then left for export.",
+          "zh": ""
+        },
+        {
+          "label": "K",
+          "en": "In response to those restrictions, grain-importing countries are trying to nail down long-term trade agreements that would lock up future grain supplies. Food-import anxiety is even leading to new efforts by food-importing countries to buy or lease farmland in other countries. In spite of such temporary measures, soaring food prices and spreading hunger in many other countries are beginning to break down the social order.",
+          "zh": "为了应对出口国的种种限制，粮食进口国正在加紧敲定长期的贸易协议，从而保证未来的粮食供给。对于粮食进口的焦虑甚至促使了那些食物进口国采取买下或是租赁其他国家的农田的新举措。尽管采取了这些临时措施，许多国家的粮食价格飞涨、饥荒蔓延，社会秩序开始瓦解。"
+        },
+        {
+          "label": "L",
+          "en": "Since the current world food shortage is trend-driven, the environmental trends that cause it must be reversed. We must cut carbon emissions by 80% from their 2006 levels by 2020, stabilize the world, s population at eight billion by 2040, completely remove poverty, and restore forests and soils. There is nothing new about the four objectives. Indeed, we have made substantial progress in some parts of the world on at least one of these—the distribution of family-planning services and the associated shift to smaller families.",
+          "zh": "由于目前的全球粮食短缺受趋势影响，作为起因的环境趋势必须被扭转。我们必须降低碳排放量，到2020年，碳排放量在2006年的基础上降低80%；在2040年，将全球人口稳定在80亿；完全消除大进步，至少在其中一个方面——计划生育的开展以及随之而来的家庭成员人数减少。"
+        },
+        {
+          "label": "M",
+          "en": "For many in the development community, the four objectives were seen as positive, promoting development as long as they did not cost too much. Others saw them as politically correct and morally appropriate. Now a third and far more significant motivation presents itself ： meeting these goals may be necessary to prevent the collapse of our civilization. Yet the cost we project for saving civilization would amount to less than $200 billion a year, 1/6 of current global military spending. In effect, our plan is the new security budget.",
+          "zh": "对很多发展中国家而言，只要这四个目标成本不是太高，就还是积极的、能促进发展的。其他国家也认为这些目标在政治上是正确的，在道德上是合理的。现在文一个支持这四个目标的，并且更加重要的动机出现了：实现这些目标可以阻止人类文明的衰落。然而，拯救文明的成本每年不到2，000亿美元，只是目前全球军费的1/6。实际上，我们这项计划是新的安全预算。"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "The more recent steep climb in grain prices partly results from the fact that more and more people want to consume meat products.",
+          "answer": "F",
+          "evidenceQuote": "On the demand side, those trends include the ongoing addition of more than 70 million people a year, a growing number of people wanting to move up the food chain to consume highly grain-intensive meat products, and the massive diversion (转向)of U.S. grain to the production of bio-fuel. 四级2016年6月 50",
+          "analysis": "【定位】由题干中的meat products定位到F)段最后一句。【精析】细节归纳题。F)段主要谈论全球粮食价格的上涨受到三个趋势的影响，其中一个是：越来越多的人想走到食物链的顶端去消费肉制品。题干是对定位段的概括归纳，故 答案为F）。",
+          "analysisStructured": {
+            "conclusion": "选 F：F)段主要谈论全球粮食价格的上涨受到三个趋势的影响，其中一个是：越来越多的人想走到食物链的顶端去消费肉制品。题干是对定位段的概括归纳，故 答案为F）。",
+            "locate": "由题干中的meat products定位到F)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "Social order is breaking down in many countries because of food shortages.",
+          "answer": "K",
+          "evidenceQuote": "In spite of such temporary measures, soaring food prices and spreading hunger in many other countries are beginning to break down the social order.",
+          "analysis": "【定位】由题干中的 social order 和 breaking down 定位到K)段最后一句。【精析】同义转述题。定位句指出，尽管采取了这些临时措施，许多国家的粮食价格飞涨、饥荒蔓延，社会秩序开始瓦解。题干中的Social order is breaking down 对应定位句中的 break down the social order，故 答案为K）。",
+          "analysisStructured": {
+            "conclusion": "选 K：定位句指出，尽管采取了这些临时措施，许多国家的粮食价格飞涨、饥荒蔓延，社会秩序开始瓦解。题干中的Social order is breaking down 对应定位句中的 break down the social order，故 答案为K）。",
+            "locate": "由题干中的 social order 和 breaking down 定位到K)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "break down the social order",
+                "target": "Social order is breaking down",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "Rather than superpower conflict, countries unable to cope with food shortages now constitute the main threat to world security. 四级2016年6月 51",
+          "answer": "C",
+          "evidenceQuote": "In the 20th century the main threat to international security was superpower conflict； today it is failing states.",
+          "analysis": "【定位】由题干中的 superpower conflict 和world security定位到 C)段最后一句。【精析】同义转述题。定位句指出，20世纪，国际安全的主要威胁是超级大国间的冲突；如今却是那些因粮食短缺而引发政局不稳的国家。题干中的 the main threat to world security 对应定位句中的 the main threat to international security,故答案为 C)。",
+          "analysisStructured": {
+            "conclusion": "选 C：定位句指出，20世纪，国际安全的主要威胁是超级大国间的冲突；如今却是那些因粮食短缺而引发政局不稳的国家。",
+            "locate": "由题干中的 superpower conflict 和world security定位到 C)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "the main threat to international security",
+                "target": "the main threat to world security",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "Some parts of the world have seen successful implementation of family planning.",
+          "answer": "L",
+          "evidenceQuote": "Indeed, we have made substantial progress in some parts of the world on at least one of these—the distribution of family-planning services and the associated shift to smaller families.",
+          "analysis": "【定位】由题干中的 some parts of the world 和family planning定位到 L)段最后一句。【精析】同义转述题。定位句指出，事实上，世界上的某些地方已经取得了巨大进步，至少在计划生育的开展方面取得了巨大进步。题干中的implementation of family planning 对应定位句中的 the distribution of family-planning services,故答案为 L）。",
+          "analysisStructured": {
+            "conclusion": "选 L：定位句指出，事实上，世界上的某些地方已经取得了巨大进步，至少在计划生育的开展方面取得了巨大进步。",
+            "locate": "由题干中的 some parts of the world 和family planning定位到 L)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "the distribution of family-planning services",
+                "target": "implementation of family planning",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "The author has come to agree that food shortages could ultimately lead to the collapse of world civilization.",
+          "answer": "B",
+          "evidenceQuote": "Our continuing failure to deal with the environmental declines that are undermining the world food economy forces me to conclude that such a collapse is possible.",
+          "analysis": "【定位】由题干中的come to agree 和 collapse 定位到B)段最后一句。【精析】同义转述题。定位句指出，我们在处理逐渐损害全球食物经济的环境恶化问题方面的持续失利迫使我做出结论，那就是这样的一种摧毁是可能的。题干是对定位句的同义转述,故 答案为B)。",
+          "analysisStructured": {
+            "conclusion": "选 B：定位句指出，我们在处理逐渐损害全球食物经济的环境恶化问题方面的持续失利迫使我做出结论，那就是这样的一种摧毁是可能的。题干是对定位句的同义转述,故 答案为B)。",
+            "locate": "由题干中的come to agree 和 collapse 定位到B)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "Increasing water shortages prove to be the biggest obstacle to boosting the world, s grain production.",
+          "answer": "H",
+          "evidenceQuote": "The three environmental trends-the shortage of fresh water, the loss of topsoil and the rising temperatures-are making it increasingly hard to expand the world, s grain supply fast enough to keep up with demand.",
+          "analysis": "【定位】由题干中的Increasing water shortages 和the biggest obstacle 定位到 H)段第三句。【精析】细节归纳题。定位句指出，在所有的这些趋势中,水匮乏的蔓延是最为紧迫的威胁。题干中 the biggest obstacle 对应定位句中的 the most immediate threat，故 答案为H）。",
+          "analysisStructured": {
+            "conclusion": "选 H：定位句指出，在所有的这些趋势中,水匮乏的蔓延是最为紧迫的威胁。题干中 the biggest obstacle 对应定位句中的 the most immediate threat，故 答案为H）。",
+            "locate": "由题干中的Increasing water shortages 和the biggest obstacle 定位到 H)段第三句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "the most immediate threat",
+                "target": "the biggest obstacle",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "The cost for saving our civilization would be considerably less than the world, s current military spending.",
+          "answer": "M",
+          "evidenceQuote": "Yet the cost we project for saving civilization would amount to less than $200 billion a year, 1/6 of current global military spending.",
+          "analysis": "【定位】由题干中的 saving our civilization 和current military spending定位到 M)段倒数第二句。【精析】细节推断题。定位句用具体的数据说明我们为了拯救文明而付出的成本是目前全球军费的1/6。根据定位句中提到的比例可知，题干和定位句意思一致，故 答案为M）。",
+          "analysisStructured": {
+            "conclusion": "选 M：定位句用具体的数据说明我们为了拯救文明而付出的成本是目前全球军费的1/6。根据定位句中提到的比例可知，题干和定位句意思一致，故 答案为M）。",
+            "locate": "由题干中的 saving our civilization 和current military spending定位到 M)段倒数第二句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "To lower domestic food prices, some countries limited or stopped their grain exports.",
+          "answer": "J",
+          "evidenceQuote": "The trend began in 2007, when leading wheat-exporting countries such as Russia and Argentina limited or banned their exports, in hopes of increasing local food supplies and thereby bringing down domestic food prices.",
+          "analysis": "【定位】由题干中的lower domestic food prices和limited or stopped their grain exports 定位到 J)段第二句。【精析】细节归纳题。定位句提到，这种趋势始于2007年，当时，俄罗斯和阿根廷等主要小麦出口国限制或是禁止小麦出口，以求增加本国的粮食供给，从而降低国内的粮食价格。题干中的lower和 limited or stopped their grain exports 分别对应定位句中的bringing down 和limited or banned their exports,故答案为 J）)。",
+          "analysisStructured": {
+            "conclusion": "选 J：定位句提到，这种趋势始于2007年，当时，俄罗斯和阿根廷等主要小麦出口国限制或是禁止小麦出口，以求增加本国的粮食供给，从而降低国内的粮食价格。",
+            "locate": "由题干中的lower domestic food prices和limited or stopped their grain exports 定位到 J)段第二句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "Environmental problems must be solved to ease the current global food shortage.",
+          "answer": "L",
+          "evidenceQuote": "Since the current world food shortage is trend-driven, the environmental trends that cause it must be reversed.",
+          "analysis": "【定位】由题干中的Environmental problems 和solved定位到L)段第一句。【精析】同义转述题。定位句指出，由于目前的全球粮食短缺受趋势影响，作为起因的环境趋势必须被扭转。题干是对定位句内容的同义转述，故答案为 L）。",
+          "analysisStructured": {
+            "conclusion": "选 L：定位句指出，由于目前的全球粮食短缺受趋势影响，作为起因的环境趋势必须被扭转。题干是对定位句内容的同义转述，故答案为 L）。",
+            "locate": "由题干中的Environmental problems 和solved定位到L)段第一句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "A quarter of this year, s American grain harvest will be used to produce bio-fuel for cars.",
+          "answer": "G",
+          "evidenceQuote": "S. grain harvest will go to fuel cars.",
+          "analysis": "【定位】由题干中的A quarter of 和 bio-fuel for cars 定位到G)段最后一句。【精析】同义转述题。定位句提到，今年，美国粮食收成的四分之一将会用作汽车燃料。题干中的A quarter of 是对定位句中 A fourth of 的同义转述，故 答案为G)。",
+          "analysisStructured": {
+            "conclusion": "选 G：定位句提到，今年，美国粮食收成的四分之一将会用作汽车燃料。题干中的A quarter of 是对定位句中 A fourth of 的同义转述，故 答案为G)。",
+            "locate": "由题干中的A quarter of 和 bio-fuel for cars 定位到G)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "A fourth of",
+                "target": "A quarter of",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "Declining mental function is often seen as a problem of old age, but certain aspects of brain function actually begin their decline in young adulthood, a new study suggests. The study, which followed more than 2,000 healthy adults between the ages of 18 and 60, found that certain mental functions—including measures of abstract reasoning, mental speed and puzzle-solving-started to dull as early as age 27. Dips in memory, meanwhile, generally became apparent around age 37.",
+            "On the other hand, indicators of a person, s accumulated knowledge-like performance on tests of vocabulary and general knowledge-kept improving with age, according to findings published in the journal Neurobiology of Aging. The results do not mean that young adults need to start worrying about their memories. Most people, s minds function at a high level even in their later years, according to researcher Timothy Salthouse. \"These patterns suggest that some types of mental flexibility decrease relatively early in adulthood, but that the amount of knowledge one has, and the effectiveness of integrating it with one, s abilities, may increase throughout all of adulth∞d if there are no diseases,\" Salthouse said in a news release. The study included healthy, educated adults who took standard tests of memory, reasoning and perception at the outset and at some point over the next seven years. The tests are designed to detect 细微的)changes in mental function, and involve solving puzzles, recalling words and details from stories, and identifying patterns in collections of letters and symbols. In general, Salthouse and his colleagues found, certain aspects of cognition (认知能力） generally started to decline in the late 20s to 30s. The findings shed light on normal age-related changes in mental function, which could aid in understanding the process of dementia (痴呆)，according to the researchers. \"By following individuals over time,\" Salthouse said,\"we gain insight in cognition changes, and may possibly discover ways to slow the rate of decline.,, The researchers are currently analyzing the study participants, health and lifestyle to see which factors might influence age-related cognitive changes. 四级2016年6月 52"
+          ],
+          "paragraphsZh": [
+            "心智功能逐渐衰退经常被视作一种老年问题，但是一项新研究表明，其实某些大脑功能在成年初期就已经开始衰退了。推理能力、思维速度以及解决难题的能力，早在27岁时就开始衰退。同时，通常在37岁左右，记忆力就会明显下降。另一方面，《老年神经生物学》期刊刊登的研究结果表明，一个人的知识积累的衡量指标，比如在词汇和常识测试中的表现，会随着年龄增长而不断改善。",
+            "这些结果并不意味着年轻人需要开始担心自己的记忆力。根据研究者蒂莫西·萨尔特豪斯的发现，大部分人的思维功能甚至在晚年都会处于较高的水平。萨尔特豪斯在新闻发布会中提到，“这些模式表明，某些方面的思维灵活度在成年初期会相对下降，但只要一个人没有疾病，他具备多少知识，以及把这些知识和能力有效结合的能力,也许会在整个成年期随着年龄的增长而增强。”这项研究包含了健康的、受过教育的成年人，他们在研究一开始就参与了关于记忆力、推理和认知的标准化考试，并在随后七年中的某些时候参与同样的考试。该考试旨在测出心智功能方面的细微差别，考试涉及解决难题、回顾故事中的单词和细节信息，以及识别一些字母和符号的规律。总体来说，萨尔特豪斯和他的同事们发现，某些认知能力会在接近30岁时到30多岁之间开始衰退。研究者指出，这些发现清楚地阐述了年龄带来的心智功能的正常变化，这可以帮助我们理解痴呆的过可能发现减缓衰退速度的方法。”研究者现在正在分析研究的参与者的健康情况和生活方式，去观察哪些因素可能会影响年龄所带来的认知变化。答案详解"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What is the common view of mental function?",
+              "options": {
+                "A": "It varies from person to person.",
+                "B": "It weakens in one, s later years.",
+                "C": "It gradually expands with age.",
+                "D": "It indicates one5s health condition."
+              },
+              "answer": "B",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的common view和mental function定位到首段前半句。【精析】细节辨认题。定位部分指出，心智功能逐渐衰退经常被视作一种老年问题。由此可见，人们普遍认为晚年时心智功能逐渐衰退，故 答案为B)。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位部分指出，心智功能逐渐衰退经常被视作一种老年问题。由此可见，人们普遍认为晚年时心智功能逐渐衰退，故 答案为B)。",
+                "locate": "由题干中的common view和mental function定位到首段前半句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What does the new study find about mental functions?",
+              "options": {
+                "A": "Some diseases inevitably lead to their decline.",
+                "B": "They reach a peak at the age of 20 for most people.",
+                "C": "They are closely related to physical and mental exercise.",
+                "D": "Some of them begin to decline when people are still young."
+              },
+              "answer": "D",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的new study定位到文章首段but 后面的部分。【精析】细节辨认题。定位部分指出，一项新研究表明，其实某些大脑功能在成年初期就已经开始衰退了。该句中成年初期指的就是很年轻的时候，故 答案为D）。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位部分指出，一项新研究表明，其实某些大脑功能在成年初期就已经开始衰退了。该句中成年初期指的就是很年轻的时候，故 答案为D）。",
+                "locate": "由题干中的new study定位到文章首段but 后面的部分。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What does Timothy Salthouse say about people, s minds in most cases?",
+              "options": {
+                "A": "They tend to decline in people, s later years.",
+                "B": "Their flexibility determines one, s abilities.",
+                "C": "They function quite well even in old age.",
+                "D": "Their functioning is still a puzzle to be solved."
+              },
+              "answer": "C",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的 most，people s minds 和Timothy Salthouse 定位到第五段第二句。【精析】细节辨认题。定位句指出，根据研究者蒂莫西·萨尔特蒙斯的说法，大部分人的思维功能甚至在晚年都会处于较高的水平。C)中的 in old age 是对定位句中的in their later years 的同义转述，故 答案为C）。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句指出，根据研究者蒂莫西·萨尔特蒙斯的说法，大部分人的思维功能甚至在晚年都会处于较高的水平。C)中的 in old age 是对定位句中的in their later years 的同义转述，故 答案为C）。",
+                "locate": "由题干中的 most，people s minds 和Timothy Salthouse 定位到第五段第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 49,
+              "stem": "Although people, s minds may function less flexibly as they age, they.",
+              "options": {
+                "A": "may be better at solving puzzles",
+                "B": "can memorize things with more ease",
+                "C": "may have greater facility in abstract reasoning",
+                "D": "can put what they have learnt into more effective use"
+              },
+              "answer": "D",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的function less flexibly定位到第六段。【精析】推理判断题。定位段指出，这些模式表明，某些方面的思维灵活度在成年初期会相对下降，但只要一个人没有疾病，他具备多少知识，以及把这些知识和能力有效结合的能力，也许会在整个成年期随着年龄的增长而增强。D)的含义是他们能有效地应用所学到的知识，与定位段表述一致,故 答案为D）。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位段指出，这些模式表明，某些方面的思维灵活度在成年初期会相对下降，但只要一个人没有疾病，他具备多少知识，以及把这些知识和能力有效结合的能力，也许会在整个成年期随着年龄的增长而增强。D)的含义是他们能有效地应用所学到的知识，与定位段表述一致,故 答案为D）。",
+                "locate": "由题干中的function less flexibly定位到第六段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 50,
+              "stem": "According to Salthouse, their study may help us.",
+              "options": {
+                "A": "find ways to slow down our mental decline",
+                "B": "find ways to boost our memories",
+                "C": "understand the complex process of mental functioning",
+                "D": "understand the relation between physical and mental health"
+              },
+              "answer": "A",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的 Salt house 和help us 定位到倒数第二段。【精析】推理判断题。定位段指出，通过长期追踪研究个体,我们在认知能力的变化方面有了一定的发现，同时也有可能发现减缓这种衰退速度的方法。A)的含义也是找到减缓心智功能衰退的办法，故 答案为A）。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位段指出，通过长期追踪研究个体,我们在认知能力的变化方面有了一定的发现，同时也有可能发现减缓这种衰退速度的方法。A)的含义也是找到减缓心智功能衰退的办法，故 答案为A）。",
+                "locate": "由题干中的 Salt house 和help us 定位到倒数第二段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "The most important thing in the news last week was the rising discussion in Nashville about the educational needs of children. The shorthand (简写)educators use for this is \"pre-K\"-meaning instruction before kindergarten-and the big idea is to prepare 4-year-olds and even younger kids to be ready to succeed on their K-12 journey.",
+            "But it gets complicated. The concept has multiple forms, and scholars and policymakers argue about the shape, scope and cost of the ideal program.",
+            "The federal Head Start program, launched 50 years ago, has served more than 30 million children. It was based on concepts developed at Vanderbilt University, s Peabody College by Susan Gray, the legendary pioneer in early childhood education research.",
+            "A new Peabody study of the Tennessee Voluntary Pre-K program reports that pre-K works, but the gains are not sustained through the third grade. It seems to me this highlights quality issues in elementary schools more than pre-K, and indicates longer-term success must connect pre-K with all the other issues related to educating a child.",
+            "Pre-K is controversial. Some critics say it is a luxury and shouldn, t be free to families able to pay. Pre-K advocates insist it is proven and will succeed if integrated with the rest of the child, s schooling. I lean toward the latter view.",
+            "四级2016年6月 53",
+            "This is, in any case, the right conversation to be having now as Mayor Megan Barry takes office. She was the first candidate to speak out for strong pre-K programming. The important thing is for all of us to keep in mind the real goal and the longer, bigger picture.",
+            "The weight of the evidence is on the side of pre-K that early intervention (干预)works. What government has not yet found is the political will to put that understanding into full practice with a sequence of smart schooling that provides the early foundation.",
+            "For this purpose, our schools need both the talent and the organization to educate each child who arrives at the schoolhouse door. Some show up ready, but many do not at this critical time when young brains are developing rapidly."
+          ],
+          "paragraphsZh": [
+            "上星期，最重要的新闻莫过于纳什维尔市关于儿童教育需求的讨论，该讨论正日益升温。教育工作者将其简写为pre-K（意即幼儿园前的启蒙教育）。其宏大目标是让4岁甚至更小的孩子做好准备，从而在12年的中小学阶段取得成功。",
+            "但是情况变得复杂了。这个概念有众多的形式,并且学者和政策制定者在这一理想项目的形式、范围以及成本方面产生了分歧。",
+            "联邦政府的“开端计划”启动于50年前，已经为3，000多万名儿童提供过服务。该计划基于范德堡大学皮博迪学院的苏珊·戈瑞所提出的概念，她是儿童早期教育研究方面的传奇先驱。",
+            "皮博迪学院一项针对田纳西州自愿 pre-K计划的新研究称,pre-K有效果,但儿童从中获得的益处持续不到三年级。在我看来，这似乎更突出了小学的教育质量问题而非pre-K的问题，这同时也表明必须将pre-K与教育孩子的所有其他问题联系起来方能取得更长远的成功。",
+            "pre-K饱受争议。有些批判家说它太昂贵，对于那些有支付能力的人不应该免费。而倡导者们则坚持认为它被证实有用，如果能和儿童的其他学校教育相结合是会成功的。",
+            "我倾向于后一个观点。",
+            "不论如何，随着梅甘·巴里市长上任，这将成为今后正确的论调。她是首位公开大力支持pre-K的竞选人。对我们所有人来说，重要的是记住真正的目标以及更长远、更宏大的蓝图。",
+            "早期干预起作用是推行pre-K的有利证据。政府目前尚未找到政客愿意将这一认识付诸实践：建立一系列的明智的教育体系来为孩子打好早期基础。",
+            "为此，我们的学校既需要人才，也需要相关机构来教育每个即将入学的孩子。人学前的阶段是小孩头脑迅速发育的关键时期，有些孩子此时已做好充分准备，但很多孩子却没有。答案详解"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What does the author say about pre-kindergarten education?",
+              "options": {
+                "A": "It should cater to the needs of individual children.",
+                "B": "It is essential to a person, s future academic success.",
+                "C": "Scholars and policymakers have different opinions about it.",
+                "D": "Parents regard it as the first phase of children's development."
+              },
+              "answer": "C",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的pre-kindergarten education定位到第一段第二句,并具体到第二段第二句。【精析】细节辨认题。定位句指出，这个概念，即首段中提到的“pre-K”,有众多的形式,并且学者和政策制定者在这一理想项目的形式、范围以及成本方面产生了分歧。选项C)“学者和政策制定者对pre-K阶段的教育持有不同的观点”意思与该表述一致,故 答案为C）。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句指出，这个概念，即首段中提到的“pre-K”,有众多的形式,并且学者和政策制定者在这一理想项目的形式、范围以及成本方面产生了分歧。选项C)“学者和政策制定者对pre-K阶段的教育持有不同的观点”意思与该表述一致,故 答案为C）。",
+                "locate": "由题干中的pre-kindergarten education定位到第一段第二句,并具体到第二段第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What does the new Peabody study find?",
+              "options": {
+                "A": "Pre-K achievements usually do not last long.",
+                "B": "The third grade marks a new phase of learning.",
+                "C": "The third grade is critical to children, s development.",
+                "D": "Quality has not been the top concern of pre-K programs."
+              },
+              "answer": "A",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的new Peabody study定位到第四段第一句。【精析】细节辨认题。由定位句可知，皮博迪学院一项针对田纳西州自愿pre-K计划的新研究称，pre-K有效，但儿童从中获得的益处持续不到三年级。言外之意就是 pre-K阶段的教育成效并不能持续很久，故 答案为A)。",
+              "analysisStructured": {
+                "conclusion": "选 A：由定位句可知，皮博迪学院一项针对田纳西州自愿pre-K计划的新研究称，pre-K有效，但儿童从中获得的益处持续不到三年级。言外之意就是 pre-K阶段的教育成效并不能持续很久，故 答案为A)。",
+                "locate": "由题干中的new Peabody study定位到第四段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 53,
+              "stem": "When does the author think pre-K works the best?",
+              "options": {
+                "A": "When it is accessible to kids of all families.",
+                "B": "When it is made part of kids, education.",
+                "C": "When it is no longer considered a luxury.",
+                "D": "When it is made fun and enjoyable to kids."
+              },
+              "answer": "B",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的pre-K works the best定位到第四段最后一句。【精析】推理判断题。由定位句可知，作者认为更加长远的成功必须把pre-K和其他的所有教育问题结合在一起。也就是说，要想取得最佳效果，必须让pre-K成为整个教育体系的一部分，故 答案为B)。",
+              "analysisStructured": {
+                "conclusion": "选 B：由定位句可知，作者认为更加长远的成功必须把pre-K和其他的所有教育问题结合在一起。也就是说，要想取得最佳效果，必须让pre-K成为整个教育体系的一部分，故 答案为B)。",
+                "locate": "由题干中的pre-K works the best定位到第四段最后一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What do we learn about Mayor Megan Barry?",
+              "options": {
+                "A": "She knows the real goal of education.",
+                "B": "She is a mayor of insight and vision.",
+                "C": "She has once run a pre-K program.",
+                "D": "She is a firm supporter of pre-K."
+              },
+              "answer": "D",
+              "evidencePara": 6,
+              "analysis": "【定位】由题干中的Mayor Megan Barry定位到第六段，并具体到第二句。【精析】细节辨认题。定位句明确指出，梅甘·巴里市长是首位公开大力支持pre-K计划的人，故 答案为D）。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句明确指出，梅甘·巴里市长是首位公开大力支持pre-K计划的人，故 答案为D）。",
+                "locate": "由题干中的Mayor Megan Barry定位到第六段，并具体到第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What does the author think is critical to kids, education?",
+              "options": {
+                "A": "Teaching method.",
+                "B": "Kids, interest.",
+                "C": "Early intervention.",
+                "D": "Parents5 involvement."
+              },
+              "answer": "C",
+              "evidencePara": 7,
+              "analysis": "【定位】由题干中的 critical to kids’education 定位到第七段第一句。【精析】推理判断题。定位句指出，早期干预起作用是推行pre-K的有利证据。结合第八段，人学前的阶段是小孩头脑迅速发育的关键时期。综合分析可知,推行pre-K计划的目的是加强早期干预，因为早期干预对于儿童教育至关重要，故 答案为C）。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句指出，早期干预起作用是推行pre-K的有利证据。结合第八段，人学前的阶段是小孩头脑迅速发育的关键时期。",
+                "locate": "由题干中的 critical to kids’education 定位到第七段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "乌镇是浙江的一座古老水镇，坐落在京杭大运河畔。这是一处迷人的地方，有许多古桥、中式旅店和餐馆。在过去一千年里，乌镇的水系和生活方式并未经历多少变化,是一座展现古文明的博物馆。乌镇所有房屋都用石木建造。数百年来，当地人沿着河边建起了住宅和集市。无数宽敞美丽的庭院藏身于屋舍之间，游客们每到一处都会有惊喜的发现。四级2016年6月 54",
+    "referenceEn": "Wuzhen is an ancient water town in Zhejiang Province, which is located by the Grand Canal of Beijing and Hangzhou. With many ancient bridges， Chinese-style hotels and restaurants, it is regarded as charming and attractive. The water system and lifestyle of Wuzhen have hardly changed over the past one thousand years, which is a museum displaying ancient civilizations. All the houses in Wuzhen are built of stone and wood. For hundreds of years, the local people have built houses and fairs along the river. Countless spacious and beautiful courtyards lie among the houses, which brings amazing findings to the tourists arriving there.",
+    "keyPhrases": [
+      "历史的 historical",
+      "亭子 pavilion",
+      "传统的 traditional",
+      "宁静的 peaceful",
+      "文化 culture",
+      "有名的 well-known",
+      "景点 scenic spots"
+    ],
+    "analysis": "」1．翻译第一句时，可将“坐落在京杭大运河畔”译成定语从句，修饰前一分句。“浙江的”可译为介词短语 in Zhejiang Province，作“古老水镇”的后置定语，更加符合英语用法。“古老水镇”可译为ancient water town，“坐落在”可译为 be located in 或 be situated in。2．翻译第二句时，为了让译文更有层次，可以把“有许多古桥、中式旅句子主干。表达“迷人”的词汇有很多，如attractive，charming，enchanting等。3.翻译第三句时，因为时间状语为“在过去一千年里”，所以整个句子应为现在完成时态。翻译“是一座展现古文明的博物馆”时，为了丰富句式，可以用定语从句表述，其中“展现古文明”可以用现在分词作后置定语来翻译。4．翻译第四句时，注意被动语态结构。5.翻译第五句时，因为时间状语为“数百年来”，所以应用现在完成时。6.翻译最后一句时，“游客们每到一处都会有惊喜的发现”可以译为定语从句，但可以改动一下表达方法，翻译为 which brings amazing findings to the tourists arriving there，这样更能体现出乌镇带给人们的直观感受。"
+  }
+}

@@ -1,0 +1,1573 @@
+{
+  "id": "2020-12-set1",
+  "title": "2020年12月英语四级真题（第1套）",
+  "year": 2020,
+  "month": 12,
+  "set": 1,
+  "audioPath": "audio/2020-12-set1.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to write on the topic Changes in the Way of Education. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "The Changes in the Way As the Internet is developing education keeps changing and emerge surprisingly. Especially corona virus, online education has important ways of education There are reasons accounting popularity of online courses. advanced technology, the fast guarantees the constantly improving on a national scale. Moreover, offline teaching activities, online the opportunity to study wherever the park. In addition, the cost of normally lower than that of offline can choose the perfect time when classes, instead of stubbornly without the possibility of doing From my perspective, the changes will continue to exert a profound pandemic adj. 流行的 (1) …has undergone tremendous (2) People have different feelings constantly adv. 不断地 stubbornly adv. 顽固地 changes. about… (3) Some believe that…, while others hold the opposite.",
+    "sampleTranslation": "",
+    "scoringPoints": [
+      "这篇作文要求考生以“教育方式的变化”为题进行讨论。",
+      "第一段:描述现象并引出话题:网络教育的兴起。",
+      "第二段:列举网络教育的优点:①互联网公司从技术层面保证其质量;②学习地点的随意性;③课",
+      "程的成本较低;④学习时间的灵活性。",
+      "第三段:总结全文:再次重申自己的观点。"
+    ],
+    "usefulExpressions": []
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              145.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A poisonous fish which has Mediterranean, warn scientists. The concerns after the poisonous fish was eastern Mediterranean. Native to the fish has poisonous hooks and a painful rare, the stings can cause extreme Devil Firefish, is a highly invasive endanger other types of marine life. scientist says, \"The fish is spreading,",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What is reported in the news?",
+                "options": {
+                  "A": "Many people have been attacked by Devil Firefish.",
+                  "B": "The Mediterranean is a natural habitat of Devil Firefish.",
+                  "C": "Invasive species are driving away certain native species.",
+                  "D": "A deadly fish has been spotted in the Mediterranean waters."
+                },
+                "answer": "D",
+                "analysis": "A) Many people have been attacked byB) The Mediterranean is a natural Fire fish.C) Invasive species are driving awayD) A deadly fish has been spotted inwaters.: CBADB 11~15 : DBCAD: DACBCa sting strong enough to kill a human is invading the International Union for Conservation of Nature has raisedspotted in the waters around Turkey, Cyprus, and theSouth Pacific and Indian Ocean, the potentially deadly sting capable of killing people. Although fatal i ties arepain and stop people breathing. The fish, often known as species, [2]and environment a lists fear its arrival could After being spotted in the Mediterranean, a marine and that􀆳s a cause for concern.”新闻报道了什么?Devil Firefish. A) 很多人都被魔鬼火鱼袭击了。habitat of Devil B) 地中海是魔鬼火鱼的天然栖息地。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋certain native C) 入侵物种正在赶走某些本地物种。species.the Mediterranean D) 地中海水域发现了一种致命的鱼。解析:新闻开篇指出一种带刺的有毒鱼类正在入侵地中海水域,其毒性足以致人死亡。随后新闻提到这种鱼类的原产地,并指出这种鱼正在地中海水域扩散,令人担忧。可知,新闻主要报道了“在地中海水域发现的致命鱼类”,故答案选D)项。A)项在文中并未提及;魔鬼火鱼是外来入侵物种,因此B)项与新闻表述的意思相悖;C)项在新闻中缺乏依据,故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：A) Many people have been attacked byB) The Mediterranean is a natural Fire fish.C) Invasive species are driving awayD) A deadly fish has been spotted inwaters.: CBADB 11~15 : DBCAD: DACBCa sting strong enough to kill a human is invading the International Union for Conservation of Nature has raisedspotted in the waters around Turkey, Cyprus, and theSouth Pacific and Indian Ocean, the potentially deadly sting capable of killing people. Although fatal i ties arepain and stop people breathing. The fish, often known as species, [2]and environment a lists fear its arrival could After being spotted in the Mediterranean, a marine and that􀆳s a cause for concern.”新闻报道了什么?Devil Firefish. A) 很多人都被魔鬼火鱼袭击了。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "",
+                "options": {
+                  "A": "It could badly pollute the surrounding waters.",
+                  "B": "It could pose a threat to other marine species.",
+                  "C": "It could disrupt the food chains there.",
+                  "D": "It could add to greenhouse emissions."
+                },
+                "answer": "B",
+                "analysis": "What is the environment a list spread of Devil Firefish in theA) It could badly pollute theB) It could pose a threat to otherC) It could disrupt the foodD) It could add to greenhouse concerned about the 环保主义者对魔鬼火鱼在地中海的扩Mediterranean? 散有何担忧?waters. A) 它可能会严重污染周围的水域。surrounding 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋marine B) 它可能会对其他海洋物种构成威胁。species.chains there. C) 它可能会破坏那里的食物链。emissions. D) 它可能会增加温室气体的排放。解析:新闻结尾处提到,海洋专家称魔鬼火鱼正在地中海水域扩散,环保主义者担心这种鱼的到来可能危及其他的海洋生物。故答案选B)项。· · 2020-12四级试题(第1套)",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：What is the environment a list spread of Devil Firefish in theA) It could badly pollute theB) It could pose a threat to otherC) It could disrupt the foodD) It could add to greenhouse concerned about the 环保主义者对魔鬼火鱼在地中海的扩Mediterranean? 散有何担忧?waters. A) 它可能会严重污染周围的水域。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              145.8,
+              256.7
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Almost half the center of Paris mark World Car-Free Day. This is most polluted city in the world for a brief Car-Free Day last year. Hidalgo also has of every month, Paris clears traffic from streets will be closed to cars. It is Last year􀆳s car-free day showed a 40 according to an independent air pollution dropped by 50 percent in the city􀆳s center.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3,
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "",
+                "options": {
+                  "A": "Cars will not be allowed to enter the city.",
+                  "B": "Pedestrians will have free access to the city.",
+                  "C": "About half of its city center will be closed to cars.",
+                  "D": "Buses will be the only vehicles allowed on its streets."
+                },
+                "answer": "C",
+                "analysis": "What will happen on World Car-FreeA) Cars will not be allowed to enterB) Pedestrians will have free accessC) About half of its city center will beD) Buses will be the only vehicles allowed will be accessible only by foot or bicycle this Sunday toin response to rising air pollution that made Paris the time. Mayor Anne Hidalgo promoted the first World supported a “Paris Breathes” day. On the first Sunday eight lanes of the main road. [3]About 400 miles of expected to bring significant reduction in pollution levels.per cent drop in pollution levels in some parts of the city,monitor, reports The Guardian—and sound levelsin Paris? 世界无车日当天巴黎将发生什么?Daythe A) 汽车不准进城。city.to the B) 行人可以自由进入市内。city. 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋closed to cars. C) 市中心近一半的区域将禁止汽车通行。on its streets. D) 公共汽车将是唯一能上路的车辆。解析:新闻开篇提到,为纪念世界无车日,本周日巴黎市中心大约一半的道路仅允许步行或骑自行车通行。大约400英里的街道将禁止汽车通行。故答案选C)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：What will happen on World Car-FreeA) Cars will not be allowed to enterB) Pedestrians will have free accessC) About half of its city center will beD) Buses will be the only vehicles allowed will be accessible only by foot or bicycle this Sunday toin response to rising air pollution that made Paris the time. Mayor Anne Hidalgo promoted the first World supported a “Paris Breathes” day. On the first Sunday eight lanes of the main road. [3]About 400 miles of expected to bring significant reduction in pollution levels.per cent drop in pollution levels in some parts of the city,monitor, reports The Guardian—and sound levelsin Paris? 世界无车日当天巴黎将发生什么?Daythe A) 汽车不准进城。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "",
+                "options": {
+                  "A": "The unbearable traffic noise.",
+                  "B": "The worsening global warming.",
+                  "C": "The ever-growing cost of petrol.",
+                  "D": "The rising air pollution in Paris."
+                },
+                "answer": "D",
+                "analysis": "What motivated the mayor of Paris tofirst World Car-Free Day in her city?A) The unbearable traffic noise.B) The worsening global warming.C) The ever-growing cost of petrol.D) The rising air pollution in Paris.promote the 巴黎市长推广首个世界无车日的动机是什么?A) 难以忍受的交通噪音。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋B) 不断加剧的全球变暖。C) 持续上涨的汽油价格。D) 巴黎日益严重的空气污染。解析:新闻中提到,为了应对日益严重的空气污染,巴黎市长去年推广了首个世界无车日。故答案选D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：What motivated the mayor of Paris tofirst World Car-Free Day in her city?A) The unbearable traffic noise.B) The worsening global warming.C) The ever-growing cost of petrol.D) The rising air pollution in Paris.promote the 巴黎市长推广首个世界无车日的动机是什么?A) 难以忍受的交通噪音。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              256.7,
+              395.7
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A Philippine fisherman was feeling clear out his possessions and change locations. under his bed changed his life. The unidentified when his anchor got stuck on the rock while years ago. When he was forced to sell it, him that the 77-pound giant pearl that he􀆳d the biggest pearl in the world, which was which is currently on display in a New York smaller than the pearl that the fisherman just foot wide and 2.2 feet long is going to be before hopefully going on display to attract down on his luck when a house fire forced him to Then a good luck charm that he had kept man had fished out a giant pearl from the ocean sailing off the coastal island in the Philippines ten the shocked tourist agent at Puerto Princesca told kept hidden in his run-down wooden house was valued at 76 million pounds. The pearl of Allah museum only weighs pounds. That is times handed in. The monstrous pearl measured at one verified by local experts and international authorities more tourists in the little town.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "",
+                "options": {
+                  "A": "His house was burnt down in a fire.",
+                  "B": "Many of his possessions were stolen.",
+                  "C": "His good luck charm sank into the sea.",
+                  "D": "His fishing boat got wrecked on a rock."
+                },
+                "answer": "A",
+                "analysis": "What happened to the PhilippineA) His house was burnt down inB) Many of his possessions wereC) His good luck charm sank intoD) His fishing boat got wrecked fisherman one day? 菲律宾渔民某天怎么了?a fire. A) 他的房子被火烧毁了。stolen. 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 他的许多财物被盗了。the sea. C) 他的幸运符沉入了大海。on a rock. D) 他的渔船触礁失事了。解析:新闻开篇提到,一位菲律宾渔民感到不幸,因为房屋大火迫使他清理财产并搬家。可知,他的房子被大火烧毁了。故答案选A)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：What happened to the PhilippineA) His house was burnt down inB) Many of his possessions wereC) His good luck charm sank intoD) His fishing boat got wrecked fisherman one day? 菲律宾渔民某天怎么了?a fire. A) 他的房子被火烧毁了。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What was the fisherman forced to do?",
+                "options": {
+                  "A": "Change his fishing locations.",
+                  "B": "Find a job in a travel agency.",
+                  "C": "Sell the pearl he had kept for years.",
+                  "D": "Spend a few nights on a small island."
+                },
+                "answer": "C",
+                "analysis": "A) Change his fishing locations.B) Find a job in a travel agency.C) Sell the pearl he had kept for years.D) Spend a few nights on a small island.渔民被迫做什么?A) 改变了他的钓鱼地点。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 在旅行社找份工作。C) 卖掉他保存多年的珍珠。D) 在一个小岛上住几晚。解析:新闻中提到,渔民被迫卖掉十年前在菲律宾海岛沿岸捕鱼时打捞上来一颗大珍珠。故答案选C)项。新闻中提到的改变地点是居住地点,而非钓鱼地点,故排除A)项;B)项和D)项在新闻中均未提及,故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：A) Change his fishing locations.B) Find a job in a travel agency.C) Sell the pearl he had kept for years.D) Spend a few nights on a small island.渔民被迫做什么?A) 改变了他的钓鱼地点。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "",
+                "options": {
+                  "A": "His pearl could be displayed in a museum.",
+                  "B": "His monstrous pearl was extremely valuable.",
+                  "C": "The largest pearl in the world weighs 14 pounds.",
+                  "D": "A New York museum has the world's biggest pearl."
+                },
+                "answer": "B",
+                "analysis": "What did the fisherman learn fromA) His pearl could be displayedB) His monstrous pearl wasC) The largest pearl in the worldD) A New York museum has The The tourist agent? 渔民从旅游代理商处得到了什么信息?in a museum. A) 他的珍珠可能会陈列在博物馆里。valuable. 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 他那颗巨大的珍珠价值连城。extremely weighs 14 pounds. C) 世界上最大的珍珠重14磅。world􀆳s D) 纽约博物馆展出世界上最大的珍珠。biggest pearl.解析:新闻中提到,当渔民被迫卖掉珍珠的时候,旅游代理商非常震惊,告诉渔民他藏在家里的珍珠是世界上最大的珍珠,它非常值钱。故答案选B)项。新闻中提到,纽约博物馆展出的是“真主之珠”,故排除A)项;旅游代理商说该渔民的珍珠是世界上最大的,重77磅,故排除C)项和D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：What did the fisherman learn fromA) His pearl could be displayedB) His monstrous pearl wasC) The largest pearl in the worldD) A New York museum has The The tourist agent? 渔民从旅游代理商处得到了什么信息?in a museum. A) 他的珍珠可能会陈列在博物馆里。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversations and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              395.7,
+              616.5
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Mr. Smith, it􀆳s a pleasure meeting",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Nice to meet you, too. What can I",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well, I􀆳m here to show you what our 50 countries, offering different business history, and our clients include some",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Thank you, Mrs. Houston. I know would show me what you could do for",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "We advise businesses on all matters, business like yours could need. Smith, to tell me a little about could better respond as to how we you. do for you? firm can do for you. Astra Consultants has branches in over services. We are a global company with 75 years of of the world􀆳s largest companies. Astra Consultants is a famous company. But you said you me. Well, what exactly can your firm do for my company? from market analysis to legal issues, anything a Our firm offers expert advice. Could I ask you, Mr. your company and the challenges you face? That way I can help you.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Okay, sure. This is a family just over 100 people. We constructions. Our clients usually that􀆳s what we do in our factory. rising, and we􀆳re losing competitive",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "I see. That􀆳s very interesting. I analysis of your company, together we could offer the best advice on",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "",
+                "options": {
+                  "A": "It boasts a fairly long history.",
+                  "B": "It has over 50 business partners.",
+                  "C": "It has 75 offices around the world.",
+                  "D": "It produces construction materials."
+                },
+                "answer": "A",
+                "analysis": "What do we learn about the woman􀆳sA) It boasts a fairly long history.B) It has over 50 business partners.C) It has 75 offices around the world.D) It produces construction materials.business started by my grandfather in 1950. We employ manufacture and export stone for buildings and other want a special kind of stone cut in a special design. And[10]Our main challenge is that our national currency is advantage to stone producers in India.would suggest that you let us first conduct awith an analysis of your competitors in India. That way different ways forward for you.company? 关于女士的公司我们能了解到什么?A) 它拥有相当长的历史。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 它有超过50个商业伙伴。C) 它在全球有75个办事处。D) 它生产建筑材料。解析:对话开篇处,女士向男士介绍说自己所在的公司在50多个国家设有分公司,提供不同的商业服务,是一家拥有75年历史的跨国公司,客户包括一些世界级大公司。故答案选A)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：What do we learn about the woman􀆳sA) It boasts a fairly long history.B) It has over 50 business partners.C) It has 75 offices around the world.D) It produces construction materials.business started by my grandfather in 1950. We employ manufacture and export stone for buildings and other want a special kind of stone cut in a special design. And[10]Our main challenge is that our national currency is advantage to stone producers in India.would suggest that you let us first conduct awith an analysis of your competitors in India. That way different ways forward for you.company? 关于女士的公司我们能了解到什么?A) 它拥有相当长的历史。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "",
+                "options": {
+                  "A": "It was started by his father.",
+                  "B": "It has about 50 employees.",
+                  "C": "It is over 100 years old.",
+                  "D": "It is a family business."
+                },
+                "answer": "D",
+                "analysis": "What does the man say about hisA) It was started by his father.B) It has about 50 employees.C) It is over 100 years old.D) It is a family business.own company? 关于男士的公司,他说了什么?A) 它是由他的父亲创立的。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 该公司约有50名员工。C) 它有100多年的历史了。D) 它是一个家族企业。解析:对话中,男士介绍说自己的公司是一个家族企业,1950年由他的祖父创建,其员工有100",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：What does the man say about hisA) It was started by his father.B) It has about 50 employees.C) It is over 100 years old.D) It is a family business.own company? 关于男士的公司,他说了什么?A) 它是由他的父亲创立的。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "",
+                "options": {
+                  "A": "Outdated product design.",
+                  "B": "Loss of competitive edge.",
+                  "C": "Shortage of raw material supply.",
+                  "D": "Legal disputes in many countries."
+                },
+                "answer": "B",
+                "analysis": "What is the main problem withA) Outdated product design.B) Loss of competitive edge.C) Shortage of raw materialD) Legal disputes in many多人,主要制造和出口建筑类石料。故答案选D)项。the man􀆳s company? 男士公司的主要问题是什么?A) 过时的产品设计。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 竞争优势的丧失。C) 原材料供应不足。supply.countries. D) 在许多国家有法律纠纷。解析:对话中男士提到,自己公司主要面对的挑战是由于本国货币升值,公司和印度的石料制造商相比失去了竞争优势。故答案选B)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：What is the main problem withA) Outdated product design.B) Loss of competitive edge.C) Shortage of raw materialD) Legal disputes in many多人,主要制造和出口建筑类石料。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "",
+                "options": {
+                  "A": "Introducing innovative marketing strategies.",
+                  "B": "Seeking new ways to increase its exports.",
+                  "C": "Providing training for its staff members.",
+                  "D": "Conducting a financial analysis for it."
+                },
+                "answer": "D",
+                "analysis": "What does the woman suggest man􀆳s company?A) Introducing innovative marketingB) Seeking new ways to increaseC) Providing training for its staffD) Conducting a analysis to the 女士建议做什么来帮助男士的公司?doing helpA) 引入创新的营销策略。strategies. 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋its B) 寻找增加出口的新途径。exports.members. C) 为员工提供培训。for it. D) 为它做一个财务分析。解析:对话结尾处女士对男士公司提出了建议,即首先对男士的公司和其在印度的竞争对手一2020-12四级试题(第1套) · ·起做一个财务分析。故答案选D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：What does the woman suggest man􀆳s company?A) Introducing innovative marketingB) Seeking new ways to increaseC) Providing training for its staffD) Conducting a analysis to the 女士建议做什么来帮助男士的公司?doing helpA) 引入创新的营销策略。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              616.5,
+              807.1
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Wow, congratulations, Simon!",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Really? You think so?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Of course. I love it. It looks didn􀆳t, did you?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "No. I did it all by myself with a construction business, which was",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "I honestly am impressed. I weekend or something, but not a know where to start.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Well, for a while now, I􀆳ve and then, I􀆳d save a picture I pages. Since my overall style was wouldn􀆳t be too difficult. And sure",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Was it very expensive? I􀆳ve imagined",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Actually it was surprisingly put that extra money towards the materials from a recent project he",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Great. If you don􀆳t mind, I􀆳d thinking of renovating our sitting we􀆳d love to get some inspiration coffee early next week?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "",
+                "options": {
+                  "A": "She is a real expert at house decorations.",
+                  "B": "She is really impressed by the man's house.",
+                  "C": "She is well informed about the design business.",
+                  "D": "She is attracted by the color of the sitting room."
+                },
+                "answer": "B",
+                "analysis": "What do we learn about the womanA) She is a real expert at houseB) She is really impressed by theC) She is well informed about theD) She is attracted by the color of[12]The place looks absolutely amazing!like you had a professional interior designer. But you little help from my brother Greg. He􀆳s actually in thereally helpful.know I could probably repaint the walls in my house over afull renovation. Where did you get your ideas? I wouldn􀆳tbeen regularly buying home design magazines. Every nowliked. Believe it or not, I had a full notebook of magazine quite minimal, I thought and hoped a whole renovationenough, with Greg􀆳s help, it was very achievable.a project like this could be.affordable. I managed to sell a lot of my old furniture andnew material. Greg was also able to get some discount was working on as well.like to pick your brains a bit more. Jonathan and I areroom, not the whole house, not yet anyway. [15]Andfrom your experience. Are you free to come over for afrom the conversation? 从对话中我们对女士有什么了解?decorations. A) 她是房屋装饰方面的专家。man􀆳s house. 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 她对男士的房子印象深刻。business. C) 她对设计行业很了解。design the room. D) 她被客厅的颜色所吸引。sitting解析:对话开篇处提到女士的夸赞,根据后面的对话可以推测女士正在参观男士刚装修的房子。女士用amazing, I love房子印象深刻。故答案选B)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：What do we learn about the womanA) She is a real expert at houseB) She is really impressed by theC) She is well informed about theD) She is attracted by the color of[12]The place looks absolutely amazing!like you had a professional interior designer. But you little help from my brother Greg. He􀆳s actually in thereally helpful.know I could probably repaint the walls in my house over afull renovation. Where did you get your ideas? I wouldn􀆳tbeen regularly buying home design magazines. Every nowliked. Believe it or not, I had a full notebook of magazine quite minimal, I thought and hoped a whole renovationenough, with Greg􀆳s help, it was very achievable.a project like this could be.affordable. I managed to sell a lot of my old furniture andnew material. Greg was also able to get some discount was working on as well.like to pick your brains a bit more. Jonathan and I areroom, not the whole house, not yet anyway. [15]Andfrom your experience. Are you free to come over for afrom the conversation? 从对话中我们对女士有什么了解?decorations. A) 她是房屋装饰方面的专家。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "Where did the man get his ideas for the project?",
+                "options": {
+                  "A": "From a construction businessman.",
+                  "B": "From his younger brother Greg.",
+                  "C": "From home design magazines.",
+                  "D": "From a professional interior designer."
+                },
+                "answer": "C",
+                "analysis": "A) From a construction businessman.B) From his younger brother Greg.C) From home design magazines.D) From a professional interior designer.it等词表达对男士房子装修的称赞和喜爱,并表示对男士的男士对这个项目的想法来自哪里?A) 来自一个建筑商人。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 来自他弟弟Greg。C) 来自家居设计杂志。D) 来自专业室内设计师。解析:对话中女士问男士是从哪里获得的装修想法,男士说自己一直定期购买家居设计杂志,时常把自己喜欢的图片收藏起来。故答案选C)项。· · 2020-12四级试题(第1套)",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：A) From a construction businessman.B) From his younger brother Greg.C) From home design magazines.D) From a professional interior designer.it等词表达对男士房子装修的称赞和喜爱,并表示对男士的男士对这个项目的想法来自哪里?A) 来自一个建筑商人。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "",
+                "options": {
+                  "A": "The cost was affordable.",
+                  "B": "The style was fashionable.",
+                  "C": "The effort was worthwhile.",
+                  "D": "The effect was unexpected."
+                },
+                "answer": "A",
+                "analysis": "What did the man say about the completed?A) The cost was affordable.B) The style was fashionable.C) The effort was worthwhile.D) The effect was unexpected.he 关于他最近完成的项目,男士如何project recently评价?A) 费用是可以承受的。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋B) 风格时尚。C) 努力是值得的。D) 效果出乎意料。解析:对话中女士询问男士装修是否昂贵,男士说完全能负担得起。他卖掉了一些旧家具来买新材料,并且他弟弟还帮忙买到了一些打折的材料。故答案选A)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：What did the man say about the completed?A) The cost was affordable.B) The style was fashionable.C) The effort was worthwhile.D) The effect was unexpected.he 关于他最近完成的项目,男士如何project recently评价?A) 费用是可以承受的。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "",
+                "options": {
+                  "A": "She'd like him to talk with Jonathan about a new project.",
+                  "B": "She'd like to show him around her newly-renovated house.",
+                  "C": "She wants to discuss the house decoration budget with him.",
+                  "D": "She wants him to share his renovation experience with her."
+                },
+                "answer": "D",
+                "analysis": "Why does the woman invite theweek?A) She􀆳d like him to talk with project.B) She􀆳d like to show him around house.C) She wants to discuss thewith him.D) She wants him to share hiswith her.man to her house next 女士为什么邀请男士下周去她家?Jonathan about a new A) 她想让他和Jonathan谈一个新项目。her B) 她想带他参观她新装修的房子。newly-renovated 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋house decoration C) 她想与他讨论房屋装修预算。budgetrenovation D) 她想让男士与她分享装修经验。experience解析:对话的最后女士提到自己和Jonathan正在考虑翻新客厅,希望从男士的经验中获得灵感,并询问男士下周是否有时间来家里喝咖啡。可知,女士邀请男士去她家是希望男士能和她分享装修经验。故答案选D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：Why does the woman invite theweek?A) She􀆳d like him to talk with project.B) She􀆳d like to show him around house.C) She wants to discuss thewith him.D) She wants him to share hiswith her.man to her house next 女士为什么邀请男士下周去她家?Jonathan about a new A) 她想让他和Jonathan谈一个新项目。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passages and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              807.1,
+              1021.4
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Removing foreign objects from ears pounds a year, a study suggests. Children were of objects removed from noses and 85% from ears. removals took place between 2010 and 2016. children aged one to four were the most likely their nose. Five-to nine-year-olds come to most. Jewellery items accounted for up to 40% Paper and plastic toys were the items removed were also found in ears. According to children is generally attributed to curiosity. ears. This resulted in the accidental entry of has many weird stories about wonderful objects adults. Batteries can pose a particular danger. is why many toys contain warnings about small medical attention is important. and noses costs England almost three million responsible for the vast majority of cases—95% Every year an average of 1,218 nose and 2,479 ear According to England􀆳s Hospital Episode Statistics, to need help from doctors for a foreign object in the hospital with something in their ears the of cases in both the ears and noses of children. next most from noses. Cotton buds and pencils the study, the occurrence of foreign objects in Children have an impulse to explore their noses and foreign objects. Any ear, nose and throat surgeon found in the noses and ears of children and In all cases prevention is better than cure. This parts. Recognizing problems early and seeking",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "",
+                "options": {
+                  "A": "Paying hospital bills for emergency cases.",
+                  "B": "Doing research on ear, nose and throat diseases.",
+                  "C": "Removing objects from patients' noses and ears.",
+                  "D": "Providing routine care for small children."
+                },
+                "answer": "C",
+                "analysis": "What does England spend pounds on?A) Paying hospital bills forB) Doing research on ear,C) Removing objects fromD) Providing routine care foran annual three million 英格兰每年花300万英镑用于什么地方?cases. A) 支付急诊的医院账单。emergency 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋nose and throat diseases. B) 对耳鼻喉疾病进行研究。noses and ears. C) 将物体从病人鼻子和耳朵里取出。patients􀆳small children. D) 为幼儿提供日常护理。解析:短文开篇提到,一项研究显示,英格兰每年花费三百万英镑用于为患者取出塞入耳朵和鼻子中的异物。故答案选C)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：What does England spend pounds on?A) Paying hospital bills forB) Doing research on ear,C) Removing objects fromD) Providing routine care foran annual three million 英格兰每年花300万英镑用于什么地方?cases. A) 支付急诊的医院账单。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "Statistics?",
+                "options": {
+                  "A": "Children aged one to four are often more curious than older children.",
+                  "B": "Five-to nine-year-olds are the most likely to put things in their ears.",
+                  "C": "Many children like to put foreign objects in their mouths.",
+                  "D": "Many children like to smell things they find or play with."
+                },
+                "answer": "B",
+                "analysis": "What do we learn from England􀆳sA) Children aged one to fourthan older children.B) Five- to nine-year-olds are things in their ears.C) Many children like to put mouths.D) Many children like to smell play with.Hospital Episode 从英格兰的医院事件统计数据中我们可以了解到什么?are often more curious A) 一到四岁的孩子通常比大一点的孩子更有好奇心。the most likely to put B) 五到九岁的孩子最有可能把东西􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋塞进耳朵里。in their C) 许多孩子喜欢把异物放进嘴里。foreign objects things they find or D) 许多孩子喜欢闻他们发现或把玩的东西。解析:短文中提到,根据英格兰医院统计数据,一到四岁的孩子最有可能因鼻中塞入异物来找医生帮忙取出,五到九岁的孩子则最可能因耳朵里塞入异物去医院就诊。可知,五到九",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：What do we learn from England􀆳sA) Children aged one to fourthan older children.B) Five- to nine-year-olds are things in their ears.C) Many children like to put mouths.D) Many children like to smell play with.Hospital Episode 从英格兰的医院事件统计数据中我们可以了解到什么?are often more curious A) 一到四岁的孩子通常比大一点的孩子更有好奇心。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "",
+                "options": {
+                  "A": "They want to attract attention.",
+                  "B": "They tend to act out of impulse.",
+                  "C": "They are unaware of the potential risks.",
+                  "D": "They are curious about these body parts."
+                },
+                "answer": "D",
+                "analysis": "What is generally believedputting things in their ears orA) They want to attractB) They tend to act out ofC) They are unaware of theD) They are curious about岁的孩子最有可能把东西放到耳朵里。故答案选B)项。to account for children 一般认为造成孩子把异物塞进耳朵noses? 或鼻子里的原因是什么?attention. A) 他们想要引起注意力。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋B) 他们往往凭冲动行事。impulse.risks. C) 他们没有意识到潜在的风险。potential these D) 他们对这些身体部位很好奇。body parts.解析:短文中提到,根据研究,儿童往鼻子和耳朵里塞入异物通常是由于好奇,他们有探索自己鼻子和耳朵的冲动。故答案选D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：What is generally believedputting things in their ears orA) They want to attractB) They tend to act out ofC) They are unaware of theD) They are curious about岁的孩子最有可能把东西放到耳朵里。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1021.4,
+              1197.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Good morning. Today, I would like before that, let me introduce someone. This moved to New Zealand that she struggled to the courage to walk to the supermarket for down and unhappy, she was invited to join a involved and gave Leila a bicycle. as she cycled. The bicycle totally changed freedom. To date, ReBicycle has donated to talk to you about my charity ReBicycle. But is Leila Rahimi. She was so scared when she first leave the house and would spend days working up basic supplies. After a few months of being quite local bike club. At this time, ReBicycle got Within weeks, her depression had begun to ease her life, giving her hope and a true feeling of more than bikes to those in need, and is now expanding bike-riding lessons as demand but for almost no cost. The three hours language lessons, has been reduced to that we are urgently looking for more difficult for an adult, and this can take have some free time during the difference in someone􀆳s life.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  21,
+                  20,
+                  19
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "",
+                "options": {
+                  "A": "It gave her a used bicycle.",
+                  "B": "It paid for her English lessons.",
+                  "C": "It delivered her daily necessities.",
+                  "D": "It provided her with physical therapy."
+                },
+                "answer": "A",
+                "analysis": "What did ReBicycle do to help Leila a) It gave her a used bicycle.B) It paid for her English lessons.C) It delivered her daily necessities.D) It provided her with physical解析:短文开篇处介绍慈善团体ReBicycle,通过讲述Leilasoars. With a bike, newcomers here can travel farthera day, they used to spend walking to and from English just one hour. Our bike-riding lessons are so successful volunteers. Learning to ride a bike is almost always moredays and weeks, rather than hours. So if any of you weekend, please come join us at ReBicycle and make aRahimi? ReBicycle组织做了什么来帮助Leila Rahimi?A) 它给了她一辆二手自行车。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 它为她支付了英语课程费用。C) 它给她送生活日用品。D) 它为她提供了物理治疗。therapy.Rahimi搬家后面临的困境引出自行车俱乐部,当她受邀加入当地自行车俱乐部后,ReBicycle介入并送给她一辆二手自行车,Leila",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：What did ReBicycle do to help Leila a) It gave her a used bicycle.B) It paid for her English lessons.C) It delivered her daily necessities.D) It provided her with physical解析:短文开篇处介绍慈善团体ReBicycle,通过讲述Leilasoars. With a bike, newcomers here can travel farthera day, they used to spend walking to and from English just one hour. Our bike-riding lessons are so successful volunteers. Learning to ride a bike is almost always moredays and weeks, rather than hours. So if any of you weekend, please come join us at ReBicycle and make aRahimi? ReBicycle组织做了什么来帮助Leila Rahimi?A) 它给了她一辆二手自行车。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "",
+                "options": {
+                  "A": "Expanding bike-riding lessons.",
+                  "B": "Providing free public transport.",
+                  "C": "Offering walking tours to visitors.",
+                  "D": "Asking local people for donations."
+                },
+                "answer": "A",
+                "analysis": "What is ReBicycle doing to help those inA) expanding bike-riding lessons.B) Providing free public transport.C) Offering walking tours to visitors.D) Asking local people for donations.Rahimi由此获得帮助,生活得到改变。故答案选A)项。need? ReBicycle正在做什么来帮助那些需要帮助的人?A) 拓展自行车课程。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋B) 提供免费的公共交通。C) 为游客提供徒步旅行。D) 请当地居民捐赠。解析:短文中提到,ReBicycle已经为需要帮助的人捐赠了200多辆自行车,目前随着需求激增正在拓展自行车骑行课程。故答案选A)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：What is ReBicycle doing to help those inA) expanding bike-riding lessons.B) Providing free public transport.C) Offering walking tours to visitors.D) Asking local people for donations.Rahimi由此获得帮助,生活得到改变。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "ReBicycle?",
+                "options": {
+                  "A": "It is a sports club.",
+                  "B": "It is a language school.",
+                  "C": "It is a counseling center.",
+                  "D": "It is a charity organization."
+                },
+                "answer": "D",
+                "analysis": "What do we learn from the passageA) It is a sports club.B) It is a school.C) It is a counseling center.D) It is a charity organization.解析:短文开篇就提到ReBicycle是慈善组织。故答案选D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：What do we learn from the passageA) It is a sports club.B) It is a school.C) It is a counseling center.D) It is a charity organization.解析:短文开篇就提到ReBicycle是慈善组织。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1197.5,
+              1392.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Thanks to the International Space gravity on the human body, but have been studying how other species results are both interesting and humorous. designed cage to the International Space of the mice remotely from Earth via about 从文中我们能了解到关于ReBicycle的什 Station, we know quite a bit about the effects of low NASA scientists want to learn more. To that end, they deal with low gravity, specifically focusing on mice. The The scientists first sent some mice in a specially Station. The cage allowed them to study the behavior video. As you􀆳ll notice in the video, the mice definitely seem uncomfortable at the drifting within the small confines of the but without success. However, it􀆳s not remarkably well to their new environment they push themselves around the cage. day of the experiment shows the mice are seem to be enjoying it. Several of the mice The scientists wanted to see whether the they were observed doing on Earth. The routines intact, including cleaning themselves",
+                "zh": "A) 它是一个体育俱乐部。B) 它是一所语言学校。C) 它是一个咨询中心。D) 它是一个慈善组织。",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "",
+                "options": {
+                  "A": "How animals deal with lack of gravity.",
+                  "B": "How mice interact in a new environment.",
+                  "C": "How low gravity affects the human body.",
+                  "D": "How mice imitate human behavior in space."
+                },
+                "answer": "A",
+                "analysis": "What do NASA scientists want to learnA) How animals deal with lack of gravity.C) How low gravity affects the humanB) How mice interact in a new environment.D) How mice imitate human behavior beginning of the experiment. They move around clumsily,cage, and do their best to figure out which way is up,long before the mice begin to catch on. They adaptand even use the lack of gravity to their advantage asThat􀆳s when things really get wild. [24]The eleventh not just dealing with the gravity change but actually are observed running around the cage walls. [25]mice would continue doing the same kinds of activities study showed that the mice kept much of theirand eating when hungry.about? 美国航空航天局的科学家们想了解什么?A) 动物如何应对失重。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 低重力如何对人体产生影响。body.C) 老鼠如何在新环境中交流。in space. D) 老鼠如何在太空中模仿人类的行为。解析:短文开篇提到,人们通过国际空间站了解到低重力对人体的影响,但是美国航空航天局的科学家想进一步研究其他物种是如何应对低重力环境的。故答案选A)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：What do NASA scientists want to learnA) How animals deal with lack of gravity.C) How low gravity affects the humanB) How mice interact in a new environment.D) How mice imitate human behavior beginning of the experiment. They move around clumsily,cage, and do their best to figure out which way is up,long before the mice begin to catch on. They adaptand even use the lack of gravity to their advantage asThat􀆳s when things really get wild. [24]The eleventh not just dealing with the gravity change but actually are observed running around the cage walls. [25]mice would continue doing the same kinds of activities study showed that the mice kept much of theirand eating when hungry.about? 美国航空航天局的科学家们想了解什么?A) 动物如何应对失重。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "",
+                "options": {
+                  "A": "They found the space in the cage too small to stay in.",
+                  "B": "They found it difficult to figure out where they were.",
+                  "C": "They were not used to the low-gravity environment.",
+                  "D": "They were not sensitive to the changed environment."
+                },
+                "answer": "C",
+                "analysis": "What does the passage say beginning of the experiment?A) They found the space in theB) They found it difficult toC) They were not used to theD) They were not sensitive toabout the mice at the 关于实验初期的老鼠,这篇文章说了什么?too small to in. A) 它们觉得笼子里的空间太小了,cage stay􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 待不下去。out where were. B) 它们发现很难弄清自己在哪里。figure they environment. C) 它们不习惯低重力环境。low-gravitythe environment. D) 它们对变化后的环境并不敏感。changed解析:短文中提到,在实验初期老鼠显然是不自在的,它们笨拙地在笼子的小范围内漂移,竭尽全力也没法弄清楚方向。可知,老鼠在实验初期不习惯低重力环境。故答案选C)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：What does the passage say beginning of the experiment?A) They found the space in theB) They found it difficult toC) They were not used to theD) They were not sensitive toabout the mice at the 关于实验初期的老鼠,这篇文章说了什么?too small to in. A) 它们觉得笼子里的空间太小了,cage stay􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 待不下去。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "",
+                "options": {
+                  "A": "They continued to behave as they did in the beginning.",
+                  "B": "They already felt at home in the new environment.",
+                  "C": "They had found a lot more activities to engage in.",
+                  "D": "They tried everything possible to escape from the cage."
+                },
+                "answer": "B",
+                "analysis": "What was observed about theday of the experiment?A) They continued to behave asB) They already felt at home inC) They had found a lot moreD) They tried everything possible mice on the eleventh 在实验的第十一天,观察到了老鼠的什么情况?did in the A) 它们的表现仍和开始时一样。they beginning.the new environment. B) 它们在新环境中已经感觉像是在􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋家一样自在了。activities to in. C) 它们发现有更多的活动可以参与。engageto escape from the cage. D) 它们想尽一切办法尝试从笼子里逃出来。解析:短文中间部分提到,实验第11天,老鼠不仅能应对重力的变化,而且看起来享受着这一· · 2020-12四级试题(第1套)变化,科学家观察到一些老鼠在笼壁上跑步。可知,老鼠在实验的第11天已经适应了失重环境并感到自在。故答案选B)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：What was observed about theday of the experiment?A) They continued to behave asB) They already felt at home inC) They had found a lot moreD) They tried everything possible mice on the eleventh 在实验的第十一天,观察到了老鼠的什么情况?did in the A) 它们的表现仍和开始时一样。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "",
+                "options": {
+                  "A": "They changed their routines in space.",
+                  "B": "They began to eat less after some time.",
+                  "C": "They behaved as if they were on Earth.",
+                  "D": "They repeated their activities every day."
+                },
+                "answer": "C",
+                "analysis": "What did the scientists find about the experiment?A) They changed their routines inB) They began to eat less afterC) They behaved as if they wereD) They repeated their activities the mice from 科学家们从实验中发现了有关老鼠的什么情况?A) 它们在太空中改变了它们的日常生活。space. 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋some time. B) 一段时间后它们的进食开始减少。on Earth. C) 它们的举止行为和在地球上一样。D) 它们每天重复它们的活动。every day.解析:短文结尾处提到,研究人员想看看这些老鼠是否会继续做它们在地球上的那些活动。研究表明在太空中这些老鼠大部分的日常活动未受影响,包括自我清洁和饥饿时进食。可知,它们的举止行为和在地球上一样。故答案选C)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：What did the scientists find about the experiment?A) They changed their routines inB) They began to eat less afterC) They behaved as if they wereD) They repeated their activities the mice from 科学家们从实验中发现了有关老鼠的什么情况?A) 它们在太空中改变了它们的日常生活。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "Trust is fundamental to life. If you can't trust anything, life becomes intolerable. You can't have relationships without trust, let alone good ones.\n\nIn the workplace, too, trust is {{26}} An organization without trust will be full of fear and {{27}}. If you work for a boss who doesn't trust their employees to do things right, you'll have a {{28}} time. They'll be checking up on you all the time, correcting\"mistakes\"and {{29}} reminding you to do this or that. Colleagues who don't trust one another will need to spend more time {{30}} their backs than doing any useful work.\n\nOrganizations are always trying to cut costs. Think of all the additional tasks caused by lack of trust. Audit(审计)departments only exist because of it. Companies keep large volumes of {{31}} because they don't trust their suppliers, their contractors or their customers. Probably more than half of all administrative work is only there because of an ever-existing sense that \"you can't trust anyone these days.\" If even a small part of such valueless work could be {{32}}, the savings would run into millions of dollars.\n\nAll this is extra work we {{33}} onto ourselves because we don't trust people—the checking, following through, doing things ourselves because we don't believe others will do them {{34}} or at all. If we took all that away, how much extra time would we suddenly find in our life? How much of our work {{35}} would disappear?",
+      "passageZh": "信任是生活的基础。如果你什么都不相信,生活就会变得难以忍受。没有信任就无法建立关系,更别说好的关系了。\n\n在工作场所,信任也是必不可少的。一个没有信任的组织会充满恐惧和怀疑。如果你为一个不信任员工能把事情做好的老板工作,那么你将过得很痛苦。他们会一直监督你,纠正“错误”,并不断提醒你做这个或那个。那些相互不信任的同事需要花更多的时间小心提防他人,而不是做任何有用的工作。\n\n组织总是在试图削减成本。想想那些由于缺乏信任而导致的额外任务吧。审计部门的存在只是因为缺乏信任。公司因不信任他们的供应商、承包商或客户而保留大量记录。大概有一半以上的行政工作只是因为一种一直存在的感觉,即“现在不能相信任何人”。如果即使这种毫无价值的工作的一小部分被移除,也能节省数百万美元。\n\n所有这些我们强加在自己身上的额外工作都是因为我们不信任别人———检查、跟进、自己完成工作,因为我们不相信别人能把事情做得很好———或者根本就不做。如果我们减少所有这些工作,我们的生活中会突然多出多少时间? 我们有多少工作压力会消失?名词: F) load 负载物;工作量 H)动词: D) exploring 探讨,探究 E)H) pressure 对……施加压力,强迫J)L) stacte 使整齐地堆起,叠起 N)形容词: B) credible 可信的,可靠的 C)G) miserable 令人不快的;痛苦的副词: A) constantly 持续不断地,经常地I)pressure 压力 J) records 记录,档案gather 集合;搜集 F) load (把大量……)装上records 记录;录制 K) removed 移走,去掉tracked 跟踪;追踪 O) watching 留心,注意essential 极其重要的,必不可少的properly 正确地,适当地;充分地2020-12四级试题(第1套) · ·",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "constantly",
+          "pos": "adv.",
+          "meaning": "不变的；恒定的；经常的；n. [数] 常数；恒量"
+        },
+        {
+          "letter": "B",
+          "word": "credible",
+          "pos": "adj.",
+          "meaning": ""
+        },
+        {
+          "letter": "C",
+          "word": "essential",
+          "pos": "adj.",
+          "meaning": "基本的；必要的；本质的；精华的；n. 本质；要素；要点；必需品"
+        },
+        {
+          "letter": "D",
+          "word": "exploring",
+          "pos": "v.",
+          "meaning": "探索；探测；探险；vi. 探索；探测；探险"
+        },
+        {
+          "letter": "E",
+          "word": "gather",
+          "pos": "v.",
+          "meaning": "收集；收割；使…聚集；使…皱起；vi. 聚集；化脓；皱起；n. 聚集；衣褶；收获量"
+        },
+        {
+          "letter": "F",
+          "word": "load",
+          "pos": "n.",
+          "meaning": "负载，负荷；工作量；装载量；vi. [力] 加载；装载；装货；vt. 使担负；装填"
+        },
+        {
+          "letter": "G",
+          "word": "miserable",
+          "pos": "adj.",
+          "meaning": "悲惨的；痛苦的；卑鄙的"
+        },
+        {
+          "letter": "H",
+          "word": "pressure",
+          "pos": "n.",
+          "meaning": "压力；压迫，[物] 压强；vt. 迫使；密封；使……增压"
+        },
+        {
+          "letter": "I",
+          "word": "proprely",
+          "pos": "adv.",
+          "meaning": ""
+        },
+        {
+          "letter": "J",
+          "word": "records",
+          "pos": "n.",
+          "meaning": "履历,档案,诉状,最高纪录,报告,唱片；vt. 记录,标明,将...录音；vi. 录音,被录音；adj. 创纪录的"
+        },
+        {
+          "letter": "K",
+          "word": "removed",
+          "pos": "v.",
+          "meaning": "移动，迁移；开除；调动；vi. 移动，迁移；搬家；n. 移动；距离；搬家"
+        },
+        {
+          "letter": "L",
+          "word": "stacks",
+          "pos": "n.",
+          "meaning": "堆,一堆,堆栈；v. 堆叠"
+        },
+        {
+          "letter": "M",
+          "word": "suspicion",
+          "pos": "n.",
+          "meaning": "怀疑；嫌疑；疑心；一点儿；vt. 怀疑"
+        },
+        {
+          "letter": "N",
+          "word": "tracked",
+          "pos": "n.",
+          "meaning": "轨道；足迹，踪迹；小道；vt. 追踪；通过；循路而行；用纤拉；vi. 追踪；走；留下足迹"
+        },
+        {
+          "letter": "O",
+          "word": "watching",
+          "pos": "v.",
+          "meaning": "观察；注视；看守；警戒；n. 手表；监视；守护；值班人；vi. 观看，注视；守候，看守"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "C",
+          "analysis": "空格所在句是一个主系表结构,空格处应填入名词或形容词作表语。首段中提到,信任是生活的基础,没有信任就无法建立关系。空格前的too说明本句与首段为顺承关系,表明信任是“很重要的”,故选C) essential“必不可少的,极其重要的”。",
+          "analysisStructured": {
+            "conclusion": "选 C (essential · adj. 基本的；必要的；本质的；精华的；n. 本质；要素；要点；必需品)：空格所在句是一个主系表结构,空格处应填入名词或形容词作表语。首段中提到,信任是生活的基础,没有信任就无法建立关系。",
+            "locate": "第 26 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：形容词 + [名词]（形容词后面缺被修饰的名词）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "M",
+          "analysis": "空格前为表并列的连词and,空格处与fear一同作be full of的宾语,因此也应填入名词,且含义上与fear“恐惧”相近,表示没有信任的组织会造成的后果。故选M) suspicion“怀疑”。",
+          "analysisStructured": {
+            "conclusion": "选 M (suspicion · n. 怀疑；嫌疑；疑心；一点儿；vt. 怀疑)：空格前为表并列的连词and,空格处与fear一同作be full of的宾语,因此也应填入名词,且含义上与fear“恐惧”相近,表示没有信任的组织会造成的后果。故选M) suspicion“怀疑”。",
+            "locate": "第 27 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 suspicion）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "G",
+          "analysis": "空格前为冠词a,空格后为名词time,因此应填入形容词,修饰time。空格所在句意为,如果你为一个不信任员工能把事情做好的老板工作,那么你将过得入含有“不舒服,难受”意思的形容词。故选G)",
+          "analysisStructured": {
+            "conclusion": "选 G (miserable · adj. 悲惨的；痛苦的；卑鄙的)：空格前为冠词a,空格后为名词time,因此应填入形容词,修饰time。空格所在句意为,如果你为一个不信任员工能把事情做好的老板工作,那么你将过得入含有“不舒服,难受”意思的形容词。",
+            "locate": "第 28 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 miserable）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "A",
+          "analysis": "。根据常识可知,应填miserable“痛苦的,令人不愉快的”。空格所在句结构完整,因此应填入副词。此处是在描述不信任员工的老板的表现,即他们会一直监督你,纠正“错误”,并提醒你做这个或那个。因此,空格所填副词应与前面的all the time意思相近,故选A) constantly“不断地,经常地”。",
+          "analysisStructured": {
+            "conclusion": "选 A (constantly · adv. 不变的；恒定的；经常的；n. [数] 常数；恒量)：。根据常识可知,应填miserable“痛苦的,令人不愉快的”。",
+            "locate": "第 29 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 constantly）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "O",
+          "analysis": "空格前为spend more time,符合spend time doing sth.结构,因此应填入动词-ing形式。此处是说,如果同事之间缺少信任,那么他们就要防范别人在背后暗算。watch one􀆳s back为固定搭配,意为“(因可能有人暗算)小心背后”符合语境,故选O) watching“留心,注意”。D) exploring虽也是动词-ing形式,但意为“探讨,探究”与their backs搭配不符合语义,故排除。",
+          "analysisStructured": {
+            "conclusion": "选 O (watching · v. 观察；注视；看守；警戒；n. 手表；监视；守护；值班人；vi. 观看，注视；守候，看守)：空格前为spend more time,符合spend time doing sth.结构,因此应填入动词-ing形式。此处是说,如果同事之间缺少信任,那么他们就要防范别人在背后暗算。",
+            "locate": "第 30 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 watching）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "J",
+          "analysis": "空格前为词组volumes of,因此应填入名词。空格所在句意为,公司因不信任他们的供应商、承包商或客户而保留大量。可知,公司不信任供应商、承包商或客户等人,通常会把相关的交易记录等保存下来。故选J) records“记录,录制”。L) stacks虽也为名词复数形式,但意为“一堆,叠起”不符合语义,故排除。",
+          "analysisStructured": {
+            "conclusion": "选 J (records · n. 履历,档案,诉状,最高纪录,报告,唱片；vt. 记录,标明,将...录音；vi. 录音,被录音；adj. 创纪录的)：空格前为词组volumes of,因此应填入名词。空格所在句意为,公司因不信任他们的供应商、承包商或客户而保留大量。",
+            "locate": "第 31 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 records）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "K",
+          "analysis": "空格前为could be,因此应填入动词的过去分词构成被动语态或形容词作表语。空格前提到,缺乏信任给组织机构带来的额外的任务。而本句中的such valueless work指的就是额外工作。可知,只有额外工作减少了,才能省钱。因此空格处应填入含有“减少”意义的动词过去分词或形容词,故选K) removed“去掉,移走”。",
+          "analysisStructured": {
+            "conclusion": "选 K (removed · v. 移动，迁移；开除；调动；vi. 移动，迁移；搬家；n. 移动；距离；搬家)：空格前为could be,因此应填入动词的过去分词构成被动语态或形容词作表语。空格前提到,缺乏信任给组织机构带来的额外的任务。",
+            "locate": "第 32 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 removed）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "F",
+          "analysis": "空格所在部分是一个定语从句,其主语为we,缺少谓语动词,因此应填入动词。空格所在句想表达的是,因为我们不信任别人,才会需要做一些额外的工作。说明这些额外的工作是“自己加给自己的”。load有“(把大量……)装上”的含义,且填入空格处符合语境,故选F)load“承载”。",
+          "analysisStructured": {
+            "conclusion": "选 F (load · n. 负载，负荷；工作量；装载量；vi. [力] 加载；装载；装货；vt. 使担负；装填)：空格所在部分是一个定语从句,其主语为we,缺少谓语动词,因此应填入动词。空格所在句想表达的是,因为我们不信任别人,才会需要做一些额外的工作。",
+            "locate": "第 33 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 load）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "I",
+          "analysis": "空格处位于believe后的宾语从句中,且从句结构完整,因此应填入副词,修饰动词do。文章的主题是“信任”,此处是说我们强加给自己的额外工作是因为不相信别人,即不相信别人能“做好”,故选I) properly“正确地,适当的,充分的”。",
+          "analysisStructured": {
+            "conclusion": "选 I (proprely · adv. )：空格处位于believe后的宾语从句中,且从句结构完整,因此应填入副词,修饰动词do。文章的主题是“信任”,此处是说我们强加给自己的额外工作是因为不相信别人,即不相信别人能“做好”,故选I) properly“正确地,适当的,充分的”。",
+            "locate": "第 34 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：动词 + [副词]（修饰动词动作怎么发生，填 -ly 副词）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "H",
+          "analysis": "空格所在句是一个疑问句,空格处与our work一同作主语。由上一句可知,如果我们减少· · 2020-12四级试题(第1套)这些因缺乏信任产生的额外工作,我们会多出很多空余时间。因此,空格所在句是想表达“工作‘压力’的减少”,故选H) pressure“压力”。F) load填入空格处虽也符合句意,但第33题只能填load,其他动词均不符合语境,故排除。",
+          "analysisStructured": {
+            "conclusion": "选 H (pressure · n. 压力；压迫，[物] 压强；vt. 迫使；密封；使……增压)：空格所在句是一个疑问句,空格处与our work一同作主语。由上一句可知,如果我们减少· · 2020-12四级试题(第1套)这些因缺乏信任产生的额外工作,我们会多出很多空余时间。",
+            "locate": "第 35 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 pressure）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by making the corresponding letter on Answer Sheet 2.",
+      "title": "The Place Where the Poor Once Thrived",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "This is the land of opportunity. If that weren't already implied by the landscape—rolling green hills, palm trees, sun-kissed flowers—then it's evident in the many stories of people who grew up poor in these sleepy neighborhoods and rose to enormous success. People like Tri Tran, who fled Vietnam on a boat in 1986, showed up in San Jose with nothing, made it to MIT, and then founded the food-delivery start-up Munchery, which is valued at $300 million.",
+          "zh": "这是一片充满机遇的土地。即使这里的风景———连绵起伏的青山、棕榈树、阳光照耀下的花朵———没有暗示出这样的机遇,那么从许多在这些寂静的社区里成长,并获得了巨大成功的穷人的故事中就可以明显地看出这一点。像特里·特兰这样的人,于1986年乘船逃离越南,到达圣何塞时一无所有,然后成功地进入麻省理工学院,之后创立了送餐初创公司Munchery(吃不厌的外卖订餐网站),目前估值3亿美元。"
+        },
+        {
+          "label": "B",
+          "en": "Indeed, data suggests that this is one of the best places to grow up poor in America. A child born in the early 1980s into a low-income family in San Jose had a 12.9 percent chance of becoming a high earner as an adult, according to a landmark study released in 2014 by the economist Raj Chetty and his colleagues from Harvard and Berkeley. That number—12.9 percent—may not seem remarkable, but it was：Kids in San Jose whose families fell in the bottom quintile(五分位数)of income nationally had the best shot in the country at reaching the top quintile.",
+          "zh": "事实上,数据表明这是美国最适合穷人成长的地方之一。哈佛大学及伯克利分校的经济学家拉吉·切蒂和他的同事于2014年发布了一项具有里程碑意义的研究显示,20世纪80年代初出生于圣何塞低收入家庭的孩子成年后成为高收入者的概率为12.9%。这一数字———12.9%——— 似乎并不令人瞩目,但它确实令人瞩目:圣何塞那些收入排在全国倒数五分之一的家庭的孩子,最有可能成为全国收入最高的五分之一。"
+        },
+        {
+          "label": "C",
+          "en": "By contrast, just 4.4 percent of poor kids in Charlotte moved up to the top; in Detroit the figure was 5.5 percent. San Jose had social mobility comparable to Denmark's and Canada's and higher than other progressive cities such as Boston and Minneapolis.",
+          "zh": "相比之下,夏洛特市只有4.4%的贫困儿童升入顶端;而底特律的比例为5.5%。圣何塞的社会流动性可与丹麦和加拿大相提并论,高于波士顿和明尼阿波利斯等其他进步城市。"
+        },
+        {
+          "label": "D",
+          "en": "The reasons kids in San Jose performed so well might seem obvious. Some of the world's most innovative companies are located here, providing opportunities such as the one seized by a 12-year-old Mountain View resident named Steve Jobs when he called William Hewlett to ask for spare parts and subsequently received a summer job. This is a city of immigrants—38 percent of the city's population today is foreign-born—and immigrants and their children have historically experienced significant upward mobility in America. The city has long had a large foreign-born population (26.5 percent in 1990), leading to broader diversity,, which, the Harvard and Berkeley economists say, is a good predictor of mobility.",
+          "zh": "圣何塞的孩子表现如此出色的原因似乎是显而易见的。世界上一些最具创新精神的公司都坐落在这里,提供了一些机会,例如一名叫史蒂夫·乔布斯的12岁的山景城居民给威廉·休利特打电话申请备用配件,随后获得了一份暑期工作。这是一座移民城市———如今该市38%的人口是在外国出生的———移民及其子女在美国历史上经历了社会中显著的向上流动。这座城市长期以来拥有大量的外国出生人口90年为26.5%),这导致了更广泛的多样性,哈佛大学和伯克利分校的经济学家说,这是一个很好的预测流动性的指标。"
+        },
+        {
+          "label": "E",
+          "en": "Indeed, the streets of San Jose seem, in some ways, to embody the best of America. It's possible to drive in a matter of minutes from sleek(光亮的)office towers near the airport where people pitch ideas to investors, to single-family homes with orange trees in their yards, or to a Vietnamese mall. The libraries here offer programs in 17 languages, and there are areas filled with small businesses owned by Vietnamese immigrants, Mexican immigrants, Korean immigrants, and Filipino immigrants, to name a few.",
+          "zh": "的确,圣何塞的街道在某些方面似乎体现了美国最好的一面。人们可以在机场附近时尚光亮的写字楼里向投资者推销创意,也可以在几分钟内驱车前往院子里种着橘子树的独栋住宅,或者到一个越南购物中心。这里的图书馆提供17种语言的项目,并且这里到处都是由越南移民、墨西哥移民、韩国移民和菲律宾移民(举几个例子)经营的小企业。"
+        },
+        {
+          "label": "F",
+          "en": "But researchers aren't sure exactly why poor kids in San Jose did so well. The city has a low prevalence of children growing up in single-parent families, and a low level of concentrated poverty, both factors that usually mean a city allows for good intergenerational mobility. But San Jose also performs poorly on some of the measures correlated with good mobility. It is one of the most unequal places out of the 741 that the researchers measured，and it has high degrees of racial and economic segregation(隔离). Its schools underperform based on how much money there is in the area, said Ben Scuderi, a predoctoral fellow at the Equality of Opportunity Project at Harvard, which uses big data to study how to improve economic opportunities for low-income children. \"There's a lot going on here which we don't totally understand,\" he said. \" It's interesting, because it kind of defies our expectations.\"",
+          "zh": "但研究人员并不能完全确定为什么圣何塞的穷孩子表现得这么好。城市中单亲家庭儿童比例较低,集中贫困程度较低,这两个因素通常意味着一个城市能够实现良好的代际流动。但圣何塞在一些与良好流动性相关的指标方面也表现不佳。在研究人员测量的741个地方中,它是最不平等的地方之一,而且它的种族和经济隔离程度很高。哈佛大学机会均等项目利用大数据研究如何改善低收入儿童的经济机会。该项目博士预科研究员本·斯库德利表示,根据该地区的资金状况,这里的学校表现不佳。“这里有很多我们不能完全理解的事情,”他说,“这很有趣,因为这有点儿出乎我们的意料。”"
+        },
+        {
+          "label": "G",
+          "en": "The Chetty data shows that neighborhoods and places mattered for children born in the San Jose area of the 1980s. Whether the city still allows for upward mobility of poor kids today, though, is up for debate. Some of the indicators such as income inequality, measured by the Equality of Opportunity Project for the year 2000, have only worsened in the past 16 years.",
+          "zh": "切蒂的数据显示,社区和地方对于20世纪80年代出生在圣何塞地区的孩子来说至关重要。不过,如今圣何塞是否还允许贫困儿童向上流动,还有待商榷。一些指标,如2000年机会平等项目衡量的收入不平等,在过去的16年里恶化了。"
+        },
+        {
+          "label": "H",
+          "en": "Some San Jose residents say that as inequality has grown in recent years, upward mobility has become much more difficult to achieve. As Silicon Valley has become home to more successful companies, the flood of people to the area has caused housing prices to skyrocket. By most measures, San Jose is no longer a place where low-income, or even middle-income families, can afford to live. Rents in San Jose grew 42.6 percent between 2006 and 2014, which was the largest increase in the country during that time period. The city has a growing homelessness problem, which it tried.to address by shutting down \"The Jungle,\" one of the largest homeless encampments(临时住地)in the nation, in 2014. Inequality is extreme. The Human Development Index—a measure of life expectancy, education and per capita(人均的)income—gives East San Jose a score of 4.85 out of 10，while nearby Cupertino, where Apple's headquarters sits, receives a 9.26. San Jose used to have a happy mix of factors—cheap housing, closeness to a rapidly developing industry, tightly-knit immigrant communities—that together opened up the possibility of prosperity for even its poorest residents. But in recent years, housing prices have skyrocketed, the region's rich and poor have segregated, and middle-class jobs have disappeared. Given this, the future for the region's poor doesn't look nearly as bright as it once did.",
+          "zh": "一些圣何塞居民说,随着近年来不平等的加剧,向上流动变得更加困难。随着硅谷成为更多成功企业的发源地,大批人涌入该地区,导致房价飞涨。从大多数标准来看,圣何塞已不再是低收入家庭甚至中等收入家庭能够负担得起生活的地方。2006年至2014年间,圣何塞的房租2020-12四级试题(第1套) · ·增长了42.6%,是该国同期租金涨幅最大的。这座城市无家可归的问题日益严重,人们试图在2014年通过关闭美国最大的无家可归者临时居住地之一“丛林”来解决这个问题。不平等现象极为严重。人类发展指数———衡量预期寿命、受教育程度和人均收入的指标———为东圣何塞打出4.85分(满分10分),而附近的苹果总部所在地库比蒂诺得分为9.26分。圣何塞曾经拥有许多令人愉快的因素———廉价的住房、靠近快速发展的工业、紧密联系的移民社区———这些共同为即使是最贫困的居民带来了繁荣的可能性。但近年来,房价飞涨,该地区贫富分化,中产阶级工作岗位消失。鉴于此,该地区穷人的未来看起来不像以前那么光明了。"
+        },
+        {
+          "label": "I",
+          "en": "Leaders in San Jose are determined to make sure that the city regains its status as a place where even poor kids can access the resources to succeed. With Silicon Valley in its backyard, it certainly has the chance to do so. \" I think there is a broad consciousness in the Valley that we can do better than to leave thousands of our neighbors behind through a period of extraordinary success,\" San Jose Mayor Sam Liccardo said.",
+          "zh": "圣何塞的领导人决心确保该市重新获得地位,再次成为一个即使是贫穷的孩子也可以获取成功资源的地方。硅谷就在它的后院,它当然有机会做到这一点。圣何塞市长萨姆·利卡多说:“我认为硅谷有一种广泛的意识,我们可以做得更好,而不是让成千上万的邻居在一个非凡的成功时期被抛在身后。”"
+        },
+        {
+          "label": "J",
+          "en": "But in today's America—a land of rising inequality，increasing segregation，and stagnating(不增长的)middle-class wages—can the San Jose region really once again become a place of opportunity?",
+          "zh": "但在今天的美国这个不平等加剧、种族隔离日益严重、中产阶级工资停滞不前的国家———圣何塞地区真的能再次成为一个机会之地吗?"
+        },
+        {
+          "label": "K",
+          "en": "The idea that those at the bottom can rise to the top is central to America's ideas about itself. That such mobility has become more difficult in San Jose raises questions about the endurance of that foundational belief. After all, if the one-time land of opportunity can't be fixed, what does that say for the rest of America?",
+          "zh": "认为底层的人可以上升到上层的想法是美国自我观念的核心。这种流动性在圣何塞变得越来越困难,这就对这种基本信念的持久性提出了质疑。毕竟,如果这片曾经的机会之地无法修复,那对美国其他地区来说又意味着什么呢?"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "According to some people living in San Jose, it has become much harder for the poor to get ahead due to the increased inequality.",
+          "answer": "H",
+          "evidenceQuote": "Some San Jose residents say that as inequality has grown in recent years, upward mobility has become much more difficult to achieve.",
+          "analysis": "由题干中的关键词much celebrated, the 据一些住在圣何塞的人说,由于不平等现Americans are 􀪋􀪋􀪋􀪋􀪋􀪋 象的加剧,穷人想要出人头地变得更加困school classrooms. 难了。harder和increased inequality定位至H)段首句。该句提到,一些圣何塞居民说,随着近年来不平等的加剧,向上流动变得更加困难。题干中的",
+          "analysisStructured": {
+            "conclusion": "选 H：由题干中的关键词much celebrated, the 据一些住在圣何塞的人说,由于不平等现Americans are 􀪋􀪋􀪋􀪋􀪋􀪋 象的加剧,穷人想要出人头地变得更加困school classrooms. 难了。",
+            "locate": "文章 H) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "In American history, immigrants used to have a good chance to move upward in society.",
+          "answer": "D",
+          "evidenceQuote": "This is a city of immigrants—38 percent of the city's population today is foreign-born—and immigrants and their children have historically experienced significant upward mobility in America.",
+          "analysis": "由题干中的关键词AmericanJose与原文中的Some San Jose residents相对应;has become much more difficult to achieve 相对应;the increased grown相对应,故答案选H)。used to have 在美国历史上,移民曾有很好的机会在社society. 会中向上流动。history immigrants 和move upward定位至D)段倒数第二句。该句提到,圣何塞是一座移民城市……移民及其子女在美国历史上经历了社会中显著的向上流动。题干中的used to文中的have historically experienced",
+          "analysisStructured": {
+            "conclusion": "选 D：由题干中的关键词AmericanJose与原文中的Some San Jose residents相对应;has become much more difficult to achieve 相对应;the increased grown相对应,故答案选H)。",
+            "locate": "文章 D) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "If the problems of San Jose can't be solved, one of America's fundamental beliefs about itself can be shaken.",
+          "answer": "K",
+          "evidenceQuote": "The idea that those at the bottom can rise to the top is central to America's ideas about itself.",
+          "analysis": "由题干中的关键词the problems ofhave a good chance to move upward in society与原significant upward mobility相对应,故答案选D)。solved, 如果圣何塞的问题不能解决,美国对自身about 􀪋􀪋􀪋􀪋􀪋􀪋 的一个基本信念就会动摇。San Jose和America􀆳s fundamental beliefs定位至K)段。该段提到,美国自我观念的核心是认为底层的人可以上升到上层。而这种流动性在圣何塞变得越来越困难,这就对这种基本信念的持久性提出了质疑。如果这片曾经的机会之地无法修复,那对美国其他地区来说又意味着什么呢? 题干中的America􀆳s· · 2020-12四级试题(第1套)",
+          "analysisStructured": {
+            "conclusion": "选 K：由题干中的关键词the problems ofhave a good chance to move upward in society与原significant upward mobility相对应,故答案选D)。",
+            "locate": "文章 K) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "San Jose was among the best cities in America for poor kids to move up the social ladder.",
+          "answer": "B",
+          "evidenceQuote": "Indeed, data suggests that this is one of the best places to grow up poor in America.",
+          "analysis": "由题干中的关键词the beliefs与原文中的that foundational belief相对应,故答案选K)。cities in America 圣何塞是美国最适合贫困儿童向上攀登社social ladder. 会阶梯的城市之一。best cities, poor kids, move up和social ladder定位至B)段。该段首句提到,数据表明这是美国最适合穷人成长的地方之一。随后用具体数据来证",
+          "analysisStructured": {
+            "conclusion": "选 B：由题干中的关键词the beliefs与原文中的that foundational belief相对应,故答案选K)。cities in America 圣何塞是美国最适合贫困儿童向上攀登社social ladder. 会阶梯的城市之一。",
+            "locate": "文章 B) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "Whether poor kids in San Jose today still have the chance to move upward is questionable.",
+          "answer": "G",
+          "evidenceQuote": "Whether the city still allows for upward mobility of poor kids today, though, is up for debate.",
+          "analysis": "由题干中的关键词poor明这一观点,题干为该段内容的同义转述,故答案选B)。today still have 现在,圣何塞的贫困儿童是否还有机会向questionable. 上流动仍然是个问题。kids in San Jose, move upward和questionable定位至G)段第二句。该句提到,如今圣何塞是否还允许贫困儿童向上流动,还有待商榷。题干中的应,故答案选G)。",
+          "analysisStructured": {
+            "conclusion": "选 G：由题干中的关键词poor明这一观点,题干为该段内容的同义转述,故答案选B)。today still have 现在,圣何塞的贫困儿童是否还有机会向questionable. 上流动仍然是个问题。",
+            "locate": "文章 G) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "San Jose's officials are resolved to give poor kids access to the resources necessary for success in life.",
+          "answer": "I",
+          "evidenceQuote": "Leaders in San Jose are determined to make sure that the city regains its status as a place where even poor kids can access the resources to succeed.",
+          "analysis": "由题干中的关键词Sanupward和questionable分别与原文中的upward mobility和up for debate相对to give poor kids 圣何塞的官员们决心让贫穷的孩子获得成for success in life. 功所必需的资源。Jose􀆳s officials, access to the resources和success定位至I)段首句。该句提到,圣何塞的领导人决心确保该市重新获得地位,再次成为一个即使是贫穷的孩子也可以获取成功资源的地方。题干中的SanLeaders in San Jose相对应;give access the resources相对应,故答案选I)。",
+          "analysisStructured": {
+            "conclusion": "选 I：由题干中的关键词Sanupward和questionable分别与原文中的upward mobility和up for debate相对to give poor kids 圣何塞的官员们决心让贫穷的孩子获得成for success in life. 功所必需的资源。",
+            "locate": "文章 I) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "San Jose appears to manifest some of the best features of America.",
+          "answer": "E",
+          "evidenceQuote": "Indeed, the streets of San Jose seem, in some ways, to embody the best of America.",
+          "analysis": "由题干中的关键词manifest和theJose􀆳s officials 与原文中的best 圣何塞似乎体现了美国的一些最好的特best features of America定位至E)段首句。该句提到,圣何塞的街道在某些方面似乎体现了美国最好的一面。题干中的manifest与原文中的embody相对应;the案选E)。",
+          "analysisStructured": {
+            "conclusion": "选 E：由题干中的关键词manifest和theJose􀆳s officials 与原文中的best 圣何塞似乎体现了美国的一些最好的特best features of America定位至E)段首句。该句提到,圣何塞的街道在某些方面似乎体现了美国最好的一面。",
+            "locate": "文章 E) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "As far as social mobility is concerned, San Jose beat many other progressive cities in America.",
+          "answer": "C",
+          "evidenceQuote": "San Jose had social mobility comparable to Denmark's and Canada's and higher than other progressive cities such as Boston and Minneapolis.",
+          "analysis": "由题干中的关键词social best features of America与the best of America相对应,故答concerned San Jose 就社会流动性而言,圣何塞胜过许多其他cities in America. 美国进步城市。mobility和other progressive cities定位至C)段末句。该句提到,圣何塞的社会流动性可与丹麦和加拿大相提并论,高于波士顿和明尼阿波利斯等其他进步城市。题干中的beat",
+          "analysisStructured": {
+            "conclusion": "选 C：由题干中的关键词social best features of America与the best of America相对应,故答concerned San Jose 就社会流动性而言,圣何塞胜过许多其他cities in America. 美国进步城市。",
+            "locate": "文章 C) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "Due to some changes like increases in housing prices in San Jose, the prospects for its poor people have dimmed.",
+          "answer": "H",
+          "evidenceQuote": "As Silicon Valley has become home to more successful companies, the flood of people to the area has caused housing prices to skyrocket.",
+          "analysis": "由题干中的关键词housing many other progressive cities in America 与原文中的cities相对应,故答案选C)。in housing 由于一些变化,如圣何塞的房价上涨,穷人for its poor 􀪋􀪋􀪋􀪋􀪋􀪋 的前景已经变得暗淡了。prices和prospects定位至H)段最后两句。此处提到,但近2020-12四级试题(第1套) · ·年来,房价飞涨,该地区贫富分化,中产阶级工作岗位消失。鉴于此,该地区穷人的未来看起来不像以前那么光明了。题干为此处内容的同义转述,故答案选H)。",
+          "analysisStructured": {
+            "conclusion": "选 H：由题干中的关键词housing many other progressive cities in America 与原文中的cities相对应,故答案选C)。",
+            "locate": "文章 H) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "Researchers do not have a clear idea why poor children in San Jose achieved such great success several decades ago.",
+          "answer": "F",
+          "evidenceQuote": "But researchers aren't sure exactly why poor kids in San Jose did so well.",
+          "analysis": "由题干中的关键词Researchers,idea why poor 研究人员还不清楚为什么几十年前圣何塞such great 􀪋􀪋􀪋􀪋􀪋􀪋 的穷孩子们取得了如此巨大的成功。success定位至F)段首句。该句提到,研究人员并不能完全确定为什么圣何塞的穷孩子表现得这么好。题干为此处内容的同义转述,故答案选F)。",
+          "analysisStructured": {
+            "conclusion": "选 F：由题干中的关键词Researchers,idea why poor 研究人员还不清楚为什么几十年前圣何塞such great 􀪋􀪋􀪋􀪋􀪋􀪋 的穷孩子们取得了如此巨大的成功。success定位至F)段首句。",
+            "locate": "文章 F) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C)and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "Three children in every classroom have a diagnosable mental health condition. Half of these are behavioural disorders, while one third are emotional disorders such as stress, anxiety and depression, which often become outwardly apparent through self-harm. There was an astonishing 52 per cent jump in hospital admissions for children and young people who had harmed themselves between 2009 and 2015.",
+            "Schools and teachers have consistently reported the scale of the problem since 2009. Last year, over half of teachers reported that more of their pupils experience mental health problems than in the past. But teachers also consistently report how ill-equipped they feel to meet pupils' mental health needs, and often cite a lack of training，expertise and support from the National Health Service(英国国家医疗服务体系).",
+            "Part of the reason for the increased pressure on.schools is that there are now fewer 'early intervention (干预)'and low-level mental health services based in the community. Cuts to local authority budgets since 2010 have resulted in a significant decline of these services, despite strong evidence of their effectiveness in preventing crises further down the line.",
+            "The only way to break the pressures on both mental health services and schools is to reinvest in early intervention services inside schools.",
+            "There are strong arguments for why schools are best placed to provide mental health services. Schools see young people more than any other service, which gives them a unique ability to get to hard-to-reach children and young people and build meaningful relationships with them over time. Recent studies have shown that children and young people largely prefer to see a counsellor in school rather than in an.outside environment. Young people have reported that for low-level conditions such as stress and anxiety, a clinical setting can sometimes be daunting(令人却步的).",
+            "There are already examples of innovative schools which combine mental health and wellbeing provision with a strong academic curriculum. This will, though, require a huge cultural shift. Politicians, policymakers, commissioners and school leaders must be brave enough to make the leap towards reimagining schools as providers of health as well as education services."
+          ],
+          "paragraphsZh": [
+            "每个教室都有三个孩子被诊断出有心理健康问题。其中一半是行为障碍,而三分之一是情绪障碍,如紧张、焦虑和抑郁,这些症状往往通过自残表现出来。2009年至2015年间,孩子和年轻人因自残而住院的人数惊人地增长了52%。",
+            "自2009年以来,学校和老师一直在报告这一问题的严重程度。去年,超过半数的老师报告说,有心理健康问题的学生比过去更多。但老师们也经常报告他们感觉自己在满足学生的心理健康需求方面能力不足,并且经常提到缺乏英国国家医疗服务体系的培训、专业知识和支持。",
+            "学校压力增大的部分原因是,现在社区的“早期干预”和初级心理健康服务越来越少。尽管有强有力的证据表明这些服务在防止危机进一步恶化方面是有效的,但自2010年以来,地方政府预算的削减导致了这些服务的显著下降。",
+            "减轻心理卫生服务和学校压力的唯一途径是重新投资于学校内部的早期干预服务。",
+            "对于为什么学校最适合提供心理健康服务,存在强有力的论据。学校比其他任何公共服务机构都更能关注到年轻人,这使它们拥有一种独特的能力去接触难以接触到的儿童和年轻人,并逐渐与他们建立有意义的关系。&最近的研究表明,儿童和年轻人在很大程度上更喜欢在学校里找辅导员,而不是在校外。年轻人报告说,对于压力和焦虑等初级状况,临床环境有时会令人望而生畏。",
+            "已经有一些创新学校的例子,它们将心理健康和福利保障与强大的学术课程相结合。不过,这将需要一场巨大的文化转变。政治家、政策制定者、部长和学校领导必须有足够的勇气,向着将学校重新塑造为健康和教育服务提供者的方向迈出一大步。"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What are teachers complaining about?",
+              "options": {
+                "A": "There are too many students requiring special attention.",
+                "B": "They are under too much stress counselling needy students.",
+                "C": "Schools are inadequately equipped to implement any intervention.",
+                "D": "They lack the necessary resources to address pupils' mental problems."
+              },
+              "answer": "D",
+              "evidencePara": 2,
+              "analysis": "What are teachers complaining A) There are too many students attention.B) They are under too muchneedy students.C) Schools are in adequately any intervention.D) They lack the necessary pupils􀆳 mental problems.about? 老师们在抱怨什么?A) 有太多的学生需要给予特别关注。requiring special stress counselling B) 他们在辅导需要关爱的学生方面承􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 受了太大的压力。equipped to implement C) 学校没有足够的能力来实施任何干预措施。resources to address D) 他们缺乏解决学生心理问题的必要资源。解析:根据题干关键词teachers和complaining定位至第二段末句。该句提到,老师们也经常· · 2020-12四级试题(第1套)报告他们感觉自己在满足学生的心理健康需求方面能力不足,并且经常提到缺乏英国国家医疗服务体系的培训、专业知识和支持。可知,老师们抱怨的是“他们缺乏解决学生心理问题的必要资源”,故答案选D)项。定位段第二句提到,去年,超过半数的老师报告说,有心理健康问题的学生比过去更多。但并不是需要特别关注的学生数量多,故排除A)项;文中并未提及老师在辅导需要关爱的学生方面压力太大,故排除B)项;根据第三四段可知,学校在帮助学生应对心理健康问题方面压力增大,应加强学校内部的早期干预服务。说明学校可以通过实施干预措施来帮助学生,而不是没有能力采取任何措施,故排除C)项。",
+              "analysisStructured": {
+                "conclusion": "选 D：What are teachers complaining A) There are too many students attention.B) They are under too muchneedy students.C) Schools are in adequately any intervention.D) They lack the necessary pupils􀆳 mental problems.about? 老师们在抱怨什么?A) 有太多的学生需要给予特别关注。",
+                "locate": "文章第 2 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What do we learn from the passage about community health services in Britain?",
+              "options": {
+                "A": ") They have deteriorated due to budget cuts.",
+                "B": "They facilitate local residents' everyday lives.",
+                "C": "They prove ineffective in helping mental patients.",
+                "D": "They cover preventative care for the local resident."
+              },
+              "answer": "A",
+              "evidencePara": 3,
+              "analysis": "What do we learn from the community health services inA) They have deteriorated due toB) They facilitate local residents'􀆳C) They prove ineffective in helpingD) They cover preventative care residents.解析:根据题干关键词community about 关于英国社区卫生服务,我们能了解到passage Britain? 什么?cuts. A) 由于预算削减,它们的情况变糟了。budget everyday lives. B) 它们为当地居民的日常生活提供了􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 便利。mental C) 事实证明,它们在帮助有心理问题patients.的病人方面没起到作用。for the local D) 它们的工作涉及给当地居民提供预防性护理。health services定位至第三段。该段首句提到,现在社区的“早期干预”和初级心理健康服务越来越少。而原因出现在后一句中,即自2010年以来,地方政府预算的削减导致了这些服务的大幅下降, 故答案选A)项。B)项和D)项在文中均未提及,故排除;第三段第二句提到,有强有力的证据表明这些服务在帮助应对学生心理健康问题上有效,因此,C)项与文中所表述的意思相悖,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：What do we learn from the community health services inA) They have deteriorated due toB) They facilitate local residents'􀆳C) They prove ineffective in helpingD) They cover preventative care residents.解析:根据题干关键词community about 关于英国社区卫生服务,我们能了解到passage Britain? 什么?cuts. A) 由于预算削减,它们的情况变糟了。",
+                "locate": "文章第 3 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 48,
+              "stem": "Where does the author suggest mental health services be placed?",
+              "options": {
+                "A": "At home.",
+                "B": "At school.",
+                "C": "In hospitals.",
+                "D": "In communities."
+              },
+              "answer": "B",
+              "evidencePara": 5,
+              "analysis": "Where does the author suggest services be placed?A) at home.B) At school.C) In hospitals.D) In communities.解析:根据题干关键词mental health mental health 作者建议将心理健康服务设置在什么地方?A) 在家里。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋B) 在学校。C) 在医院。D) 在社区。services和be placed定位至第五段倒数第二句。该句提到,最近的研究表明,儿童和年轻人在很大程度上更喜欢在学校里找辅导员,而不是在校外。故答案选B)项。由第五段可知,比起在校外,孩子和年轻人在很大程度上更喜欢在学校里看到辅导员。年轻人报告说,对于压力和焦虑等初级状况,临床环境有时会令人望而生畏。故排除其他三项。",
+              "analysisStructured": {
+                "conclusion": "选 B：Where does the author suggest services be placed?A) at home.B) At school.C) In hospitals.D) In communities.解析:根据题干关键词mental health mental health 作者建议将心理健康服务设置在什么地方?A) 在家里。",
+                "locate": "文章第 5 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What do we learn from the recent studies?",
+              "options": {
+                "A": "Students prefer to rely on peers to relieve stress and anxiety.",
+                "B": "Young people are keen on building meaningful relationships.",
+                "C": "Students are more comfortable seeking counselling in school.",
+                "D": "Young people benefit from various kinds of outdoor activities."
+              },
+              "answer": "C",
+              "evidencePara": 5,
+              "analysis": "What do we learn from theA) Students prefer to rely stress and anxiety.B) Young people are keen on relationships.Recent studies? 我们从最近的研究中了解到了什么?on peers to relieve A) 学生更喜欢依靠同龄人来缓解压力􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 和焦虑。B) 年轻人热衷于建立有意义的关系。building meaningful2020-12四级试题(第1套) · ·C) Students are more comfortable in school.D) Young people benefit from outdoor activities.解析:根据题干关键词recent seeking counselling C) 学生在学校环境下接受心理辅导会感到更自在。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋various kinds of D) 年轻人从各种户外活动中受益。studies定位至第五段结尾处。此处提到,最近的研究表明,儿童和年轻人在很大程度上更喜欢在学校里找辅导员,而不是在校外。年轻人报告说,对于压力和焦虑等初级状况,临床环境有时会令人望而生畏。说明“青少年在学校环境下接受心理辅导会感到更自在”,故答案选C)项。A)项和D)项在文中均未提及,故排除;第五段第二句虽提到,学校比其他任何公共服务机构都更能关注到年轻人,这使它们拥有一种独特的能力去接触难以接触到的儿童和年轻人,并逐渐与他们建立有意义的关系。但并未提及“keen",
+              "analysisStructured": {
+                "conclusion": "选 C：What do we learn from theA) Students prefer to rely stress and anxiety.B) Young people are keen on relationships.Recent studies? 我们从最近的研究中了解到了什么?on peers to relieve A) 学生更喜欢依靠同龄人来缓解压力􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 和焦虑。",
+                "locate": "文章第 5 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What does the author mean by a cultural shift (Line 2, Para. 6)?",
+              "options": {
+                "A": "Simplification of schools' academic curriculums.",
+                "B": "Parents' involvement in schools' policy-making.",
+                "C": "A change in teachers' attitudes to mental health.",
+                "D": "A change in the conception of what schools are."
+              },
+              "answer": "D",
+              "evidencePara": 6,
+              "analysis": "What does the author mean(Line 2 Para. 6)?A) Simplification of schools'􀆳B) Parents􀆳 involvement in schools'􀆳C) A change in teachers'􀆳 attitudesD) A change in the conception ofon”,故排除B)项。by a cultural shift 作者所说的文化转变是什么意思(第6段,第2行)?academic curriculums. A) 简化学校的学术课程。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋B) 家长参与学校决策。policy-making.to mental health. C) 老师对心理健康态度的转变。what schools are. D) 对学校观念的转变。解析:根据题干定位至末段。该段第二句指出,这将需要一场巨大的文化转变。接下来的内容对“文化转变”作出了解释,即政治家、政策制定者、部长和学校领导必须有足够的勇气,向着将学校重新塑造为健康和教育服务提供者的方向迈出一大步。说明,这种文化转变是将学校重新塑造为健康和教育服务提供者,故答案选D)项。末段首句提到,已经有一些创新学校将心理健康和福利保障与强大的学术课程相结合,但并不是指“简化课程”,故排除A)项;B)项在文中并未提及,故排除;根据文章末句可知,这种文化转变是将学校重新塑造为健康和教育服务提供者,而非“老师对心理健康态度的转变”,故排除C)项。",
+              "analysisStructured": {
+                "conclusion": "选 D：What does the author mean(Line 2 Para. 6)?A) Simplification of schools'􀆳B) Parents􀆳 involvement in schools'􀆳C) A change in teachers'􀆳 attitudesD) A change in the conception ofon”,故排除B)项。",
+                "locate": "文章第 6 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "Picture this: You're at a movie theater food stand loading up on snacks. You have a choice of a small, medium or large soda. The small is $3.50 and the large is $5.50. It's a tough decision: The small size may not last you through the whole movie, but $5.50 for some sugary drink seems ridiculous. But there's a third option, a medium soda for $5.25. Medium may be the perfect amount of soda for you, but the large is only a quarter more. If you're like most people, you end up buying the large(and taking a bathroom break midshow).",
+            "If you're wondering who would buy the medium soda, the answer is almost.no one. In fact, there's a good chance the marketing department purposely priced the medium soda as a decoy(诱饵)，making you more likely to buy the large soda rather than the small.",
+            "I have written about this peculiarity in human nature before with my friend Dan Ariely, who studied this phenomenon extensively after noticing pricing for subscriptions(订阅)to The Economist. The digital subscription was $59, the print subscription was $125, and the print plus digital subscription was also $125. No one in their right mind would buy the print subscription when you could get digital as well for the same price, so why was it even an option? Ariely ran an experiment and found that when only the two\"real\"choices were offered, more people chose the less-expensive digital subscription. But the addition of the bad option made people much more likely to choose the more expensive print plus digital option.",
+            "Brain scientists call this effect \"asymmetric dominance\" and it means that people gravitate toward the choice nearest a clearly inferior option. Marketing professors call it the decoy effect, which is certainly easier to remember. Lucky for consumers, almost no one in the business community understands it.",
+            "The decoy effect works because of the way our brains.assign value when making choices. Value is almost never absolute; rather, we decide an object's value relative to our other choices. If more options are introduced, the value equation changes."
+          ],
+          "paragraphsZh": [
+            "想象一下:你在电影院的食品台前,正在买大量零食。你可以选择小杯、中杯或大杯的汽水。小杯的3.5美元,大杯的5.5美元。这是一个艰难的决定:小杯的可能不能撑到你看完整部电影,但5.5美元一杯的含糖饮料似乎很离谱。但你还有第三种选择,一杯5.25美元的中杯汽水。中杯的汽水对你来说可能是最合适的,但是大杯的只贵了0.25美元。如果你和大多数人一样,你最终会买大杯的(并在电影中间去趟厕所)。",
+            "如果你想知道谁会买中杯汽水,答案是几乎没有人。事实上,市场营销部很有可能故意以中杯汽水作为诱饵,让你更有可能购买大杯汽水而不是小杯。",
+            "我曾和我的朋友丹·艾瑞里写过关于这一人性独特性的文章,他在注意到订阅《经济学人》的价格后,对这一现象进行了广泛的研究。数字版订阅费是59美元,印刷版订阅费是125美元,印刷版加数字版订阅费也是125美元。当你能以同样的价格买到印刷版加数字版的情况时,没有一个头脑正常的人会购买印刷版,那为什么它还会成为一个选项呢? 艾瑞里做了一个实验,发现当只提供两个“真实的”选项时,更多的人选择了价格较低的数字版订阅。但不良选项的增加使人们更倾向于选择更昂贵的印刷版加数字版这一选项。",
+            "脑科学家称这种效应为“不对称优势”,这意味着人们会被吸引到最接近明显次等选项的选· · 2020-12四级试题(第1套)项。市场学教授称之为诱饵效应,这样当然更容易记住。对于消费者来说,幸运的是,商界几乎没有人理解这一点。",
+            "诱饵效应之所以有效,是因为我们的大脑在做出选择时确定价值的方式。价值几乎从来不是绝对的;相反,我们是相对于其他选择来确定某一物品的价值。如果引入更多选项,则价值等式将发生变化。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "Why does the author ask us to imagine buying food in the movie theater?",
+              "options": {
+                "A": "To illustrate people's peculiar shopping behavior.",
+                "B": "To illustrate the increasing variety of snacks there.",
+                "C": "To show how hard it can be to choose a drink there.",
+                "D": "To show how popular snacks are among movie fans."
+              },
+              "answer": "A",
+              "evidencePara": 1,
+              "analysis": "Why does the author ask usfood in the movie theater?A) To illustrate people􀆳s peculiarB) To illustrate the increasingC) To show how hard it can be toD) To show how popular snacksto imagine buying 为什么作者让我们想象在电影院里买零食的?behavior. A) 为了说明人们独特的购物行为。shopping 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋of snacks there. B) 为了说明那里的小吃种类越来越多。variety choose a drink there. C) 为了表明在那里选择饮料有多困难。are movie fans. D) 为了展示小吃在影迷中有多受欢迎。among解析:文章首段描绘了一个人们在电影院购买汽水的场景,一般都会选择比中杯稍贵的大杯;第二段则分析了中杯的汽水很可能是营销人员引诱你买大杯汽水的诱饵;第三段提到作者和朋友对人性的这种独特性行为进行过研究。可知,作者让我们想象在电影院买食物是为了引出人们一种独特的购物行为,故答案选A)项。其他三项均不符合作者意图,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：Why does the author ask usfood in the movie theater?A) To illustrate people􀆳s peculiarB) To illustrate the increasingC) To show how hard it can be toD) To show how popular snacksto imagine buying 为什么作者让我们想象在电影院里买零食的?behavior. A) 为了说明人们独特的购物行为。",
+                "locate": "文章第 1 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 52,
+              "stem": "Why is the medium soda priced the way it is?",
+              "options": {
+                "A": "To attract more customers to buy it.",
+                "B": "To show the price matches the amount.",
+                "C": "To ensure customers drink the right amount of soda.",
+                "D": "To make customers believe they are getting a bargain."
+              },
+              "answer": "D",
+              "evidencePara": 1,
+              "analysis": "Why is the medium soda pricedA) To attract more customersB) To show the price matchesC) To ensure customers drink soda.D) To make customers believe bargain.解析:根据题干关键词the medium the it is? 为什么中杯汽水这样定价?wayto it. A) 为了吸引更多的顾客购买中杯汽水。buy the amount. B) 为了显示价格与饮料的量相匹配。the amount of 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 C) 为了确保顾客能喝到适量的汽水。rightare a D) 为了让顾客相信他们买得很划算。they gettingsoda和priced定位至第二段末句。该句提到,市场营销部很有可能故意以中杯汽水作为诱饵,让你更有可能购买大杯汽水而不是小杯。而首段中提到,大杯汽水只比中杯的贵0.25美元。可知,中杯汽水这样定价是为了让消费者认为买大杯更划算,故答案选D)项。其他三项均不符合文意,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：Why is the medium soda pricedA) To attract more customersB) To show the price matchesC) To ensure customers drink soda.D) To make customers believe bargain.解析:根据题干关键词the medium the it is? 为什么中杯汽水这样定价?wayto it. A) 为了吸引更多的顾客购买中杯汽水。",
+                "locate": "文章第 1 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What do we learn from Dan Ariely's experiment?",
+              "options": {
+                "A": "Lower-priced goods attract more customers.",
+                "B": "The Economist's promotional strategy works.",
+                "C": "The Economist's print edition turns out to sell the best.",
+                "D": "More readers choose the digital over the print edition."
+              },
+              "answer": "B",
+              "evidencePara": 3,
+              "analysis": "What do we learn from Dan Ariely􀆳sA) Lower-priced goods attract moreB) the economist􀆳s promotionalC) the economist􀆳s print edition the best.D) More readers choose the digital edition.解析:根据题干关键词Dan Ariely􀆳sexperiment? 从丹·艾瑞里的实验中我们能了解到customers. 什么?works. A) 低价商品吸引更多顾客。strategy turns out to sell 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 《经济学人》的宣传策略奏效了。C) 《经济学人》印刷版的销量最好。over the print D) 更多的读者选择数字版而非印刷版。experiment定位至第三段最后两句。此处提到,艾瑞里做了一个实验,发现当只提供两个“真实的”选项时,更多的人选择了价格较低的数字版订阅。但不良选项的增加使人们更有可能选择更昂贵的印刷版加数字版这一选项。可2020-12四级试题(第1套) · ·知,在面对《经济学人》提供的三个选项时,人们更倾向于选择订阅印刷版加数字版,故答案选B)项。根据第三段中提到的,《经济学人》数字版订阅费是59美元,印刷版订阅费是125美元,印刷版加数字版订阅费也是125美元。在可以用同样的价格买到印刷版加数字版的情况下,没有一个头脑正常的人会购买印刷版。可知,价格最低的数字版并没有吸引到更多顾客,故排除A)项;C)项和D)项均不符合文意,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：What do we learn from Dan Ariely􀆳sA) Lower-priced goods attract moreB) the economist􀆳s promotionalC) the economist􀆳s print edition the best.D) More readers choose the digital edition.解析:根据题干关键词Dan Ariely􀆳sexperiment? 从丹·艾瑞里的实验中我们能了解到customers. 什么?works. A) 低价商品吸引更多顾客。",
+                "locate": "文章第 3 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 54,
+              "stem": "For what purpose is \"the bad option\" (Line 7, Para.3)added?",
+              "options": {
+                "A": "To cater to the peculiar needs of some customers.",
+                "B": "To help customers to make more rational choices.",
+                "C": "To trap customers into buying the more pricey item.",
+                "D": "To provide customers with a greater variety of goods."
+              },
+              "answer": "C",
+              "evidencePara": 3,
+              "analysis": "For what purpose is “the badPara. 3) added?A) To cater to the peculiar needsB) To help customers to makeC) To trap customers intoitem.D) To provide customers with goods.option” (Line 7, 添加“不良选项”(第3段,第7行)的目的是什么?of some customers. A) 以满足某些客户的特殊需求。more rational choices. B) 为了帮助客户做出更理性的选择。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋the more C) 为了诱使顾客购买价格较高的商品。buying priceya of D) 为顾客提供更多种类的商品。greater variety解析:根据题干定位至第三段末句。该句提到,不良选项的增加使人们更倾向于选择更昂贵的印刷版加数字版这一选项。可知,添加“不良选项”是为了诱使顾客购买价格较高的商品,故答案选C)项。同时排除B)项和D)项;而A)项在文中并未提及,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：For what purpose is “the badPara. 3) added?A) To cater to the peculiar needsB) To help customers to makeC) To trap customers intoitem.D) To provide customers with goods.option” (Line 7, 添加“不良选项”(第3段,第7行)的目的是什么?of some customers. A) 以满足某些客户的特殊需求。",
+                "locate": "文章第 3 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 55,
+              "stem": "How do we assess the value of a commodity, acording to the passage?",
+              "options": {
+                "A": "By considering its usefulness.",
+                "B": "By comparing it with other choices.",
+                "C": "By taking its quality into account.",
+                "D": "By examining its value equation."
+              },
+              "answer": "B",
+              "evidencePara": null,
+              "analysis": "How do we assess the value of according to the passage?A) By considering its usefulness.B) By comparing it with otherC) By taking its quality into account.D) By examining its value equation.解析:根据题干关键词the value of a commodity, 根据本文,我们如何评估一件商品的价值?A) 通过考虑其有用性。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋choices. B) 通过与其他选择进行比较。C) 通过考虑其质量。D) 通过检查其价值等式。a commodity定位至文章最后两句。此处提到,价值几乎从来不是绝对的;相反,我们是相对于其他选择来确定某一物品的价值。如果引入更多选项,则价值等式将发生变化。可知,我们是通过比较不同的选择来评估某一商品的价值,故答案选B)项。其他三项均不符合文意,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：How do we assess the value of according to the passage?A) By considering its usefulness.B) By comparing it with otherC) By taking its quality into account.D) By examining its value equation.解析:根据题干关键词the value of a commodity, 根据本文,我们如何评估一件商品的价值?A) 通过考虑其有用性。",
+                "locate": "原文定位段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "生活在中国不同地区的人们饮食多种多样。北方人主要吃面食，南方人大多吃来饭。在沿海地区，海鲜和淡水水产品在人们饮食中占有相当大的比例，而在其他地区人们的饮食中，肉类和奶制品更为常见。四川、湖南等省份的居民普遍爱吃辛辣食物，而江苏和浙江人更喜欢甜食。然而，因为烹任方式各异，同类食物的味道可能会有所不同。",
+    "referenceEn": "People living in different parts of China eat food made from flour, while those in the and freshwater products account for a large meat and dairy products are more common. are generally fond of spicy food, while people However, similar food may have different (cooked) wheaten food。",
+    "keyPhrases": [
+      "爱吃 like/enjoy/be fond"
+    ],
+    "analysis": "此次翻译所考内容与中国人的饮食习惯有关。第一句指出中国人饮食多样化的特点。主语“人们”的定语“生活在中国不同地区的”较长,译2020-12四级试题(第1套)成英文时应注意将其处理为现在分词作后置定语,即将主语译为People living in different2. 第二句说明中国北方人和南方人的不同饮食特点。本句翻译时可用while连接。“主要”和3. 第三句说明沿海地区和其他地区的饮食差异。“在人们饮食中占有相当大的比例”可译为account for a large proportion/part of people􀆳s diet;“而在其他地区人们的饮食中……”是在与前半句进行对比,其中的“人们的饮食中”可略去不译;“更为常见”可用common的比较级形式,即commoner或more common。表达;“爱吃”可译为like/enjoy/be fond prefer sweet food/dishes,也可译为have a5. 第五句中包含因果关系。可将“因为烹饪方式各异”处理为原因状语due为“口味根据烹饪方式的不同而变化”,即(even第四句说明几个典型省份的饮食习惯。“四川、湖南等省份”可用“可数名词复数+such as”来of;“更喜欢”可用prefer来表达;“喜欢甜食”可译为in cooking methods或原因状语从句because there cooking methods are different;也可将两个分句合并2020-12四级试题(第1套) · ·"
+  }
+}

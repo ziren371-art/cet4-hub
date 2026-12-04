@@ -1,0 +1,1747 @@
+{
+  "id": "2018-12-set2",
+  "title": "2018年12月英语四级真题（第2套）",
+  "year": 2018,
+  "month": 12,
+  "set": 2,
+  "audioPath": "audio/2018-12-set2.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to write a short essay on the challenges of studying abroad. You should write at least120 words but no more than 180 words. ____________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "As is universally acknowledged, it is never easy to study abroad since you could come across a list of difficulties and setbacks you cannot imagine before going abroad.\n\nFirst of all, the top challenge is the culture shock, which means you cannot adapt to the exotic life during the first few days or even months. Secondly, the language barrier could be a nightmare for many international students who possess poor mastery of the official language of the country where they are studying. Last but not least, the academic requirements could overwhelm you if you are not well-prepared. Long reference book lists, numerous projects, papers and professors with varying character traits could rack your brains. Despite all these terrifying challenges, you will finally manage to come through this \"dark age\" with your hard work, persistence and endurance. And then a bright future will be awaiting you.",
+    "sampleTranslation": "【1】开门见山,引出话题：出国留学绝非易事。 【2】解释原因，点明主题：你会遇到各种想象不到的困难和挫折。第一段使用一个复杂句完成表达，一气呵成。 [3】【4】【5】 使用 First of all、Secondly 和 Last but not least 引出三个挑战，层次分明。每一个层次都采用复合句，彰显较高的写作能力。 【6】欲扬先抑,提出建议和展望，展现积极的人生态度。",
+    "scoringPoints": [
+      "第1段引出话题：出国留学绝不轻松，你会遇到各种意想不到的困难和挫折。",
+      "第2段具体阐述挑战：文化冲击是最大的挑战；语言障碍可能是部分留学生的梦；诸多学业要求可能会压垮你。",
+      "第3段给出建议，提出展望：尽管挑战重重，但只要你努力、坚持、忍耐，你终将熬过黑暗岁月，迎来光明的前途。"
+    ],
+    "usefulExpressions": [
+      "taboo 禁忌",
+      "diversity 多样性",
+      "landlord 房东",
+      "laundry 洗衣店",
+      "scholarship 奖学金",
+      "school dormitory 学校宿舍",
+      "culturaldifference 文化差异"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              147.6
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Rescue crews pulled a man to safety after a collapse at a construction site in Brooklyn on Tuesday. The incident happened on the 400 block of Rutland Road just after 12:30 p. m. The Fire Department of New York says the vacant 100-year-old building being pulled down partially collapsed. A man described as a \"non-worker civilian\" was buried up to his waist in the basement. The man was collecting building materials when the first floor collapsed underneath him. He was trapped under a beam about 10 feet below the surface for nearly an hour and a half. The man was then taken to hospital. Officials said he is in stable condition with non-life-a 2006 fire and has remained vacant ever since.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What happened at a construction site in Brooklyn on Tuesday?",
+                "options": {
+                  "A": "A man was pulled to safety after a building collapse.",
+                  "B": "A beam about ten feet long collapsed to the ground.",
+                  "C": "A rescue worker got trapped in the basement.",
+                  "D": "A deserted 100-year-old building caught fire."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。新闻开头提到，星期二，布鲁克林一个建筑工地发生塌事故后，救援人员将一名男子救出安全地带。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。新闻开头提到，星期二，布鲁克林一个建筑工地发生塌事故后，救援人员将一名男子救出安全地带。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What does the report say about the \"non-worker civilian\"?",
+                "options": {
+                  "A": "He suffered a fatal injury in an accident.",
+                  "B": "He once served in a fire department.",
+                  "C": "He was collecting building materials.",
+                  "D": "He moved into his neighbor's old house."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。新闻中提到，一楼开始塌时，这位男士正在收集建筑材料。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。新闻中提到，一楼开始塌时，这位男士正在收集建筑材料。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              147.6,
+              274.9
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Millions of people are struggling to understand their paychecks or calculate money in shops, campaigners have said. Being bad at maths should no longer be seen as a badge of honor or down to genetics, according to National Numeracy, a new organization which aims to challenge the nation's negative view of the subject. Chris Humphries, chairman of the group, said that poor maths skills can affect an individual's life, leaving them at a higher risk of being excluded from school, or out of work. \"Figures from a government survey, published last year, show that 17 million adults in England have basic maths skills that are, at best, the same as an 1l-year-old,\" he said. Speaking at the launch of National Numeracy, Mr. Humphries said, \"That's a scary figure, because what it means is they often can't calculate or give change.\" Mike Ellicock, chief executive of National Numeracy, said, \"We want to challenge this 'I can't do maths' attitude that is prevalent in the UK,\" adding that it was vital that all primary school teachers understand key maths concepts, as young children who fail to learn the basics will suffer later on.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3,
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What does the organization National Numeracy aim to do?",
+                "options": {
+                  "A": "Improve the maths skills of high school teachers.",
+                  "B": "Change British people's negative view of maths.",
+                  "C": "Help British people understand their paychecks.",
+                  "D": "Launch a campaign to promote maths teaching."
+                },
+                "answer": "B",
+                "analysis": "目的原因题。新闻中提到,英国国家数学能力中心（National Numeracy）表示不能再把数学不好看作一件光荣的事，或者将其归结为遗传问题。英国国家数学能力中心是一个新机构，旨在挑战国民对数学科目的消极看法。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：目的原因题。新闻中提到,英国国家数学能力中心（National Numeracy）表示不能再把数学不好看作一件光荣的事，或者将其归结为遗传问题。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What is vital according to the chief executive of National Numeracy?",
+                "options": {
+                  "A": "Children take maths courses at an earlier age.",
+                  "B": "The public sees the value of maths in their life.",
+                  "C": "British people know how to do elementary calculations.",
+                  "D": "Primary school teachers understand basic maths concepts."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。新闻最后提到,英国国家数学能力中心的行政长官表示，所有小学老师都理解关键的数学概念，这一点至关重要。kypk20",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻最后提到,英国国家数学能力中心的行政长官表示，所有小学老师都理解关键的数学概念，这一点至关重要。kypk20",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              274.9,
+              425.1
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "The Dutch king has revealed that for more than two decades, he has held down a part-time second job alongside his royal duties. King Willem-Alexander of the Netherlands said that he recently ended his role as a regular \"guest pilot\" after 21 years with the national airline's fleet of now-outdated aircraft. As a guest flier, the king worked about twice a month, always as co-pilot. He will now retrain to fly the bigger Boeing 737s as the old planes are being phased out of service. The 50-year-old father of three and king to 17 million Dutch citizens calls flying a \"hobby.\" It lets him leave his royal duties on the ground and fully focus on something else. \"You have an aircraft, passengers and crew. You have responsibility for them,\" the king said. \"You can't take your problems from the ground into the skies. You can completely change focus and concentrate on something else. That, for me, is the most relaxing part of flying.\" Willem-Alexander said he is rarely recognised by passengers. Very few people pay attention to him as he walks through the airport in his airline uniform and cap.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What does the report say about the Dutch king?",
+                "options": {
+                  "A": "He owns a fleet of aircraft.",
+                  "B": "He is learning to be a pilot.",
+                  "C": "He regards his royal duties as a burden.",
+                  "D": "He held a part-time job for over 20 years."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。新闻开头提到,荷兰国王透露说，他20多年来除了履行自己的王室职责之外，还一直从事着一份兼职。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻开头提到,荷兰国王透露说，他20多年来除了履行自己的王室职责之外，还一直从事着一份兼职。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "Why does the king say he likes flying?",
+                "options": {
+                  "A": "He can demonstrate his superior piloting skills.",
+                  "B": "He can change his focus of attention and relax.",
+                  "C": "He can show his difference from other royalty.",
+                  "D": "He can come into closer contact with his people."
+                },
+                "answer": "B",
+                "analysis": "目的原因题。新闻中提到，这位拥有3个孩子和1，700万子民的50岁的国王视飞行为爱好，飞行使他将王职留在地面上，全身心投入另一件事。你可以完全改变注意力，专注于其他事情，这对他来说是飞行最令人放松的部分。也就是说，他喜欢飞行是因为他可以转移注意力，得以放松。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：目的原因题。新闻中提到，这位拥有3个孩子和1，700万子民的50岁的国王视飞行为爱好，飞行使他将王职留在地面上，全身心投入另一件事。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What does the king say about passengers at the airport?",
+                "options": {
+                  "A": "They enjoyed his company.",
+                  "B": "They liked him in his uniform.",
+                  "C": "They rarely recognised him.",
+                  "D": "They were surprised to see him."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。新闻最后提到,荷兰国王威廉-亚历山大说，很少有乘客能认出他。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻最后提到,荷兰国王威廉-亚历山大说，很少有乘客能认出他。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C), and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              425.1,
+              665.1
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Morning, Miss Semenov. Welcome to our studio.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Thanks. My pleasure.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "OK then. Let me start by asking you how old your company is.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "My grandparents started the company in 1955.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Why did they decide to open a furniture plant in Bucharest?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "At that time there was a construction boom. There was a great need for furniture and my grandparents saw a business opportunity. Their aim was to provide quality yet affordable wooden furniture. And this goal has never changed.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Do you still only work with wood?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "That's right. It's what we know and what we do best. If we started trying different materials, our quality would probably suffer.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "And all the wood is local?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Correct. (1o)A hundred percent of our raw material comes from Romania.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Could you please outline how the company has grown over time? What have been the main challenges and opportunities that you have faced?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well, back in the '50s and '60s, Romania was a lot poorer than it is today. My grandfather and father did not have much capital, and our customers didn't have much money either. So that limited growth) The big change was in 2007 when Romania joined the European Union. Suddenly, our market exploded in size and we could now sell our products all across the continent. There was also more financial investment. And, as a result, we went from having 20 employees to 200.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Which countries are your biggest market?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Besides Romania, our biggest market is Germany. There is strong demand there for our traditional style of furniture.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "Why did Semenov's grandparents start a furniture plant in Bucharest?",
+                "options": {
+                  "A": "They were skilled carpenters themselves.",
+                  "B": "It didn't need much capital to start with.",
+                  "C": "Wood supply was plentiful in Romania.",
+                  "D": "They saw a business opportunity there."
+                },
+                "answer": "D",
+                "analysis": "目的原因题。男士问女士她的祖父母为什么决定在布加勒斯特开一家家具厂，女士回答说那时建筑业急速发展，家具需求量大，她的祖父母看到了商机。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：目的原因题。男士问女士她的祖父母为什么决定在布加勒斯特开一家家具厂，女士回答说那时建筑业急速发展，家具需求量大，她的祖父母看到了商机。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "What was Semenov's grandfather trying to do?",
+                "options": {
+                  "A": "Provide quality furniture at affordable prices.",
+                  "B": "Attract foreign investment to expand business.",
+                  "C": "Enlarge their company by hiring more workers.",
+                  "D": "Open some more branch companies in Germany."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。女士提到，她的祖父母办家具厂的目的是提供质优价廉的木制家具。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：女士提到，她的祖父母办家具厂的目的是提供质优价廉的木制家具。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "What does Semenov say about her company's raw materials?",
+                "options": {
+                  "A": "They are from her hometown.",
+                  "B": "They are imported from Germany.",
+                  "C": "They all come from Romania.",
+                  "D": "They come from all over the continent."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。男士问女士做家具的木材是否是来自当地，女士回答说，他们的原材料百分之百产自罗马尼亚。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。男士问女士做家具的木材是否是来自当地，女士回答说，他们的原材料百分之百产自罗马尼亚。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "Where does Semenov's company sell their products?",
+                "options": {
+                  "A": "All across Europe.",
+                  "B": "Throughout the world.",
+                  "C": "Mostly in Bucharest.",
+                  "D": "In Romania only."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。对话中女士提到,2007年罗马尼亚加入欧盟的时候，工厂有了巨大的改变。突然之间，他们的市场规模扩大，而且现在他们的产品可以销往整个欧洲大陆。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话中女士提到,2007年罗马尼亚加入欧盟的时候，工厂有了巨大的改变。突然之间，他们的市场规模扩大，而且现在他们的产品可以销往整个欧洲大陆。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              665.1,
+              856.7
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Have you heard about the new restaurant, the Pearl? Susan and I are going to try it out this weekend. We have a reservation on Saturday at 7 o'clock. I can call to add two more to the table if you'd like.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "That sounds great. We'd love to join you. You always seem to know the best places to go. Where do you hear about these things?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I have a habit of reading (614) Magazine. It has all the information on local events within the (614) column code area.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "That was a clever name for the magazine then. Does it only focus on new restaurant openings?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "They have other information too. Things like concerts, festivals and small shops. I think the restaurant information and reviews are the most exciting though. Each year they also sponsor a local event called Restaurant Week.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Restaurant Week? What's that?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Oh, it's wonderful. All the stylish restaurants participate. They have special set menus for the week, usually in spring, at a number of different price points. Susan and I go to at least three different places during the event. It's a great opportunity to try some of the more expensive restaurants at a discounted price and try something new. That's how we found the Pearl, actually.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Wow, that's an event I would be interested in. When will it be happening this year?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "You are in luck. Restaurant Week starts in just a few days, the first Sunday in May. Let's make sure they set a double date during the event. Just let me know what type of food you would like to try.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Okay, I will.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "What does the man invite the woman to do this weekend?",
+                "options": {
+                  "A": "Go to a concert with him and his girlfriend.",
+                  "B": "Try out a new restaurant together in town.",
+                  "C": "Go with him to choose a pearl for Susan.",
+                  "D": "Attend the opening of a local restaurant."
+                },
+                "answer": "B",
+                "analysis": "细节推断题。对话开头，男士问女士是否听说过一家叫“珍珠”的新餐厅，并说他和Susan打算这周末去试一下,预订了星期六7点的座位。男士接着说，如果女士想去，他可以给餐厅打电话,加两个座位。由此推断，男士邀请女士去试一下新餐厅。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：对话开头，男士问女士是否听说过一家叫“珍珠”的新餐厅，并说他和Susan打算这周末去试一下,预订了星期六7点的座位。男士接着说，如果女士想去，他可以给餐厅打电话,加两个座位。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What does the man say about ( 614) Magazine?",
+                "options": {
+                  "A": "It is sponsored by local restaurants.",
+                  "B": "It specializes in food advertizing.",
+                  "C": "It is especially popular with the young.",
+                  "D": "It provides information on local events."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。对话中男士提到，《（614)杂志》上有关于当地活动的所有信息。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：对话中男士提到，《（614)杂志》上有关于当地活动的所有信息。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "What does the man usually do with Susan during Restaurant Week?",
+                "options": {
+                  "A": "They design a special set of menus for themselves.",
+                  "B": "They treat themselves to various entertainments.",
+                  "C": "They go to eat at different stylish restaurants.",
+                  "D": "They participate in a variety of social events."
+                },
+                "answer": "",
+                "analysis": "细节辨认题。对话中男士提到，美食周期间，他和 Susan至少会去三家不同的餐厅吃饭。美食周是一个很好的机会，去比较昂贵的餐厅吃饭有折扣，还可以尝试一些没吃过的东西。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 ：对话中男士提到，美食周期间，他和 Susan至少会去三家不同的餐厅吃饭。美食周是一个很好的机会，去比较昂贵的餐厅吃饭有折扣，还可以尝试一些没吃过的东西。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "Why does the man say the woman is in luck?",
+                "options": {
+                  "A": "More restaurants will join Restaurant Week.",
+                  "B": "This year's Restaurant Week will start soon.",
+                  "C": "Bigger discounts will be offered this Restaurant Week.",
+                  "D": "More types of food will be served this Restaurant Week."
+                },
+                "answer": "B",
+                "analysis": "目的原因题。对话最后,女士问男士今年的美食周什么时候开始，男士说女士很幸运，美食周过几天就开始了。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：目的原因题。对话最后,女士问男士今年的美食周什么时候开始，男士说女士很幸运，美食周过几天就开始了。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C), D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              856.7,
+              1055.2
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "All parents know it is difficult to get children to eat their vegetables. Some of them offer rewards or treats for children finishing their share. But researchers have discovered that youngsters who are not praised for trying vegetables are more likely to eat them eventually. The study found that the best way to get children to eat food they do not like is simply to give them repeated exposure to it. Psychologists from Ghent University in Belgium studied 98 children. They gave them five kinds of vegetables to eatmushrooms, peas, eggplants, carrots and cabbages. The taste tests revealed that carrots were the least-liked vegetable among youngsters. The children were then given a bowl of boiled carrots and told to choose how much to eat. After 8 minutes, they were asked to rate the dish as \"delicious,\" \"just OK\" or \"disgusting.\" The trial went on twice a week for a month, with a follow-up taste test after 8 weeks. Children were split into three groups, with one group asked to try the bowl of carrots repeatedly with no further encouragement. The other two groups were given rewards of a toy or verbal praise. After the trial, 81% of children who simply tried the carrots consistently liked them. This is in contrast to 68% for the group given a toy and 75% for the group given verbal praise.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What is the best way to get children to eat vegetables according to a recent study?",
+                "options": {
+                  "A": "Rewarding them for eating vegetables.",
+                  "B": "Exposing them to vegetables repeatedly.",
+                  "C": "Improving the taste of vegetable dishes for them.",
+                  "D": "Explaining the benefits of eating vegetables to them."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。短文中提到,研究发现,要让孩子们吃他们不喜欢的食物，最好的办法就是让孩子们反复接触它。由此可知，要想让孩子们吃蔬菜，最好的办法就是让他们反复接触蔬菜。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。短文中提到,研究发现,要让孩子们吃他们不喜欢的食物，最好的办法就是让孩子们反复接触它。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What did the researchers find about carrots?",
+                "options": {
+                  "A": "They were disliked most by children.",
+                  "B": "They were considered most nutritious.",
+                  "C": "They were least used in Belgian cooking.",
+                  "D": "They were essential to children's health."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。短文中提到，品尝测试显示，胡萝下是孩子们最不喜欢的蔬菜。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文中提到，品尝测试显示，胡萝下是孩子们最不喜欢的蔬菜。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What does the result of this research show?",
+                "options": {
+                  "A": "Vegetables differ in their nutritional value.",
+                  "B": "Children's eating habits can be changed.",
+                  "C": "Parents watch closely what children eat.",
+                  "D": "Children's choices of food vary greatly."
+                },
+                "answer": "B",
+                "analysis": "综合推断题。短文中提到，比利时根特大学的心理学家将孩子们分为三组试验：一组孩子被多次要求吃胡萝卜，且没有任何奖励；一组孩子在吃了胡萝下之后会得到一个玩具；另一组孩子在吃了胡萝卜之后会得到口头表扬。试验之后，没有奖励的组里，81%的孩子最后开始喜欢吃胡萝下；有玩具奖励的组里，68%的孩子最后喜欢吃胡萝下；而有口头表扬的组里，75%的孩子表示喜欢吃胡萝下。由此推知，孩子的饮食习惯是可以改变的。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：综合推断题。短文中提到，比利时根特大学的心理学家将孩子们分为三组试验：一组孩子被多次要求吃胡萝卜，且没有任何奖励；一组孩子在吃了胡萝下之后会得到一个玩具；另一组孩子在吃了胡萝卜之后会得到口头表扬。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1055.2,
+              1226.0
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "One thing about the moon many people don't know is that it has a lot of garbage on its surface, left over from human space exploration. But how much garbage exactly have humans left on the moon? It's hard to be accurate, but the trash likely weighs more than 18l, 000 kilograms on Earth. Much of it was left by American astronauts who landed on the lunar surface between 1969 and 1972 during NASA's Apollo missions. The other rubbish comes from missions that did not have human crews. These missions were conducted by various space exploring agencies, including those from the US, Russia, Japan, India, and Europe. Many of the older pieces are equipment sent to learn about the moon. The equipment stayed there after its missions ended. The moon is also home to lunar orbiters that mapped the moon before they crashed into its surface, adding to Bringing back unneeded equipment would have used up precious resources such as fuel. But, as the saying goes, one person's trash is another's treasure. Researchers can study the garbage left on the moon to see how its materials weathered the radiation and vacuum of space over time. Moreover, some of the objects on the",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19,
+                  20,
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What does the passage say may be unknown to many people?",
+                "options": {
+                  "A": "Space exploration has serious consequences.",
+                  "B": "India has many space exploration programs.",
+                  "C": "There is quite a lot to learn about the moon.",
+                  "D": "A lot of garbage has been left on the moon."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。短文开头提到,关于月球有一件事很多人并不知道，那就是它的表面有很多垃圾，这些垃圾都是人类太空探索的残留物。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文开头提到,关于月球有一件事很多人并不知道，那就是它的表面有很多垃圾，这些垃圾都是人类太空探索的残留物。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "Why has a lot of equipment been left on the moon?",
+                "options": {
+                  "A": "It is costly to bring back.",
+                  "B": "It is risky to destroy.",
+                  "C": "It is of no use on Earth.",
+                  "D": "It is damaged by radiation."
+                },
+                "answer": "A",
+                "analysis": "目的原因题。短文中提到,把不再需要的设备带回地球会耗尽燃料等宝贵资源。也就是说，把这些设备带回地球的成本太高。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：目的原因题。短文中提到,把不再需要的设备带回地球会耗尽燃料等宝贵资源。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What can researchers do with the garbage on the moon?",
+                "options": {
+                  "A": "Record details of space exploration.",
+                  "B": "Monitor the change of lunar weather.",
+                  "C": "Study the effect of radiation and vacuum on its materials.",
+                  "D": "Explore the possibility of human settlement on the moon."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。短文最后提到,研究人员可以通过研究遗留在月球上的垃圾了解这些材料是如何经受住太空辐射和真空环境的。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。短文最后提到,研究人员可以通过研究遗留在月球上的垃圾了解这些材料是如何经受住太空辐射和真空环境的。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1226.0,
+              1429.0
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "In my line of work, I receive a lot of emails. I also send a lot of emails. Though social media and messaging apps have taken over some of the roles from email as a form of communication, email is likely to retain an important role for business communication in the future. Surprisingly, though, a lot of companies and organizations lack formal guidelines for emailing. As most of you will soon be entering the workforce, I would like to share with you my own rules for emailing. If someone sends you an email, reply to them acknowledging the email. A simple \"thank you\" let the sender know that their email has arrived safely, that it has not been lost among what could be 50 other emails that have arrived in your email inbox that day. It's not necessary to reply to a mass email sent to numerous recipients. These emails are often informative rather than personalized correspondence requiring a response or action. But it's common politeness to respond to a personal message, preferably within 24 hours of receiving it. It's also important to use proper English. Just because emails are a quick form of communication, doesn't mean emails, especially business emails, should be written using informal shortened forms of words. Think of an email as a letter. Spelling, grammar and punctuation should not be overlooked. And never use capitals to emphasize a word or words in an email. It's the same as yelling.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  24,
+                  23,
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What does the passage say about email?",
+                "options": {
+                  "A": "It is likely to remain a means of business communication.",
+                  "B": "It is likely to be a competitor of various messaging apps.",
+                  "C": "It will gradually be replaced by social media.",
+                  "D": "It will have to be governed by specific rules."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。短文开头提到，尽管社交媒体和通讯App作为一种沟通方式已经取代了电子邮件的部分功能，但电子邮件在将来的商务交流中可能仍将发挥重要作用。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文开头提到，尽管社交媒体和通讯App作为一种沟通方式已经取代了电子邮件的部分功能，但电子邮件在将来的商务交流中可能仍将发挥重要作用。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What should one do upon receiving a personalized email?",
+                "options": {
+                  "A": "Save the message in their file.",
+                  "B": "Make a timely response.",
+                  "C": "Examine the information carefully.",
+                  "D": "See if any action needs to be taken."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。短文中提到，回复个人邮件是一种礼貌，最好在24小时内回复。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文中提到，回复个人邮件是一种礼貌，最好在24小时内回复。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "What does the passage say about a mass email?",
+                "options": {
+                  "A": "It is to be passed on.",
+                  "B": "It is mostly junk.",
+                  "C": "It requires no reply.",
+                  "D": "It causes no concern."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。短文中提到,群发的邮件无须回复。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文中提到,群发的邮件无须回复。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What should one do when writing a business email?",
+                "options": {
+                  "A": "Make it as short as possible.",
+                  "B": "Use simple and clear language.",
+                  "C": "Adopt an informal style of writing.",
+                  "D": "Avoid using capitals for emphasis."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。短文最后提到,在邮件中不要用大写字母来强调一个词或者多个词，用大写字母就如同大喊大叫。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文最后提到,在邮件中不要用大写字母来强调一个词或者多个词，用大写字母就如同大喊大叫。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "Have you ever used email to apologize to a colleague? Delivered a {{26}} to a subordinate (下属) with a voice-mail message? Flown by plane across the country just to deliver important news in person? The various communication options at our fingertips today can be good for {{27}} and productivity—and at the same time very troublesome. With so many ways to communicate, how should a manager choose the one that's best {{28}} when the message to be delivered is bad or unwelcome news for the recipient? We've {{29}} business communication consultants and etiquette (礼仪) experts to come up with the following guidelines for {{30}} using the alternative ways of delivering difficult messages.\n\nFirst of all, choose how personal you want to be. A face-to-face communication is the most {{31}}. Other choices, in descending order of personalization, are: a real-time phone call, a voice-mail message, a handwritten note, a typewritten letter, and the most {{32}} is email. Some of these may change order according to the {{33}} situation or your own preferences; for example, a handwritten note might seem more personal than voice-mail. How do you decide on the best choice for the difficult message you've got to deliver? \"My {{34}} concern is: How can I soften or civilize this message?\" says etiquette expert Dana Casperson. \"So when I apologize, I usually choose in-person first, or a phone conversation as my top alternative, and maybe a handwritten note next. Apologizing by email is something I now totally {{35}}.\"",
+      "passageZh": "你曾用过电子邮件向同事道歉吗？你曾用过语音信箱消息告诚下属吗？你曾坐飞机飞越全国只为亲自传递重要的消息吗？今天，我们手头上的各种通信方式既方便又高效，但同时也令人非常烦恼。有如此多的沟通方式，管理者应该如何选择最好的方式呢？——特别是当要传递的消息对接收者来说是坏消息或是不希望听到的消息时。我们调查了商务沟通顾问和礼仪专家，为有效地使用不同的方式传递棘手信息提供了以下指导。\n\n首先，选择你想要的私人化程度。面对面的交流是最亲密的交流方式。按照私人化程度降序排列，其他选择有实时电话、语音信箱消息、手写便条、打印信件，最不友好的是电子邮件。其中一些可能会根据具体情况或个人的偏好改变顺序。例如：手写便条可能看起来比语音信箱更加私人化。对于你要传递的棘手信息，你如何作出最佳的选择呢？礼仪专家达纳·卡斯帕森说：“我主要关心的是，我怎样才能温和或文明地传达这条信息呢？所以，当我道歉的时候，我通常会先选择当面道歉，打电话则是我的次要选择，也许接下来是手写一张便条。我现在完全避免使用电子邮件道歉。”",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "avoid",
+          "pos": "v.",
+          "meaning": "避免"
+        },
+        {
+          "letter": "B",
+          "word": "convenience",
+          "pos": "n.",
+          "meaning": "方便，便利"
+        },
+        {
+          "letter": "C",
+          "word": "effectively",
+          "pos": "adv.",
+          "meaning": "有效地"
+        },
+        {
+          "letter": "D",
+          "word": "escape",
+          "pos": "n./v.",
+          "meaning": "逃离，逃脱"
+        },
+        {
+          "letter": "E",
+          "word": "intimate",
+          "pos": "n./v./adj.",
+          "meaning": "知已，密友"
+        },
+        {
+          "letter": "F",
+          "word": "particularly",
+          "pos": "adv.",
+          "meaning": "特别，尤其"
+        },
+        {
+          "letter": "G",
+          "word": "primary",
+          "pos": "n./adj.",
+          "meaning": "小学"
+        },
+        {
+          "letter": "H",
+          "word": "prompt",
+          "pos": "n.",
+          "meaning": "促使"
+        },
+        {
+          "letter": "I",
+          "word": "reward",
+          "pos": "n./v.",
+          "meaning": "报"
+        },
+        {
+          "letter": "J",
+          "word": "silent",
+          "pos": "adj.",
+          "meaning": "沉默的"
+        },
+        {
+          "letter": "K",
+          "word": "specific",
+          "pos": "n./adj.",
+          "meaning": "细节，详情"
+        },
+        {
+          "letter": "L",
+          "word": "surveyed",
+          "pos": "v.",
+          "meaning": "调查"
+        },
+        {
+          "letter": "M",
+          "word": "unfriendly",
+          "pos": "adv.",
+          "meaning": "不友好的"
+        },
+        {
+          "letter": "N",
+          "word": "warning",
+          "pos": "n./v./adj.",
+          "meaning": "告诫"
+        },
+        {
+          "letter": "O",
+          "word": "witnessed",
+          "pos": "v.",
+          "meaning": "目击"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "N",
+          "analysis": "【考点】名词辨析题。【语法判断】空格位于不定冠词a之后，空格后面为介词to，因此空格处需要填一个名词。【语义判断】本句指出，通过语音信箱消息向下属传递。结合备选名词，warning“告诫”一词能体现上级与下属之间的关系，故为正确选项。通读文章可以发现，本文是在说明如何传递棘手消息，reward意为“报酬，奖赏”，是好消息，不符合文章主旨，故排除。",
+          "analysisStructured": {
+            "conclusion": "选 N (warning · n./v./adj. 告诫)：本句指出，通过语音信箱消息向下属传递。结合备选名词，warning“告诫”一词能体现上级与下属之间的关系，故为正确选项。",
+            "locate": "空格位于不定冠词a之后，空格后面为介词to，因此空格处需要填一个名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：a / an + 形容词 + [单数名词]（缺中心名词作宾语）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "B",
+          "analysis": "【考点】名词辨析题。【语法判断】空格后面为并列连词and,故空格处所填词与and 后面的名词productivity为并列关系。因此，空格处需要填入名词。【语义判断】本句提到，我们手头上的各种通信方式带来了效率等好处。再根据and表示的并列关系，空格处所填名词应为褒义而且可以和productivity并列，由此确定convenience“方便，便利”为答案。",
+          "analysisStructured": {
+            "conclusion": "选 B (convenience · n. 方便，便利)：本句提到，我们手头上的各种通信方式带来了效率等好处。再根据and表示的并列关系，空格处所填名词应为褒义而且可以和productivity并列，由此确定convenience“方便，便利”为答案。",
+            "locate": "空格后面为并列连词and,故空格处所填词与and 后面的名词productivity为并列关系。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 convenience）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "F",
+          "analysis": "【考点】副词辨析题。【语法判断】空格所在部分句子结构完整，因此空格处应填入一个副词，修饰when引导的从句。【语义判断】本句指出，当要传递的消息对接收者来说是坏消息或是不希望听到的消息时，管理者该怎样作出最佳选择。备选副词中，particularly意为“特别，尤其”，强调一种特殊的情况，符合句意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 F (particularly · adv. 特别，尤其)：本句指出，当要传递的消息对接收者来说是坏消息或是不希望听到的消息时，管理者该怎样作出最佳选择。备选副词中，particularly意为“特别，尤其”，强调一种特殊的情况，符合句意，故为答案。",
+            "locate": "空格所在部分句子结构完整，因此空格处应填入一个副词，修饰when引导的从句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 particularly）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "L",
+          "analysis": "【考点】动词辨析题。【语法判断】空格位于We've之后，名词短语之前，由此判断空格处应填入动词的过去分词形式构成完成时。【语义判断】空格所在部分指出，我们务沟通顾问和礼仪专家。备选动词中，surveyed为过去分词形式，意为“调查”，符合句意，且与下文内容相呼应，故为正确答案。",
+          "analysisStructured": {
+            "conclusion": "选 L (surveyed · v. 调查)：空格所在部分指出，我们务沟通顾问和礼仪专家。备选动词中，surveyed为过去分词形式，意为“调查”，符合句意，且与下文内容相呼应，故为正确答案。",
+            "locate": "空格位于We've之后，名词短语之前，由此判断空格处应填入动词的过去分词形式构成完成时。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 surveyed）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "C",
+          "analysis": "【考点】副词辨析题。C)[ 【语法判断】分析句子结构可知，本句句子结构完整，因此空格处应填入副词。【语义判断】空格所在句指出，我们调查了商务沟通顾问和礼仪专家，为使用不同的方式传递棘手信息提供了以下指导。备选副词中，effectively“有效地”符合句意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 C (effectively · adv. 有效地)：空格所在句指出，我们调查了商务沟通顾问和礼仪专家，为使用不同的方式传递棘手信息提供了以下指导。备选副词中，effectively“有效地”符合句意，故为答案。",
+            "locate": "分析句子结构可知，本句句子结构完整，因此空格处应填入副词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 effectively）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "E",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格位于 is the most之后,故空格处应填入形容词。【语义判断】通过上下文可知，本句论述的是面对面交流的特点，下一句则指出私人化程度逐级降低的交流方式。备选形容词中，intimate“亲密的”符合句意，表示面对面交流是最亲密的沟通方式，因此为正确答案。",
+          "analysisStructured": {
+            "conclusion": "选 E (intimate · n./v./adj. 知已，密友)：通过上下文可知，本句论述的是面对面交流的特点，下一句则指出私人化程度逐级降低的交流方式。备选形容词中，intimate“亲密的”符合句意，表示面对面交流是最亲密的沟通方式，因此为正确答案。",
+            "locate": "空格位于 is the most之后,故空格处应填入形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n./v./adj.（本题选 intimate）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "M",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格位于the most之后，is email之前，所以空格处应填入形容词使结构完整，而且该词应该可以用于形容电子邮件的特点。【语义判断】本句承接前一句的面对面交流的方式，对其他几种交流方式进行了私人化程度降序排列。由此可知，越往后的交流方式越不私人化。结合备选形容词可知，电子邮件应该是最“不友好的”，故unfriendly“不友好的”为正确答案。",
+          "analysisStructured": {
+            "conclusion": "选 M (unfriendly · adv. 不友好的)：本句承接前一句的面对面交流的方式，对其他几种交流方式进行了私人化程度降序排列。由此可知，越往后的交流方式越不私人化。",
+            "locate": "空格位于the most之后，is email之前，所以空格处应填入形容词使结构完整，而且该词应该可以用于形容电子邮件的特点。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 unfriendly）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "K",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格位于定冠词the之后，名词situation之前，因此空格处需要填入形容词，用于修饰其后的名词situation。【语义判断】上一句说明几种沟通方式通常情况下的排序。本句指出，其中一些可能会根据情况或个人的偏好改变顺序。备选形容词中，只有specific“具体的，特有的”满足语义要求，与situation构成搭配，表示“具体情况”，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 K (specific · n./adj. 细节，详情)：上一句说明几种沟通方式通常情况下的排序。本句指出，其中一些可能会根据情况或个人的偏好改变顺序。",
+            "locate": "空格位于定冠词the之后，名词situation之前，因此空格处需要填入形容词，用于修饰其后的名词situation。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：the + [名词] + and + 名词（冠词 the 后面一定跟名词，并与后面并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "G",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前面为My，后面为名词concern，所以空格处需要填入形容词，作concern的定语。【语义判断】本句中说明了礼仪专家达纳·卡斯帕森的观点：“我”关心的是，“我”怎样才能温和或文明地传达这条信息呢？备选形容词中，primary意为“主要的”，代人句中表示“如何温和或文明地传达这条信息是礼仪专家最关心的”，符合句意，故为正确答案。",
+          "analysisStructured": {
+            "conclusion": "选 G (primary · n./adj. 小学)：本句中说明了礼仪专家达纳·卡斯帕森的观点：“我”关心的是，“我”怎样才能温和或文明地传达这条信息呢？备选形容词中，primary意为“主要的”，代人句中表示“如何温和或文明地传达这条信息是礼仪专家最关心的”，符合句意，故为正确答案。",
+            "locate": "空格前面为My，后面为名词concern，所以空格处需要填入形容词，作concern的定语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n./adj.（本题选 primary）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "A",
+          "analysis": "【考点】动词辨析题。【语法判断】分析句子结构可知，空格位于修饰something的定语从句中，从句缺少谓语动词，因此空格处应填入动词使结构完整。结合时态来看，空格处应填入动词原形。【语义判断】前一句说明达纳对道歉方式的选择：优先选择当面道歉，然后依次是打电话和手写便条。结合上文所述的使用电子邮件是最不友好的可知，本句应指达纳不会选择使用电子邮件道。备选动词原形中，avoid意为“避免”，代入句中表示“完全避免使用电子邮件道”，符合句意，故为正确选项。",
+          "analysisStructured": {
+            "conclusion": "选 A (avoid · v. 避免)：前一句说明达纳对道歉方式的选择：优先选择当面道歉，然后依次是打电话和手写便条。结合上文所述的使用电子邮件是最不友好的可知，本句应指达纳不会选择使用电子邮件道。",
+            "locate": "分析句子结构可知，空格位于修饰something的定语从句中，从句缺少谓语动词，因此空格处应填入动词使结构完整。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 avoid）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "How a Poor, Abandoned Parisian Boy Became a Top Chef",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "The busy streets in Paris were uneven and caked in thick mud, but there was always a breathtaking sight to see in the shop windows of Patisserie de la Rue de la Paix. By 1814, people crowded outside the bakery, straining for a glimpse of the latest sweet food created by the young chef who worked inside.",
+          "zh": "巴黎热闹的街道崎岖而又泥泞不堪，然而和平街面包店的橱窗内总会上演令人惊叹的一幕。到1814年时，人们会挤在店门外，争着瞧一眼在里面工作的年轻厨师创制的最新甜食。"
+        },
+        {
+          "label": "B",
+          "en": "His name was Marie-Antoine Carême, and he had appeared, one day, almost out of nowhere. But in his short lifetime, which ended exactly 184 years ago today, he would forever revolutionize French gourmet food （美食), write best-selling cook books and think up magical dishes for royals and other important people.",
+          "zh": "他的名字叫马利-安东尼·卡雷姆，而他几乎是某一天突然不知从哪儿冒出来的人物。但是在他短暂的一生中（逝世于184年前的今天），他彻底地改变了法国美食，他还写了畅销的烹饪书，为王室成员和其他重要人物发明了一道道神奇的菜肴。卡雷姆的童年一半悲惨，一半神秘。在1783年或1784年，他作为家里的第16个孩子出生在了巴黎的一个贫穷家庭，小卡雷姆在法国大革命正如火如茶地进行的时候突然被遗弃了。8岁时，他在巴黎的一家餐馆里帮厨来换取食宿。到了15岁的时候，他已经成为西尔万·贝利的一名学徒。西尔万·贝利是一位著名的甜品师，在巴黎最时尚的街区之一拥有一家成功的面包店。"
+        },
+        {
+          "label": "C",
+          "en": "Carême's childhood was one part tragedy, equal part mystery. Born the 16th child to poor parents in Paris in either 1783 or 1784, a young Carême was suddenly abandoned at the height of the French Revolution. At 8 years old, he worked as a kitchen boy for a restaurant in Paris in exchange for room and board. By age 15, he had become an apprentice (学徒) to Sylvain Bailly, a well-known dessert chef with a successful bakery in one of Paris's most fashionable neighborhoods.",
+          "zh": ""
+        },
+        {
+          "label": "D",
+          "en": "Carême was quick at learning in the kitchen. Bailly encouraged his young apprentice to learn to read and write. Carême would often spend his free afternoons at the nearby National Library reading books on art and architecture. In the back room of the little bakery, his interest in design and his baking talent combined to work wonders—he shaped delicious masterpieces out of flour, butter and sugar.",
+          "zh": "卡雷姆在厨房学得很快。贝利鼓励他这个年轻学徒学习阅读和写字。卡雷姆经常在下午有空的时候泡在附近的国家图书馆里读一些有关艺术和建筑的书籍。在这家小面包店的后厨，他对设计的兴趣和他的烘焙天赋共同创造出了奇迹——他用面粉、黄油和糖塑造出了美味的杰作。"
+        },
+        {
+          "label": "E",
+          "en": "In his teenage years, Carême fashioned eatable copies of the late 18th century's most famous buildings—cookies in the shape of ruins of ancient Athens and pies in the shape of ancient Chinese palaces and temples. Sylvain Bailly, his master, displayed these luxuriant creations—often as large as 4 feet tall—in his bakery windows.",
+          "zh": "在他青少年时期，卡雷姆制作出了18世纪后期最著名建筑的可食版——古雅典废墟形状的饼干,还有古代中国宫殿和寺庙形状的派。他的师傅西尔万·贝利把这些华丽的作品——通常有4英尺高——展示在他的面包店的橱窗里。"
+        },
+        {
+          "label": "F",
+          "en": "Carême's creations soon captured the discriminating eye of a French diplomat, Charles Maurice de Talleyrand-Périgord. Around 1804, Talleyrand challenged Carême to produce a full menu for his personal castle, instructing the young baker to use local, seasonal fruits and vegetables and to avoid repeating main dishes over the course of an entire year. The experiment was a grand success and Talleyrand's association with French nobility would prove a profitable connection for Carême.",
+          "zh": "不久，卡雷姆的创作就引起了一个眼光犀利的法国外交官的注意，他就是查尔斯·莫里斯·德·塔利朗-佩里戈尔德。在1804年前后，塔利朗向卡雷姆提出了一个挑战，为他的个人城堡制作一份完整的菜单，要求这个年轻的烘焙师使用本地的当季水果和蔬菜，而且还要在一整年的时间内避免主菜重复。这一尝试取得了巨大的成功，而塔利朗与法国贵族的交往关系也证明对卡雷姆有利。"
+        },
+        {
+          "label": "G",
+          "en": "French Emperor Napoleon Bonaparte was known to be unimpressed by the declining taste of early 18th century cooking, but under pressure to entertain Paris's high society, he too called Carême to his kitchen at Tuileries Palace. In 1810, Carême designed the extraordinary cake for the wedding of Napoleon and his second bride, Marie-Louise of Austria. He became one of the first modern chefs to focus on the appearance of his table, not just the flavor of his dishes. \"I want order and taste. A well-displayed meal is enhanced one hundred percent in my eyes,\" he later wrote in one of his cook books.",
+          "zh": "据说，法国皇帝拿破仑·波拿巴对18世纪早期口感越来越差的烹饪提不起兴趣，但是在招待巴黎上5流社会的压力下，他也召唤了卡雷姆来到他杜伊勒里宫的厨房。1810年，卡雷姆为拿破仑和他的第二任夫人(来自奥地利的玛丽-路易斯)的婚礼设计了一款特别的蛋糕。他成为第一批不只关注菜肴味道而且关注菜品外观的现代大厨之一。后来，他在他的一本烹饪书中写道“我想要美观和味道兼顾。在我眼中，一顿摆设俱佳的美餐增色100%。”1816年，卡雷姆开始了他的烹饪之旅，这彻底奠定了他作为历史上第一位顶级大厨的地位。他远渡英国到摄政王乔治四世的现代大厨房中做菜，文跨越大陆为俄国沙皇亚历山大一世准备大型宴会。从不畏惧大肆赞扬他自己的成就，自负的卡雷姆发了一大笔财，因为一些有社会野心的富裕家庭会邀请他去他们的厨房。后来，在他的烹饪书中，他常常会放上一张自己的画像，这样一来，走在大街上的人们就能认出并称赞他了。卡雷姆的烹饪展示成了精致的法式餐饮的标志：它们丰盛、漂亮而华丽。当仆人们将卡雷姆的奢华作品端进餐厅时，客人们会惊到说不出话来。1817年1月18日，在庆祝俄国大公爵尼古拉斯访问乔治四世的布莱顿宫的宴会上，菜单上有120道不同的特色菜，着重推出了8道不同的汤、40道主菜和32道甜品。"
+        },
+        {
+          "label": "H",
+          "en": "In 1816, Carême began a culinary (烹饪的) journey which would forever mark his place as history's first top chef. He voyaged to England to cook in the modern Great Kitchen of the prince regent (摄政王)， George Ⅳ, and crossed continents to prepare grand banquets for the tables of Tsar Alexander Ⅰ of Russia. Never afraid to talk up his own accomplishments, a boastful Carême made a fortune as wealthy families with social ambitions invited him to their kitchens. Later, in his cook books, he would often include a sketch of himself, so that people on the street would be able to recognize—and admire—him.",
+          "zh": ""
+        },
+        {
+          "label": "I",
+          "en": "Carême's cooking displays became the symbol of fine French dining; they were plentiful, beautiful and imposing. Guests would fall silent in wonder as servants carried Carême's fancy creations into the dining hall. For a banquet celebrating the Grand Duke Nicholas of Russia's visit to George Ⅳ's Brighton Pavillion on Jan. 18, 1817, the menu featured 120 different dishes, highlighting eight different soups, 40 main courses, and 32 desserts.",
+          "zh": ""
+        },
+        {
+          "label": "J",
+          "en": "As he traveled through the homes of early 19th century nobility, Carême forged the new art of French gourmet food. Locked in hot kitchens, Carême created his four \"mother sauces.\" These sauces—béchamel, velouté, espagnole and allemande—formed the central building blocks for many French main courses. He also perfected the soufflé—a baked egg dish, and introduced the standard chef's uniform—the same double-breasted white coat and tall white hat still worn by many chefs today. The white clothing conveyed an image of cleanliness, according to Carême—and in his realm, appearance was everything.",
+          "zh": "就在他穿梭于19世纪早期贵族家庭的过程中，卡雷姆推出了法国美食的新艺术。将自己锁在炎热的厨房里，卡雷姆创造了他的四大“母酱”。这些酱汁——白酱、丝绒酱、褐酱和阿勒曼德酱——成为许多法国主菜的基本要素。他还改良了舒芙蕾——种含鸡蛋的烘焙甜品，并且引入了标准厨师制服——双排纽扣白大褂和高高的白色帽子，今天很多厨师仍然这样穿戴着。据卡雷姆称，这种白色的服装展示出一种干净的形象——而在他的眼中，外观就是一切。"
+        },
+        {
+          "label": "K",
+          "en": "Between meals, Carême wrote cook books that would be used in European kitchens for the next century. His manuals including The Royal Parisian Baker and the massive five-volume Art of French Cooking Series (1833-1847, completed after his death) first systematized many basic principles of cooking, complete with drawings and step-by-step directions. Long before television cooking shows, Carême walked readers through common kitchen tasks, instructing them to \"try this for yourself, at home\" as famous American Chef Julia Child might do, many years later.",
+          "zh": "《巴黎皇家面包师》和规模宏大的五册合辑《法国烹饪艺术系列》33－1847，在他去世后完成），首次将很多烹饪的基本原理系统化，并且书中还配有插图和一步步的操作指南。早在电视烹饪节目出现之前，卡雷姆就向读者教授常见的厨房操作步骤，教会他们自己在家尝试”，正如很多年后著名的美国大厨茱莉亚·查尔德所做的一样。"
+        },
+        {
+          "label": "L",
+          "en": "In the end, however， it was the kitchen that did Carême in. Decades of working over coal fires in tight, closed spaces with little fresh air (to ensure his dishes would not get cold) had fatally damaged his lungs. On Jan. 12, 1833, Carême died just before he turned 50.",
+          "zh": "然而，最终却是厨房夺走了卡雷姆的生命。在炉火前工作了儿十年，狭窄密闭的空间里儿乎没有新鲜空气（为了保证他的菜不会凉掉），这已经严重地损坏了他的肺部。1833年1月12日，卡雷姆在他即将年满50岁时去世了。"
+        },
+        {
+          "label": "M",
+          "en": "But in his lifetime, Carême, ever confident, could see beyond his short domination in the kitchen. He wanted to \"set the standard for beauty in classical and modern cooking, and prove to the distant future that the French chefs of the 19th century were the most famous in the world,\" as he wrote in his papers.",
+          "zh": "但是在他的一生中，卡雷姆一向自信，看到的不只是厨房里一时的主导地位。正如他在文章中写的那样，他想要“为经典和现代烹饪设立美学标准，并向子孙后代证明，19世纪的法国厨师是世界上最有名的。”"
+        },
+        {
+          "label": "N",
+          "en": "Decades later, chef Auguste Escoffier would build upon Carême's concept of French cuisine (烹饪). But in the very beginning, there was just Carême, the top chef who elevated dining into art.",
+          "zh": "儿十年之后，厨师奥古斯特·埃斯科菲尔在卡雷姆的法国烹饪概念基础上继续前行。但是在最初，只有卡雷姆这位顶级大厨把餐饮发展成了一门艺术。"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "Carême was among the first chefs who stressed both the appearance and flavor of dishes.",
+          "answer": "G",
+          "evidenceQuote": "He became one of the first modern chefs to focus on the appearance of his table, not just the flavor of his dishes.",
+          "analysis": "【定位】由题干中的appearance和flavor定位到文章G)段第三句。【精析】同义转述题。定位句提到,他成为第一批不只关注菜肴味道而且关注菜品外观的现代大厨之一。定位句中的He 指的就是 Caréme。题干中的 stressed both the appearance and flavor of dishes 对应原文中的“.·.focus on the appearance of his table, not just the flavor of his dishes. . .\",故 答案为G)。",
+          "analysisStructured": {
+            "conclusion": "选 G：定位句提到,他成为第一批不只关注菜肴味道而且关注菜品外观的现代大厨之一。定位句中的He 指的就是 Caréme。",
+            "locate": "由题干中的appearance和flavor定位到文章G)段第三句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "Carême wanted to show to later generations that French chefs of his time were most outstanding in the world.",
+          "answer": "M",
+          "evidenceQuote": "He wanted to \"set the standard for beauty in classical and modern cooking, and prove to the distant future that the French chefs of the 19th century were the most famous in the world,\" as he wrote in his papers.",
+          "analysis": "【定位】由题干中的French chefs 和most outstanding定位到文章M)段最后一句。【精析】同义转述题。定位句指出，卡雷姆想要为经典和现代烹饪设立美学标准，并向子孙后代证明，19世纪的法国厨师是世界上最有名的。题干中的later generations 和most outstanding分别对应定位句中的the distant future和most famous，而题干中的of his time指的就是定位句中的 of the 19th century，故 答案为M)。",
+          "analysisStructured": {
+            "conclusion": "选 M：定位句指出，卡雷姆想要为经典和现代烹饪设立美学标准，并向子孙后代证明，19世纪的法国厨师是世界上最有名的。",
+            "locate": "由题干中的French chefs 和most outstanding定位到文章M)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "Carême benefited greatly from serving a French diplomat and his connections.",
+          "answer": "F",
+          "evidenceQuote": "Carême's creations soon captured the discriminating eye of a French diplomat, Charles Maurice de Talleyrand-Périgord.",
+          "analysis": "【定位】由题干中的a French diplomat 和 connections定位到文章F)段。【精析】细节归纳题。定位段前几句指出，卡雷姆为一位法国外交官查尔斯·莫里斯·德·塔利朗-佩里戈尔德服务，为他的个人城堡制作一份完整的菜单。最后一句作出总结，卡雷姆取得了巨大的成功，同时塔利朗与法国贵族的交往关系也证明对卡雷姆有利。由此可知，卡雷姆为一名法国外交官和他的人脉圈服务，从中获益颇丰。题干是对这段细节的归纳和总结，故 答案为F）。",
+          "analysisStructured": {
+            "conclusion": "选 F：定位段前几句指出，卡雷姆为一位法国外交官查尔斯·莫里斯·德·塔利朗-佩里戈尔德服务，为他的个人城堡制作一份完整的菜单。最后一句作出总结，卡雷姆取得了巨大的成功，同时塔利朗与法国贵族的交往关系也证明对卡雷姆有利。",
+            "locate": "由题干中的a French diplomat 和 connections定位到文章F)段。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "Carême learned his trade from a famous dessert chef in Paris.",
+          "answer": "C",
+          "evidenceQuote": "By age 15, he had become an apprentice (学徒) to Sylvain Bailly, a well-known dessert chef with a successful bakery in one of Paris's most fashionable neighborhoods.",
+          "analysis": "【定位】由题干中的dessert chef定位到文章C)段最后一句。【精析】同义转述题。定位句提到，到了15岁的时候，卡雷姆已经成为西尔万·贝利的学徒。西尔万·贝利是一位著名的甜品师，在巴黎最时尚的街区之一拥有一家成功的面包店。题干中的learned his trade from是对定位句中become an apprentice to 的同义转述,而题干中的 a famous dessert chef in Paris 指的就是 Sylvain Bailly，故答案为 C)。",
+          "analysisStructured": {
+            "conclusion": "选 C：定位句提到，到了15岁的时候，卡雷姆已经成为西尔万·贝利的学徒。西尔万·贝利是一位著名的甜品师，在巴黎最时尚的街区之一拥有一家成功的面包店。",
+            "locate": "由题干中的dessert chef定位到文章C)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "become an apprentice to",
+                "target": "learned his trade from",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "Carême's creative works were exhibited in the shop windows by his master.",
+          "answer": "E",
+          "evidenceQuote": "Sylvain Bailly, his master, displayed these luxuriant creations—often as large as 4 feet tall—in his bakery windows.",
+          "analysis": "【定位】由题干中的 the shop windows 和 his master定位到文章E)段最后一句。【精析】同义转述题。定位句指出，他的师傅西尔万·贝利把这些华丽的作品一通常有4英尺高——展示在他的面包店的橱窗里。题干中的creative works对应定位句中的creations，指代该段首句提到的18世纪后期最著名建筑的可食版作品，题干中的exhibited对应定位句中的displayed，故 答案为E）。",
+          "analysisStructured": {
+            "conclusion": "选 E：定位句指出，他的师傅西尔万·贝利把这些华丽的作品一通常有4英尺高——展示在他的面包店的橱窗里。",
+            "locate": "由题干中的 the shop windows 和 his master定位到文章E)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "creations",
+                "target": "creative works",
+                "note": "同义替换"
+              },
+              {
+                "source": "displayed",
+                "target": "exhibited",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "Carême's knowledge of art and architecture helped him create extraordinary desserts out of ordinary ingredients.",
+          "answer": "D",
+          "evidenceQuote": "Carême would often spend his free afternoons at the nearby National Library reading books on art and architecture.",
+          "analysis": "【定位】由题干中的art and architecture 定位到文章D)段第三句。【精析】细节归纳题。定位句提到，卡雷姆经常在下午有空的时候泡在附近的国家图书馆里读一些有关艺术和建筑的书籍。接下来的一句介绍，他用面粉、黄油和糖塑造出了美味的杰作。题干是对本段第三、四句的总结。题干伸的create extraordinary desserts 和 ordinary ingredients 分别对应原文中的 shaped delicious masterpieces 和\"...flour，butter and sugar.\",故答案为 D)。",
+          "analysisStructured": {
+            "conclusion": "选 D：定位句提到，卡雷姆经常在下午有空的时候泡在附近的国家图书馆里读一些有关艺术和建筑的书籍。接下来的一句介绍，他用面粉、黄油和糖塑造出了美味的杰作。",
+            "locate": "由题干中的art and architecture 定位到文章D)段第三句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "Many people in Paris were eager to have a look at the latest sweet food made by Carême.",
+          "answer": "A",
+          "evidenceQuote": "By 1814, people crowded outside the bakery, straining for a glimpse of the latest sweet food created by the young chef who worked inside.",
+          "analysis": "【定位】由题干中的the latest sweet food定位到文章A)段最后一句。【精析】同义转述题。定位句指出，到1814年时，人们会挤在店门外，争着瞧一眼在里面工作的年轻厨师创制的最新甜食。题干中的were eager to和 have a look at分别对应定位句中的 straining for和a glimpse of，题干中的Caréme就是定位句中的the young chef,故 答案为A）。",
+          "analysisStructured": {
+            "conclusion": "选 A：定位句指出，到1814年时，人们会挤在店门外，争着瞧一眼在里面工作的年轻厨师创制的最新甜食。",
+            "locate": "由题干中的the latest sweet food定位到文章A)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "Carême became extremely wealthy by cooking for rich and socially ambitious families.",
+          "answer": "H",
+          "evidenceQuote": "Never afraid to talk up his own accomplishments, a boastful Carême made a fortune as wealthy families with social ambitions invited him to their kitchens.",
+          "analysis": "【定位】由题干中的socially ambitious families定位到文章H)段倒数第二句。【精析】同义转述题。定位句提到，从不畏惧大肆赞扬他自己的成就，自负的卡雷姆发了一大笔财，因为一些有社会野心的富裕家庭会邀请他去他们的厨房。题干中的 became extremely wealthy和rich and socially ambitious families 分别对应定位句中的 made a fortune 和 wealthy families with social ambitions，故 答案为H）。",
+          "analysisStructured": {
+            "conclusion": "选 H：定位句提到，从不畏惧大肆赞扬他自己的成就，自负的卡雷姆发了一大笔财，因为一些有社会野心的富裕家庭会邀请他去他们的厨房。",
+            "locate": "由题干中的socially ambitious families定位到文章H)段倒数第二句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "Carême's writings dealt with fundamental cooking principles in a systematic way.",
+          "answer": "K",
+          "evidenceQuote": "His manuals including The Royal Parisian Baker and the massive five-volume Art of French Cooking Series (1833-1847, completed after his death) first systematized many basic principles of cooking, complete with drawings and step-by-step directions.",
+          "analysis": "【定位】由题干中的cooking principles和in a systematic way定位到文章K)段第二句。【精析】同义转述题。定位句提到，卡雷姆所撰写的烹饪指南首次将很多烹饪的基本原理系统化，并且书中还配有插图和一步步的操作指南。题干中的 fundamental cooking principles 和 systematic way分别是对定位句中basic principles of cooking和systematized的同义转述，故 答案为K）。",
+          "analysisStructured": {
+            "conclusion": "选 K：定位句提到，卡雷姆所撰写的烹饪指南首次将很多烹饪的基本原理系统化，并且书中还配有插图和一步步的操作指南。",
+            "locate": "由题干中的cooking principles和in a systematic way定位到文章K)段第二句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "Carême's contribution to French cooking was revolutionary.",
+          "answer": "B",
+          "evidenceQuote": "But in his short lifetime, which ended exactly 184 years ago today, he would forever revolutionize French gourmet food （美食), write best-selling cook books and think up magical dishes for royals and other important people.",
+          "analysis": "【定位】由题干中的revolutionary定位到文章B)段第二句。【精析】同义转述题。定位句提到，在卡雷姆短暂的一生中，他彻底地改变了法国美食。题干中的French Cooking和revolutionary分别对应定位句中的 French gourmet food 和 revolutionize,故 答案为B)。",
+          "analysisStructured": {
+            "conclusion": "选 B：定位句提到，在卡雷姆短暂的一生中，他彻底地改变了法国美食。题干中的French Cooking和revolutionary分别对应定位句中的 French gourmet food 和 revolutionize,故 答案为B)。",
+            "locate": "由题干中的revolutionary定位到文章B)段第二句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "Roughly the size of a soda can, sitting on a bookshelf, a relatively harmless gadget may be turning friends away from your home. The elephant in your living room is your Internet-connected security camera, a device people are increasingly using for peace of mind in their homes. But few stop to think about the effect these devices may have on house guests. Should you tell your friends, for instance, that they're being recorded while you all watch the big game together?",
+            "\"It's certainly new territory, especially as home security cameras become easier to install,\" says Lizzie Post, president of the Emily Post Institute, America's foremost manners advisors. \"I think it will be very interesting to see what etiquette (礼仪) emerges in terms of whether you tell people you have a camera or not, and whether guests have a right to ask that it be turned off, if it's not a security issue.\"",
+            "Post wants to make clear that she's not talking about legal rights, but rather personal preferences. She also wants to explain that there are no right or wrong answers regarding manners on this front yet, because the technology is just now becoming mainstream. Besides, the Emily Post Institute doesn't dictate manners.",
+            "When it comes to security cameras, Post says it's a host's responsibility to make sure guests feel comfortable within their home. \"I'm always a fan of being open and honest.\" For instance, if the host casually acknowledges that there is a camera in the room by telling a story about it, that may be enough to provide an opening for a guest to say if they are uncomfortable.",
+            "However, if a contractor is working in your home, you don't need to tell them that there are cameras watching. Then again, the air of accountability that the camera generates can also work in contractors' favor. \"If anything does go wrong while they're in the house, they don't want to be blamed for it,\" she says. \"In fact, the camera could be the thing that proves that they didn't steal the $20, or knock the vase off the table.\""
+          ],
+          "paragraphsZh": [
+            "一个放在书架上的相对没什么危险的小玩意儿，大致只有苏打水易拉罐那么大，可能会让朋友对你家敬而远之。大家都知道却刻意回避的这个问题是你家的联网安全摄像头。越来越多的人在他们的家中使用这种设备以求心安。但很少有人会停下来思考这些设备可能对访客产生的影响。比如：朋友在你家一起观看大型比赛时，你会告诉他们，他们都被录下来了吗？",
+            "美国首席礼仪顾问、艾米丽·波斯特学院院长利兹·波斯特表示：“这当然是一个新领域，尤其是当家庭安全摄像头变得更容易安装的时候。你是否会告诉人们你家安装了摄像头？如果不是出于安全问题，客人是否有权要求关掉摄像头？我认为看看在这样的情况下会出现什么样的礼仪是非常有趣的。”",
+            "波斯特想澄清的是，她讨论的不是法律权利问题，而是个人偏好问题。她还想解释的是，关于这方面的礼仪，尚没有对错之分，因为这项技术才刚刚成为主流。此外，艾米丽·波斯特学院并不规定人们的行为举止。",
+            "当说到安全摄像头，波斯特说，主人有责任确保客人在做客时感到舒适。“我一直喜欢开诚布公。”例如：如果主人通过讲述一件有关摄像头的事儿来漫不经心地承认房间里有摄像头，这也许就足够为客人提供一个机会来表达他们是否觉得不舒服。",
+            "然而，如果有承包商在你家工作，你不需要告诉他们家里有摄像头在监视。此外，摄像头所产生的负责任的氛围也对承包商有利。她说：“他们施工期间，如果家里确实出了问题，他们不想因此受到指责。事实上，摄像头会成为证明他们没偷那20美元或者没碰掉桌上花瓶的东西。”"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "For what reason may your friends feel reluctant to visit your home?",
+              "options": {
+                "A": "The security camera installed may intrude into their privacy.",
+                "B": "They don't want their photos to be circulated on the Internet.",
+                "C": "The security camera may turn out to be harmful to their health.",
+                "D": "They may not be willing to interact with your family members."
+              },
+              "answer": "A",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的feel reluctant to visit your home和题文同序原则定位到首段第一句。【精析】推理判断题。文章开篇第一句指出，一个相对没什么危险的小玩意儿，大致只有苏打水易拉罐那么大，可能会让朋友对你家敬而远之。作者在本段最后提出一个问题：朋友在你家一起观看大型比赛时，你会告诉他们，他们都被录下来了吗？由这两句可知，朋友不愿到家中做客可能是因为在家中安装摄像头会侵犯朋友的隐私，故答案为 A)。【避错】原文未提及朋友的照片问题，B）“他们不希望自己的照片在网上传播”为过度推断，可以排除。本段倒数第二句指出“But few stop to think about the effect these devices may have on house guests.”,选项C)错误地将句中的 effect 过度推断为对身体健康的影响，原文未提及有关健康的信息，因此可以排除C)“安全摄像头可能会对他们的健康有害”。原文并未提及D）“他们可能不愿意和你的家人交流”，可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：文章开篇第一句指出，一个相对没什么危险的小玩意儿，大致只有苏打水易拉罐那么大，可能会让朋友对你家敬而远之。作者在本段最后提出一个问题：朋友在你家一起观看大型比赛时，你会告诉他们，他们都被录下来了吗？",
+                "locate": "由题干中的feel reluctant to visit your home和题文同序原则定位到首段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "本段倒数第二句指出“But few stop to think about the effect these devices may have on house guests.”,选项C)错误地将句中的 effect 过度推断为对身体健康的影响，原文未提及有关健康的信息，因此可以排除C)“安全摄像头可能会对他们的健康有害”。原文并未提及D）“他们可能不愿意和你的家人交流”，可以排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What does Lizzie Post say is new territory?",
+              "options": {
+                "A": "The effect of manners advice on the public.",
+                "B": "Cost of applying new technologies at home.",
+                "C": "The increasing use of home security devices.",
+                "D": "Etiquette around home security cameras."
+              },
+              "answer": "D",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的Lizzie Post和new territory定位到第二段首句。【精析】推理判断题。定位句提到了美国首席礼仪颐问、艾米丽·波斯特学院院长利兹·波斯特的话：这当然是一个新领域，尤其是当家庭安全摄像头变得更容易安装的时候。下文指出，波斯特认为看看主人和客人在处理家庭安全摄像头问题时会出现什么样的礼仪是非常有趣的。由此可知，定位句中的new territory\"新领域”是指家庭安全摄像头涉及的礼仪，故 答案为D）。【避错】原文未提及“礼仪方面的建议对公众的影响”,可以排除A）。本段第一句指出家庭安全摄像头变得更容易安装了，但并未提及有关安装成本的信息，可以排除B)“在家里应用新技术的成本”。C)的干扰性较大。第一段第二句指出，越来越多的人在他们的家中使用家庭安全摄像头以求心安，但波斯特所谈论的话题并不是安全摄像头的应用范围的问题，而是其中涉及的礼仪问题。考生应注意波斯特是美国首席礼仪顾问，是礼仪方面的专家，文中引用她的观点一定是为了论证和礼仪相关的问题，同时要注意正确选项一定与本文主旨相关，因此排除C)“家庭安全设备日益广泛的应用”。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句提到了美国首席礼仪颐问、艾米丽·波斯特学院院长利兹·波斯特的话：这当然是一个新领域，尤其是当家庭安全摄像头变得更容易安装的时候。下文指出，波斯特认为看看主人和客人在处理家庭安全摄像头问题时会出现什么样的礼仪是非常有趣的。",
+                "locate": "由题干中的Lizzie Post和new territory定位到第二段首句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "原文未提及“礼仪方面的建议对公众的影响”,可以排除A）"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "本段第一句指出家庭安全摄像头变得更容易安装了，但并未提及有关安装成本的信息，可以排除B)“在家里应用新技术的成本”。C)的干扰性较大。第一段第二句指出，越来越多的人在他们的家中使用家庭安全摄像头以求心安，但波斯特所谈论的话题并不是安全摄像头的应用范围的问题，而是其中涉及的礼仪问题。考生应注意波斯特是美国首席礼仪顾问，是礼仪方面的专家，文中引用她的观点一定是为了论证和礼仪相关的问题，同时要注意正确选项一定与本文主旨相关，因此排除C)“家庭安全设备日益广泛的应用”"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What is Lizzie Post mainly discussing with regard to the use of home security cameras?",
+              "options": {
+                "A": "Legal rights.",
+                "B": "Moral issues",
+                "C": "Likes and dislikes of individuals.",
+                "D": "The possible impact on manners."
+              },
+              "answer": "C",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的Lizzie Post、the use of home security cameras和选项内容定位到第三段第一句。【精析】细节辨辨认题。定位句指出，波斯特想澄清的是，她讨论的不是法律权利问题，而是个人偏好问题。由此可知，波斯特想讨论的是个人偏好问题。选项C）Likes and dislikes of individuals 对应定位句中的personal preferences，故 答案为C）。【避错】A）“法律权利”与定位句的表述矛盾，可以排除。本文未提及道德问题，可以排除B）“道德问题”。根据定位段可知,D）“可能对礼仪造成的影响”并非波斯特主要讨论的问题，可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：细节辨辨认题。定位句指出，波斯特想澄清的是，她讨论的不是法律权利问题，而是个人偏好问题。",
+                "locate": "由题干中的Lizzie Post、the use of home security cameras和选项内容定位到第三段第一句。",
+                "stemZh": "",
+                "paraphrases": [
+                  {
+                    "source": "personal preferences",
+                    "target": "Likes and dislikes of individuals",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "A）“法律权利”与定位句的表述矛盾，可以排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "本文未提及道德问题，可以排除B）“道德问题”。根据定位段可知,D）“可能对礼仪造成的影响”并非波斯特主要讨论的问题，可以排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What is a host's responsibility regarding security cameras, according to Lizzie Post?",
+              "options": {
+                "A": "Making their guests feel at ease.",
+                "B": "Indicating where they are.",
+                "C": "Turning them off in time.",
+                "D": "Ensuring their guests' privacy."
+              },
+              "answer": "A",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的a host's responsibility定位到第四段第一句。【精析】细节辨认题。定位句提到，当说到安全摄像头，波斯特认为，主人有责任确保客人在做客时感到舒适。选项 A）Making their guests feel at ease 对应定位句中的 make sure guests feel comfortable，故 答案为A）。【避错】本段指出，如果主人通过讲述一件有关摄像头的事儿来漫不经心地承认房间里有摄像头，这也许就足够为客人提供一个机会来表达他们是否觉得不舒服。文章未提及B）“指出它们在哪里”,可以排除。本段并未指出波斯特认为主人的责任是要关闭摄像头，C）“及时关闭它们”为过度推断，可以排除。文章未提及D）“确保客人的隐私”，可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句提到，当说到安全摄像头，波斯特认为，主人有责任确保客人在做客时感到舒适。选项 A）Making their guests feel at ease 对应定位句中的 make sure guests feel comfortable，故 答案为A）。",
+                "locate": "由题干中的a host's responsibility定位到第四段第一句。",
+                "stemZh": "",
+                "paraphrases": [
+                  {
+                    "source": "make sure guests feel comfortable",
+                    "target": "Making their guests feel at ease",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 50,
+              "stem": "In what way can the home security camera benefit visitors to your home?",
+              "options": {
+                "A": "It can satisfy their curiosity.",
+                "B": "It can prove their innocence.",
+                "C": "It can help them learn new technology.",
+                "D": "It can make their visit more enjoyable."
+              },
+              "answer": "B",
+              "evidencePara": 5,
+              "analysis": "【定位】由题干中的benefit visitors定位到第五段第二句。【精析】推理判断题。定位句指出，摄像头所产生的负责任的氛围也对承包商有利。在后面的两句中，波斯特举例说明益处所在：他们施工期间，如果家里确实出了问题，他们不想因此受到指责；摄像头会成为证明他们没偷那20美元或者没碰掉桌上花瓶的东西。由此可知，家庭安全摄像头可证明访客的清白，故 答案为B）。【避错】文中没有提及A“它能满足他们的好奇以使他们的访问更愉快”,均可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句指出，摄像头所产生的负责任的氛围也对承包商有利。在后面的两句中，波斯特举例说明益处所在：他们施工期间，如果家里确实出了问题，他们不想因此受到指责；摄像头会成为证明他们没偷那20美元或者没碰掉桌上花瓶的东西。",
+                "locate": "由题干中的benefit visitors定位到第五段第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "PepsiCo is to spend billions of dollars to develop drinks and snacks and reformulate existing ones with lower sugar, salt and fat, as consumers demand healthier options and regulatory pressure intensifies amid an obesity epidemic(流行病).",
+            "The maker of Mountain Dew and Gatorade has been one of the earlier movers in the industry to offer products with reduced levels of unhealthy ingredients—PepsiCo claims a packet of its chips now contains less salt than a slice of white bread. However, its new 10-year plan makes clear it believes it still has a long way to go.",
+            "Shifting eating habits, including a sharp drop in consumption of sparkling drinks, have forced radical change on the industry. But those shifts have yet to be reflected in record obesity levels, which stand at 36.5% overall in the US.",
+            "Indra Nooyi, PepsiCo chairman, said the plan to make its products healthier was important for the company's growth. But on the subject of obesity, she pointed out that consumers' lifestyles have changed significantly, with many people being more sedentary (久坐不动的) not least because more time is spent in front of computers. She said PepsiCo's contribution was to produce healthier snacks that still tasted good.",
+            "\"Society has to change its habits,\" she added. \"We can't do much to alter sedentary lifestyles, but we can provide consumers with great-tasting products, low in salt, sugar and fat. In the past we had to have a taste trade-off. But we're breaking that trade-off.\"",
+            "PepsiCo's plan for its foods and drinks is based on guidelines from the World Health Organisation, which last week backed using taxes on sparkling drinks to reduce sugar consumption. Initiatives also include efforts to reduce its environmental impact, water consumption and materials used in packaging by 2025.",
+            "PepsiCo did not say exactly how much it planned to invest to reach its goals. However, Dr Mehmood Khan, chief scientific officer, said the company had doubled research and development spending in the past five years and was \"committed to sustaining investment\", adding that companies cannot cost-cut their way to increasing sales. PepsiCo's research and development budget in 2015 was $754 million."
+          ],
+          "paragraphsZh": [
+            "在肥胖流行病的肆虐之下，消费者要求更健康的食品，监管压力也与日俱增，因此百事公司计划斥资数十亿美元开发饮料和零食，同时现有的产品也改用低糖、低盐和低脂的配方。",
+            "这家生产山露汽水和佳得乐(一种运动饮料)的公司在该行业中率先推出含有较少不健康成分的产品——百事公司声称,现在一包百事薯条的盐含量比一片白面包还少。然而,该公司新发布的大年计划表明，公司认为仍然还有一段漫长的路要走。",
+            "人们饮食习惯的改变，包括气泡饮料消费量的大幅下降，已迫使该行业发生了根本性的变化。但这些变化并不足以影响美国创纪录的肥胖率，目前美国的肥胖率整体达到了36.5%。）14",
+            "百事公司董事长英德拉·努伊表示，这项旨在为消费者提供更健康产品的计划对公司的发展很重要。但在肥胖这个问题上,她指出消费者的生活方式发生了很大的变化,许多人久坐不动的时间更长了，这不仅仅是因为人们要花更多的时间在电脑前办公。她表示，百事公司的贡献是生产出依然美味但更加健康的零食。",
+            "“社会必须改变自身习惯，”她补充道，“我们无法改变久坐不动的生活方式，但我们可以为消费者提供口味极好且低盐、低糖和低脂的产品。过去，我们不得不牺牲口味才能做到平衡。但现在我们正在打破这种妥协局面。”",
+            "百事公司的食品和饮料计划是根据世界卫生组织的指导方针制订的。该组织上周支持对气泡饮料征税，以减少糖的摄人。该公司的其他倡议还包括，到2025年，努力减少气泡饮料对环境的影响、对水的消耗，以及包装材料的使用。",
+            "百事公司没有具体说明计划投入多少资金来实现这一目标。不过，该公司首席科学官穆罕默德·可汗博士表示,在过去五年中,百事公司的研发支出增加了一倍,并称该公司“致力于保持投资”。他补充称，企业无法通过削减成本来增加销售量。百事公司2015年的研发预算为7.54亿美元。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "Why is PepsiCo making a policy change?",
+              "options": {
+                "A": "To win support from the federal government.",
+                "B": "To be more competitive in the global market.",
+                "C": "To satisfy the growing needs for healthy foods.",
+                "D": "To invest more wisely in the soft drink industry."
+              },
+              "answer": "C",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的PepsiCo和change定位到首段。C)1 【精析】推理判断题。定位段指出，在肥胖流行病的肆虐之下，消费者要求更健康的食品，监管压力也与日俱增，因此百事公司计划斥资数十亿美元开发饮料和零食，同时现有的产品也改用低糖、低盐和低脂的配方。由此可知，百事公司改变策略是为了满足消费者对健康食品的需求，故 答案为C)。（避错】定位段提到了监管的压力与日俱增，但并不能由此推出百事公司改变策略是为了赢得联邦政府的支持，可以排除A）。原文没有提到B)“在全球市场上更具竞争力”和D）“更明智地投资软饮料行业”，可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位段指出，在肥胖流行病的肆虐之下，消费者要求更健康的食品，监管压力也与日俱增，因此百事公司计划斥资数十亿美元开发饮料和零食，同时现有的产品也改用低糖、低盐和低脂的配方。由此可知，百事公司改变策略是为了满足消费者对健康食品的需求，故 答案为C)。",
+                "locate": "由题干中的PepsiCo和change定位到首段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What does PepsiCo think it will have to do in the future?",
+              "options": {
+                "A": "Invest more to develop new snacks.",
+                "B": "Reduce levels of obesity in the US.",
+                "C": "Change consumers' eating habits.",
+                "D": "Keep on improving its products."
+              },
+              "answer": "D",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的PepsiCo和in the future定位到第二段。【精析】推理判断题。定位段第一句后半部分及第二句提到，百事公司声称，现在一包百事薯条的盐含量比一片白面包还少。然而，该公司新发布的十年计划表明，公司认为仍然还有一段漫长的路要走。由此可知，这条路指的是改进产品使其变得更健康，即百事公司在未来十年会继续改进产品，故 答案为D）。【避错】文章在第一段虽然提到了百事公司计划开发饮料和零食，但这并非该公司的宏观计划，不是最优选项，可以排除A)“多投资来开发新零食”。第三段指出，饮料零食业发生了根本性的变化，但这些变化并不足以影响美国创纪录的肥胖率。文章并未提及百事公司的计划是要降低美国的肥胖水平，可以排除B)“降低美国的肥胖水平”。第三段第一句指出，人们饮食习惯的改变，包括气泡饮料消费量的大幅下降，已迫使该行业发生了根本性的变化，但并不能由此推出百事公司的计划是要改变人们的饮食习惯，可以排除C)“改变消费者的饮食习惯”。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位段第一句后半部分及第二句提到，百事公司声称，现在一包百事薯条的盐含量比一片白面包还少。然而，该公司新发布的十年计划表明，公司认为仍然还有一段漫长的路要走。",
+                "locate": "由题干中的PepsiCo和in the future定位到第二段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "文章在第一段虽然提到了百事公司计划开发饮料和零食，但这并非该公司的宏观计划，不是最优选项，可以排除A)“多投资来开发新零食”。第三段指出，饮料零食业发生了根本性的变化，但这些变化并不足以影响美国创纪录的肥胖率。文章并未提及百事公司的计划是要降低美国的肥胖水平，可以排除B)“降低美国的肥胖水平”。第三段第一句指出，人们饮食习惯的改变，包括气泡饮料消费量的大幅下降，已迫使该行业发生了根本性的变化，但并不能由此推出百事公司的计划是要改变人们的饮食习惯，可以排除C)“改变消费者的饮食习惯”"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 53,
+              "stem": "Why does PepsiCo plan to alter its products, according to Indra Nooyi?",
+              "options": {
+                "A": "To ensure the company's future development.",
+                "B": "To adapt to its customers' changed taste.",
+                "C": "To help improve its consumers' lifestyles.",
+                "D": "To break the trade-off in its product design."
+              },
+              "answer": "A",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的Indra Nooyi定位到第四段第一句。【精析】细节辨认题。定位句指出，百事公司董事长英德拉·努伊表示，这项旨在为消费者提供更健康产品的计划对公司的发展很重要。由此可知，百事公司改变产品对于公司的未来发展非常重要。选项 A）中的 ensure the company's future development对应定位句中的was important for the company's growth,故答案为 A)。【避错】百事公司董事长英德拉·努伊并没有提到百事公司改变产品是为了适应客户口味的变化和帮助改善消费者的生活方式，可以排除B)和C）。第五段最后一句指出，百事公司之前不得不牺牲口味才能做到平衡，但现在该公司正在打破这种妥协局面。选项D）“打破其在产品设计方面的妥协局面”是对原文意思的曲解，可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句指出，百事公司董事长英德拉·努伊表示，这项旨在为消费者提供更健康产品的计划对公司的发展很重要。由此可知，百事公司改变产品对于公司的未来发展非常重要。",
+                "locate": "由题干中的Indra Nooyi定位到第四段第一句。",
+                "stemZh": "",
+                "paraphrases": [
+                  {
+                    "source": "was important for the company's growth",
+                    "target": "ensure the company's future development",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "百事公司董事长英德拉·努伊并没有提到百事公司改变产品是为了适应客户口味的变化和帮助改善消费者的生活方式，可以排除B)和C）"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "百事公司董事长英德拉·努伊并没有提到百事公司改变产品是为了适应客户口味的变化和帮助改善消费者的生活方式，可以排除B)和C）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What does Indra Nooyi say about the obesity epidemic?",
+              "options": {
+                "A": "It is mainly caused by overconsumption of snacks.",
+                "B": "It results from high sugar and salt consumption.",
+                "C": "It is attributable to people's changed lifestyles.",
+                "D": "It has a lot to do with longer working hours."
+              },
+              "answer": "C",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的Indra Nooyi和obesity epidemic定位到第四段第二句。【精析】细节辨认题。定位句提到，在肥胖这个问题上，英德拉·努伊指出消费者的生活方式发生了很大的变化，许多人久坐不动的时间更长了，这不仅仅是因为人们要花更多的时间在电脑前办公。由此可知，英德拉·努伊认为美国的肥胖问题主要是因为人们的生活方式发生了改变，故答案为 C)。【避错】英德拉·努伊并没有提及A】“这主要是由对零食的过度食用造成的”和B）“它是摄人高糖、高盐的结果”，可以排除。定位句指出，是人们久坐的习惯等生活方式的改变造成了美国的肥胖问题，而非人们工作时间很长造成了美国的肥胖问题,D)“这与较长的工作时间有很大关系”与原文表述不一致，可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句提到，在肥胖这个问题上，英德拉·努伊指出消费者的生活方式发生了很大的变化，许多人久坐不动的时间更长了，这不仅仅是因为人们要花更多的时间在电脑前办公。由此可知，英德拉·努伊认为美国的肥胖问题主要是因为人们的生活方式发生了改变，故答案为 C)。",
+                "locate": "由题干中的Indra Nooyi和obesity epidemic定位到第四段第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What has PepsiCo been doing to achieve its objective?",
+              "options": {
+                "A": "Studying WHO's guidelines.",
+                "B": "Increasing its research funding.",
+                "C": "Expanding its market overseas.",
+                "D": "Cutting its production costs."
+              },
+              "answer": "B",
+              "evidencePara": 6,
+              "analysis": "【定位】由题干中的 achieve its objective 定位到最后一段第一句。【精析】推理判断题。定位句指出，百事公司没有具体说明计划投入多少资金以实现这一目标。接下来一句指出，该公司首席科学官穆罕默德·可汗博士表示，在过去五年中，百事公司的研发支出增加了一倍，并称该公司“致力于保持投资”。由此可知，为了实现自己的目标，百事公司一直在增加研发经费，故 答案为B）。【避错】文章第六段指出，百事公司的食品和饮料计划是根据世界卫生组织的指导方针制订的，并不能由此推出该公司为了实现自己的目标一直在研究世界卫生组织的指导方针，可以排除A)“研究世界卫生组织的指导方针”。本文并未提及C)“拓展其海外市场”,可以排除。定位句指出，企业无法通过削减成本来增加销售量，选项D)“降低其生产成本”的表述与文章意思矛盾，可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句指出，百事公司没有具体说明计划投入多少资金以实现这一目标。接下来一句指出，该公司首席科学官穆罕默德·可汗博士表示，在过去五年中，百事公司的研发支出增加了一倍，并称该公司“致力于保持投资”。",
+                "locate": "由题干中的 achieve its objective 定位到最后一段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "文章第六段指出，百事公司的食品和饮料计划是根据世界卫生组织的指导方针制订的，并不能由此推出该公司为了实现自己的目标一直在研究世界卫生组织的指导方针，可以排除A)“研究世界卫生组织的指导方针”。本文并未提及C)“拓展其海外市场”,可以排除"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "越来越多的中国人现在的确离不开手机了。他们中的许多人，包括老年人，都使用手机应用程序(apps)保持联系并拓宽朋友圈。他们也用手机购物、查找信息，因为手机便于携带。此外，使用手机应用程序通信比传统电话便宜。然而，这种新趋势导致人们在社交时过度依赖手机。事实上，一些年轻人已经变得十分上瘾，以至于忽视了与家人和朋友面对面的交流。",
+    "referenceEn": "It is a fact that more and more Chinese can hardly do without their mobile phones nowadays. Many of them, including senior citizens, use mobile apps to keep in touch and expand their circle of friends. They also use mobile phones to shop online and search for information because they are portable. What's more, communication through mobile apps costs less than traditional phones. However, this new trend results in the overdependency on mobile phones in social contact. As a matter of fact, some young people have become so addicted to mobile phones that they have neglected the face-to-face communication with their family and friends.",
+    "keyPhrases": [
+      "手边的 handy",
+      "手游 mobile game",
+      "智能手机 smartphone",
+      "手机用户 mobile phone user",
+      "操作系统 operating system",
+      "应用商店 application store",
+      "生产商 manufacturer",
+      "运营商 operator"
+    ],
+    "analysis": "l.翻译第一句时，“的确”对应的表达为really或indeed,也可以将其转译为\"It is a fact that...\"。“离不开......\"可译为 cannot do without...或 can hardly do without....2．翻译第二句时，“老年人”可以译为 the old people,但是更好的译法为the elderly 或 senior citizens。“拓宽朋友圈”的固定表达为 expand their circle of friends.手机便于携带”可以直接译为 because they are portable,也可以将其转译为 because of their port ability。4．翻译第四句时，“使用手机应用程序通信比传统电话便宜”需要处理为比较级结构。翻译时可处理为两个动名词词组的比较,译为 using mobile apps to communicate is cheaper than using traditional phones; 也可以将其转化为两个名词词组的比较，译为 communication through mobile apps costs less than traditional phones.5.翻译第五句时，“过度依赖手机”可以翻译为 rely too much on mobile phones，也可以用overdependency来表示“过度依赖”，这样翻译更加简洁。此处需要注意的是，over-这个前缀放在名词、动词、形容词前表示“过多，过度”，如overemphasis（过分强调）、overdraw（透支）和overcautious（过于谨慎的）。6.第六句中的“上瘾”是指对手机上瘾，翻译时可采用增译法，译为become so addicted to mobile phones。英语中的 neglect、ignore 和overlook都可以表达“忽视”的意思，但此处选用neglect最合适，表示to pay too little attention to sth. ."
+  }
+}

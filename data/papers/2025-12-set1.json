@@ -1,0 +1,1815 @@
+{
+  "id": "2025-12-set1",
+  "title": "2025年12月英语四级真题（第1套）",
+  "year": 2025,
+  "month": 12,
+  "set": 1,
+  "audioPath": "audio/2025-12-set1.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "Suppose the student union of your university is collecting opinions on improving its work far the coming year. You are now to write a response by suggesting how it can better enrich student life. You will have 30 minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "Enriching Student Life: A Proposal for the Coming Year To further enrich campus life in the coming year, I propose that the Student Union should adopt a more diversified and student-driven approach by focusing on two key areas: supporting niche interests and enhancing pre-professional development.\n\nFirstly, beyond large-scale events, the Union should facilitate the formation of micro-communities for niche hobbies--such as robotics, film-making, or philosophy reading groups-—-by providing small grants and promotional support. All of these can empower students to explore personal passions deeply. Secondly, while career fairs are useful, structured mentorship programs connecting students with alumni in specific industries would offer more targeted guidance. Additionally, organizing regular, small-scale skill workshops, especially on data visualization or public speaking would provide practical value.\n\nBy shifting some focus from general activities to tailored communities and skill-building, the Union will be able to create a more inclusive and impactful campus experience, helping every student to grow in both personal and professional dimensions.",
+    "sampleTranslation": "丰富学生生活：新年工作建议即建议学生会采取“多元化+学生主导”的方针，并明确指出应从“支持小众兴趣”与“加强职前能力发展”两方面着手，完成全文布局。志，平行推进两个分论点。每个分论点均遵循“指出现状不足一→提出具体建议一阐明预期价值”的递进逻辑。第一个分论点先指出除大型活动外，小众兴趣活动的不足，进而建议支持“微社群”并提供“小额资助与宣传”，最后点明其“能让学生深入探索个人热爱的事物”的价值。第二个分论点则通过与招聘会的对比，突出“结构化导师项目”与“技能研讨会”两项更精准有效的建议。升华至学生全面成长的普遍意义，简洁有力地回扣了“丰富校园生活”的主题。\n\n为进一步丰富来年的校园生活，我建议学生会应采取更加多元化、以学生为主导的工作方针，重点聚焦于两个核心领域：支持小众兴趣与加强职前能力发展。\n\n首先，除大型活动之外，学生会应推动机器人制作小组、电影创作小组、哲学读书会等小众爱好微社群的组建，并为其提供小额资助和宣传支持。这些都能让学生深入探索个人热爱的事物。其次，虽然招聘会确有作用，但建立连接学生与特定行业校友的结构化导师项目，将能提供更具针对性的指导。此外，定期组织小规模技能研讨会，尤其是有关数据可视化或公共演讲的研讨会，可以提供实用价值。\n\n通过将部分重心从泛化活动转向定制化社群构建与技能培养，学生会便能打造一个更具包容性且富有影",
+    "scoringPoints": [
+      "作文要求考生就学生会如何丰富学生生活提出建议，需紧扣三个要点：写作对象明确为学生会的年度工作改进",
+      "内容要求须提供切实可行、有创新性的举措，如优化活动形式、拓展服务领域或完善反馈机制等",
+      "论述结构应包含清晰的问题分析、分点建议及预期效果",
+      "全文需在有限篇幅内体现建议的针对性、可操作性及其对学生生活的实际价值，避免空泛议论"
+    ],
+    "usefulExpressions": [
+      "adopt 采用，采取",
+      "diversified 多元化的",
+      "student-driven 以学生为主导的",
+      "niche interests 小众兴趣",
+      "facilitate 促进",
+      "philosophy 哲学",
+      "promotional support 宣传支持 providepracticalvalue提供实用价值",
+      "empower 使能够 tailored定制的",
+      "structured 结构化的 inclusive包容广阔的",
+      "alumni 校友 dimension维度"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end o f each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              142.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A terrified cat has survived a five-mile round trip under the engine cover of a car on a school run. The black cat was found curled up under the engine cover of David King's car when he decided to do an oil check after dropping his grandson off at school in Kent. Mr. King's wife said her husband had come running in\" and was \"shouting for me to come have a look\" \"We weren't even sure it was alive. So I gently pushed it with a stick to check it was breathing and saw it was a terrified little cat. It reversed even further into the engine and was stuck. I tried to reach it but it was too far down and there wasn't any way I could get it out.\" Following a rescue by UK charity Cats Protection, the 4-year-old cat was later reunited with its owner, Mr. King's neighbour.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "Where was the black catfound?",
+                "options": {
+                  "A": "At the gate of a grade school in Kent.",
+                  "B": "Under the engine cover of a man's car.",
+                  "C": "Inside the car of David King's neighbour.",
+                  "D": "Outside the office of a charity foundation."
+                },
+                "answer": "B",
+                "analysis": "新闻开头部分明确指出，这只黑猫被发现蜷缩在大卫·金的汽车引擎盖下。因此，【避错】选项B是正确答案。其余三个选项均是根据新闻细节捏造的干扰信息，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻开头部分明确指出，这只黑猫被发现蜷缩在大卫·金的汽车引擎盖下。因此，",
+                  "locate": "听力原文开头",
+                  "stemZh": "那只黑猫是在哪里被发现的？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What do we learn about the cat at the end of the news report?",
+                "options": {
+                  "A": "It got reunited with its owner.",
+                  "B": "It was injured during the rescue.",
+                  "C": "It was placed in the care of a UK charity.",
+                  "D": "It became a pet of Mr. King's grandson."
+                },
+                "answer": "A",
+                "analysis": "新闻最后明确指出，经过英国慈善机构“猫咪保护”组织的救援后，这只4岁的猫后来与它的主人——金先生的邻居——团聚了。因此，【避错】选项A是正确答案。其余三项新闻中并未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻最后明确指出，经过英国慈善机构“猫咪保护”组织的救援后，这只4岁的猫后来与它的主人——金先生的邻居——团聚了。因此，",
+                  "locate": "听力原文细节处",
+                  "stemZh": "从新闻报道的结尾，我们了解到关于这只猫的什么信息？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              142.8,
+              251.0
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "In less than a month, the Special Olympic Spring Games will make a return to Fayetteville. The games are Kowalczyk says he's excited that athletes will get a chance to come back and demonstrate their abilities. Organizers expect about 100 athletes will come out to compete in Fayetteville. They will have a variety of events to choose from including running, throwing and jumping. There will also be a fun tent for children. Kowalczyk said it's rewarding to see athletes with special needs triumph in the games.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "For anyone who wants to help make this year's games a massive success, there are still opportunities to volunteer for Fayetteville's Special Olympics. Organizers encourage them to visit the Games' website to sign up.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What will Fayettevillewitness in less than a month?",
+                "options": {
+                  "A": "The reunion of this year's Olympic gold medalists.",
+                  "B": "The opening of the Special Olympics Spring Games.",
+                  "C": "The first important political event in the next five years.",
+                  "D": "The 100th anniversary celebration of Methodist University."
+                },
+                "answer": "B",
+                "analysis": "新闻开头明确指出，不到一个月后，特殊奥林匹克春季运动会将重返费耶特维尔。因此，【避错】选项B是正确答案。其余三项新闻中并未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻开头明确指出，不到一个月后，特殊奥林匹克春季运动会将重返费耶特维尔。因此，",
+                  "locate": "听力原文开头",
+                  "stemZh": "费耶特维尔将在不到一个月后迎来什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "WhatdidBenjaminKowalczyk say is rewarding to see?",
+                "options": {
+                  "A": "Volunteers visit the Games' website to sign up.",
+                  "B": "Children play in a fun tent and enjoy themselves fully.",
+                  "C": "Organizers devote their time and energy to the Games.",
+                  "D": "Athletes with special needs triumph in the Games."
+                },
+                "answer": "D",
+                "analysis": "新闻中间部分明确提到，科瓦尔奇克称，看到有特殊需求的运动员在赛事中获胜是一件很有意义的事。因此，【避错】选项D是正确答案。选项A是主办方对志愿者的倡议，但不是科瓦尔奇克直接表达有“意义”的内容，故排除A。新闻中指出，赛事现场还将为儿童设立趣味帐篷，这是赛事的配套安排，并非科瓦尔奇克所称的有意义的事情，故排除B。选项C虽为常识，但科瓦尔奇克并未明确提及，也排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻中间部分明确提到，科瓦尔奇克称，看到有特殊需求的运动员在赛事中获胜是一件很有意义的事。因此，",
+                  "locate": "听力原文细节处",
+                  "stemZh": "本杰明·科瓦尔奇克称看到什么是很有意义的？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "选项D是正确答案。选项A是主办方对志愿者的倡议，但不是科瓦尔奇克直接表达有“意义”的内容，故排除A"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "与原文相反",
+                      "reason": "新闻中指出，赛事现场还将为儿童设立趣味帐篷，这是赛事的配套安排，并非科瓦尔奇克所称的有意义的事情，故排除B"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              251.0,
+              394.6
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A German supermarket has been ordered to destroy its chocolate rabbits after it lost a court battle with the Swiss chocolate manufacturer. The Swiss firm had argued its gold-wrapped chocolate rabbit deserved copyright protection from a similar product sold by the budget supermarket.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Switzerland's highest court agreed and overturned a ruling last year by the country's commercial court that had sided with the supermarket. It ordered that all the imitation rabbits be destroyed, but suggested the chocolate needn't be wasted. It could be melted for use in other products. It said even though there are some differences between the two products, there was still the possibility of confusion for consumers. The Swiss manufacturer's rabbit has a red bow and bell, while the German supermarket's has a green bow and bell. The color of the wrapper is similar as are the illustrations of the features.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The chocolate company has been to court before to protect its popular chocolate treat. Last year, a German federal court said the shade of the gold wrapping was also protected.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What has the German supermarket been ordered to do?",
+                "options": {
+                  "A": "Compensate for the Swiss manufacturer's loss.",
+                  "B": "Change the wrapping of its commodities.",
+                  "C": "Destroy its imitation chocolate rabbits.",
+                  "D": "Defend itself in the country's commercial court."
+                },
+                "answer": "C",
+                "analysis": "解?C)销毁其仿制的巧克力兔子。D)在该国商事法庭上为自己辩护新闻开头明确指出，一家德国超市被勒令销毁其生产的巧克力兔子。因此，【避错】选项C是正确答案。选项D中的“该国商事法庭”是新闻中细节，而非法院的要求。其余两个选项在新闻中均未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：解?C)销毁其仿制的巧克力兔子。D)在该国商事法庭上为自己辩护新闻开头明确指出，一家德国超市被勒令销毁其生产的巧克力兔子。",
+                  "locate": "听力原文开头",
+                  "stemZh": "德国超市被勒令做什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What did Switzerland's highest court suggest about the chocolate in question?",
+                "options": {
+                  "A": "It could be reused in other products.",
+                  "B": "It could be resold cheaper to avoid waste.",
+                  "C": "It could be reshaped into animals other than rabbits.",
+                  "D": "It could be rewrapped and sold by the budget supermarket."
+                },
+                "answer": "A",
+                "analysis": "新闻中间部分明确提到，法院下令销毁所有仿制免子，但建议巧克力不必被浪费，可以融化后用于生产其他产品。这与选项A的意思一致，故A为正确答案。【避错】其他三个选项在新闻中均未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻中间部分明确提到，法院下令销毁所有仿制免子，但建议巧克力不必被浪费，可以融化后用于生产其他产品。这与选项A的意思一致，故A为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "瑞士最高法院对于涉事巧克力提出了什么建议？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "Why did Switzerland's highest court overturn the commercial court's ruling?",
+                "options": {
+                  "A": "To be fair to the German supermarkets.",
+                  "B": "To protect chocolate retailers5 interests.",
+                  "C": "To prevent consumers5 possible confusion.",
+                  "D": "To boost the growth of the chocolate industry. • 2025年12月四级真题(第一套)•"
+                },
+                "answer": "C",
+                "analysis": "新闻中间部分首先指出瑞士最高法院的裁决，之后并给出裁决依据：法院表示，尽管两种产品存在——些差异，但仍可能会让消费者混淆。因此，【避错】选项C是正确答案。其他三个选项在新闻中均未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻中间部分首先指出瑞士最高法院的裁决，之后并给出裁决依据：法院表示，尽管两种产品存在——些差异，但仍可能会让消费者混淆。因此，",
+                  "locate": "听力原文细节处",
+                  "stemZh": "瑞士最高法院为何推翻商事法院的裁决？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B)f C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              394.6,
+              599.8
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Can you please hand me that book over there? It has instructions for making a winter bean salad. My sister's boyfriend is coming over for dinner. He's vegetarian, so I need to make a lot of vegetable dishes.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "He only eats vegetables? No meat? That doesn't sound like a very balanced diet. How can he get enough protein? What does he do to strengthen his muscles and all that?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Apparently that's no problem. He's explained this to me when we first met. He eats a variety of different vegetables and nuts, especially those with high amounts of protein.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "It sounds a bit difficult, but he's done his research, I suppose. What's his reasoning for being vegetarian? Is it his religion, health condition or lifestyle?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "He's an animal activist. He's always been very sensitive and sympathizes with animals. He's even written to his state senator about the torture of dolphins in sea parks. He says that keeping animals in zoos and parks causes them great distress.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "That's a little gloomy, but I can understand that to a point. Not all zoos and animal parks have the most favorable conditions, but without them, it just wouldn't be feasible to learn about animals and their environments. Besides, I don't think I could ever give up a good hot dog at a baseball game. group.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "What does the man request the woman to do?",
+                "options": {
+                  "A": "Pass a book to him.",
+                  "B": "Make a vegetable dish.",
+                  "C": "Return the handbook to him.",
+                  "D": "Meet his sister's boyfriend."
+                },
+                "answer": "A",
+                "analysis": "在对话开头，男士直接提出请求“你能把那边那本书递给我吗？”，由此可知，【避错】A项与原文对应，所以答案是A项。B项是男士自己要做的事，并非请求女士做的事，故排除；在对话中并未提及归还手册，故排除C项；D项是对话的背景信息，而非男士当下对女士提出的要求，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：在对话开头，男士直接提出请求“你能把那边那本书递给我吗？”，由此可知，",
+                  "locate": "听力原文开头",
+                  "stemZh": "男士请求女士做什么?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "在对话中并未提及归还手册，故排除C项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "与原文相反",
+                      "reason": "D项是对话的背景信息，而非男士当下对女士提出的要求，故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "What does the woman say about eating vegetables only?",
+                "options": {
+                  "A": "It doesn't sound practical for her.",
+                  "B": "It would do harm to one's muscles.",
+                  "C": "It would reduce one's protein intake.",
+                  "D": "It doesn't seem to be a balanced diet."
+                },
+                "answer": "D",
+                "analysis": "男士提到他姐姐的男朋友是素食者时，女士表示，只吃蔬菜不吃肉，听起来不像是很均衡的饮食，所以答案是D项。女士后面确实表示“这听起来有点难以做到”，但这是在男士解释了素食者如何获取蛋白质之后说的，不是对只吃蔬菜的直接评价，所以【避错】A项不是该问题的直接回应，故排除；女士只是疑惑素食者如何增强肌肉，并未说只吃蔬菜会对人的肌肉造成损害，故排除B项；C项只是一个惯性推断，原文中女士并没有给出这个定论，只是表达了自己的疑问“他怎么能摄人足够的蛋白质呢？”，因此C项的表述不准确，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：男士提到他姐姐的男朋友是素食者时，女士表示，只吃蔬菜不吃肉，听起来不像是很均衡的饮食，所以答案是D项。女士后面确实表示“这听起来有点难以做到”，但这是在男士解释了素食者如何获取蛋白质之后说的，不是对只吃蔬菜的直接评价，所以",
+                  "locate": "听力原文细节处",
+                  "stemZh": "女士对只吃蔬菜有什么看法？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "A项不是该问题的直接回应，故排除"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "片面/答非所问",
+                      "reason": "女士只是疑惑素食者如何增强肌肉，并未说只吃蔬菜会对人的肌肉造成损害，故排除B项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "片面/答非所问",
+                      "reason": "C项只是一个惯性推断，原文中女士并没有给出这个定论，只是表达了自己的疑问“他怎么能摄人足够的蛋白质呢？”，因此C项的表述不准确，故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "Why does the boyfriend of the man's sister choose to be a vegetarian?",
+                "options": {
+                  "A": "To improve his health.",
+                  "B": "To protect animal rights.",
+                  "C": "To stick to his religious belief.",
+                  "D": "To follow a trendy lifestyle."
+                },
+                "answer": "B",
+                "analysis": "对话中，男士解释了姐姐男朋友成为素食者的原因：他是一名动物保护活动人士，后续补充的“同情动物，反对虐待海豚”均是保护动物的具体表现，核心动机是保护动物权益，所以答案是B项。A项的健康原因、C项的宗教信仰和D项的时的生活方式，均与对话中提到的动物保护动机不符，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：对话中，男士解释了姐姐男朋友成为素食者的原因：他是一名动物保护活动人士，后续补充的“同情动物，反对虐待海豚”均是保护动物的具体表现，核心动机是保护动物权益，所以答案是B项。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "男士姐姐的男朋友为什么选择成为素食者？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "On what point does the man agree with the woman at the end of the conversation?",
+                "options": {
+                  "A": "The torture and distress dolphins suffer in parks.",
+                  "B": "The urgency of joining an animal rights group.",
+                  "C": "The gloomy environments animals are kept in.",
+                  "D": "The necessity of having zoos and eating meat."
+                },
+                "answer": "D",
+                "analysis": "在对话结尾，女士表示虽然她能在某种程度上理解男士姐姐男朋友的说法，但她认为动物园和动物主题公园的存在有其必要性（让人们了解动物及其生存环境），且表示自己“永远无法放弃看棒球比赛时的美味热狗”，男士回应自己同意女士的看法，可见两人认同“设立动物园和吃肉的必要性”，因此答案是D项。A项是男士姐姐男朋友的观点，并非两人的共识，故排除；B项内容在对话中并未提及，故排除；只有女士说并非所有的动物园和动物主题公园都有最理想的条件，这并非两人的一致看法，故【避错】排除C项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：在对话结尾，女士表示虽然她能在某种程度上理解男士姐姐男朋友的说法，但她认为动物园和动物主题公园的存在有其必要性（让人们了解动物及其生存环境），且表示自己“永远无法放弃看棒球比赛时的美味热狗”，男士回应自己同意女士的看法，可见两人认同“设立动物园和吃肉的必要性”，因此答案是D项。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "在对话结尾，男士在哪个观点上和女士达成了一致？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "C",
+                      "tag": "干扰项",
+                      "reason": "排除C项"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              599.8,
+              786.0
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Did you see that television program on air travel last night?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Yes. The part about overcoming jet lag was interesting. I was surprised that the expert recommended not eating for the entire journey and avoiding sleeping on the plane.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "I was too. As I read an article on the subject in the past that suggested the opposite, it claimed that it was important not to miss meals and that taking a nap on the plane was the best way to adjust to a new time zone.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Well, the expert on the show did cite research supporting her recommendations. So I guess I'll give it a try next time I fly a long distance. Jet lag is a big problem for me and has been for the last few years, even though I never suffered from it before.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Well, she did say that jet lag often becomes more of a problem after forty. So I guess I'm lucky that I can still adjust to different time zones well. My problem is I'm afraid to fly.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Oh, I didn't know that. Actually my mother is terrified of airplanes to the point where she can't even fly. So our family vacations were always by car or train.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "I am not.as bad as that. I just get anxious before I fly and feel nervous the whole time we're in the air, which is why I was hoping the television program would cover that topic more than it did.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Yeah. That segment was too brief, especially as so many people have that problem. She said twenty percent of people are afraid to fly.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Actually, it was a quarter of people. So the problem really is widespread and deserves attention.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "WhatpartoftheTVprogramdoesthemansaywasinteresting?",
+                "options": {
+                  "A": "The part about not eating on board the plane.",
+                  "B": "The part about air travel in the past.",
+                  "C": "The part about getting over jetlag.",
+                  "D": "The part about avoiding sleeping on the plane."
+                },
+                "answer": "C",
+                "analysis": "对话开头，女士询问男士是否观看了昨晚关于航空旅行的电视节目，男士表示节目中关于克服时差的那部分挺有意思的，所以答案是C项。A项中的“飞机上不能进食”和D项中的“不要在飞机上睡觉”是专家针对克服时差提出的建议，并非男士认为有趣的部分，故均排除；B项中的“过去的航空旅行”在对话中未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话开头，女士询问男士是否观看了昨晚关于航空旅行的电视节目，男士表示节目中关于克服时差的那部分挺有意思的，所以答案是C项。",
+                  "locate": "听力原文开头",
+                  "stemZh": "男士说电视节目中的哪个部分很有趣？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What does the man say he will do next time he flies along distance?",
+                "options": {
+                  "A": "Try following the advice given by the expert on the show.",
+                  "B": "Concentrate on reading articles recommended by experts.",
+                  "C": "Have meals as usual to stay away from hunger.",
+                  "D": "Take a nap to adjust to a new time zone."
+                },
+                "answer": "A",
+                "analysis": "在对话中，男士提到节目中的专家引用了相关研究来支持她的建议，因此他想在下次长途飞行时尝试遵循这些建议，所以答案是A项。B项中的“专注阅读专家推荐的文章”为干扰信息，对话中仅提及女士曾读过相反观点的文章，与男士无关，故排除；C项中的“像往常一样吃饭以免挨饿”和D项中的“小睡一会儿来适应新时区”是女士之前读过的一篇文章中的相反观点，并非男士打算遵循的建议，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：在对话中，男士提到节目中的专家引用了相关研究来支持她的建议，因此他想在下次长途飞行时尝试遵循这些建议，所以答案是A项。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "男士说他下次长途飞行时会做什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "Whydoesthe woman think sheis lucky?",
+                "options": {
+                  "A": "She has been well treated when traveling.",
+                  "B": "She does not have to worry about jetlag.",
+                  "C": "She can spend a lot of time vacationing.",
+                  "D": "She does not have any problem flying."
+                },
+                "answer": "B",
+                "analysis": "【解析】在对话中，女士提到专家说人过了四十岁，时差反应往往会变得更严重，所以她觉得自己挺幸运的，因为她现在还能很好地适应不同的时区，即她不用为倒时差发愁，所以答案是B项。A项和C项的内容在对话中未提及，故均排除；D项与女士在对话中提到的“害怕坐飞机”矛盾，故也排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：在对话中，女士提到专家说人过了四十岁，时差反应往往会变得更严重，所以她觉得自己挺幸运的，因为她现在还能很好地适应不同的时区，即她不用为倒时差发愁，所以答案是B项。A项和C项的内容在对话中未提及，故均排除；D项与女士在对话中提到的“害怕坐飞机”矛盾，故也排除。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "女士为什么认为自己很幸运？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "Why does the woman think the problem of being afraid to fly deserves attention?",
+                "options": {
+                  "A": "It affects twenty-five percent of people.",
+                  "B": "It has long been ignored by many experts.",
+                  "C": "It impacts female travelers more seriously.",
+                  "D": "It has caused heavy losses to many airlines."
+                },
+                "answer": "A",
+                "analysis": "在对话末尾，男士提到专家说20%的人害怕飞行，女士纠正其实是四分之一的人，即25%，并强调这个问题很普遍，值得重视，所以答案是A项。B、C、D三项在对话中无相关表述，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：在对话末尾，男士提到专家说20%的人害怕飞行，女士纠正其实是四分之一的人，即25%，并强调这个问题很普遍，值得重视，所以答案是A项。B、C、D三项在对话中无相关表述，故均排除。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "女士为什么认为害怕坐飞机这个问题值得关注？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B)f C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              786.0,
+              986.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "The most common question I'm asked always centers around how to get started in user experience design, to which my response is always that nothing can substitute real-world experience. Building the skills required of a user experience designer takes time, patience and commitment. Higher education is a great way to equip yourself with some core skills, but it will not prepare you for actual challenges you'll face with clients' work. In other words, being proficient with a design tool and a few methods doesn't make you a user experience designer. There simply isn't a one-size-fits-all process. Being effective requires adaptability-something you don't really learn in school, much less in a 6-month training camp. It's gained through experience on the job and learning what's appropriate given the needs of the project.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "I found my way to user experience through graphic design, and slowly over many different roles and experiences that led me to become a user experience designer. It took time and commitment to continue to pursue roles within nothing can substitute real-world experience. You can start anywhere as long as you know your end goal and you commit to actively pursuing opportunities to learn and grow along the way.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "",
+                "options": {
+                  "A": "Learning from skilled designers.",
+                  "B": "Joining a 6-month training camp.",
+                  "C": "Obtaining real-world experience.",
+                  "D": "Anticipating actual challenges."
+                },
+                "answer": "C",
+                "analysis": "文章开头提到，说话者最常被问到的问题是如何入门用户体验设计，而他的回应是“没有什么能替代实战经验”。选项C与文章表述一致，因此为正确答案。【避错】A项原文未提及，B项与原文“远非6个月训练营能学到核心能力”相悖，D项“预判实际挑战”并非入门方式，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：文章开头提到，说话者最常被问到的问题是如何入门用户体验设计，而他的回应是“没有什么能替代实战经验”。选项C与文章表述一致，因此为正确答案。",
+                  "locate": "听力原文开头",
+                  "stemZh": "说话者认为入门用户体验设计的最佳方式是什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "A项原文未提及，B项与原文“远非6个月训练营能学到核心能力”相悖，D项“预判实际挑战”并非入门方式，故均排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What does the speaker say being effective requires?",
+                "options": {
+                  "A": "Core skills.",
+                  "B": "Higher education.",
+                  "C": "Capability.",
+                  "D": "Adaptability. • 2025年12月四级真题(第一套)­"
+                },
+                "answer": "D",
+                "analysis": "文章中间提到，要想高效工作，就需要具备适应性——这是你在学校里学不到的东西。选项D与文章内容的关键；B项“高等教育”是获取核心技能的途径，而非高效工作的必备条件；C项“能力”表述过于宽泛，未明确具体所指，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：文章中间提到，要想高效工作，就需要具备适应性——这是你在学校里学不到的东西。选项D与文章内容的关键；B项“高等教育”是获取核心技能的途径，而非高效工作的必备条件；C项“能力”表述过于宽泛，未明确具体所指，故均排除。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "说话者表示，要想高效工作需要具备什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What can people do as long as they know their end goal and strive for it?",
+                "options": {
+                  "A": "Face challenges.",
+                  "B": "Start anywhere.",
+                  "C": "Pursue roles in teams.",
+                  "D": "Follow their own path."
+                },
+                "answer": "B",
+                "analysis": "文章结尾提到，只要你明确自己的最终目标，并致力于在过程中积极寻求学习和成长的机会，你从任何地方起步都无妨。题干中“为之努力”与原文“致力于积极寻求学习和成长的机会”为同义替换。选项B与文章内容一致，因此为正确答案。【避错】选项A“面对挑战”是成长过程中会伴随的情况；C项“寻求团队中的岗位”是说话者个人的成长路径，并非普遍结论；D项“走自己的路”原文并未提及，说话者只是提到他不认为自己的道路是唯一的，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：文章结尾提到，只要你明确自己的最终目标，并致力于在过程中积极寻求学习和成长的机会，你从任何地方起步都无妨。题干中“为之努力”与原文“致力于积极寻求学习和成长的机会”为同义替换。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "只要明确自己的最终目标并为之努力，人们可以做什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "C",
+                      "tag": "与原文相反",
+                      "reason": "C项“寻求团队中的岗位”是说话者个人的成长路径，并非普遍结论"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "D项“走自己的路”原文并未提及，说话者只是提到他不认为自己的道路是唯一的，故均排除"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              986.3,
+              1166.0
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "When planning for this year, our principal asked what needed to change to engage students more in their learning. I responded in a whisper \"flexible seating\", thinking about our then-current classroom. It had rows of desks with blue chairs and nameplates reminding each student where they should be sitting. This began a journey to transform our practice and challenge the ways of learning for a group of Year 6 students learning environment. It is a shift in practice from being teacher-focused to student-focused learning. For us, flexible seating has meant removing most of the traditional chairs and desks and introducing a variety of different seating options to promote student engagement. The use of rows and their minimal adaptations to \"U\" shape were traditionally intended to maximize on-task behavior and reduce distraction from the teacher. Teachers tend to still use this format because of either the need to control students or the belief that the teacher is the most important person in the room. Now our students have a range of different seating options, including a floor desk, couches, stools, bean bags, and the traditional desk-and-chair.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19,
+                  20
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "From our experience so far, flexible seating enhances student ownership of space and engagement in learning, while reducing rates of student disengagement and disciplinary actions. It is a win for all concerned.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "Why did the school principal ask what needed to change?",
+                "options": {
+                  "A": "To allow students more freedom in their academic work.",
+                  "B": "To enable teachers to interact more with their students.",
+                  "C": "To engage students more in their learning.",
+                  "D": "To respond actively to students' requests."
+                },
+                "answer": "C",
+                "analysis": "文章首句提到，校长问我需要做出哪些改变才能让学生更多地投入到学习中。选项C与文章表述一致，因此为正确答案。【避错】其他三项均与原文不符，A项与B项原文未提及，D项“积极回应学生需求”与原文“校长主动询问变革方向”不符，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：文章首句提到，校长问我需要做出哪些改变才能让学生更多地投入到学习中。选项C与文章表述一致，因此为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "校长为什么询问需要做出哪些改变？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "其他三项均与原文不符，A项与B项原文未提及，D项“积极回应学生需求”与原文“校长主动询问变革方向”不符，故均排除"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "其他三项均与原文不符，A项与B项原文未提及，D项“积极回应学生需求”与原文“校长主动询问变革方向”不符，故均排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "其他三项均与原文不符，A项与B项原文未提及，D项“积极回应学生需求”与原文“校长主动询问变革方向”不符，故均排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What has flexible seatingmeant atthe speaker's school?",
+                "options": {
+                  "A": "Rearranging most traditional chairs and desks.",
+                  "B": "Adopting a variety of different seating options.",
+                  "C": "Shifting from traditional teaching to task-based learning.",
+                  "D": "Using new furniture to create a comfortable environment."
+                },
+                "answer": "B",
+                "analysis": "？文章中提到，对我们来说，灵活座位意味着移除大部分传统的桌椅，引入各种不同的座位选择方案，以提高学生的参与度。下文又提到，现在学生有了多种座位选择，包括地板桌、沙发、高脚凳、豆袋椅，以及传统桌椅。选项B与文章内容一致，因此为正确答案。A项“重新摆放大部分传统桌椅”与原文“移除大部分传统的桌椅”相矛盾，故排除；C项中的task-based learning（任务型学习）在原文中没有相关依据，故排除；D项“使用新桌椅创造舒适的环境”的说法不够准确，原文强调学生有多种座位选择（包括仍选择传统桌椅），而不是一味使用新桌椅，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：？文章中提到，对我们来说，灵活座位意味着移除大部分传统的桌椅，引入各种不同的座位选择方案，以提高学生的参与度。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "在说话者所在的学校，灵活座位意味着什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What has flexible seating brought about at the speaker's school?",
+                "options": {
+                  "A": "A change to teachers5 opinion of their students.",
+                  "B": "A harmonious relationship among its students.",
+                  "C": "A strengthened effect of its discipline.",
+                  "D": "A win for all people involved."
+                },
+                "answer": "D",
+                "analysis": "？文章最后总结道，这对所有相关人员而言，都是一项两全其美之举。选项D与文章内容一致，因此为正确答案。A项与B项在原文中无对应信息，C项“纪律效果的增强”与原文“降低了纪律处分的次数”不符，因为降低违纪处分可能出于两种原因，一是违纪现象少了，二是学校的纪律要求放宽了，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：？文章最后总结道，这对所有相关人员而言，都是一项两全其美之举。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "在说话者所在的学校，灵活座位带来了哪些变化？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1166.0,
+              1378.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Dozens of British students arriving for their first day of school on Tuesday were sent home over their shoes. About 3O students were turned away from Tavern High School in Norfolk, England. Headteacher Dr. Roger Harris confirmed that this was due to a change in the school's uniform policy. Harris, who became headteacher this year, said he notified parents of the updated rules in an email in June. The price of school uniforms can spark panic among families struggling with a high cost of living. Nearly all British schools have uniforms. They cost parents an average of 337 per year for each secondary school child. According to the new rules, students of Tavern are required to wear smart black shoes appropriate for the workplace. Harris held that strengthened rules around school uniforms improved student outcomes and behavior.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23,
+                  24
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "But for some parents, the school's restrictions are an unnecessary burden. As annual inflation climbs over 10 July 2022—the largest jump since 2016, soaring energy bills have made things worse. Lucinda May, mom of a Tavern student said that she had to ask her parents for f65 to buy her child the correct pair of shoes. May said that the school's uniform policy showed the lack of regard for parents dealing with the high cost of living",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "Why were dozens of British students sent home on Tuesday?",
+                "options": {
+                  "A": "They arrived late for their first day of school.",
+                  "B": "They weren't informed of the schooFs updated rules.",
+                  "C": "They answered their headteacher's email in an impolite way.",
+                  "D": "They didn't wear the shoes required by the schooFs new policy."
+                },
+                "answer": "D",
+                "analysis": "文章开头提到，周二，数十名英国学生在开学第一天就因鞋子问题被遣返回家，随后进一步说明“原因是学校校服政策发生变更”以及新政策要求学生“穿着款式得体的黑色鞋子”。选项D与文章内容一致，因此为正确答案。【避错】其他三项均与原文不符，A项“迟到”原文未提及，B项与原文“校长已于6月通过邮件告知家长”相悖，C项“不礼貌回复邮件”未提及，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：文章开头提到，周二，数十名英国学生在开学第一天就因鞋子问题被遣返回家，随后进一步说明“原因是学校校服政策发生变更”以及新政策要求学生“穿着款式得体的黑色鞋子”。选项D与文章内容一致，因此为正确答案。",
+                  "locate": "听力原文开头",
+                  "stemZh": "周二，数十名英国学生为什么被遣返回家？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "其他三项均与原文不符，A项“迟到”原文未提及，B项与原文“校长已于6月通过邮件告知家长”相悖，C项“不礼貌回复邮件”未提及，故均排除"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "其他三项均与原文不符，A项“迟到”原文未提及，B项与原文“校长已于6月通过邮件告知家长”相悖，C项“不礼貌回复邮件”未提及，故均排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "其他三项均与原文不符，A项“迟到”原文未提及，B项与原文“校长已于6月通过邮件告知家长”相悖，C项“不礼貌回复邮件”未提及，故均排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "",
+                "options": {
+                  "A": "Panic.",
+                  "B": "Anger.",
+                  "C": "Disputes.",
+                  "D": "Riots."
+                },
+                "answer": "A",
+                "analysis": "文章中明确指出，校服的价格可能会让那些在高生活成本中艰难度日的家庭感到恐慌，题干中“经济困难的家庭”与原文“在高生活成本中艰难度日的家庭”为同义替换。选项A与文章表述一致，因此为正确答案。【避错】其他三项原文均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：文章中明确指出，校服的价格可能会让那些在高生活成本中艰难度日的家庭感到恐慌，题干中“经济困难的家庭”与原文“在高生活成本中艰难度日的家庭”为同义替换。选项A与文章表述一致，因此为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "校服的价格会让经济困难的家庭产生什么情绪？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "Whatdid the head teacher think of theschool'snewuniformrules?",
+                "options": {
+                  "A": "They rendered the school unique in the district.",
+                  "B": "They enhanced the positive image of the school.",
+                  "C": "They improved student behavior and performance.",
+                  "D": "They strengthened the school's discipline and order."
+                },
+                "answer": "C",
+                "analysis": "文章提到，哈里斯认为，加强校服相关规定能改善学生的表现和行为。选项C与文章内容一致，因此为正确答案。【避错】其他三项原文均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：文章提到，哈里斯认为，加强校服相关规定能改善学生的表现和行为。选项C与文章内容一致，因此为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "校长如何看待学校的新校服规定？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What did Lucinda May have to do to buy her child the correct pair of shoes?",
+                "options": {
+                  "A": "Tighten her monthly budget.",
+                  "B": "Turn to her parents for help.",
+                  "C": "Borrow £65 from her friend.",
+                  "D": "Postpone paying her other bills."
+                },
+                "answer": "B",
+                "analysis": "文章末尾提到，露辛达·梅说为了给孩子买一双符合要求的鞋子，她不得不向自己的父母索要了65英镑。选项B与文章内容相符，因此为正确答案。【避错】其他三项均与原文不符，A项、D项原文未提及，C项“向朋友借钱”与原文“向父母求助”相，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：文章末尾提到，露辛达·梅说为了给孩子买一双符合要求的鞋子，她不得不向自己的父母索要了65英镑。选项B与文章内容相符，因此为正确答案。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "露辛达·梅为了给孩子买一双符合要求的鞋子不得不做什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "其他三项均与原文不符，A项、D项原文未提及，C项“向朋友借钱”与原文“向父母求助”相，故均排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "其他三项均与原文不符，A项、D项原文未提及，C项“向朋友借钱”与原文“向父母求助”相，故均排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "其他三项均与原文不符，A项、D项原文未提及，C项“向朋友借钱”与原文“向父母求助”相，故均排除"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "• 2025年12月四级真题(第一套)・\n\nPeople tend to want as many choices as possible. They believe this will maximize their {{26}} of making the best decision. But research shows that, when it comes to actually making a {{27}} from all of these choices, people can become {{28}} and avoid making a decision altogether. Even worse, when people finally do decide, they are generally less satisfied with their decision and feel more regretful over whatever choice they made. Why does this happen? Research shows that when people choose from many options, they {{29}} more in the decision, but feel less confident in their ability to decide well. In other words, when we are {{30}} with more choices, making the \"right\" or \"correct\" decision begins to feel more {{31}} and, at the same time, more difficult to do. This may contribute to the deep fear that we will make the wrong decision.\n\nHow can we solve this problem? I believe this fear could be tempered by putting decisions into perspective. It might help to remember that many of the choices you make, such as what to have for lunch, will not {{32}} much in the future and that, even more important choices； like accepting a new job, can {{33}} be changed. It could also help to {{34}} these situations with clear guidelines and ideas of what you want from the {{35}} of options, which can narrow the possible choices, and also make you more confident about your ability to make the right decision.",
+      "passageZh": "人们往往希望拥有尽可能多的选择。他们认为这样能最大程度地增加自己做出最佳决策的几率。但研究表明，当要从所有这些选项中实际做出选择时，人们可能会变得困惑，甚至彻底回避做决定。更糟糕的是，当人们最终做出决定时，他们通常对自己的决定没那么满意，而且无论选了什么，都会感觉更后悔。\n\n为什么会出现这种情况？研究表明，当人们需要从众多选项中做选择时，他们会为这个决定投入更多精力，却会对自己能否做出明智快择的能力越发缺乏信心。换句话说，当我们面前30]出现更多选择时，做出“恰当”或“正确”的决定这件事会开始变得更至关重要，同时也更难实现。这可能会引发一种强烈的担忧，害怕自己会做出错误的决定。我们该如何解决这个问题？我认为，通过客观理性地看待决策，这种担忧是可以得到缓解的。记住这一点或许会有帮助：你做的很多选择（比如午餐吃什么），在未来并不会有重大影响；而即使是更重要的选择（比如接受一份新工作），也最终是可以改变的。此外，在面对这些情况时，若能明确指导原则和想法，清楚自己希望从一系列选项中获得什么，也会大有裨益。这既能帮助你缩小可选范围，也能增强你对自己做出正确决策的能力的信心。",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "approximately",
+          "pos": "adv.",
+          "meaning": "大约；近似"
+        },
+        {
+          "letter": "B",
+          "word": "case",
+          "pos": "n.",
+          "meaning": "情况；案例；箱子v.装入容器内"
+        },
+        {
+          "letter": "C",
+          "word": "chance",
+          "pos": "n.",
+          "meaning": "可能性；机会"
+        },
+        {
+          "letter": "D",
+          "word": "confused",
+          "pos": "adj.",
+          "meaning": "困惑的"
+        },
+        {
+          "letter": "E",
+          "word": "crucial",
+          "pos": "adj.",
+          "meaning": "至关重要的；关键的；决定性的"
+        },
+        {
+          "letter": "F",
+          "word": "deposited",
+          "pos": "v.",
+          "meaning": "存放；沉积；使沉淀"
+        },
+        {
+          "letter": "G",
+          "word": "enter",
+          "pos": "v.",
+          "meaning": "进入；面对"
+        },
+        {
+          "letter": "H",
+          "word": "invest",
+          "pos": "v.",
+          "meaning": "投资；投入<精力、时间等>"
+        },
+        {
+          "letter": "I",
+          "word": "matter",
+          "pos": "n.",
+          "meaning": "要紧；有重大影响"
+        },
+        {
+          "letter": "J",
+          "word": "presented",
+          "pos": "v.",
+          "meaning": "提供；呈现"
+        },
+        {
+          "letter": "K",
+          "word": "range",
+          "pos": "n.",
+          "meaning": "一系列；范围"
+        },
+        {
+          "letter": "L",
+          "word": "regular",
+          "pos": "adj.",
+          "meaning": "定期的；常规的 n.常客"
+        },
+        {
+          "letter": "M",
+          "word": "seize",
+          "pos": "v.",
+          "meaning": "抓住；夺取；逮捕"
+        },
+        {
+          "letter": "N",
+          "word": "selection",
+          "pos": "n.",
+          "meaning": "选择；择"
+        },
+        {
+          "letter": "O",
+          "word": "ultimately",
+          "pos": "adv.",
+          "meaning": "最终；终究"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "C",
+          "analysis": "【语法判断】空格前面是形容词性物主代词their，后面是介词短语of making the best decision作后置定语，故空格处需填入名词，构成“their+名词+of..”的结构。【语义判断】句意为“他们认为这样能最大程度地增加自己做出最佳决策的”。根据常识，选择越多，做出最佳决策的几率就越大。代入选项可知，chance符合此处语境，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 C (chance · n. 可能性；机会)：句意为“他们认为这样能最大程度地增加自己做出最佳决策的”。根据常识，选择越多，做出最佳决策的几率就越大。",
+            "locate": "空格前面是形容词性物主代词their，后面是介词短语of making the best decision作后置定语，故空格处需填入名词，构成“their+名词+of..”的结构。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：名词 + [动词-ed 过去分词]（表被动“被挣得的钱”，与后面 adjusted 并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "N",
+          "analysis": "【语法判断】空格前面是不定冠词a，后面是介词短语from all of these choices，故空格处需填入可数名词的单数形式。【语义判断】前文围绕“从众多选择中做决定”展开，making a selection（做出选择）对应“从这些选择中做出一个执择”的动作，与choices形成语义呼应，符合“从选项中挑选”的动作逻辑，故 答案为N。",
+          "analysisStructured": {
+            "conclusion": "选 N (selection · n. 选择；择)：前文围绕“从众多选择中做决定”展开，making a selection（做出选择）对应“从这些选择中做出一个执择”的动作，与choices形成语义呼应，符合“从选项中挑选”的动作逻辑，故 答案为N。",
+            "locate": "空格前面是不定冠词a，后面是介词短语from all of these choices，故空格处需填入可数名词的单数形式。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：a / an + 形容词 + [单数名词]（缺中心名词作宾语）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "D",
+          "analysis": "【语法判断】空格前面是can become，后面是连词and，故空格处需填入形容词，作表语，描述主语people的状态。【语义判断】文章开头提到选择过多给人们带来的正面影响，即增加做出最佳决策的几率。本句中的But提示语义转折，前文强调选择多的优势，此处则陈述负面影响。句意为“但研究表明，当要从所有这些选项中实际做出选择时，人们可能会变得，甚至彻底回避做决定”。由此可知，confused符合语境",
+          "analysisStructured": {
+            "conclusion": "选 D (confused · adj. 困惑的)：文章开头提到选择过多给人们带来的正面影响，即增加做出最佳决策的几率。本句中的But提示语义转折，前文强调选择多的优势，此处则陈述负面影响。",
+            "locate": "空格前面是can become，后面是连词and，故空格处需填入形容词，作表语，描述主语people的状态。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 confused）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "H",
+          "analysis": "【语法判断】空格前面是主语they，后面是more in the decision，故空格处需填入动词作谓语，全文主体时态为一般现在时，故此处应填动词原形。【语义判断】句意为“研究表明，当人们需要从众多选项中做选择时，他们会为这个决定更多精力，却会对自己能否做出明智块择的能力越发缺乏信心”。句中的but提示前后语义转折，代人选项可知，invest more in the decision与less confident形成“投入多却信心低”的对比逻辑，故 答案为H。",
+          "analysisStructured": {
+            "conclusion": "选 H (invest · v. 投资；投入<精力、时间等>)：句意为“研究表明，当人们需要从众多选项中做选择时，他们会为这个决定更多精力，却会对自己能否做出明智块择的能力越发缺乏信心”。",
+            "locate": "空格前面是主语they，后面是more in the decision，故空格处需填入动词作谓语，全文主体时态为一般现在时，故此处应填动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词原形/谓语]（从句缺真正能做谓语的动词，不能填 -ing）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "J",
+          "analysis": "【语法判断】空格前面是when we are，后面是with more choices，故空格处需填入动词的过去分词，构成“be+过去分词+with”的被动结构。【语义判断】句意为“换句话说，当我们面前更多选择时，做出“恰当”或“正确”的决定这件事会开始变得更，同时也更难实现”。be presented with是固定搭配，意为“被提供/呈现……….”，意译为“当我们面前出现更多选择时”，符合此处语境，故 答案为J。",
+          "analysisStructured": {
+            "conclusion": "选 J (presented · v. 提供；呈现)：句意为“换句话说，当我们面前更多选择时，做出“恰当”或“正确”的决定这件事会开始变得更，同时也更难实现”。be presented with是固定搭配，意为“被提供/呈现……….”，意译为“当我们面前出现更多选择时”，符合此处语境，故 答案为J。",
+            "locate": "空格前面是when we are，后面是with more choices，故空格处需填入动词的过去分词，构成“be+过去分词+with”的被动结构。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 presented）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "E",
+          "analysis": "【语法判断】空格前面是系动词feel和副词more，后面是连词and，故空格处需填入形容词，与more构成比较级，作表语描述making the“right”or“correct”decision的属性。【语义判断】句意为“换句话说，当我们面前出现更多选择时，做出‘恰当’或‘正确’的决定这件事会开始变得更一，同时也更难实现”。选择越多，投入的精力越多，而做出正确决定的重要性便会被放大。代入选项可知，crucial符合此处语境，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 E (crucial · adj. 至关重要的；关键的；决定性的)：句意为“换句话说，当我们面前出现更多选择时，做出‘恰当’或‘正确’的决定这件事会开始变得更一，同时也更难实现”。选择越多，投入的精力越多，而做出正确决定的重要性便会被放大。",
+            "locate": "空格前面是系动词feel和副词more，后面是连词and，故空格处需填入形容词，与more构成比较级，作表语描述making the“right”or“correct”decision的属性。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：to be + [形容词]（系动词 be 后接形容词；to be exact = 确切地说）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "I",
+          "analysis": "【语法判断】空格前面是助动词will not，后面为much in the future，故空格处需填入动词原形，构成一般将来时的否定结构。10四级2025.12（第一套）【语义判断】前文提到“客观理性看待决策”，后文以“午餐吃什么”举例，说明这类选择的影响有限，不必太担忧。代人选项可知，matter符合此处语境，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 I (matter · n. 要紧；有重大影响)：前文提到“客观理性看待决策”，后文以“午餐吃什么”举例，说明这类选择的影响有限，不必太担忧。代人选项可知，matter符合此处语境，故为答案。",
+            "locate": "空格前面是助动词will not，后面为much in the future，故空格处需填入动词原形，构成一般将来时的否定结构。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 matter）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "O",
+          "analysis": "【语法判断】空格前面是情态动词can，后面是be changed，故空格处需填入副词，修饰动词短语be changed。【语义判断】句意为“而即使是更重要的选择（比如接受一份新工作），也是可以改变的”。结合段首提到的“通过客观理性地看待决策，这种担忧是可以得到缓解的”，可知ultimately符合语境，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 O (ultimately · adv. 最终；终究)：句意为“而即使是更重要的选择（比如接受一份新工作），也是可以改变的”。结合段首提到的“通过客观理性地看待决策，这种担忧是可以得到缓解的”，可知ultimately符合语境，故为答案。",
+            "locate": "空格前面是情态动词can，后面是be changed，故空格处需填入副词，修饰动词短语be changed。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：动词 + [副词]（修饰动词动作怎么发生，填 -ly 副词）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "G",
+          "analysis": "【语法判断】空格前面是help to，后面是名词短语these situations，故空格处需填入动词原形，构成helptodosth.的固定结构。【语义判断】句意为“在这些情况时，若能明确指导原则和想法，清楚自己希望从选项中获得什么，也会大有裨益。这既能帮助你缩小可选范围，也能增强你对自己做出正确决策的能力的信心”。代入选项可知，enter符合此处语境，enter these situations表示“面对这些（选择的）情况”，故 答案为G。",
+          "analysisStructured": {
+            "conclusion": "选 G (enter · v. 进入；面对)：句意为“在这些情况时，若能明确指导原则和想法，清楚自己希望从选项中获得什么，也会大有裨益。这既能帮助你缩小可选范围，也能增强你对自己做出正确决策的能力的信心”。",
+            "locate": "空格前面是help to，后面是名词短语these situations，故空格处需填入动词原形，构成helptodosth.的固定结构。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：decide to + [动词原形]（看到不定式 to，后面直接填动词原形）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "K",
+          "analysis": "【语法判断】空格前面是定冠词the，后面是介词短语of options，故空格处需填入名词，构成“the+名词+of..”的结构。【语义判断】前文围绕选项过多的情况展开陈述，结合后文提到的narrow the possible choices（缩小可选范围）可知，range符合此处语境。the range of options是固定搭配，意为“一系列选项”，故 答案为K。干扰项注释A)approximately（adv.大约；近似）B)case（n.情况；案例；箱子v.装入容器内）F)deposited（v.存放；沉积；使沉淀）L)regular（adj.定期的；常规的 n.常客）M)seize（v抓住；夺取；逮捕）",
+          "analysisStructured": {
+            "conclusion": "选 K (range · n. 一系列；范围)：前文围绕选项过多的情况展开陈述，结合后文提到的narrow the possible choices（缩小可选范围）可知，range符合此处语境。the range of options是固定搭配，意为“一系列选项”，故 答案为K。",
+            "locate": "空格前面是定冠词the，后面是介词短语of options，故空格处需填入名词，构成“the+名词+of..”的结构。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：the + [名词] + and + 名词（冠词 the 后面一定跟名词，并与后面并列）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "The battle over bike lanes needs a mindset shift",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "Five years ago, the city of Queens, New York, announced that it would be putting bike lanes onto a stretch of Skillman Ave-and removing 116 parking spots. Cyclists loved the plan, but local business owners got very angry. Taking out those parking spots, as they argued at protests and in letters to the city council, would ruin stores and restaurants along Skillman. <4Parking here is already a nightmare,5, one shouted at a protest rally.",
+          "zh": "五年前，美国纽约皇后区宣布将在斯基尔曼大道的一段路上增设自行车道——并且移除116个停车位。骑行者喜欢这个计划，但当地的商家非常愤怒。他们在抗议活动和致市议会的信中辩称，移除这些停车位会毁了斯基尔曼大道沿线的商店和餐馆。“在这里停车已经像疆梦一样了，”一个商家在抗议集会上"
+        },
+        {
+          "label": "B",
+          "en": "But the bike lanes were a done deal, and soon they were in place. Early this year, Jesse Cobum-an investigative writer with Streetsblog New York—wondered whether those predictions of economic collapse ■ 2025年12月四级真题(第一套)• came true. So he asked the city's Department of Finance to give him a few years' worth of sales figures fbr that stretch of Skillman Ave. How had the businesses on that street fared?",
+          "zh": "但增设自行车道的计划已成定局，不久后便正式投入使用。今年早些时候，杰西·科本——“纽约街道博客”网站的一位调查记者——想知道那些关于经济崩溃的预言是否成真。于是他请市财政局提供了斯基尔曼大道那段路上的商铺近几年的销售数据。那条街上的商家经营状况如何？结果表明，他们的经营状况相当不错。在自行车道建成后的那年，斯基尔曼大道上的商家销售额增长了12%，而整个皇后区的平均增长率仅为3%。更重要的是，那段路上还有新的商铺开业，而皇后区整体出现了（商铺）净减少态势。果时，只有少数商家承认增设自行车道对其生意有帮助。许多人仍坚持认为自行车道正在毁掉他们所在的城市区域。情绪愈演愈烈：甚至还有人在自行车道上撒了大头钉。"
+        },
+        {
+          "label": "C",
+          "en": "Quite well, it turns out. In the year after the bike lanes arrived, businesses on Skillman saw sales rise by 12 percent, compared to 3 percent for Queens in general. Whafs more, that section of road saw new businesses open, while Queens overall had a net loss.",
+          "zh": ""
+        },
+        {
+          "label": "D",
+          "en": "The thing is, the actual merchants along Skillman? They didn't believe it. When Cobum spoke to them and described what he'd found, only a few store owners admitted the lanes had helped. Many still insisted the lanes were killing their part of the city. And emotions ran hot: Someone scattered tacks (大头钉) on the bike lane.",
+          "zh": ""
+        },
+        {
+          "label": "E",
+          "en": "This little story turns out to be a fascinating glimpse at the challenges cities face as they try to update their urban infrastructure-to clean up the air, reduce greenhouse emissions, and speed up travel by making towns more bike-friendly. There's a rising amount of data showing that installing bike lanes and making streets more pedestrian-friendly boosts the economic fortunes of a place. Removing cars and parking spots works. But the folks who run local businesses simply aren't convinced, even when their own street performs. Given that sort of mess, can political fights over bike lanes ever end?",
+          "zh": "这个小故事生动展现了城市在试图更新基础设施时所面临的挑战——无论是在净化空气、减少温室气体排放的时候，还是在通过建设自行车友好型城市来提高通行效率的时候。越来越多的数据表明，设置自行车道和让街道更适宜步行，能促进一个地方的经济发展。减少汽车和停车位是切实有效的措施。但当地的商家根本不买账，即便他们所在街道的数据表现亮眼。面对如此棘手的局面，围绕自行车道的政治纷争能有平息之日吗？"
+        },
+        {
+          "label": "F",
+          "en": "In 2013, researchers at New York City's Department of Transportation studied seven stretches of road that had installed bike lanes or created pedestrian-friendly areas. The city analyzed the data fbr businesses along those routes and found that by the third year, sales grew faster on five of the streets than in the district overall, on average-up to five times faster, in fact.",
+          "zh": "2013年，纽约市交通局的研究人员考察了七段已设置自行车道或创建步行友好区域的街道。市政府分析了这些路段沿线商户的数据，发现到第三年，其中五段街道的商户销售额增速已超越所在区域的整体平均水平，事实上，增长速度高达五倍。"
+        },
+        {
+          "label": "G",
+          "en": "Beyond New York, a survey of research from 23 cities found that bike lanes and pedestrian-friendly design didn't hurt local retail and food stores. (\"Fears of disastrous consequences fbr local businesses are unfounded,\" the researchers concluded.) More recent work has shown roughly the same.",
+          "zh": "在纽约之外，一项针对23座城市的调研发现，自行车道和步行友好型设计并未损害当地零售店与餐饮店的利益。（研究人员总结道：“对当地商业将遭受灾难性影响的担忧是毫无根据的。”）更多近期的研究也得出了基本相同的结论。"
+        },
+        {
+          "label": "H",
+          "en": "The truth is that in fairly dense areas, bikes are more efficient at moving people around. You might lose one car driver's business-but you gain shoppers who now can arrive more easily on bikes. \"Cyclists and pedestrians are consumers too,\" notes Professor Susan Handy. Plus, streets redesigned fbr bikes and pedestrians tend to become more pleasant places to hang around, so \"in a lot of cases, thafs created much nicer environments that are really good fbr those businesses.^^",
+          "zh": "事实上，在人口较为密集的区域，自行车是更高效的出行工具。你可能会失去一名开车前来的顾客的生意——但你能吸引到更多骑行顾客，因为现在他们能更轻松地抵达目的地。“骑自行车的人和步行的人也是顾客，”苏珊·汉迪教授指出。更重要的是，为骑行和步行改造的街道往往成为更宜人的休闲场所，因此“在很多案例中，增设自行车道创造了更优质的环境，对沿线商业发展非常有利。”"
+        },
+        {
+          "label": "I",
+          "en": "Mom-and-pop shops are usually pretty quick at recognizing situations that will help their bottom lines. So why the blind spot here? Perhaps ifs that attention focuses on horror stories—and some merchants do get hit when bike lanes come in.",
+          "zh": "夫妻店通常能很快识别出那些有助于提升盈利的商机。那为什么在这件事上却存在认知盲点？或许是因为人们的注意力都集中在了那些令人担忧的案例上——确实有商家在自行车道建成后遭受了损失。"
+        },
+        {
+          "label": "J",
+          "en": "I spoke to Cindy Hughes, a hairdresser (理发师)in Cambridge, Massachusetts. She said business fell by at least 40 percent when the city removed nearby parking to put in a bike lane. The majority of her customers drive, with many coming from nearby towns. Only a very few have shifted to cycling, and even those almost certainly won't cycle in Boston's snowy winters. So while Hughes supports bike lanes一\"cyclists deserve to be safe55—she sees the parking loss as an existential risk. €4Look, 90 percent of my customers drive,\" she told me. \"For our business, the bike lanes are way worse than Covid was.\"",
+          "zh": "我采访了马萨诸塞州剑桥市的理发师辛迪·休斯。她表示，当市政府取消附近停车位以修建自行车道后，店里的生意至少下滑了40%。她的大部分顾客喜欢开车前来，其中许多人来自周边城镇。只有极少数人改为骑自行车，而这些人几乎不可能在波士顿多雪的冬季骑车。因此，尽管休斯支持修建自行车道“骑车人也应享有安全”——但她认为没有了停车位对她的生意来说是关乎生存的风险。“你看，我的顾客90%都是开车来的，”她告诉我，“对我们的生意来说，增设自行车道的影响比新冠疫情还糟糕。”K《石板》杂志撰稿人亨利·格拉巴表示，对于另一些人来说，这种抵触是文化层面的。他指出，小型商户的经营者往往是自驾通勤的群体，需要从城市其他区域开车前来店铺。这些人通常也是在当地生活多年的老住户。“他们往往是在社区尚未发展成现今面貌时便扎根于此的人，”格拉巴补充道。对他们而言，开车在城市中穿行本是寻常之事，骑自行车反而显得怪异又不寻常——尽管疫情期间自行车销量曾暴涨75%，一度推动了骑行风潮。"
+        },
+        {
+          "label": "K",
+          "en": "For others, the pushback is cultural, says Henry Grabar, a writer fbr the Slate Magazine. Small business owners are frequently drivers who commute from other parts of the city by car, Grabar points out. They're • 2025年12月四级真题(第一套)• also often longtime locals. 4tThey tend to be people with deep roots in the city, who have hung around since before the neighborhood became what it is today,\" he adds. Driving around town in a car is so normal to them that cycling seems weird and unusual-despite its boost from Covid, when bike sales exploded by 75 percent.",
+          "zh": ""
+        },
+        {
+          "label": "L",
+          "en": "Psychology beats all! Who knew, right? The fierce divide between store owners and bike-lane advocates seems similar to our larger culture wars over climate change. If we've learned anything about culture wars, ifs that data isn't much good at changing minds.",
+          "zh": "终究还是心理因素占了上风！谁能想到呢，对吧？店主和自行车道倡导者之间的激烈分歧，似乎类似于我们在气候变化问题上更广泛的文化大战。如果我们从文化大战中学到了什么，那就是数据在改变人们想法方面作用不大。"
+        },
+        {
+          "label": "M",
+          "en": "When Janette Sadik-Khan was the head of New York City's Transportation Department back in the early 2000s, she oversaw a rollout (推 tb) of bike lanes—and got angry blowback from residents and business owners who claimed there weren't enough cyclists to justify installing lanes. Now, she notes ironically, the lanes are so foil of activity that opponents have turned to claiming the problem is the opposite: There are too many cyclists getting in the way of cars.",
+          "zh": "21世纪初，当珍妮特·萨迪克-汗担任纽约市交通局局长时，她负责推动自行车道的建设，却遭到居民和商家的强烈反对。当时人们声称骑自行车的人数量太少，根本不值得修建专用自行车道。如今，她不无讽刺地指出，这些自行车道已变得车流如织，反对者又转而抱相反的问题：骑自行车的人太多，妨碍了汽车"
+        },
+        {
+          "label": "N",
+          "en": "Maybe bike lanes will always be charged with emotion, until enough of the public is finally concerned about climate change-and it seems reckless (鲁莽的)to not have them.",
+          "zh": "或许自行车道将始终牵动人们的复杂情绪，直到足够多的公众真正开始重视气候变化问题——届时，不修建自行车道似乎才是一种鲁莽之举。"
+        },
+        {
+          "label": "O",
+          "en": "Crises, after all, have a way of opening people's eyes to possibilities. During Covid, restaurants and cafes lost so much business that cities nationwide began allowing them to build curbside seating areas where people could sit, safely, in the open air. It greatly reduced parking-but because, well, shop owners didn't see any way around it. Customers loved the outdoor seating so much that cities are making it permanent: A New York City study of several streets closed during Covid found storeowners making more than before, and diners enjoying the outdoor lifestyle. If data won't change minds, customers might.",
+          "zh": "毕竟，危机总能以特殊方式唤醒人们对可能性的认知。新冠疫情期间，餐馆和咖啡馆生意惨淡，全美各城市开始允许商家在人行道旁设置露天就餐区，供人们安全地露天用餐。这种做法虽大幅挤占了停车位，但商家也别无选择。出乎意料的是，顾客对露天座位的喜爱如此热烈，以至于多个城市决定将其永久保留：纽约市对疫情期间封闭改造的几条街道进行调研后发现，店主营收反超疫情前的水平，食客们也享受着这种户外生活模式。如果说数据难以扭转观念，那么消费者（的实际行动）或许能够做到。"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "An increasing amount of data indicates that installing bike lanes raises local business revenues.",
+          "answer": "E",
+          "evidenceQuote": "There's a rising amount of data showing that installing bike lanes and making streets more pedestrian-friendly boosts the economic fortunes of a place.",
+          "analysis": "【解析】E。由题干关键信息An increasing amount of data、installing bike lanes和raises local business revenues定位到E段。E段第二句提到，越来越多的数据表明，设置自行车道和让街道更适宜步行，能促进一个地12四级2025.12（第一套）方的经济发展。题干是对该句的同义转述，其中An increasing amount of data对应原文中的a rising amount of data, indicates对应showing，installing bike lanes是原词重现，raises local business revenues与原文中的boosts the economic fortunes of a place同义，故 答案为E。",
+          "analysisStructured": {
+            "conclusion": "选 E：E。由题干关键信息An increasing amount of data、installing bike lanes和raises local business revenues定位到E段。",
+            "locate": "文章 E) 段",
+            "stemZh": "越来越多的数据表明，设置自行车道能提高当地商铺的收入。",
+            "paraphrases": [
+              {
+                "source": "a rising amount of data",
+                "target": "An increasing amount of data",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "According to a magazine writer, some small business owners' resistance to bike lanes arises from cultural factors.",
+          "answer": "K",
+          "evidenceQuote": "For others, the pushback is cultural, says Henry Grabar, a writer fbr the Slate Magazine.",
+          "analysis": "【解析】K。由题干关键信息a magazine writer、some small business owners'、resistance to bike lanes、cultural factors定位到K段。K段首句提到，《石板》杂志撰稿人亨利·格拉巴表示，对另一些人（商家）来说，这种抵触是文化层面的。题干是对该句的同义转述，其中According to a magazine writer对应原文中的says Henry Grabar, a writer for the Slate Magazine；题干中的 some small business owners'对应原文中的others，即other business owners；resistance to bike lanes对应原文中的pushback；arises from cultural factors对应原文中的is cultural，故 答案为K。",
+          "analysisStructured": {
+            "conclusion": "选 K：K。由题干关键信息a magazine writer、some small business owners'、resistance to bike lanes、cultural factors定位到K段。",
+            "locate": "文章 K) 段",
+            "stemZh": "根据一位杂志撰稿人的说法，一些小型商户的经营者对自行车道的抵制源于文化因素。",
+            "paraphrases": [
+              {
+                "source": "says Henry Grabar",
+                "target": "According to a magazine writer",
+                "note": "同义替换"
+              },
+              {
+                "source": "others",
+                "target": "some small business owners",
+                "note": "同义替换"
+              },
+              {
+                "source": "pushback",
+                "target": "resistance to bike lanes",
+                "note": "同义替换"
+              },
+              {
+                "source": "is cultural",
+                "target": "arises from cultural factors",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "A stretch of Skillman Ave witnessed not only a big increase in sales but also the opening of new businesses.",
+          "answer": "C",
+          "evidenceQuote": "In the year after the bike lanes arrived, businesses on Skillman saw sales rise by 12 percent, compared to 3 percent for Queens in general.",
+          "analysis": "【解析】]C。由题干关键信息Skillman Ave、witnessed、a big increase in sales和the opening of new businesses定位到C段。C段第二、三句提到，在自行车道建成后的那年，斯基尔曼大道上的商家销售额增长了12%，而整个皇后区的平均增长率仅为3%。更重要的是，那段路上还有新的商铺开业，而皇后区整体出现了（商铺）净减少态势。题干是对原文这两句的概括。stretch与原文中的section同义，Skillman是原词复现，witnessed与原文中的 saw同义，a big increase in sales对应原文中的sales rise by 12 percent, compared to 3percent for Queens in general, the opening of new businesses对应原文中的new businesses open, not only..but also...对应原文中的Whats more...，故 答案为C。",
+          "analysisStructured": {
+            "conclusion": "选 C：]C。由题干关键信息Skillman Ave、witnessed、a big increase in sales和the opening of new businesses定位到C段。",
+            "locate": "文章 C) 段",
+            "stemZh": "【题干译文斯基尔曼大道的一段路（的商家）不仅销售额大幅增长，而且有新商家开业。",
+            "paraphrases": [
+              {
+                "source": "sales rise by 12 percent",
+                "target": "a big increase in sales",
+                "note": "同义替换"
+              },
+              {
+                "source": "new businesses open",
+                "target": "the opening of new businesses",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "When people have no way out in crises, they are more likely to embrace changes.",
+          "answer": "O",
+          "evidenceQuote": "Crises, after all, have a way of opening people's eyes to possibilities.",
+          "analysis": "【解析】O。由题干关键信息no way out、in crises和embrace changes定位到O段。O段第二、三句提到，新冠疫情期间，餐馆和咖啡馆生意惨淡，全美各城市开始允许商家在人行道旁设置露天就餐区，供人们安全地露天用餐。这种做法虽大幅挤占了停车位，但商家也别无选择。题干是对这部分内容的概括，其中people指的就是商家，对应原文中的restaurants and cafes、shop owners；in crises对应原文中提到的During原文中商家面对重创所做出的改变，故 答案为O。",
+          "analysisStructured": {
+            "conclusion": "选 O：O。由题干关键信息no way out、in crises和embrace changes定位到O段。",
+            "locate": "文章 O) 段",
+            "stemZh": "当人们在危机中无路可退时，他们更可能接受改变。",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "According to one survey, city design with bike lanes and pedestrian space did not negatively impact local businesses.",
+          "answer": "G",
+          "evidenceQuote": "Beyond New York, a survey of research from 23 cities found that bike lanes and pedestrian-friendly design didn't hurt local retail and food stores. (\"Fears of disastrous consequences fbr local businesses are unfounded,\" the researchers conc",
+          "analysis": "【解析】G。由题干关键信息one survey、city design with bike lanes and pedestrian space、did not negatively impact local businesses定位到G段。G段首句提到，在纽约之外，一项针对23座城市的调研发现，自行车道和步行友好型设计并未损害当地零售店与餐饮店的利益。题干是对该句的同义转述，其中survey是原词复现; city design with bike lanes and pedestrian space与原文中的 cities...bike lanes and pedestrian-friendly design同义；did not negatively impact local businesses与原文中的didn't hurt local retail and food stores同义，其中local为原词复现，businesses对应retail and food stores，故 答案为G。",
+          "analysisStructured": {
+            "conclusion": "选 G：G。由题干关键信息one survey、city design with bike lanes and pedestrian space、did not negatively impact local businesses定位到G段。",
+            "locate": "文章 G) 段",
+            "stemZh": "根据一项调查，配备自行车道和步行空间的城市设计并未对当地商户产生负面影响。",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "Despite increased business activity on Skillman Ave, many store owners insisted the bike lanes were destroying their area.",
+          "answer": "D",
+          "evidenceQuote": "When Cobum spoke to them and described what he'd found, only a few store owners admitted the lanes had helped.",
+          "analysis": "【解析】D。由题干关键信息Skillman Ave、store owners、insisted和the bike lanes were destroying their area定位到D段。D段提到，问题是，斯基尔曼大道的商家们怎么看呢？他们根本不相信这个结果许多人仍坚持认为自行车道正在毁掉他们所在的城市区域。题干是对上述内容的同义转述，其中many store owners对应原文中的the actual merchants和many，insisted是原词复现，the bike lanes were destroying their area与原文中的the lanes were killing their part of the city同义，故 答案为D。",
+          "analysisStructured": {
+            "conclusion": "选 D：D。由题干关键信息Skillman Ave、store owners、insisted和the bike lanes were destroying their area定位到D段。",
+            "locate": "文章 D) 段",
+            "stemZh": "尽管斯基尔曼大道的商业活动有所增加，许多店主仍坚称自行车道正在破坏他们所在的区域。",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "In a war of culture, data does not help much in changing people's minds.",
+          "answer": "L",
+          "evidenceQuote": "If we've learned anything about culture wars, ifs that data isn't much good at changing minds.",
+          "analysis": "【解析】L。由题干关键信息a war of culture、data does not help much和changing people's minds定位到L段。L段末句提到，如果我们从文化大战中学到了什么，那就是数据在改变人们想法方面作用不大。题干是对这句的同义转述，其中a war of culture对应原文中的culture wars，data does not help much in changing people's minds对应原文中的data isn't much good at changing minds，故 答案为L。",
+          "analysisStructured": {
+            "conclusion": "选 L：L。由题干关键信息a war of culture、data does not help much和changing people's minds定位到L段。",
+            "locate": "文章 L) 段",
+            "stemZh": "在文化大战中，数据在改变人们想法方面帮助不大。",
+            "paraphrases": [
+              {
+                "source": "culture wars",
+                "target": "a war of culture",
+                "note": "同义替换"
+              },
+              {
+                "source": "data isn't much good at changing minds",
+                "target": "ata does not help much in changing people's minds",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "A businesswoman said her business dropped sharply when parking space gave way to a bike lane, because most of her customers came by car.",
+          "answer": "J",
+          "evidenceQuote": "She said business fell by at least 40 percent when the city removed nearby parking to put in a bike lane.",
+          "analysis": "【解析】J。由题干关键信息business woman、business dropped sharply、parking space gave way to a bike lane、most of her customers came by car定位到J段。J段前三句提到，一位女理发师表示，当市政府取消附近停车位以修建自行车道后，店里的生意至少下滑了40%。她的大部分顾客喜欢开车前来。题干是对这几句的概括，其中A businesswoman对应原文中提到的Cindy Hughes a hairdresser；business dropped sharply与原文中的business fell by at least 40 percent; when parking space gave way to a bike lane与原文中的when the city removed nearby parking to put in a bike lane同义，give way to意为“让位于，被·...·取代”，remove意为“移除”；most of her customers came by car与原文中的The majority of her customers drive同义，故 答案为J。",
+          "analysisStructured": {
+            "conclusion": "选 J：J。由题干关键信息business woman、business dropped sharply、parking space gave way to a bike lane、most of her customers came by car定位到J段。",
+            "locate": "文章 J) 段",
+            "stemZh": "一位女商人表示，由于她的顾客大多开车前来，当停车位被自行车道取代后，她的生意急剧下滑。",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "Local business owners on Skillman Ave argued that their businesses would be ruined when parking spots were replaced by bike lanes.",
+          "answer": "A",
+          "evidenceQuote": "Five years ago, the city of Queens, New York, announced that it would be putting bike lanes onto a stretch of Skillman Ave-and removing 116 parking spots.",
+          "analysis": "【解析】A。由题干关键信息local business owners、Skillman Ave、their businesses would be ruined和parking spots were replaced by bike lanes定位到A段。A段提到，美国纽约皇后区宣布将在斯基尔曼大道的一段路上增设自行车道-一并且移除116个停车位…………·当地的商家非常愤怒。他们………··辩称，移除这些停车位会毁了斯基尔曼大道沿线的商店和餐馆。题干是对这几句内容的概括，其中local business owners和Skillman Ave为原词复现；their businesses would be ruined与原文中的would ruin stores and restaurants同义，其中businesses包括了 stores and restaurants; when parking spots were replaced by bike lanes与原文中的it would be putting bike lanes...and removing 116 parking spots同义，故 答案为A。",
+          "analysisStructured": {
+            "conclusion": "选 A：A。由题干关键信息local business owners、Skillman Ave、their businesses would be ruined和parking spots were replaced by bike lanes定位到A段。",
+            "locate": "文章 A) 段",
+            "stemZh": "斯基尔曼大道的当地商家辩称，当停车位被自行车道取代时，他们的生意将会被毁掉。",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "People may find it more pleasant to wander around streets redesigned for cycling and walking. • 2025年12月四级真题(第一套)­",
+          "answer": "H",
+          "evidenceQuote": "Plus, streets redesigned fbr bikes and pedestrians tend to become more pleasant places to hang around, so \"in a lot of cases, thafs created much nicer environments that are really good fbr those businesses.^^",
+          "analysis": "【定位】到H段。H段最后提到，更重要的是，为骑行和步行改造的街道往往成为更宜人的休闲场所。题干是对该句的同义转述，其中more pleasant为原词复现；wander around与原文中的hang around同义；streets redesigned for cycling and walking与原文中的streets redesigned for bikes and pedestrians同义，故 答案为H。",
+          "analysisStructured": {
+            "conclusion": "正确答案为 H。",
+            "locate": "到H段。",
+            "stemZh": "人们可能会发现，在为骑行和步行改造的街道上闲逛会更加惬意。答案解桐H。",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "All living organisms on Earth are exposed to a 24-hour day-night cycle. This cycle is the reason why people rest at night and are active during the day. Consequently, all human body functions also follow this daily rhythm, and the timing of behaviors like exercise or food intake can significantly influence your health. For example, eating at night can lead to weight gain over time because food intake at night leads to increased fat storage.",
+            "Many drug targets in the body follow a 24-hour cycle, too. This means that the specific proteins a drug is designed to modify can react differently to the medicine over the course of a 24-hour time period. Because how the body responds to a drug can differ depending on the time it is taken, it logically follows that taking medicines at specific times could help increase their effectiveness and reduce unwanted side effects.",
+            "When doctors prescribe medicine for people, they rarely consider the best time to take it. There are two main reasons for that oversight. First, many physicians are not aware that some drugs work better during a specific time of the day. And second, most drugs have not been studied for possible different effects during a 24-hour cycle. Therefore, patients are directed to take most drugs during the morning or evening primarily to ensure compliance.",
+            "Over 50 years ago, researchers found that the cholesterol drug simvastatin is more effective at lowering cholesterol levels when taken at night rather than during the day. This is because the liver enzyme (酶)these drugs target is more active at night.",
+            "Taking medicine at the wrong time can even cause harm. My colleagues and I wondered whether midazolam, the most common sedative (镇静剂)used in surgical procedures worldwide, might interfere with the internal clock that protects the heart at night. Currently, there are no guidelines regarding when midazolam should be administered.",
+            "More research is needed to determine the best times to administer treatments for different diseases. I believe taking drug timing into account could help make treatments more effective and help more people worldwide."
+          ],
+          "paragraphsZh": [
+            "地球上所有的生物体都处在24小时的昼夜交替循环之中。正是这一周期决定了人们夜间休息、白天活动的规律。46]因此，人体的所有机能也遵循这一日常节律，而像运动或进食这类行为的时间安排会显著影响你的健康。例如，长期夜间进食会导致体重增加，因为夜间进食更易转化为脂人体内的许多药物靶点也遵循24小时周期。",
+            "这意味着，药物旨在调节的特定蛋白质，在24小时周期内对药物的反应会有所不同。由于人体对药物的反应会因服药时间而异，因此，从逻辑上来说，在特定时间服药有助于提高药效并减少不必要的副作用。",
+            "当医生给患者开药时，他们很少考虑服药的最佳时间。造成这一疏忽的主要原因有两个。首先，许多医生并不清楚某些药物在一天中的特定时间效果更好。其次，大多数药物尚未针对24小时周期内可能产生的不同效果进行研究。",
+            "因此，医生通常指导患者在早晨或晚上服药主要是为了确保他们遵医嘱服药。14四级2025.12（第一套）50多年前，研究人员发现，降胆固醇药物辛伐他汀在夜间服用比在白天服用更能有效降低胆固醇水平。",
+            "这是因为该药物针对的肝脏酶在夜间活在错误的时间服药甚至可能造成伤害。我和我的同事们想知道，咪达生物钟。目前，关于咪达唑仑的给药时间尚无相关指南。",
+            "我们需要开展更多研究，以确定治疗不同疾病的最佳给药时间。我相信，将服药时间纳入考量可以有助于提高治疗效果，并帮助全球更多"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What do we learn from the passage about the timing of our behaviors?",
+              "options": {
+                "A": "It has a considerable impact on our health.",
+                "B": "It confines us to a 24-hour day-night cycle.",
+                "C": "It requires us to follow a particular rhythm.",
+                "D": "It holds the key to all human body functions."
+              },
+              "answer": "A",
+              "evidencePara": 1,
+              "analysis": "根据题干关键词timing of our behaviors可定位到第一段第三句。定位解析第一段第三句明确指出，人体的所有机能也遵循这一日常节律，而像运动或进食这类行为的时间安排会显·simvastatinn.辛伐他汀（药物名）·midazolamn.咪达唑仑（药物名）·surgical procedures外科手术·internal clock生物钟·administerv给药；施用·guide linen.指南；准则著影响你的健康，故选项A正确。选项中的considerable impact与原文中的significantly influence为同义转述关系。【避错】选项B在文中未提及，可排除；原文说的是人体机能遵循节律，并非它要求我们遵循特定的节律，选项C可排除；选项D“它掌控着人体所有机能的关键”这一表述过于绝对，且原文未提及，故也可排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：根据题干关键词timing of our behaviors可定位到第一段第三句。",
+                "locate": "文章第 1 段",
+                "stemZh": "关于人类行为的时间安排，我们从文章中了解到什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What does the author say about the proteins in our body?",
+              "options": {
+                "A": "They can modify the effects of medicines in different ways.",
+                "B": "They can reduce unwanted side effects of certain medicines.",
+                "C": "Their reaction to medicines changes during the day-night cycle.",
+                "D": "Their design determines how differently they react to medicines. • 2025年12月四级真题(第一套)•"
+              },
+              "answer": "C",
+              "evidencePara": 2,
+              "analysis": "根据题干关键词proteins可以将答案定位到第二段第二句。定位解托第二段第二句指出，这意味着，药物旨在调节的特定蛋白质，在24小时周期内对药物的反应会有所不同，这与选项C表述含义一致，故选C。选项A所说的蛋白质能以不同的方式改变药物效果与原文说法有出入，由原文可知，蛋白质对药物的反应随时间改变是被动的，而不是蛋白质主动去改变药效，故排除。原文是说逻辑上而言，在特定时间服药有助于减少不良副作用，而非蛋白质可以减少药物的副作用，故【避错】选项B可排除；选项D原文并未提及，也可排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：根据题干关键词proteins可以将答案定位到第二段第二句。定位解托第二段第二句指出，这意味着，药物旨在调节的特定蛋白质，在24小时周期内对药物的反应会有所不同，这与选项C表述含义一致，故选C。",
+                "locate": "文章第 2 段",
+                "stemZh": "关于人体中的蛋百质，作者说了什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What do doctors do when prescribing medicine for people?",
+              "options": {
+                "A": "They give little thought to the time of taking it fbr maximum effect.",
+                "B": "They rarely consider which medicine works better for which patient.",
+                "C": "They tell patients its possible side effects during a period of 24 hours.",
+                "D": "They tell patients to comply with the directions of drug manufacturers."
+              },
+              "answer": "A",
+              "evidencePara": 3,
+              "analysis": "根据题干关键词doctors do when prescribing medicine可以将答案定位到第三段第一句。定位解析第三段第一句指出，当医生给患者开药时，他们很少考虑服药的最佳时间，因此选项A正确。选项A中的give little thought to the time of taking it for maximum effect是原文中rarely consider the best time to take it的同义转述。选项B、C、D的表述在原文中均未提及，可排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：根据题干关键词doctors do when prescribing medicine可以将答案定位到第三段第一句。定位解析第三段第一句指出，当医生给患者开药时，他们很少考虑服药的最佳时间，因此选项A正确。",
+                "locate": "文章第 3 段",
+                "stemZh": "医生在为人们开药时会做什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 49,
+              "stem": "Why do doctors advise patients to take most drugs in the morning or in the evening?",
+              "options": {
+                "A": "To discourage them from making complaints.",
+                "B": "To ensure they take the drugs as instructed.",
+                "C": "To comply with new research findings strictly.",
+                "D": "To guarantee the maximum effect of the drugs."
+              },
+              "answer": "B",
+              "evidencePara": 3,
+              "analysis": "根据题干关键词take most drugs in the morning or in the evening可以将答案定位到第三段最后一句。定位解析第三段最后一句指出，指导患者在早晨或晚上服药主要是为了确保他们遵医瞩服药，故选项B正确。选项中的as instructed与原文中的compliance为同义转述关系。选项A和C原文均未提及，可排除；原文明确指出，当医生给患者开药时，他们很少考虑服药的最佳时间，因此【避错】选项D与原文相矛盾，故也可排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：根据题干关键词take most drugs in the morning or in the evening可以将答案定位到第三段最后一句。定位解析第三段最后一句指出，指导患者在早晨或晚上服药主要是为了确保他们遵医瞩服药，故选项B正确。",
+                "locate": "文章第 3 段",
+                "stemZh": "为什么医生建议患者在早晨或晚上服用大多数药物？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What does the author suggest near the end of the passage?",
+              "options": {
+                "A": "Considering drug-taking timing when prescribing drugs fbr patients.",
+                "B": "Making treatments less complex by taking drug timing into account.",
+                "C": "Conducting more studies to find out the best timing for treating different diseases.",
+                "D": "Finding out the most effective drugs for treating diseases through further research."
+              },
+              "answer": "C",
+              "evidencePara": 6,
+              "analysis": "寇根据题干关键词near the end of the passage可以将答案定位到最后一段第一句。最后一段第一句指出，我们需要开展更多研究，以确定治疗不同疾病的最佳给药时间，故选项C正确。选项A所说的“在为患者开药时考虑服药时间”是作者隐含的观点，而非作者在文末直接提出的建议，故排除；【避错】选项B在文中并未提及，可排除；原文的核心话题为“服药时间”，故选项D所说的“最有效的药物”也可排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：寇根据题干关键词near the end of the passage可以将答案定位到最后一段第一句。最后一段第一句指出，我们需要开展更多研究，以确定治疗不同疾病的最佳给药时间，故选项C正确。",
+                "locate": "文章第 6 段",
+                "stemZh": "在文章快结束时，作者提出了什么建议？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "Katharine Abraham, an economics professor, was chatting with her hairdresser (理发师)about retirement plans. The economist said she plans to continue working because she wants to. The hairdresser agreed but fbr a different reason: She needs the money.",
+            "Both scenarios (情况)are contributing to a big increase in the number of people in the US working into their 70s. Over the past 20 years, the share of Americans working in their 70s has risen from less than 10% to nearly 15%.",
+            "In addition to people being healthier and living much longer, economists say that a combination of financial considerations such as years of slow rise in real wages and a shift away from traditional pensions in the private sector are some of the reasons people delay retirement. The decline of manufacturing and the increase in the number of people working in less labor-intensive occupations also has contributed to the trend, says Abraham, who researches work and retirement decisions of older Americans.",
+            "uWhich matters more depends on what your history up until that point has been in the type of work you're doing,\" Abraham says.",
+            "The overall trend is hitting Americans of all different levels of educational attainment, although the percentages vary by category. The share of Americans with bachelor's degrees who were working into their 70s reached nearly 20% in 2018. For those with a high school degree or less, the proportion of those working in their 70s had risen to around 10%, while those with some college education were in the middle at around 15%.",
+            "Martin Neil Baily, an economist who is leading a research project on retirement security, notes that quitting a career can lead to feelings of isolation and loneliness, particularly for men. He suggests that many college-educated workers are choosing to stay in the labor force more fbr social benefits than for financial • 2025年12月四级真题(第一套)• reasons. They're also more likely to be in professional occupations where they tend to enjoy their work more.",
+            "Workers in more physical jobs, meanwhile, may be more likely to look forward to retiring, Baily says, suggesting those who stay on are more likely doing so for financial reasons."
+          ],
+          "paragraphsZh": [
+            "经济学教授凯瑟琳·亚伯拉罕正与她的理发师聊起退休计划。这位经济学家表示自己打算继续工作，因为她想工作。理发师表示赞同，但理由截然不同：她需要这笔钱。",
+            "这两种情况都导致了美国70岁以上仍在工作的人数大幅增加。在过去20年里，美国70多岁劳动人口比例已从不足10%上升至近15%。",
+            "经济学家表示，除了人们更加健康、寿命更长外，多重经济因素也是人们延迟退休的部分原因，例如实际工资多年来增长缓慢，以及私营部门传统养老金制度的转型。亚伯拉罕是研究美国老年人的工作和退休决策的，她表示，制造业的衰退和从事劳动强度较低职业人数的增加，也助推了这一趋势。",
+            "亚伯拉罕称：“哪一种因素的影响更大，取决于在此之前你从事的工作类型所积淀的个人经历。",
+            "”这一总体趋势影响着所有不同教育水平的美国人，尽管不同类别的比例存在差异。2018年，拥有学士学位的美国人中，工作至70岁以上的比例接近20%。对于高中及以下学历的人来说，这一比例已上升至约10%，而接受过部分大学教育的人群则处于中间水平，约为15%。",
+            "负责一项退休保障研究项目的经济学家马丁·尼尔·贝利指出，结束职业生涯可能导致孤立感和孤独感，尤其是对男性而言。他认为，许多受过大学教育的劳动者选择留在劳动力市场，更多是出于社交效益，而非经济考量。他们也更可能从事专业职业，这类工作往往让他们更享受其中。",
+            "贝利表示，与此同时，从事体力劳动的人可能更期待退休，这表明那些留下来的人更有可能是出于经济考量。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What do we learn from the passage about the economics professor and her hairdresser?",
+              "options": {
+                "A": "They differ in their reasons for continuing to work.",
+                "B": "They are both committed to working into their 70s.",
+                "C": "They are happy about their current financial situation.",
+                "D": "They hold different views about postponing retirement."
+              },
+              "answer": "A",
+              "evidencePara": 1,
+              "analysis": "16四级2025.12（第一套）！· retirement plans退休计划·contribute to导致；促成·financial considerations经济考量；财务因素·real wages实际工资·pensionn.养老金；退休金·private sector私营部门·manufacturingn.制造业·labor-intensiveadj.劳动密集型·educational attainment教育程度·categoryn.种类，范畴·bachelor's degree 学士学位·proportion n.比例·isolationn.孤立；隔绝·lonelinessn.孤独；寂寞·professional occupations 专业性职业·physical jobs体力工作根据题干关键词 the economics professor and her hairdresser可定位到第一段。定位解析第一段第二、三句明确指出，这位经济学家表示自己打算继续工作，因为她想工作。理发师表示赞同，但理由截然不同：她需要这笔钱。由此可知，二者继续工作的原因存在差异，故选项A正确。选项中的differ in their reasons是原文for a different reason的同义转述。原文只提到她们都打算继续工作，并未提及她们决心工作到70多岁，故【避错】选项B可排除；原文并没有提及二者的经济状况，选项C可排除；第一段讨论的是二者“继续工作”的原因，并未提及她们对“延迟退休”这一现象或政策本身的“看法”，故D项也可排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：16四级2025.12（第一套）！",
+                "locate": "文章第 1 段",
+                "stemZh": "关于经济学教授和她的理发师，我们从文章中可以了解到什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "第一段讨论的是二者“继续工作”的原因，并未提及她们对“延迟退休”这一现象或政策本身的“看法”，故D项也可排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What is one of the reasons for people to delay retirement?",
+              "options": {
+                "A": "More and more people have switched to less intellectually challenging jobs.",
+                "B": "The number of jobs suitable for older people has increased in the private sector.",
+                "C": "The rate of wage increase in terms of purchasing power has slowed down for years.",
+                "D": "More and more people in the workplace find it hard to rely on traditional pensions."
+              },
+              "answer": "C",
+              "evidencePara": 3,
+              "analysis": "根据题干关键词reasons for people to delay retirement可定位到第三段第一句。定位第三段第一句指出，多重经济因素也是人们延迟退休的部分原因，例如实际工资多年来增长缓慢，以及私营部门传统养老金制度的转型。选项C中的wage..in terms of purchasing power与原文中的real wages（实际工资，即考虑购买力后的工资）含义相同，has slowed down for years对应slow rise，故选项C正确。选项A、B、D的描述在原文中均未提及，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：根据题干关键词reasons for people to delay retirement可定位到第三段第一句。定位第三段第一句指出，多重经济因素也是人们延迟退休的部分原因，例如实际工资多年来增长缓慢，以及私营部门传统养老金制度的转型。",
+                "locate": "文章第 3 段",
+                "stemZh": "人们延迟退休的原因之一是什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What is the general trend in people delaying retirement?",
+              "options": {
+                "A": "The higher their earnings, the more likely they are tempted to delay retirement.",
+                "B": "Those who have more job satisfaction tend to retire later than those who have less.",
+                "C": "More men than women are likely to stay in the labor force until their late seventies.",
+                "D": "The higher their educational level, the more likely they are to delay retirement."
+              },
+              "answer": "D",
+              "evidencePara": 5,
+              "analysis": "根据题干关键词general trend可定位到第五段。第五段第二、三句明确提到，2018年，拥有学士学位的美国人中，工作至70岁以上的比例接近20%。对于高中及以下学历的人来说，这一比例已上升至约10%，而接受过部分大学教育的人群则处于中间水平，约为15%。这一数据体现了教育水平越高，延迟退休的可能性越大，故选项D正确。文章未提及收入水平与延迟退休趋势的直接关系，【避错】选项A可排除；该趋势数据并未提及工作满意度，选项B也可排除；原文未涉及性别差异的对比，故选项C也可排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：根据题干关键词general trend可定位到第五段。第五段第二、三句明确提到，2018年，拥有学士学位的美国人中，工作至70岁以上的比例接近20%。",
+                "locate": "文章第 5 段",
+                "stemZh": "人们延迟退休的总体趋势是什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What is the chief reason for college-educated workers delaying retirement according to an economist?",
+              "options": {
+                "A": "Enjoying financial security.",
+                "B": "Staying connected socially.",
+                "C": "Contributing more professionally.",
+                "D": "Increasing social security payments."
+              },
+              "answer": "B",
+              "evidencePara": 6,
+              "analysis": "第六段第二句指出，经济学家马丁·尼尔·贝利认为，许多受过大学教育的劳动者选择留在劳动力市场，更多是出于社交效益，而非经济考量。Staying connected socially是对social benefits的合理阐释，故选项B正确。享受经济保障属于financial reasons，而原文明确指出，并非出于经济原因，故【避错】选项A可排除；选项C和选项D原文均未提及，均可排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：第六段第二句指出，经济学家马丁·尼尔·贝利认为，许多受过大学教育的劳动者选择留在劳动力市场，更多是出于社交效益，而非经济考量。Staying connected socially是对social benefits的合理阐释，故选项B正确。",
+                "locate": "文章第 6 段",
+                "stemZh": "据一位经济学家称，受过大学教育的从业者延迟退休的主要原因是什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What does the passage say about people doing manual work?",
+              "options": {
+                "A": "They are eager to enjoy life after retiring.",
+                "B": "They are 1 汰ely to have financial troubles.",
+                "C": "They generally don't enjoy doing it.",
+                "D": "They tend to anticipate retirement."
+              },
+              "answer": "D",
+              "evidencePara": 7,
+              "analysis": "定？根据题干关键词people doing manual work可定位到最后一段。解析最后一段明确指出，从事体力劳动的人可能更期待退休，故选项D正确。选项中的anticipate retirement与原文中的look forward to retiring为同义转述关系。原文未提及从事体力劳动的人渴望退休后享受生活，仅说明他们期待退休，故【避错】选项A可排除；选项B和选项C在原文中均没有依据，可排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：定？根据题干关键词people doing manual work可定位到最后一段。",
+                "locate": "文章第 7 段",
+                "stemZh": "关于从事体力劳动的人，文章说了什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "近年来，中国政府高度重视民直经洗(private economy)的发展，出台了一系列政策支持民营企业。截至2025年3 月底，全国民营企业数量超过5700万家，占企业总量的92.3%。民营企业不仅数量稳步增长，质量和结构也在不断提升。民营企业的研发投入不断增加，在新一代信息技术、人工智能等领域发展迅速。民营企业核心竞争力的增强为中国经济的高质量发展提供了有力支撑。• 2025年12月四级真题（第一套）•",
+    "referenceEn": "In recent years, the Chinese government has attached great importance to the development of the private economy and introduced a series of policies to support private enterprises. As of the end of March 2025, the number of private enterprises nationwide has exceeded 57 million, accounting for 92.3% of the total number. Private enterprises have achieved not only steady growth in quantity but also continuous improvement in quality and structure. With increasing investment in research and development, private enterprises have expanded rapidly in fields such as new-generation information technology and artificial intelligence. The enhanced core competitiveness of private enterprises has provided strong support for China's high-quality economic development.",
+    "keyPhrases": [
+      "民营企业核心竞争力的增强 The enhanced core competitiveness of private"
+    ],
+    "analysis": "1．第一句：“近年来”翻译为In recent years；“高度重视”和“出台”并列，翻译成并列谓语动词，即has attached great importance to和and introduced。2．第二句：“占企业总量的92.3%”表示伴随情况，翻译成现在分词短语，即accounting for 92.3%of the total number.3．第三句：“不仅数量稳步增长，质量和结构也在不断提升”含有“不仅………而且…….”的并列结构，翻译为have achieved not only steady growth in quantity but also continuous improvement in quality and structure。4．第四句：“研发投入不断增加”是“在新一代信息技术、人工智能等领域发展迅速”的原因或背景信息，前者可翻译成with结构，即With increasing investment in research and development，后者翻译为private enterprises have expanded rapidly in fields such as new-generation information technology and artificialintelligenceo5．第五句：句子主语是“民营企业核心竞争力的增强”，翻译为The enhanced core competitiveness of private enterprises；“为中国经济的高质量发展提供了有力支撑”为谓语和宾语部分，翻译为has provided strong support for China's high-quality economic development。18四级2025.12（第一套）"
+  }
+}

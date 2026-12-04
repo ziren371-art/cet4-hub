@@ -1,0 +1,1831 @@
+{
+  "id": "2020-09-set2",
+  "title": "2020年9月英语四级真题（第2套）",
+  "year": 2020,
+  "month": 9,
+  "set": 2,
+  "audioPath": "audio/2020-09-set1.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to write an essay on the use of PowerPoint（PPT) in class. You can start your essay with the sentence \"The use of PowerPoint is becoming increasingly popular in class.\" You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "The use of PowerPoint is becoming increasingly popular in class. However, its use in class is a controversial issue that has raised much concern. I think we'd better hold a cautious attitude towards the use of PPT in class.\n\nOn the one hand, well-designed PPT slides can definitely enhance teaching efficiency because all the knowledge has been prepared beforehand and teachers don't need to spend time writing on the blackboard. What's more, many delicately designed PPT slides are quite attractive to students. On the other hand, we have to admit there are some potential problems with the overuse of PPT in class. For example, many teachers don't know how to teach without PPT because of their heavy reliance on PPT. In addition, there is a possibility that some students are distracted by the decorations or animation of PPT slides, which leads to lower learning efficiency. In brief, teachers are supposed to take both the teaching efficiency and students' learning outcome into consideration, and make a good balance between them.\n\nAfter all, all the use of PPT should respect the educational principles and students' real needs. 四级2020年¥54",
+    "sampleTranslation": "【1】严格按照题目要求中给出的提示语开篇点题。 【2】使用However 话锋一转，引出自己的观点。 【3】【5】 分别使用 On the one hand 和 On the other hand从正反两个方面对在课堂上使用 PPT的优势和存在的问题进行论证，支撑作者所持的谨慎态度。 【4】使用What's more 补充分论点，进一步说明在课堂上使用PPT的好处。 【6】使用For example进行举例论证，使文章有理有据。 【7】使用In addition补充分论点，说明使用PPT对学生可能造成的影响。 【8】使用Inbrief 引出结论，总结全文。 【9】使用After all深化主题:PPT的使用应该顾及教育规律和学生需求。",
+    "scoringPoints": [
+      "第1段引出话题，表明立场：PPT在课堂上的使用越来越普遍，但是我们应该对其持谨慎态度。",
+      "第2段从正反两方面论证课堂中使用PPT的优势以及过度使用可能存在的问题。一方面，精心准备的PPT可以提高教学效率，对学生也充满吸引力；另一方面，在课堂上过度使用PPT有潜在危害：教师过度依赖PPT，学生的注意力被PPT上的无关信息分散。",
+      "第3段得出结论并升华主题：教师需要综合考虑教学效率和学生学习效果教学技术应该尊重教育规律和学生需求。"
+    ],
+    "usefulExpressions": [
+      "online materials 在线资料",
+      "presentation 显示，呈现",
+      "multimedia 多媒体",
+      "template 模板",
+      "abundant 丰富的",
+      "dramatic 引入注目的",
+      "boost 促进,增加",
+      "willingness 乐意，心甘情愿",
+      "avoidance 避免",
+      "teaching capacity 教学能力"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              157.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A NASA satellite orbiting over Portugal took photographs that reveal the effects of pollution from ships. One of the photos shows a thin film of clouds above the brilliant blue of the North Atlantic, cut by white lines of thicker clouds that look like scars. NASA officials explained those thicker clouds are signs of ship traffic below. When ships power their way through the ocean, they pump exhaust into the atmosphere, just as cars do. And those massive amounts of particles can cause clouds to form. Get enough of those particles in one place, as from the exhaust of a ship, and they can lead to the creation of new clouds easily visible from space. \"These clouds can be huge. Some of them stretch hundreds of kilometres from end to end,\" NASA officials said. It's likely that these sorts of clouds are having some effect on the global climate, according to NASA officials. But scientists aren't yet sure what effect it has.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What has caused the thick clouds in the photos taken by NASA satellite?",
+                "options": {
+                  "A": "Ship traffic in the Atlantic.",
+                  "B": "Warm currents in the ocean.",
+                  "C": "Exhaust from cars in Europe.",
+                  "D": "Particles emitted by power plants."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。新闻开头提到，美国宇航局官员解释说这些较厚的云层是大西洋上船舶往来的标记，船舶在大西洋上来回穿梭，就像汽车将废气排放到大气中一样排出颗粒物，大量的颗粒便形成了云层。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻开头提到，美国宇航局官员解释说这些较厚的云层是大西洋上船舶往来的标记，船舶在大西洋上来回穿梭，就像汽车将废气排放到大气中一样排出颗粒物，大量的颗粒便形成了云层。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What do NASA officials think about the thick clouds?",
+                "options": {
+                  "A": "They need to be taken seriously.",
+                  "B": "They have a huge effect on fishery.",
+                  "C": "They might be causing trouble to air flights.",
+                  "D": "They may be affecting the world's climate."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。新闻末尾提到，美国宇航局官员称这些云层面积很大，可绵延数百公里，很可能会对全球气候造成一定的影响。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻末尾提到，美国宇航局官员称这些云层面积很大，可绵延数百公里，很可能会对全球气候造成一定的影响。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              157.5,
+              286.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Staff at a suburban supermarket in Melbourne say they feel unsafe at work after security guards were removed. This came after a series of physical attacks and verbal abuse by customers. More than 50 workers at the store have signed a letter calling for a permanent security guard following a series of incidents, including a customer threatening to attack a supervisor with a knife. A security worker had guarded the store each night from 7 p.m. until 12 a. m., but that had stopped suddenly on Monday, employees said. One worker said an angry customer had thrown a chicken at his head after complaining about how long she had waited to be served. Another worker said the lack of protection at the store made her feel uncomfortable at work. However, the spokesman of the supermarket said the store had taken strong action in response to incidents. \"We have found very few instances of bad customer behavior at our store in the past year. In the rare cases we have seen bad behavior, we have taken strong action in response, including banning a customer from the store.\"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3,
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "For what purpose did the staff at a supermarket in Melbourne sign a letter?",
+                "options": {
+                  "A": "To appeal for higher wages.",
+                  "B": "To demand better health care.",
+                  "C": "To call for a permanent security guard.",
+                  "D": "To dismiss the bad-tempered supervisor."
+                },
+                "answer": "C",
+                "analysis": "目的原因题。新闻开头提到，墨尔本一家超市的员工表示保安撤离后缺乏安全感，此前该超四级2020年¥34市员工遭到了顾客的肢体攻击和口头漫骂。在发生了一系列事件后，超市50多名员工联名写信，要求雇用一名长期保安。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：目的原因题。新闻开头提到，墨尔本一家超市的员工表示保安撤离后缺乏安全感，此前该超四级2020年¥34市员工遭到了顾客的肢体攻击和口头漫骂。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What did the spokesman of the supermarket say regarding the employees' demand?",
+                "options": {
+                  "A": "It had already taken strong action.",
+                  "B": "It would put customers' needs first.",
+                  "C": "It would take their appeal seriously.",
+                  "D": "It was seeking help from the police."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。新闻末尾提到，超市已经采取强有力的措施来应对这些冲突，在过去一年里，几乎没有顾客与员工发生冲突的事件。而在为数不多的几次冲突中，超市也采取了措施，比如禁止顾客进入超市。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻末尾提到，超市已经采取强有力的措施来应对这些冲突，在过去一年里，几乎没有顾客与员工发生冲突的事件。而在为数不多的几次冲突中，超市也采取了措施，比如禁止顾客进入超市。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              286.8,
+              438.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Drivers on their way to the Polish capital of Warsaw on Wednesday morning found the road blocked by an unusual obstacle: tons of liquid chocolate that spilled onto the motorway. A truck carrying the sweet load hit a road barrier and overturned, blocking two lanes. The cracked tank spilled a pool of rapidly-hardening chocolate, which quickly covered the width of the road. While the driver was taken to hospital with a broken arm, firefighters struggled to remove a reported twelve tons of solid chocolate from the road. A representative for the firefighters told the local TV that removing the chocolate was worse than dealing with to get rid of the sticky substance. The local TV also noted that the cleanup spanned more than a mile, because drivers simply drove through the chocolate after the crash, leaving a long chocolate trail. But despite the sticky situation, firefighters and police attending to the cleanup were reportedly cheerful about the long task ahead. After all, who could be mad about twelve tons of chocolate?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What did drivers on the motorway to Warsaw find?",
+                "options": {
+                  "A": "The road was flooded.",
+                  "B": "The road was blocked.",
+                  "C": "The road was frozen with snow.",
+                  "D": "The road was covered with spilled gas."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。新闻开头提到，周三早上，在去往波兰首都华沙的高速公路上，司机们发现道路被数吨洒出的液体巧克力堵塞了。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻开头提到，周三早上，在去往波兰首都华沙的高速公路上，司机们发现道路被数吨洒出的液体巧克力堵塞了。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What does the report say about the accident?",
+                "options": {
+                  "A": "A truck plunged into a pool of liquid chocolate.",
+                  "B": "The heavy snow made driving very difficult.",
+                  "C": "The truck driver dozed off while driving.",
+                  "D": "A truck hit a barrier and overturned."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。新闻中提到，一辆载满甜食的卡车撞到路障后翻车，堵塞了两条车道。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻中提到，一辆载满甜食的卡车撞到路障后翻车，堵塞了两条车道。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What did the firefighters' representative tell the local TV?",
+                "options": {
+                  "A": "It was a long time before the cleanup was finished.",
+                  "B": "It was a hard task to remove the spilled substance.",
+                  "C": "It was fortunate that no passenger got injured.",
+                  "D": "It was difficult to contact the manufacturer."
+                },
+                "answer": "B",
+                "analysis": "细节推断题。新闻中提到，一名消防员告诉当地电视台，清理这些巧克力比清理大雪还难，由此推断,清理洒出的巧克力是一个艰巨的任务。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻中提到，一名消防员告诉当地电视台，清理这些巧克力比清理大雪还难，由此推断,清理洒出的巧克力是一个艰巨的任务。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversations and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              438.8,
+              657.0
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Lisa, why did you pay for your meal with cash instead of the payment apps on your phone?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well, I've gone back to cash. I'm only using payment apps if that's the only option. I'm trying to save money for a new phone, and I find that using cash rather than payment apps helps me to save.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "But how? Money is money, isn't it? I don't think it matters whether you take it out to the bank and put it in your wallet or simply transfer from your bank account to the seller's bank account using an app.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "No, I believe it does matter. It's a psychological phenomenon. I believe we have less connection with the value of our money when we just tap the \"Approve\" buttons on our phones.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "You might have a point. Since I stopped carying cash around and started using my phone apps to pay, I may have developed a tendency to buy more small or non-essential items.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "That's highly possible. Think about the amount of time we spend with our phones in our hands, and all the things we do with our phones. It sometimes seems that our phone is buying the product for us, not ourselves.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "So cashless payment affects our ability to budget?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "I believe so. If we spend a hundred yuan in cash, we realize that we don't have that hundred yuan to spend on something else. But if we're spending electronically, we are less likely to make that mental calculation.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I stopped using my credit card because I found I was spending excessively. Perhaps I should take the same approach of paying using my phone.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "It's worth considering. 四级2020年¥35",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "Why did the woman decide to go back to cash for payment?",
+                "options": {
+                  "A": "She wanted to save for a new phone.",
+                  "B": "She found it much safer to use cash.",
+                  "C": "She could enjoy discount with cash.",
+                  "D": "She had been cheated using phone apps."
+                },
+                "answer": "A",
+                "analysis": "目的原因题。对话开头，男士询问女士为何不用手机支付而是用现金支付。女士说她想揽钱买一部新手机，她发现用现金付款能帮自己省钱。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：目的原因题。对话开头，男士询问女士为何不用手机支付而是用现金支付。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "What happens when people use apps for payment according to the woman?",
+                "options": {
+                  "A": "They can save a lot more time and trouble.",
+                  "B": "They find it less difficult to make purchases.",
+                  "C": "They derive greater pleasure from buying things.",
+                  "D": "They are less aware of the value of their money."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。对话中,两人对现金支付和手机支付持不同的看法，女士认为现金支付能帮助省钱,男士却认为这两种方式没有区别。女士向男士解释,这是一种心理现象，当我们只是在手机上点击“同意支付”按钮时，我们对金钱的价值就不那么在意了。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：对话中,两人对现金支付和手机支付持不同的看法，女士认为现金支付能帮助省钱,男士却认为这两种方式没有区别。女士向男士解释,这是一种心理现象，当我们只是在手机上点击“同意支付”按钮时，我们对金钱的价值就不那么在意了。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "What might the man tend to buy with payment apps?",
+                "options": {
+                  "A": "More valuable items.",
+                  "B": "More non-essential things.",
+                  "C": "Everyday necessities.",
+                  "D": "Electronic devices."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。对话过程中,男士逐渐认同女士的观点，用手机上的应用程序支付可能会让他买更多的小物件或者非必需品。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：对话过程中,男士逐渐认同女士的观点，用手机上的应用程序支付可能会让他买更多的小物件或者非必需品。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "What does the man think of electronic payment?",
+                "options": {
+                  "A": "It can improve shopping efficiency.",
+                  "B": "It is altering the way of shopping.",
+                  "C": "It may lead to excessive spending.",
+                  "D": "It appeals more to younger people."
+                },
+                "answer": "C",
+                "analysis": "细节推断题。对话末尾，男士认为无现金支付会影响我们的预算能力，他之所以停用信用卡就是因为发现这种支付方式会导致过度消费，他觉得自己也应该停止使用手机支付。也就是说，男士认为电子支付可能会导致过度消费。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话末尾，男士认为无现金支付会影响我们的预算能力，他之所以停用信用卡就是因为发现这种支付方式会导致过度消费，他觉得自己也应该停止使用手机支付。也就是说，男士认为电子支付可能会导致过度消费。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              657.0,
+              850.2
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Hello, Mr. Brown. I was expecting your call. My secretary told me you were having some problems with the wooden table. Is that right?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "No, no. The table is fine. The problem is the chairs.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Oh, the chairs. So what exactly is the issue?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Well, put simply, these are not the chairs my wife and I selected in your store last week. There must be some confusion with our order.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Oh, I see. I'm looking through my files now, and I see that the delivery was this morning. Is that correct?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Yes.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Do you mind describing the chairs that were delivered to your apartment, Mr. Brown?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Sure. These have a flat back with a rounded top and are very heavy. They are light brown and look kind of cheap. The ones we ordered were dark brown to match the table.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Right, of course. It says here you purchased the Arlington table and four Milano chairs. As you said, there must have been some confusion with the order. I'm terribly sorry. We will send a van to collect those four and replace them with the Milano you purchased. Will tomorrow 9 a. m. be okay, Mr. Brown?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Yes, that would be great. Thank you.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Good. Did everything else you ordered from us arrive okay?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Yes, I think so. Let me check. The mirror and two paintings are here. The two coffee tables are also here. And the sofa... Yes, we haven't noticed anything else wrong or missing. But if we do, we will certainly let you know.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Okay, great. Once again, I'm sorry for the confusion and trouble caused.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "Why did the man call the woman?",
+                "options": {
+                  "A": "He wanted to order some wooden furniture.",
+                  "B": "He had to change the furniture delivery time.",
+                  "C": "He had a problem with the furniture delivered.",
+                  "D": "He wanted the furniture store to give him a refund."
+                },
+                "answer": "C",
+                "analysis": "目的原因题。对话开头，女士说秘书告诉自己男士购买的桌子有问题。男士回答说有问题的不是桌子,而是椅子。由此可知，男士打电话的原因是他收到的椅子有问题。四级2020年¥36",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：目的原因题。对话开头，女士说秘书告诉自己男士购买的桌子有问题。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What did the woman ask the man to do?",
+                "options": {
+                  "A": "Send the furniture back to the store.",
+                  "B": "Describe the furniture he received.",
+                  "C": "Collect the furniture he ordered.",
+                  "D": "Buy another brand of furniture."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。男士告知女士是椅子有问题后，女士请男士描述送到他公寓的椅子的情况。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：男士告知女士是椅子有问题后，女士请男士描述送到他公寓的椅子的情况。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "What did the woman promise to do for the man?",
+                "options": {
+                  "A": "Correct their mistake.",
+                  "B": "Improve their service.",
+                  "C": "Apologize to his wife.",
+                  "D": "Give the money back."
+                },
+                "answer": "A",
+                "analysis": "细节推断题。对话中,女士意识到发错货后，告知男士会派出车辆进行退换，并询问明早9点是否可以。由此可知,女士会纠正他们的错误，帮男士退换货物。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话中,女士意识到发错货后，告知男士会派出车辆进行退换，并询问明早9点是否可以。由此可知,女士会纠正他们的错误，帮男士退换货物。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What did the woman do at the end of the conversation?",
+                "options": {
+                  "A": "She recommended a new style.",
+                  "B": "She offered some gift to the man.",
+                  "C": "She apologized to the man once more.",
+                  "D": "She checked all the items with the man."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。对话末尾，女士再次因发错货向男士道歉。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话末尾，女士再次因发错货向男士道歉。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passages and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              850.2,
+              1057.0
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Do you have too much stuff? Are you, dare we say it \"untidy\"? Say hello to a TV show called \"Tidying Up with Marie Kondo\", a home improvement show based on her wildly popular book The Life-Changing Magic of Tidying Up. In the show, Marie Kondo acts as a tiny garbage fairy for messy people, visiting their houses to share the wisdom of the \"KonMari\" method. This method is simple in theory but can be endlessly complex in practice. You divide all the stuff in your houseall of itinto several categories, and then examine each itemall of themto see if it sparks joy. If it does, you keep it. If it doesn't, you thank it and neatly discard it. So, is the TV show inspiring people to tidy up? Firsthand accounts seem to indicate a small wave of people bringing piles of donation bags to used goods stores. One store received thousands of bags of used possessions in one day. January is usually the stores' slow season for donations because it's cold and people don't want to bother, but not this January. People seemed determined to clean up their homes. One used bookstore received a month's worth of books in donations in a week when a man gave over fifty boxes of books from his home. It seems Marie's TV show is having a big impact after all.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What is Marie Kondo's TV show about?",
+                "options": {
+                  "A": "Reading books of wisdom.",
+                  "B": "Tidying up one's home.",
+                  "C": "Sharing with others.",
+                  "D": "Donating to charity."
+                },
+                "answer": "B",
+                "analysis": "细节推断题。短文开头问道，你是否有太多的杂物，随后指出看 Marie Kondo的电视节目可能会有帮助,这是一个有关改善居家环境的节目。由此可推断,该节目与清理家中的杂物有关。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文开头问道，你是否有太多的杂物，随后指出看 Marie Kondo的电视节目可能会有帮助,这是一个有关改善居家环境的节目。由此可推断,该节目与清理家中的杂物有关。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What things can be kept in one's home according to Marie Kondo?",
+                "options": {
+                  "A": "Things that make one happy.",
+                  "B": "Things that are becoming rare.",
+                  "C": "Things that occupy little space.",
+                  "D": "Things that cost a lot of money."
+                },
+                "answer": "A",
+                "analysis": "细节推断题。短文中提到,Marie Kondo有一个方法能让家里变得井井有条，这个方法说起来容易做起来难。具体的办法是把家里所有的物品分成几类，看哪件物品能激发你的喜爱之情，如果喜爱，就留下。由此可知,Marie Kondo 建议留下的是那些让人高兴的物品。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文中提到,Marie Kondo有一个方法能让家里变得井井有条，这个方法说起来容易做起来难。具体的办法是把家里所有的物品分成几类，看哪件物品能激发你的喜爱之情，如果喜爱，就留下。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What do we learn about one used bookstore this January?",
+                "options": {
+                  "A": "It joined the city's clean-up campaign.",
+                  "B": "It sold as many as fifty boxes of books.",
+                  "C": "It received an incredibly large number of donated books.",
+                  "D": "It did little business because of the unusual cold weather."
+                },
+                "answer": "C",
+                "analysis": "细节推断题。短文中提到,Marie Kondo的电视节目还是产生了很大的影响。一月份天气寒冷，通常是商店捐赠的淡季。但今年一月份，人们似乎决心行动起来收拾家里，有人整理出了50多箱书捐赠给一家二手书店，该书店一周内收到的捐书量相当于过去一个月的捐赠量。由此可知，该书店在一月份收到了大量的捐赠图书。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文中提到,Marie Kondo的电视节目还是产生了很大的影响。一月份天气寒冷，通常是商店捐赠的淡季。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1057.0,
+              1225.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "At just 12 years old, Mike Hannon is making a difference in his communityone lunch at a time. \"Mike's Lunches of Love\" has fed more than 2,000 of the town's most vulnerable residents. Mike delivers meals to the homeless. \"It's like a way to give people joy, maybe spark something in them that can change them,\" Mike told WBZ-TV. The mayor of Mike's town feels that Mike is a great community leader, especially in such times of so much negative news. While his father commented on how proud he was of his son, yet, Mike isn't looking for praise, but kindness in return. He hopes his acts of charity will influence others to spread positive actions in their own towns. Mike includes a handwritten message of joy on each bag. His message and star power has spread all over the country. To date, his online page to raise funds has brought in more than $44,000 and counting, raising more than $17,000 in just one day, with the help of many famous actors and others. People from all over the country are sending special handcrafted bags to help the young man with 四级2020年¥37 his mission to help those in need. Many are hoping the simple act of kindness spreads. Mike is seen as hope for the future of the town, the country and the world.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19,
+                  20,
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What does Mike Hannon do to help people in his town?",
+                "options": {
+                  "A": "Give free meals to the homeless.",
+                  "B": "Provide shelter for the homeless.",
+                  "C": "Help the vulnerable to cook lunches.",
+                  "D": "Call for change in the local government."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。短文开头提到，年仅12岁的Mike正在为他的社区带来改变一日一顿午餐，“Mike的爱心午餐”已为镇上2，000多名弱势居民提供了帮助，他为无家可归的人免费送饭。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文开头提到，年仅12岁的Mike正在为他的社区带来改变一日一顿午餐，“Mike的爱心午餐”已为镇上2，000多名弱势居民提供了帮助，他为无家可归的人免费送饭。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What does Mike hope others will do?",
+                "options": {
+                  "A": "Strengthen co-operation.",
+                  "B": "Promote understanding.",
+                  "C": "Win national support.",
+                  "D": "Following his example."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。短文中提到,Mike 希望用自己的善举影响别人，在他们自己的城镇传播正能量。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文中提到,Mike 希望用自己的善举影响别人，在他们自己的城镇传播正能量。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "How are people all over the country responding to what Mike is doing?",
+                "options": {
+                  "A": "Spreading news of his deeds.",
+                  "B": "Writing him thank-you notes.",
+                  "C": "Following the example he sets.",
+                  "D": "Sending him hand-made bags."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。短文最后提到，Mike 的善举影响了很多人，全国各地的人们都给他送来了特制的手工包，以帮助这个以帮人为已任的年轻人。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文最后提到，Mike 的善举影响了很多人，全国各地的人们都给他送来了特制的手工包，以帮助这个以帮人为已任的年轻人。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1225.3,
+              1429.0
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "In a recent study carried out by psychologists on the disruptive effects of smartphones, two groups of college students were given word search puzzles. The first group was told to complete the puzzles with its participants' smartphones in their line of sight. The second group, however, was told that the phones would interfere with the equipment in the experiment, and would need to be moved away from the testing area. Midway through the second group's solving of the puzzles, the experimenter called one of the phones and let it ring for a while before hanging up. Many of the students in that group were unable to focus from then on, becoming anxious and performing more poorly than the first group.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Use of electronics has also been known to lead to a decline in human interactions. Rather than having real-life conversations, many express emotions and engage in deep conversations through social media sites. Many students use their phones and computers during class for non-academic activities, which leads to poor grades. Perhaps the most dramatic impact is the reduction in the amount of sleep, which leads to poor health and weight gain. Technology is a great tool; however, it's important to recognize its downsides. Lack of sleep, reduction of productivity and weight gain are only a few. If we're not careful about all these minor problems right now, the effect on the future generation is going to be much bigger.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  24,
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What were the college students in both groups required to do in the study?",
+                "options": {
+                  "A": "To solve word search puzzles.",
+                  "B": "To send smartphone messages.",
+                  "C": "To test their eyesight using a phone app.",
+                  "D": "To install some audio equipment in a lab."
+                },
+                "answer": "",
+                "analysis": "细节辨认题。短文开头提到，在心理学家最近进行的一项关于智能手机破坏性影响的研究中，两组大学生被要求做字谜游戏。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 ：短文开头提到，在心理学家最近进行的一项关于智能手机破坏性影响的研究中，两组大学生被要求做字谜游戏。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What do we learn about many of the students in the second test group after the phone rang?",
+                "options": {
+                  "A": "They could not go on until the ringing stopped.",
+                  "B": "They could no longer concentrate on their task.",
+                  "C": "They grabbed the phone and called back right away.",
+                  "D": "They asked their experimenter to hang up the phone."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。短文提到,在第二组学生解字谜的过程中,实验者拨通了某位学生的手机，让它响了一会才挂断电话。之后,第二组的许多学生无法集中注意力，变得焦虑,表现得比第一组更差。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文提到,在第二组学生解字谜的过程中,实验者拨通了某位学生的手机，让它响了一会才挂断电话。之后,第二组的许多学生无法集中注意力，变得焦虑,表现得比第一组更差。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "According to the passage， what is the most 四级2020年¥38 dramatic impact of smartphone use?",
+                "options": {
+                  "A": "A rise in emotional problems.",
+                  "B": "A decline in sports activities.",
+                  "C": "A reduction in the amount of sleep.",
+                  "D": "A decline in academic performance."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。短文提到，智能手机会带来各种负面影响，如人际交往和学业问题，但最大的影响是睡眠时长的缩短，这会导致健康状况不佳和肥胖问题。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文提到，智能手机会带来各种负面影响，如人际交往和学业问题，但最大的影响是睡眠时长的缩短，这会导致健康状况不佳和肥胖问题。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What does the speaker suggest people do?",
+                "options": {
+                  "A": "Protect the eyesight of the younger generation.",
+                  "B": "Take effective measures to raise productivity.",
+                  "C": "Realize the disruptive effects of technology.",
+                  "D": "Ensure they have sufficient sleep every day."
+                },
+                "answer": "",
+                "analysis": "细节推断题。短文最后提到,科技是个伟大的工具，但认识到它的负面作用是很重要的，睡眠的减少、工作效率的降低、肥胖等问题仅仅是冰山一角。如果我们不注意所有这些小问题，对后代的影响将会更大。由此可知，讲话者建议人们要认识到技术的破坏性影响。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 ：短文最后提到,科技是个伟大的工具，但认识到它的负面作用是很重要的，睡眠的减少、工作效率的降低、肥胖等问题仅仅是冰山一角。如果我们不注意所有这些小问题，对后代的影响将会更大。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "It can be seen from the cheapest budget airlines to the world's largest carriers：Airlines across the globe {{26}} various shades of blue in their cabin seats, and it is no {{27}}. There does appear to be some psychology behind it. Blue is {{28}} with the positive qualities of trust, efficiency, quietness, coolness, reflection and calm.\n\nNigel Goode is a leading aviation designer who works at a company which has been delivering aircraft interiors for airlines for {{30}} years. \"Our job as designers is to reinforce the airline's brand and make it more {{29}},\" he says. \"But our primary concern is to deliver an interior that 30 comfort to create a pleasant environment.\"\n\n\"It's all about making the traveling experience less {{31}} and blue is said to induce a feeling of calm. While some of the budget airlines might use brighter, bolder shades, most others go with softened tones. The {{32}} aim is to create a home-like relaxing feel, so airlines tend to use soft colors that feel domestic, {{33}} and earthy for that reason.\"\n\nIt's also a trend that emerged decades ago and has {{34}} stuck. \"Blue became the color of choice because it's a conservative, agreeable, corporate shade that {{35}} being trustworthy and safe. That's why you see it used in all of the older airlines like British Airways,\" Nigel Goode added.",
+      "passageZh": "从最便宜的经济型航空公司到世界上最大的空运公司，我们可以看到，全球的航空公司的机舱座椅都融入了深浅不一的蓝色，这并非巧合。这种做法的背后似乎确实有心理学原因。蓝色与信任、效率、安静、凉爽、沉思和平静这些积极的品质有关。\n\n奈杰尔·古德是一位最好的航空设计师，他在一家公司工作，该公司为航空公司配送飞机内饰长达30年之久。他说：“作为设计师，我们的工作是强化航空公司的品牌，使之更容易被认出。但是我们主要关心的是所配送的内饰能最大限度地令人舒适，以创造令人愉悦的环境。”\n\n“我们的所有工作是让飞行体验不那么紧张，而据说蓝色能产生冷静的感觉。虽然有些经济型航空公司可能使用更亮、更醒目的蓝色，但大多数其他航空公司还是使用柔和的色调。因为主要目的是营造像在家一样的令人放松的感觉，所以航空公司倾向于使用柔和的颜色，给人一种像家的、自然的、朴实的感觉。”\n\n这也是数十年前兴起的趋势，只不过保留到现在。“蓝色之所以成为首选色，是因为它是一种令人愉悦的能代表公司的传统颜色，象征着可信和安全。这就是为什么你会看到像英国航空公司这样的所有老牌航空公司都在用它，”奈杰尔·古德补充道。",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "associated",
+          "pos": "v./adj.",
+          "meaning": "将（·和）联系起来"
+        },
+        {
+          "letter": "B",
+          "word": "coincidence",
+          "pos": "n.",
+          "meaning": "巧合"
+        },
+        {
+          "letter": "C",
+          "word": "determined",
+          "pos": "v./adj.",
+          "meaning": "决定"
+        },
+        {
+          "letter": "D",
+          "word": "drastically",
+          "pos": "adv.",
+          "meaning": "激烈地，急剧地"
+        },
+        {
+          "letter": "E",
+          "word": "enormous",
+          "pos": "adj.",
+          "meaning": "巨大的"
+        },
+        {
+          "letter": "F",
+          "word": "imitate",
+          "pos": "v.",
+          "meaning": "模仿"
+        },
+        {
+          "letter": "G",
+          "word": "indication",
+          "pos": "n.",
+          "meaning": "迹象，标示"
+        },
+        {
+          "letter": "H",
+          "word": "integrate",
+          "pos": "v.",
+          "meaning": "使融入"
+        },
+        {
+          "letter": "I",
+          "word": "maximizes",
+          "pos": "v.",
+          "meaning": "使增加到最大限度"
+        },
+        {
+          "letter": "J",
+          "word": "natural",
+          "pos": "adj.",
+          "meaning": "自然的，不做作的"
+        },
+        {
+          "letter": "K",
+          "word": "principal",
+          "pos": "/adj.",
+          "meaning": "校长"
+        },
+        {
+          "letter": "L",
+          "word": "recognizable",
+          "pos": "adj.",
+          "meaning": "可辨认的，可认"
+        },
+        {
+          "letter": "M",
+          "word": "simply",
+          "pos": "adv.",
+          "meaning": "只是，仅仅"
+        },
+        {
+          "letter": "N",
+          "word": "stressful",
+          "pos": "adj.",
+          "meaning": "充满压力的，紧张的"
+        },
+        {
+          "letter": "O",
+          "word": "symbolizes",
+          "pos": "v.",
+          "meaning": "象征"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "H",
+          "analysis": "【考点】动词辨析题。【语法判断】分析空格所在句子可知,空格前后均为名词词组，句中缺少谓语动词，因此本空应填入动词。【语义判断】本句指出，世界上大大小小的航空公司的飞机座椅都会用到蓝色。因此，本空应填入含有“使用，利用”意义的动词，由此可知本题答案为 H）integrate“使融入”",
+          "analysisStructured": {
+            "conclusion": "选 H (integrate · v. 使融入)：本句指出，世界上大大小小的航空公司的飞机座椅都会用到蓝色。因此，本空应填入含有“使用，利用”意义的动词，由此可知本题答案为 H）integrate“使融入”",
+            "locate": "分析空格所在句子可知,空格前后均为名词词组，句中缺少谓语动词，因此本空应填入动词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 integrate）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "B",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前是限定词no,因此本空应填入名词。【语义判断】由下一句可知，所有航空公司的飞机座椅都会融入蓝色是有其心理学原因的，所以这不是巧合。由此可知，本空应填入含有“巧合”意义的名词，故本题 答案为B）coincidence\"巧合”。",
+          "analysisStructured": {
+            "conclusion": "选 B (coincidence · n. 巧合)：由下一句可知，所有航空公司的飞机座椅都会融入蓝色是有其心理学原因的，所以这不是巧合。由此可知，本空应填入含有“巧合”意义的名词，故本题 答案为B）coincidence\"巧合”。",
+            "locate": "空格前是限定词no,因此本空应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 coincidence）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "A",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前是is,空格后是with,因此本空应填入形容词或动词的分词形式。【语义判断】空格前一句提到，航空公司的飞机座椅都会用到蓝色，其背后有心理学原因。本句揭示原因：蓝色能让人联想到信任、效率、安静、凉爽、沉思和平静这些积极的品质。因此，本空应填四级2020年 55入含有“联系到，联想到“意义的形容词或动词的分词形式，故本题 答案为A）associated\"（与·.）相关联的”。在备选的形容词或动词的分词形式中，其他选项都不能与with搭配，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 A (associated · v./adj. 将（·和）联系起来)：空格前一句提到，航空公司的飞机座椅都会用到蓝色，其背后有心理学原因。本句揭示原因：蓝色能让人联想到信任、效率、安静、凉爽、沉思和平静这些积极的品质。",
+            "locate": "空格前是is,空格后是with,因此本空应填入形容词或动词的分词形式。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v./adj.（本题选 associated）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "L",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前是more，而且空格处所填词作it的宾语补足语，因此本空应填入形容词。【语义判断】空格前的it指代the airline's brand。由句意可知，奈杰尔·古德认为，设计师的工作是强化航空公司的品牌，从而使更多的人认识该品牌。因此，本空应填入含有“可识别的，可辨认的”意义的形容词，由此确定本题 答案为L)recognizable“可辨认的，可认出的”。",
+          "analysisStructured": {
+            "conclusion": "选 L (recognizable · adj. 可辨认的，可认)：空格前的it指代the airline's brand。由句意可知，奈杰尔·古德认为，设计师的工作是强化航空公司的品牌，从而使更多的人认识该品牌。",
+            "locate": "空格前是more，而且空格处所填词作it的宾语补足语，因此本空应填入形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：with + 名词 + [形容词]（补充说明“东西怎么样”，如 goods available to sb.）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "I",
+          "analysis": "【考点】动词辨析题。定语从句，that指代先行词an interior，作从句的主语，而该从句中没有谓语动词。又因为主语是第三人称单数，因此本空应填入动词的第三人称单数形式。【语义判断】由空格后面的 to create a pleasant environment（以创造令人愉悦的环境）可知，飞机的内饰应该让人感到十分舒适。因此，本空应填入含有“产生，制造”意义的动词，结合所给选项，I）maximizes“使增加到最大限度”最符合句意，故为正确答案。在备选的动词第三人称单数形式中，O）symbolizes不符合句意，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 I (maximizes · v. 使增加到最大限度)：由空格后面的 to create a pleasant environment（以创造令人愉悦的环境）可知，飞机的内饰应该让人感到十分舒适。",
+            "locate": "第 30 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 maximizes）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "N",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前是less，而且空格处所填词作the traveling experience的宾语补足语，因此本空应填入形容词。【语义判断】本段解释飞机座椅采用蓝色的原因。and后面的句子指出，据说蓝色能产生冷静的感觉。也就是说，为了让飞行体验不那么紧张而使用蓝色。因此，本空应填入含有“紧张的，有压力的”意义的形容词，由此确定本题 答案为N)stressful\"充满压力的，紧张的”。",
+          "analysisStructured": {
+            "conclusion": "选 N (stressful · adj. 充满压力的，紧张的)：本段解释飞机座椅采用蓝色的原因。and后面的句子指出，据说蓝色能产生冷静的感觉。",
+            "locate": "空格前是less，而且空格处所填词作the traveling experience的宾语补足语，因此本空应填入形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：with + 名词 + [形容词]（补充说明“东西怎么样”，如 goods available to sb.）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "K",
+          "analysis": "【考点】形容词辨析题。K】【语法判断】空格前是定冠词The，后面是名词aim，因此本空应填入形容词。【语义判断】本句指出，目的是营造像在四级2020年¥56家一样的令人放松的感觉。本段第一句也提到，所有工作都是为了让飞行体验不那么紧张。由此可推断，营造令人放松的感觉是主要的目的，因此本空应填入含有“主要的”意义的形容词，故本题 答案为K）principal\"最重要的，主要的”。",
+          "analysisStructured": {
+            "conclusion": "选 K (principal · /adj. 校长)：本句指出，目的是营造像在四级2020年¥56家一样的令人放松的感觉。本段第一句也提到，所有工作都是为了让飞行体验不那么紧张。",
+            "locate": "空格前是定冠词The，后面是名词aim，因此本空应填入形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 /adj.（本题选 principal）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "J",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前的 feel作系动词,而且空格处所填词与domestic、earthy是并列关系，因此本空应填入形容词。【语义判断】由句意可知，航空公司的主要目的是营造轻松的感觉，因此倾向于使用柔和的颜色，给人一种像家的、朴实的感觉。因此，本空应填入含有“轻松，放松”意义的形容词，J）natural\"自然的，不做作的”的词义最接近，由此确定为本题答案。",
+          "analysisStructured": {
+            "conclusion": "选 J (natural · adj. 自然的，不做作的)：由句意可知，航空公司的主要目的是营造轻松的感觉，因此倾向于使用柔和的颜色，给人一种像家的、朴实的感觉。因此，本空应填入含有“轻松，放松”意义的形容词，J）natural\"自然的，不做作的”的词义最接近，由此确定为本题答案。",
+            "locate": "空格前的 feel作系动词,而且空格处所填词与domestic、earthy是并列关系，因此本空应填入形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：to be + [形容词]（系动词 be 后接形容词；to be exact = 确切地说）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "M",
+          "analysis": "【考点】副词辨析题。【语法判断】空格位于谓语动词 has stuck之间，因此应填入副词。【语义判断】本句说明飞机座椅采用蓝色的趋势在数十年前就出现了，一直沿用到现在。stuck（原形是 stick)本义有“卡住”的意思，说明选用蓝色的传统就像被卡住一样，被保留至今。因此，本空应填入含有“只是，只不过”意义的副词，故本题 答案为M）simply“只是，仅仅”。备选副词中，D)drastically~激烈地，急剧地”一般用于说明改变的程度，与句意不符，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 M (simply · adv. 只是，仅仅)：本句说明飞机座椅采用蓝色的趋势在数十年前就出现了，一直沿用到现在。stuck（原形是 stick)本义有“卡住”的意思，说明选用蓝色的传统就像被卡住一样，被保留至今。",
+            "locate": "空格位于谓语动词 has stuck之间，因此应填入副词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：be + [副词] + doing（夹在助动词和动词中间，填 -ly 副词表程度）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "O",
+          "analysis": "【考点】动词辨析题。【语法判断】分析句子结构可知，空格所在部分是定语从句，that指代先行词shade，作从句的主语，而该从句中没有谓语动词。文因为主语是第三人称单数，因此本空应填入动词的第三人称单数形式。【语义判断】第一段最后一句提到，蓝色与信任、效率、安静、凉爽、沉思和平静这些积极的品质有关。而本句又提到，蓝色是一种令人愉悦的能代表公司的传统颜色，可信和安全。所以，本句也是在解释蓝色的象征意义。因此，本空应填含有“象征，代表”意义的动词第三人称单数形式，故本题 答案为O）symbolizes\"象征”。在备选的动词第三人称单数形式中，I）maximizes 不符合句意，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 O (symbolizes · v. 象征)：第一段最后一句提到，蓝色与信任、效率、安静、凉爽、沉思和平静这些积极的品质有关。而本句又提到，蓝色是一种令人愉悦的能代表公司的传统颜色，可信和安全。",
+            "locate": "分析句子结构可知，空格所在部分是定语从句，that指代先行词shade，作从句的主语，而该从句中没有谓语动词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 symbolizes）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by making the corresponding letter on Answer Sheet 2.",
+      "title": "Why Are Asian Americans Missing From Our Textbooks?",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "I still remember my fourth-grade social studies project. Our class was studying the Gold Rush, something all California fourth-graders learned. I was excited because I had asked to research Chinese immigrants during that era. Growing up in the San Francisco Bay Area, I had always known that \"San Francisco\" translated to \"Gold Mountain\" in Chinese. The name had stuck ever since Chinese immigrants arrived on the shores of Northern California in the 1850s, eager to try their luck in the gold mines. Now I'd have the chance to learn about them.",
+          "zh": "我仍然记得四年级时曾经参加的社会研究项目。我们班正在研究“淘金热”，这是加利福尼亚州所有四年级学生都会学习的内容。我感到很兴奋，因为我已经申请研究该时期的中国移民。我在旧金山港湾区长大，所以一直知道SanFrancisco被翻译为中文“旧金山”。自从19世纪50年代中国移民抵达北加利福尼亚州海岸，希望在金矿中有所收获，这个名字就沿用下来了。现在，我终于有机会研究一下中国移民了。"
+        },
+        {
+          "label": "B",
+          "en": "My excitement was short-lived. I remember heading to the library with my class and asking for help. I remember the librarian's hesitation. She finally led me past row after row of books, to a corner of the library where she pulled an oversized book off the shelf. She checked the index and turned over to a page about early Chinese immigrants in California. That was all there was in my entire school library in San Francisco, home of the nation's first Chinatown. That was it.",
+          "zh": "我的兴奋感是短暂的。我记得和同班同学一起去图书馆寻求帮助。我记得图书管理员的犹豫。最后，她带着我走过一排又一排的图书，来到图书馆的一个角落，在那里，她从架子上拿下一本硕大的图书。她查阅了索弓引「，然后翻到了关于早期来到加利福尼亚州的中国移民的一页。这就是在旧金山的我校图书馆里能找到的所有，而旧金山是美国第一个唐人街所在地。仅此而已。"
+        },
+        {
+          "label": "C",
+          "en": "I finally had the opportunity to learn about Asian Americans like myself, and how we became part of the fabric of the United States when I took an introductory class on Asian-American history in college. The class was a revelation. I realized how much had been missing in my textbooks as I grew up. My identity had been shaped by years of never reading, seeing, hearing, or learning about people who had a similar background as me. Why, I wondered, weren't the stories, histories, and contributions of Asian Americans taught in K-12 schools, especially in the elementary schools? Why are they still not taught?",
+          "zh": "当我在大学学习一门关于亚裔美国人历史的人门课程时，我最终有机会了解像我一样的亚裔美国人，以及我们是如何成为美国社会结构的一部分。这门课程揭露了真相。伴随着我的成长，我意识到教科书中缺失了多少信息。多年来，我从未读到、看到、听到或了解到与我背景相似的人们，这塑造了我的身份。我想知道，为什么关于亚裔美国人的故事、历史和贡献并没有在从幼儿园到12年级（K-12）的校园中被教授，尤其是在小学阶段？为什么现在仍然未被教授？"
+        },
+        {
+          "label": "D",
+          "en": "Our students—Asian, Latino, African American, Native American, and, yes, white—stand to gain from a multicultural curriculum. Students of color are more engaged and earn better grades when they see themselves in their studies. Research has also found that white students benefit by being challenged and exposed to new perspectives.",
+          "zh": "我们的学生——亚裔美国人、拉丁美洲人、非裔美国人、印第安人，还有白人——会从跨文化课程中有所收获。当有色人种的学生们在学习过程中看到了关于自己的内容，他们会更加专注而且取得更好的成绩。研究还发现，白人学生在受到挑战或接触到新观点时会获益。"
+        },
+        {
+          "label": "E",
+          "en": "For decades, activists have called for schools to offer anti-racism or multicultural curricula. Yet a traditional American K-12 curriculum continues to be taught from a Eurocentric point of view. Being multicultural often falls back on weaving children of color into photographs, or creating a few supporting characters that happen to be ethnic—an improvement, but superficial nonetheless. Elementary school classrooms celebrate cultural holidays—Lunar New Year! Red envelopes! Lion dancers!—but they're quick to gloss over(掩饰)the challenges and injustices that Asian Americans have faced. Most students don't, for example, learn about the laws that for years excluded Asians from immigrating to the U.S. They don't hear the narratives of how and why Southeast Asian refugees(难民) had to rebuild their lives here.",
+          "zh": "几十年来，一些积极分子呼吁学校提供反种族主义或是跨文化的课程。然而传统的美国K-12课程仍然是在以欧洲为中心的立场被教授。多文化融合往往依靠把有色人种的学生拍到照片中，或是创造某些恰好是少数种族的支持性角色——这是一种改进，但却非常肤浅。小学课堂庆祝一些文化节日——农历新年！发红包！舞狮子！——但是他们很快地掩饰了亚裔美国人面对的挑战和不公平。例如：大多数学生不了解那些多年来禁止亚洲人移民美国的法律。他们听不到东南亚难民是如何以及为何不得不在这里重建他们的生活。"
+        },
+        {
+          "label": "F",
+          "en": "Research into what students learn in school has found just how much is missing in their studies. In an analysis, Christine Sleeter, a professor in the College of Professional Studies at California State University, Monterey Bay, reviewed California's history and social studies framework, the curriculum determined by state educators that influences what is taught in K-12 classrooms. Of the nearly 100 Americans recommended to be studied, 77% were white, 18% were African American, 4% were Native American, and 1% were Latino. None were Asian American.",
+          "zh": "关于学生在校所学内容的研究发现了他们的学习内容中缺失了多少东西。在一次分析报告中，加利福尼亚州立大学蒙特利湾分校专业研究学院的教授克里斯汀·斯瑞特评估了加州历史以及社会研究体系，这些课程是由州教育工作者决定的，影响了K-12课堂的教学内容。在受到推荐接受研究的近100名美国人中，77%是白人，18%是非裔美国人，4%是印第安人，1%是拉丁美洲人。没有一个是亚裔美国人。"
+        },
+        {
+          "label": "G",
+          "en": "Worse, when Asian Americans do make an appearance in lesson books, it is often laced with problems. \"There hasn't been much progress,\" says Nicholas Hartlep, an assistant professor at Metropolitan State University. His 2016 study of K-12 social studies textbooks and teacher manuals found that Asian Americans were poorly represented at best, and subjected to racist caricatures(拙劣的模仿)at worst. The wide diversity of Asian Americans was overlooked; there was very little mention of South Asians or Pacific Islanders, for example. And chances were, in the images, Asian Americans appeared in stereotypical(模式化的)roles, such as engineers.",
+          "zh": "更糟糕的是，当亚裔美国人真正出现在教科书中的时候，经常会出现一些问题。大都会州立大学的助理教授尼古拉斯哈特勒普说：“还没有取得多大进展。”他在2016年对K-12社会研究课本和教师手册的研究中发现，最好的情况是亚裔美国人被描述的非常恶劣，最坏的情况是他们受到了种族主义者拙劣的模仿。亚裔美国人的多样性被忽视；比如，很少提到南亚人或太平洋岛民。而且情况可能是，亚裔美国人的形象以模式化的角色出现，如工程师。"
+        },
+        {
+          "label": "H",
+          "en": "Teachers with a multicultural background or training could perhaps overcome such curriculum challenges, but they're few and far between. In California, 65% of K-12 teachers are white, compared with a student population that is 75% students of color. Nationwide, the gap is even greater. It isn't a requirement that teachers share the same racial or ethnic background as their students, but the imbalance poses challenges, from the potential for unconscious bias to a lack of knowledge or comfort in discussing race and culture.",
+          "zh": "有着多文化背景或是经过这种培训的老师或许能够克服这种课程挑战，但是他们的数量非常稀少。在加利福尼亚州,65%的K-12老师是白人，而与之相对的是学生中有色人种占75%。在全国范围内，这种差距更为悬殊。这并不是要求老师和他们的学生拥有相同的种族或民族背景，但这种不均衡带来了挑战，从潜在的无意识偏见到在讨论种族和文化时缺乏知识或安慰技巧。旧金山州立大学的亚裔美国人研究教授阿里森·廷天科-库贝尔斯说，如何教授种族和民族问题至关重要。她补充说，这与老师的背景没多大关系，但是与培训有关。她说：“你可以有一门很棒的课程，但如果你没有拥有专注于好好教学的老师，课程就不会像你希望的那样有效。”四级2020年 59"
+        },
+        {
+          "label": "I",
+          "en": "How race and ethnicity is taught is crucial, says Allyson Tintiangco-Cubales, an Asian-American studies professor at San Francisco State University. She added that it's not so much about the teacher's background, but about training. \"You can have a great curriculum but if you don't have teachers dedicated(专注于) to teaching it well,\" she says, \"it won't work as well as you want it to.",
+          "zh": ""
+        },
+        {
+          "label": "J",
+          "en": "Some teachers are finding ways to expose students to Asian-American issues — if not during school hours, then outside of them. This summer, Wilson Wong will lead a class of rising fifth-graders at a day camp dedicated to Chinese culture and the Chinese-American community in Oakland, California. His students, for instance, will learn about how Chinese immigrants built the railroads in California, and even have a chance to \"experience\" it themselves: They will race each other to build a railroad model on the playground, with some students being forced to \"work\" longer and faster and at cheaper wages. Wong, a middle school teacher during the school year, hopes he's exposing the students to how Chinese Americans contributed to the U.S., something that he didn't get as a student growing up in the San Francisco Bay Area. \"I planted the seeds early,\" he says. \"That's what I'm hoping for.",
+          "zh": "一些老师正在寻找办法让学生接触亚裔美国人的话题——即便不在课堂中，也会在课外。今年夏天，威尔逊·王将带领一个五年级新生班级参加一个以中国文化和加州奥克兰市华裔美国人社区为主题的日间夏令营。比如，他的学生会学到中国移民如何在加利福尼亚州建造公路，甚至有机会亲身“经历”：他们将在操场上竞相建造铁路模型，迫使一些学生“工作时间更长、速度更快、工资更低。身为一名中学教师的王老师希望他能让学生们了解华裔美国人是如何为美国做出贡献的,这是他曾经还是旧金山港湾区的学生的时候并未得到的。他说：“我很早就种下了种子,这正是我所希望的。”"
+        },
+        {
+          "label": "K",
+          "en": "And, despite setbacks, the tide may finally be turning. California legislators passed a bill last year that will bring ethnic studies to all its public high schools. Some school districts, including San Francisco and Los Angeles, already offer ethnic studies at its high schools. High schools in Portland, Chicago, and elsewhere have either implemented or will soon introduce ethnic studies classes. And, as more high schools begin teaching it, the door could crack open for middle schools, and, perhaps inevitably, elementary schools, to incorporate a truly more multicultural curriculum. Doing so will send an important message to the nation's youngest citizens: Whatever your race or ethnicity, you matter. Your history matters. Your story matters.",
+          "zh": "尽管遇到了挫折,但潮流可能最终会逆转。去年,加利福尼亚州的立法者通过了一项法案,将把种族研究纳入所有公立高中。包括旧金山和洛杉矶在内的一些学区已经在其高中开设了种族研究课程。波特兰市、芝加哥和其他地方的高中已经实施或即将引入种族研究课程。而且，随着越来越多的高中开始教授这门课程，中学的大门可能会打开，也许不可避免的是，小学也会增加一门文化确实更加多元的课程。这样做将向美国最年轻的公民传递一个重要信息：无论你是什么种族或民族，你都很重要。你的历史至关重要。你的故事至关重要。"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "While cultural holidays are celebrated, the injustices experienced by Asian Americans are not exposed in elementary school classrooms.",
+          "answer": "E",
+          "evidenceQuote": "Elementary school classrooms celebrate cultural holidays—Lunar New Year!",
+          "analysis": "【定位】由题干中的cultural holidays、injustices 和Elementary school classrooms 定位到 E）段第四句。【精析】同义转述题。定位句提到，小学课堂庆祝一些文化节日——农历新年！发红包！舞狮子！一但是他们很快地掩饰了亚裔美国人面对的挑战和不公平。题干中的the injustices experienced by Asian Americans 是对定位句中injustices that Asian Americans have faced 的同义转述，故 答案为E）。",
+          "analysisStructured": {
+            "conclusion": "选 E：定位句提到，小学课堂庆祝一些文化节日——农历新年！发红包！",
+            "locate": "由题干中的cultural holidays、injustices 和Elementary school classrooms 定位到 E）段第四句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "injustices that Asian Americans have faced",
+                "target": "the injustices experienced by Asian Americans",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "Little information can be found about Chinese immigrants in the author's school library.",
+          "answer": "B",
+          "evidenceQuote": "She checked the index and turned over to a page about early Chinese immigrants in California.",
+          "analysis": "【定位】由题干中的Chinese immigrants 和 the author's school library定位到B)段第二至七句。【精析】细节归纳题。定位句提到，作者和同班同学一起去图书馆寻求帮助，图书管理员带着他来到图书馆的一个角落，从架子上拿下一本硕大的图书，她查阅索引，翻到了关于早期来到加利福尼亚州的中国移民的一页，这就是在旧金山作者的校图书馆里能找到的所有。根据这段的描述可以看出，作者学校的图书馆里关于中国移民的信息少之又少,故 答案为B)。四级2020年¥57",
+          "analysisStructured": {
+            "conclusion": "选 B：定位句提到，作者和同班同学一起去图书馆寻求帮助，图书管理员带着他来到图书馆的一个角落，从架子上拿下一本硕大的图书，她查阅索引，翻到了关于早期来到加利福尼亚州的中国移民的一页，这就是在旧金山作者的校图书馆里能找到的所有。",
+            "locate": "由题干中的Chinese immigrants 和 the author's school library定位到B)段第二至七句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "A middle school teacher is making a great effort to help students learn about the contributions made by Chinese immigrants to America.",
+          "answer": "J",
+          "evidenceQuote": "Wong, a middle school teacher during the school year, hopes he's exposing the students to how Chinese Americans contributed to the U.S., something that he didn't get as a student growing up in the San Francisco Bay Area.",
+          "analysis": "【定位】由题干中的a middle school teacher、contributions 和 Chinese immigrants to America定位到J)段倒数第三句。【精析】同义转述题。定位句提到，身为一名中学教师的王老师希望他能让学生们了解华裔美国人是如何为美国做出贡献的，这是他曾经还是旧金山港湾区的学生的时候并未得到的。题干中的help students learn about 对应定位句中的 he's exposing the students to，题干中的 Chinese immigrants to America 对应定位句中的 Chinese Americans，故 答案为J）。",
+          "analysisStructured": {
+            "conclusion": "选 J：定位句提到，身为一名中学教师的王老师希望他能让学生们了解华裔美国人是如何为美国做出贡献的，这是他曾经还是旧金山港湾区的学生的时候并未得到的。",
+            "locate": "由题干中的a middle school teacher、contributions 和 Chinese immigrants to America定位到J)段倒数第三句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "he's exposing the students to",
+                "target": "help students learn about",
+                "note": "同义替换"
+              },
+              {
+                "source": "Chinese Americans",
+                "target": "Chinese immigrants to America",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "No Asian Americans were included in the list of historical figures recommended for study in K-12 classrooms.",
+          "answer": "F",
+          "evidenceQuote": "Of the nearly 100 Americans recommended to be studied, 77% were white, 18% were African American, 4% were Native American, and 1% were Latino.",
+          "analysis": "【定位】由题干中的 No Asian Americans 和recommended for study定位到F)段最后两句。【精析】细节归纳题。定位句提到,在受到推荐接受研究的近100名美国人中，77%是白人，18%是非裔美国人，4%是印第安人，1%是拉丁美洲人。没有一个是亚裔美国人。由此可知，用于K-12 课堂研究、受到推荐的历史人物名单中，不包含亚裔美国人，故 答案为F）。",
+          "analysisStructured": {
+            "conclusion": "选 F：定位句提到,在受到推荐接受研究的近100名美国人中，77%是白人，18%是非裔美国人，4%是印第安人，1%是拉丁美洲人。没有一个是亚裔美国人。",
+            "locate": "由题干中的 No Asian Americans 和recommended for study定位到F)段最后两句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "There is an obvious lack of teachers with a multicultural perspective to meet the curriculum challenges in America.",
+          "answer": "H",
+          "evidenceQuote": "Teachers with a multicultural background or training could perhaps overcome such curriculum challenges, but they're few and far between.",
+          "analysis": "【定位】由题干中的lack of teachers、a multicultural perspective 和 curriculum challenges定位到H)段第一句。【精析】同义转述题。定位句提到，有着多文化背景或是经过这种培训的老师或许能够克服这种课程挑战，但是他们的数量非常稀少。题干中的teachers with a multicultural perspective 对应定位句中的Teachers with a multicultural background or training，题干中的 meet the curriculum challenges对应定位句中的overcome such curriculum challenges，故 答案为H)。",
+          "analysisStructured": {
+            "conclusion": "选 H：定位句提到，有着多文化背景或是经过这种培训的老师或许能够克服这种课程挑战，但是他们的数量非常稀少。",
+            "locate": "由题干中的lack of teachers、a multicultural perspective 和 curriculum challenges定位到H)段第一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "Teachers with a multicultural background or training",
+                "target": "teachers with a multicultural perspective",
+                "note": "同义替换"
+              },
+              {
+                "source": "overcome such curriculum challenges",
+                "target": "meet the curriculum challenges",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "Students of ethnic backgrounds learn better from a multicultural curriculum.",
+          "answer": "D",
+          "evidenceQuote": "Our students—Asian, Latino, African American, Native American, and, yes, white—stand to gain from a multicultural curriculum.",
+          "analysis": "【定位】由题干中的ethnic backgrounds、learn better 和 a multicultural curriculum 定位到 D)段第一、二句。【精析】细节归纳题。定位句提到，我们的学生一亚裔美国人、拉丁美洲人、非裔美国人、印第安人，还有白人——会从跨文化课程中有所收获。当有色人种的学生们在学习过程中看到了关于自己的内容，他们会更加专注而且取得更好的成绩。也就是说，在这种多文化融合的课程中，有色人种的学生们收获更大。题干中的learn better是对定位句中 are more engaged and earn better grades 的归纳概括,故 答案为D）。",
+          "analysisStructured": {
+            "conclusion": "选 D：定位句提到，我们的学生一亚裔美国人、拉丁美洲人、非裔美国人、印第安人，还有白人——会从跨文化课程中有所收获。当有色人种的学生们在学习过程中看到了关于自己的内容，他们会更加专注而且取得更好的成绩。",
+            "locate": "由题干中的ethnic backgrounds、learn better 和 a multicultural curriculum 定位到 D)段第一、二句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "are more engaged and earn better grades",
+                "target": "learn better",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "Now more and more high schools in America are including ethnic studies in their curriculums.",
+          "answer": "K",
+          "evidenceQuote": "Some school districts, including San Francisco and Los Angeles, already offer ethnic studies at its high schools.",
+          "analysis": "【定位】由题干中的 high schools in America、ethnic studies 和 curriculums 定位到 K)段第二至四级2020年¥58四句。【精析】细节归纳题。定位句提到，去年,加利福尼亚州的立法者通过了一项法案，将把种族研究纳入所有公立高中。包括旧金山和洛杉矶在内的一些学区已经在其高中开设了种族研究课程。波特兰市、芝加哥和其他地方的高中已经实施或即将引入种族研究课程。归纳该部分大意，可以概括为：越来越多的美国高中正在将种族研究纳入课程体系中,故 答案为K)。",
+          "analysisStructured": {
+            "conclusion": "选 K：定位句提到，去年,加利福尼亚州的立法者通过了一项法案，将把种族研究纳入所有公立高中。包括旧金山和洛杉矶在内的一些学区已经在其高中开设了种族研究课程。",
+            "locate": "由题干中的 high schools in America、ethnic studies 和 curriculums 定位到 K)段第二至四级2020年¥58四句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "A study of some K-12 textbooks and teacher manuals showed that Asian Americans were inadequately and improperly represented in them.",
+          "answer": "G",
+          "evidenceQuote": "His 2016 study of K-12 social studies textbooks and teacher manuals found that Asian Americans were poorly represented at best, and subjected to racist caricatures(拙劣的模仿)at worst.",
+          "analysis": "【定位】由题干中的 some K-12 textbooks and teacher manuals 和 inadequately and improperly represented定位到G)段第三句。【精析】同义转述题。定位句提到，他在2016年对K-12社会研究课本和教师手册的研究中发现，最好的情况是亚裔美国人被描述的非常恶劣，最坏的情况是他们受到了种族主义者拙劣的模仿。由此可知，K-12教科书和教师手册中对亚裔美国人的描述是不恰当的。题干中的 inadequately and improperly represented 对应定位句中的 poorly represented，故 答案为G）。",
+          "analysisStructured": {
+            "conclusion": "选 G：定位句提到，他在2016年对K-12社会研究课本和教师手册的研究中发现，最好的情况是亚裔美国人被描述的非常恶劣，最坏的情况是他们受到了种族主义者拙劣的模仿。由此可知，K-12教科书和教师手册中对亚裔美国人的描述是不恰当的。",
+            "locate": "由题干中的 some K-12 textbooks and teacher manuals 和 inadequately and improperly represented定位到G)段第三句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "poorly represented",
+                "target": "inadequately and improperly represented",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "When taking a class in college, the author realized that a lot of information about Asian Americans was left out of the textbooks he studied.",
+          "answer": "C",
+          "evidenceQuote": "I finally had the opportunity to learn about Asian Americans like myself, and how we became part of the fabric of the United States when I took an introductory class on Asian-American history in college.",
+          "analysis": "【定位】由题干中的 taking a class in college、information about Asian Americans 和 left out of the textbooks定位到 C)段第一至三句。【精析】同义转述题。定位句提到，当作者在大学学习一门关于亚裔美国人历史的入门课程时，他最终有机会了解像他一样的亚裔美国人，以及他们是如何成为美国社会结构的一部分。这门课程揭露了真相。伴随着作者的成长，他意识到教科书中缺失了多少信息。综合来看这三句，作者在学习了大学课程后了解了更多关于亚裔美国人的信息，同时也发现K-12教育阶段缺失很多信息。题干中的 was left out是对定位句中 had been missing的同义转述，故 答案为C）。",
+          "analysisStructured": {
+            "conclusion": "选 C：定位句提到，当作者在大学学习一门关于亚裔美国人历史的入门课程时，他最终有机会了解像他一样的亚裔美国人，以及他们是如何成为美国社会结构的一部分。这门课程揭露了真相。",
+            "locate": "由题干中的 taking a class in college、information about Asian Americans 和 left out of the textbooks定位到 C)段第一至三句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "had been missing",
+                "target": "was left out",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "An Asian-American studies professor placed greater emphasis on teacher training than on teachers' background.",
+          "answer": "I",
+          "evidenceQuote": "How race and ethnicity is taught is crucial, says Allyson Tintiangco-Cubales, an Asian-American studies professor at San Francisco State University.",
+          "analysis": "【定位】由题干中的an Asian-American studies professor、teacher training 和 teacher's background定位到I)段第一、二句。【精析】同义转述题。定位句提到，旧金山州立大学的亚裔美国人研究教授阿里森·廷天科-库贝尔斯说，如何教授种族和民族问题至关重要。她补充说，这与老师的背景没多大关系，但是与培训有关。题干中的 placed greater emphasis on teacher training than on teachers'’ background 对应定位句中的 not so much about the teacher's background，but about training,故答案为 I)。",
+          "analysisStructured": {
+            "conclusion": "选 I：定位句提到，旧金山州立大学的亚裔美国人研究教授阿里森·廷天科-库贝尔斯说，如何教授种族和民族问题至关重要。她补充说，这与老师的背景没多大关系，但是与培训有关。",
+            "locate": "由题干中的an Asian-American studies professor、teacher training 和 teacher's background定位到I)段第一、二句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "not so much about the teacher's background",
+                "target": "background",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "When is cleaning was a crime? When you're doing it to create art, obviously. A number of street artists around the world have started expressing themselves through a practice known as reverse graffiti (涂鸦). They find dirty surfaces and paint them with images or messages using cleaning brushes or pressure hoses (高压水管). Either way, it's the same principle: the image is made by cleaning away the dirt. Each artist has their own individual style but all artists share a common aim: to draw attention to the pollution in our cities. The UK's Paul Curtis, better known as Moose, operates around Leeds and London and has been commissioned by a number of companies to make reverse graffiti advertisements.",
+            "Brazilian artist, Alexandre Orion, turned one of Sao Paulo's transport tunnels into an amazing wall painting in 2006 by getting rid of the dirt. Made up of a series of white skulls (颅骨), the painting reminds drivers of the effect their pollution is having on the planet. \"Every motorists sits in the comfort of their car, but they don't give any consideration to the price their comfort has for the environment and consequently for themselves,\" says Orion.",
+            "The anti-pollution message of the reverse graffiti artists confuses city authorities since the main argument against graffiti is that it spoils the appearance of both types of property: public and private. This was what Leeds City Council said about Moose's work: \"Leeds residents want to live in clean and attractive neighbourhoods. We view this kind of advertising as environmental damage and will take strong action against it.\" Moose was ordered to \"clean up his act.\" How was he supposed to do this: by making all property he had cleaned dirty again?",
+            "As for the Brazilian artist's work, the authorities were annoyed but could find nothing to charge him with. They had no other option but to clean the tunnel—but only the parts Alexandre had already cleaned. The artist merely continued his campaign on the other side. The city officials then decided to take drastic action. They not only cleaned the whole tunnel but every tunnel in Sao Paulo."
+          ],
+          "paragraphsZh": [
+            "什么时候清理墙壁是一种犯罪呢？很明显，是在你清理墙壁进行艺术创作的时候。世界各地的很多街头艺术家开始通过一种叫反向涂鸦的活动来表达自己的思想。他们找到一些有污垢的墙面，然后用清洁刷或高压水管在上面画上图像或文字。不管用哪种方式，原则是一样的：通过擦去污垢画上图像。每个艺术家都有他们自己的个人风格，但是所有的艺术家都有一个共同的目的：提醒人们注意我们城市里的污染。英国的保罗·柯蒂斯,更广为人知的名字是穆斯，活跃在利兹市和伦敦市，受很多公司的委托来制作反向涂鸦广告。",
+            "巴西艺术家亚历山大·奥利恩在2006年通过清除灰尘把圣保罗的一条交通隧道变成了一幅令人惊叹的壁画。这幅画是由一系列的白色颅骨构成的，就是在提醒司机他们造成的污染对地球的影响。“每一位汽车驾驶员舒服地坐在他们的车里，但是他们丝毫没有考虑到他们的舒适给环境带来了什么代价，从而给他们自身又带来了什么代价，”奥利恩说道。四级2020年¥61反向涂鸦艺术家的这种反污染的信息让城市当局很困惑，因为反对涂鸦的主要论点就是涂鸦会破坏公共和私有两种类型的财产的外观。利兹市议会对穆斯的作品作出这样的评价：“利兹市民想要生活在干净和有魅力的社区里。我们认为这种广告是对环境的破坏，我们会采取强硬措施来抵制它。”穆斯被",
+            "要求“清理自己做过的事”。他应该怎么做呢？要把他已经清洁的所有墙面再弄脏吗？",
+            "对于那位巴西艺术家的作品，当局非常恼怒，但是找不到任何理由指控他。他们没有别的选择，只能把隧道清理了——个但只是清理了亚历山天已经清理的那部分。这位艺术家只好在另一边继续他的宣传活动。然后圣保罗市官员决定采取严厉措施。他们不仅清理了整个隧道，而且把圣保罗的每一条隧道都清理了。"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What do we learn from the passage about reverse graffiti?",
+              "options": {
+                "A": "It uses paint to create anti-pollution images.",
+                "B": "It creates a lot of trouble for local residents.",
+                "C": "It causes lots of distraction to drivers.",
+                "D": "It turns dirty walls into artistic works."
+              },
+              "answer": "D",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的reverse graffiti定位到首段第三句。【精析】细节辨认题。定位句后的两句指出，他们找到一些有污垢的墙面，然后用清洁刷或高压水管在上面画上图像或文字。不管用哪种方式，原则是一样的：通过擦去污垢画上图像。由此可知，反向涂鸦使肮脏的墙面变成了艺术作品，故 答案为D)。【避错】首段第四句提到，街头艺术家找到一些有污垢的墙面，然后用清洁刷或高压水管在上面画上图像或文字，而不是使用颜料，故排除A）。首四级2020年¥60段倒数第二句提到，所有的艺术家都有一个共同的目的，即提醒人们注意我们城市里的污染，而非给当地市民造成困扰，故排除B）。第二段提及一条交通隧道里的反向涂鸦壁画旨在提醒司机他们造成的污染对地球的影响，但并未说反向涂鸦会分散司机的注意力，故排除C）。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句后的两句指出，他们找到一些有污垢的墙面，然后用清洁刷或高压水管在上面画上图像或文字。不管用哪种方式，原则是一样的：通过擦去污垢画上图像。",
+                "locate": "由题干中的reverse graffiti定位到首段第三句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "首段第四句提到，街头艺术家找到一些有污垢的墙面，然后用清洁刷或高压水管在上面画上图像或文字，而不是使用颜料，故排除A）"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "首四级2020年¥60段倒数第二句提到，所有的艺术家都有一个共同的目的，即提醒人们注意我们城市里的污染，而非给当地市民造成困扰，故排除B）"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "第二段提及一条交通隧道里的反向涂鸦壁画旨在提醒司机他们造成的污染对地球的影响，但并未说反向涂鸦会分散司机的注意力，故排除C）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What do reverse graffiti artists try to do?",
+              "options": {
+                "A": "Publicise their artistic pursuit.",
+                "B": "Beautify the city environment.",
+                "C": "Raise public awareness of environmental pollution.",
+                "D": "Express their dissatisfaction with local governments."
+              },
+              "answer": "C",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的reverse graffiti artists 定位到首段倒数第二句。【精析】细节辨辨认题。定位句指出，所有的艺术家都有一个共同的目的：提醒人们注意我们城市里的污染。由此可知，反向涂鸦艺术家想提高公众对于环境污染的意识，故 答案为C）。【避错】文中没有提及反向涂鸦艺术家想要宣传他们的艺术追求，故排除A）。反向涂鸦虽然产生了美化城市的效果，但这并不是反向涂鸦艺术家的目的，故排除B）。文中没有提及反向涂鸦艺术家想要表达他们对当地政府的不满，故排除D）。",
+              "analysisStructured": {
+                "conclusion": "选 C：细节辨辨认题。定位句指出，所有的艺术家都有一个共同的目的：提醒人们注意我们城市里的污染。",
+                "locate": "由题干中的reverse graffiti artists 定位到首段倒数第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "文中没有提及反向涂鸦艺术家想要宣传他们的艺术追求，故排除A）"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "反向涂鸦虽然产生了美化城市的效果，但这并不是反向涂鸦艺术家的目的，故排除B）"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "文中没有提及反向涂鸦艺术家想要表达他们对当地政府的不满，故排除D）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What do we learn about Brazilian artist Alexandre Orion?",
+              "options": {
+                "A": "He was good at painting white skulls.",
+                "B": "He chose tunnels to do his graffiti art.",
+                "C": "He suggested banning all polluting cars.",
+                "D": "He was fond of doing creative artworks."
+              },
+              "answer": "B",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的Brazilian artist Alexandre Orion定位到第二段第一句。【精析】推理判断题。定位句指出，巴西艺术家亚历山大·奥利恩在2006年通过清除灰尘把圣保罗的一条交通隧道变成了一幅令人惊叹的壁画。由此可见，亚历山大·奥利恩选择了在隧道里创作他的涂鸦艺术，故 答案为B）。【避错】第二段第二句指出，亚历山大·奥利恩创作的反向涂鸦壁画是由一系列的白色颅骨构成的，但由此并不能推断出亚历山大·奥利恩擅长画白色的颅骨，故排除A）。第二段最后一句指出，奥利恩认为，每一位汽车驾驶员舒服地坐在他们的车里，但是他们丝毫没有考虑到他们的舒适给环境进而给他们自己带来的代价。奥利恩确实提醒司机要注意环境污染问题，但由此无法推出奥利恩建议禁止所有污染环境的汽车，C)为过度推断,故排除。第二段只是指出亚历山大·奥利恩创作了一幅令人惊叹的反向涂鸦壁画，由此无法推断他喜欢创作艺术作品，D）为过度推断，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句指出，巴西艺术家亚历山大·奥利恩在2006年通过清除灰尘把圣保罗的一条交通隧道变成了一幅令人惊叹的壁画。由此可见，亚历山大·奥利恩选择了在隧道里创作他的涂鸦艺术，故 答案为B）。",
+                "locate": "由题干中的Brazilian artist Alexandre Orion定位到第二段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "第二段第二句指出，亚历山大·奥利恩创作的反向涂鸦壁画是由一系列的白色颅骨构成的，但由此并不能推断出亚历山大·奥利恩擅长画白色的颅骨，故排除A）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What does the author imply about Leeds City Council's decision?",
+              "options": {
+                "A": "It is simply absurd.",
+                "B": "It is well-informed.",
+                "C": "It is rather unexpected.",
+                "D": "It is quite sensible."
+              },
+              "answer": "A",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的Leeds City Council's decision定位到第三段第二至五句。【精析】观点态度题。定位句提到，利兹市议会对穆斯的作品作出这样的评价：“利兹市民想要生活在干净和有魅力的社区里。我们认为这种广告是对环境的破坏，我们会采取强硬措施来抵制它。”穆斯被要求“清理自己已做过的事”。他应该怎么做呢？要把他已经清洁的所有墙面再弄脏吗？作者以反讽的语气说明无法清除已经创作好的反向涂鸦作品。由此可见，作者暗示利兹市议会的决定很荒谬，故 答案为A）。【避错】根据定位句，作者并不认为利兹市议会的决定非常有见地、很出人意料或非常明智，故排除B)、C)和D)。",
+              "analysisStructured": {
+                "conclusion": "选 A：观点态度题。定位句提到，利兹市议会对穆斯的作品作出这样的评价：“利兹市民想要生活在干净和有魅力的社区里。",
+                "locate": "由题干中的Leeds City Council's decision定位到第三段第二至五句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "根据定位句，作者并不认为利兹市议会的决定非常有见地、很出人意料或非常明智，故排除B)、C)和D)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "根据定位句，作者并不认为利兹市议会的决定非常有见地、很出人意料或非常明智，故排除B)、C)和D)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "根据定位句，作者并不认为利兹市议会的决定非常有见地、很出人意料或非常明智，故排除B)、C)和D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 50,
+              "stem": "How did Sao Paulo city officials handle Alexandre Orion's reverse graffiti?",
+              "options": {
+                "A": "They made him clean all the tunnels in Sao Paulo.",
+                "B": "They took drastic action to ban all reverse graffiti.",
+                "C": "They charged him with polluting tunnels in the city.",
+                "D": "They made it impossible for him to practice his art."
+              },
+              "answer": "D",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的Sao Paulo city officials定位到最后一段最后两句。【精析】推理判断题。定位句指出，圣保罗市官员决定采取严厉措施。他们不仅清理了整个隧道，而且把圣保罗的每一条隧道都清理了。由此可知，所有隧道被清理干净了，亚历山大就无法在隧道里进行反向涂鸦创作了，故 答案为D）。【避错】最后一段第二句指出，当局没有别的选择，只能把隧道清理了—一但只是清理了亚历山大已经清理的那部分，而不是让亚历山大亲自去清理，故排除A）。最后一段倒数第二句指出，圣保罗市官员决定采取严厉措施，即清理了该市所有的隧道，而非禁止所有反向涂鸦创作，故排除B）。最后一段第一句指出，对于那位巴西艺术家的作品当局非常恼怒，但是找不到任何理由指控他，C)与本句说法相矛盾，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句指出，圣保罗市官员决定采取严厉措施。他们不仅清理了整个隧道，而且把圣保罗的每一条隧道都清理了。",
+                "locate": "由题干中的Sao Paulo city officials定位到最后一段最后两句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "最后一段第二句指出，当局没有别的选择，只能把隧道清理了—一但只是清理了亚历山大已经清理的那部分，而不是让亚历山大亲自去清理，故排除A）"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "最后一段倒数第二句指出，圣保罗市官员决定采取严厉措施，即清理了该市所有的隧道，而非禁止所有反向涂鸦创作，故排除B）"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "The practice of paying children an allowance became popular in America about 100 years ago. Nowadays, American kids on average receive about $800 per year in allowance. But the vast majority of American parents who pay allowance tie it to the completion of housework. Although many parents believe that paying an allowance for completing chores benefits their children, a range of experts expressed concern that tying allowance very closely to chores may not be ideal. In fact, the way chores work in many households worldwide points to another way.",
+            "Suniya Luthar, a psychologist, is against paying kids for chores. Luthar is not opposed to giving allowances, but she thinks it's important to establish that chores are done not because they will lead to payment, but because they keep the household running. Luthar's suggested approach to allowance is compatible with that of writer Ron Lieber, who advises that allowances be used as a means of showing children how to save, give, and spend on things they care about. Kids should do chores, he writes, \"for the same reason adults do, because the chores need to be done, and not with the expectation of compensation.\"",
+            "This argument has its critics, but considering the way chores are undertaken around the world may change people's thinking. Professor David Lancy of Utah State University has studied how families around the world handle chores. At about 18 months of age, Lancy says, most children become eager to help their parents, and in many cultures, they begin helping with housework at that age. They begin with very simple tasks, but their responsibilities gradually increase. And they do these tasks without payment. Lancy contrasts this with what happens in America. \"We deny our children's bids to help until they are 6 or 7 years old,\" Lancy says, \"when many have lost the desire to help and then try to motivate them with payment. The solution to this problem is not to try to use money as an incentive to do housework, but to get children involved in housework much earlier, when they actually want to do it.\""
+          ],
+          "paragraphsZh": [
+            "给孩子零用钱这种做法大约在100年前就开始在美国流行了。现在，美国孩子平均每年收到的零用钱大约有800美元。但是绝大多数发放零用钱的美国父母将零用钱与完成家务联系在一起。尽管很家务联系得太紧密了可能并不理想。实际上，世界上很多家庭中家务活的效果朝着另一个方向发展。",
+            "心理学家苏妮娅·卢瑟反对因为做家务而给孩子钱。卢瑟不反对给孩子零用钱，但是她认为重要的是应该明确不是因为做家务能得到钱而做家务，而是因为做家务能让一个家庭正常运转。卢瑟建议的获取零用钱的方法与作家罗恩·利伯建议的方法一致。罗恩·利伯建议零用钱被用作一种向孩子展示如何节省、给予和花在他们在乎的东西上的方法。孩子们应该做家务，他写道：“和成人做家务的理由一样，因为应该做家务，而不是因为期望得到补偿。”",
+            "但是考虑到世界上做家务的方式可能会改变人们的想法，也有人批评这种观点。犹他州立大学教授大卫·兰西研究了世界各地的家庭是如何处理家务的。兰西说,在大约18个月的时候,大多数孩子变得渴望帮助他们的父母，而且在很多文化中，他们从那个年龄起开始帮忙做家务。他们从很简单的任务始，但是他们的责任会逐渐增长。并且他们做这些任务是没有报酬的。兰西把这种现象和美国的做法进行了对比。“直到孩子们六七岁的时候，我们才接受让孩子们尝试帮忙，”兰西说，“那时很多孩子已经失去了帮忙的意愿，然后我们试图用报酬来激励他们。解决这个问题的办法不是试图用金钱来激励孩子做家务，而是当他们真正想做的时候,让他们更早地参与到家务中。”四级2020年 63"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What do some experts think about paying children for doing chores?",
+              "options": {
+                "A": "It may benefit children in more ways than one.",
+                "B": "It may help children learn the worth of labor.",
+                "C": "It may not turn out to be the best thing to do.",
+                "D": "It may not be accepted by low-income parents."
+              },
+              "answer": "C",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的 some experts、paying children和chores定位到首段第四句。【精析】细节辨认题。定位句指出，尽管很多父母认为因为完成家务活而给孩子零用钱对他们的孩子来说是有益的，但很多专家担心把零用钱和做家务联系得太紧密了可能并不理想。由此可知，专家认为给孩子钱让他们做家务可能不是最好的办法,故答案为 C）。选项 C)中的 the best thing对应定位句中的ideal。【避错】首段第四句提到，很多父母认为因为完成家务活而给孩子零用钱对他们的孩子是有益的，这是很多美国父母的想法，非专家的看法，故排除A）。首段第二句提到大多数美国父母把给孩子零用钱和完成家务活联系在一起，但并未指出专家认为这会让孩子懂得劳动的价值，故排除B）。原文并未提及低收入家庭，故排除D）。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句指出，尽管很多父母认为因为完成家务活而给孩子零用钱对他们的孩子来说是有益的，但很多专家担心把零用钱和做家务联系得太紧密了可能并不理想。由此可知，专家认为给孩子钱让他们做家务可能不是最好的办法,故答案为 C）。",
+                "locate": "由题干中的 some experts、paying children和chores定位到首段第四句。",
+                "stemZh": "",
+                "paraphrases": [
+                  {
+                    "source": "ideal",
+                    "target": "the best thing",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "首段第四句提到，很多父母认为因为完成家务活而给孩子零用钱对他们的孩子是有益的，这是很多美国父母的想法，非专家的看法，故排除A）"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "首段第二句提到大多数美国父母把给孩子零用钱和完成家务活联系在一起，但并未指出专家认为这会让孩子懂得劳动的价值，故排除B）"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "原文并未提及低收入家庭，故排除D）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 52,
+              "stem": "According to Suniya Luthar, doing chores will help children learn to ____.",
+              "options": {
+                "A": "share family responsibilities",
+                "B": "appreciate the value of work",
+                "C": "cultivate the spirit of independence",
+                "D": "manage domestic affairs themselves"
+              },
+              "answer": "A",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的Suniya Luthar定位到第二段第一、二句。四级2020年62【精析】细节辨认题。定位句提到，心理学家苏妮娅·卢瑟反对因为做家务而给孩子钱。卢瑟不反对给孩子零用钱，但是她认为重要的是应该明确不是因为做家务能得到钱而做家务，而是因为做家务能让一个家庭正常运转。由此可知，苏妮娅·卢瑟认为做家务能帮孩子学会分担家庭责任，故 答案为A）。【避错》文中没有提及欣赏工作的价值，故排除B）。第二段第三、四句指出，卢瑟建议的获取零用钱的方法与作家罗恩·利伯建议的方法一致。罗恩·利伯建议零用钱被用作一种向孩子展示如何节省、给予和花在他们在乎的东西上的方法，由此无法推出做家务可培养孩子的独立精神，故排除C）。第二段第二句指出，卢瑟认为应该明确不是因为能得到钱而做家务，而是因为做家务能让一个家庭正常运转，由此不能推出让孩子们自己操持家庭事务,D)为过度推理，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句提到，心理学家苏妮娅·卢瑟反对因为做家务而给孩子钱。卢瑟不反对给孩子零用钱，但是她认为重要的是应该明确不是因为做家务能得到钱而做家务，而是因为做家务能让一个家庭正常运转。",
+                "locate": "由题干中的Suniya Luthar定位到第二段第一、二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What does Ron Lieber think should be the goal of giving children allowances?",
+              "options": {
+                "A": "To help to strengthen family ties.",
+                "B": "To teach them how to manage money.",
+                "C": "To motivate them to do more housework.",
+                "D": "To show parents' appreciation of their help."
+              },
+              "answer": "B",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的Ron Lieber定位到第二段第三句。【精析】推理判断题。定位句指出，罗恩·利伯建议零用钱被用作一种向孩子展示如何节省、给予和花在他们在乎的东西上的方法。由此可见，罗恩·利伯认为零花钱教会孩子如何管理金钱，故 答案为B）。【避错】罗恩·利伯并未提及零花钱可增强家庭纽带关系,故排除A)。本段第三句指出，罗恩·利伯认为孩子们应该做家务，但并未指出零花钱可激励孩子做更多的家务，C)为过度推理，故排除。原文并未提及父母赏识孩子所提供的帮助，故排除D)。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句指出，罗恩·利伯建议零用钱被用作一种向孩子展示如何节省、给予和花在他们在乎的东西上的方法。由此可见，罗恩·利伯认为零花钱教会孩子如何管理金钱，故 答案为B）。",
+                "locate": "由题干中的Ron Lieber定位到第二段第三句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "罗恩·利伯并未提及零花钱可增强家庭纽带关系,故排除A)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "原文并未提及父母赏识孩子所提供的帮助，故排除D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What does David Lancy say about 18-month-olds?",
+              "options": {
+                "A": "They have a natural instinct to help around the house.",
+                "B": "They are too young to request money for what they do.",
+                "C": "They should learn to understand family responsibilities.",
+                "D": "They need a little incentive to get involved in housework."
+              },
+              "answer": "A",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的David Lancy 和18-month-olds定位到第三段第三句。【精析】推理判断题。定位句提到，兰西认为大多数孩子在天约18个月的时候会渴望帮助他们的父母。由此可见，18个月的孩子本能地想在家里帮忙，故 答案为A）。【避错】兰西并未提及18个月的孩子因为太小而没法要求付钱，故排除B）。本段第四句指出，他们从很简单的任务开始，但是他们的责任会逐渐增长，原文中兰西并未提及18个月的孩子应该学会理解家庭责任，故排除C）。本段第七句指出，在美国，直到孩子六七岁失去了帮忙的意愿时，父母才以报酬的方法来激励他们。这并非针对18个月孩子的做法，故排除D）。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句提到，兰西认为大多数孩子在天约18个月的时候会渴望帮助他们的父母。由此可见，18个月的孩子本能地想在家里帮忙，故 答案为A）。",
+                "locate": "由题干中的David Lancy 和18-month-olds定位到第三段第三句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "兰西并未提及18个月的孩子因为太小而没法要求付钱，故排除B）"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "本段第四句指出，他们从很简单的任务开始，但是他们的责任会逐渐增长，原文中兰西并未提及18个月的孩子应该学会理解家庭责任，故排除C）"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "本段第七句指出，在美国，直到孩子六七岁失去了帮忙的意愿时，父母才以报酬的方法来激励他们。这并非针对18个月孩子的做法，故排除D）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What does David Lancy advise American parents to do?",
+              "options": {
+                "A": "Set a good example for children in doing housework.",
+                "B": "Make children do housework without compensation.",
+                "C": "Teach children how to do housework.",
+                "D": "Accept children's early bids to help."
+              },
+              "answer": "D",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的David Lancy和advise定位到第三段最后一句。【精析】推理判断题。定位句指出兰西的观点：解决这个问题的办法不是试图用金钱来激励孩子做家务，而是当他们真正想做的时候，让他们更早地参与到家务中。由此可知，兰西认为美国父母应接受孩子早期想帮忙的尝试，故 答案为D）。【避错】原文并未提及美国父母在做家务方面给孩子树立好榜样，故排除A）。B)是针对第二段末句中的 not with the expectation of compensation 设置的干扰，此处是表达孩子们应该做家务，而不是为了期望得到补偿而做家务，并不是表达让孩子们无偿做家务，故排除B）。原文并未提及教孩子们如何做家务，故排除C）。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句指出兰西的观点：解决这个问题的办法不是试图用金钱来激励孩子做家务，而是当他们真正想做的时候，让他们更早地参与到家务中。由此可知，兰西认为美国父母应接受孩子早期想帮忙的尝试，故 答案为D）。",
+                "locate": "由题干中的David Lancy和advise定位到第三段最后一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "原文并未提及美国父母在做家务方面给孩子树立好榜样，故排除A）"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "B)是针对第二段末句中的 not with the expectation of compensation 设置的干扰，此处是表达孩子们应该做家务，而不是为了期望得到补偿而做家务，并不是表达让孩子们无偿做家务，故排除B）"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "原文并未提及教孩子们如何做家务，故排除C）"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "茶拥有5000年的历史。传说，神农氏（Shen Nong）喝开水时，几片野树叶子落进壶里开水顿时散发出宜人的香味。他喝了几口，觉得很提神。茶就这样发现了。自此，茶在中国开始流行。茶园遍布全国，茶商变得富有。昂贵、雅致的茶具成了地位的象征。今天，茶不仅是一种健康的饮品，而且是中国文化的一个组成部分。越来越多的国际游客一边品茶，一边了解中国文化。",
+    "referenceEn": "Tea has been in existence for 5,000 years. Legend has it that when Shen Nong was drinking hot water, a few leaves of wild trees fell into his pot and the hot water immediately gave off a pleasant fragrance. He took a few sips, feeling quite refreshed. Thus tea was discovered. Since then， tea has become popular in China. Tea plantations spread all over the country and tea merchants became rich. Expensive and elegant tea sets became a status symbol. Today， tea is not only a healthy drink, but also an integral part of Chinese culture. More and more international tourists learn about Chinese culture while tasting tea.",
+    "keyPhrases": [
+      "象征 symbolize",
+      "中国传统文化 traditional Chinese culture",
+      "民族饮品 nationaldrink",
+      "茶艺 tea art",
+      "茶馆 teahouse",
+      "茶歇 tea break",
+      "仪式 ritual",
+      "下午茶 afternoon tea",
+      "浓茶 strong tea",
+      "喝茶聊天 chat over a pot of tea"
+    ],
+    "analysis": "1．第一段第一句描述茶的历史悠久，可用“完成时+for+时间段”来表达，译为“Tea has been in existence for 5 000 years.”。也可用“date/goback +时间段\"来表达,译为\"Tea dates/goes back 5,000 years.”。2．第一段第二句介绍茶的起源。原文结构较为松散，译成英文时注意把握句子逻辑和重点。本句重点说明茶被发现的过程，“几片叶子落进壶里”和“开水散发出··香味”为关键信息，可将这两个信息作为主干，用and连接，并将相对次要的信息“神农氏喝开水时”处理为时间状语从句。“传说”可译为according to legend/Legend has it that，“顿时”可译为 immediately/at once，“散发出”可译为 gave off，“宜人的香味”可译为 a pleasant fragrance/smell。水”,英语中sip作名词时，可表示“一小口（饮料”，与此处语境相符，“喝了几口”即可译为 took a few sips。“觉得很提神”指茶水的效果，可翻译为现在分词 feeling quite refreshed 作状语。注意此处 feeling 的逻辑主语是He，因此应用过去分词refreshed,表示人的感觉。第一段第四句进行总结，“就这样”可用thus/so/in this way来表达。4．第二段说明茶的流行。“自此”即“从那时起”，可译为 Since then/from全国范围内扩散”，可译为 spread all over the country；“茶商”可译为tea merchants/tea sellers/tea dealers;“变得富有”可译为 became/gotrich/wealthy；“昂贵的”可译为expensive/valuable；“雅致的”可译为作名词时指“（物品的）一套，一副，一组”，符合此处语境；“成了地位的象征”可译为 became/was seen as a status symbol。5．第三段第一句说明茶的文化内涵。本句主干为“茶不仅是而且是..….”,可译为 not only...but also.．.结构。“健康的饮品”可译为6．第三段第二句指出茶的文化载体作用。翻译“一边品茶，一边了解中国文化”时，可将“一边了解中国文化”处理为主干，译作learn about Chinese culture,将“一边品茶”处理为状语，译作 while tasting tea/enjoying a cup of tea。"
+  }
+}

@@ -1,0 +1,1783 @@
+{
+  "id": "2024-12-set2",
+  "title": "2024年12月英语四级真题（第2套）",
+  "year": 2024,
+  "month": 12,
+  "set": 2,
+  "audioPath": null,
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "Suppose the university newspaper is inviting submissions from the students for its coming edition on how to enrich students' knowledge of traditional Chinese culture. You are now to write an essay for submission. You will have 30 minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "Traditional Chinese culture is a treasure house of wisdom and beauty, rich in history, philosophy, art and literature. Enriching students' knowledge of this heritage is essential for cultivating their national pride and sense of cultural identity.\n\nOne effective method is through the integration of traditional Chinese culture into the curriculum. Schools can offer elective courses on subjects such as Confucianism, Taoism, Chinese calligraphy, and traditional music. These courses not only provide academic insights but also hands-on experience, such as calligraphy workshops and traditional music performances, which can engage students more deeply.\n\nAnother approach is to organize cultural events and activities.\n\nFestivals like the Spring Festival, Mid-Autumn Festival, and Dragon Boat Festival can be celebrated with traditional customs, food, and performances.\n\nSuch events not only educate students about the significance of these festivals but also create a sense of community and shared cultural identity.\n\nBy incorporating such methods, we can effectively enrich students' knowledge of traditional Chinese culture, ensuring that this valuable heritage is preserved and appreciated by future generations.",
+    "sampleTranslation": "111开篇指出中国传统文化的重要价化知识的重要性。化和学生课程相结合。课程相结合。文化活动让更多学生了解中国传以丰富学生对中国传统文化的了解，确保这一遗产得到子孙后代的保护和欣赏。\n\n中国传统文化是智慧和美的宝库，有着丰富的历史、哲学、艺术及文学内涵。丰富学生对这一文化遗产的知识，对于培养他们的民族自豪感和文化认同感至关重要。\n\n一种有效的方法是将中国传统文化融入课程。学校可以提供儒家思想、道家思想、中国书法和传统音乐等科目的选修课。这些课程不仅提供学术见解，还提供实践经验，如书法工作坊和传统音乐表演，这些都能让学生更深人地参与其中。\n\n另一种方法是组织文化活动。像春节、中秋节、端午节等节日可以通过遵循传统习俗、准备传统食物以文化认同感。\n\n通过采用这些方法，我们可以有效地丰富学生对中国传统文化的了解，确保这一宝贵遗产得到子孙后代的保护和欣赏。老师说本套讲解视频中，老师教你如何写好传统文化类作文的写作技巧，为你讲解如何利用丰富的听力材料练习听力的技",
+    "scoringPoints": [
+      "作文要求考生假设大学校报正在向学生征集下一期的稿件，稿件主题是如何丰富学生的中国传统文化知识",
+      "考生需要就此写一篇文章进行投稿",
+      "关于丰富学生的中国传统文化知识，考生应拓展思维，从将中国传统文化融入课程设置、组织学生参与中国传统文化活动等方面提出自己的建议"
+    ],
+    "usefulExpressions": [
+      "treasure house 宝库 cultural identity 文化认同",
+      "heritage 遗产 integration 融合",
+      "be essential for 对..至关重要 elective course 选修课",
+      "insight 真知灼见",
+      "hands-on experience 实践经验",
+      "incorporate 把.……·合并；使并人"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": null,
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Across the U.S., families are looking to the winter with fear as energy costs soar. A number of factors are creating a bad situation: Global energy consumption is up, but supplies have been reduced. The Energy Department projects heating bills will jump 28% this winter for those who rely on natural gas. Natural gas is used by nearly half of U.S. households for heat. Heating oil is projected to be 27% higher and electricity 10% higher. That comes against inflation rates that accelerated last month with consumer prices growing 6.6%. That's the fastest pace in four decades.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The pain will be especially acute in parts of the country that heavily rely on heating oil to keep homes warm. It's projected to cost more than s$2,300 to heat a typical home with heating oil this winter. Last month, the federal government added s1 billion in funding to Low Income Home Energy Assistance Program, bringing the total to $4.8 billion. But that represents a reduction from last year's energy assistance package of over s8 billion.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "Why are families across the U.S. looking to this winter with fear?",
+                "options": {
+                  "A": "They will see a 27% higher price to buy natural gas.",
+                  "B": "They will have insufficient heating oil to keep warm.",
+                  "C": "They will have a costly bill to pay to heat their homes.",
+                  "D": "They will experience the coldest winter in four decades."
+                },
+                "answer": "C",
+                "analysis": "新闻开头提到，随着能源成本的飙升，美国各地的家庭正怀着恐惧迎接这个冬天。接下来的内容具体阐述了今冬取暖费用的上涨情况。新闻提到，能源部预估，对于那些依赖天然气取暖的家庭来说，今年冬天的取暖费将上涨28%。取暖用油的费用预计将高出27%，电费预计将高出10%。这些数据都表明美国家庭担忧的是取暖费用大幅增加，要支付高昂的取暖账单，故选C。选项A表述错误，新闻中提到，依赖天然气取暖的家庭今年冬天的取暖费将上涨28%，可推测天然气价格将上涨28%，而非27%。新闻中虽提到取暖用油的费用预计上涨27%，但依赖取暖用油供暖只是部分美国家庭的情况，故【避错】排除B。新闻中只提到消费者价格上涨6.6%，是40年来最快涨幅，并未提及美国家庭将经历40年来最寒冷的冬天，故排除D。20 四级 2024.12 [第二套",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻开头提到，随着能源成本的飙升，美国各地的家庭正怀着恐惧迎接这个冬天。接下来的内容具体阐述了今冬取暖费用的上涨情况。",
+                  "locate": "听力原文开头",
+                  "stemZh": "为什么美国各地的家庭怀着恐惧迎接这个冬天？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "排除B"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "新闻中只提到消费者价格上涨6.6%，是40年来最快涨幅，并未提及美国家庭将经历40年来最寒冷的冬天，故排除D"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What did the federal government do last month?",
+                "options": {
+                  "A": "Provided additional funding to Low Income Home Energy Assistance Program.",
+                  "B": "Assured U.S. citizens of an increase in energy supplies by the end of this year.",
+                  "C": "Predicted a 10% jump in heating bills for most U.S. households this winter.",
+                  "D": "Decided on this year's energy assistance package of $8 billion in total."
+                },
+                "answer": "A",
+                "analysis": "新闻末尾提到，上个月，联邦政府为低收入家庭能源援助计划增加了10亿美元（added $1billion）的资金，使该计划的总金额达到48亿美元，故选项A为正确答案，选项中的additional funding对应新闻中的added 1 billion，同时据此【避错】排除选项D。新闻中，联邦政府并未预测今年冬天大多数美国家庭的取暖费上涨幅度，而新闻前半部分提及，能源部对此进行过预估，使用天然气取暖的家庭取暖费涨幅为28%，使用取暖用油供暖的家庭取暖费涨幅为27%，使用电取暖的家庭取暖费涨幅为10%，取暖方式不同，涨幅不同，故排除选项C。选项B新闻并未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻末尾提到，上个月，联邦政府为低收入家庭能源援助计划增加了10亿美元（added $1billion）的资金，使该计划的总金额达到48亿美元，故选项A为正确答案，选项中的additional funding对应新闻中的added 1 billion，同时据此",
+                  "locate": "听力原文结尾",
+                  "stemZh": "联邦政府上个月做了什么?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": null,
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Many Americans think they make healthy food choices, but they may be viewing their diet too optimistically That's the main finding of a new study by researchers at the U.S. Department of Agriculture in Stoneville, Mississippi. The study aimed to identify disconnects between how healthily Americans think they eat and how they actually do. For the study, the researchers asked participants to rate their diet as excellent, very good, good, fair or poor. Folks also completed 24-hour food questionnaires. Then, the researchers compared answers to see how well responses to the two exercises matched up.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Of more than 9,700 people, roughly 85 percent were off base when asked to rate the quality of their diet, and almost all overestimated how healthy it was. Those who rated their diet as poor tended to be far more accurate. Their rating match that of the researchers more than nine times out of ten.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What is the main finding of a new study about many Americans?",
+                "options": {
+                  "A": "They care less about their diet now than before.",
+                  "B": "They may lack adequate knowledge of healthy food.",
+                  "C": "They may hold too optimistic a view about their diet.",
+                  "D": "They pay insufficient attention to their choice of food."
+                },
+                "answer": "C",
+                "analysis": "新闻开头就提到，许多美国人认为他们做出了健康的饮食选择，但他们可能对自己的饮食过于乐观了。这是位于密西西比州斯通维尔的美国农业部研究人员一项新研究的主要发现。由此可知，选项C为正确答案。【避错】其余三项新闻中均未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻开头就提到，许多美国人认为他们做出了健康的饮食选择，但他们可能对自己的饮食过于乐观了。这是位于密西西比州斯通维尔的美国农业部研究人员一项新研究的主要发现。",
+                  "locate": "听力原文开头",
+                  "stemZh": "关于许多美国人的一项新研究的主要发现是什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "Who tended to rate their diet more accurately in the survey?",
+                "options": {
+                  "A": "Those who finished 24-hour food questionnaires.",
+                  "B": "Those who fully understood the rating scale.",
+                  "C": "Those who cared about food quality.",
+                  "D": "Those who rated their diet as poor."
+                },
+                "answer": "D",
+                "analysis": "新闻末尾提到，这项新研究发现，在调查的9700多人中，大约85%的人在评估自己饮食的品质时是完全错误的，几乎所有人都高估了自己饮食的健康程度。那些将自己饮食评为“差”的人往往准确得多。由此可知，选项D为正确答案。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻末尾提到，这项新研究发现，在调查的9700多人中，大约85%的人在评估自己饮食的品质时是完全错误的，几乎所有人都高估了自己饮食的健康程度。那些将自己饮食评为“差”的人往往准确得多。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "在调查中，谁往往能更准确地对自己的饮食进行评级?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": null,
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "It was a heartwarming moment that dozens of Indian rescuers rallied together to use a crane in order to save an elephant trapped at the bottom of a 20-foot well. The massive rescue effort took place last week close to an army camp. The elephant wandered out of the jungle and fell into the well. The army officers heard a noise coming from the well and realized an elephant was trapped deep inside. The officers then threw in some food for the creature and called the local forest department for help. Video of the rescue operation shows how the team used a crane to lift up the huge animal out of the well and onto the back of a truck. It was then taken to an examining room for evaluation of any injuries. The elephant was kept under close supervision for a few days before it was successfully released back into the wild.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What does the report say dozens of Indians did lastweek?",
+                "options": {
+                  "A": "They experienced a heartbreaking moment.",
+                  "B": "They gathered together to rescue an elephant.",
+                  "C": "They heard a noise from the bottom of a well.",
+                  "D": "They found an elephant wandering around a well."
+                },
+                "answer": "B",
+                "analysis": "解？C)他们听到井底有响声。D)他们发现一头大象在井边排。新闻开头就提到，数十名印度救援人员齐心协力，用起重机来营救一头困在二十英尺深井底部的大象。由此可知，B为正确答案。根据新闻所述，是一个军营的军官们先听到井里大象发出的声音，因此呼叫林业部门寻求帮助，而非这数十名印度救援人员听到井底有响声，故【避错】排除C。其余两项新闻中未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：解？C)他们听到井底有响声。",
+                  "locate": "听力原文开头",
+                  "stemZh": "报道中说数十名印度人在上周做了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "C",
+                      "tag": "干扰项",
+                      "reason": "排除C"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "Why did the army officers call the local forest department?",
+                "options": {
+                  "A": "To borrow their crane.",
+                  "B": "To ask them for help.",
+                  "C": "To report the strange noise.",
+                  "D": "To get food fbr the elephant."
+                },
+                "answer": "B",
+                "analysis": "新闻中提到，军营的军官们听到了井里传出来的声音，意识到一头大象被困在了井底，因此呼叫了当地林业部门寻求帮助。由此可知，B为正确答案。新闻中提到，救援队在对大象进行救援时使用了起重机，而非军官们借用起重机，故【避错】排除A。新闻中提到，军官们在发现大象后，向井里投喂了一些食物，并没有说食物是从当地林业部那里寻来的，故排除D。选项C新闻中未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻中提到，军营的军官们听到了井里传出来的声音，意识到一头大象被困在了井底，因此呼叫了当地林业部门寻求帮助。由此可知，B为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "为什么军官们呼叫当地林业部门?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "排除A"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "新闻中提到，军官们在发现大象后，向井里投喂了一些食物，并没有说食物是从当地林业部那里寻来的，故排除D"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What does the news report say happened finally?",
+                "options": {
+                  "A": "The elephant was able to return to the jungle.",
+                  "B": "The army officers were examined fbr injuries. ・2024年12月四级真题(第二套)•",
+                  "C": "The army officers were rewarded fbr their rescue efforts.",
+                  "D": "The elephant was given medical treatment fbr many days."
+                },
+                "answer": "A",
+                "analysis": "新闻末尾提到，大象在被密切监护了几天后，最终被成功放归野外。由此可知，A为正确答案。根据新闻所述，接受伤势检查的是大象，而非军官们，故【避错】排除B。新闻末尾提到，大象被密切监护了几天，而不是接受了多日的医疗救治，故排除D。选项C新闻中未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻末尾提到，大象在被密切监护了几天后，最终被成功放归野外。由此可知，A为正确答案。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "新闻报道说最后发生了什么?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "排除B"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "与原文相反",
+                      "reason": "新闻末尾提到，大象被密切监护了几天，而不是接受了多日的医疗救治，故排除D"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": null,
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "I need to stop at the bank to withdraw some cash.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Why not just pay with your phone?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Well, actually, I've stopped using online payments for the past three months now.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Stopped paying online? Oh, you must be worried that online payments aren't secure.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "No, they are safe. But paying online is too convenient and I spent too much money on things I didn't need.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Oh, impulse purchases can be an issue for me, too. I've definitely bought clothes and shoes I didn't need because they were on sale, and paying with my phone was so easy. But I've found that if I review my spending every night, that keeps me from spending too much.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "I tried that strategy, but it just didn't work, because I'd be busy studying all day. Then, when I was tired and hungry, I'd use my phone to order food, like burgers and other junk, instead of going to the canteen, where I could get a healthier meal for half the price.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Well, what do you do now then? It seems like you'd have the same problems with cash.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I go to the bank once a week, and the rest of the time I keep my bank card at home, so I can't get more cash out. And I also have a notebook where I record my expenses.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "But what prevents you from just going to the bank and getting more money, if you want to buy something? more than what I had budgeted, and by now it's just a habit.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "Why has the man stopped paying online for the last three months?",
+                "options": {
+                  "A": "He found it had caused him much inconvenience.",
+                  "B": "It led him to spend more money than necessary.",
+                  "C": "It was much less secure than paying with cash.",
+                  "D": "He wanted to be less dependent on his phone."
+                },
+                "answer": "B",
+                "analysis": "在对话开头部分，男士告诉女士他已经有三个月没用在线支付了。女士以为男士停用在线支付的原因是他担心在线支付不安全，但是男士否定了女士的看法。他说自己停用在线支付的原因是它太方便了，导致他在不需要的东西上花了太多钱，所以答案是B项，同时【避错】排除A项和C项。D项在对话中没有相关信息，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：在对话开头部分，男士告诉女士他已经有三个月没用在线支付了。女士以为男士停用在线支付的原因是他担心在线支付不安全，但是男士否定了女士的看法。",
+                  "locate": "听力原文开头",
+                  "stemZh": "男士过去三个月为什么停止使用在线支付？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "排除A项和C项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "干扰项",
+                      "reason": "排除A项和C项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "D项在对话中没有相关信息，故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "What problem does the woman say she may also have?",
+                "options": {
+                  "A": "Living beyond her means.",
+                  "B": "Lack of budgeting strategies.",
+                  "C": "Fashion addiction.",
+                  "D": "Impulse purchasing."
+                },
+                "answer": "D",
+                "analysis": "在对话中，当男士提到自己在不需要的东西上花了太多钱，女士紧接着说冲动消费对她来说也是个问题，所以答案是D项。A、B两项在对话中没有相关信息，故均排除；虽然女士提到自己因为打折买过不需要的衣服和鞋子，但是C项“对时尚上瘾”的说法与此并不一致，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：在对话中，当男士提到自己在不需要的东西上花了太多钱，女士紧接着说冲动消费对她来说也是个问题，所以答案是D项。A、B两项在对话中没有相关信息，故均排除；虽然女士提到自己因为打折买过不需要的衣服和鞋子，但是C项“对时尚上瘾”的说法与此并不一致，故排除。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "女士说她可能也有什么问题?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "What does the man say he could do at the canteen?",
+                "options": {
+                  "A": "Eat healthier food with less money.",
+                  "B": "Order food like burgers and chips.",
+                  "C": "Avoid getting addicted to junk food",
+                  "D": "Pay either in cash or with his phone."
+                },
+                "answer": "A",
+                "analysis": "在对话中，男士提到如果他去食堂，他就可以在那里用一半的价钱吃到更健康的饭菜，所以答案是A项。男士提到自己又累又饿的时候，就会用手机点食物，比如汉堡和其他垃圾食品，所以他不是在食堂点像汉堡和薯条之类的食物，故【避错】排除B项；对话中也没有提到他在食堂吃饭可以避免对垃圾食品上瘾，故排除C项；D项在对话中没有相关信息，故也排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：在对话中，男士提到如果他去食堂，他就可以在那里用一半的价钱吃到更健康的饭菜，所以答案是A项。男士提到自己又累又饿的时候，就会用手机点食物，比如汉堡和其他垃圾食品，所以他不是在食堂点像汉堡和薯条之类的食物，故",
+                  "locate": "听力原文细节处",
+                  "stemZh": "男士说他在食堂可以做什么?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "排除B项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "对话中也没有提到他在食堂吃饭可以避免对垃圾食品上瘾，故排除C项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "D项在对话中没有相关信息，故也排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "What is now just a habit for the man?",
+                "options": {
+                  "A": "Making a shopping list.",
+                  "B": "Sticking to his budget.",
+                  "C": "Withdrawing cash only once a month.",
+                  "D": "Thinking twice before buying something."
+                },
+                "answer": "B",
+                "analysis": "在对话结尾，男士说自己养成了拒绝超预算支出的习惯，所以答案是B项。男士提到自己每周去一次银行取现金，所以C项错误，故排除；A项和【避错】D项在对话中都没有相关信息，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：在对话结尾，男士说自己养成了拒绝超预算支出的习惯，所以答案是B项。男士提到自己每周去一次银行取现金，所以C项错误，故排除；A项和",
+                  "locate": "听力原文结尾",
+                  "stemZh": "男士现在养成了什么习惯?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "D项在对话中都没有相关信息，故均排除"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": null,
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Please hear me out. I don't want our son to spend his afternoons doing something he hates, even if it might prepare him for the future. What about getting him to join a sport, like soccer? From all the running and training, he could become quite athletic. Not to mention the great physical benefits from exercising outside every day.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Um, I don't think he should be doing something so challenging with all his breathing issues. What about playing an indoor sport, like badminton? The environment is easier to control, and he can still get a good workout, in addition to improving his hand-eye coordination. Besides, I could teach him some of the basics from my time as a badminton player.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Um, I'm thinking team sports should be the way to go. There's nothing like playing as part of a unit to accomplish a goal like winning a game or even a championship. He could try basketball since many of the courts are indoors now and it's a sport that could help him understand team spirit while cooperating with others. Maybe he could even join the school basketball team when he's ready.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Oh, oh, what about volleyball? It's a team sport and they often have mixed-gender teams so he could socialize with both girls and boys. It's not as popular as some sports, which means he has better odds of possibly getting an athletic scholarship in the future. I also believe you were a beach volleyball athlete yourself not so long ago.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "As I've said many times before, beach volleyball and indoor volleyball are completely different.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "Why is the woman opposed to their son joining a sport like soccer?",
+                "options": {
+                  "A": "He does not enjoy any ball games.",
+                  "B": "He has to prepare fbr the future.",
+                  "C": "He has breathing problems.",
+                  "D": "He is not up to anything challenging."
+                },
+                "answer": "C",
+                "analysis": "在对话开头，男士提到他不想让儿子把下午的时间花在讨厌的事情上，所以他提议让他参加一项运动，比如足球。女士考虑到儿子有呼吸方面的问题，因此她认为他不应该参加像足球这类有挑战性的运动，所以答案是C项。A项张冠李戴，男士提议让儿子踢足球，目的是替换儿子可能讨厌的其他事，由此可知踢足球并非儿子讨厌之事，故排除；B项过度推断，男士只是提及不想让儿子把时间花在可能对未来有帮助但他却讨厌的事上，这一表述并不能合理推断出女士认为儿子必须为将来做准备，故排除；D项曲解信息，女士反对的出发点是儿子的呼吸问题，认为他不适合参与足球这类有挑战性的运动，并非意味着儿子做不了任何有挑战性的事，该项对女士的意思进行了错误解读，故也排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：在对话开头，男士提到他不想让儿子把下午的时间花在讨厌的事情上，所以他提议让他参加一项运动，比如足球。女士考虑到儿子有呼吸方面的问题，因此她认为他不应该参加像足球这类有挑战性的运动，所以答案是C项。",
+                  "locate": "听力原文开头",
+                  "stemZh": "为什么女士反对他们的儿子参加像足球这样的运动？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What does the man suggest their son try in order to understand team spirit?",
+                "options": {
+                  "A": "Soccer.",
+                  "B": "Badminton.",
+                  "C": "Volleyball.",
+                  "D": "Basketball."
+                },
+                "answer": "D",
+                "analysis": "解不在对话中，男士指出团队运动对儿子来说是最好的选择，然后他提出了让儿子打篮球的建议，并说明原因，其中一个就是篮球这项运动能够帮助儿子在与他人合作时理解团队精神，所以答案是D项。【避错】其他三个选项虽然都在对话中出现了，但不符合本题题意，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：解不在对话中，男士指出团队运动对儿子来说是最好的选择，然后他提出了让儿子打篮球的建议，并说明原因，其中一个就是篮球这项运动能够帮助儿子在与他人合作时理解团队精神，所以答案是D项。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "男士建议他们的儿子尝试什么来理解团队精神？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "What is one of the woman's considerations in choosing a sport for her son?",
+                "options": {
+                  "A": "The possibilities of joining the school sports team.",
+                  "B": "The opportunities of winning some championships.",
+                  "C": "The chances of getting an athletic scholarship later on.",
+                  "D": "The odds of becoming a professional sportsman someday."
+                },
+                "answer": "C",
+                "analysis": "在对话中，女士明确表示排球不像一些运动那么受欢迎，所以儿子将来获得体育奖学金的机会更大，这体现了女士在为儿子选择运动时考虑到了日后获得体育奖学金的机会这个因素，所以答案是C项。男士提到过让儿子加入学校篮球队，但女士为儿子选择运动时未提及此点，故【避错】排除A项；男士提到过可以作为团队的一员去实现赢得比赛甚至冠军的目标，但女士在为儿子选择运动时未提及此因素，故排除B项；对话中并未提及女士考虑让儿子成为职业运动员的相关信息，故排除D项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：在对话中，女士明确表示排球不像一些运动那么受欢迎，所以儿子将来获得体育奖学金的机会更大，这体现了女士在为儿子选择运动时考虑到了日后获得体育奖学金的机会这个因素，所以答案是C项。男士提到过让儿子加入学校篮球队，但女士为儿子选择运动时未提及此点，故",
+                  "locate": "听力原文细节处",
+                  "stemZh": "女士在为儿子选择运动时考虑的因素之一是什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "排除A项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "男士提到过可以作为团队的一员去实现赢得比赛甚至冠军的目标，但女士在为儿子选择运动时未提及此因素，故排除B项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "对话中并未提及女士考虑让儿子成为职业运动员的相关信息，故排除D项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What does the man say about beach volleyball?",
+                "options": {
+                  "A": "It differs entirely from indoor volleyball.",
+                  "B": "It appeals to both schoolgirls and schoolboys.",
+                  "C": "It is less popular than indoor sports in the country.",
+                  "D": "It is completely different from other outdoor games."
+                },
+                "answer": "A",
+                "analysis": "【解析】C)在该国它不如室内运动受欢迎。D它与其他户外运动完全不同。在对话结尾，男士明确表示沙滩排球和室内排球完全不同，所以此题选A项。男士强调的是沙滩排球和室内排球的不同，并非沙滩排球与其他户外运动的不同，故【避错】排除D项。B、C两项在对话中均没有提到，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：C)在该国它不如室内运动受欢迎。D它与其他户外运动完全不同。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "关于沙滩排球，这位男士说了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "B、C两项在对话中均没有提到，故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "B、C两项在对话中均没有提到，故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "排除D项"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. ・2024年12月四级真题(第二套)・",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": null,
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Lift-off is usually the most environmentally harmful stage of any space mission, with vast quantities of fuel burnt up in a matter of minutes. For instance, SpaceX's Falcon 9 gets through 112 tonnes of refined fuel, emitting about 336 tonnes of CO2. This is the equivalent produced by your average car driving almost 70 times around the world. As well as greenhouse gases, rocket engines emit particles that destroy ozone. These issues are growing more pressing with the emergence of commercial spaceflight. There were 114 space launches in 2020, but there may be up to 1,000 per year in future.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Sustainable fuels are the top priority to enable greener space travel. Current spacecraft use a variety of fuels, but most are based on fossil fuels. One potentially greener option is liquid hydrogen and oxygen. Hydrogen can be obtained sustainably by using solar power to break water down into oxygen and hydrogen. Reusable rockets can cut down on some of the waste associated with spaceflight. Traditionally, boosters, fuel tanks and other components are treated as expendable. But guiding them back to Earth in a controlled manner opens new possibilities-most components from the Falcon 9 can be reused up to 100 times. Truly environmentally friendly space travel is still some way off. But we already have many of the technologies needed to start limiting its impact on our planet.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  17,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What do we learn from the passage about the lift-off of spacecraft?",
+                "options": {
+                  "A": "It usually requires years of preparations.",
+                  "B": "It does a lot of harm to the environment.",
+                  "C": "It often bums over three hundred tonnes of refined fuel.",
+                  "D": "It proves to be the most complicated stage of space missions."
+                },
+                "answer": "B",
+                "analysis": "文章开头提到，发射阶段通常是任何太空任务中对环境危害最大的阶段，大量燃料在几分钟内就会燃烧殆尽。除了温室气体之外，火箭发动机还会排放破坏臭氧层的微粒。由此可知，航天器在发射升空时，既会产生大量温室气体，又会对臭氧层造成损害，选项B与文章内容一致，因此为正确答案。文中提及太空探索技术公司的“猎鹰9号”火箭消耗112吨精炼燃料并排放约336吨二氧化碳这一具体实例，而选项C正是依据此例中的特定数据信息所设置的干扰项，但其不能代表所有航天器发射升空时的普遍情况，且选项中的数据与这一实例也不相符，故排除。根据文章内容，航天器的发射阶段是太空任务中对环境危害最大的阶段，而非最复杂的阶段，故【避错】排除选项D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：文章开头提到，发射阶段通常是任何太空任务中对环境危害最大的阶段，大量燃料在几分钟内就会燃烧殆尽。除了温室气体之外，火箭发动机还会排放破坏臭氧层的微粒。",
+                  "locate": "听力原文开头",
+                  "stemZh": "关于航天器的发射，我们从文章中了解到什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What happens traditionally to boosters, fuel tanks and other components in spaceflight?",
+                "options": {
+                  "A": "They are burnt up in outer space.",
+                  "B": "They are guided back to Earth.",
+                  "C": "They are reused up to 100 times.",
+                  "D": "They are treated as expendable."
+                },
+                "answer": "D",
+                "analysis": "文章中提到，传统上，助推器、燃料箱和其他部件都被视作消耗品。选项D与文章内容一致，因此为正确答案。选项A文章中未提及，故排除。选项B和C描述的情况均是针对“猎鹰9号”的部件而言的处理方式，并非题目所指的传统航天飞行中对这些部件的处理方法，所以这两个选项也不符合题意，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：文章中提到，传统上，助推器、燃料箱和其他部件都被视作消耗品。选项D与文章内容一致，因此为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "在航天飞行中，助推器、燃料箱和其他部件传统上是如何处理的？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What does the passage say we already have regarding spaceflight?",
+                "options": {
+                  "A": "New technologies fbr bringing back space vehicles fbr recycling.",
+                  "B": "The technology fbr meeting the needs of commercial space travel.",
+                  "C": "Many of the technologies to limit the impact of space travel on Earth.",
+                  "D": "The technology fbr effectively protecting ozone from being destroyed."
+                },
+                "answer": "C",
+                "analysis": "文章最后提到，我们已经拥有了许多必要的技术，可用于开始限制太空旅行对地球的影响。选项C与文章解析内容一致，因此为正确答案。选项A、B和D文章中均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：文章最后提到，我们已经拥有了许多必要的技术，可用于开始限制太空旅行对地球的影响。选项C与文章解析内容一致，因此为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "这篇文章提到在航天飞行方面我们已经拥有什么（技术）？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": null,
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Helping to look after a pet can facilitate numerous aspects of a child's emotional development. Research shows that reading to a loyal and nonjudgmental companion, such as a dog or cat, can encourage reluctant readers to read aloud, which will in turn boost their self-confidence. Having a companion to talk to about their feelings can also help children feel secure and develop communication skills.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "A household pet can also cultivate a child's sense of responsibility as their parent explains the necessary processes of keeping their pet happy and healthy. As a child matures, they can then take on more of the daily responsibilities, boosting their sense of independence. Pets also provide a fantastic subject for research and learning. Parents can encourage their child to research their favourite pets at the library or during a supervised internet search. Taking children along to the pet shop to buy food and supplies will support their cognitive development as their passion for learning flourishes. A child's physical development can benefit greatly from taking pets for walks in the fresh air. Even their fine-motor skills can be utilised in taking care of a beloved animal.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  20
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "When responsibilities are well paced and communicated, a child can benefit greatly from involvement in bringing up a happy and healthy pet. And of course, if a child doesn't have a pet in their own household, they can still benefit from all of the above when visiting a friend who does.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What does research show about reading to a loyal and nonjudgmental companion?",
+                "options": {
+                  "A": "It can help unskilled readers feel more secure.",
+                  "B": "It can encourage reluctant readers to read aloud.",
+                  "C": "It can strengthen children's confidence in others.",
+                  "D": "It can boost children's interest in communication."
+                },
+                "answer": "B",
+                "analysis": "文章开头提到，研究表明，给狗或猫这样忠诚且不做评判的伙伴读书，能够鼓励那些不太愿意朗读的读者大声朗读。选项B与文章内容一致，因此为正确答案。文中指出有个可以倾诉感受的伙伴，有助于孩子们获得安全感，而非提升阅读能力欠佳的读者的安全感，故【避错】排除选项A。文中说的是给狗或猫读书可以增强自信心，而不是增强对他人的信任，故排除选项C。选项D在文章中未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：文章开头提到，研究表明，给狗或猫这样忠诚且不做评判的伙伴读书，能够鼓励那些不太愿意朗读的读者大声朗读。选项B与文章内容一致，因此为正确答案。",
+                  "locate": "听力原文开头",
+                  "stemZh": "关于给忠诚且不做评判的伙伴读书，研究表明了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "How can parents make pets a fantastic subject for their children's research and learning?",
+                "options": {
+                  "A": "By motivating children to find out about their favourite pets.",
+                  "B": "By taking children to the library to borrow books on animals.",
+                  "C": "By allowing children to surf the internet about pets by themselves.",
+                  "D": "By showing children how to acquire knowledge about healthy pets."
+                },
+                "answer": "A",
+                "analysis": "文章中提到，宠物也为研究和学习提供了一个绝佳主题。家长可以鼓励孩子去图书馆或在有监管的网络搜索中研究他们最喜欢的宠物。选项A与文章内容一致，因此为正确答案。选项B提到“带孩子们去图书馆借阅有关动物的书籍”，但原文强调的是“鼓励孩子去图书馆”“研究他们最喜欢的宠物”，故排除。选项C表述为“让孩子们自行上网搜索”，而文中明确指出的是“在有监管的网络搜索中…….”，该选项忽略了原文中的关键限定条件，故排除。【避错】选项D在文章中未提及，也排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：文章中提到，宠物也为研究和学习提供了一个绝佳主题。家长可以鼓励孩子去图书馆或在有监管的网络搜索中研究他们最喜欢的宠物。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "家长如何能让宠物成为孩子们研究和学习的绝佳主题呢？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "How can children still benefit even when their family doesn't have a pet?",
+                "options": {
+                  "A": "By learning that raising pets can do much good.",
+                  "B": "By watching how healthy pets are brought up.",
+                  "C": "By hearing about their peers' passion for pets.",
+                  "D": "By visiting friends who have household pets."
+                },
+                "answer": "D",
+                "analysis": "【解析】文章最后提到，如果孩子自家没养宠物，在拜访养宠物的朋友时，他们同样可以从上述所有方面受益。选项D与文章内容一致，因此为正确答案。选项A、B和C在文章中均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：文章最后提到，如果孩子自家没养宠物，在拜访养宠物的朋友时，他们同样可以从上述所有方面受益。选项D与文章内容一致，因此为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "即便家里没养宠物，孩子们如何仍能从中受益呢？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": null,
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A new bill in the Ohio legislature would require state public colleges and universities to send prospective students a packet of information. This would include costs of college, grants and scholarships. It would also include State Representative Adam Mathews is one of the two legislators who proposed the bill. He said it would give prospective students more information about what to expect once they graduate. \"Putting that information in front of them will give them the best opportunity to match their skills and their dreams to what our schools can provide,' said Mathews. He notes that the state can only regulate public institutions in this way, but he hopes private institutions in Ohio follow the lead of the state and post similar information. He believes giving out this information will help Ohio's colleges and universities to be more competitive. The information will highlight what a great value they have for their very reasonable cost. Ohio's schools are already competitive. The state attracts more undergraduate students than it sends to colleges out of state. Many colleges and universities currently provide similar information on their websites. This includes tuition, fees, graduation rates and more. But students need to search for the information. This bill would require the universities and colleges to send a packet directly to students.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23,
+                  24,
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What would the new bill in the Ohio legislature require public colleges and universities to do?",
+                "options": {
+                  "A": "Send would-be students a packet of information.",
+                  "B": "Update regularly all information on their websites.",
+                  "C": "Inform prospective students of their yearly enrollment.",
+                  "D": "Answer questions raised by applicants and their parents."
+                },
+                "answer": "A",
+                "analysis": "文章开头提到，俄亥俄州立法机构的一项新法案将要求该州的公立学院和大学向潜在的学生发送一套信息资料。选项A与文章内容一致，因此为正确答案。选项B、C和D文章中均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：文章开头提到，俄亥俄州立法机构的一项新法案将要求该州的公立学院和大学向潜在的学生发送一套信息资料。选项A与文章内容一致，因此为正确答案。",
+                  "locate": "听力原文开头",
+                  "stemZh": "俄亥俄州立法机构的这项新法案将要求公立学院和大学做什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What can the state only do according to Adam Mathews?",
+                "options": {
+                  "A": "Oversee private institutions directly.",
+                  "B": "Follow other states' example.",
+                  "C": "Supervise all schools consistently.",
+                  "D": "Regulate public institutions by law."
+                },
+                "answer": "D",
+                "analysis": "【解析】C)始终如一地监管所有学校。D)依法对公立院校进行监管。文章中提到，亚当·马修斯指出，该州只能以这种方式对公立院校进行监管，但他希望俄亥俄州的私立院校能效仿州里的做法，发布类似信息。再结合前文提到的该州立法机构发布了新法案，可知选项D为正确答案。反观选项A，文中表明该州对于私立院校无法直接进行监管，而是希望其效仿公立院校的做法，故排除。同样，选项C中提到的“监管所有学校”也不符合原文所阐述的情况，因为对于私立院校，该州无法直接监管，故排除。选项B文章中未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：C)始终如一地监管所有学校。D)依法对公立院校进行监管。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "根据亚当·马修斯的说法，该州只能做什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "What do we learn about Ohio's schools from the passage?",
+                "options": {
+                  "A": "They are resourceful.",
+                  "B": "They are competitive.",
+                  "C": "They provide the best opportunity to realize one's dream.",
+                  "D": "They appeal most to students from other states in the U.S."
+                },
+                "answer": "B",
+                "analysis": "文章中提到，俄亥俄州的院校已经颇具竞争力。选项B与文章内容一致，因此为正确答案。选项A、C和D文章中均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：文章中提到，俄亥俄州的院校已经颇具竞争力。选项B与文章内容一致，因此为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "从文章中我们了解到俄亥俄州的学校有哪些情况？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What is the problem with schools providing information on their websites?",
+                "options": {
+                  "A": "Some students waste much time surfing the net.",
+                  "B": "Students may need to visit too many websites.",
+                  "C": "Students have to search for the information.",
+                  "D": "Some students may lack adequate access. ・2024年12月四级真题(第二套)•"
+                },
+                "answer": "C",
+                "analysis": "文章中提到，许多学院和大学目前已在其网站上提供了类似信息，包括学费、杂费、毕业率等等。但学生需要自行查找这些信息。选项C与文章内容一致，因此为正确答案。选项A、B和D文章中均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：文章中提到，许多学院和大学目前已在其网站上提供了类似信息，包括学费、杂费、毕业率等等。但学生需要自行查找这些信息。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "一些学校在其网站上提供信息存在什么问题？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "Scientists have known that depriving adult mice of vision can increase the sensitivity of individual neurons (神经元)in the part of the brain devoted to hearing. New research from biologists at the University of Maryland {{26}} that sight deprivation also changes the way brain cells {{27}} with one another, shifting the mice's sensitivity to different frequencies. \"This study {{28}} what we are learning about how manipulating vision can have a {{29}} effect on the ability of an animal to hear long after the window for auditory (听觉的)learning was thought to have {{30}} J said Patrick Kanold, senior author of the study. It was once thought that the sensory regions of the brain were not {{31}} after a critical period in childhood. This is why children learn languages much more {{32}} than adults. Kanold's earlier research disproved this idea by showing that depriving adult mice of vision for a short period increased the sensitivity of individual neurons in the auditory cortex (皮质), which is devoted to hearing.\n\nYoung brains wire themselves according to the sounds they hear frequently, assigning areas of the auditory cortex to {{33}} frequencies based on what they are used to hearing. The researchers found that, in adult mice, a week in the dark also changed the {{34}} of space to different frequencies. \"We don't know why we are seeing these patterns,\" Kanold said. \"We {{35}} that it may have to do with what the mice are paying attention to while they are in the dark.\"",
+      "passageZh": "科学家们已经知道，剥夺成年老鼠的视力可以增加其大脑中专门用于听觉部分的单个神经元的灵敏度。马里兰大学生物学家的新研究表明，视力剥夺也会改变脑细胞之间相互作用的方式，改变老鼠对不同频率的敏感度。\n\n“这项研究强化了我们正在了解的内容，即在听觉学习窗口被认为已经关闭很久之后，操纵视觉如何对动物的听觉能力产生显著影响。”该研究的资深作者帕特里克·卡诺德说道。\n\n人们曾经认为，大脑的感觉区域在童年的关键期之后就不再具有适应性。这就是为什么儿童比成人学习语言更快。卡诺德的早期研究推翻了这一观点，他的研究表明，在短时间内剥夺成年老鼠的视力会增加听觉皮质中单个神经元的敏感度，而听觉皮质是专门负责听觉的。\n\n年轻的大脑会根据它们经常听到的声音来进行自我连接，根据它们习惯听到的声音将听觉皮层的区域分配给特定的频率。研究人员发现，成年老鼠在黑暗中待一周也会改变不同频率的空间分布。\n\n卡诺德说：“我们不知道为什么我们会看到这些模式。我们推测这可能与老鼠在黑暗中所注意的事物",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "adaptable",
+          "pos": "adj.",
+          "meaning": "能适应的，有适应能力的"
+        },
+        {
+          "letter": "B",
+          "word": "closed",
+          "pos": "v.",
+          "meaning": "关闭"
+        },
+        {
+          "letter": "C",
+          "word": "distribution",
+          "pos": "n.",
+          "meaning": "分布；分配"
+        },
+        {
+          "letter": "D",
+          "word": "interact",
+          "pos": "v.",
+          "meaning": "相互作用，相互影响"
+        },
+        {
+          "letter": "E",
+          "word": "narration",
+          "pos": "n.",
+          "meaning": "叙述，讲述"
+        },
+        {
+          "letter": "F",
+          "word": "neutral",
+          "pos": "adj.",
+          "meaning": "中性的；中立的 n.中立者"
+        },
+        {
+          "letter": "G",
+          "word": "permanently",
+          "pos": "adv.",
+          "meaning": "永久地"
+        },
+        {
+          "letter": "H",
+          "word": "prescribes",
+          "pos": "v.",
+          "meaning": "规定；给·开药"
+        },
+        {
+          "letter": "I",
+          "word": "readily",
+          "pos": "adv.",
+          "meaning": "快速地；轻而易举地"
+        },
+        {
+          "letter": "J",
+          "word": "registered",
+          "pos": "v.",
+          "meaning": "注册；登记"
+        },
+        {
+          "letter": "K",
+          "word": "reinforces",
+          "pos": "v.",
+          "meaning": "加强，强化"
+        },
+        {
+          "letter": "L",
+          "word": "revealed",
+          "pos": "v.",
+          "meaning": "揭示；显示；透露"
+        },
+        {
+          "letter": "M",
+          "word": "significant",
+          "pos": "adj.",
+          "meaning": "显著的；重大的"
+        },
+        {
+          "letter": "N",
+          "word": "specific",
+          "pos": "adj.",
+          "meaning": "特定的，特有的"
+        },
+        {
+          "letter": "O",
+          "word": "speculate",
+          "pos": "v.",
+          "meaning": "推测，猜测"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "L",
+          "analysis": "【语法判断】空格前面为句子主语，后面为that引导的宾语从句，空格处应填动词，作谓语。本句阐述研究发现的结果，时态用一般过去时，故空格处应填动词过去式。【语义判断】此句在表述一项研究成果，句意为“马里兰大学生物学家的新研究 _，视力剥夺也会改变脑细胞……”。代人选项可知，revealed符合语境。",
+          "analysisStructured": {
+            "conclusion": "选 L (revealed · v. 揭示；显示；透露)：此句在表述一项研究成果，句意为“马里兰大学生物学家的新研究 _，视力剥夺也会改变脑细胞……”。代人选项可知，revealed符合语境。",
+            "locate": "空格前面为句子主语，后面为that引导的宾语从句，空格处应填动词，作谓语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词过去式]（从句缺谓语动词，且上下文讲过去的事，用过去式）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "D",
+          "analysis": "【语法判断】空格位于the way后的定语从句中，空格前面为从句的主语brain cells，后面为介词短语with one another，空格处应填动词，作谓语，且能与with构成合理的搭配。定语从句所修饰的句子在阐述一项研究结果，这一结果是一种普遍存在的现象，时态用一般现在时，故空格处应填动词原形。【语义判断】该句句意为“马里兰大学生物学家的新研究表明，视力剥夺也会改变脑细胞之间的方式，改变老鼠对不同频率的敏感度”。interact with表示“与相互作用”，符合此处语境，故答案为interact。",
+          "analysisStructured": {
+            "conclusion": "选 D (interact · v. 相互作用，相互影响)：该句句意为“马里兰大学生物学家的新研究表明，视力剥夺也会改变脑细胞之间的方式，改变老鼠对不同频率的敏感度”。interact with表示“与相互作用”，符合此处语境，故答案为interact。",
+            "locate": "空格位于the way后的定语从句中，空格前面为从句的主语brain cells，后面为介词短语with one another，空格处应填动词，作谓语，且能与with构成合理的搭配。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词原形/谓语]（从句缺真正能做谓语的动词，不能填 -ing）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "K",
+          "analysis": "【语法判断】空格前面为句子主语This study，后面为what引导的宾语从句，空格处应填动词，作谓语。句子在阐述这项研究的意义，时态用一般现在时，故空格处应填动词的第三人称单数形式。【语义判断】首段提及马里兰州大学生物学家的新研究，此处引述该研究的资深作者的话进一步阐述该研究的意义，将第三人称单数形式的动词备选项代入原文可知reinforces符合谈及研究结果意义的语境，即“这项研究强化了我们正在了解的内容”。",
+          "analysisStructured": {
+            "conclusion": "选 K (reinforces · v. 加强，强化)：首段提及马里兰州大学生物学家的新研究，此处引述该研究的资深作者的话进一步阐述该研究的意义，将第三人称单数形式的动词备选项代入原文可知reinforces符合谈及研究结果意义的语境，即“这项研究强化了我们正在了解的内容”。",
+            "locate": "空格前面为句子主语This study，后面为what引导的宾语从句，空格处应填动词，作谓语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词原形/谓语]（从句缺真正能做谓语的动词，不能填 -ing）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "M",
+          "analysis": "【语法判断】此处考查短语have an effect on（对产生影响），空格前面为不定冠词a，后面为名词effect，故空格处应填一个形容词或分词，作effect的定语。28 四级 2024.12第二套【语义判断】首段提到剥夺成年老鼠的视力可以增加其大脑中专门用于听觉部分的单个神经元的灵敏度，并介绍了马里兰大学生物学家关于这一点的新研究，由此推断，此处是说研究人员操纵视觉如何对动物的听觉能力产生显著的影响。have a significant effect表示“产生显著影响”，符合语境，故答案为significant。",
+          "analysisStructured": {
+            "conclusion": "选 M (significant · adj. 显著的；重大的)：首段提到剥夺成年老鼠的视力可以增加其大脑中专门用于听觉部分的单个神经元的灵敏度，并介绍了马里兰大学生物学家关于这一点的新研究，由此推断，此处是说研究人员操纵视觉如何对动物的听觉能力产生显著的影响。",
+            "locate": "此处考查短语have an effect on（对产生影响），空格前面为不定冠词a，后面为名词effect，故空格处应填一个形容词或分词，作effect的定语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：a / an + 形容词 + [单数名词]（缺中心名词作宾语）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "B",
+          "analysis": "【语法判断】空格前面为不定式标志to和have，后面为逗号，故空格处可填名词，充当have的宾语，也可填入过去分词，构成不定式的完成式（to haved one）。【语义判断】前面提到了剥夺视力会对听觉产生影响，此句在阐述听觉学习窗口被认为已经“关闭”后，操纵视觉又会对听觉产生什么影响。在此语境中，close与前文的deprivation（缺少；剥夺）属于一个意群，符合语境，故答案为closed。",
+          "analysisStructured": {
+            "conclusion": "选 B (closed · v. 关闭)：前面提到了剥夺视力会对听觉产生影响，此句在阐述听觉学习窗口被认为已经“关闭”后，操纵视觉又会对听觉产生什么影响。在此语境中，close与前文的deprivation（缺少；剥夺）属于一个意群，符合语境，故答案为closed。",
+            "locate": "空格前面为不定式标志to和have，后面为逗号，故空格处可填名词，充当have的宾语，也可填入过去分词，构成不定式的完成式（to haved one）。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 closed）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "A",
+          "analysis": "【语法判断】或分词，作表语。【语义判断】由It was once thought可知，此处说的是过去人们对于大脑感觉区域在童年关键期之后特性的认知。下文提到卡诺德的早期研究推翻了这一观点，他的研究表明，在短时间内剥夺成年老鼠的视力会增加听觉皮质中单个神经元的敏感度。换句话说，成年老鼠大脑的听觉区域在视觉丧失的情况下仍然可以改善，也就是具有适应性。由此可判断空格所在句是说，过去人们认为大脑的感觉区域在童年的关键期之后就不再具有“适应性”，故adaptable符合语境。",
+          "analysisStructured": {
+            "conclusion": "选 A (adaptable · adj. 能适应的，有适应能力的)：由It was once thought可知，此处说的是过去人们对于大脑感觉区域在童年关键期之后特性的认知。下文提到卡诺德的早期研究推翻了这一观点，他的研究表明，在短时间内剥夺成年老鼠的视力会增加听觉皮质中单个神经元的敏感度。",
+            "locate": "或分词，作表语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 adaptable）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "I",
+          "analysis": "【语法判断】空格前面为learn languages much more，后面为than adults，故空格处应填副词，修饰谓语动词learno【语义判断】该句句意为“这就是为什么儿童比成人学习语言更”。此处阐述一种普遍认知。代入选项可知，readily符合语境。",
+          "analysisStructured": {
+            "conclusion": "选 I (readily · adv. 快速地；轻而易举地)：该句句意为“这就是为什么儿童比成人学习语言更”。此处阐述一种普遍认知。",
+            "locate": "空格前面为learn languages much more，后面为than adults，故空格处应填副词，修饰谓语动词learno",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 readily）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "N",
+          "analysis": "【语法判断】此处考查assign...to..（给…分配……）的用法。空格前面为介词to，后面为名词复数frequencies，故空格处应填形容词或分词，修饰后面的名词。【语义判断】该句句意为“年轻的大脑会根据它们经常听到的声音来进行自我连接，根据它们习惯听到的声音将听觉皮层的区域分配给频率”。代人选项neutral（中立的；中性的）和specific（特定的）可知，specific符合语境。大脑会将不同的听觉皮层区域分配给不同的声音频率。",
+          "analysisStructured": {
+            "conclusion": "选 N (specific · adj. 特定的，特有的)：该句句意为“年轻的大脑会根据它们经常听到的声音来进行自我连接，根据它们习惯听到的声音将听觉皮层的区域分配给频率”。代人选项neutral（中立的；中性的）和specific（特定的）可知，specific符合语境。",
+            "locate": "此处考查assign...to..（给…分配……）的用法。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 specific）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "C",
+          "analysis": "【语法判断】空格前面为定冠词the，后面为介词短语of space to different frequencies，故空格处应填入名词。【语义判断】该句句意为“研究人员发现，成年老鼠在黑暗中待一周也会改变不同频率的空间”。代人选项可知，distribution符合语境。distribution of space和上文的assigning areas语义一致。",
+          "analysisStructured": {
+            "conclusion": "选 C (distribution · n. 分布；分配)：该句句意为“研究人员发现，成年老鼠在黑暗中待一周也会改变不同频率的空间”。代人选项可知，distribution符合语境。",
+            "locate": "空格前面为定冠词the，后面为介词短语of space to different frequencies，故空格处应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：the + [名词] + and + 名词（冠词 the 后面一定跟名词，并与后面并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "O",
+          "analysis": "【语法判断】空格前面为句子主语We，后面为that引导的宾语从句，空格处应填动词，作谓语。此处引用卡诺德的话，时态与前面一句保持一致，为一般现在时，故空格处应填动词原形。【语义判断】前面一句提到我们不知道为什么会看到这些模式，后面一句推测原因，故speculate符合语境。[干扰项注释E)narration（n.叙述，讲述）F)neutral（adj.中性的；中立的 n.中立者）G)permanently（adv.永久地）H)prescribes（v规定；给·开药）J)registered（v注册；登记）",
+          "analysisStructured": {
+            "conclusion": "选 O (speculate · v. 推测，猜测)：前面一句提到我们不知道为什么会看到这些模式，后面一句推测原因，故speculate符合语境。",
+            "locate": "空格前面为句子主语We，后面为that引导的宾语从句，空格处应填动词，作谓语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词原形/谓语]（从句缺真正能做谓语的动词，不能填 -ing）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "• 2024年12月四级真题(第二套)・ If we care about plastic waste, why won't we stop drinking bottled water? We have all seen the damage plastic waste is doing around the world, but sales o f bottled water have continued to grow.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "For all the innovation and choice that define the food and drink industries, if you want to make money, you could do a lot worse than fill a bottle with water and sell it. A litre of tap water, the stuff we have cleverly piped into our homes, costs less than half a penny. A litre of bottled water can cost well over a pound, especially for something fancy that has been sucked through a mountain.",
+          "zh": "尽管食品和饮料行业以创新和精选来定性，但如果你想赚钱，没有什么事情比把一个瓶子装满水再卖出去更容易了。我们巧妙地通过管道输送到家里的那种自来水，一升的成本也不到半便士。而一升瓶装水的价格远远超过1英镑，尤其是那些取自山间的“奢华”瓶装水。"
+        },
+        {
+          "label": "B",
+          "en": "Yet the bottled water market is livelier than ever. It defies our increasing awareness of the harm plastics do to the environment and a broader, growing sense that something has to change. Sales in the UK were worth a record £558.4 million this past year, an increase of 7%, according to the latest figures from the market analyst Kantar. Separate data from other analysts show that last year the British consumed more than 2.2 billion litres of bottled water, including \"take-home\" and \"on-the-go\" products. Thafs an annual rise in volume of 8.5%.",
+          "zh": "然而，瓶装水市场却比以往任何时候都更加活跃。我们越来越意识到塑料对环境造成的危害，也越来越广泛地意识到必须有所改变，但这一现象却违背了我们的认知。根据市场分析师坎塔尔提供的最新数据，去年英国瓶装水的销售额创下了5.584亿英镑的纪录，同比增长了7%。其他分析师提供的独立数据显示，去年英国人消费了超过22亿升的瓶装水，其中包括家用瓶装水和外出时饮用瓶装水。该数据说明英国人消费瓶装水的数量年增长率高达8.5%。"
+        },
+        {
+          "label": "C",
+          "en": "Environmental campaigners are struggling to understand why nations blessed with clean tap water grow only fonder of the bottle. \"It's very surprising to me,\" says Sam Chetan-Walsh, a political adviser at Greenpeace and campaigner against ocean plastic. <cPublic awareness has never been higher, but the message is not quite reaching all the people it needs to.\" Where it is heard, the message is causing concern. Plastic water bottles require oceans of fossil fuels to make and ship. Additionally, single-use plastics of all types are polluting our cities and seas. Numerous documentaries have shown how plastic is ultimately killing wildlife.",
+          "zh": "环保倡导者们难以理解，为什么那些拥有洁净自来水的国家单单对瓶装水越发青。绿色和平组织的政治顾问、反对海洋塑料污染的活动家山姆·切坦-沃尔什说：“这让我感到非常惊。公众的环保意识空前高涨，但这一信息却没能传达给所有需要知晓的人。”这一信息在所到之处都引起了人们的担忧。因为，制造和运输塑料水瓶需要耗费大量的化石燃料。此外，各类一次性塑料制品都在污染我们的城市和海洋。无数纪录片都揭示了塑料最终是如何导致野生动物死亡的。"
+        },
+        {
+          "label": "D",
+          "en": "Moves against various plastics have gathered pace, from shopping bags to straws and plastic-lined coffee cups. Chetan-Walsh argues that bottled water is different because the alternatives are so obvious. uIf a product that is so nakedly unnecessary can exist, then the whole system is failing, he says.",
+          "zh": "从塑料购物袋到塑料吸管，再到内衬塑料的咖啡杯，反对使用各种塑料制品的行动已经加快步伐。切坦-沃尔什认为，瓶装水的情况之所以有所不同，是因为瓶装水的替代品是如此显而易见。他说：“如果一种显然毫无必要的产品都能存在，那意味着整个体系都失败了。”"
+        },
+        {
+          "label": "E",
+          "en": "Hope is not entirely out of reach. The rate of growth has begun to ease (sales were up 7% in the year, compared with 8% the previous year).",
+          "zh": "希望并非遥不可及。瓶装水销售的增长速度已经开始放缓（今年销售额增长了7%，而去年是8%）。"
+        },
+        {
+          "label": "F",
+          "en": "But even if large numbers of people are quitting bottled water because of care fbr the environment, others are taking it up. The introduction of the \"sugar tax\" on juices and soda drinks has pushed more people to bottled water, while health awareness has boosted its desirability. Tap water consumption is growing at roughly the same pace (UK consumers still drink almost three times as much tap water as bottled water).",
+          "zh": "不过，即使有很多人因为环保而放弃购买瓶装水，也有一些人刚开始饮用瓶装水。对果汁和碳酸饮料征收“糖税”的举措促使更多人选择瓶装水，同时健康意识也增加了瓶装水的受欢迎程度。自来水的消耗量也在以大致相同的速度增长（英国消费者饮用自来水的量仍然是瓶装水的近三倍）。"
+        },
+        {
+          "label": "G",
+          "en": "So the plastic tide only creeps higher. The industry is quick to point out that all its bottles are recyclable. \"But collection rates are, at the most generous estimates, 56%, so the actual recycling rate will be lower than that,\" Chetan-Walsh says. And while bottles may be recyclable, very few are made of recycled plastic. One water bottle company launched recycled half-litre \"eco\" bottles alongside its standard bottles. Another has pledged to use only recycled plastic across its range by 2025. Chetan-Walsh believes in a ban on single-use bottles. Bans do exist in some places. Organisers of a famous music festival announced that water bottles will not be sold this summer. San Francisco has banned them from city property and events. Last year, the UK government set out plans to ban single-use plastic from its estate.",
+          "zh": "因此，塑料垃圾的浪潮只能不断攀升。瓶装水行业迅速指出，所有塑料瓶子都可回收。切坦-沃尔什说：“然而，即使是最乐观的估计，回收率也仅达56%，因此实际的回收率会更低。”虽然瓶子可以回收，但实际上很少有瓶子是用回收塑料制成的。一家水瓶公司在推出标准水瓶的同时，也推出了由回收材料制成的半升装“环保”水瓶。另一家水瓶公司已承诺，到2025年，其所有产品都只采用回收塑料制造。切坦-沃尔什主张禁止一次性塑料瓶。的确，有些地方已经实施了禁令。某个知名音乐节的主办方发布公告称，他们将在今年夏季停止销售瓶装水。旧金山已禁止在城市公有财产处所和活动中使用一次性塑料瓶。而去年，英国政府也提出了在其管辖区域内禁止使用一次性塑料产品的计划。"
+        },
+        {
+          "label": "H",
+          "en": "Water bottlers, unsurprisingly, don't support bans. But they raise concerns about health rather than profit margins. Last month one chief executive of a water bottling company said that bans would \"result in greater ・2024年12月四级真题(第二套)• consumption of sugary drinks, adding to all the health dangers of obesity, diabetes and tooth decay\". Kinvara Carey, general manager of an association of the biggest bottled water manufacturers, cites a survey in which people were asked what they would do if bottled water were not available. ^Forty-four per cent would buy another drink, which is not great, 14% would go without and 4.5% said they would find a fountain, she says. \"The choice is important.^^",
+          "zh": "瓶装水生产商反对禁令，这不足为奇。但是，他们表示担忧的出发点是健康问题，而非自身的利润空间。上个月，某瓶装水公司CEO声称，实施禁令将“促使人们更多地消费含糖饮料，进而增加肥胖、糖尿病和龋齿等健康隐患”。最大瓶装水制造商协会总经理金瓦拉·凯里提到了一项调查，在该调查中，人们的人会放弃饮水；而4.5%的人称他们会寻找（喷泉式）饮水器。选择至关重要。”30四级2024.12(第二套)"
+        },
+        {
+          "label": "I",
+          "en": "What if fountains were more numerous, and tap water more clearly available in cafes, restaurants and elsewhere? Dozens of fountains are being installed in London. There are similar initiatives elsewhere. Before plastic and the marketing that made people think they needed bottled water in the first place, fountains were an urban fixture. Greenpeace, among others, is also pushing for a \"deposit return\" scheme. This would mean tax on bottled water would be refunded to customers who returned the plastic for recycling.",
+          "zh": "如果有更多的饮水器，咖啡馆、餐厅和其他地方更明确地提供直引水，会怎样呢？伦敦正在安装几十个饮水器。其他城市也有类似的举措。在塑料和市场营销使人们认为他们首先需要瓶装水之前，饮水器就是城市中的固定设施。绿色和平组织等机构也在推动“押金返还”计划。这意味着，如果消费者将塑料瓶退回用于回收，他们可以得到瓶装水税费的退款。"
+        },
+        {
+          "label": "J",
+          "en": "Even if bottled water sales are growing slightly more slowly, the industry is racing to adapt to changing concerns and tastes. Flavoured water is booming: sales of the sparkling variety shot up by 20%, according to the latest analyst data. Meanwhile, international water brands, as well as a range of new companies, are selling high-end reusable bottles. And if you must fill them with tap water, why not add flavouring?",
+          "zh": "即使瓶装水的销售增长略有放缓，该行业也在竞相适应人们不断变化的顾虑和口味。风味水正在蓬勃发展：根据最新的分析师数据，气泡风味水的销售额激增了20%。与此同时，国际瓶装水品牌以及一系列新公司正在销售高端可重复使用的水瓶。如果你必须用它们来装自来水，为什么不加点风味呢？"
+        },
+        {
+          "label": "K",
+          "en": "As the owner of multiple sugary drink brands and bottled water, PepsiCo is facing challenges on health and environmental fronts. Last year, the company bought SodaStream (a drinks company that sells machines for making tap water bubbly and then consumers add flavours) for $3.2 billion. It also launched a range of fancy bottles that work with tap water and flavour packets. The bottle is reusable. The packets? Not so much, and, yes, they are made of plastic, although the company invites users to post them back for recycling.",
+          "zh": "42]作为多个含糖饮料品牌和瓶装水的所有者，百事公司（PepsiCo）在健康和环境方面面临着挑战。去年，该公司斥资32亿美元收购了SodaStream（这是一家饮料公司，销售能将自来水制成气泡水的机器，消费者可以随后添加各种风味）。百事公司还推出了一系列与自来水和风味包配套使用的精美水瓶。水瓶是可重复使用的。风味包呢？尽管该公司也鼓励用户将风味包寄回进行回收，但实际的回收情况就不一定了，是的，它们也是由塑料制成的。"
+        },
+        {
+          "label": "L",
+          "en": "As is so often the case, clever marketing can beat reason; awareness is rarely enough. uThere is always this kind of slip between concern, intent and changed behaviour, says Giles Quick, an analyst of bottled water. \"The best example is five a day, the recommendation to have at least five portions of fruit and vegetables every day. Almost everyone is aware of this, but something like 15% of us achieve it.\" Unless a far-reaching bottle ban does come into force, it will be up to consumers to not only demand change-but to act themselves.",
+          "zh": "通常情况下，巧妙的营销策略总能战胜理性，仅仅提高消费者的意识往往是不够的。瓶装水分析师贾尔斯·奎克说：“人们从担忧到有意识地想要改变，再到实际做出改变行为，这之间总是存在着这种差距。最好的例子就是‘一天五蔬果”的建议，即建议人们每天至少吃五份水果和蔬菜。几乎人人都知道这个建议，但只有大约15%的人真正做到了。”除非全面禁止塑料瓶的法规真正生效，否则，不仅要依靠消费者呼吁改变，还得让他们行动起来。"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "Judging from the slowing rate of sales growth, there is still hope to combat bottled water.",
+          "answer": "E",
+          "evidenceQuote": "The rate of growth has begun to ease (sales were up 7% in the year, compared with 8% the previous year).",
+          "analysis": "【解析】E。由题干关键信息slowing rate of sales growth和hope定位到E段。E段提到，希望并非遥不可及。因为瓶装水销售的增长速度已经开始放缓。今年销售额增长了7%，而去年是8%。题干是对这段内容的概括，其中the slowing rate of sales growth对应原文中的The rate of growth has begun to ease (sales were up 7% in the year compared with 8% the previous year), there is still hope对应原文中的Hope is not entirely out of reach，全文都在说combat bottled water，这里不需要对应，故 答案为E。",
+          "analysisStructured": {
+            "conclusion": "选 E：E。由题干关键信息slowing rate of sales growth和hope定位到E段。",
+            "locate": "文章 E) 段",
+            "stemZh": "从销售增长速度放缓的情况来看，对抗瓶装水仍有希望。",
+            "paraphrases": [
+              {
+                "source": "Hope is not entirely out of reach",
+                "target": "there is still hope",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "Bottled water manufacturers base their arguments against bans of plastic bottles on health concerns rather than on profits.",
+          "answer": "H",
+          "evidenceQuote": "But they raise concerns about health rather than profit margins.",
+          "analysis": "【解析】] H。由题干关键信息bottled water manufacturers、against bans of plastic bottles、health concerns、rather than on profits定位到H段。H段前两句提到，瓶装水生产商反对（塑料瓶）禁令，这不足为奇。但是，他们表示担忧的出发点是健康问题，而非自身的利润空间。题干是对这两句的概括，其中bottled water manufacturers与原文中的Water bottlers同义， against bans of plastic bottles对应原文中的don't support bans, base their arguments... on health concerns rather than on profits对应原文中的raise concerns about health rather than profit margins，故 答案为H。",
+          "analysisStructured": {
+            "conclusion": "选 H：] H。由题干关键信息bottled water manufacturers、against bans of plastic bottles、health concerns、rather than on profits定位到H段。",
+            "locate": "文章 H) 段",
+            "stemZh": "瓶装水制造商反对塑料瓶禁令的论点基于健康担忧，而非利润。",
+            "paraphrases": [
+              {
+                "source": "don't support bans",
+                "target": "against bans of plastic bottles",
+                "note": "同义替换"
+              },
+              {
+                "source": "raise concerns about health rather than profit margins",
+                "target": "on health concerns rather than on profits",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "Sales of bottled water in Britain hit a record high last year even though people are increasingly aware that plastics are environmentally unfriendly.",
+          "answer": "B",
+          "evidenceQuote": "Separate data from other analysts show that last year the British consumed more than 2.2 billion litres of bottled water, including \"take-home\" and \"on-the-go\" products.",
+          "analysis": "【解析】B。由题干关键信息Sales、bottled water、Britain、a record high和last year定位到B段。B段前三句提到，然而，瓶装水市场却比以往任何时候都更加活跃。我们越来越意识到塑料对环境造成的危害，也越来越广泛地意识到必须有所改变，但这一现象却违背了我们的认知。根据市场分析师坎塔尔提供的最新数据，去年英国瓶装水的销售额创下了5.584亿英镑的纪录，同比增长了7%。题干是对这三句的概括，也就是说，尽管人们越来越意识到塑料对环境不友好，但是去年英国瓶装水的销量仍创下历史新高。其中Sales of bottled water in Britain与原文中的 Sales in the UK同义， hit a record high last year对应原文中的worth a record f558.4million this past year，其中record意为“纪录”，故 答案为B。",
+          "analysisStructured": {
+            "conclusion": "选 B：B。由题干关键信息Sales、bottled water、Britain、a record high和last year定位到B段。",
+            "locate": "文章 B) 段",
+            "stemZh": "尽管人们越来越意识到塑料对环境不友好，但是去年英国瓶装水的销量仍创下历史新高。",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "It often happens that people can lack reason when faced with skillful marketing.",
+          "answer": "L",
+          "evidenceQuote": "As is so often the case, clever marketing can beat reason; awareness is rarely enough. uThere is always this kind of slip between concern, intent and changed behaviour, says Giles Quick, an analyst of bottled water.",
+          "analysis": "【解析】L。由题干关键信息It often happens、lack reason和skillful marketing定位到L段。L段第一句提到，通常情况下，巧妙的营销策略总能战胜理性，仅仅提高消费者的意识往往是不够的。题干与该句同义, 其中It often happens对应原文中的 As is so often the case, people can lack reason when faced with skillful marketing与原文中的clever marketing can beat reason同义，故 答案为L。",
+          "analysisStructured": {
+            "conclusion": "选 L：L。由题干关键信息It often happens、lack reason和skillful marketing定位到L段。",
+            "locate": "文章 L) 段",
+            "stemZh": "人们面对巧妙的营销时，往往会失去理智。",
+            "paraphrases": [
+              {
+                "source": "As is so often the case",
+                "target": "It often happens",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "One city on the west coast of America has banned single-use bottles from its property and events.",
+          "answer": "G",
+          "evidenceQuote": "San Francisco has banned them from city property and events.",
+          "analysis": "【解析】G。由题干关键信息One city on the west coast of America、banned和property and events定位到G段。G段倒数第二句提到，旧金山已禁止在城市公有财产处所和活动中使用一次性塑料瓶。题干与该句同义，由常识可知，旧金山是美国西海岸的一个城市，其中One city on the west coast of America对应原文中的San Francisco; banned single-use bottles from its property and events 与原文中的has banned them from city property and events同义，该句中的them即指代上文a ban on single-use bottles中的single-use bottles，故 答案为G。",
+          "analysisStructured": {
+            "conclusion": "选 G：G。由题干关键信息One city on the west coast of America、banned和property and events定位到G段。",
+            "locate": "文章 G) 段",
+            "stemZh": "美美国西海岸的一座城市已经禁止在其所属场所及举办的活动中使用一次性水瓶。",
+            "paraphrases": [
+              {
+                "source": "San Francisco",
+                "target": "One city on the west coast of America",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "Manufacturing and shipping of plastic water bottles consume a tremendous amount of fossil fuels.",
+          "answer": "C",
+          "evidenceQuote": "Plastic water bottles require oceans of fossil fuels to make and ship.",
+          "analysis": "送题干译文塑料水瓶的生产和运输消耗了大量的化石燃料。答案解析 C。由题干关键信息Manufacturing and shipping、Plastic water bottles、a tremendous amount of和fossil fuels定位到C段。C段倒数第三句提到，制造和运输塑料水瓶需要耗费大量的化石燃料。题干与该句同义，其中Plastic water bottles和fossil fuels是原词复现，Manufacturing and shipping与原文中的make and ship同义，consume对应原文中的require，a tremendous amount of对应原文中的oceans of，故 答案为C。",
+          "analysisStructured": {
+            "conclusion": "选 C：送题干译文塑料水瓶的生产和运输消耗了大量的化石燃料。答案解析 C。",
+            "locate": "文章 C) 段",
+            "stemZh": "送题干译文塑料水瓶的生产和运输消耗了大量的化石燃料。",
+            "paraphrases": [
+              {
+                "source": "require",
+                "target": "consume",
+                "note": "同义替换"
+              },
+              {
+                "source": "oceans of",
+                "target": "a tremendous amount of",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "One large beverage company has adapted its operations when confronted with challenges from health and environmental advocates.",
+          "answer": "K",
+          "evidenceQuote": "As the owner of multiple sugary drink brands and bottled water, PepsiCo is facing challenges on health and environmental fronts.",
+          "analysis": "【解析】K。由题干关键信息One large beverage company、confronted with challenges和health and environmental advocates定位到K段。K段介绍了拥有多个含糖饮料品牌和瓶装水的百事公司在面临健康和环境方面的挑战时做出的运营策略调整：1.百事公司去年斥资32亿美元收购了一家饮料公司，这家公司销售能将自来水制成气泡水的机器，消费者可以随后添加各种口味。2.百事公司还推出了一系列与自来水和风味包配套使用的精美水瓶。水瓶是可重复使用的。风味包也是可以回收的，公司鼓励顾客寄回。题干是and bottled water PepsiCo; confronted with challenges from health and environmental advocates对应原文中的is facing challenges on health and environmental fronts; adapted its operations对应原文中提到的举措 : bought SodaStream (a drinks company that sells machines for making tap water bubbly and then consumers add flavours)和launched a range of fancy bottles that work with tap water and flavour packets, 故 答案为K。",
+          "analysisStructured": {
+            "conclusion": "选 K：K。由题干关键信息One large beverage company、confronted with challenges和health and environmental advocates定位到K段。",
+            "locate": "文章 K) 段",
+            "stemZh": "当面临来自健康和环境倡导者的挑战时，一家大型饮料公司已调整其运营策略。",
+            "paraphrases": [
+              {
+                "source": "is facing challenges on health and environmental fronts",
+                "target": "hallenges from health and environmental advocates",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "Bottled water is considerably more expensive than tap water.",
+          "answer": "A",
+          "evidenceQuote": "A litre of bottled water can cost well over a pound, especially for something fancy that has been sucked through a mountain.",
+          "analysis": "【解析】A。由题关键信息bottled water、tap water和more expensive定位到A段。A段最后两句提到了自来水和瓶装水的价格：我们巧妙地通过管道输送到家里的那种自来水，一升的成本也不到半便士。而一升瓶装水的价格远远超过1英镑，尤其是那些取自山间的“奢华”瓶装水。由常识可知，1英镑=100便士，1便士=2个半便士，文中这样表述是为了说明自来水价格很低。也就是说，瓶装水的价格远高于自来水。题干是对这两句的概括，其中bottled water和tap water是原词复现，considerably more expensive是我们通过对比得出的结论，considerably是副词，意为“非常、相当地”，故 答案为A。",
+          "analysisStructured": {
+            "conclusion": "选 A：A。由题关键信息bottled water、tap water和more expensive定位到A段。",
+            "locate": "文章 A) 段",
+            "stemZh": "并瓶装水的价格远高于自来水。",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "Fountains could be seen in cities before bottled water became popular.",
+          "answer": "I",
+          "evidenceQuote": "Before plastic and the marketing that made people think they needed bottled water in the first place, fountains were an urban fixture.",
+          "analysis": "【解析】I。由题干关键信息Fountains、cities和bottled water定位到I段。I段第四句提到，在塑料和市场营销使人们认为他们首先需要瓶装水之前，饮水器就是城市中的固定设施。题干与该句同义，其中Fountains和bottled water是原词复现，could be seen in cities与原文中的were an urban fixture同义，urban意为“城市的”、fixture意为“固定装置、必要设施”，bottled water became popular对应原文中的people think they needed bottled water in the first place，故 答案为I。",
+          "analysisStructured": {
+            "conclusion": "选 I：I。由题干关键信息Fountains、cities和bottled water定位到I段。",
+            "locate": "文章 I) 段",
+            "stemZh": "】 在瓶装水流行之前，城市中就可以看到饮水器。",
+            "paraphrases": [
+              {
+                "source": "people think they needed bottled water in the first place",
+                "target": "bottled water became popular",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "More people have taken to bottled water because of their health awareness. •2024年12月四级真题(第二套)・",
+          "answer": "F",
+          "evidenceQuote": "The introduction of the \"sugar tax\" on juices and soda drinks has pushed more people to bottled water, while health awareness has boosted its desirability.",
+          "analysis": "【解析】F。由题干关键信息more people、have taken to bottled water和health awareness定位到F段。F段前两句提到，即使有很多人因为环保而放弃购买瓶装水，也有一些人刚开始饮用瓶装水。对果汁和碳酸饮料征收“糖税”的举措促使更多人选择瓶装水，同时健康意识也增加了瓶装水的受欢迎程度。也就是说，有更多人因为健康意识而选择了瓶装水。题干是对这两句的概括，其中have taken to bottled water对应原文中的are taking it up，原文中的it即指逗号前面提到的bottled water；because of their health awareness对应原文中的health awareness has boosted its desirability，故 答案为F。32 四级 2024.12 [第二套)",
+          "analysisStructured": {
+            "conclusion": "选 F：F。由题干关键信息more people、have taken to bottled water和health awareness定位到F段。",
+            "locate": "文章 F) 段",
+            "stemZh": "更多的人因为健康意识而选择了瓶装水。",
+            "paraphrases": [
+              {
+                "source": "are taking it up",
+                "target": "have taken to bottled water",
+                "note": "同义替换"
+              },
+              {
+                "source": "health awareness has boosted its desirability",
+                "target": "because of their health awareness",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "As a university student, Fve come to realise just how little I know about money. I've come to the brutal realisation that Australia's youth are being done a great disservice by not receiving any consistent financial education.",
+            "Diving headfirst into the crash course of starting university, I've quickly tried to get myself up to speed with the financial terms of the modem era to help manage my personal finances.",
+            "Fve read some financial education books, done some online learning, and have spoken to my nearest and dearest for their pearls of financial wisdom.",
+            "There are undoubtedly hundreds of great resources out there for those wishing to improve their financial literacy, but while I was researching, I still kept wishing that I didn't have to play catch-up with the money world. I felt that I was sailing the financial seas with no skills and no life jacket!",
+            "However, after talking to my friends who felt the same, I quickly realised that it wasn't my ignorance but the lack of financial education in our schooling system that is leaving high schoolers seriously behind in the modem world of money.",
+            "Lefs compare a theoretical financial education subject to the standard compulsory English class. On average, English may not be the most popular subject, but ifs consistently on the schedule throughout high school, with all students graduating fluent in English.",
+            "A financial education subject should do just the same. It shouldn't be just a one-day event but a course integrated throughout the whole of high school that would allow students to gradually expand their financial literacy, and would prevent the need for a \"catch up' phase once we're out on our own after graduation.",
+            "In the same way that learning a language or new skills takes time, building financial skills requires practice and years to gradually accumulate bits and pieces of knowledge.",
+            "Giving young people the opportunity to become familiar with the world of money would provide them with a great advantage to enter adulthood with confidence and security so that they are able to manage their own money and look after themselves."
+          ],
+          "paragraphsZh": [
+            "意识到，澳大利亚的年轻人由于没有接受任何持续性的金融教育，正在遭受极大的",
+            "大学伊始，我就一头扎进了速成班，并迅速努力让自己掌握现代金融术语，以帮助管理我的个人财务。",
+            "我阅读了一些金融教育书籍，进行了一些在线学习，并向我最亲近的人请教了 ·crash course 速成班他们的理财智慧。",
+            "毫无疑问，对于那些希望提高自己金融知识的人来说，外面有许多优秀资源，置疑但在研究过程中，我仍然希望自己不必在金钱的世界里追赶进度。我觉得自己 · financial literacy 金融是在没有技能和救生衣的情况下在金融海洋中航行！知识，金融素养",
+            "然而，在与有同样感受的朋友交谈后，我很快意识到，并不是我无知，而是学校教育体系中缺乏金融教育，才让高中生在现代金钱世界中严重落伍。平的）追赶",
+            "我们来比较一下理论金融教育课程和标准的必修英语课程。平均而言，英语可能不是最受欢迎的科目，但在整个高中阶段，它一直都在课程表上，所有学生毕业时都能流利地使用英语。",
+            "金融教育课程也应如此。它不应该只是为期一天的活动，而应该是贯穿整个高中的一门课程，让学生逐步提高金融知识，这样我们就不必在毕业后独自面对的；义务的；强制的",
+            "就像学习语言或新技能需要时间一样，培养金融技能也需要练习，需要多年来贯；始终逐渐积累零碎的知识。",
+            "让年轻人有机会熟悉金钱世界，将为他们在步入成年期时提供极大的优势，使他们充满自信和安全感，从而能够管理好自己的钱财，照顾好自己，"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What has the author come to realise since entering university?",
+              "options": {
+                "A": "He needs a crash course on financial terms.",
+                "B": "He is very much lacking in financial literacy.",
+                "C": "It requires consistent education to be financially independent.",
+                "D": "It is unrealistic to give all Australian youth a financial education."
+              },
+              "answer": "B",
+              "evidencePara": 1,
+              "analysis": "根据题干关键词come to realise since entering university可以将答案定位到第一段第一句。定位解析文章第一段第一句指出，作为一名大学生，作者逐渐意识到自己对金钱的了解有多么匮乏。【避错】选项B与原文意思一致，故为答案。第二段第一句提到大学伊始就一头扎进了速成班，并迅速努力让自己掌握现代金融术语，但这是进入大学后的实际行动而不是作者意识到的内容，故排除选项A。第一段第二句虽提及consistent financial education，但这是说作者残酷地意识到，澳大利亚的年轻人由于没有接受任何持续性的金融教育，正在遭受极大的伤害，并未提及作者逐渐意识到要实现财务独立，需要坚持不解的教育，故排除选项C。选项D文章中未提及，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：根据题干关键词come to realise since entering university可以将答案定位到第一段第一句。定位解析文章第一段第一句指出，作为一名大学生，作者逐渐意识到自己对金钱的了解有多么匮乏。",
+                "locate": "文章第 1 段",
+                "stemZh": "进入大学后，作者意识到了什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 47,
+              "stem": "How did the author feel in today's money world?",
+              "options": {
+                "A": "Badly equipped to survive.",
+                "B": "Ignorant of financial literature.",
+                "C": "Barely capable of moving ahead.",
+                "D": "Overwhelmed by the resources online. ・2024年12月四级真题(第二套)•"
+              },
+              "answer": "A",
+              "evidencePara": 4,
+              "analysis": "根据题干关键词feel in today's money world可以将答案定位到第四段最后一句。定位解析文章第四段中提到，在研究过程中，作者仍然希望自己不必在金钱的世界里追赶进度，作者觉得自己是在没有技能和救生衣的情况下在金融海洋中航行。言外之意，作者感觉自己在当今的金钱世界里缺乏应对能力，生存能力不足。【避错】选项A与原文意思一致，故为答案。选项B、C和D的内容文章中未提及，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：根据题干关键词feel in today's money world可以将答案定位到第四段最后一句。定位解析文章第四段中提到，在研究过程中，作者仍然希望自己不必在金钱的世界里追赶进度，作者觉得自己是在没有技能和救生衣的情况下在金融海洋中航行。",
+                "locate": "文章第 4 段",
+                "stemZh": "在当今的金钱世界中作者有何感受？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What did the author realise after talking to his friends?",
+              "options": {
+                "A": "They were as keen as he was on financial matters.",
+                "B": "The schooling system was to blame for his trouble.",
+                "C": "High schoolers knew nothing about the modem financial world.",
+                "D": "Financial courses were as unpopular as compulsory English classes."
+              },
+              "answer": "B",
+              "evidencePara": 5,
+              "analysis": "根据题干关键词after talking to his friends可以将答案定位到第五段。定位解析文章第五段中提到，在与有同样感受的朋友交谈后，他很快意识到，并不是他无知，而是学校教育体系中缺乏金融教育，才让高中生在现代金钱世界中严重落伍，也就是说，是学校的教育体系导致了作者的困境，故选B。文章中未体现朋友们和作者一样热裹于金融事务，故排除A。文章中提到高中生在现代金钱世界中严重落伍，并没有说高中生对现代金融世界一无所知，C项错误，故排除。文章中没有将金融课程和必修英语课程的受欢迎程度作比较，故排除D。",
+              "analysisStructured": {
+                "conclusion": "选 B：根据题干关键词after talking to his friends可以将答案定位到第五段。",
+                "locate": "文章第 5 段",
+                "stemZh": "在与朋友交谈后，作者意识到了什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What is the author's idea of a financial education course?",
+              "options": {
+                "A": "It should foresee students' needs after graduation.",
+                "B": "It should provide students with some basic knowledge.",
+                "C": "It should be taught the same way as English is taught.",
+                "D": "It should be integrated into high school education."
+              },
+              "answer": "D",
+              "evidencePara": 7,
+              "analysis": "根据题干关键词a financial education course可将答案定位到第七段。在文章的第六段中，作者先是将金融教育课程和标准必修英语课作比较，接着指出金融教育课程不应只是一次性活动，而应是贯穿整个高中的课程，让学生逐步提升金融知识，避免毕业后还要补知识。第七段提到，金融教育课程也应如此，它不应该只是为期一天的活动，而应该是贯穿整个高中的一门课程。由此可知，作者认为金融教育课程应贯穿整个高中教育，D项与原文意思一致，故为答案。选项A和选项B的内容文中未提及，可排除。文中将英语课程与金融课程作对比，强调的是课程贯穿整个高中这一设置形式，而不是指两者教学方式应该一致，故排除C。",
+              "analysisStructured": {
+                "conclusion": "选 D：根据题干关键词a financial education course可将答案定位到第七段。",
+                "locate": "文章第 7 段",
+                "stemZh": "作者对金融教育课程的想法是什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What would financial literacy do to young people?",
+              "options": {
+                "A": "Allow them to enter adulthood with financial security.",
+                "B": "Enable them to look after themselves without worrying about money.",
+                "C": "Render them confident and secure in terms of money management.",
+                "D": "Help them become familiar with the world of money."
+              },
+              "answer": "C",
+              "evidencePara": 9,
+              "analysis": "根据题干关键词young people定位到文章最后一段。定位解析文章最后一段中提到，让年轻人有机会熟悉金钱世界，将为他们在步入成年期时提供极大的优势，使他们充满自信和安全感，从而能够管理好自己的钱财，照顾好自己。C选项与原文意思一致，故为答案。文中提到的是使他们充满自信和安全感，而不是金融保障，A项错误，可排除。B项的内容文章未提及，可排除。D项帮助他们熟悉金钱世界是目的，不是作用，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：根据题干关键词young people定位到文章最后一段。定位解析文章最后一段中提到，让年轻人有机会熟悉金钱世界，将为他们在步入成年期时提供极大的优势，使他们充满自信和安全感，从而能够管理好自己的钱财，照顾好自己。",
+                "locate": "文章第 9 段",
+                "stemZh": "5013 金融知识对年轻人有什么作用？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "Chocolates save us from many things, especially emotional distress. They comfort us in times of trouble, calming down a racing heart by channelling happy calories inside us. We all have faith in chocolates to delight us in an instant!",
+            "Recently, chocolate lovers were heartbroken as scientists claimed that they can become extinct by 2050! But hey, we have some happy news for you. Scientists can still help save chocolates from dying out! If you are not aware as to why scientists made the statement about the death of this wonderful thing, let us tell you the facts. Chocolate trees, whose seeds are used to make chocolate, grow in the tropical plant world and require very specific weather conditions to prosper.",
+            "Now, fifty percent of the world's cocoa (可可)beans come from two countries in West Africa: Cote d'Ivoire and Ghana. Scientists believe that both of these countries will experience a 3.8°F temperature increase by 2050 due to global warming, endangering the cacao (可可树)farms in the rainforests. These farms will then have to be shifted to cooler mountainous areas, which are the natural habitat of wildlife. This will lead to some tough decisions: whether to grow chocolate or save wildlife.",
+            "Unfortunately, the crisis of global warming has already had a serious negative impact on cacao farms' yields, leading to the prices of chocolates skyrocketing.",
+            "Scientists, however, are trying to find a long-term and eco-friendly solution to this problem! They are trying to modify the species with a gene-editing technology, which will transform the seedlings into a species that survives even in a drier and warmer climate.",
+            "According to a report by The Business Insider, in the University of California's new bio-sciences building, tiny green cacao seedlings are lined up in refrigerated greenhouses for a new experiment by using a technology called CRISPR. By manipulating the DNA of plants, this technology is already being used across • 2024年12月四级真题(第二套)・ the world to make plants tougher and cheaper. Similarly, in this unconventional experiment, scientists will make tiny, precise changes to the DNA of the seedlings to make the cocoa crops survive in warmer and drier climates."
+          ],
+          "paragraphsZh": [
+            "巧克力会安慰我们，通过向我们体内输送快乐的卡路里来平复狂跳的心。我们都相信巧克力能让我们瞬间快乐！",
+            "最近，科学家们声称巧克力可能在2050年之前不复存在，这让巧克力爱好者们伤心不已！不过，我们有一个好消息要告诉大家。科学家们仍然可以帮助巧克力免于消失！如果你不知道为什么科学家们会发表关于这种奇妙的东西即将消失的声明，让我们告诉你事实。巧克力树的种子被用来制作巧克力，它们生长在热带植物世界，需要非常特殊的天气条件才能苗壮成长。在的；灭绝的",
+            "现在，世界上50%的可可豆来自西非的两个国家：科特迪瓦和加纳。科学家们认为，由于全球变暖，到2050年，这两个国家的气温都将上升3.8华氏度，从而危及热带雨林中的可可树农场。这些农场将不得不转移到凉爽的山区，那里是野生动物的长；繁荣自然栖息地。这将导致一些艰难的决定：是种植巧克力还是拯救野生动物。",
+            "不幸的是，全球变暖的危机已经对可可农场的产量产生了严重的负面影响，导致巧克力价格飞涨。",
+            "然而，科学家们正在努力寻找一种长期且生态友好的方法来解决这一问题！他们修改正试图利用基因编辑技术改造这一物种，将幼苗改造成即使在更干燥、更温暖的气候下也能存活的物种。外观（或性质）",
+            "据《商业内幕》的报道，在加利福尼亚大学的新生物科学大楼里，绿色的可可树小苗在冷藏温室里一字排开，准备利用一种名为CRISPR的技术进行新的实验。通过操冷却纵植物的DNA，这项技术已在全球范围内得到应用，使植物变得更坚韧、更廉价。同样，在这项非常规实验中，科学家们将对幼苗的DNA进行微小、精确的改变，以使 unconventional adj可可作物在更温暖、更干燥的气候条件下存活。非常规的；新奇的"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What do people believe chocolates can do?",
+              "options": {
+                "A": "Cheer them up instantly.",
+                "B": "Create happy calories.",
+                "C": "Conceal emotional distress.",
+                "D": "Relieve them of heart trouble."
+              },
+              "answer": "A",
+              "evidencePara": 1,
+              "analysis": "根据题干关键词believe chocolates can do定位到第一段第二句和第三句。文章第一段指出，巧克力能让我们摆脱很多东西，尤其是情绪上的痛苦。在我们遇到困难时，巧克力会安慰我们，让我们心跳平复，并且我们都相信巧克力能让我们瞬间快乐，也就是能立刻使我们开心起来。A选项的内容是原文的同义转述，故为答案。文章中提到巧克力向我们体内输送快乐的卡路里，而不是制造快乐卡路里，B项与原文不符，可排除。文章中提到巧克力是缓解情绪困扰，而非隐藏情绪困扰，C项与原文不符，可排除。D项内容原文未提及。",
+              "analysisStructured": {
+                "conclusion": "选 A：根据题干关键词believe chocolates can do定位到第一段第二句和第三句。文章第一段指出，巧克力能让我们摆脱很多东西，尤其是情绪上的痛苦。",
+                "locate": "文章第 1 段",
+                "stemZh": "人们认为巧克力能做什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What was scientists5 recent assertion about chocolates?",
+              "options": {
+                "A": "They could become a rare treat in the near future.",
+                "B": "They could calm people down a bit in times of crisis.",
+                "C": "They could prevent people from getting heartbroken.",
+                "D": "They could become unavailable in less than 30 years."
+              },
+              "answer": "D",
+              "evidencePara": 2,
+              "analysis": "根据题干关键词scientists’recent assertion about chocolates定位到第二段第一句。定位文章第二段第一句提到，科学家们声称巧克力可能在2050年之前不复存在，也就是说巧克力在不到30年时间里可能就无法获取了。D项概括了科学家们宣称的内容，与原文含义一致，故选D。A项本身虽有一定道理，但并非科学家们声称的内容，可排除。B项和C项是利用原文个别词汇杜撰的信息，可排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：根据题干关键词scientists’recent assertion about chocolates定位到第二段第一句。定位文章第二段第一句提到，科学家们声称巧克力可能在2050年之前不复存在，也就是说巧克力在不到30年时间里可能就无法获取了。",
+                "locate": "文章第 2 段",
+                "stemZh": "科学家们最近对巧克力的断言是什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What would happen if the cacao farms were shifted to cooler mountainous areas?",
+              "options": {
+                "A": "The natural habitat of wildlife there would be ruined.",
+                "B": "The cacao farmers would have a tough time to adapt.",
+                "C": "The rainforests would be shrinking dramatically.",
+                "D": "The quality of cocoa beans would suffer greatly."
+              },
+              "answer": "A",
+              "evidencePara": 3,
+              "analysis": "【定位】根据题干关键词were shifted to cooler mountainous areas定位到第三段第三句。文章第三段第三句指出，可可树农场将不得不转移到凉爽的山区，而那里是野生动物的自然栖息地，而第四句紧接着指出，这将导致一些艰难的决定：是种植巧克力还是拯救野生动物。也就是说，此举可能会破坏野生动物自然栖息地，选项A的内容是对原文的同义转述，故为答案。选项B、C和D的内容文章中未提及，可排除。",
+              "analysisStructured": {
+                "conclusion": "正确答案为 A。",
+                "locate": "根据题干关键词were shifted to cooler mountainous areas定位到第三段第三句。",
+                "stemZh": "如果可可种植园转移到凉爽的山区，会发生什么情况？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What do we learn about the cacao farms in the crisis of global warming?",
+              "options": {
+                "A": "They try to seek help from gene-editing scientists.",
+                "B": "They decide to move to cooler mountainous areas.",
+                "C": "They have suffered a lot due to a decrease in produce.",
+                "D": "They have benefited by raising prices of cocoa beans."
+              },
+              "answer": "C",
+              "evidencePara": 4,
+              "analysis": "【定位】根据题干关键词the crisis of global warming定位到第四段。解析文章第四段提到，全球变暖的危机已经对可可农场的产量产生了严重的负面影响，导致巧克力价格飞涨。也就是说，全球变暖使可可农场遭受了巨大损失，【避错】选项C与原文一致，故为答案。A、B和D项内容均与原文不符，可排除。",
+              "analysisStructured": {
+                "conclusion": "正确答案为 C。",
+                "locate": "根据题干关键词the crisis of global warming定位到第四段。",
+                "stemZh": "关于全球变暖危机中的可可种植园，我们了解到什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "选项C与原文一致，故为答案。A、B和D项内容均与原文不符，可排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What are scientists trying to do in the University of Califbmia5s new bio-sciences building?",
+              "options": {
+                "A": "Build rows of refrigerated greenhouses for research on cacao seedlings.",
+                "B": "Gene-edit cacao seedlings for them to withstand a drier, warmer climate.",
+                "C": "Produce chocolates with the latest gene-editing technology.",
+                "D": "Transplant the genes of tougher plants to cacao seedlings."
+              },
+              "answer": "B",
+              "evidencePara": 6,
+              "analysis": "根据题干关键词University of California's定位到最后一段。文章最后一段指出，在加州大学的新生物科学大楼里，科学家们正利用CRISPR技术对可可树幼苗进行新实验，通过操纵植物的DNA，让可可作物能在更温暖、更干燥的气候中存活下来。B项准确概括了原文内提到的是对幼苗做基因编辑让其能在更温暖、更干燥的气候生长，而不是直接用技术生产巧克力，可排除C；文章中提到通过编辑可可树幼苗自身基因来改变其适应性，而不是移植更强韧植物的基因到可可树幼苗，可排除D。",
+              "analysisStructured": {
+                "conclusion": "选 B：根据题干关键词University of California's定位到最后一段。文章最后一段指出，在加州大学的新生物科学大楼里，科学家们正利用CRISPR技术对可可树幼苗进行新实验，通过操纵植物的DNA，让可可作物能在更温暖、更干燥的气候中存活下来。",
+                "locate": "文章第 6 段",
+                "stemZh": "在加利福尼亚大学的新生物科学大楼里，科学家们正试图做什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "近年来，中国新能源汽车产业发展迅速。目前，中国新能源汽车年产量已高达近千万辆，占全球市场份额超过6 0 % ,出口量不断创出新高。中国政府通过加大资金投入和政策引导，鼓励新能源汽车企业进行技术创新，不断提高产品在市场上的竞争力。中国新能源汽车产业的发展不仅有力推动了国内经济发展，也为全球新能源利用和环境保护做出了积极贡献。・2024年12月四级真题（第二套）•",
+    "referenceEn": "In recent years, China's new energy vehicle industry has experienced rapid development. Currently, the annuad output of new energy vehicles in China has soared to nearly 10 million, accounting for more than 60% of the global market share, with its export volume consistently reaching new highs. Through increased funding and policy and continuously enhance the competitiveness of their products in the market. The development of China's new energy vehicle industry has not only effectively promoted domestic economic development, but also made positive contributions to the global utilization of new energy and environmental protection.",
+    "keyPhrases": [
+      "发展迅速 has experienced rapid development",
+      "目前 at present",
+      "全球新能源利用和环境保护 the global utilization of new energy and environmen"
+    ],
+    "analysis": "energy automobile industry；“发展迅速”在此处可翻译为has experienced rapid development或has developedrapidlyo2.第二句：“目前”可翻译为at present、presently或currently；“中国新能源汽车年产量已高达近千万辆”可翻译为the annual output of new energy vehicles in China has soared to nearly 10 million；“占全球市场份额超过60%”是补充说明性成分，可处理为非谓语的形式，即accounting for more than 60%of the global market share；“出口量不断创出新高”也是解释说明性的内容，可处理为with介词结构，即with its export volume consistently reaching new highs o3.第三句：本句由三个小句构成，分析结构可知，其主干为“中国政府鼓励新能源汽车企业进行技术创新，不断提高产品在市场上的竞争力”，翻译为the Chinese government encourages new energy vehicle the market；句首的“通过加大资金投入和政策引导”表示方式，可处理为介词短语，即Through increased funding and policy guidance.4．第四句：本句使用了“不仅………·也……”的并列结构，可翻译为not only...but also.…；“不仅有力推动了国内经济发展”翻译为has not only effectively promoted domestic economic development，注意，此处“有力”即“有效果地，有成效地”，故翻译为effectively；“做出了积极贡献”翻译为(has)made positive contributions to；“全球新能源利用和环境保护”翻译为the global utilization of new energy and environmental protection。"
+  }
+}

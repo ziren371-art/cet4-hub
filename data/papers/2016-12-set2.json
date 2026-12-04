@@ -1,0 +1,1820 @@
+{
+  "id": "2016-12-set2",
+  "title": "2016年12月英语四级真题（第2套）",
+  "year": 2016,
+  "month": 12,
+  "set": 2,
+  "audioPath": "audio/2016-12-set2.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to write an essay. Suppose you have two options upon graduation: one is to work in a state-owned business and the other in a joint venture. You are to make a choice between the two. Write an essay to explain the reasons fo r your choice. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "Upon graduation, every college student is facing such a difficult problem as what to do next. Students' opinions differ way to get a decent job than working in a state-owned business, which would supposedly guarantee their life after retirement. For others, they believe a joint venture outweighs the former as it may provide a brighter future for employees. For me, I would like to work in a joint venture.\n\nMy reasons are as follows. First, to work in a joint venture plenty of opportunities and I can pursue my personal goals.\n\nSecond, I prefer a speedy pace of working and the rapid personal development and growth, which can most probably be achieved in a joint venture. Third, I want to finance myself soon after In short, to work in a joint venture is what I choose for my l. Upon graduation, every college student is facing such a difficult problem as what to do next. 2. For some, they hold that there is no better way... than working... after retirement. 3. First, to work in a joint venture means to stay in a metropolis.., where... personal goals. 4. Third, I want to finance myself.., so a high-salary job in a joint venture is what I expect.",
+    "sampleTranslation": "",
+    "scoringPoints": [
+      "审题切题、结构三段清晰",
+      "论点明确、衔接自然"
+    ],
+    "usefulExpressions": []
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end o f each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A ), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              267.1
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "New York State plans to shut off the thundering waters of Niagara Falls, again, at least, the American side of the falls. This \"once in a lifetime\" event actually may take place twice in some folks' lives. The New York State parks system wants to turn off the falls on the American side sometime in the next two to three years to replace two 115-year-old stone bridges that allow pedestrians, park vehicles and utilities access to Goat Island.",
+                "zh": "纽约州计划再次让雷鸣般的尼亚加拉大瀑布断流，至少让其在美国领土上的部分断流。这一“一生一次”的事件实际上可能会在一些人的生命中发生两次。［1」纽约州立公园系统想在未来两到三年内让美国领土上的这部分瀑布断流，以更换两座供行人、公园车辆和公用设施进入山羊岛的115年之久的石桥。[2]尼亚加拉瀑布在美国的部分曾于1969年被断流过，以研究瀑布底部岩石的堆积过程。当这种情况发生时，来自世界各地的人们到此观看瀑布被断流这一场景。人们的天性是好奇的。他们想看看瀑布下面是什么。事实上，那些最先过来观看的人确实看到了一些东西。他们发现底部有数百万枚",
+                "startSec": null,
+                "evidenceFor": [
+                  1
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "L2] The American side of the falls was shut off in 1969 to study the build-up of rock at the base of the falls. When that happened, people came from all over the world to see the falls turned off. People are curious by nature. They want to see what's underneath. In fact, those who first came to have a look did see something. They found millions of coins on the bottom.",
+                "zh": "利用播放答题导语的时间，快速浏览每道题的四个选项。由第1题选项关键词tourists和第2题选项可知，本则新闻很可能与旅游景点有关，听音时应侧重这些方面。",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "Niagara Falls?",
+                "options": {
+                  "A": "To satisfy the curiosity of tourists.",
+                  "B": "To replace two old stone bridges.",
+                  "C": "To enable tourists to visit Goat Island.",
+                  "D": "To improve utility services in the state."
+                },
+                "answer": "B",
+                "analysis": "A) To satisfy the curiosity of tourists.B) To replace two old stone bridges.C) To enable tourists to visit Goat Island.D) To improve utility services in the state.Q: Why does New York State want to turn offA）来满足游客的好奇心。B）来更换两座古老的石桥。C)来使游客能参观山羊岛。D）来改善该州的公用设施。问：为什么纽约州想让尼亚加拉大瀑布断流？■做题提示：四个选项都是不定式短语，两个选项出现了tourists，可推断描述的是针对某个旅游景点所做出的举措的目的。听到问题后回忆所听文章内容，结合选项作答。■解析：新闻中提到，纽约州立公园系统想在未来两到三年内让美国领土上的尼亚加拉大瀑布断流，以更换两座供行人、公园车辆和公用设施进入山羊岛的115年之久的石桥。因此，本题选B。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：A) To satisfy the curiosity of tourists.B) To replace two old stone bridges.C) To enable tourists to visit Goat Island.D) To improve utility services in the state.Q: Why does New York State want to turn offA）来满足游客的好奇心。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "",
+                "options": {
+                  "A": "Countless tree limbs.",
+                  "B": "A few skeletons.",
+                  "C": "Lots of wrecked boats and ships.",
+                  "D": "Millions of coins on the bottom."
+                },
+                "answer": "D",
+                "analysis": "A) Countless tree limbs.B) A few skeletons.C) Lots of wrecked boats and ships.D) millions of coins on the bottom.Q: What did people find when Niagara Falls wereshut off in 1969?A）无数的树枝。B）一些。C）许多船的残骸。D）底部有数百万枚硬币问:1969年，尼亚加拉大瀑布被断流的时候，人们发现了什么？做题提示：四个选项都是名词短语。每个选项的关键词分别为：tree limbs、skeletons、wrecked boats and ships、coins。听到问题后回忆所听文章内容，结合选项作答。解析：新闻最后提到，尼亚加拉瀑布在美国的部分曾于1969年被断流过，以研究瀑布底部岩石的堆积过程，人们在底部发现了数百万枚硬币。因此，本题选D项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：A) Countless tree limbs.B) A few skeletons.C) Lots of wrecked boats and ships.D) millions of coins on the bottom.Q: What did people find when Niagara Falls wereshut off in 1969?A）无数的树枝。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              267.1,
+              388.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "The Tunisian government said Monday that 45 people have been killed after gunmen attacked a town near the border with Libya. The Interior and Defense ministries said that the Tunisian government has closed its two border crossings with Libya because of the attack.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The Tunisian Military has sent reinforcements and helicopters to the area. And authorities have been hunting several attackers who were still at large. The violence came amid increasing international concern about Islamic State extremists in Libya. Officials of the Tunisian government are especially worried after dozens of tourists were killed in an attack in Tunisia last year. Defense Minister Farhat Horchani said last week that German and American security experts were expected to come to help Tunisia devise a new electronic video-supervision system on its border with Libya.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  4
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Tunisia was targeted last year by three attacks that left 70 people dead and were claimed by Islamic State. 其担心。［4]国防部长Farhat Horchani上周表 crossings、fierce attack、safety precautions、terrorist attack等可知，本则新闻很可能是关于突尼斯与利比亚",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "",
+                "options": {
+                  "A": "It suspended diplomatic relations with Libya.",
+                  "B": "It urged tourists to leave Tunisia immediately.",
+                  "C": "It shut down two border crossings with Libya.",
+                  "D": "It launched a fierce attack against Islamic State."
+                },
+                "answer": "C",
+                "analysis": "A) It suspended diplomatic relations with Libya.B) It urged tourists to leave Tunisia immediately.C) It shut down two border crossings with Libya.D) It launched a fierce attack against Islamic State.Q: What did the Tunisian government do after thegunmen's attack?A）它中止了与利比亚的外交关系。B）它催促游客立即离开突尼斯。C）它关闭了本国与利比亚之间的两个边境通道D)它对“伊斯兰国”发起了猛烈的攻击。问：突尼斯政府在持枪歹徒的袭击发生之后做了什么？■做题提示：四个选项都以it作主语，并描述了四种不同的措施和反应。听到问题后确定it的指代对象，回忆所听文章内容，结合选项作答。解析：新闻开头提到，内政部和国防部称，由于袭击，突尼斯政府已经关闭了本国与利比亚之间的两个边境通道，故本题选C项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：A) It suspended diplomatic relations with Libya.B) It urged tourists to leave Tunisia immediately.C) It shut down two border crossings with Libya.D) It launched a fierce attack against Islamic State.Q: What did the Tunisian government do after thegunmen's attack?A）它中止了与利比亚的外交关系。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "",
+                "options": {
+                  "A": "Advise Tunisian civilians on how to take safety precautions.",
+                  "B": "Track down the organization responsible for the terrorist attack.",
+                  "C": "Train qualified security personnel for the Tunisian government.",
+                  "D": "Devise a monitoring system on the Tunisian border with Libya."
+                },
+                "answer": "D",
+                "analysis": "A) Advise Tunisian civilians on how to take safety precautions.B) Track down the organization responsible for the terrorist attack.A）在如何采取安全防范措施方面给突尼斯平民提供指导。B）追查制造此次恐怖袭击事件的组织。C） Train qualified security personnel for the Tunisian government.D) Devise a monitoring system on the Tunisian border with Libya.Q:What were German and American security experts expected to do in Tunisia?C）为突尼斯政府训练合格的安保人员。D）在突尼斯与利比亚的边境设置监控系统。问：德国和美国的安全专家有望在突尼斯做什么？■做题提示：四个选项都是动词短语结构，并多数描述了不同的安全防范措施。听到问题后立刻回忆所听文章内容，结合选项作答。√解析：新闻中提到，国防部长Farhat Horchani上周表示，德国和美国的安全专家有望帮助突尼斯在其与利比亚的边境设置一个新的电子视频监控系统，故本题选D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：A) Advise Tunisian civilians on how to take safety precautions.B) Track down the organization responsible for the terrorist attack.A）在如何采取安全防范措施方面给突尼斯平民提供指导。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              388.3,
+              535.4
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Three university students in Santiago, Chile, have developed a plant-powered device to charge their mobile phones. The three engineering students got the idea for the device while sitting in their school's courtyard. Their invention is a small biological circuit they call E-Kaia. It capturestheenergywhichplantsproduceduring photosynthesis, a process of converting sunlight into energy. A plant uses only a small part of the energy produced by that process. The rest goes into the soil. E-Kaia collects that energy. The device plugs into the ground and then into a mobile phone.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The E-Kaia solves two problems for the engineering needed an outlet to plug in their phones. One of the student inventors, Camila Rupcich, says the device changes the energy released from the plant into low-level power to charge phones.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  7
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The E-Kaia is able to fully recharge a mobile phone in less than two hours. charger、plants、sunlight、chemical experiment、photosynthesis等可知，本则新闻可能关于一项充电新发明，",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "",
+                "options": {
+                  "A": "An environment-friendly battery.",
+                  "B": "An energy-saving mobile phone.",
+                  "C": "A plant-powered mobile phone charger.",
+                  "D": "A device to help plants absorb sunlight."
+                },
+                "answer": "C",
+                "analysis": "A) An environment-friendly battery.B) An energy-saving mobile phone.C) A plant-powered mobile phone charger.D) A device to help plants absorb sunlight.Q: What did the three university students invent?A）一种环保的电池。B）一部节能的手机。C）一种植物供电手机充电器D)一种帮助植物吸收阳光的装置。问：这三名大学生发明了什么？做题提示：四个选项都是名词短语，分别与电池、手机、充电器及吸收阳光的装置有关。听到问题后立刻回忆所听文章内容，结合选项作答。■解析：新闻开头提到，智利圣地亚哥的三名大学生已经开发出一种由植物供电的设备，可以为他们的手机充电。由此可知，本题应选C。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：A) An environment-friendly battery.B) An energy-saving mobile phone.C) A plant-powered mobile phone charger.D) A device to help plants absorb sunlight.Q: What did the three university students invent?A）一种环保的电池。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "",
+                "options": {
+                  "A": "While sitting in their school5 s courtyard.",
+                  "B": "While playing games on their phones.",
+                  "C": "While solving a mathematical problem.",
+                  "D": "While doing a chemical experiment."
+                },
+                "answer": "A",
+                "analysis": "A) while sitting in their school's courtyard.B) While playing games on their phones.C) While solving a mathematical problem.D) While doing a chemical experiment.Q: When did they get the idea for the invention?A）坐在学校院子里的时候B）在手机上玩游戏的时候C）在解一道数学题的时候。D）在做一个化学实验的时候。问：他们在什么时候有了这项发明的创意？■做题提示：四个选项均以while开头，推测本题问的应该是某件事发生在什么时候。听到问题后立刻回忆所听文章内容，结合选项作答。■解析：新闻中提到，这三名理工科学生是坐在学校的院子里的时候有了这个装置的创意的，由此可知，本题应选A。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：A) while sitting in their school's courtyard.B) While playing games on their phones.C) While solving a mathematical problem.D) While doing a chemical experiment.Q: When did they get the idea for the invention?A）坐在学校院子里的时候B）在手机上玩游戏的时候C）在解一道数学题的时候。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "",
+                "options": {
+                  "A": "It increases the applications of mobile phones.",
+                  "B": "It speeds up the process of photosynthesis.",
+                  "C": "It improves the reception of mobile phones.",
+                  "D": "It collects the energy released by plants."
+                },
+                "answer": "D",
+                "analysis": "A) It increases the applications of mobile phones.B) It speeds up the process of photosynthesis.C) It improves the reception of mobile phones.D) It collects the energy released by plants.Q: What does the speaker say about the invention?A）它增添了手机的应用。B）它加速了光合作用的进程。C）它改善了手机的接收效果D）它收集植物释放的能量，问：关于该项发明，讲话者说了什么？做题提示：四个选项均以it开头，均为一般陈述句，推测本题应该以what提问。听到问题后立刻回忆所听文章内容，结合选项作答。解析：新闻中提到，光合作用过程中所产生的能量，植物仅使用了一小部分，其余的能量都进入了土壤，而E-Kaia收集这些能量。新闻结尾提到，其中一名学生发明家Camila Rupcich说，该设备将植物中释放出的能量转化为低功率的电流，从而为手机充电。由此可知，该项发明主要是通过收集植物释放的能量，将其转化为电能，来给手机充电。因此，本题选D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：A) It increases the applications of mobile phones.B) It speeds up the process of photosynthesis.C) It improves the reception of mobile phones.D) It collects the energy released by plants.Q: What does the speaker say about the invention?A）它增添了手机的应用。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end o f each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A ), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. •2016年12月四级真题(第二套)*",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              535.4,
+              737.2
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Good morning. What can I do for you?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Good morning. Could I talk to Jeffery Harding, please?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Speaking.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Hello, Jeff. It's Helen. [8」 I got your message on the answering machine. What's the problem?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Oh, Helen. Well, it's the Grimsby plant again, I'm afraid. The robots on Line Three have gone wrong, and the line is at a standstill.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Can't you replace them with the stand-ins?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I'm afraid not. The stand-ins are already in use on Line Six. And the ones from Line Six are being serviced.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "When did this happen, Jeff?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Well, they've been making a low continuous sound for a day or two, but they finally went dead at 2:30 this afternoon.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "I see. What did you do? Have you tried the whole plant?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Not yet, Helen. [10」 I thought I'd better get your OK first.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "OK. Get on the phone to Tom, and try to get their stand-ins over tonight. We have to be back at full capacity tomorrow morning. Is it a major job to repair our robots?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "About a week. That's what the maintenance engineer says.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Right. Well, if you can get the ones from a whole, please ask Tom to inform Sheffield that he may need their stand-ins in case of emergency during the next week.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "OK. Thank you very much, Helen.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "You're most welcome.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Sorry to spoil your day-off.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "It doesn't matter.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "",
+                "options": {
+                  "A": "He visited the workshops in the Grimsby plant.",
+                  "B": "He called the woman and left her a message.",
+                  "C": "He used stand-ins as replacements on all lines.",
+                  "D": "He asked a technician to fix the broken production line."
+                },
+                "answer": "B",
+                "analysis": "A) He visited the workshops in the Grimsby plant.B) He called the woman and left her a message.C) He used stand-ins as replacements on all lines.D) He asked a technician to fix the broken production line.Q: What did the man do before the telephone男：会花一周左右的时间。维修工程师这么说的。女：好的。嗯，如果你能借用到我们所需要的全部备用机器人的话，就请汤姆通知谢菲尔德，为了防止出现紧急情况，下周汤姆可能需要他们的备用机器人。男：好的。非常感谢，海伦。女：你太客气了。男：[11］在您休假时打扰了，抱。女：没关系。A）他参观了格里姆斯比工厂的车间B）他给女士打了电话并给她留了言C)他将备用机器人替换到所有生产线上了D）他请技术人员修理了出故障的生产线。问：在电话交谈之前，男士做了什么？conversation?听前预测：四个选项均以he开头，并且都是过去时态，都是描述he过去做过的事情。结论：本题很可能考查某人在过去的某个时间做过的某事，听音时应重点关注与选项关键词相关的信息，明确he的指代对象。解析：女士说，在电话留言机上听到了男士的留言，因此可以说明，在开始这次电话交谈之前，男士给女士打过电话并留言了，B项为正确答案。男士在对话中提到格里姆斯比工厂出了一些问题，而不是说他去参观了工厂，所以A项属于无中生有，需排除。对话中提到男士将备用机器人换到了六号生产线上，而并非所有的生产线上，所以C项也可排除。【避错】D项在对话中未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：A) He visited the workshops in the Grimsby plant.B) He called the woman and left her a message.C) He used stand-ins as replacements on all lines.D) He asked a technician to fix the broken production line.Q: What did the man do before the telephone男：会花一周左右的时间。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "D项在对话中未提及，可排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "Grimsby plant?",
+                "options": {
+                  "A": "It is the most modem production line.",
+                  "B": "It assembles super-intelligent robots.",
+                  "C": "It has stopped working completely.",
+                  "D": "It is going to be upgraded soon."
+                },
+                "answer": "C",
+                "analysis": "A) It is the most modern production lineB) It assembles super-intelligent robots.C) It has stopped working completely.D) It is going to be upgraded soon.Q: What does the man say about Line Three in theA）它是最先进的生产线。B）它装配有超级智能的机器人C）它已经完全停止工作了。D)它很快就要升级了。问：关于格里姆斯比工厂的三号生产线，男士说了什么？■听前预测：四个选项均以it开头，并且都描述了it的细节特点。两项含有表示生产线或机器人的词语(production line、robots），另两项含有表示故障或升级的表达（stopped working、upgraded）。结论：本题很可能考查某事物的特点，根据选项的关键词可以推断出it的指代对象很可能是某种机器或者生产设备。应首先明确it的指代对象，听到问题后，再与具体的选项进行匹配。■解析：男士在对话中提到三号生产线上的操控机器人出了故障，生产线处于停滞状态，C项的描述与对话内容相符，因此为正确答案。A、B和D三项对话中均未提及，因此可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：A) It is the most modern production lineB) It assembles super-intelligent robots.C) It has stopped working completely.D) It is going to be upgraded soon.Q: What does the man say about Line Three in theA）它是最先进的生产线。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "",
+                "options": {
+                  "A": "To seek her permission.",
+                  "B": "To place an order for robots.",
+                  "C": "To request her to return at once.",
+                  "D": "To ask for Tom' s phone number."
+                },
+                "answer": "A",
+                "analysis": ": A) To seek her permission.B) To place an order for robots.C) To request her to return at once.D) To ask for Tom' s phone number.Q: What is the man's purpose in calling the women?A）为了征求她的许可。B）为了订购机器人。C）为了要求她立刻返回。D）为了要汤姆的电话号码。问：男士给女士打电话的目的是什么？听前预测：四个选项均为不定式短语，分别涉及征求许可、订购机器人、要求女士返回和索要电话号码。结论：本题很可能考查做某事的目的，听音时应重点关注对话双方或对话中所涉及对象做某事的目的或出发点。解析：女士问男士是否对故障做了什么处理，男士回答说想先征得她的同意，即打电话的目的就是希望获得许可。A项的说法与对话描述内容一致，故为正确答案。B、C和D三项对话中均未提及，故可排除。ll. A) She is on duty.B) She is having her day off.C) She is on sick leave.D) She is abroad on business.Q: Where is the woman at the time of the",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：: A) To seek her permission.B) To place an order for robots.C) To request her to return at once.D) To ask for Tom' s phone number.Q: What is the man's purpose in calling the women?A）为了征求她的许可。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "",
+                "options": {
+                  "A": "She is on duty.",
+                  "B": "She is having her day off.",
+                  "C": "She is on sick leave.",
+                  "D": "She is abroad on business."
+                },
+                "answer": "B",
+                "analysis": "问：在谈话的时候，女士在哪里？conversation?听前预测：四个选项均以she开头，都是主系表结构，描述了she的状态。结论：本题很可能考查某人在某个特定的时间段在做什么或者处于什么状态。听音时应注意涉及时间段的表达以及该时间段中某人所做的事情，明确she的指代对象。解析：男士在对话最后向女士表达了歉意，称自己在她休假时打扰了她，由此可知，女士在电话交谈之际正在休假。A项属于干扰项，如果没有听清对话结尾处男士说的话，则很可能会错选该项，因为打电话的双方一直在交流工作中遇到的问题。C项和【避错】D项在对话中未提及，所以可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：问：在谈话的时候，女士在哪里？conversation?听前预测：四个选项均以she开头，都是主系表结构，描述了she的状态。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "D项在对话中未提及，所以可排除"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              737.2,
+              917.0
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "This is Kerry Burke, from New York Daily News. I'm speaking to Delroy Simmonds, an unemployed Brooklyn man who missed a job interview Tuesday for the best reasons. L12」 L14J He was saving the life of a 9-month-old boy who was blown into the path of an oncoming subway train by a high wind.",
+                "zh": "我是《纽约每日新闻》的克里·布尔克。我正在采访的这位男士叫德罗依·西蒙斯，他是一位来自布鲁克林的失业者，他因为一个最正当的理由错过了周二的求职面试。［12」［14」那天他在地铁即将到站时，救下了一名被疾风刮下轨道的九个月大的男孩。",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Everybody is making me out to be some sort of superhero. I'm just an ordinary person, and the father of two. Anybody in that situation would've done what I did.",
+                "zh": "所有人都把我当成了某种意义上的超级英雄。可我只是一个普通人，是两个孩子的父亲。任何人处在当时的情况下都会像我那么做的。",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "You were going to an interview when the incident occurred, right?",
+                "zh": "事故发生的时候，你正赶着去面试，对吗？",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Yes, I was on my way to apply for a maintenance position. I've been looking for a job for a year and more. I'm looking for something to support my family.",
+                "zh": "是的。我正要去面试维修工的职位。我找工作已经有一年多的时间了，希望可以找到养家",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Tell us what happened at the station?",
+                "zh": "能跟我们谈谈当时地铁站内发生了什么吗？",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "There was a strong wind. It had to be 30 to 40 miles an hour? There was a woman with 4 kids. One was in a pushchair. The wind blew the baby onto the tracks.",
+                "zh": "那时风很大。大概时速可达30~40英里吧。车站有位女士带着四个孩子，其中有个孩子还在婴儿车里。［14」大风把车里的婴儿刮下轨道。",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Witnesses said people were looking on in horror, as the child's mother identified by sources as Maria Zamara stood frozen in shock. In the distance, people could see the train rounding a bend headed into the station. I guess you were not aware of any of this, right?",
+                "zh": "15」目击者称周围的人们都惊恐地围观。婴儿的母亲，据信息来源确认为玛利亚·扎玛拉，震惊地呆站在原地。人们可以看到不远处列车已经转弯，并朝车站驶来。我猜想你一定没注意到这一切，是吗？",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "No, I just jumped down and grabbed the baby. The train was coming around the corner as I lifted the baby from the tracks. I really wasn't thinking.",
+                "zh": "没注意，我只是跳下轨道，抓住了孩子。当我把孩子从轨道那抱上来的时候，列车马上就来了。我当时真没多想。",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "What an amazing story! Thank you very much. 12.: A) He saved a baby boy's life. B) He wanted to be a superhero. C) He prevented a train crash. D) He was a witness to an accident. Q: What did Kerry Burke from New York Daily News say about the man? 13. A) He has a 9-month-old boy. B) He is currently unemployed. C) He enjoys the interview. D) He commutes by subway. Q: What do we learn about the man from the conversation? (unemployed、interview、commutes)。 14. A) A rock on the tracks. B) A misplaced pushchair. C) A strong wind. D) A speeding car. Q: What caused the incident? 的描述(tracks、car)。 15: A) She stood motionless in shock. B) She cried bitterly. C) She called the police at once. D) She shouted for help. Q: How did the mother react when the incident occurred? motionless、cried bitterly），另外两项涉及与具体措施相关的表达(calledthepolice、shoutedforhelp)。",
+                "zh": "多么令人震惊的故事啊！非常感谢你（的A）他挽救了一名男婴的生命B）他想当一名超级英雄C）他阻止了一场火车相撞事故。D）他是一起事故的目击者。问：来自《纽约每日新闻》的克里·布尔克谈到了男士的什么信息？听前预测：四个选项均以he开头，且都是过去时态，均描述he在过去做过的事情。结论：本题可能考查某人在过去的某个时间做的某事。听音时应首先弄清楚he的指代对象，重点关注与选项关键词相关的表达，听到题目后，再做匹配。■解析：女士在采访中提到，男士于周二在地铁站救下了一名突然被疾风刮下轨道的九个月大的男孩，A选项的描述与对话内容相符，因此为正确答案。男士在采访中说，所有人都认为他是超级英雄，而并没有说自己想当一名超级英雄，所以可排除B项。C项和D项对话中并未提及，因此均可排除。A）他有一个九个月大的儿子B）他目前失业了。D）他乘地铁上下班。问：我们能从谈话中知道男士的什么信息？听前预测：四个选项均以he开头，并且都描述he的某种特征或状态。其中三项含有与工作相关的表达结论：本题很可能考查he的相关特征或状态，并且这一特征或状态很可能与工作相关。听音时需重点关注与选项关键词相关的内容，特别需要重点关注和工作相关的表达。解析：女士在采访的开头就介绍说，男士是一位来自布鲁克林的失业者，最近在找工作，因此B项为正确答案。采访中说，男士于周二在地铁站里救下了一个九个月大的男婴，而并不是说他自己有一个九个月大的儿子，因此A项可排除。男士提到自己找了一年多的工作，希望可以养家糊口，并没有说自己喜欢面试，因此C项属于主观臆断，需排除。D项在对话中未提及，因此也可排除。A）轨道上的一块石头。B一个放错位置的婴儿车。D）一辆超速行驶的汽车。问：引起事故的原因是什么？听前预测：四个选项均为名词短语，两项含有贬义色彩（misplaced、strong wind），两项含有与交通相关结论：本题很可能考查导致某种事故发生的因素，而这一事故很可能与交通相关。听音时应重点关注选项中提到的事物，同时也要注意对话中可能提到的某个事故。■解析：男士在描述事故发生的经过时说，是疾风把车里的婴儿刮下轨道，因此可以推知是疾风导致了了位置，故B项可排除。A项和D项属于主观断，在对话中没有根据，因此也需排除。B）她悲痛地哭了。C）她立刻打电话报警。D）她呼喊着求救。问：当事故发生的时候，母亲是什么反应？听前预测：四个选项均以she开头，并且都是过去时态。其中两项涉及与she的状态相关的描述（stood结论：本题很可能考查she在过去的某个时间做的某事，或者对某件事情采取的某项措施。听音时应明确she的指代对象，然后结合题目选出正确答案。解析：女士在采访中描述说，一些可靠的信息来源说事故主角的母亲当时震惊地呆站在原地，A项与此描述吻合，故为正确答案。B、C和D三项在对话中均未提及，故可排除。",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "",
+                "options": {
+                  "A": "He saved a baby boy's life.",
+                  "B": "He wanted to be a superhero.",
+                  "C": "He prevented a train crash.",
+                  "D": "He was a witness to an accident."
+                },
+                "answer": "A",
+                "analysis": "",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "正确答案为 A。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "",
+                "options": {
+                  "A": "He has a 9-month-old boy.",
+                  "B": "He is currently unemployed.",
+                  "C": "He enjoys the interview.",
+                  "D": "He commutes by subway."
+                },
+                "answer": "B",
+                "analysis": "",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "正确答案为 B。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "",
+                "options": {
+                  "A": "A rock on the tracks.",
+                  "B": "A misplaced pushchair.",
+                  "C": "A strong wind.",
+                  "D": "A speeding car."
+                },
+                "answer": "C",
+                "analysis": "",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "正确答案为 C。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "",
+                "options": {
+                  "A": "She stood motionless in shock.",
+                  "B": "She cried bitterly.",
+                  "C": "She called the police at once.",
+                  "D": "She shouted for help."
+                },
+                "answer": "A",
+                "analysis": "",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "正确答案为 A。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A ), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              917.0,
+              1105.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "There's one sound that gets a big reaction from kids on a hot daythe sound of an ice-cream truck. Maria McCartney has been in the mobile ice-cream business since 2005. [16」 \"wWhen I was a little girl, I saw an ice-cream truck and knew I wanted to have one someday, McCartney said. During the hot days of summer, Maria and her daughter drive an ice-cream truck through neighborhoods and parks in Billings. It's not about making money for this former elementary school teacher.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  17
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Rather, she wants to preserve the tradition of the neighborhood ice-cream truck. \"Truly my favorite part is to see the kids jumping up and down, and they just get so excited. It's great to build a memory for them too. There are not a lot of these ice-cream trucks around anymore.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The parents come out bare-foot and screaming, ready to buy ice-cream. They remember when they were kids they saw a truck,' She said. While the treats may be ice cold, Maria has a warm heart for little faces. Her truck features a donation bucket for kids who don't have money for ice-cream. \"When there are three kids and only two of them have money, I always make sure the third one gets something, because I can't drive away and have that third one not have something,\" she said. 快速浏览本部分各题的所有选项，根据选项中的family ice-cream business、ice-cream truck、daughter、",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "McCartney?",
+                "options": {
+                  "A": "She inherited her family ice-cream business in Billings.",
+                  "B": "She loved the ice-cream business more than teaching primary school.",
+                  "C": "She started an ice-cream business to finance her daughter's education.",
+                  "D": "She wanted to have an ice-cream truck when she was a little girl."
+                },
+                "answer": "D",
+                "analysis": "A) She inherited her family ice-cream business in Billings.B） She loved the ice-cream business more than teaching primary school.C) She started an ice-cream business to finance her daughter's education.D) She wanted to have an ice-cream truck when she was a little girl.A）她继承了比林斯的家族冰激凌生意。B）相比于在小学任教,她更热爱冰激凌生意。C）她创办了冰激凌生意供女儿上学。D）她在小的时候就想拥有一辆冰激凌车。问：关于玛丽亚·麦卡特尼，讲话者说了什么？解题思路：)四项均以she开头，都描述了“她”过去的情况。②三项提及ice-cream business，一项提及ice-cream truck。结论：该题与she有关，并且涉及冰激凌生意或冰激凌车，听音时应首先确定she的指代对象，再重点听与冰激凌生意或冰激凌车相关的信息。■解析：原文开头部分提到，自从2005年以来，玛丽亚·麦卡特尼就在流动贩卖冰激凌了，接着引述了她的话：“在我还是个小女孩的时候，我看到了一辆冰激凌车，然后我就知道将来某一天我要拥有一辆。”由此可知，玛丽亚·麦卡特尼小时候就想拥有一辆冰激凌车，故本题应选D。17: A) To preserve a tradition.B) To amuse her daughter.C) To help local education.D) To make some extra money.Q: Why does Maria go into the mobile ice-cream",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：A) She inherited her family ice-cream business in Billings.B） She loved the ice-cream business more than teaching primary school.C) She started an ice-cream business to finance her daughter's education.D) She wanted to have an ice-cream truck when she was a little girl.A）她继承了比林斯的家族冰激凌生意。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "business?",
+                "options": {
+                  "A": "To preserve a tradition.",
+                  "B": "To amuse her daughter.",
+                  "C": "To help local education.",
+                  "D": "To make some extra money."
+                },
+                "answer": "A",
+                "analysis": "问：玛丽亚为什么要进入流动售卖冰激凌行业？解题思路：四项均为不定式短语，且分别提到preserve a tradition、amuse her daughter、help local education、 make some extra money。结论：本题很可能考查某人做某事的原因或目的，听音时应结合选项重点听能够反映因果关系或目的与结果关系的内容。解析：讲话者提到，对于这位曾经的小学教师来说，售卖冰激凌并非为了赚钱，相反，她想要保留开着冰激凌车走街串巷卖冰激凌的传统，由前文可知，此处的“她”就是指玛丽亚，故可知玛丽亚进入流动售卖冰激凌行业是为了保留传统，本题应选A。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：问：玛丽亚为什么要进入流动售卖冰激凌行业？解题思路：四项均为不定式短语，且分别提到preserve a tradition、amuse her daughter、help local education、 make some extra money。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "",
+                "options": {
+                  "A": "To raise money for business expansion.",
+                  "B": "To make her truck attractive to children.",
+                  "C": "To allow poor kids to have ice-cream too.",
+                  "D": "To teach kids the value of mutual support."
+                },
+                "answer": "C",
+                "analysis": "A) To raise money for business expansion.B) To make her truck attractive to children.C) To allow poor kids to have ice-cream too.D) To teach kids the value of mutual support.Q: Why does Maria put a donation bucket in Her truck?A）为生意扩张筹资。B）为了使冰激凌车对孩子有吸引力C）为了让贫穷的孩子也能吃到冰激凌。D）为了教孩子相互支持的价值。问：玛丽亚为什么在她的冰激凌车上放一个捐赠桶？解题思路：四项均为不定式短语，且分别提到了raise money、make her truck attractive、allow poor kids to have ice-cream和teach kids the value。结论：本题仍可能考查某人做某事的原因或目的，应结合选项听与此相关的信息。解析：原文最后部分提到，她的车有一个独特之处，带有一个捐赠桶，是专门为没钱买冰激凌的孩子设置的，下文引述了“她”的言论，即：“如果有三个孩子，而其中只有两个孩子身上有钱，那么我总是会确保另外一个孩子也能得到些吃的，因为我不能就这么把冰激凌车开走了，而让第三个孩子一无所获。”由此可知，玛丽亚在自己的冰激凌车上放捐赠桶的目的是为了让贫穷的孩子也能够吃到冰激凌，故本题选C。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：A) To raise money for business expansion.B) To make her truck attractive to children.C) To allow poor kids to have ice-cream too.D) To teach kids the value of mutual support.Q: Why does Maria put a donation bucket in Her truck?A）为生意扩张筹资。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1105.3,
+              1271.6
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "We know we have to pay for what we get. If we buy food, we have to pay for it. If a doctor treats us, we know there will be a bill to pay. These are private bills. But there are also public bills to be paid. They are paid by the government. In turn we get the needed services. We pay for these services through taxes. What would happen if everyone stopped paying taxes? The water supply would stop; the streets might not be cleaned; schools would be closed. We would not want to live in such a city. [20」 The chief duty of every government is to protect persons and property. More than three fourths of government expenses are used for this purpose. The train our citizens. Billions of dollars each year are spent on schools and libraries. Also a large amount of public funds is spent on roads.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Most of the needed funds is raised by taxes. The law orders us to pay taxes. We have no choice in the matter. Years ago, the government made money by selling public lands, but most of the best public lands have now been sold. There are still some public lands that contain oil, coal and other natural resources. They could be sold, but we want to save them for future years. So we all must pay our share for the services that make our lives comfortable. 快速浏览本部分各题的所有选项，根据选项中的 imposing taxes、services、citizens、public transportation、public libraries、public lands、government bonds、exploiting natural resources等可大致推断本 19: A) The reasons for imposing taxes.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  21
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "B) The various services money can buy.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "C) The various burdens on ordinary citizens.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "D) The function of money in the modern world.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Q: What does the speaker mainly talk about? 解题思路：四个选项均为名词短语，核心词汇分别是reasons、services、burdens、function，信息比较分散。 20. A) Educating and training citizens.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "B) Improving public transportation.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "C) Protecting people's life and property D) Building hospitals and public libraries.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Q: What is most of the government money used for? √解题思路：四个选项均为动词-ing形式短语，涉及educating and training、improving、protecting和 2l. A) By asking for donations.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "B) By selling public lands.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "C) By selling government bonds.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "D) By exploiting natural resources.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Q: How did the government raise money to pay public bills in the past? √解题思路：四个选项皆为by+动词-ing的形式，分别提到asking for donations、selling public lands、selling government bonds、 exploiting natural resources。",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "",
+                "options": {
+                  "A": "The reasons for imposing taxes.",
+                  "B": "The various services money can buy.",
+                  "C": "The various burdens on ordinary citizens.",
+                  "D": "The function of money in the modem world."
+                },
+                "answer": "A",
+                "analysis": "",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "正确答案为 A。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "",
+                "options": {
+                  "A": "Educating and training citizens.",
+                  "B": "Improving public transportation.",
+                  "C": "Protecting people's life and property.",
+                  "D": "Building hospitals and public libraries."
+                },
+                "answer": "C",
+                "analysis": "",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "正确答案为 C。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "",
+                "options": {
+                  "A": "By asking for donations.",
+                  "B": "By selling public lands.",
+                  "C": "By selling government bonds.",
+                  "D": "By exploiting natural resources."
+                },
+                "answer": "B",
+                "analysis": "",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "正确答案为 B。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1271.6,
+              1496.6
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Did you know that, besides larger places like France and Germany， Europe is home to several less than a square mile of land. Another is surrounded on all sides by Italy. Yet each is an independent land, with its own government, trade and customs. One of the best known of these small countries is Monaco. It is situated on the Mediterranean Sea and surrounded by France on three sides. Monaco became familiar to Americans when its ruler, Prince Rainier, married the American actress Grace Kelly. Rainier's family has ruled Monaco almost continuously since 1297. The land has been independent for over three hundred years. Andorra, with an area of some 200 square miles, is considerably larger than Monaco. This country is located in the Pyrenees Mountains, with France on one side and Spain on the other. Potatoes and tobacco are grown in Andorra's steep mountain valleys. One of the products it exports is clothing. Andorra is also known for its excellent sking locations. Within the Alps in Central Europe is Liechtenstein, a tiny country of about 30,000 people who speak mostly German. Liechtenstein uses the same money as its neighbor Switzerland, but it has been an independent country since the 1860s. Taxes are low, so many businesses have their headquarters here. The country makes and exports a lot of machinery. Other small independent states in Europe are San Marino and Luxembourg. Each of these has unique qualities as well. 快速浏览本部分各题的所有选项，根据located、continent、surrounded by、ruler、history、geography等",
+                "zh": "你知道吗？除了诸如法国和德国等较大的领地之外，欧洲也有一些极其袖珍的国家。在这些国家当中，有一个的领土面积不足一平方英里。还有一个则被意大利四面包围着。即便如此，它们也都是独立国家，拥有自己的政府、贸易以及海关。［22」在这些袖珍国家中，有几个最负盛名，摩纳哥是其中一个。它坐落于地中海，被法国三面包围。［23」美国人熟知摩纳哥是从它的统治者雷尼尔王子与美国女演员格瑞斯·凯莉结婚开始的。从1297年开始，雷尼尔家族就几乎一直统治着摩纳哥。这片国土赢得独立已有300余年。安道尔的国土面积大约200平方英里，要比摩纳哥大得多。这个国家位于比利牛斯山，一面与法国接壤，另一面毗邻西班牙。安道尔境内陡峭的高山谷地中种植着马铃薯和烟草。服装属于该国出口的物品之一。它也以极好的滑雪场所而声名远扬。列支敦士登位于欧洲中部的阿尔卑斯山脉，是一个大概有3万人口并且大部分人都讲德语的袖珍国家。其境内流通的货币与邻国瑞士相同，但是自从19世纪60年代开始，它就成为了一个独立的国家。由于征税比例很低，所以许多公司都将总部设在此国。这个国家制造并出口许多机器设备。欧洲境内其他两个独立的袖珍国家是圣马力诺和卢森堡。它们也都有自己的独特之处。可大致推断本文主要讲国家的地理位置、统治者、历史等相关信息。此外，根据European、France、关信息，把握重点细节。",
+                "startSec": null,
+                "evidenceFor": [
+                  25,
+                  22,
+                  23,
+                  24
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "",
+                "options": {
+                  "A": "It is located at the center of the European continent.",
+                  "B": "It relies on tourism as its chief source of revenues.",
+                  "C": "It contains less than a square mile of land.",
+                  "D": "It is surrounded by France on three sides."
+                },
+                "answer": "D",
+                "analysis": "A) It is located at the center of the European continent.B) It relies on tourism as its chief source of revenues.C) It contains less than a square mile of land.D) It is surrounded by France on three sidesQ: What does the speaker say about Monaco?A）它位于欧洲大陆的中部。B）它依赖旅游业作为主要的收入来源。C）它只有不到一平方英里的国土。D）它三面被法国包围。Q：讲话者谈到了关于摩纳哥的什么信息？解题思路：四个选项均以it开头，并且都描述it某方面的细节特点（located、relies on tourism、contains...land、surrounded by France)。结论：本题很可能考查某事物的特点或细节，听音时应重点关注与选项关键词相关的信息，明确it的指代对象。■解析：讲话者阐述摩纳哥的地理位置时说，它三面被法国包围，因此D项的描述与讲话的内容一致，为正确答案。A项描述的是列支敦士登的地理位置，不是摩纳哥，故可排除。B项在讲话中未提及，也可排除。C项表述的内容虽然在文中有提及，但说的是欧洲的袖珍国家中有一国具备这样的特征，并未说明是否是摩纳哥，所以C项也可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：A) It is located at the center of the European continent.B) It relies on tourism as its chief source of revenues.C) It contains less than a square mile of land.D) It is surrounded by France on three sidesQ: What does the speaker say about Monaco?A）它位于欧洲大陆的中部。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "",
+                "options": {
+                  "A": "Its beauty is frequently mentioned in American media.",
+                  "B": "Its ruler Prince Rainier married an American actress. •2016年12月四级真题(第二套)*",
+                  "C": "It is where many American movies are shot.",
+                  "D": "It is a favorite place Americans like to visit."
+                },
+                "answer": "B",
+                "analysis": "A) Its beauty is frequently mentioned in American media.B） Its ruler Prince Rainier married an American actress.C) It is where many American movies are shot.D) It is a favorite place Americans like to visit.Q: Why did Monaco become familiar to Americans according to the speaker?A）美国媒体经常报道它的美丽。B）它的统治者雷尼尔王子娶了一名美国女演员为妻。C)它是许多美国影片的拍摄地。D）它是最受美国人喜爱的游览地。Q：根据讲话者所说，为什么摩纳哥变得为美国人所熟知？解题思路：前两项均以its开头，后两项均以it开头，四项都描述客观事实并且有两项含有褒义色彩(beauty、favorite)。结论：本题很可能考查某个具有正面色彩的客观事实。应首先明确it的指代对象，并将听音重点放在选项的关键词上。解析：讲话者提到，美国人熟知摩纳哥是从它的统治者雷尼尔王子与美国女演员格瑞斯·凯莉结婚开始的，因此B项所描述的客观事实是美国人开始熟知摩纳哥的原因，故为答案。A、C和D三项在讲话中未提及，因此均可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：A) Its beauty is frequently mentioned in American media.B） Its ruler Prince Rainier married an American actress.C) It is where many American movies are shot.D) It is a favorite place Americans like to visit.Q: Why did Monaco become familiar to Americans according to the speaker?A）美国媒体经常报道它的美丽。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "",
+                "options": {
+                  "A": "Tobacco.",
+                  "B": "Potatoes.",
+                  "C": "Machinery.",
+                  "D": "Clothing."
+                },
+                "answer": "D",
+                "analysis": "A）) Tobacco.B) Potatoes.C) Machinery.D) ClothingQ: What is one of the products Andorra exports?解题思路：四个选项均为名词，其中两项为种植作物（tobacco、potatoes）。A）烟草。B）马铃薯。C）机械设备。D）服装。Q：安道尔出口的物品之一是什么？结论：本题很可能考查某地的特产或者代表作物。听音时应重点关注选项中名词的相关信息，听到问题后，再来确定最终的答案。解析：讲话中明确提到服装是安道尔的出口物品之一，所以D选项为正确答案。A项和B项提到的两种作物确实是安道尔境内种植的，但是并没有提到这两种作物是出口物品，因此，这两项是干扰选项，应排除。此处应强调的是，如果听音的时候听到两种物品有共同的特点，且不具备自身的独特之处时，这两者如果作为选项，基本可以排除，因为听力考试不设多选，这也可以作为一种解题技巧，但是还是需要联系全文，做整体判断。C项是列支敦士登的出口物品，并非安道尔的，故也可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：A）) Tobacco.B) Potatoes.C) Machinery.D) ClothingQ: What is one of the products Andorra exports?解题思路：四个选项均为名词，其中两项为种植作物（tobacco、potatoes）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "",
+                "options": {
+                  "A": "European history.",
+                  "B": "European geography.",
+                  "C": "Small countries in Europe.",
+                  "D": "Tourist attractions in Europe."
+                },
+                "answer": "C",
+                "analysis": "A) European history.B) European geography.C) Small countries in Europe.D) Tourist attractions in Europe.Q: What does the speaker mainly talk about?A）欧洲的历史。B）欧洲的地理。C）欧洲的小国家。D）欧洲的观光胜地Q：讲话者谈论的主题是什么？解题思路：前两个选项中含有European一词，后两个选项含有Europe一词，都与“欧洲”相关，且四个选项均具有概括性。结论：本题很可能考查讲话的主题，并且从此题可以反推出，本篇讲话极可能与欧洲大陆相关。听音时应注意把握整体思路，概括全文中心。解析：讲话者一开始就讲到了欧洲有几个极其袖珍的国家，接下来围绕这个主题从历史、地理位置以及物产等几个方面描述了摩纳哥、安道尔和列支敦士登三个袖珍国，讲话结束之前还提及了另外两个欧洲袖珍国家圣马力诺和卢森堡，因此选项C作为本篇讲话的主题最贴切。【避错】其余三项只是描述这些袖珍国家的时候涉及的一些具体因素，并不是全篇的主题，因此可以排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：A) European history.B) European geography.C) Small countries in Europe.D) Tourist attractions in Europe.Q: What does the speaker mainly talk about?A）欧洲的历史。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "The ocean is heating up. Thafs the conclusion of a new study that finds that Earth's oceans now {{26}} heat at twice the rate they did 18 years ago. Around half of ocean heat intake since 1865 has taken place since 1997, researchers report online in Nature Climate Change.\n\nWarming waters are known to {{27}} to coral bleaching (珊瑚白化)and they take up more space than cooler waters, raising sea {{28}}. While the top of the ocean is well studied, its depths are more difficult to {{29}}. The researchers gathered 150 years of ocean temperature data in order to get a better {{30}} of heat absorption from surface to seabed. They gathered together temperature readings collected by everything from a 19th century {{31}} of British naval ships to modem automated ocean probes. The extensive data sources, {{32}} with computer simulations (计算机模才以)，created a timeline of ocean temperature changes, including cooling from volcanic outbreaks and warming from fossil fuel {{33}}.\n\nAbout {{35}} percent of the heat taken in by the oceans during the industrial era now resides at a {{34}} of more than 700 meters, the researchers found. They say they're 35 whether the deep-sea warming canceled out warming at the sea's surface.",
+      "passageZh": "",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "absorb",
+          "pos": "v.",
+          "meaning": "吸收；吸引；承受；理解；使…全神贯注"
+        },
+        {
+          "letter": "B",
+          "word": "combined",
+          "pos": "v.",
+          "meaning": "使化合；使联合，使结合；vi. 联合，结合；化合；n. 联合收割机；联合企业"
+        },
+        {
+          "letter": "C",
+          "word": "contribute",
+          "pos": "v.",
+          "meaning": "贡献，出力；投稿；捐献；vi. 有助于，促成，是……的原因之一；发表意见，提议"
+        },
+        {
+          "letter": "D",
+          "word": "depth",
+          "pos": "n.",
+          "meaning": "[海洋] 深度；深奥"
+        },
+        {
+          "letter": "E",
+          "word": "emissions",
+          "pos": "n.",
+          "meaning": "排放，排放物；散发"
+        },
+        {
+          "letter": "F",
+          "word": "excursion",
+          "pos": "n.",
+          "meaning": "偏移；远足；短程旅行；离题；游览，游览团"
+        },
+        {
+          "letter": "G",
+          "word": "explore",
+          "pos": "v.",
+          "meaning": "探索；探测；探险；vi. 探索；探测；探险"
+        },
+        {
+          "letter": "H",
+          "word": "floor",
+          "pos": "n.",
+          "meaning": "地板，地面；楼层；基底；议员席；vt. 铺地板；打倒，击倒；（被困难）难倒"
+        },
+        {
+          "letter": "I",
+          "word": "heights",
+          "pos": "n.",
+          "meaning": "高地；高度；身高；顶点"
+        },
+        {
+          "letter": "J",
+          "word": "indifferent",
+          "pos": "adj.",
+          "meaning": "冷淡的；不关心的；中等的；平庸的；一般的；相当差的；中立的；不分化的；n. 冷漠的人"
+        },
+        {
+          "letter": "K",
+          "word": "levels",
+          "pos": "n.",
+          "meaning": "水平；标准；水平面；adj. 水平的；平坦的；同高的；vi. 瞄准；拉平；变得平坦；vt. 使同等；对准；弄平"
+        },
+        {
+          "letter": "L",
+          "word": "mixed",
+          "pos": "v.",
+          "meaning": "使混和,混淆,混合；n. 混合"
+        },
+        {
+          "letter": "M",
+          "word": "picture",
+          "pos": "n.",
+          "meaning": "照片，图画；影片；景色；化身；vt. 画；想像；描写"
+        },
+        {
+          "letter": "N",
+          "word": "unsure",
+          "pos": "adj.",
+          "meaning": "确信的；可靠的；必定的；adv. 当然；的确"
+        },
+        {
+          "letter": "O",
+          "word": "voyage",
+          "pos": "n.",
+          "meaning": "航行；航程；旅行记；vi. 航行；航海；vt. 飞过；渡过"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "A",
+          "analysis": "【语法判断】：空格前是Earth's oceans与时间副词now，空格后是名词heat。分析整句话的句子结构可知，空格处位于由that引导的宾语从句中，Earth's oceans为从句的主语，heat可以看作动词，前面应由副词修饰，但是考虑到选项中并无副词，所以判定其为名词，为该从句的宾语，而从句缺少谓语动词，因此应填入谓语性成分。根据文章的时态为一般现在时，以及主谓一致原则，主语是复数名词，空格处应该填入动词原形。语意判断：选项中的动词原形有absorb（吸收）、contribute（有助于；贡献）、explore（探索）、picture（想象；画)和voyage(航行，航海）。根据本句句意“这一结论来自于一项新的研究，该研究发现，地球上的海洋现在热量的速度是18年前的两倍”以及前一句话“海洋正在升温”可知，本文探讨的是海洋温度上升的问题，因此海洋应该是在“吸收”热量，故选A。",
+          "analysisStructured": {
+            "conclusion": "选 A (absorb · v. 吸收；吸引；承受；理解；使…全神贯注)：",
+            "locate": "：空格前是Earth's oceans与时间副词now，空格后是名词heat。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 absorb）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "C",
+          "analysis": "。分析本句语法结构可知，主语为Warming waters，谓语动词为are known to，因为空格后的to为介词，可判断be known to中的to不是介词，而应为不定式标志，故空格处应填入动词原形，而且该动词还需和后面的介词to构成固定搭配。语意判断：符合语法条件的动词原形还有contribute（有助于；贡献）、explore（探索）、picture（想象；画）和voyage（航行，航海）。本句句意为，升温的海水会珊瑚白化，根据常识可知，海水温度上升会促使珊瑚白化，因此应填入contribute，能与后面的介词to构成固定短语contribute to（促使，促成），符合此处语境，故本题选C。：2016年12月四级真题（第二套）·",
+          "analysisStructured": {
+            "conclusion": "选 C (contribute · v. 贡献，出力；投稿；捐献；vi. 有助于，促成，是……的原因之一；发表意见，提议)：。分析本句语法结构可知，主语为Warming waters，谓语动词为are known to，因为空格后的to为介词，可判断be known to中的to不是介词，而应为不定式标志，故空格处应填入动词原形，而且该动词还需和后面的介词to构成固定搭配。",
+            "locate": "第 27 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：decide to + [动词原形]（看到不定式 to，后面直接填动词原形）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "K",
+          "analysis": "【语法判断】：空格前为raise的-ing形式raising以及名词sea，空格位于句子末尾。分析句子结构可知，空格处与raising sea共同构成现在分词短语，充当前面谓语take up的结果状语，因此可知空格处应与sea一起构成名词短语，作现在分词raising的宾语。故空格处应该填入可与sea搭配的名词。语意判断：符合语法条件的选项有depth（深度）、emissions（排放）、excursion（远足）、floor（地板）、heights（高度）、levels（水平）、picture（图画）和voyage（航行）。根据本句句意，“众所周知，升温的海水会促使珊瑚白化，并且会比较冷的海水占据更多的空间，从而导致海上升”，将各选项代入，只有levels符合语境，sea levels即“海平面”，故选K。",
+          "analysisStructured": {
+            "conclusion": "选 K (levels · n. 水平；标准；水平面；adj. 水平的；平坦的；同高的；vi. 瞄准；拉平；变得平坦；vt. 使同等；对准；弄平)：",
+            "locate": "：空格前为raise的-ing形式raising以及名词sea，空格位于句子末尾。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 levels）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "G",
+          "analysis": "【语法判断】：空格前为are more difficult to，空格位于句子末尾。分析本句句法结构可知，its depths为分句主语，are more difficult to为谓语部分，根据语法常识此处使用了be+adj.+todosth.的结构充当谓语，故空格处应填入动词原形。语意判断：符合语法条件的动词原形还有explore（探索）、picture（想象；画）和voyage（航行，航海）。本句句意为：“虽然人们对海洋表层研究颇多，海洋底部却更难。”此处填入explore符合句意以及常识，表示“海洋底部更难探索”。故选G。",
+          "analysisStructured": {
+            "conclusion": "选 G (explore · v. 探索；探测；探险；vi. 探索；探测；探险)：",
+            "locate": "：空格前为are more difficult to，空格位于句子末尾。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：decide to + [动词原形]（看到不定式 to，后面直接填动词原形）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "M",
+          "analysis": "【语法判断】：空格前为冠词a与形容词比较级better，空格后为介词of。分析句子结构，空格所在部分是in order to引导的目的状语，由此可知，空格处应为geta beter.of结构，此结构中缺少名词，充当get的宾语，故空格处应该填入名词。语意判断：剩余的备选选项有depth（深度）、emissions（排放）、excursion（远足）、floor（地板）、heights（高度）、picture（图画）和voyage（航海，航行）。根据此句的上下文，空格处所在部分的意思是“以便对海洋表层至底层的温度吸收有更好的一”。结合上半句可知，研究人员收集了150年的海洋温度数据，应该是为了更好地研究海洋温度变化，对海洋表层至底层的温度吸收有更好的“了解”或“认识”。将各个选项代入只有picture符合句意，构成get a better picture of结构，意为“有更好的了解”。故选M。",
+          "analysisStructured": {
+            "conclusion": "选 M (picture · n. 照片，图画；影片；景色；化身；vt. 画；想像；描写)：",
+            "locate": "：空格前为冠词a与形容词比较级better，空格后为介词of。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：形容词 + [名词]（形容词后面缺被修饰的名词）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "O",
+          "analysis": "【语法判断】：空格前为a 19th century，空格后为介词of，判断空格处缺少名词，构成a...of结构。语意判断：剩余的备选项有depth（深度）、emissions（排放）、excursion（远足）、floor（地板）、heights（高度）和voyage(航海，航行）。根据句意，“从19世纪英国军舰的到···都包括在内”，结合常识，可知19世纪英国军舰有很多航行，因此才会有关于海水温度的记录，将名词voyage代入符合句意。故选O。",
+          "analysisStructured": {
+            "conclusion": "选 O (voyage · n. 航行；航程；旅行记；vi. 航行；航海；vt. 飞过；渡过)：",
+            "locate": "：空格前为a 19th century，空格后为介词of，判断空格处缺少名词，构成a...of结构。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 voyage）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "B",
+          "analysis": "【语法判断】：空格前为名词短语The extensive data sources，且有逗号与空格处隔开，空格后为介宾短语with computer simulations。分析句子结构可知，本句主千为The extensive data sources created a timeline of ocean temperature changes，空格所在部分应为非谓语成分，且所填词应与with构成固定搭配，故推测此处应填入动词对应的过去分词或现在分词形式。语意判断：备选动词分词形式有combined（结合）和mixed（混合）。本句意为“利用这一广泛的数据来源并一计算机模拟技术，科学家绘制出了海洋温度变化的时间轴.…….”，将备选项代入原文可知combined符合句意，combined with表示“与·….·相结合”。故选B。",
+          "analysisStructured": {
+            "conclusion": "选 B (combined · v. 使化合；使联合，使结合；vi. 联合，结合；化合；n. 联合收割机；联合企业)：",
+            "locate": "：空格前为名词短语The extensive data sources，且有逗号与空格处隔开，空格后为介宾短语with computer simulations。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 combined）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "E",
+          "analysis": "【语法判断】：空格前为from fossil fuel，空格处位于句子末尾，由此可知，空格处应填入名词，充当介词from的宾语。语意判断：符合条件的名词选项还有depth（深度）、emissions（排放）、excursion（远足）、floor（地板）和heights（高度）。此处意为：“包括火山爆发后的冷却以及化石燃料 _的升温”，将备选项代入原文只有emissions符合句意，与fossil fuel搭配表示“化石燃料排放”，故选E。",
+          "analysisStructured": {
+            "conclusion": "选 E (emissions · n. 排放，排放物；散发)：",
+            "locate": "：空格前为from fossil fuel，空格处位于句子末尾，由此可知，空格处应填入名词，充当介词from的宾语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：介词 (from/by/in) + [动词-ing]（介词后面如果跟动词，必须变成 -ing 形式）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "D",
+          "analysis": "【语法判断】：空格前为冠词a，空格后为介词of，由此可知，空格处应填入一个被不定冠词a修饰的单数名词。语意判断：剩余的符合语法条件的单数名词选项有depth(深度）和floor（地板）。空格处所在部分的意思是“进入工业时代以来，海洋吸收的热量中大约有35%残留于超过700米的地方”，根据上文可depth of意为“...·的深度”，故选D。",
+          "analysisStructured": {
+            "conclusion": "选 D (depth · n. [海洋] 深度；深奥)：",
+            "locate": "：空格前为冠词a，空格后为介词of，由此可知，空格处应填入一个被不定冠词a修饰的单数名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：a / an + 形容词 + [单数名词]（缺中心名词作宾语）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "N",
+          "analysis": "【语法判断】：空格前为they're，空格后为whether引导的从句。分析句子结构可知，空格所在部分为主系表结构，缺少表语，故空格处应该填入形容词或分词。语意判断：符合语法条件的备选项还有indifferent（漠不关心的）、mixed（混合的）和unsure（不确定的）。此句意为：“他们表示，他们深海升温是否抵消了海洋表层的温度上升。”结合上句句意，研究人员发现海洋吸收的热量中大约有35%残留于超过700米深的海底，以及全文语意来看，研究人员一直致力于海洋升温方面的研究，但并未得出准确结论。将备选项代入原文可知，unsure符合句意，即“他们并不确定深海升温是否抵消了海洋表层的温度上升。”其他选项代入均不符合文意，可排除。故选N。",
+          "analysisStructured": {
+            "conclusion": "选 N (unsure · adj. 确信的；可靠的；必定的；adv. 当然；的确)：",
+            "locate": "：空格前为they're，空格后为whether引导的从句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 unsure）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "The Secret to Raising Smart Kids",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "I first began to investigate the basis of human motivation-and how people persevere after setbacks一as a psychology graduate student at Yale University in the 1960s. Animal experiments by psychologists at the University of Pennsylvania had shown that after repeated failures, most animals conclude that a situation is •2016年12月四级真题(第二套)* hopeless and beyond their control. After such an experience an animal often remains passive even when it can effect change-a state they called learned helplessness.",
+          "zh": "我第一次开始调查人类动机的基础以及人们在经历挫折之后如何做到坚持不懈，是在20世纪60年代，当时我还是耶鲁大学的一名心理学研究生。L42」宾夕法尼亚大学的心理学家们所做的动物实验已经表明，在经历反复的失败之后，大多数动物都会得出这样的结论：即某种情况没有希望了，它们已无法掌控。在经历这样一种体验之后，动物通常会保持消极状态，即使它可以使事情发生变化——他们将这种状态称之为习得性无助状态。"
+        },
+        {
+          "label": "B",
+          "en": "People can learn to be helpless, too. Why do some students give up when they encounter difficulty, whereas others who are no more skilled continue to strive and leam? One answer, I soon discovered, lay in people's beliefs about why they had failed.",
+          "zh": "人们也可能习得这种无助状态。为什么一些学生遇到困难之时会放弃，而其他并没有更多技能的学生却继续努力、坚持学习呢？我很快就发现了一个答案——这取决于人们对其失败原因的认识。"
+        },
+        {
+          "label": "C",
+          "en": "In particular, attributing poor performance to a lack of ability depresses motivation more than does the belief that lack of effort is to blame. When I told a group of school children who displayed helpless behavior that a lack of effort led to their mistakes in math, they learned to keep trying when the problems got tough. Another group of helpless children who were simply rewarded for their success on easier problems did not improve their ability to solve hard math problems. These experiments indicated that a focus on effort can help resolve helplessness and generate success.",
+          "zh": "尤其是，比起归因于缺乏努力，将成绩差归因于能力不足更会降低积极性。我曾告诉过一组有无助行为表现的学生，是缺乏努力导致他们在数学题上出了错，就此，他们学会了在遇到难题时继续努力尝试。另一组只因做对了简单一些的题就受到奖励的无助儿童，并没有提高他们解答数学难题的能力。这些实验表明，专注于自身努力可以帮助我们解决这种无助的状态，从而促进成功。到，这些不同类型的学生不仅以不同的方式解读他们的失败，而且对智力持有不同的“理论”。［44］无助型学习者认为智力具有固定不变的特性：你只有那么多，这没办法。我将这种观点称之为“固定思维模式”。错误击垮了他们的自信，因为他们将错误归因于自身能力的缺乏，觉得他们对此无能为力。他们避免挑战，因为挑战更可能出错。另一方面，驾驭型的孩子认为智力水平不是固定的，它可以通过教育和刻苦努力得到发展。这样的孩子认为，挑战是能激励人的，而不是令人生畏的；挑战还提供了学习的机会。具有这种发展思维模式的学生，注定会收获更大的学术成就，而且很可能比同龄人更加"
+        },
+        {
+          "label": "D",
+          "en": "Later, I developed a broader theory of what separates the two general classes of learners-helpless versus mastery-oriented. I realized these different types of students not only explain their failures differently, but they also hold different u theoriesn of intelligence. The helpless ones believe intelligence is a fixed characteristic: you have only a certain amount, and thafs that. I call this a ufixed mind-set (思维模式).\" Mistakes crack their self-confidence because they attribute errors to a lack of ability, which they feel powerless to change. They avoid challenges because challenges make mistakes more likely. The mastery-oriented children, on the other hand, think intelligence is not fixed and can be developed through education and hard work. Such children believe challenges are energizing rather than intimidating (令人生畏)；they offer opportunities to learn. Students with such a growth mind-set were destined (注定)for greater academic success and were quite likely to outperform their counterparts.",
+          "zh": ""
+        },
+        {
+          "label": "E",
+          "en": "We validated these expectations in a study in which two other psychologists and I monitored 373 students for two years during the transition to junior high school, when the work gets more difficult and the grading more strict, to determine how their mind-sets might affect their math grades. At the beginning of seventh grade, we assessed the students5 mind-sets by asking them to agree or disagree with statements such as \"Your intelligence is something very basic about you that you can't really change.\" We then assessed their beliefs about other aspects of learning and looked to see what happened to their grades.",
+          "zh": "L41」我们在一项研究中验证了这些预期。在该研究中，我和其他两位心理学家对373名学生进行了长达两年的跟踪调查，一直到其过渡到初中，在此期间，学生们的课程更难，分数划定也更加严格。这项研究的目的是判断研究对象的思维模式可能会如何影响他们的数学成绩。在七年级开始的时候，我们对学生的思维模式进行了评估，方法是询问他们是否认同诸如“你的智力是你无法真正改变的非常基本的要素”之类的说法。之后，我们又对其学习的其他方面的自我认识进行了评估，看看他们的学习成绩会发生什么变化。"
+        },
+        {
+          "label": "F",
+          "en": "As predicted, the students with a growth mind-set felt that learning was a more important goal than getting good grades. In addition, they held hard work in high regard. They understood that even geniuses have to work hard. Confronted by a setback such as a disappointing test grade, students with a growth mind-set said they would study harder or try a different strategy. The students who held a fixed mind-set, however, were concerned about looking smart with less regard for learning. They had negative views of effort, believing that having to work hard was a sign of low ability. They thought that a person with talent or intelligence did not need to work hard to do well. Attributing a bad grade to their own lack of ability, those with a fixed mind-set said that they would study less in the future, try never to take that subject again and consider cheating on future tests.",
+          "zh": "正如所预料的那样，有着发展思维模式的学生认为，比起获得好成绩，学习是更重要的目标。此外，他们非常重视刻苦学习。他们明白，即使是天才也必须努力学习。在面对挫折，比如令人失望的考试成绩时，有着发展思维模式的学生表示，他们会更加努力地学习或者尝试一种不同的策略。然而，有着固定思维模式的学生则关心他们看起来是否聪明，而很少顾及学习。他们对努力持有消极的观点，认为刻苦学习是能力低的标志。他们认为有天赋或者智商高的人不需要努力就能做得很好。由于将糟糕的成绩归因于自己能力差，那些持有固定维模式的学生说，他们将来会更少地学习，试图再也不上这门课了，并且考虑在以后的考试中作弊。：2016年12月四级真题（第二套）·"
+        },
+        {
+          "label": "G",
+          "en": "Such different outlooks had a dramatic impact on performance. At the start of junior high, the math achievement test scores of the students with a growth mind-set were comparable to those of students who displayed a fixed mind-set. But as the work became more difficult, the students with a growth mind-set showed greater persistence. As a result, their math grades overtook those of the other students by the end of the first semester-and the gap between the two groups continued to widen during the two years we followed them.",
+          "zh": "这两种不同的观点会对成绩产生巨大的影响。40」在刚上初中的时候，持发展思维模式的学生的数学测评成绩和那些有着固定思维模式的学生的差不多。但是随着课程变难，持发展思维模式的学生表现出了更大的毅力。因此，在第一学期末时，他们的数学成绩超过了后者——而且，在我们跟踪调查的两年期间，两组学生之间的差距继续拉大。"
+        },
+        {
+          "label": "H",
+          "en": "A fixed mind-set can also hinder communication and progress in the workplace and discourage or ignore constructive criticism and advice. Research shows that managers who have a fixed mind-set are less likely to seek or welcome feedback from their employees than are managers with a growth mind-set.",
+          "zh": "固定思维模式还会阻碍职场中的沟通和进步，影响或忽略建设性的批评和建议。45」研究表明，和持有发展思维模式的管理者相比，持固定思维模式的管理者不太可能主动寻求或欢迎来自员工的反馈。"
+        },
+        {
+          "label": "I",
+          "en": "How do we transmit a growth mind-set to our children? One way is by telling stories about achievements that result from hard work. For instance, talking about mathematical geniuses who were more or less bom that way puts students in a fixed mind-set, but descriptions of great mathematicians who fell in love with math and developed amazing skills produce a growth mind-set. •2016年12月四级真题(第二套)*",
+          "zh": "［38」我们如何把发展思维模式传达给我们的孩子呢？一种方法就是讲述关于因努力工作而取得成功的故事。例如，讲述那些差不多天生就是数学天才的人的故事，会使学生形成固定思维模式，但是讲述那些爱上数学并且练就非凡数学才能的伟大数学家的故事，则会使学生形成发展型思维模式。"
+        },
+        {
+          "label": "J",
+          "en": "In addition, parents and teachers can help children by providing explicit instruction regarding the mind as a learning machine. I designed an eight-session workshop for 91 students whose math grades were declining in their first year of junior high. Forty-eight of the students received instruction in study skills only, whereas the others attended a combination of study skills sessions and classes in which they learned about the growth mind-set and how to apply it to schoolwork. In the growth mind-set classes, students read and discussed an article entitled \"You Can Grow Your Brain.n They were taught that the brain is like a muscle that gets stronger with use and that learning prompts the brain to grow new connections. From such instruction, many students began to see themselves as agents of their own brain development. Despite being unaware that there were two types of instruction, teachers reported significant motivational changes in 27% of the children in the growth mind-set workshop as compared with only 9% of students in the control group.",
+          "zh": "除此之外，家长和老师可以提供明确的指导，帮助孩子把大脑视为一台学习机器。我为数学成绩其余学生既参加了有关学习技能的课程，又参加了能从中学习有关发展思维模式以及如何将其应用于学业中的课程。在关于发展型思维模式的课程上，学生们阅读并讨论了一篇标题为《你可以发展你的大脑》的文章。他们从文中学到，大脑就像肌肉一样，越用越强壮，而且学习可以刺激大脑长出新的连接细胞。通过这样的指导，很多学生开始把自己看作自己大脑开发的主导者。尽管并不知道存在两种类型的指导方式，老师们却报告说，在发展思维模式讲习班中，有27%的孩子的学习积极性有了显著的变化，相比之下，对照组中此类学生的比例却仅有9%。"
+        },
+        {
+          "label": "K",
+          "en": "Research is converging 0 匚聚)on the conclusion that great accomplishment and even genius is typically the result of years of passion and dedication and not something that flows naturally from a gift.",
+          "zh": "基于研究结果得出的结论认为：伟大的成就，乃至天才，通常都是多年的热爱和专注的结果，而不是天赋自然而然产生的结果。作者的实验表明，持有固定思维模式的学生认为，必须刻苦努力是低能的表现。解析：注意抓住题干中的关键信息students with a fixed mind-set和having to work hard is an indication oflowability。文中论及持有固定思维模式的学生认为必须努力工作是低能表现的内容出现在F段，该段倒数第三、四句提到，然而，有着固定思维模式的学生则关心他们看起来是否聪明，而很少顾及学习。他们对努力持有消极的观点，认为刻苦学习是能力低的标志。由此可知，题干是对原文的同义转述，其中afixemind-set属于原词重现，anindicationoflowability对应原文中的a signof lowability，故答案为F。专注于自身努力能有效地帮助孩子克服挫折并获得成功。√解析：注意抓住题干中的关键信息focusing on effort和helping children overcome frustration and achievesuccesS。文中段落论及专注于自身努力能有效地帮助孩子克服挫折并获得成功的内容出现在C段，该段最后一句提到，这些实验表明，专注于自身努力可以帮助我们解决这种无助的状态，从而促进成功。由此可见，题干是对原文的同义转述，故答案为C。其中Focusing on effort对应原文中的a focus on effort，而iseffective in helping children overcome frustration and achieve success 对应原文中的 can help resolve通过向其讲述强调努力奋斗和热爱学习的成功故事，我们可以培养孩子的发展型思维模式。解析：注意抓住题干中的关键信息cultivate a growth mind-set in children和 by telling success stories that故事可以培养其发展型思维模式的内容出现在I段，该段前两句提到，我们如何把发展思维模式传达给我们的孩子呢？一种方法就是讲述关于因努力工作而取得成功的故事。由此可见，题干是对原文的同义转述，故答案为I。其中 cultivate a growth mind-set in children对应原文中的transmit a growth mind-set to ourchildren，而by telling success stories that emphasize hard work and love of learning对应原文中的by telling学生对自己失败原因的看法解释了他们对待挫折的态度。解析：注意抓住题干中的关键信息students'belief about the cause of their failure 和 their attitude towardsetbacks。文中段落论及学生对自己失败原因的看法解释了他们对待挫折的态度的内容出现在B段。该段第二句和第三句提到，为什么一些学生遇到困难之时会放弃，而其他并没有更多技能的学生却继续努力、坚持学习呢？我很快就发现了一个答案——这取决于人们对其失败原因的认识。由此可见，学生对自己失败原因的看法解释了他们对待挫折的态度，题干是对原文的概括总结，故答案为B。其中theirattitude towardsetbacks对应原文中的Why do some students give up when they encounter difficulty, 而 Students' belief aboutthe cause of their failure对应原文中的people's beliefs about why they had failed。在作者的实验中，持有发展思维模式的学生在解决数学难题方面表现出了更大的毅力。解析：注意抓住题干中的关键信息students with a growth mind-set和showed greater perseverance insolving difficult math problems。文中段落论及在作者的实验中，持发展思维模式的学生在解决数学难题方面表现出更大毅力的内容出现在G段，该段第二、三句提到，在刚上初中的时候，持发展思维模式的学生的数学测评成绩和那些有着固定思维模式的学生的差不多，但是随着课程变难，持发展思维模式的学生表现出了更大的毅力。由此可见，题干是对原文的概括总结，故答案为G，其中greater perseverance属于原词重现，而in solving difficult math problems对应原文中的as the work became more difficult。为了弄清楚学生的思维模式对数学学习的影响，作者开展了一项实验。解析：注意抓住题干中的关键信息conducted an experiment和find out about the influence of studentsmind-sets on math learning。文中段落谈到作者做实验调查学生思维模式对数学学习的影响的内容出现在E段，该段第一句提到：我们在一项研究中验证了这些预期，在该研究中，我和其他两位心理学家对373名学格，这项研究的目的是判断研究对象的思维模式可能会如何影响他们的数学成绩。由此可见，题干是对原文的概括总结，故答案为E。其中to find out about the influence of students’mind-sets on math learning对应原文中的to determine how their mind-sets might affect their math grades。42.Afterfailing againandagain,mostanimalsgiveuphope.在经历反复失败之后，大多数动物都会放弃希望。√解析：注意抓住题干中的关键信息after failing again and again和most animals give up hope。文中段落论及大多数动物在经历反复失败之后都会放弃希望的内容出现在A段，该段第二句提到，宾夕法尼亚大学的心理学家们所做的动物实验已经表明，在经历反复的失败之后，大多数动物都会得出这样的结论：即某种情况没有希望了，它们已无法掌控。由此可见，题干是对原文的同义转述，故答案为A。其中after failingagain and again对应原文中的after repeated failures，而most animals give up hope对应原文中的most animals：2016年12月四级真题（第二套）·告知学生把大脑当作一台学习的机器是增强其学习积极性的一个很好的策略。解析：注意抓住题干中的关键信息informing students about the brain as a learning machine和 enhancetheir motivation for learning。文中段落论及增强学生学习积极性的策略的内容出现在J段，该段首句提到，除此之外，家长和老师可以提供明确的指导，帮助孩子把大脑视为一台学习机器。接下来具体介绍，作者开设了一个8期的讲习班，一部分学生仅仅在学习技能方面接受指导，其余的学生既参加了有关学习技能的讲习班，又参加了能从中学习有关发展型思维模式以及如何将其应用到学业中的课程。最后一句提到，尽管并不知道存在两种类型的指导方式，老师们却报告说，在发展思维模式讲习班中，有27%的孩子的学习积极性有了显著的变化，相比之下，对照组中此类学生的比例却仅有9%。由此可见，题干是对原文的概括总结，故答案为J。其中a learning machine属于原词重现，the brain 对应原文中的the mind，而a goodstrategy to enhance their motivation for learning对应原文中的 significant motivational changes 。持有固定思维模式的人认为，一个人的智力是不能改变的。√解析：注意抓住题干中的关键信息people with a fixed mind-set和one's intelligence is unchangeable。文中段落论及持有固定思维模式的人认为智力不可改变的内容出现在D段，该段第三、四句提到，无助型学习者认为智力具有固定不变的特性：你只有那么多，这没办法，我将这种观点称之为“固定思维模式”。由此可见，题干是对原文的同义转述，故答案为D。其中fixed mind-set属于原词重现，而believe that one'sintelligence is unchangeable对应原文中的believe intelligence is a fixed characteristic。在职场中，反馈对于一个持有固定思维模式的管理者而言可能不是很受欢迎√解析：注意抓住题干中的关键信息in the workplace和feedback may not be so welcome。文中段落论及在职场中反馈对于一个持有固定思维模式的管理者而言可能不是很受欢迎的内容出现在H段，该段第二句提到，研究表明，和持有发展思维模式的管理者相比，持固定思维模式的管理者不太可能主动寻求或欢迎来自员工的反馈。由此可见，题干是对原文的同义转述，故答案为H。其中in the workplace属于原词重现，feedback may not be so welcome对应原文中的are less likely to seek or welcome feedback，而managers with afixed mind-set对应原文中的managers who have a fixed mind-set。"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "The author's experiment shows that students with a fixed mind-set believe having to work hard is an indication of low ability.",
+          "answer": "F",
+          "evidenceQuote": "They had negative views of effort, believing that having to work hard was a sign of low ability.",
+          "analysis": "",
+          "analysisStructured": {
+            "conclusion": "正确答案为 F。",
+            "locate": "文章 F) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "Focusing on effort is effective in helping children overcome frustration and achieve success.",
+          "answer": "C",
+          "evidenceQuote": "When I told a group of school children who displayed helpless behavior that a lack of effort led to their mistakes in math, they learned to keep trying when the problems got tough.",
+          "analysis": "",
+          "analysisStructured": {
+            "conclusion": "正确答案为 C。",
+            "locate": "文章 C) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "We can cultivate a growth mind-set in children by telling success stories that emphasize hard work and love of learning.",
+          "answer": "I",
+          "evidenceQuote": "One way is by telling stories about achievements that result from hard work.",
+          "analysis": "",
+          "analysisStructured": {
+            "conclusion": "正确答案为 I。",
+            "locate": "文章 I) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "Students5 belief about the cause of their failure explains their attitude toward setbacks.",
+          "answer": "B",
+          "evidenceQuote": "Why do some students give up when they encounter difficulty, whereas others who are no more skilled continue to strive and leam?",
+          "analysis": "",
+          "analysisStructured": {
+            "conclusion": "正确答案为 B。",
+            "locate": "文章 B) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "In the author's experiment, students with a growth mind-set showed greater perseverance in solving difficult math problems.",
+          "answer": "G",
+          "evidenceQuote": "But as the work became more difficult, the students with a growth mind-set showed greater persistence.",
+          "analysis": "",
+          "analysisStructured": {
+            "conclusion": "正确答案为 G。",
+            "locate": "文章 G) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "The author conducted an experiment to find out about the influence of students5 mind-sets on math learning.",
+          "answer": "E",
+          "evidenceQuote": "We validated these expectations in a study in which two other psychologists and I monitored 373 students for two years during the transition to junior high school, when the work gets more difficult and the grading more strict, to determine how their mind-sets might affect their math grades.",
+          "analysis": "",
+          "analysisStructured": {
+            "conclusion": "正确答案为 E。",
+            "locate": "文章 E) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "After failing again and again, most animals give up hope.",
+          "answer": "A",
+          "evidenceQuote": "Animal experiments by psychologists at the University of Pennsylvania had shown that after repeated failures, most animals conclude that a situation is •2016年12月四级真题(第二套)* hopeless and beyond their control.",
+          "analysis": "",
+          "analysisStructured": {
+            "conclusion": "正确答案为 A。",
+            "locate": "文章 A) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "Informing students about the brain as a learning machine is a good strategy to enhance their motivation for learning.",
+          "answer": "J",
+          "evidenceQuote": "In the growth mind-set classes, students read and discussed an article entitled \"You Can Grow Your Brain.n They were taught that the brain is like a muscle that gets stronger with use and that learning prompts the brain to grow new connections.",
+          "analysis": "",
+          "analysisStructured": {
+            "conclusion": "正确答案为 J。",
+            "locate": "文章 J) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "People with a fixed mind-set believe that one's intelligence is unchangeable.",
+          "answer": "D",
+          "evidenceQuote": "The helpless ones believe intelligence is a fixed characteristic: you have only a certain amount, and thafs that.",
+          "analysis": "",
+          "analysisStructured": {
+            "conclusion": "正确答案为 D。",
+            "locate": "文章 D) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "In the workplace, feedback may not be so welcome to managers with a fixed mind-set.",
+          "answer": "H",
+          "evidenceQuote": "Research shows that managers who have a fixed mind-set are less likely to seek or welcome feedback from their employees than are managers with a growth mind-set.",
+          "analysis": "",
+          "analysisStructured": {
+            "conclusion": "正确答案为 H。",
+            "locate": "文章 H) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "u Sugar, alcohol and tobaccoeconom ist Adam Smith once wrote, \"are commodities which are nowhere necessaries of life, which have become objects of almost universal consumption, and which are, therefore, extremely popular subjects of taxation.\"",
+            "Two and a half centuries on, most countries impose some sort of tax on alcohol and tobacco. With surging obesity levels putting increasing strain on public health systems, governments around the world have begun to toy with the idea of taxing sugar as well.",
+            "Whether such taxes work is a matter of debate. A preliminary review of Mexico's taxation found a fall in purchases of taxed drinks as well as a rise in sales of untaxed and healthier drinks. By contrast, a Danish tax on foods high in fats was abandoned a year after its introduction, amid claims that consumers were avoiding it by crossing the border to Germany to satisfy their desire for cheaper, fattier fare.",
+            "The food industry has, in general, been firmly opposed to such direct government action. Nonetheless, the renewed focus on waistlines means that industry groups are under pressure to demonstrate their products are healthy as well as tasty. •2016年12月四级真题(第二套)*",
+            "Over the past three decades, the industry has made some efforts to improve the quality of its offerings. For example, some drink manufacturers have cut the amount of sugar in their beverages.",
+            "Many of the reductions over the past 30 years have been achieved either by reducing the amount of sugar, salt or fat in a product, or by finding an alternative ingredient. More recently, however, some companies have been investing money in a more ambitious undertaking: learning how to adjust the fundamental make-up of the food they sell. For example, having salt on the outside, but none on the inside, reduces the salt content without changing the taste.",
+            "While reformulating recipes (配方)is one way to improve public health, it should be part of a multi-sided approach. The key is to remember that there is not just one solution. To deal with obesity, a mixture of approaches-including reformulation, taxation and adjusting portion sizes-will be needed. There is no silver bullet."
+          ],
+          "paragraphsZh": [
+            "经济学家亚当·史密斯曾经写道：“糖、酒和烟，无论在世界上的什么地方，都不是生活的必需品，然而它们几乎已经成为全球性的消费品，因此它们也是极为常见的征税对象。”",
+            "两个半世纪以来，大多数国家都对酒和烟征收某种税。［47］随着肥胖人口数量急剧上升给公众健康系统带来越来越大的压力，世界各地的政府开始并不十分认真地考虑对糖征税了。",
+            "这类税收是否有效尚存在争议。对墨西哥税收的初步审查发现，被征税的酒类购买数量有所下降，同时，没被征税的、相对更加有益健康的饮品的购买量有所增加。相比之下，丹麦的一项高脂肪食品税在执行一年之后被废止了，因为众人纷纷议论，消费者为避税跨越国境到德国去满足他们购买更便宜、脂肪含量更高的食物的欲望。",
+            "总体上来说，食品行业一直坚决反对如此直接的政府行动。然而，人们对腰围的再度重视意味着食品行业正承受着压力——要向公众证明其产品不但味美而且有益健康。",
+            "在过去的30年中，为了改善产品质量，食品行业已经做出了一些努力。例如，一些饮品制造商已经减少了其生产的饮料的含糖量。",
+            "过去的30年中，很多产品某项成分含量的减少是靠制造商减少产品的含糖量、含盐量和脂肪含量，或者找出一种替代成分来达成的。49」但是最近一段时间，一些公司投资了一项更为雄心勃勃的事业——学习如何调整其所售食品的基本组成。例如，在食物表面撒盐，而食物内部不放盐，可以在不影响口感的情况下降低含盐量。",
+            "虽然重新设计配方是促进公众健康的一种方式，它应该是多方面举措的一部分。50」关键是要记住不只有一种解决方案。解决肥胖问题需要综合多种方法——包括重新设计配方、征税以及调整各部分含量。解决这一问题没有灵丹妙药。"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What did Adam Smith say about sugar, alcohol and tobacco?",
+              "options": {
+                "A": "They were profitable to manufacture.",
+                "B": "They were in ever-increasing demand.",
+                "C": "They were subject to taxation almost everywhere.",
+                "D": "They were no longer considered necessities of life."
+              },
+              "answer": "C",
+              "evidencePara": 1,
+              "analysis": "√定位：根据题干关键词Adam Smith 和sugar，alcohol and tobacco可以将答案定位在第一段。■解析：文章第一段指出，经济学家亚当·史密斯曾经写道：“糖、酒和烟，无论在世界上的什么地方，都不是生活的必需品，然而它们几乎已经成为全球性的消费品，因此它们也是极为常见的征税对象。”对比各个选项，可知这一段后半句的内容与选项C含义一致，故本题选C。选项中的subject to taxation almost everywhere同义替换了原文中的extremely popular subjects of taxation。【避错】选项A原文没有提及，故排除。选项B错在ever-increasing（不断增长的），原文提到它们几乎是全球性的消费品，但是没提到需求增长，故排除。选项D的内容与文章内容不符。原文是用nowhere修饰necessaries of life的，表示在哪里都不是必需品，而不是选项D中的no longer(不再）被视为是必需品，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：√定位：根据题干关键词Adam Smith 和sugar，alcohol and tobacco可以将答案定位在第一段。",
+                "locate": "文章第 1 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 47,
+              "stem": "Why have many countries started to consider taxing sugar?",
+              "options": {
+                "A": "They are under growing pressure to balance their national budgets.",
+                "B": "They find it ever harder to cope with sugar-induced health problems.",
+                "C": "The practice of taxing alcohol and tobacco has proved both popular and profitable.",
+                "D": "The sugar industry is overtaking alcohol and tobacco business in generating profits."
+              },
+              "answer": "B",
+              "evidencePara": 2,
+              "analysis": "√定位：根据题干关键词many countries started to consider taxing sugar可以将答案定位在第二段第二句。题干中的many countries 对应原文中的governments around the world，而started to consider同义替换了原文中的have begun to toy with the idea of。toy with意为“不认真地考虑”。■解析：文章第二段第二句提到，随着肥胖人口数量急剧上升给公众健康系统带来越来越大的压力，世界各地的政府开始并不十分认真地考虑对糖征税了，由此可知，许多国家考虑对糖征税是因为肥胖问题，而糖是引发肥胖的罪魁祸首，所以本题选B。【避错】选项A错在，原文是说肥胖问题使公共健康系统承受很大压力，并不是说国家承受着平衡预算的压力，而选项C和D的内容文章中没有提及，均可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：√定位：根据题干关键词many countries started to consider taxing sugar可以将答案定位在第二段第二句。",
+                "locate": "文章第 2 段",
+                "stemZh": "",
+                "paraphrases": [
+                  {
+                    "source": "governments around the world",
+                    "target": "many countries",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What do we learn about Danish taxation on fat-rich foods?",
+              "options": {
+                "A": "It did not work out as well as expected.",
+                "B": "It gave rise to a lot of problems on the border.",
+                "C": "It could not succeed without German cooperation.",
+                "D": "It met with firm opposition from the food industry."
+              },
+              "answer": "A",
+              "evidencePara": 3,
+              "analysis": "【定位】：根据题干关键词Danish taxation on fat-rich foods可以将答案定位在第三段最后一句。题干中的fat-rich foods 对应原文中的foods high in fats。解析：文章第三段最后一句提到，丹麦的一项高脂肪食品税在执行一年之后被废止了，因为众人纷纷议论，消费者为避税跨越国境到德国去满足他们购买更便宜、脂肪含量更高的食物的欲望。由此可以看出，这项税收政策的实施并不如人们期待的那样有效，所以本题选A。文章中提到crossing the border to Germany是功是否需要德国的配合，故排除选项B和C。虽然第四段提到，总体上来说，食品行业一直坚决反对如此直接的政府行动，但原文并没有明确说丹麦的这项税收遭到了食品行业的坚决反对，故也排除选项D。",
+              "analysisStructured": {
+                "conclusion": "正确答案为 A。",
+                "locate": "：根据题干关键词Danish taxation on fat-rich foods可以将答案定位在第三段最后一句。",
+                "stemZh": "",
+                "paraphrases": [
+                  {
+                    "source": "foods high in fats",
+                    "target": "fat-rich foods",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What is the more recent effort by food companies to make foods and drinks both healthy and tasty?",
+              "options": {
+                "A": "Replacing sugar or salt with alternative ingredients.",
+                "B": "Setting a limit on the amount of sugar or salt in their products.",
+                "C": "Investing in research to find ways to adapt to consumers5 needs.",
+                "D": "Adjusting the physical composition of their products."
+              },
+              "answer": "D",
+              "evidencePara": 6,
+              "analysis": "√定位：根据题干关键词more recent effort by food companies可以将答案定位在第六段第二句。■解析：题干问的是食品公司最近所做的努力。考生比较容易发现，第五段是在讲食品公司的努力，但是不要误选A，因为这是过去30年中的做法。从More recently之后讲的才是食品公司最近的努力。第六段第二句提到，但是最近一段时间，一些公司投资了一项更为雄心勃勃的事业——学习如何调整其所售产品的基本组成。后面又举了一个例子，把盐放在食品表面而不是里面。由此可知，食品公司最近的努力是调整产品的物理成分，故本题选D。选项中的physical composition同义替换原文中的fundamental make-up。选项B和C的内容文章中没有提到，可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：√定位：根据题干关键词more recent effort by food companies可以将答案定位在第六段第二句。■解析：题干问的是食品公司最近所做的努力。",
+                "locate": "文章第 6 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What does the author mean by saying, at the end of the passage, \"There is no silver bullet\" (Lines 3-4, Para. 7)?",
+              "options": {
+                "A": "There is no single easy quick solution to the problem.",
+                "B": "There is no hope of success without public cooperation.",
+                "C": "There is no hurry in finding ways to solve the obesity problem.",
+                "D": "There is no effective way to reduce people's sugar consumption."
+              },
+              "answer": "A",
+              "evidencePara": 7,
+              "analysis": "bullet\"（第7段，第3-4行），这是什么意思？定位：根据题干可以直接定位到文章末句，但是如果不知道这个俗语的意思，单看这句话很难得出答案，故可以再结合倒数第二和第三句话分析。其中，silver bullet原意是“银子弹”，在欧洲民间传说中被描绘成具有驱魔功效的武器，是针对狼人等超自然怪物的特效武器，后来被比喻为极为有效的解决方法。如果知道其含义，这道题自然可以得出答案，但是不知道也没关系，我们可以根据上文来进行推断。这句话之前的两句指出，关键是要记住不只有一种解决方案。解决肥胖问题需要综合多种方法——包括重新设计配方、征税以及调整各部分含量等。由此推断，最后一句话的意思也应该是解决这个问题不仅仅只有一种方法，而是需要结合多种方法，故选A。其余三个选项都不是这句话的意思，均可排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：bullet\"（第7段，第3-4行），这是什么意思？定位：根据题干可以直接定位到文章末句，但是如果不知道这个俗语的意思，单看这句话很难得出答案，故可以再结合倒数第二和第三句话分析。",
+                "locate": "文章第 7 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "You may have heard some of the fashion industry horror stories: models eating tissues or cotton balls to hold off hunger, and models collapsing from hunger-induced heart attacks just seconds after they step off the runway.",
+            "Excessively skinny models have been a point of controversy for decades, and two researchers say a modePs body mass should be a workplace health and safety issue. In an editorial released Monday in the American Journal of Public Health, Katherine Record and Bryn Austin made their case for government regulation of the fashion industry.",
+            "The average international runway model has a body mass index (BMI) under 16-low enough to indicate starvation by the World Health Organization's standard. And Record and Austin are worried not just about the models themselves, but about the vast number of girls and women their images influence. •2016年12月四级真题(第二套)*",
+            "u Especially girls and teens,\" says Record. u Seventy percent of girls aged 10 to 18 report that they define perfect body image based on what they see in magazines.\" Thafs especially worrying, she says, given that anorexia (厌食症) results in more deaths than does any other mental illness, according to the National Institute of Mental Health.",
+            "It's commonly known that certain diseases are linked with occupations like lung disease in coal miners. Professional fashion models are particularly vulnerable to eating disorders resulting from occupational demands to maintain extreme thinness.",
+            "Record's suggestion is to prohibit agents from hiring models with a BMI below 18.",
+            "In April, France passed a law setting lower limits for a modePs weight. Agents and fashion houses who hire models with a BMI under 18 could pay $82,000 in fines and spend up to 6 months in jail. Regulating the fashion industry in the United States won't be easy, Record says. But with the new rules in France, U.S. support could make a difference. UA designer can't survive without participating in Paris Fashion Week,\" she says, adding, \"Our argument is that the same would be true of New York Fashion Week.\""
+          ],
+          "paragraphsZh": [
+            "你可能听说过有关时尚行业的一些恐怖传闻：为了抵抗饥饿，模特儿们吃下纸巾或棉球，还有些模特儿刚走下T型台就因为饥饿诱发的心脏病昏倒在地。",
+            "几十年来，骨瘦如柴的模特儿一直是争论的焦点之一，有两位研究者称，模特儿的体重应该属于工作场所健康和安全问题。［52］在《美国公共卫生杂志》周一发表的一篇社论中，凯瑟琳·雷科德和布林·奥斯丁阐述了政府应该对时尚行业进行规范的理由。",
+            "国际T型台模特儿的平均身体质量指数（BMI)低于16——按照世界卫生组织的标准足以表明是处于饥饿状态。53」雷科德和奥斯丁不只是担心模特儿自己，还有被模特儿的形象所影响的数量庞大的女孩和看到的模特儿形象来定义完美身材。",
+            "”她说这种情况尤其让人担忧，因为根据美国国立卫生研究院统计，比起任何其他类型的精神疾病，厌食症能导致更多的死亡。人们通常都知道某些疾病与职业相关，比如煤矿工人易患肺病。出于职业需要而保持极瘦的身材，令职业时装模特儿特别容易患上饮食失调症。",
+            "L52」雷科德建议禁止模特儿代理公司雇用身体质量指数低于18的模特儿。L54」四月，法国通过了一项法律，设定了更低限制的模特儿体重标准。",
+            "模特儿代理公司和时装企业如果雇用身体质量指数低于18的模特儿，可能会面临8.2万美元的罚款，并受到长达六个月的监禁。",
+            "规范美国的时尚行业是不容易的，雷科德称。但是有了法国的新规定，美国的支持力量会大有改观。“设计师如果不参加法国的时装周是无法生存的，”她说，接着补充道：“我们的观点是，对于纽约时装周来说，这也是一样的。”（论说文：由于时装模特儿这一职业会导致厌食症等疾病，应对模特儿体重标准进行限制"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What do Record and Austin say about fashion models5 body mass?",
+              "options": {
+                "A": "It has caused needless controversy.",
+                "B": "It is but a matter of personal taste.",
+                "C": "It is the focus of the modeling business.",
+                "D": "It affects models5 health and safety."
+              },
+              "answer": "D",
+              "evidencePara": null,
+              "analysis": "",
+              "analysisStructured": {
+                "conclusion": "正确答案为 D。",
+                "locate": "原文定位段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What are Record and Austin advocating in the Monday editorial?",
+              "options": {
+                "A": "A change in the public's view of female beauty.",
+                "B": "Government legislation about models5 weight.",
+                "C": "Elimination of forced weight loss by models.",
+                "D": "Prohibition of models eating non-food stuff."
+              },
+              "answer": "B",
+              "evidencePara": null,
+              "analysis": "",
+              "analysisStructured": {
+                "conclusion": "正确答案为 B。",
+                "locate": "原文定位段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 53,
+              "stem": "Why are Record and Austin especially worried about the low body mass index of models?",
+              "options": {
+                "A": "It contributes to many mental illness.",
+                "B": "It defines the future of the fashion industry.",
+                "C": "It has great influence on numerous girls and women.",
+                "D": "It keeps many otherwise qualified women off the runway."
+              },
+              "answer": "C",
+              "evidencePara": null,
+              "analysis": "",
+              "analysisStructured": {
+                "conclusion": "正确答案为 C。",
+                "locate": "原文定位段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What do we learn about France's fashion industry?",
+              "options": {
+                "A": "It has difficulty hiring models.",
+                "B": "It has now a new law to follow.",
+                "C": "It allows girls under 18 on the runway.",
+                "D": "It has overtaken that of the United States."
+              },
+              "answer": "B",
+              "evidencePara": null,
+              "analysis": "",
+              "analysisStructured": {
+                "conclusion": "正确答案为 B。",
+                "locate": "原文定位段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What does Record expect of New York Fashion Week?",
+              "options": {
+                "A": "It will create a completely new set of rules.",
+                "B": "It will do better than Paris Fashion Week.",
+                "C": "It will differ from Paris Fashion Week.",
+                "D": "It will have models with a higher BMI."
+              },
+              "answer": "D",
+              "evidencePara": null,
+              "analysis": "",
+              "analysisStructured": {
+                "conclusion": "正确答案为 D。",
+                "locate": "原文定位段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "随着中国的改革开放，如今很多年轻人都喜欢举行西式婚礼。新娘在婚礼上穿着白色婚纱，因为白色被认为是纯洁的象征。然而，在中国传统文化中，白色经常是葬礼上使用的颜色。因此务必记住，白花一定不要用作祝人康复的礼物，尤其不要送给老年人或危重病人。同样，礼金也不能装在白色的信封里，而要装在红色的信封里。•2016年12月四级真题（第二套）*",
+    "referenceEn": "With China's reform and opening up, many young people nowadays tend to hold their wedding in a western style.1 The bride wears a white wedding dress, as white is regarded as the symbol of purity.² In traditional Chinese culture, however, white is often used in a funeral.3 So be sure to keep in mind that white flowers are never used as a gift to wish for the recovery of the sick, especially the old or the critically ill ones.4 Similarly, the cash gift cannot be wrapped in a white envelope either, but in a red one instead.5",
+    "keyPhrases": [
+      "随着中国的改革开放 with",
+      "如今 today",
+      "举办婚礼 hold a wedding",
+      "西式 in a",
+      "白色被认为是纯洁的象征 white is regarded as the symbol of",
+      "被认为 be regarded as",
+      "中国传统文化 traditional Chinese culture",
+      "一定不要用作 are never used",
+      "一定不要 never",
+      "祝人康复 to wish for the recovery of the sick"
+    ],
+    "analysis": "1．随着中国的改革开放，如今很多年轻人都喜欢举行西式婚礼：“随着中国的改革开放”翻译为With China's reform and opening up，应注意“改革开放”的翻译reform and opening up；“如今”翻译为today或nowadays；“都喜欢”根据语境可以翻译为固定短语tend to，tend to do sth.本意为“倾向于做某事”，在此处可以很好地表达出“都喜欢·...”这层含义；“举办婚礼”翻译为hold a wedding；“西式”翻译为in a western style。为wear a white wedding dress；“白色被认为是纯洁的象征”翻译为white is regarded as the symbol of purity，其中“被认为”可以翻译为be regarded as或be viewed as，“象征”为symbol，“纯洁”为purity。3．然而，在中国传统文化中，白色经常是葬礼上使用的颜色：“然而”可译作however,but，nevertheless或none the less；“中国传统文化”翻译为traditional Chinese culture；“白色经常是葬礼上使用的颜色”，即“白色经常被使用于葬礼上”，故翻译为white is often used in a funeral。4．因此务必记住，白花一定不要用作祝人康复的礼物，尤其不要送给老年人或危重病人：“务必记住……….”翻译为be sure to keep in mind that..；“白花一定不要用作祝人康复的礼物”翻译为white flowers are never used as a gift to wish for the recovery of the sick，注意“一定不要用作”应当翻译为are never used as，其中“一定不要”需翻译为never，“祝人康复”翻译为to wish for the recovery of the sick；“尤其不要送给老年人或危重病人翻译为especially the old or the critically ill ones，“危重”即“病得特别严重”，故译为critically ill。5.．同样，礼金也不能装在白色的信封里，而要装在红色的信封里：“同样”翻译为similarly，at the same time envelope。：2016年12月四级真题（第二套）·"
+  }
+}

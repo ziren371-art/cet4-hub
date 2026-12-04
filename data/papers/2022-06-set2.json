@@ -1,0 +1,1943 @@
+{
+  "id": "2022-06-set2",
+  "title": "2022年6月英语四级真题（第2套）",
+  "year": 2022,
+  "month": 6,
+  "set": 2,
+  "audioPath": "audio/2022-06-set1.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "Suppose you are going to write a proposal to your student union for enriching students' extracurricular activities. You are to write about what activities to organize and why. You will have 30 minutes to write the proposal. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "A Proposal on Enriching Students' Extracurricular Activities To help fellow students better adapt to campus life, I, a sophomore from Chemistry School, am writing to make a proposal on enriching our extracurricular activities.\n\nThe suggested details are as follows. Firstly, health always comes first. Therefore, more sports activities, including different styles of dancing or ball games, can be organized: It would be better if students from dancing majors and P. E School offer professional teaching and training. Secondly, activities related to life skills are necessary. Cooking competitions, either held for individual students or for classes, and psychological ones to relieve stress and keep.motivated are good examples.. Finally, there should be more academic lectures or forums delivered by distinguished scholars and professors, both at home and abroad. In a world of great uncertainties,.our fellow students can be better prepared for future learning and life with the help of these activities.",
+    "sampleTranslation": "【1】开门见山,直接写出建议的目的。 【2】给出个人身份,表明写作目的。 【3】引起下文。 【4】【5】【6】用 Firstly、Secondly 和 Finally分条说明需要组织的体育类、生活技能类活动以及学术讲座。 【7】说明上述活动对于学生未来学习和生活的意义。",
+    "scoringPoints": [
+      "第1段引出话题：简单介绍自己，说明写作原因和目的。",
+      "第2段写出建议的具体内容：提出建议学生会组织的活动以及理由。",
+      "第3段结尾：陈述建议的可行性和重要性。"
+    ],
+    "usefulExpressions": [
+      "interest groups 兴趣小组",
+      "lifeskills 生活技能",
+      "public welfare 公益",
+      "in-depth practice activities 深度实践活动",
+      "once-a-semester' 一学期一次的",
+      "cultural festival 文化节",
+      "celebration 节日庆祝",
+      "psychological lectures 心理讲座",
+      "community service projects 社区服务项目",
+      "chorus competition 合唱比赛",
+      "Chinese martial arts 武术",
+      "roller skating 轮滑",
+      "Chinese zither 古筝",
+      "Tai Chi 太极拳",
+      "drama club 戏剧社",
+      "D 打印",
+      "handcraft works 手工作品",
+      "make handicrafts 做手工",
+      "wood sculpture 木雕",
+      "jogging 慢跑锻炼"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end o f each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answerfrom thefour choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              178.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A new study finds that beverages containing added sugar might be harmful.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "In the study, researchers analyzed information from over 80,000 women and 37,000 men. Participants worked in the health profession. ( l ) They were followed for approximately three decades. They completed surveys about their diet every four years. They also answered questions about sleep and exercise and health every two years.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The more beverages containing added sugar that people drank, the greater their risk of death was during the study period.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "These beverages included soda? energy drinks and sports drinks. Beverages like pure fruit juice which are sweet but do not contain added sugar were not part of the study.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The findings held even after the researchers considered other factors that could affect people's health. These factors included lack of exercise and not eating enough vegetables. They also included consuming too much meat. Th© scientists say that their results support limiting beverages with added sugar. They argue we should replace them with other drinks, with water being the best choice. However, the researchers admit this is simply their recommendation. The study found only an association ： It did not prove that drinks with added sugar cause early death.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What do we learn about the new study from the news report?",
+                "options": {
+                  "A": "It studied the effects of exercise on sleep.",
+                  "B": "Its participants came from various walks of life.",
+                  "C": "Its findings confirmed those of previous studies.",
+                  "D": "It ran for as long as some thirty years."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。新闻开头提到，在一项新研究中,其研究对象被随访了大约三十年。由此可知，这项研究进行了大约三十年。因此,答案为D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。新闻开头提到，在一项新研究中,其研究对象被随访了大约三十年。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What is the scientists, recommendation?",
+                "options": {
+                  "A": "Eating more vegetables instead of meats.",
+                  "B": "Drinking water instead of beverages with added sugar.",
+                  "C": "Consuming more energy drinks and sports drinks.",
+                  "D": "Forming the habit of exercising regularly."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。新闻末尾提到，科学家的研究结果支持限制添加糖的饮料，他们认为人们应该用其他饮料代替添加糖的饮料，而水是最好的选择。因此,答案为B）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。新闻末尾提到，科学家的研究结果支持限制添加糖的饮料，他们认为人们应该用其他饮料代替添加糖的饮料，而水是最好的选择。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              178.3,
+              292.7
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "German police appealed Friday for information about the possible owners of two 17th-century oil paintings. Police said a 64=year-old man found the paintings in a garbage pile at a highway rest stop last month. He later handed them in to the Cologne police. An initial assessment by an art expert concluded the two framed paintings were originals, police said. One is a landscape painted by the Italian artist Pietro Bellotti dating to 1665. The other is a painting of a boy by the 17th-century Dutch artist Samuel van Hoogstraten, date unknown. Their combined worth is estimated to be around one million euros.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Authorities have not yet confirmed what will happen if the rightful owner is not found. Nevertheless, it is speculated that they could either be handed over to the National Art Museum of Cologne or sold to the public by the local government.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What did German police say about a 64-year-old man?",
+                "options": {
+                  "A": "He asked them about his lost paintings.",
+                  "B": "He knew the owner of two missing paintings.",
+                  "C": "He left his paintings at a highway rest stop.",
+                  "D": "He found two 17th-century oil paintings."
+                },
+                "answer": "D",
+                "analysis": "细节推断题。新闻开头提到，德国警方于周五发出呼吁，征求有关两幅17 世纪的油画可能的所有者的信息。一名64 岁的男子上个月在高速公路休息站的垃圾堆中发现了这两幅画作。由此推断，这位6 4 岁的男子发现了两幅1 7 世纪的油画。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻开头提到，德国警方于周五发出呼吁，征求有关两幅17 世纪的油画可能的所有者的信息。一名64 岁的男子上个月在高速公路休息站的垃圾堆中发现了这两幅画作。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What is the art expert's conclusion about the two framed paintings?",
+                "options": {
+                  "A": "They are imitations.",
+                  "B": "They are originals.",
+                  "C": "They were stolen by an Italian boy.",
+                  "D": "They came from the same artist."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。新闻中提到，警方称,一名艺术专家经初步评估得出结论，这两幅镶框画是原作。因此,答案为B）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。新闻中提到，警方称,一名艺术专家经初步评估得出结论，这两幅镶框画是原作。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              292.7,
+              449.1
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A four-year-old girl has walked eight kilometers through a snowy forest to seek help for her sick grandmother who later died of a heart attack. The young girl braved the threat of bears, wolves and temperatures far below freezing. She made the journey through a remote region in Siberia after waking up to find her grandmother motionless.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Named locally as Karla, she lives alone with her elderly grandmother and her blind grandfather. As a result, the girl's mother is facing a criminal case. She stands accused of leaving a minor in danger in the care of the elderly. She also faces investigation from childcare services, who will also be asking why Karla was left alone with her vulnerable relatives.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  6
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The journey took place in February when temperatures average negative 26 degrees Celsius. Russian reports on social media suggest the forest may have been as cold as negative 34 degrees Celsius. The journey was only recently confirmed by authorities. But though she was suffering from the effects of extreme cold, the child reportedly suffered no life-threatening effects. Last year, a three-year-old boy survived alone for three days in a remote forest in the same region.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What did the four-year-old girl attempt to do?",
+                "options": {
+                  "A": "Look after her grandfather.",
+                  "B": "Leave the remote cold region.",
+                  "C": "Save her sick grandmother.",
+                  "D": "Flee from the threat of bears."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。新闻开头提到，一个四岁的女孩步行八千米穿过一片白雪皑皑的森林，为她生病的祖母寻求帮助。由此可知，这位小女孩是想救她生病的祖母。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。新闻开头提到，一个四岁的女孩步行八千米穿过一片白雪皑皑的森林，为她生病的祖母寻求帮助。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What do we learn from the news report about the girFs mother?",
+                "options": {
+                  "A": "She has to face a criminal charge.",
+                  "B": "She was found lying motionless in the snow.",
+                  "C": "She searched for her daughter in freezing cold.",
+                  "D": "She works in childcare services."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。新闻中提到,那位女孩的母>亲将会面临刑事指控。她被指控把一名未成年人留给老人照顾，将其置于危险之中。因此，答案为A）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。新闻中提到,那位女孩的母>亲将会面临刑事指控。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What happened to the little girl according to the news report?",
+                "options": {
+                  "A": "She was found in a forest after three days.",
+                  "B": "She lay totally unconscious for three days.",
+                  "C": "She suffered from the effects of severe cold.",
+                  "D": "She was finally rescued by her relatives."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。新闻中提到,虽然女孩正遭受极寒所带来的影响，但据报道她没有生命危险。因此,答案为C）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。新闻中提到,虽然女孩正遭受极寒所带来的影响，但据报道她没有生命危险。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end o f each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answerfrom the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              449.1,
+              684.5
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Fve made a new friend recently. Her name is Susan and she's from South Africa.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "How did you meet her?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "We met over WeChat. She has very cool photos on her social media. The photos of her hometown look amazing.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "(8-l)What's her hometown called?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "It's called Cape Town. It's in the southwest of South Africa. She says it5s very green and windy. The city was built by European settlers. And there? s a big mountain that overlooks the c ity.⑼The mountain is called Table Mountain because it's flat at the top.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "That sounds interesting. What are the people there like?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well, Susan says South Africa is very mixed. There are black people and white people and Indian people. (lO)Susan is white. She says her ancestors were from Britain. Many languages are spoken in South Africa, but she only speaks English.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Didn't South Africa host the Football World Cup a few years ago? They must play football a lot then, right?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "I think they play football, but it's not as popular as rugby.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Rugby? What's rugby?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Rugby is a sport with two teams and the players carry the ball in their arms and throw it at each other. The ball is not round and the players push each other. I don't really understand the rules. I think it's very complicated.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "That sounds like a very strange sport indeed. Is it only South Africa that plays it?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "No, it, s also popular in Britain and in other former British colonies like Australia and New Zealand.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "What does the woman say about her new friend Susan? ，:",
+                "options": {
+                  "A": "She shows a real passion for taking photos.",
+                  "B": "She hasjust returned from her hometown.",
+                  "C": "She comes from the city of Cape Town.",
+                  "D": "She has a truly amazing appearance."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。对话开头，女士提到她在微信上交了个新朋友名叫苏珊，男士问苏珊的家乡是2022. 6 / 3 (第 1 套)哪里,女士回答是开普敦。因此,答案为C）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。对话开头，女士提到她在微信上交了个新朋友名叫苏珊，男士问苏珊的家乡是2022. 6 / 3 (第 1 套)哪里,女士回答是开普敦。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "What does the woman say about Table Mountain?",
+                "options": {
+                  "A": "It is as famous as Cape Town.",
+                  "B": "It has a flat surface at the top.",
+                  "C": "It is green and free from pollution.",
+                  "D": "It was named by European settlers."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。女士介绍开普敦时提到这座城市里有一座俯瞰城市的大山被称为桌山，因为它的顶部是平坦的。因此,答案为B）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。女士介绍开普敦时提到这座城市里有一座俯瞰城市的大山被称为桌山，因为它的顶部是平坦的。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "What do we learn from the conversation about the woman's friend Susan?",
+                "options": {
+                  "A": "She has British ancestors.",
+                  "B": "She is of mixed blood.",
+                  "C": "She grew up in India.",
+                  "D": "She speaks several languages."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。对话中女士提到苏珊是白人,她的祖先来自英国。因此,答案为A ）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。对话中女士提到苏珊是白人,她的祖先来自英国。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "What does the woman say about rugby in South Africa?",
+                "options": {
+                  "A": "It is an extremely violent sport.",
+                  "B": "It is becoming a national sport",
+                  "C": "It is originated in New Zealand.",
+                  "D": "It is more popular than football."
+                },
+                "answer": "D",
+                "analysis": "细节推断题。对话中男士和女士谈到足球运动，男士提到南非举办过足球世界杯，于是推测那里的人肯定经常踢足球。女士认为他们会踢足球，但足球不像橄榄球那么受欢迎。由此推断,橄榄球在南非比足球更受欢迎。因此,答案为D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：对话中男士和女士谈到足球运动，男士提到南非举办过足球世界杯，于是推测那里的人肯定经常踢足球。女士认为他们会踢足球，但足球不像橄榄球那么受欢迎。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              684.5,
+              904.9
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Hi, Jennifer. I'm really struggling with this semester's workload. Do you have any advice?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Have you considered making a study guide? It's a tool you can make yourself to take the stress out of studying. Fve been using one since the start of last semester, and it has really helped relieve a lot of study pressure.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Sounds like just what I need. My main problem is that my study folder is full of notes and worksheets, and is badly disorganized. I don't know where to start.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Okay. Well, the main thing is to have everything in the right place. Whatever you're reviewing, it's important that it's arranged for your particular needs of that subject? and in the most user-friendly way you can. What kind of learner are you?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Um, I'm not sure.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well, visual learners prefer using images, pictures, colors, and maps to organize information. Logical learners have a linear mind and would rather use logic, reasoning and systems. I'm an emotional learner, which means I need to connect to information emotionally to understand it.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Oh! I'm very much dependent on vision as a way of taking in information.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well, I suggest reorganizing your notes using color-coded sections in your study guides, or using idea mapping to lay out the infonnation and make it more quickly accessible.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "So you think I should arrange my notes using color and pictures in place of text.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Yes? you'll probably start to grasp information a lot quicker that way. As an emotional learner, I organize my notes into a story that I can connect to and recite to myself.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "That's amazing. I didn't know there were so many different ways to learn.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "What does the woman advise the man do? 同的学习者，有视觉学习者、逻辑学习者等，她是",
+                "options": {
+                  "A": "Prepare a study guide.",
+                  "B": "Consult his advisors.",
+                  "C": "Go over his notes regularly.",
+                  "D": "Take stress-relief sessions."
+                },
+                "answer": "A",
+                "analysis": "细节推断题。对话开头，男士抱怨这学期情感学习者,需要从情感上与信息互联来理解内的课业让他很痛苦并咨询女士的建议，女士反问容。因此,答案为B）。男士是否考虑过准备一份学习指南，这就是女士",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话开头，男士抱怨这学期情感学习者,需要从情感上与信息互联来理解内的课业让他很痛苦并咨询女士的建议，女士反问容。因此,答案为B）。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What is the biggest problem the man has with his studies? 视觉学习者后，建议他在学习指南中使用彩色编 © 【精析】事实细节题。对话中男士指出自己的主要 码来整理笔记，或者使用思维导图来展示信息,使 问题是学习文件夹里塞满了笔记和活页练习题， 其更易懂。接着男士再次转述了女士的意思，并 而且杂乱无章。因此,答案为C）。 得到了女士的肯定回答。由此可知，女士认为男",
+                "options": {
+                  "A": "His worksheets are terribly messy.",
+                  "B": "He finds the workload too heavy.",
+                  "C": "His study folder is badly disorganized.",
+                  "D": "He has difficulty taking notesquickly."
+                },
+                "answer": "C",
+                "analysis": "答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "正确答案为 C。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "What kind of learner does the woman say she is? 士可以用色彩和图画的形式做笔记。因此，答案",
+                "options": {
+                  "A": "A visual learner.",
+                  "B": "An emotional learner.",
+                  "C": "An organized learner.",
+                  "D": "A logical learner."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。对话中女士向男士介绍了不为A ）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。对话中女士向男士介绍了不为A ）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What does the woman think the man can do with 的建议，故答案为A ）。 his notes?",
+                "options": {
+                  "A": "Arrange them using color and pictures.",
+                  "B": "Restructure them in a logical way.",
+                  "C": "Commit them to memory after class.",
+                  "D": "Organize them into a well-connected story."
+                },
+                "answer": "A",
+                "analysis": "细节推断题。对话中，女士了解到男士是",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话中，女士了解到男士是",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages At the end o f each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answerfrom thefour choices markedA), B),",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              904.9,
+              1116.2
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "The golden rule is a moral principle which states that you should treat others the way you want to be treated yourself. For example, if you want people to treat you with respect, you should treat them with respect.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Different people tend to be exposed to different forms of the golden rule, based on factors such as the religion in their society.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "However, all forms of the golden rule revolve around the same concept. Namely, they help you treat others better, by using the way you yourself would want to be treated as a guide of how to behave. A notable criticism of the golden rule is that its application can lead to undesirable outcomes, when it conflicts with laws and ethical principles.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  17
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "For example, if someone breaks the law, the golden rule would suggest that we should let them go, because we would not want to be punished ourselves.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "However, this issue with the golden rule can be dealt with in a general manner, by viewing this principle as one of several principles that we use to guide our behavior as individuals and as a society. Specifically, in the example described above, most individuals and societies choose to place laws and ethical principles above the golden rule. This means that they strive to implement the golden rule whenever possible, as long as it doesn't clash with a more important concept.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What do we learn from the passage about the golden rule?",
+                "options": {
+                  "A": "It is mainly based on a society's religion.",
+                  "B": "It is interpreted differently in different times.",
+                  "C": "It is a code of conduct based on laws and ethics.",
+                  "D": "It is a moral principle to guide people's behavior."
+                },
+                "answer": "D",
+                "analysis": "细节推断题。短文开头指出，黄金法则是一种道德原则，它阐释了你应该以你希望自己被对待的方式对待他人。并举例说明要想得到别人的尊重，就必须尊重别人。由此推断，黄金法则是指导人们行为的道德原则。因此,答案为D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文开头指出，黄金法则是一种道德原则，它阐释了你应该以你希望自己被对待的方式对待他人。并举例说明要想得到别人的尊重，就必须尊重别人。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What is a notable criticism of the golden rule?",
+                "options": {
+                  "A": "It may lead to misunderstanding despite good intentions.",
+                  "B": "It assumes that human beings are all good-natured.",
+                  "C": "It may sometimes produce undesirable outcomes.",
+                  "D": "It fails to consider the complexity of human relationships."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。短文中提到,对黄金法则的一个值得注意的批评是，当它与法律和道德原则相冲突时，它的应用会导致不良的后果。因此，答案为C）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。短文中提到,对黄金法则的一个值得注意的批评是，当它与法律和道德原则相冲突时，它的应用会导致不良的后果。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What does the example of someone breaking the law serve to show?",
+                "options": {
+                  "A": "The golden rule is often in conflict with certain laws and ethical principles.",
+                  "B": "The golden rule must sometimes give way to more important principles.",
+                  "C": "Failure to follow the golden rule may lead to violation of laws and ethics.",
+                  "D": "Observing the golden rule is the first step to becoming a responsible citizen."
+                },
+                "answer": "B",
+                "analysis": "细节推断题。短文中提到，如果有人违法,按照黄金法则，我们会不计较，因为我们不想让自己受到惩罚。然而大多数人会选择将法律和道德准则置于黄金法则之上，这意味着他们会尽可能地执行黄金法则，只要它不与更重要的概念冲突。因此,答案为B）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文中提到，如果有人违法,按照黄金法则，我们会不计较，因为我们不想让自己受到惩罚。然而大多数人会选择将法律和道德准则置于黄金法则之上，这意味着他们会尽可能地执行黄金法则，只要它不与更重要的概念冲突。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1116.2,
+              1313.2
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Today, many large corporations stress the importance of diversity on their websites, but current statistics show that the typical manager in America still tends to be white and male. Obviously, the desire to bring about diversity has not translated into corporate reality.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Why useless? A team of researchers from the University of Basel published their new study about people's attitudes towards diversity at work. They found that people have a wide range of opinions concerning diversity. On the one hand, many see value in diversity, which can contribute a variety of perspectives, encourage new ideas, and generate innovative solutions. On the other hand, they assume that it might be difficult to work with someone who has completely different views, speaks a different language, or has a different style of work.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  20
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The actual value they attribute to diversity depends on the decision-making perspective. Doubts about the practicability of diversity have a greater weight if a person is directly affected. In other words, when a person's own work group is involved, they tend to prefer team members who are similar to themselves. But when people make decisions for others, they typically put together a more diverse team. These findings could help organizations become more diverse. Companies need to pay attention to who makes hiring and team decisions.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  21
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "These decisions should not only be made by those directly affected. People who are not directly involved in the group's daily work should also take part.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What do we learn from the current statistics about diversity in large corporations?",
+                "options": {
+                  "A": "Many of them find it rather difficult to manage.",
+                  "B": "They have not seen as much diversity as desired.",
+                  "C": "Many of them have an increasingly diversified staff.",
+                  "D": "They have not quite grasped the concept of diversity."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。短文开头提到，许多大公司在其网站上强调多元化的重要性，但目前的统计数据显示，美国的经理人仍然大都是白人和男性O显然,实现多元化的愿望并没有在企业中成为现实。因此,答案为B）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。短文开头提到，许多大公司在其网站上强调多元化的重要性，但目前的统计数据显示，美国的经理人仍然大都是白人和男性O显然,实现多元化的愿望并没有在企业中成为现实。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What is the newly published study focused on?",
+                "options": {
+                  "A": "Initiatives to achieve diversity in large corporations.",
+                  "B": "Advantages and disadvantages of a diversified team.",
+                  "C": "People's attitudes towards diversity at the workplace.",
+                  "D": "Innovative ideas and solutions resulting from diversity."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。短文中提到，巴塞尔大学的一组研究人员发表了一项新研究,该研究与人们对工作中的多元化的态度有关。因此,答案为C）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。短文中提到，巴塞尔大学的一组研究人员发表了一项新研究,该研究与人们对工作中的多元化的态度有关。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What do the findings of the new study show?",
+                "options": {
+                  "A": "People prefer to work with team members similar to themselves.",
+                  "B": "Employers attach great importance to their corporations' diversity.",
+                  "C": "Employers differ, from employees in their perspectives on diversity.",
+                  "D": "Doubts about the practicability of diversity are gradually disappearing."
+                },
+                "answer": "A",
+                "analysis": "细节推断题。短文中提到,当人们参与到自己的工作团队中时,他们往往更喜欢与自己相似的团队成员。因此,答案为A）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文中提到,当人们参与到自己的工作团队中时,他们往往更喜欢与自己相似的团队成员。因此,答案为A）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1313.2,
+              1538.9
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Communication can essentially be divided into two categories： the written and the spoken. How the balance is struck between these two forms of communication- - the point at which one needs to be exchanged for another-really depends on individual cultures. Understanding when it's appropriate to exchange one form for another can be a major key to success in international business.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Many cultures place a much greater value on the spoken word than the American working culture does. In parts of the Middle East, you'll find spoken word agreements are seen as seriously binding. A person's word is linked to their honor, so verbal agreements are seen as important, whereas written contracts are taken as memos of understanding. Western working culture tends to place a high value on the written word, and this reaches its highest level of intensity when it comes to contracts. In the US, France and Germany, written contracts tend to be seen as something that must be strictly carried out. By contrast, other cultures may not see written contracts as quite so binding. It can prove a challenge to Western businesses if your business partner wants to renegotiate terms that you thought were already agreed on. For example, a Japanese firm may have signed a contract, but they may not feel bound by every detail of it—particularly if circumstances later change.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  23,
+                  24,
+                  25
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Such differences in value that different working cultures place on the written word tend to cause many problems when it comes to business relationships.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What is a major key to success in international business according to the passage?",
+                "options": {
+                  "A": "Choosing the best time for signing a business contract.",
+                  "B": "Changing one's form of communication from time to time.",
+                  "C": "Laying equal stress on written and spoken communication.",
+                  "D": "Using different forms of communication appropriately."
+                },
+                "answer": "D",
+                "analysis": "细节推断题。短文开头提到，交流可分为书面交流和口头交流，人们什么时候需要书面或口头交流取决于他们的文化。知道适时将一种形式换成另一种形式是在国际业务中取得成功的关键。因此,答案为D ）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文开头提到，交流可分为书面交流和口头交流，人们什么时候需要书面或口头交流取决于他们的文化。知道适时将一种形式换成另一种形式是在国际业务中取得成功的关键。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What does the passage say about spoken word agreements in some Middle East countries?",
+                "options": {
+                  "A": "They are regarded as seriously binding.",
+                  "B": "They are seldom honored by business partners.",
+                  "C": "They are taken as memos of understanding.",
+                  "D": "They are to be confirmed in written form."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。短文中提到，在中东部分地区，口头协议被视为具有很强的约束力，一个人的言语与他们的信誉相关，而书面合同则被当作协议备忘录。因此,答案为A ）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。短文中提到，在中东部分地区，口头协议被视为具有很强的约束力，一个人的言语与他们的信誉相关，而书面合同则被当作协议备忘录。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "What do we learn about the Western working culture?",
+                "options": {
+                  "A": "It has reached the highest level of evolution.",
+                  "B": "It places a high value on written contracts.",
+                  "C": "It regards written contracts as unalterable.",
+                  "D": "It has seen a decline in verbal agreements."
+                },
+                "answer": "B",
+                "analysis": "细节推断题。短文中提到,西方的工作文化倾向于高度重视书面文字，这在合同方面更为明显。因此,答案为B）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文中提到,西方的工作文化倾向于高度重视书面文字，这在合同方面更为明显。因此,答案为B）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "How does a Japanese firm tend to view a written contract?",
+                "options": {
+                  "A": "Its details cannot be renegotiated.",
+                  "B": "It has to be carried out to the letter.",
+                  "C": "It strengthens business partnerships.",
+                  "D": "Its terms may not be strictly binding."
+                },
+                "answer": "D",
+                "analysis": "细节推断题。短文中提到，有些文化中，书面合同条款可能没有严格的约束力,并举例一家日本公司已经签订了一份合同，但他们可能不会被合同的每一个细节所约束，尤其是在后来情况发生变化的情况下。由此可见，日本公司认为合同条款可能没有严格的约束力。因此，答案为D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文中提到，有些文化中，书面合同条款可能没有严格的约束力,并举例一家日本公司已经签订了一份合同，但他们可能不会被合同的每一个细节所约束，尤其是在后来情况发生变化的情况下。由此可见，日本公司认为合同条款可能没有严格的约束力。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blankfrom a list o f choices given in a word bankfollowing the passage. Read the passage through carefully before making your choices, Each choice in the bank is identified by a letter. Please mark the corresponding letterfor each item on Answer Sheet 2 with a single line through the centre. You may not use any o fthe words in the bank more than once.",
+      "passage": "If you've ever looked at the ingredients list while grocery shopping, chances are you've seen the term \"natural flavors\". But have you taken a {{26}} to consider what these natural flavors actually are?\n\nMost of us might think that \"natural flavors\" are, well, naturally good for us. A recent study in the journal Appetite found that when the word \"natural\" appears on packaging, people {{27}} that the food within is indeed healthier. In truth, natural flavors do not {{28}} much, at least chemically speaking, from their flavor-boosting {{29}}: artificial flavors. Both can be made in a lab by trained flavorists, but artificial flavors use chemicals to give a product a {{30}} smell or taste.\n\nNatural flavors come from plant or animal {{31}} like fruit, vegetable, meat, fish or milk that is then processed or refined in some way. In short, natural flavors are {{32}} from plants and animals to create specific flavors for processed foods. But that does not {{33}} make it easier to tell what is really in your food. Because the Food and Drug Administration (FDA) has not {{34}} the term, companies can use it to refer to pretty much anything derived from a plant or animal. And natural flavors can also include a variety of chemical additives, such as preservatives. The FDA doesn't require companies to reveal what additional chemicals a specific item {{35}}.\n\nSo if you want to know for certain what you're getting with your groceries, you might want to stick to the farmer^ market.",
+      "passageZh": "如果你在杂货店购物时看过配料表，你很可能看到过“天然香辛料”这个词。但你有没有花时间想过这些天然香辛料到底是什么？\n\n我们大多数人可能会认为“天然香辛料”自然对我们有好处。《食欲》杂志最近的一项研究发现，当“天然”一词出现在包装上时，人们会认为里面的食物确实更健康。事实上，至少从化学角度来说，天然香辛料与对应的增强风味的人造香辛料并没有太大区别。这两种香辛料都可以在实验室里由训练有素的调味师制作，但人工香辛料使用化学物质使产品具有特定的气味或味道。\n\n天然香辛料来自植物或动物,如水果、蔬菜、肉、鱼或奶,然后以某种方式加工或精炼。简而言之，天然香辛料是从植物和动物中提取的，为加工食品创造特定的味道。但这未必会让你更容易分辨出食物中真正的成分。由于美国食品和药品管理局(FDA)没有定义这个词，公司可以用它来指代几乎任何从植物或动物中提取的东西。天然香辛料也可以包括各种化学添加剂,如防腐剂。FDA并没有要求公司披露某个特定的产品中包含哪些额外的化学物质。\n\n所以，如果你想确切知道你买的东西是什么，你可能会想去农贸市场。",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "acknowledge",
+          "pos": "v.",
+          "meaning": "承认"
+        },
+        {
+          "letter": "B",
+          "word": "chance",
+          "pos": "n./v./adj.",
+          "meaning": "可能性"
+        },
+        {
+          "letter": "C",
+          "word": "contains",
+          "pos": "v.",
+          "meaning": "包含，含有"
+        },
+        {
+          "letter": "D",
+          "word": "counterparts",
+          "pos": "n.",
+          "meaning": "职位或作用相当的人或物"
+        },
+        {
+          "letter": "E",
+          "word": "defined",
+          "pos": "v.",
+          "meaning": "解释，"
+        },
+        {
+          "letter": "F",
+          "word": "differ",
+          "pos": "v.",
+          "meaning": "不同，有区别"
+        },
+        {
+          "letter": "G",
+          "word": "especially",
+          "pos": "adv.",
+          "meaning": "尤其"
+        },
+        {
+          "letter": "H",
+          "word": "extracted",
+          "pos": "v.",
+          "meaning": "提取，提炼"
+        },
+        {
+          "letter": "I",
+          "word": "implies",
+          "pos": "v.",
+          "meaning": "暗示"
+        },
+        {
+          "letter": "J",
+          "word": "necessarily",
+          "pos": "adv.",
+          "meaning": "必然地"
+        },
+        {
+          "letter": "K",
+          "word": "particular",
+          "pos": "adj.",
+          "meaning": "特别的，格外的"
+        },
+        {
+          "letter": "L",
+          "word": "perceive",
+          "pos": "adj.",
+          "meaning": "注意到"
+        },
+        {
+          "letter": "M",
+          "word": "second",
+          "pos": "n./adj./adv.",
+          "meaning": "秒"
+        },
+        {
+          "letter": "N",
+          "word": "sources",
+          "pos": "n./v.",
+          "meaning": "来源"
+        },
+        {
+          "letter": "O",
+          "word": "strange",
+          "pos": "adj.",
+          "meaning": "奇怪的"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "M",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前有不定冠词a，且空格处在句中作宾语，因此本空应填入可数名词单数形式。【语义判断】首句提到，人们买食品的时候，很可能看到过“天然香辛料\"这个词。空格所在句提出疑问：你有没有, 想过这些天然香辛料到底是什么？take a second 意为“花点时间”,符合语境，由此确定答案为 M）second。备选项中的chance 可构成短语 take a chance,意为“冒险”。由常识可知，人们在购物时考虑下配料表中的成分,不需要进行冒险，chance 不符合语境，可以排除。",
+          "analysisStructured": {
+            "conclusion": "选 M (second · n./adj./adv. 秒)：首句提到，人们买食品的时候，很可能看到过“天然香辛料\"这个词。空格所在句提出疑问：你有没有, 想过这些天然香辛料到底是什么？",
+            "locate": "空格前有不定冠词a，且空格处在句中作宾语，因此本空应填入可数名词单数形式。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：a / an + 形容词 + [单数名词]（缺中心名词作宾语）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "L",
+          "analysis": "【考点】动词辨析题。【语法判断】分析句子结构可知，found 后的that引导宾语从句，作found的宾语，people是该从句的主语,空格后的 that 也引导宾语从句，因此本空应填入动词作谓语。【语义判断】由本段第一句可知,我们大多数人可能会认为“天然香辛料”自然对我们有好处。空格所在句指出，当“天然”一词出现在包装上时，人们里面的食物确实更健康，因此本空应填入含有“认为”意义的动词，由此确定 答案为L)perceive.",
+          "analysisStructured": {
+            "conclusion": "选 L (perceive · adj. 注意到)：由本段第一句可知,我们大多数人可能会认为“天然香辛料”自然对我们有好处。空格所在句指出，当“天然”一词出现在包装上时，人们里面的食物确实更健康，因此本空应填入含有“认为”意义的动词，由此确定 答案为L)perceive.",
+            "locate": "分析句子结构可知，found 后的that引导宾语从句，作found的宾语，people是该从句的主语,空格后的 that 也引导宾语从句，因此本空应填入动词作谓语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词原形/谓语]（从句缺真正能做谓语的动词，不能填 -ing）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "F",
+          "analysis": "【考点】动词辨析题。【语法判断】空格前有助动词的否定形式do not，因此本空应填入动词原形。【语义判断】空格所在句指出，至少从化学角度来说，天然香辛料与人造香辛料并没有大。由下一句可知,这两种香辛料都可以在实验室里由训练有素的调味师制作。由此可以推断，从化学角度来看,两者并没有太大区别，因此本空应填入含有“区别,不同”意义的动词原形，由此确定 答案为F）differ。differ from sth.意为“不同于某物”。",
+          "analysisStructured": {
+            "conclusion": "选 F (differ · v. 不同，有区别)：空格所在句指出，至少从化学角度来说，天然香辛料与人造香辛料并没有大。由下一句可知,这两种香辛料都可以在实验室里由训练有素的调味师制作。",
+            "locate": "空格前有助动词的否定形式do not，因此本空应填入动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 differ）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "D",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前有形容词性物主代词their和形容词flavor-boosting，因此本空应填入名词。【语义判断】冒号后的artificial flavors是对their flavor-boosting 的解释。本句中,natural flavors与artificial flavors是相对的，因此空格处应填入含有“对应的事物”意义的名词，由此确定 答案为D）counterparts。",
+          "analysisStructured": {
+            "conclusion": "选 D (counterparts · n. 职位或作用相当的人或物)：冒号后的artificial flavors是对their flavor-boosting 的解释。",
+            "locate": "空格前有形容词性物主代词their和形容词flavor-boosting，因此本空应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：形容词 + [名词]（形容词后面缺被修饰的名词）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "K",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格位于不定冠词a 和名词 smell之间，因此本空应填入形容词。【语义判断】空格所在句指出,这两种香辛料都可以在实验室里由训练有素的调味师制作，但人工香辛料使用化学物质使产品具有一种味或味道。因此，本空应填入含有“特别的，特殊的”意义的形容词，由此确定 答案为K）particular。",
+          "analysisStructured": {
+            "conclusion": "选 K (particular · adj. 特别的，格外的)：空格所在句指出,这两种香辛料都可以在实验室里由训练有素的调味师制作，但人工香辛料使用化学物质使产品具有一种味或味道。因此，本空应填入含有“特别的，特殊的”意义的形容词，由此确定 答案为K）particular。",
+            "locate": "空格位于不定冠词a 和名词 smell之间，因此本空应填入形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：a / an + 形容词 + [单数名词]（缺中心名词作宾语）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "N",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前有名词词组 plant or animal,且空格处在句中作宾语，因此本空应填入名词。【语义判断】空格所在句指出，天然香辛料来自植物或动物 ,如水果、蔬菜、肉、鱼或奶。由此可知,本句说明天然香辛料的来源，因此本空应填入含有“来源”意义的名词，由此确定 答案为N）sources。",
+          "analysisStructured": {
+            "conclusion": "选 N (sources · n./v. 来源)：空格所在句指出，天然香辛料来自植物或动物 ,如水果、蔬菜、肉、鱼或奶。由此可知,本句说明天然香辛料的来源，因此本空应填入含有“来源”意义的名词，由此确定 答案为N）sources。",
+            "locate": "空格前有名词词组 plant or animal,且空格处在句中作宾语，因此本空应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n./v.（本题选 sources）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "H",
+          "analysis": "【考点】语义理解题。【语法判断】空格前是are,空格后是介词 from,因此本空应填入形容词或动词的分词形式，且该词能与from搭配。【语义判断】空格所在句指出，天然香辛料植物和动物，为加工食品创造特定的味道。由本段首句可知，天然香辛料来自植物或动物，因此本空应填入含有“提取，提炼”意义的动词，由此确定 答案为H）extracted。",
+          "analysisStructured": {
+            "conclusion": "选 H (extracted · v. 提取，提炼)：空格所在句指出，天然香辛料植物和动物，为加工食品创造特定的味道。由本段首句可知，天然香辛料来自植物或动物，因此本空应填入含有“提取，提炼”意义的动词，由此确定 答案为H）extracted。",
+            "locate": "空格前是are,空格后是介词 from,因此本空应填入形容词或动词的分词形式，且该词能与from搭配。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 extracted）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "J",
+          "analysis": "【考点】副词辨析题。【语法判断】分析句子结构可知，句子成分完整，因此空格处应填入副词作状语。【语义判断】空格所在句指出，但这不容易分辨出食物中真正的成分。结合下一句可知，公司可以用天然香辛料来指代几乎任何从植物或动物中提取的东西。由此可知，即使标注天然香辛料，也未必能让人分辨辩出食物中的真正成分,因此本空应填入含有“一定，必然”意义的副词，由此确定 答案为J）necessarily。",
+          "analysisStructured": {
+            "conclusion": "选 J (necessarily · adv. 必然地)：空格所在句指出，但这不容易分辨出食物中真正的成分。结合下一句可知，公司可以用天然香辛料来指代几乎任何从植物或动物中提取的东西。",
+            "locate": "分析句子结构可知，句子成分完整，因此空格处应填入副词作状语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 necessarily）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "E",
+          "analysis": "【考点】动词辨析题。【语法判断】空格位于Because引导的原因状语从句中，从句缺少谓语动词,空格前有has not,因此本空应填入动词的-ed形式。【语义判断】空格所在句指出，由于美国食品和药品管理局（FDA)没有这个词，公司可以用它来指代几乎任何从植物或动物中提取的东西。由此可知,FDA没有界定这个词（natural flavors），所以公司可以滥用这个词。因此，本空应填入含有“解释，定义”意义的动词，由此确定答案为 E）defined。",
+          "analysisStructured": {
+            "conclusion": "选 E (defined · v. 解释，)：空格所在句指出，由于美国食品和药品管理局（FDA)没有这个词，公司可以用它来指代几乎任何从植物或动物中提取的东西。由此可知,FDA没有界定这个词（natural flavors），所以公司可以滥用这个词。",
+            "locate": "空格位于Because引导的原因状语从句中，从句缺少谓语动词,空格前有has not,因此本空应填入动词的-ed形式。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 defined）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "C",
+          "analysis": "【考点】动词辨析题。【语法判断】分析句子结构可知，what additional chemicals a specific item 是一个宾语从句，作reveal的宾语，还原为陈述语序为a specific item what additional chemicals,因此本空应填入谓语动词。【语义判断】空格所在句指出，FDA并没有要求公司披露某个特定的产品中哪些额外的化学物质。由句意可知，人们并不知道产品中含有哪些化学物质，因此本空应填入表达“包含，含有”意义的动词，由此确定 答案为C）contains。",
+          "analysisStructured": {
+            "conclusion": "选 C (contains · v. 包含，含有)：空格所在句指出，FDA并没有要求公司披露某个特定的产品中哪些额外的化学物质。由句意可知，人们并不知道产品中含有哪些化学物质，因此本空应填入表达“包含，含有”意义的动词，由此确定 答案为C）contains。",
+            "locate": "分析句子结构可知，what additional chemicals a specific item 是一个宾语从句，作reveal的宾语，还原为陈述语序为a specific item what additional chemicals,因此本空应填入谓语动词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 contains）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one o f the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "Fake holiday villa websites prompt warning",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "During the British winter, the thought of two weeks in a coastal villa (别墅) with soul-stirring views of the sea and a huge pool to enjoy is enough to offset (抵消)the labor until the holidays start. For a growing number of people, however, their yearly break is turning into a nightmare as they find that the property they have paid thousands for does not exist and the website through which they booked it has disappeared.",
+          "zh": "在英国的冬天，幻想着可以在海景别墅中度过两个星期的时间，欣赏令人心怡的海景，在巨大的泳池享受，这足以抵消掉假期到来之前的劳动。然而，对于越来越多的人而言，这每年一度的假期逐渐变成一场疆梦，因为他们最终发现花费了几千元的房子其实并不存在，而他们预定假期的网站也早已消失不见。"
+        },
+        {
+          "label": "B",
+          "en": "Consumers have been warned to be aware of the potential for deception in this market, which is far from uncommon. In 2017 there were 1,632 cases of reported \"villa fraud (诈骗)\"，with victims losing an average of ￡ 2,052, according to Action Fraud, the national center for reporting such frauds. \"Millions of pounds are lost each year by defrauded holidaym akers, says Sean Tipton of the Association of British Travel Agents (ABTA).",
+          "zh": "消费者们已经被警告要留意市场上潜在的诈骗风险，这种现象已经远不是个例。根据负责报道害者们人均损失了约2,052英镑。英国旅行社协会的肖恩·希普敦说：“这些被诈骗的度假者们每年都会损失成千上百万英镑。”"
+        },
+        {
+          "label": "C",
+          "en": "The problem has ballooned in the last 10 years, with frauds becoming more and more sophisticated. The fake websites have authentic-sounding names involving a mix of keywords, typically including the place name,\"summer\", \"villas\" or \"rentals\". Details of legitimate (合法的)villas are often stolen from other sites. \"When the fraudsters first started it was unsophisticated一 the websites looked amateur and there wasn't a lot of effortJ says Tipton. \"Now they are clever. They extensively rip off legitimate websites and use a different website name. They'II have pictures of a sales team and it might be a poor actor in New York that is down as their head of sales.\"",
+          "zh": "在过去的十年间，这类问题与日俱增，骗术也变得越来越复杂。虚假的网站拥有听起来非常逼真的名称，包含很多关键词，较为典型的如地点名称，“夏天”“别墅”或“出租”。合法的别墅的细节经常从别的网站上盗用。“诈骗者刚开始的时候手段并不复杂一网站看起来尽显业余，也并未付出很多努力去打造。”希普敦说，“现在他们变得精明了。他们从合法的网站上大量窃，然后使用一个不同的网站名称。他们会发布销售团队的照片，而团队负责人很有可能是纽约的一位过气演员。”"
+        },
+        {
+          "label": "D",
+          "en": "Fraudsters target popular seaside destinations for British tourists visiting Spain where prices can soar if demand exceeds supply. Prices are kept within reasonable ranges to avoid arousing suspicion.\"A villa might cost ￡ 5,000 elsewhere and they will offer it at say ￡ 3,500. But a bit of a giveaway is that the villa will be cheaper than on other websites and there；'s unlimited availability, says Tipton. Fraudsters also invest in pay-per-click advertising to feature at the top of search engines when people type in phrases such as \"Spanish seaside villas\".",
+          "zh": "诈骗者把英国游客去西班牙旅游的热门海滨胜地作为目标，如果供不应求，价格就会升。价格会被控制在合理的范围内，以免引起怀疑。希普敦说：“在别处的度假别墅也许需要5,000英镑，而他们则以3,500英镑的价格出售。但有一个漏洞是，他们的别墅比其他网站都要便宜，而且无限量供应。”诈骗者同时会投放搜索引擎的点击付费广告，当人们输人诸如“西班牙海景别墅”这样的关键词后，他们的信息会出现在顶端。"
+        },
+        {
+          "label": "E",
+          "en": "With such a degree of professionalism, how can consumers find out if the website they're looking to book with is trustworthy? \"When people book holiday villas they are doing so through rose-colored glasses， \"says Tony Neate, chief executive of Get Safe Online, \"They should be Googling the property, and looking on websites like Google Maps and StreetView to see if it's there. Also, speak to the person you're booking the villa with on a landline phone, as fraudsters tend to only use mobiles.^^ He also suggests asking someone not going on the holiday to have a look at the website.\"They might spot problems you don't spot.\" Another potential red flag is being asked to pay by bank transfer. \"The problem is that when the money leaves your account it's in theirs straightaway and it's very hard to track it,\" says Barclays Bank head of digital safety, Jodie Gilbert. \"We generally recommend other forms of payment, like credit card.^^",
+          "zh": "诈骗者有如此的专业程度，消费者们如何才能发现他们预定的网站是否可信呢？“当人们在预定度假墅的产权信息，并通过谷歌地图这类的网站去查看一下是否真实存在。同时，通过固定电话的方式联系一下协助你预定的人员，因为诈骗者通常都用手机联络。”他也建议让不去度假的人看一下网站。“他们也许能够发现你忽视的问题。”另一个潜在的危险信号是被要求进行银行汇款。“问题在于当钱款离开你的账户，就会立刻进入到他们的账户，并且很难追踪。”巴莱克银行数据安全部门的负责人乔迪·吉尔伯特说：“我们通常推荐其他形式的支付方式，如信用卡。”"
+        },
+        {
+          "label": "F",
+          "en": "Little seems to be known about these fraudsters,\"There is no way to definitely know who they are,^^ says Neate.\"It could be anyone. It could be your next-door neighbor or organized crime in Russia.^^ Action Fraud says people should ensure the company renting the villa is a member of a recognized trade body such as ABTA.",
+          "zh": "人们对这些骗子知之甚少。“没有什么方法可以明确知晓他们是谁。”尼特说，“有可能是任何人。也许是你的隔壁邻居或者是俄罗斯的犯罪团伙。”防诈骗行动处表示人们应该确保租用别墅的公司是类似英国旅行社协会这样的被大家公认的贸易体的成员之一。"
+        },
+        {
+          "label": "G",
+          "en": "\"By working with industry partners such as ABTA and Get Safe Online, we are able to issue alerts about the latest threats they should be aware of. If you believe you have fallen victim to fraud or cyber-crime, please report it to Action Fraud, it adds. ABTA says it is trying to combat the issue by running public awareness campaigns. \"It's a growing problem and people can't stop fraudsters being dishonest，\"says Tipton. \"They're still going to do it. It's not impossible to stop but as it's internet-based it's harder to pursue.^^",
+          "zh": "“通过与行业伙伴，如英国旅行社协会和安全上网机构合作，我们能够针对驱待关注的近期风险发布一些警告。如果你相信你已经成为诈骗或是网络犯罪的受害者，请向防诈骗行动处报告，”它补充道。英国旅行协会表示他们将通过组织公众意识宣传活动来解决这一问题。“这是一个日益严重的问题，人们无法阻止骗子行骗，”希普敦说，“他们仍然会这么做。制止这种行为并不是毫无可能，但是鉴于这是基于互联网的行为,更难去追踪。”"
+        },
+        {
+          "label": "H",
+          "en": "Nick Cooper, the founder and co-owner of villa booking company Villa Plus, estimates his company has uncovered more than 200 fake villa websites over the past two years, and doesn't believe enough is being done. \"It is hopeless to report fake villa websites to the internet giants who host them,^^ he says. \"I found it impossible to speak to anyone. Also, once one bank account gets reported, they simply use another.^^",
+          "zh": "别墅预定公司“别墅+”的创始人和共同所有人尼克·库伯估计，他们公司在过去的两年间已经揭露超过200家虚假的别墅预订网站,并且认为他们做得还不够多。“向提供虚假别墅预订网站的互联网巨头举报是没有希望的。”他说，“我发现很难向任何人说起此事。另外，一旦一个银行账户被举报，他们就会使用另外一个。”库伯说。“公众必须学会提高警惕，他们是这类诈骗的目标对象。”但是这并不仅仅是财物损失。“一家人会出现在别墅区,最终发现它并不存在或是主人并不知道你是谁，”希普敦说。“问题在于你需要在得知这一切后,迅速找到住处。这可能会非常昂贵,但这也是一种情感的损耗。”"
+        },
+        {
+          "label": "I",
+          "en": "For now the only way to stop fraudsters appears ultimately to lie in the hands of the consumer. \"When people book their holidays they get so emotionally involved, and when they find that villa at a good price with availability in peak season, they are an easy target，\"says Cooper.\"The public has to learn to be far more aware they are a target for these sort of frauds.^^ But it's not just the financial cost. \"A family will turn up at a villa and find out it doesn't exist or the owner doesn't know who you are,^^ says Tipton. \"The problem then is you have to find accommodation at short notice. It can be incredibly expensive but it's the emotional cost, too.\"",
+          "zh": ""
+        },
+        {
+          "label": "J",
+          "en": "Carla O9Shaughnessy from Sydenham was searching last year for a good deal to book a villa in Majorca for a summer break for the family. was comparing prices online and found one that came in a bit cheaper than others, says O9Shaughnessy. She emailed the company via its website, asking how far the villa was from the airport and about local restaurants. \"They came back with believable answers; it was all very friendly and professional, she says. Happy with the responses, O9Shaughnessy paid the full amount of ￡ 3,000 via bank transfer into the travel agent's account and then forgot about it until a month before the booking.",
+          "zh": "来自于西德纳母的卡拉·奥肖内西去年通过大量搜索来预定马略卡岛的别墅,作为家庭的夏日度假胜地。奥肖内西说：“我比对了网上的报价，最终找到了一家相对便宜的。”她通过网站给这家公司发送了邮件，询问了别墅与机场的距离以及当地餐馆的事宜。她说：“他们给出了可信的答案，都非常友善和专业。对于这种回复感到非常满意，奥肖内西通过银行汇款的方式向旅行社的账户支付了全额3,000英镑,并且直到预定日期前一个月才想起来此事。"
+        },
+        {
+          "label": "K",
+          "en": "\"I tried logging on to the website and couldn't,\" she recalls. \"I Googled the agent's name and there were lots of complaints about him being a fraudster. If only I'd Googled before but I never thought of it.\" Although she found another villa in time for their holiday, she admits she was much more cautious.\"I paid through a secure third-party site and had phone conversations with the agent. But I wasn't able to relax until we turned up and I had the keys.\"",
+          "zh": "“我尝试登录网站但登录不了，”她回忆说。“我在谷歌上搜索了代理人的名字，发现有很多人抱怨他是个骗子。要是我提前搜索一下相关信息就好了，但是我并没有想到这一点。”尽管她及时找到了另一家度假别墅，但她承认自己变得更加谨慎了。“我通过一个安全的第三方网站进行支付，并且和代理机构进行了电话沟通。但是直到拿到钥匙的那一刻，我才放松下来。”"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "Fraudsters often steal villa-booking information from authentic holiday websites.",
+          "answer": "C",
+          "evidenceQuote": "The fake websites have authentic-sounding names involving a mix of keywords, typically including the place name,\"summer\", \"villas\" or \"rentals\".",
+          "analysis": "【定位】由题干中的steal‘villa-booking information 和 authentic holiday websites 定位到文章 C)段倒数第二句。【精析】同义转述题。定位句提到，他们从合法的网站上大量剽窃，然后使用一个不同的网站名称。题干中的 steal对应定位句中的 rip off,题干中的 authentic holiday websites 对应定位句中的legitimate websites,故答案为 C)。",
+          "analysisStructured": {
+            "conclusion": "选 C：定位句提到，他们从合法的网站上大量剽窃，然后使用一个不同的网站名称。题干中的 steal对应定位句中的 rip off,题干中的 authentic holiday websites 对应定位句中的legitimate websites,故答案为 C)。",
+            "locate": "由题干中的steal‘villa-booking information 和 authentic holiday websites 定位到文章 C)段倒数第二句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "rip off",
+                "target": "steal",
+                "note": "同义替换"
+              },
+              {
+                "source": "legitimate websites",
+                "target": "authentic holiday websites",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "Fraudsters keep changing their bank accounts to avoid being tracked.",
+          "answer": "H",
+          "evidenceQuote": "Nick Cooper, the founder and co-owner of villa booking company Villa Plus, estimates his company has uncovered more than 200 fake villa websites over the past two years, and doesn't believe enough is being done.",
+          "analysis": "【定位】由题干中的 changing their bank accounts定位到文章H)段最后一句。【精析】同义转述题。定位句提到，一旦一个银行账户被举报，他们就会使用另外一个。题干中的changing their bank accounts 是对定位句中 use another 的同义转述,故 答案为H)。",
+          "analysisStructured": {
+            "conclusion": "选 H：定位句提到，一旦一个银行账户被举报，他们就会使用另外一个。题干中的changing their bank accounts 是对定位句中 use another 的同义转述,故 答案为H)。",
+            "locate": "由题干中的 changing their bank accounts定位到文章H)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "use another",
+                "target": "changing their bank accounts",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "It is suggested that people not going on the holiday might help detect website frauds.",
+          "answer": "E",
+          "evidenceQuote": "Also, speak to the person you're booking the villa with on a landline phone, as fraudsters tend to only use mobiles.^^ He also suggests asking someone not going on the holiday to have a look at the website.\"They might spot problems you don't spot.\" Another potential red flag is being asked to pay by bank transfer.",
+          "analysis": "【定位】由题干中的 people not going on the holiday和detect website frauds 定位到文章E)段第五、六句。【精析】细节辨认题。定位句提到,建议让不去度假的人看一下网站，他们也许能够发现你忽视的问题。题干中的 people not going on the holiday对应定位句中的 someone not going on the holiday,题干中的 detect website frauds 对应定位句中的spot problems，故 答案为E）。",
+          "analysisStructured": {
+            "conclusion": "选 E：定位句提到,建议让不去度假的人看一下网站，他们也许能够发现你忽视的问题。",
+            "locate": "由题干中的 people not going on the holiday和detect website frauds 定位到文章E)段第五、六句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "someone not going on the holiday",
+                "target": "people not going on the holiday",
+                "note": "同义替换"
+              },
+              {
+                "source": "spot problems",
+                "target": "detect website frauds",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "More and more British holidaymakers find the seaside villas they booked online actually nonexistent.",
+          "answer": "A",
+          "evidenceQuote": "For a growing number of people, however, their yearly break is turning into a nightmare as they find that the property they have paid thousands for does not exist and the website through which they booked it has disappeared.",
+          "analysis": "【定位】由题干中的British holidaymakers、seaside villas they booked 和 nonexistent 定位到/ F)文章 A)段。【精析】同义转述题。定位段提到，在冬天，越来越多的英国人的冬季假期逐渐变成一场梦,因为他们最终发现花费了几千元的房子其实并不存在，而他们预定假期的网站也早已消失不见。题干中的British holidaymakers指的是英国在冬季假期预定度假别墅的人。题干中的 seaside villas they booked 对应定位段中的 the property they have paid thousands for，题干中的nonexistent 对应定位段中的 does not exist,故答案为 A)。",
+          "analysisStructured": {
+            "conclusion": "选 A：定位段提到，在冬天，越来越多的英国人的冬季假期逐渐变成一场梦,因为他们最终发现花费了几千元的房子其实并不存在，而他们预定假期的网站也早已消失不见。题干中的British holidaymakers指的是英国在冬季假期预定度假别墅的人。",
+            "locate": "由题干中的British holidaymakers、seaside villas they booked 和 nonexistent 定位到/ F)文章 A)段。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "By checking an agent's name online before booking a villa, holidaymakers can avoid falling into traps.",
+          "answer": "K",
+          "evidenceQuote": "If only I'd Googled before but I never thought of it.\" Although she found another villa in time for their holiday, she admits she was much more cautious.\"I paid through a secure third-party site and had phone conversations with the agent.",
+          "analysis": "【定位】由题干中的 checking an agent's name online 和 checking an agent's name online 定位到文章 K)段第一至三句。【精析】细节归纳题。定位句是一个受害者的自述。她尝试登录网站但登录不了，她在谷歌上搜索了代理人的名字，发现有很多人抱怨他是个骗子。要是她提前搜索一下相关信息就好了，但是她并没有想到这一点。这说明提前在网站上搜索信息的必要性。题干是对定位句的归纳概括，故 答案为K)。",
+          "analysisStructured": {
+            "conclusion": "选 K：定位句是一个受害者的自述。她尝试登录网站但登录不了，她在谷歌上搜索了代理人的名字，发现有很多人抱怨他是个骗子。",
+            "locate": "由题干中的 checking an agent's name online 和 checking an agent's name online 定位到文章 K)段第一至三句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "Fraudsters are difficult to identify, according to an online safety expert.",
+          "answer": "F",
+          "evidenceQuote": "Little seems to be known about these fraudsters,\"There is no way to definitely know who they are,^^ says Neate.\"It could be anyone.",
+          "analysis": "【定位由题干中的Fraudsters、difficult to identify 和 an online safety expert 定位到文章F)段第一、二句。【精析】细节辨认题。定位句提到，尼特说，人们对这些骗子知之甚少，没有什么方法可以明确知晓他们是谁。题干中的 Fraudsters 在定位句中直接出现，题干中的difficult to identify对应定位句中的 no way to definitely know who they are,题干中的 an online safety expert 指的就是定位句中的Neate,故 答案为F）。",
+          "analysisStructured": {
+            "conclusion": "选 F：【定位由题干中的Fraudsters、difficult to identify 和 an online safety expert 定位到文章F)段第一、二句。【精析】细节辨认题。",
+            "locate": "文章 F) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "no way to definitely know who they are",
+                "target": "difficult to identify",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "Holidaymakers have been alerted to the frequent occurrence of online villa-booking frauds.",
+          "answer": "B",
+          "evidenceQuote": "In 2017 there were 1,632 cases of reported \"villa fraud (诈骗)\"，with victims losing an average of ￡ 2,052, according to Action Fraud, the national center for reporting such frauds.",
+          "analysis": "【定位】由题干中的holidaym akers,alerted to 和frequent occurrence定位到文章 B)段第一句。【精析】同义转述题。定位句提到，消费者们已经被警告要留意市场上潜在的诈骗风险，这种现象已经远不是个例。题干中的holidaym akers 对应定位句中的Consumers，题干中的 alerted to对应定位句中的warned to，题干中的 frequent occurrence对应定位句中的 far from uncommon，题干是对定位句的同义转述，故 答案为B)。",
+          "analysisStructured": {
+            "conclusion": "选 B：定位句提到，消费者们已经被警告要留意市场上潜在的诈骗风险，这种现象已经远不是个例。",
+            "locate": "由题干中的holidaym akers,alerted to 和frequent occurrence定位到文章 B)段第一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "Consumers",
+                "target": "holidaym akers",
+                "note": "同义替换"
+              },
+              {
+                "source": "warned to",
+                "target": "alerted to",
+                "note": "同义替换"
+              },
+              {
+                "source": "far from uncommon",
+                "target": "frequent occurrence",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "It is holidaymakers that can protect themselves from falling victim to frauds.",
+          "answer": "I",
+          "evidenceQuote": "For now the only way to stop fraudsters appears ultimately to lie in the hands of the consumer.",
+          "analysis": "【定位】由题干中的holidaym akers 和protect themselves from falling victim to frauds 定位到文章 I)段第一句。【精析】同义转述题。定位句提到,现如今，唯——个能够阻止诈骗者的方式似乎最终掌握在消费者手中。题干中的 holidaym akers对应定位句中的·consumer，题干中的 protect themselves from falling victim to frauds 对应定位句中的stop fraudsters，题干是对定位句的同义转述，故答案为 I)。",
+          "analysisStructured": {
+            "conclusion": "选 I：定位句提到,现如今，唯——个能够阻止诈骗者的方式似乎最终掌握在消费者手中。",
+            "locate": "由题干中的holidaym akers 和protect themselves from falling victim to frauds 定位到文章 I)段第一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "stop fraudsters",
+                "target": "protect themselves from falling victim to frauds",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "Holidaymakers are advised not to make payments by bank transfer.",
+          "answer": "E",
+          "evidenceQuote": "Also, speak to the person you're booking the villa with on a landline phone, as fraudsters tend to only use mobiles.^^ He also suggests asking someone not going on the holiday to have a look at the website.\"They might spot problems you don't spot.\" Another potential red flag is being asked to pay by bank transfer.",
+          "analysis": "【定位】由题干中的holidaym akers 和 not to make payments by bank transfer 定位到文章 E)段最后三句话。【精析】细节辨认题。定位句提到,另一个潜在的危险信号是被要求进行银行汇款。“问题在于当钱款离开你的账户，就会立刻进入到他们的账户，并且很难追踪。”巴莱克银行数据安全部门的负责人乔迪·吉尔伯特说：“我们通常推荐其他形式的支付方式，如信用卡。”定位句主要从专家·的角度，建议不要通过银行转账的方式支付，而是用其他方式，如信用卡。定位句与题干含义一致,故 答案为E)。",
+          "analysisStructured": {
+            "conclusion": "选 E：定位句提到,另一个潜在的危险信号是被要求进行银行汇款。“问题在于当钱款离开你的账户，就会立刻进入到他们的账户，并且很难追踪。",
+            "locate": "由题干中的holidaym akers 和 not to make payments by bank transfer 定位到文章 E)段最后三句话。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "Fraudsters advertise their villas at reasonable prices so as not to be suspected.",
+          "answer": "D",
+          "evidenceQuote": "Fraudsters target popular seaside destinations for British tourists visiting Spain where prices can soar if demand exceeds supply.",
+          "analysis": "I定位】由题干中的at reasonable prices和not to be suspected 定位到文章 D)段第二句。【精析】同义转述题。定位句提到，价格会被控制在合理的范围内，以免引起怀疑。题干中的at reasonable prices对应定位句中的Prices are kept within reasonable ranges,题干中的 not to be suspected 对应定位句中的 avoid arousing suspicion,题干是对定位句的同义转述，故 答案为D)。",
+          "analysisStructured": {
+            "conclusion": "选 D：I定位】由题干中的at reasonable prices和not to be suspected 定位到文章 D)段第二句。【精析】同义转述题。",
+            "locate": "文章 D) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "Prices are kept within reasonable ranges",
+                "target": "at reasonable prices",
+                "note": "同义替换"
+              },
+              {
+                "source": "avoid arousing suspicion",
+                "target": "not to be suspected",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage isfollowed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "Social media can be a powerful communication tool for employees, helping them to collaborate, share ideas and solve problems. Research has shown that 82% of employees think social media can improve work relationships and 60% believe it can support decision-making processes. These beliefs contribute to a majority of workers connecting with colleagues on social media, even during work hours.",
+            "Employers typically worry that social media is a productivity killer; more than half of U.S. employers reportedly block access to social media at work. In my research with 277 employees of a healthcare organization I found these concerns to be misguided. Social media doesn't reduce productivity nearly as much as it kills employee retention. In the first part of the study I surveyed the employees about why and how they used platforms like Facebook, Twitter, or Linkedln. Respondents were then asked about their work behaviors, including whether they felt motivated in their jobs and showed initiative at work. I found employees who engage in online social interactions with co-workers through social media blogs tend to be more motivated and come up with innovative ideas. But when employees interact with individuals outside the organization, they are less motivated and show less initiative.",
+            "In the second part of the study I found 76% of employees using social media for work took an interest in other organizations they found on social media. When I examined how respondents expressed openness to new careers and employers, I found that they engaged in some key activities including researching new organizations and making new work connections.",
+            "These findings present a dilemma for managers: employees using social media at work are more engaged and more productive, but they are also more likely to leave your company. Managers should implement solutions that neutralize the retention risk caused by social media.",
+            "They can create social media groups in which employees will be more likely to collaborate and less likely to share withdrawal intentions or discussions about external job opportunities. Managers can also use social media to directly reduce turnover (跳槽) intentions, by recognizing employees' accomplishments and giving visibility to employees' success stories."
+          ],
+          "paragraphsZh": [
+            "对于受雇者而言，社交媒体可以是一种有效的沟通工具，帮助他们互相协作、分享观点和解决问题。研究表明，82%的雇员认为社交媒体能够改善工作关系，60%的员工认为它能够辅助决策过程。这些观点导致大部分员工运用社交媒体与同事进行沟通,甚至在工作时间也是如此。",
+            "雇主们通常会担心社交媒体会变成生产力杀手；据报道，超过半数的美国雇主会在工作时间禁止使用社交媒体。在对于一家医疗保健机构的277名员工的研究中，我发现这种担心是错误的。社交媒体对于工作效率降低的影响还没有它对员工留存率低的影响大。在研究中的第一部分，我调查了雇员为什么以及如何使用诸如脸书、推特或领英等平台。然后向受访者询问他们的工作行为，包括他们在工作中是否有动力，并展现主动性。我发现那些通过社交媒体与同事进行在线社交互动的雇员往往更有动力，并能提出创新想法。但是，当他们与公司之外的个体进行沟通时，他们的积极性和主动性就会降低。",
+            "在研究的第二部分，我发现76%的使用社交媒体工作的员工会对他们在社交媒体上发现的其他公司感兴趣。当我调查这些受访者如何表达对于新职业和新雇主的接受度,我发现他们都曾经参与了诸如搜索新公司或是建立新的工作关系等关键性活动。",
+            "这些发现将管理者们置于两难境地：工作中使用社交媒体的员工会更投入、更高效，但是他们也更有可能离开你的公司。管理者们应该采取一些解决措施以抵消掉社交媒体带来的挽留风险。",
+            "他们可以创建社交媒体群，雇员在其中更有可能进行协作，而不太可能分享离职意向或是讨论外部的工作机会。管理者们也可以运用社交媒体通过认可员工的工作成果并宣传他们的成功故事的方式直接减少员工跳槽的意图。"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What does previous research about social media reveal?",
+              "options": {
+                "A": "Most employees think positively of it.",
+                "B": "It improves employees' work efficiency.",
+                "C": "It enables employees to form connections.",
+                "D": "Employees spend much of their work time on it."
+              },
+              "answer": "A",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的previous research定位到首段第二、三句。【精析】推理判断题。·定位句指出，研究表明，82%的雇员认为社交媒体能够改善工作关系，60%的员工认为它能够辅助决策过程。这些观点导致大部分员工运用社交媒体与同事进行沟通，甚至在工作时间也是如此。定位句中提到了社交媒体给工作带来的各种好处，可以看出员工们对此持积极的态度，故答案选A）。【（避错】定位句中提到社交媒体的好处包括：社交媒体能够改善工作关系，能够辅助决策过程，B)是作者下文的研究得出的结论，不是之前的研究发现，故排除。C)是根据第一段第二句中 social media can improve work relationships 和第四段最后一句中 making new work connections 设置的干扰，社交媒体与工作关系有关，但只是研究中的部分观点，不足以概括研究的结论，而第四段中的观点是作者研究中提出的，不是之前的研究发现，故排除。文中虽然提到员工们会在工作时间运用社交媒体进行工作沟通，但是表达积极的含义，D)的含义较为消极，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：·定位句指出，研究表明，82%的雇员认为社交媒体能够改善工作关系，60%的员工认为它能够辅助决策过程。这些观点导致大部分员工运用社交媒体与同事进行沟通，甚至在工作时间也是如此。",
+                "locate": "由题干中的previous research定位到首段第二、三句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What did the author's own research find about social media?",
+              "options": {
+                "A": "It influences employees' work negatively.",
+                "B": "It does much harm to employee loyalty.",
+                "C": "It kills employees' motivation for work.",
+                "D": "It affects employers' decision-making."
+              },
+              "answer": "B",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的 the author's own research 定位到第二段第二、三句。【精析】推理判断题。定位句指出,在对于一家医疗保健机构的277名员工的研究中，“我”发现这种担心是错误的。社交媒体对于工作效率降低的影响还没有它对员工留存率低的影响大。由此可知，社交媒体的使用会导致员工离职率的增加，员工的忠诚度会下降,故 答案为B)。（避错）由定位句可知，作者的研究结论显示了社交媒体对工作效率低的影响不及对留存率低的影响，并未提到其对工作、员工的工作动力和员工决策的影响,故排除A)、C)和D)。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句指出,在对于一家医疗保健机构的277名员工的研究中，“我”发现这种担心是错误的。社交媒体对于工作效率降低的影响还没有它对员工留存率低的影响大。",
+                "locate": "由题干中的 the author's own research 定位到第二段第二、三句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What did the author find in his study about the effect of online social interactions?",
+              "options": {
+                "A": "It differs from employee to employee.",
+                "B": "It tends to vary with the platform used.",
+                "C": "It has much to do with whom employees interact with.",
+                "D": "It is hard to measure when employees interact with outsiders."
+              },
+              "answer": "C",
+              "evidencePara": 3,
+              "analysis": "【定位由题干中的the effect of online social interactions定位到第三段第三、四句。【精析】细节辨认题。定位句指出，“我”发现那些通过社交媒体与同事进行在线社交互动的雇员往往更有动力，并能提出创新想法。但是，当他们与公司之外的个体进行沟通时，他们的积极性和主动性就会降低。由此可知，作者在研究中发现，员工们在使用社交媒体时，对于不同的沟通对象会呈现出不同的反应，故 答案为C)。【避错】文中没有对员工之间或平台之间进行比较，故排除A)和B)。第三段第四句提到员工与公司外部的个体进行沟通时，积极性和主动性会降低，下文也提到通过社交媒体与外部公司或个人建立联系，可能会导致员工离职，但是没有提到关于员工与外部关系的衡量问题，故排除D)。",
+              "analysisStructured": {
+                "conclusion": "选 C：【定位由题干中的the effect of online social interactions定位到第三段第三、四句。【精析】细节辨认题。",
+                "locate": "文章第 3 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "文中没有对员工之间或平台之间进行比较，故排除A)和B)"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "文中没有对员工之间或平台之间进行比较，故排除A)和B)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "第三段第四句提到员工与公司外部的个体进行沟通时，积极性和主动性会降低，下文也提到通过社交媒体与外部公司或个人建立联系，可能会导致员工离职，但是没有提到关于员工与外部关系的衡量问题，故排除D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What problem was found with employees using social media for work?",
+              "options": {
+                "A": "They seldom expressed their inner thoughts.",
+                "B": "Most of them explored new job opportunities.",
+                "C": "They were reluctant to collaborate with others.",
+                "D": "Many of them ended with lower productivity."
+              },
+              "answer": "B",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的 using social media for work定位到第四段第二句。【精析】细节辨认题。定位句提到，当“我”调查这些受访者如何表达对于新职业和新雇主的接受度：时，“我”发现他们都曾经参与了诸如搜索新公司或是建立新的工作关系等关键性活动。由此可知，在工作中使用社交媒体时，大部分员工都会探索新的工作机会，故 答案为B）。【避错】文中没有提到员工是否表达内心想法的问题，故排除·A）。第一段提到82%的雇员认为社交媒体能够改善工作关系，天部分员工运用社交媒体与同事进行沟通，甚至在工作时间也是如此，没有提到不愿意与他人协作，故排除C)。第一段最后一句指出，社交媒体对于工作效率降低的影响还没有它对员工留存率低的影响大，言外之意是对工作效率影响不大，故排除D)。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句提到，当“我”调查这些受访者如何表达对于新职业和新雇主的接受度：时，“我”发现他们都曾经参与了诸如搜索新公司或是建立新的工作关系等关键性活动。由此可知，在工作中使用社交媒体时，大部分员工都会探索新的工作机会，故 答案为B）。",
+                "locate": "由题干中的 using social media for work定位到第四段第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "文中没有提到员工是否表达内心想法的问题，故排除·A）。第一段提到82%的雇员认为社交媒体能够改善工作关系，天部分员工运用社交媒体与同事进行沟通，甚至在工作时间也是如此，没有提到不愿意与他人协作，故排除C)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "第一段最后一句指出，社交媒体对于工作效率降低的影响还没有它对员工留存率低的影响大，言外之意是对工作效率影响不大，故排除D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What does the author suggest managers do to neutralize the retention risk?",
+              "options": {
+                "A": "Give promotions to employees for their accomplishments.",
+                "B": "Create opportunities for employees to share success stories.",
+                "C": "Acknowledge employees' achievements through social media.",
+                "D": "Encourage employees to increase their visibility on social media."
+              },
+              "answer": "C",
+              "evidencePara": 5,
+              "analysis": "【定位】由题干中的 neutralize the retention risk定位到最后一段最后一句。【精析】细节辨认题。定位句指出，管理者们也可以运用社交媒体通过认可员工的工作成果并分享他们的成功故事的方式直接减少员工跳槽的意图。由此可知，作者建议管理者可以通过社交媒体认可员工的工作成果来降低离职风险，故答案为 C)。【避错】文中没有提及给员工晋升机会，故排除A)。B）是根据定位句中 giving visibility to employees'’success stories设置的干扰项，D)是根据定位句中的个别词汇visibility设置的干扰项，文中是指管理者通过社交媒体分享员工的成功故事，而非让员工自己分享成功故事，也没有提到让员工在社交媒体上增加曝光度，故排除B)和D。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句指出，管理者们也可以运用社交媒体通过认可员工的工作成果并分享他们的成功故事的方式直接减少员工跳槽的意图。由此可知，作者建议管理者可以通过社交媒体认可员工的工作成果来降低离职风险，故答案为 C)。",
+                "locate": "由题干中的 neutralize the retention risk定位到最后一段最后一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "文中没有提及给员工晋升机会，故排除A)"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "B）是根据定位句中 giving visibility to employees'’success stories设置的干扰项，D)是根据定位句中的个别词汇visibility设置的干扰项，文中是指管理者通过社交媒体分享员工的成功故事，而非让员工自己分享成功故事，也没有提到让员工在社交媒体上增加曝光度，故排除B)和D"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "B）是根据定位句中 giving visibility to employees'’success stories设置的干扰项，D)是根据定位句中的个别词汇visibility设置的干扰项，文中是指管理者通过社交媒体分享员工的成功故事，而非让员工自己分享成功故事，也没有提到让员工在社交媒体上增加曝光度，故排除B)和D"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "In the coming era of budget cuts to education, distance learning could become the norm.",
+            "The temptation for those in charge of education budgets to trade teachers for technology could be so strong that they ignore the disadvantages of distance learning. School facilities are expensive to build and maintain, and teachers are expensive to employ. Online classes do not require buildings and each class can host hundreds of people simultaneously, resulting in greater savings, thus increasing the temptation of distance education for those concerned more about budgets than learning. But moving away from a traditional classroom in which a living, breathing human being teaches and interacts with students daily would be a disaster. Physically attending school has hidden benefits: getting up every morning, interacting with peers, and building relationships with teachers are essential skills to cultivate in young people. Moreover, schools should be more than simple institutions of traditional learning. They are now places that provide meals. They are places where students receive counseling and other support.",
+            "Those policy-makers are often fascinated by the latest technology in education and its potential to \"transform\" education overnight. But online education does not allow a teacher to keep a struggling student after class and offer help. Educational videos may deliver academic content, but they are unable to make eye contact or assess a student's level of engagement. Distance education will never match the personal teaching in a traditional classroom. In their first 18 years of life, American children spend only 9% of their time in school. Yet teachers are expected to prepare them to be responsible citizens, cultivate their social skills, encourage successful time management, and enhance their capacity to flourish in an increasingly harsh labor market. Given these expectations, schools should not become permanently \"remote\".",
+            "The power of the classroom is rooted in the humanity of the people gathered in the same place, at the same time. Personal teaching is about teachers showing students a higher path, and about young people going through the process together. Technology, no matter how advanced, should simply be a tool of a good teacher."
+          ],
+          "paragraphsZh": [
+            "在即将到来的教育预算削减时代，远程教育可能会成为常态。",
+            "对那些负责教育预算的人来说，把教师换成技术的诱惑是如此强烈，以至于他们忽视了远程学习的缺点。学校设施的建造和维护成本高昂，教师的雇佣成本也很高。在线课程不需要教学楼，而且每一节课可同时容纳数百人，从而节省了更多的资金。因此，对那些更关心预算而不是学习的人来说，远程教育的诱惑增加了。但是，从一个有活生生的、会呼吸的人每天教学并与学生互动的传统课堂中脱离出来,将是一场灾难。去学校上课有潜在的好处：每天早上起床、与同龄人互动、和老师建立关系是年轻人需要培养的基本技能。此外，学校应该不仅仅是简单的传统学习机构。它们现在是提供饭食的地方。它们是学生接受辅导和其他方面帮助的地方。",
+            "这些政策制定者经常被最新的教育技术及其在一夜之间“彻底改变”教育的潜力所吸引。但在线教育无法让老师在课后留下一个学习困难的学生，并提供帮助。教育视频可以传递学术内容，但它们无法与学生进行眼神交流，也无法评估学生的投入程度。远程教育永远无法与传统课堂上的个人教学相匹敌。在美国儿童生命的前18年里，他们只有9%的时间在学校度过。然而,教师被期望将他们培养成负责任的公民，培养他们的社交技能，鼓励他们成功地管理时间，并增强他们在日益严峻的劳动力市场中蓬勃发展的能力。考虑到这些期望，学校不应该变得一直“远程”。",
+            "课堂的力量根源于在同一地点、同一时间聚集在一起的人们的人性。个人教学是老师向学生展示一条更高远的路径,是年轻人一起经历的过程。技术,无论多么先进,都应该只是一个好老师的工具。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What mainly accounts for the possibility that distance learning could become the norm?",
+              "options": {
+                "A": "Advances in education technology.",
+                "B": "Shrinking financial resources.",
+                "C": "Shortage of school facilities.",
+                "D": "Lack of qualified teachers."
+              },
+              "answer": "B",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的distance learning could become the norm 定位到第-段。B) 精析】推理判断题。第一段指出,在即将到来的教育预算削减时代，远程教育可能会成为常态。第二段前三句提到,远程学习可以节省建造和维护学校设施的成本以及人力成本，这对负责教育预算的人非常有吸引力。由此可见，远程学习可能成为常态的主要原因是教育预算的削减，即财政资源的缩水，故 答案为B）。【避错】第三段第一句提到，这些政策制定者经常被最新的教育技术及其在一夜之间“彻底改变”教育的潜力所吸引，但并不能由此推出教育技术的进步是远程教育可能成为常态的主要原因，由此可以排除A）。第二段第二句提到,学校设施的建造和维护成本高昂，教师的雇佣成本也很高，但并未提及学校设施不足和缺乏合格的教师，由此可以排除C)和D）。",
+              "analysisStructured": {
+                "conclusion": "正确答案为 B。",
+                "locate": "由题干中的distance learning could become the norm 定位到第-段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "第三段第一句提到，这些政策制定者经常被最新的教育技术及其在一夜之间“彻底改变”教育的潜力所吸引，但并不能由此推出教育技术的进步是远程教育可能成为常态的主要原因，由此可以排除A）"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "第二段第二句提到,学校设施的建造和维护成本高昂，教师的雇佣成本也很高，但并未提及学校设施不足和缺乏合格的教师，由此可以排除C)和D）"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "第二段第二句提到,学校设施的建造和维护成本高昂，教师的雇佣成本也很高，但并未提及学校设施不足和缺乏合格的教师，由此可以排除C)和D）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What does the author say is one possible benefit of students attending school physically?",
+              "options": {
+                "A": "Developing the habit of getting up early.",
+                "B": "Eating nutritionally well-balanced meals.",
+                "C": "Growing into living and breathing human beings.",
+                "D": "Cultivating relationships with peers and teachers."
+              },
+              "answer": "D",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的 benefit 和 attending school physically定位到第二段倒数第四句。【精析】细节辨认题。定位句提到，去学校上课有潜在的好处：每天早上起床、与同龄人互动、和老师建立关系，由此可知，去学校上课能培养与同龄人和老师的关系，故 答案为D)。【避错】定位句提到，去学校上课的一个潜在好处是可以让学生每天早上起床,并不能由此推出去学校上课可以让学生养成早起的习惯，A)是过度推断，,故排除。第二段倒数第二句提到，学校现在是提供饭食的地方，但没有说学生去学校上课可以吃到营养均衡的食物，B)的表述错误，故排除。第二段第四句提到，在传统课堂中，有活生生的、会呼吸的人每天教学并与学生互动，但不能由此推出学生去学校上课的好处是可以成长为活生生的人，故排除C)。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句提到，去学校上课有潜在的好处：每天早上起床、与同龄人互动、和老师建立关系，由此可知，去学校上课能培养与同龄人和老师的关系，故 答案为D)。",
+                "locate": "由题干中的 benefit 和 attending school physically定位到第二段倒数第四句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "第二段第四句提到，在传统课堂中，有活生生的、会呼吸的人每天教学并与学生互动，但不能由此推出学生去学校上课的好处是可以成长为活生生的人，故排除C)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What does the author think of the latest technology in education?",
+              "options": {
+                "A": "It may have potential disadvantages.",
+                "B": "It may render many teachersjobless.",
+                "C": "It may add to students' financial burden.",
+                "D": "It may revolutionize classroom teaching."
+              },
+              "answer": "A",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的 the latest technology in education定位到第三段。A）精析》推理判断题。定位段第二至四句指出在线教育无法让老师在课后留下一个学习困难的学生，并提供帮助。教育视频可以传递学术内容，但无法与学生进行眼神交流，也无法评估学生的投入程度，远程教育永远无法与传统课堂上的个人教学相匹敌。由此可见，作者认为最新的教育技术也存在潜在的缺点和不足,故答案为 A)。：【避错】文中没有提到最新的教育技术会导致许多教师失业的问题,故排除B)。C)是由第二段中的 education budgets 和 expensive 设置的干扰，但文中是指整体的教育预算和学校设施的建造和维护成本高昂，没有提到学生个人的经济负担问题,故排除C)。第三段第一句提到，这些政策制定者经常被最新的教育技术及其在一夜之间“彻底改变”教育的潜力所吸引。但文章中的transform加了引号，暗示作者并不认为最新的教育技术可以在一夜之间彻底改变教育，故排除D)，另外,D)的表述与文章的主旨“远程教育技术无论多么先进，都无法取代传统课堂”相悸，也可由此排除。",
+              "analysisStructured": {
+                "conclusion": "正确答案为 A。",
+                "locate": "由题干中的 the latest technology in education定位到第三段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "文中没有提到最新的教育技术会导致许多教师失业的问题,故排除B)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "C)是由第二段中的 education budgets 和 expensive 设置的干扰，但文中是指整体的教育预算和学校设施的建造和维护成本高昂，没有提到学生个人的经济负担问题,故排除C)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "第三段第一句提到，这些政策制定者经常被最新的教育技术及其在一夜之间“彻底改变”教育的潜力所吸引。但文章中的transform加了引号，暗示作者并不认为最新的教育技术可以在一夜之间彻底改变教育，故排除D)，另外,D)的表述与文章的主旨“远程教育技术无论多么先进，都无法取代传统课堂”相悸，也可由此排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What does the author say teachers are expected to do?",
+              "options": {
+                "A": "Enhance students' leadership capacity.",
+                "B": "Elevate students to managerial positions.",
+                "C": "Enable students to adapt to the changes in life.",
+                "D": "Prepare students to be competitive in the future."
+              },
+              "answer": "D",
+              "evidencePara": 3,
+              "analysis": "【定位】Y由题干中的 teachers are expected to do定位到第三段倒数第二句。【精析】推理判断题。定位句提到，教师被期望将学生培养成负责任的公民，培养他们的社交技能，鼓励他们成功地管理时间，并增强他们在日益严峻的劳动力市场中蓬勃发展的能力。由此可见，教师应当培养学生在未来的竞争力，故 答案为D)。【避错】由定位句可知，教师被期望将学生培养成负责任的公民，培养他们的社交技能，鼓励他们成功地管理时间，并未提到教师应该提高学生的领导能力，也未提及教师要将学生提升到管理职位，A)和B)是对定位句意思的曲解，均可排除。C)是根据定位句中的increasingly harsh设置的干扰项，干扰性较强，考生容易误选，但要记住阅读理解是根据原文内容的合理推断，文章并未提及让学生适应生活的变化的问题，只是说学生需要为日益严峻的竞争力市场做好准备，故排除C）。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句提到，教师被期望将学生培养成负责任的公民，培养他们的社交技能，鼓励他们成功地管理时间，并增强他们在日益严峻的劳动力市场中蓬勃发展的能力。由此可见，教师应当培养学生在未来的竞争力，故 答案为D)。",
+                "locate": "Y由题干中的 teachers are expected to do定位到第三段倒数第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "C)是根据定位句中的increasingly harsh设置的干扰项，干扰性较强，考生容易误选，但要记住阅读理解是根据原文内容的合理推断，文章并未提及让学生适应生活的变化的问题，只是说学生需要为日益严峻的竞争力市场做好准备，故排除C）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 55,
+              "stem": "Why couldn't technology replace a good teacher?",
+              "options": {
+                "A": "It lacks humanity.",
+                "B": "It is still immature.",
+                "C": "It cannot track students' growth.",
+                "D": "It cannot cater to personal needs."
+              },
+              "answer": "A",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的technology和a good teacher定位到最后一段。【精析】推理判断题。定位段指出，课堂的力量根源于在同——地点、同一时间聚集在一起的人们的人性。技术无论多么先进，都应该只是一个好老师的工具。由此可见，技术不能取代一个好老师是因为技术缺少人性，A)中的humanity对应定位段第一句中的humanity，故 答案为A）。【避错】文章没有提及技术还不成熟、无法跟踪学生的成长和满足个人需要的问题，故排除B）、C）、D)三项。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位段指出，课堂的力量根源于在同——地点、同一时间聚集在一起的人们的人性。技术无论多么先进，都应该只是一个好老师的工具。",
+                "locate": "由题干中的technology和a good teacher定位到最后一段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "文章没有提及技术还不成熟、无法跟踪学生的成长和满足个人需要的问题，故排除B）、C）、D)三项"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "文章没有提及技术还不成熟、无法跟踪学生的成长和满足个人需要的问题，故排除B）、C）、D)三项"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "文章没有提及技术还不成熟、无法跟踪学生的成长和满足个人需要的问题，故排除B）、C）、D)三项"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For thispart, you are allowed 30 minutes to translate a passagefrom Chinese into English. You shouldwrite your answer on Answer Sheet 2.",
+    "sourceZh": "从前有个人养了一群羊。一天早上他准备出去放羊，发现少了一只。他仔细一看，看到羊栏 (she叩fo ld )上有个窟窿。显然，夜间有狼钻进羊圈叼走了羊。邻居劝他修羊栏，可是他不听。第二天，他发现狼又通过窟窿叼走一只羊。他想起邻居的话，就赶快堵上窟窿，把羊栏补好。此后，他的羊再也没有被狼叼走。故事告诉我们:出了问题及时补救，可以防止蒙受更大损失。",
+    "referenceEn": "There was once a man that one sheep was missing. hole inthes sheepfold. at night. The next day, he found stolen by the wolf through the sheepfold. plugging up the hole. From again. This story tells us that we can prevent bigger losses by",
+    "keyPhrases": [
+      "牧羊人 shepherd",
+      "吃掉,吞食 devour",
+      "闯人 break into",
+      "放牧 graze",
+      "纠正,更正 put right",
+      "羊圈 fold",
+      "犯错误 make mistakes"
+    ],
+    "analysis": "1.第一句可以选用 There was once...结构翻译,即“There was once a manwho kept a flock of sheep. who kept a flock of sheep.”。注意这里要用 who 或 that引导定语从句,不One morning, he was about to 能把关系代词省略,否则就会出现 there be 句式中常见的两个谓语动词的herd them when he noticed 错误。2.第二句可以用 sb.was/were about to do.·when sb.did...这一句型来翻Upon examination, he found a 译;“少了一只”可以翻译为 one sheep was missing/lost/gone。3.第三句中，“仔细一看”可以翻译为介词短语Upon examination,也可以把Obviously, it was a wolf that “仔细一看”翻译为 took a close look，与后面的动词“看到”构成并列谓语；got in and took the sheep away “羊栏上有个窟窒”可以翻译为 a hole in the sheep fold,注意介词要用 in。4.第四句中，“显然”除了用副词翻译以外，还可以用It was obvious/evident/His neighbor advised him apparent/clear that...句型来翻译;“夜间有狼钻进羊圈叼走了羊\"选用强调to fix the sheep fold, but he 结构 It was...that...来翻译,这样更能突出“狼”是羊失踪的罪魁祸首,也didn't listen. 使句式富于变化。5.第五句中“可是”一词表明前后句之间存在转折关系，可以用but 或者that another sheep had been although来连接引导前后分句；“修羊栏”可以翻译为fix/repair/mend theneighbor's words and hurried 示,也可以用主动语态翻译，即 the wolf had stolen another sheep through to mend the sheep fold by the hole，注意时态最好用过去完成时。7．翻译第七句时,可在句子开头处增加 Then 或 At that time,来使译文更为流then on, no sheep was lost ever 畅;本句动词较多，可以选取其中一个或两个作为谓语动词。通过分析可when something goes wrong, 用介词+动名词形式引出作方式状语。8．翻译第八句时，可以按照汉语语序，选用被动语态进行顺译；“再也没有”可doing something about it in 以翻译为 no..ever again,ever加强语气。"
+  }
+}

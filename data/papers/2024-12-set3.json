@@ -1,0 +1,1851 @@
+{
+  "id": "2024-12-set3",
+  "title": "2024年12月英语四级真题（第3套）",
+  "year": 2024,
+  "month": 12,
+  "set": 3,
+  "audioPath": "audio/2024-12-set1.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "Suppose the university newspaper is inviting submissions from the students for its coining edition on how the students can contribute to a green campus. You are now to write an essay for submission. You will have 30 minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "Creating a green campus is not just an environmental initiative but a i collective responsibility that every student should embrace.I As the future generation, we have a unique opportunity to foster sustainable practices within our university community.\n\nStudents can contribute to a green campus by adopting simple yet impactful habits. We can minimize waste by using reusable items, such as water bottles and shopping bags, and properly disposing of recyclables.\n\nAdditionally, participating in campus clean-up events and tree planting drives can enhance our physical environment.\n\nEducational efforts are also crucial. By spreading environmental awareness through workshops, social media, and peer-to-peer discussions, we can inspire others to adopt eco-friendly behaviors. Moreover, advocating for healthy green diet in cafeterias and encouraging the use of public transportation or cycling can further reduce our carbon footprint.\n\nIn essence, our collective actions can significantly contribute to:a greener, healthier campus. Let us take proactive steps today for a sustainable tomorrow.",
+    "sampleTranslation": "是一项环保举措，也是每个学生都应承担的责任。会在校园践行环保。面：通过养成简单而有影响力的习惯来为绿色校园做出贡献。的习惯来践行环保。加强环保教育。他人采取环保行为。以为绿色校园做出贡献。\n\n创建绿色校园不仅是一项环保举措，也是每个学生都应该承担的集体责任。作为下一代，我们拥有在大学校园内促进可持续发展实践的独特机会。\n\n学生可以通过养成简单而有影响力的习惯来为绿色校园做出贡献。我们可以通过使用诸如水瓶、购物袋之类可重复使用的物品，并妥善处理可回收物来减少废弃物。此外，参加校园清洁活动和植树活动可以改善我们的自然环境。\n\n教育方面的努力同样至关重要。通过举办研讨会、利用社交媒体以及开展同龄人之间的讨论来传播环保意识，我们能够激励他人采取环保行为。此外，在自助餐厅倡导健康绿色饮食，以及鼓励使用公共交通或骑自行车，可以进一步减少我们的碳足迹。\n\n从本质上讲，我们的集体行动可以为建设一个更绿色、更健康的校园做出重大贡献。让我们今天采取积极措施，创造一个可持续的明天。本套讲解视频中，老师教你如何写好环保类话题作文的写作技巧，为你呈现长篇阅读的信息匹配的技巧，给你带来四步",
+    "scoringPoints": [
+      "作文要求考生假设大学校报正在为其下一期内容向学生征集稿件，稿件主题是关于学生如何为绿色校园做出自己的贡献",
+      "考生应就这一主题写一篇文章进行投稿",
+      "关于建设绿色校园，考生可以从改变自身生活方式和加强环保教育两个方面提出自己的建议"
+    ],
+    "usefulExpressions": [
+      "environmental initiative 环保举措",
+      "collective responsibility 集体责任",
+      "sustainable 可持续的",
+      "minimize 最小化",
+      "reusable 可重复使用的",
+      "dispose of 处置，处理 carbon footprint碳足迹",
+      "recyclable 可回收物品 inessence从本质上讲",
+      "workshop 研讨会 takeproactive steps采取积极措施",
+      "peer-to-peer discussions 同伴讨论",
+      "advocate for 倡导"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              210.1
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "The City of Fayetteville is making a special effort to recognize its bus drivers ahead of the newly proclaimed Transit Driver Appreciation Day happening Saturday. As part of the event, the city is celebrating its longest-serving driver on the force. That driver is Sherry Christian. Christian has been a driver for 25 years. The Fayetteville native believes driving a school bus allows her to give back to her community. She says that the best part of the job is watching the children who ride her bus grow up.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Transit Driver Appreciation Day has been celebrated across the country as far back as 2009. However, this week, the City of Fayetteville issued a proclamation for the day to take place March 18th. Officials said they want bus drivers to know how important they are to Fayetteville, serving almost 1.6 million riders a year.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What do welearn about SherryChristian?",
+                "options": {
+                  "A": "She is making a special effort to be recognized.",
+                  "B": "She has been living in Fayetteville fbr 25 years.",
+                  "C": "She has been driving a school bus ever since 2009.",
+                  "D": "She is the longest-serving bus driver in Fayetteville."
+                },
+                "answer": "D",
+                "analysis": "新闻开头提到，费耶特维尔市在“公交司机感恩日”到来之前，特意组织了一场公交司机表彰活动。作为活动的一部分，该市将表彰在职时间最长的司机。这位司机是谢丽·克里斯蒂安。由此可知，选项D为正确答案。新闻中提到，谢丽·克里斯蒂安已经当了25年的司机，是本地人，但并没有提到她在费耶特维尔2 四级 2024.12 [第一套)生活了多少年，故【避错】排除选项B。选项C是利用新闻细节信息as far back as 2009设置的干扰项，新闻说的是早在2009年，全国各地就开始庆祝“公交司机感恩日”，而非谢丽·克里斯蒂安从2009年开始开校车，故排除选项C。选项A新闻中未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻开头提到，费耶特维尔市在“公交司机感恩日”到来之前，特意组织了一场公交司机表彰活动。作为活动的一部分，该市将表彰在职时间最长的司机。",
+                  "locate": "听力原文开头",
+                  "stemZh": "我们了解到关于谢丽·克里斯蒂安的什么信息？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What did city officials of Fayetteville want bus drivers to be aware of?",
+                "options": {
+                  "A": "The importance of their service to the city.",
+                  "B": "The number of riders they serve in the city.",
+                  "C": "The new proclamation issued early this week.",
+                  "D": "The significance of the event to take place March 18."
+                },
+                "answer": "A",
+                "analysis": "D)3月18日活动的意义。新闻最后一句提到，费耶特维尔市的官员们表示，他们希望公交车司机知道他们对费耶特维尔有多么重要，这些司机每年为近160万名乘客提供服务。由此可知，选项A为正确答案。【避错】其余三项均是利用新闻细节信息设置的干扰项，与题干不符，均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：D)3月18日活动的意义。新闻最后一句提到，费耶特维尔市的官员们表示，他们希望公交车司机知道他们对费耶特维尔有多么重要，这些司机每年为近160万名乘客提供服务。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "费耶特维尔市的官员希望公交司机知道什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              210.1,
+              340.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "The Wilton School Board has proposed a 5.99% spending increase. If approved, it would be the largest jump in at least eight budget cycles. The 5.99% request more than doubles the highest previous year-over-year increase in the last eight years, which was 2.99% for the 2021-2022 school year. The biggest driver of the $91.8 million proposed budget remains teacher salaries. These account for 64% of the total request at $59 million. The $59 million is up from the $56.7 million budgeted for the current school year.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "There are some factors that could affect the budget moving forward. One of those is total enrollment. The district will have a total enrollment of 3,742 students. Almost all of these students will be in kindergarten through high school, but 66 will be in prekindergarten and other programs. This represents 47 fewer students than the current year. Fewer students mean less federal and state funding.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What does the news report say the Wilton School Board has done?",
+                "options": {
+                  "A": "Budgeted $56.7 million fbr the coming school year.",
+                  "B": "Requested to raise teachers5 67salaries by 3 percent.",
+                  "C": "Proposed a spending increase by 5.99 percent.",
+                  "D": "Kept raising funds fbr at least 8 budget cycles."
+                },
+                "answer": "C",
+                "analysis": "新闻开头就提到，威尔顿学校董事会提议增加5.99%的开支，故选项C正确。新闻中表示威尔顿学校本学年的预算金额为5670万美元，而非下一学年，故【避错】排除选项A。其余两个选项在新闻中没有依据，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻开头就提到，威尔顿学校董事会提议增加5.99%的开支，故选项C正确。新闻中表示威尔顿学校本学年的预算金额为5670万美元，而非下一学年，故",
+                  "locate": "听力原文开头",
+                  "stemZh": "新闻报道中提到威尔顿学校董事做了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What will a decline in the total enrollment lead to?",
+                "options": {
+                  "A": "Decrease in salaries fbr school administrators.",
+                  "B": "Reduction in federal and state funding.",
+                  "C": "Firing of less qualified faculty members.",
+                  "D": "Closing down of some less competitive schools."
+                },
+                "answer": "B",
+                "analysis": "新闻最后一句提到，学生人数的减少意味着联邦拨款和州拨款的减少，故选项B为正确答案。其余三个选项在新闻中均未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻最后一句提到，学生人数的减少意味着联邦拨款和州拨款的减少，故选项B为正确答案。其余三个选项在新闻中均未提及，可排除。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "总入学人数的减少将导致什么?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              340.5,
+              488.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A rare thundersnow event has taken place in Scotland. And alarmed locals contacted police, thinking they had heard bombs going off. The phenomenon happens when thunder and lightning mix with a heavy snowstorm-sometimes causing loud claps that can be confused with explosions.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "One person described it as a loud boom, similar to a plane crash. Another person was woken up in the middle of the night by what he thought was early construction work starting. The noise was powerful enough to shake buildings and set off car alarms. The police were flooded with many calls from the public. And they sent out a message asking people to remain calm. The police assured everyone that it was just thunder and lightning rather than some military exercise. The weather was the coldest it had been for the season, so people were warned to be careful when traveling outside. In particular, dangerous conditions such as icy roads or wet ground could cause difficulty for drivers. The rail service also announced potential disruptions to trains due to the deep snow. Some roads were also closed because of the severe weather.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  6,
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What do we learn about thundersnows from the report?",
+                "options": {
+                  "A": "They often take place in the Scottish highlands.",
+                  "B": "They usually happen in the middle of the night.",
+                  "C": "Their damage can be as serious as that of bombs.",
+                  "D": "Their loud claps can be confused with explosions."
+                },
+                "answer": "D",
+                "analysis": "解亲C)它们造成的破坏会和炸弹一样严重。D）它们的巨响可能与爆炸声相混淆。新闻开头提到，苏格兰发生了罕见的雷雪事件。惊慌失措的当地人以为听到了炸弹的爆炸声，于是报警了。当雷电与暴风雪交织在一起时，就会发生这种现象，有时会产生巨大的响声，让人误以为是爆炸声。由此可知，D为正确答案。新闻中虽提及雷雪产生的巨响威力足以让建筑物晃动，并触发汽车警报，但这并不等于它造成的破坏跟炸弹一样严重，故【避错】排除选项C。其余两项新闻中并未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：解亲C)它们造成的破坏会和炸弹一样严重。D）它们的巨响可能与爆炸声相混淆。",
+                  "locate": "听力原文开头",
+                  "stemZh": "关于雷雪，我们从新闻报道中了解到什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What did the police do when they received the local residents' phone calls?",
+                "options": {
+                  "A": "They sent out a message to calm them down.",
+                  "B": "They promised to stop the construction work. ； *",
+                  "C": "They told them the military exercise was over.",
+                  "D": "They set off to inspect the site of the plane crash."
+                },
+                "answer": "A",
+                "analysis": "新闻中提到，许多民众在听到巨响后报警，警方发出公告，让人们保持冷静，并向民众保证，这只是雷电现象，而不是什么军事演习，由此可知，选项A为正确答案，同时可【避错】排除选项C。其余两项新闻中并未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻中提到，许多民众在听到巨响后报警，警方发出公告，让人们保持冷静，并向民众保证，这只是雷电现象，而不是什么军事演习，由此可知，选项A为正确答案，同时可",
+                  "locate": "听力原文细节处",
+                  "stemZh": "警方接到当地居民的电话后做了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What were people advised to do when traveling outside?",
+                "options": {
+                  "A": "Keep warm.",
+                  "B": "Take caution.",
+                  "C": "Avoid driving.",
+                  "D": "Use rail service."
+                },
+                "answer": "B",
+                "analysis": "新闻最后提到，雷雪天气，气温极低，相关部门警告人们外出时要当心，故选项B为正确答案。选项C和【避错】选项D是利用新闻细节信息设置的干扰项，与新闻描述不符，故排除。选项A在新闻中并未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻最后提到，雷雪天气，气温极低，相关部门警告人们外出时要当心，故选项B为正确答案。选项C和",
+                  "locate": "听力原文细节处",
+                  "stemZh": "人们外出时被建议做什么?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear • 2024年12月四级真题(第一套)・ four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              488.8,
+              692.0
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "I'm going to the city centre to buy a new phone today",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Didn't you buy a new phone just two months ago?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "It was three months ago, and I already know what you're going to say. You're thinking I shouldn't replace my phone this soon.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "No, actually, I was wondering how you could possibly afford a new phone. But now that you mention it, I do think getting another phone so soon is wasteful, regardless of the cost.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Maybe you're right, but the thing is, everyone at the office has a nice, expensive phone, and I'm a little embarrassed by mine. I just got a credit card, so I thought I might as well buy a new phone.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "I don't think buying a phone on credit is a good idea. Look, you've only been working for five months now. People understand that you are a recent graduate, and I doubt anyone cares about your phone other than yourself. months. I'll be able to pay for the phone well before that period is over.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "I still think it's a bad idea to use a credit card for something you don't need. One of my colleagues bought a lot of things on credit during her first year of work, and it became a bad habit, and she accumulated a lot of debt",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Well, I can see how that might happen to someone, and I'm sure she regrets it, but I know it won't happen to me.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "What does the woman say she was actually wondering about?",
+                "options": {
+                  "A": "Why the man is so anxious to buy a new phone.",
+                  "B": "How the man could possibly afford a new phone.",
+                  "C": "How the man got into the habit of being wasteful.",
+                  "D": "Why the man is so fbnd of using his credit card."
+                },
+                "answer": "B",
+                "analysis": "在对话开头，男士以为女士要说他不应该这么快换手机，但是女士说自己实际上在想他怎么可能买得起部新手机，所以答案是B项。【避错】其他三项与对话内容不符，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：在对话开头，男士以为女士要说他不应该这么快换手机，但是女士说自己实际上在想他怎么可能买得起部新手机，所以答案是B项。",
+                  "locate": "听力原文开头",
+                  "stemZh": "女士说她实际上在好奇什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "Why is the man a little embarrassed by the phone he's using now?",
+                "options": {
+                  "A": "It is not in fashion any more.",
+                  "B": "It goes out of order frequently.",
+                  "C": "It is not as fancy as his colleagues5.",
+                  "D": "It lacks functions office work requires."
+                },
+                "answer": "C",
+                "analysis": "在对话中，男士提到办公室里每个人都有一部很不错、价格昂贵的手机，他对自己的手机有点难为情。由此可知，男士认为自己的手机比不上同事们的手机，没有同事们的手机那么好、那么贵，所以答案是C项。A、B、D三项在对话中没有相关信息，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：在对话中，男士提到办公室里每个人都有一部很不错、价格昂贵的手机，他对自己的手机有点难为情。由此可知，男士认为自己的手机比不上同事们的手机，没有同事们的手机那么好、那么贵，所以答案是C项。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "为什么男士对自己现在用的手机有点难为情？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "What does the man say about the credit card he just got?",
+                "options": {
+                  "A": "It enables him to buy a new phone at a more favorable price.",
+                  "B": "It is a special offer to recent college graduates working in offices.",
+                  "C": "It is available to office workers who have a good enough credit score.",
+                  "D": "It allows him to borrow money without paying interest for six months."
+                },
+                "answer": "D",
+                "analysis": "在对话中，男士提到刚办的这张信用卡有个很不错的优惠活动，六个月内不用付利息，所以答案是D项对话中并没有提及这张信用卡能够让他在买新手机时享受更优惠的价格，故【避错】排除A项；B项拼凑了对话中的几处信息，不符合对话内容，故排除；C项在原文中没有相关信息，也排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：在对话中，男士提到刚办的这张信用卡有个很不错的优惠活动，六个月内不用付利息，所以答案是D项对话中并没有提及这张信用卡能够让他在买新手机时享受更优惠的价格，故",
+                  "locate": "听力原文细节处",
+                  "stemZh": "关于他刚办的信用卡，男士说了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "排除A项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "与原文相反",
+                      "reason": "B项拼凑了对话中的几处信息，不符合对话内容，故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "干扰项",
+                      "reason": "C项在原文中没有相关信息，也排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "What do we learn about one of the woman's colleagues?",
+                "options": {
+                  "A": "She borrowed money to pay her debt.",
+                  "B": "She developed a habit of overspending.",
+                  "C": "She enjoys buying a lot of fancy things.",
+                  "D": "She regrets ignoring the woman? s advice."
+                },
+                "answer": "B",
+                "analysis": "解不C)她喜欢买很多昂贵的东西。D)她后悔忽视了女士的建议。在对话最后，女士提到她的一个同事在工作第一年用信用卡买了很多东西，结果就养成了坏习惯，累积了很多债务，故选B。【避错】A项在对话中没有相关信息，故排除。女士提到她的同事买了很多东西，但并没有说是昂贵的东西，故排除C项；对话中男士提及女士的那位女同事肯定后悔了，但这只是男士的猜测，而且对话并未提女士是否给那位女同事提建议，故D项也排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：解不C)她喜欢买很多昂贵的东西。D)她后悔忽视了女士的建议。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "关于女士的一位同事，我们了解到什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "A项在对话中没有相关信息，故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "干扰项",
+                      "reason": "女士提到她的同事买了很多东西，但并没有说是昂贵的东西，故排除C项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "片面/答非所问",
+                      "reason": "对话中男士提及女士的那位女同事肯定后悔了，但这只是男士的猜测，而且对话并未提女士是否给那位女同事提建议，故D项也排除"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              692.0,
+              901.8
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Welcome to The Morning Show. Our guest today is a popular blog writer and a major figure in the tiny home community. Welcome, Bob Jones.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Hi, Mary.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Hi, Bob. You're an advocate of the tiny home movement. A lot of people don't know about this movement. Can you tell our audience what it's about?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Well, it's mainly about increasing home ownership and protecting the environment.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Of course, those are great goals. But I've seen your blog, and you write about houses that are as small as 20 square meters. That's not a realistic size for families.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "I do talk about very small homes, but there's no set definition of a tiny home. And other people include homes that are much larger, say, 60 square meters. And you'd be surprised many families of four are happy living in houses that are under 30 square meters.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "But I think most of us want spacious homes. The average new house in this area is 150 square meters. And that's what people dream of owning.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Yes, but I think that dream needs to change, considering the cost of housing.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Absolutely. Many people who can only afford to rent a large home are able to buy a tiny home. In this city, the average home costs $200,000, and a tiny home costs just $50,000.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Those are huge savings.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "So, tiny homes might not be for everyone, but they're a good option for many.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "You mentioned the environment earlier. How does this benefit the planet?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Well, if people have smaller homes, they use less land and fewer resources to build them.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "What does the tiny home movement mainly advocate?",
+                "options": {
+                  "A": "Blog writing and natural resources saving.",
+                  "B": "Joint efforts to improve the local community.",
+                  "C": "Audience participation in The Morning Show.",
+                  "D": "Home ownership and environmental protection."
+                },
+                "answer": "D",
+                "analysis": "解？C)观众参与《早间秀》。D）自有住房率以及环境保护。在对话开头，女士告诉男士很多人不了解小户型住宅运动，所以请他告知观众这项运动是关于什么的，男士回答说这项运动主要是关于增加自有住房率以及环境保护的，所以答案是D项。A、B两项对话中没有提到，故排除；C项是利用对话细节设置的干扰项，故也排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：解？C)观众参与《早间秀》。",
+                  "locate": "听力原文开头",
+                  "stemZh": "小户型住宅运动主要侣导什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What does the woman say about houses as small as 20 square meters?",
+                "options": {
+                  "A": "Not a realistic size for families.",
+                  "B": "Not welcomed by most Americans.",
+                  "C": "Only fit fbr families of four or less.",
+                  "D": "Only suitable fbr renting to the poor."
+                },
+                "answer": "A",
+                "analysis": "在对话中，女士提到她看过男士的博客，他所写的那些房子面积小到只有20平方米，然后她评价道，对于很多家庭来说，这样的面积并不现实，所以答案是A项。虽然对话中女士提到大多数人想要宽的房子，但不能由此推出面积小至20平方米的房子不受大多数美国人欢迎，B项过度推断，故排除；对话中男士提到很多四口之家住在不到30平方米的房子里也过得很开心，但是女士对此并没有作任何评价，故【避错】排除C项；D项对话中没有相关信息，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：在对话中，女士提到她看过男士的博客，他所写的那些房子面积小到只有20平方米，然后她评价道，对于很多家庭来说，这样的面积并不现实，所以答案是A项。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "关于面积小至20平方米的房子，女士说了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "C",
+                      "tag": "干扰项",
+                      "reason": "排除C项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "D项对话中没有相关信息，故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "What does the man think about the dream of owning a 150-square-meter house?",
+                "options": {
+                  "A": "It should be changed.",
+                  "B": "It isn't easy to realize.",
+                  "C": "It will come true sooner or later.",
+                  "D": "It doesn't appeal to average families."
+                },
+                "answer": "A",
+                "analysis": "在对话中，女士提到150平方米的房子才是人们梦想拥有的房子，男士对此的评价是，考虑到住房成本，这个梦想需要改变了，所以答案是A项。【避错】其他三项对话中没有相关信息，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：在对话中，女士提到150平方米的房子才是人们梦想拥有的房子，男士对此的评价是，考虑到住房成本，这个梦想需要改变了，所以答案是A项。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "男士对拥有150平方米房子的梦想有什么看法？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What does the man say about tiny homes?",
+                "options": {
+                  "A": "They help to lower housing prices.",
+                  "B": "They help to save up for larger houses.",
+                  "C": "They are a good choice for many people.",
+                  "D": "They are vital to reducing waste worldwide."
+                },
+                "answer": "C",
+                "analysis": "在对话中，男士总结道小户型住宅可能并不适合所有人，但对很多人来说是个不错的选择，所以答案是C项。虽然男士提到小户型住宅对环境有益处，即建造时使用更少的土地和资源，但并没有强调其对减少全球浪费至关重要，对此没有相关的明确表述，故【避错】排除D项；A、B两项对话中没有相关信息，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：在对话中，男士总结道小户型住宅可能并不适合所有人，但对很多人来说是个不错的选择，所以答案是C项。虽然男士提到小户型住宅对环境有益处，即建造时使用更少的土地和资源，但并没有强调其对减少全球浪费至关重要，对此没有相关的明确表述，故",
+                  "locate": "听力原文细节处",
+                  "stemZh": "关于小户型住宅，男士说了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "A、B两项对话中没有相关信息，故均排除"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "A、B两项对话中没有相关信息，故均排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "排除D项"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              901.8,
+              1123.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Kids need time every day to run, jump, stretch and play. These experiences have been shown to build children's confidence and pleasure in physical activities, develop their motor skills, and even improve emotional well-being. To begin with, children seem to have a natural desire to overcome challenges and take risks. Taking healthy risks through physical movement builds children's confidence and ability to solve problems and persist through frustration. Secondly, movement activities build children's big body skills such as coordination and balance, as well as the fine motor skills they need for tasks like writing, tying their shoes, or throwing and catching a ball. Thirdly, according to the American Psychological Association, regular physical activity (and especially outdoor activity) reduces children's stress and depression, and improves their ability to focus and learn. Regular exercise can significantly improve self-regulation and decrease disciplinary consequences for negative behavior. Physical activity provides a positive outlet for frustration, anxiety, or anger and can become a healthy coping skill throughout life. Finally, we know that physical activity is important for our physical and mental health, and cultivating the habit of physical activity starts early. Children are more likely to develop a lifelong love of physical activity from frequent positive early experiences. Not every child enjoys competitive sports or playing with balls and that's OK. There are plenty of other options such as imaginative play, non-competitive games, and gardening or nature experiences.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What do children seem to have a natural desire to do?",
+                "options": {
+                  "A": "Play outdoors and enjoy themselves.",
+                  "B": "Beat challenges and take risks.",
+                  "C": "Take care of their well-being.",
+                  "D": "Grow up strong and healthy."
+                },
+                "answer": "B",
+                "analysis": "文章中提到，首先，孩子们似乎天生就有克服挑战、冒险的欲望。B项与文章内容一致，故为答案。【避错】其余三项的内容是否是孩子们天生就渴望做的事，文章中未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：文章中提到，首先，孩子们似乎天生就有克服挑战、冒险的欲望。B项与文章内容一致，故为答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "孩子们似乎天生就渴望做什么?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "According to the American Psychological Association, what does regular physical activity do to children?",
+                "options": {
+                  "A": "Enable them to develop their motor skills.",
+                  "B": "Help them to conceal their frustration.",
+                  "C": "Reduce their stress and depression.",
+                  "D": "Prevent them from feeling lonely."
+                },
+                "answer": "C",
+                "analysis": "文章中提到，根据美国心理协会的研究，经常进行体育活动（尤其是户外活动）能够减轻孩子们的压力和抑郁情绪。C项与文章内容一致，故为答案。A项文中虽提及，但未提及是美国心理协会的说法，故排除。文中并未提及掩饰情绪和防止儿童感到孤独的内容，故【避错】排除B、D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：文章中提到，根据美国心理协会的研究，经常进行体育活动（尤其是户外活动）能够减轻孩子们的压力和抑郁情绪。C项与文章内容一致，故为答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "根据美国心理协会的说法，规律的体育活动对孩子们有什么作用？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "排除B、D"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "排除B、D"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What does the passage say about cultivating the habit of physical activity?",
+                "options": {
+                  "A": "It begins early.",
+                  "B": "It proves demanding.",
+                  "C": "It calls for lifelong efforts.",
+                  "D": "It lies in nature experiences. • 2024年12月四级真题(第一套)•"
+                },
+                "answer": "A",
+                "analysis": "文章中提到，我们都知道体育活动对我们的身心健康十分重要，而培养体育活动的习惯开始得很早。孩子们更有可能从频繁的积极早期体验中养成终身热爱体育活动的习惯。A项与文章内容一致，故为答案。B项文中未提及，故排除。文中并未提及终身努力的内容，故【避错】排除C。D项中亲近自然的体验文中虽提及，但这说的是当孩子们不喜欢竞技运动或球类游戏时可以选择的其他活动之一，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：文章中提到，我们都知道体育活动对我们的身心健康十分重要，而培养体育活动的习惯开始得很早。孩子们更有可能从频繁的积极早期体验中养成终身热爱体育活动的习惯。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "关于培养体育活动的习惯，文章说了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "C",
+                      "tag": "干扰项",
+                      "reason": "排除C"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "D项中亲近自然的体验文中虽提及，但这说的是当孩子们不喜欢竞技运动或球类游戏时可以选择的其他活动之一，故排除"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1123.5,
+              1299.1
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A new study finds that job seekers are even willing to explore jobs with lower salaries when companies are more diverse. It finds that sharing information about diversity makes job postings more attractive to job seekers, even when pay is lower.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "To conduct the study, the team partnered with an online job listings platform which emails postings relevant to individuals and their job search criteria. For the course of the 11-week study, the platform emailed job listings to some 180,000 users placed in one of two conditions. In the baseline condition, participants saw emails in the normal format, with no information on diversity; in the diversity condition, participants saw a diversity score for each listing: information about the race, gender, education, and language skills of a company's workforce compared to others in the same sector and location. Information was then gathered on whether the email was opened, and which job listings were clicked on by each user.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  20
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Participants in the diversity condition tended to click on job listings from companies with slightly higher diversity scores than those in the baseline condition: that is, participants seemed to be paying attention to information about diversity, and using this when deciding whether to click on the listing. And the team also found that participants were willing to look at listings with lower salaries if they came from companies with a higher diversity score.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "When are job seekers willing to explore jobs with lower salaries, according to a new study?",
+                "options": {
+                  "A": "When companies share their information online.",
+                  "B": "When their job search criteria are met fully.",
+                  "C": "When companies embrace greater diversity",
+                  "D": "When they find job postings visually attractive."
+                },
+                "answer": "C",
+                "analysis": "文章开头就提到，一项新研究发现，当企业更加多元化时，求职者甚至愿意考虑薪资较低的工作。C项与文章内容一致，故为正确答案。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：文章开头就提到，一项新研究发现，当企业更加多元化时，求职者甚至愿意考虑薪资较低的工作。C项与文章内容一致，故为正确答案。",
+                  "locate": "听力原文开头",
+                  "stemZh": "根据一项新的研究，求职者在什么时候愿意去考虑薪资较低的工作？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What did participants see in the baseline condition of the study?",
+                "options": {
+                  "A": "Emails in the normal format.",
+                  "B": "Major companies in one location.",
+                  "C": "All companies in the same sector.",
+                  "D": "Various aspects of a company, s workforce."
+                },
+                "answer": "A",
+                "analysis": "文章中提到，在基准条件组中，参与者看到的是常规格式的邮件，邮件中没有关于多元化的信息。A项与文章内容一致，故为正确答案。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：文章中提到，在基准条件组中，参与者看到的是常规格式的邮件，邮件中没有关于多元化的信息。A项与文章内容一致，故为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "在这项研究的基准条件组中，参与者看到了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What does the passage say participants seem to be paying attention to?",
+                "options": {
+                  "A": "Job security.",
+                  "B": "Potential pay raises.",
+                  "C": "Minimum base salary.",
+                  "D": "Information about diversity."
+                },
+                "answer": "D",
+                "analysis": "文章中提到，参与者似乎更关注多元化方面的信息，并以此决定是否点击招聘信息。D项与文章内容一致，故为正确答案。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：文章中提到，参与者似乎更关注多元化方面的信息，并以此决定是否点击招聘信息。D项与文章内容一致，故为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "文章中提到参与者似乎在关注什么呢?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1299.1,
+              1501.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A new study from Oregon State University found that dogs tend to match their behavior with the children in their family. The findings are important because there is a growing body of evidence that dogs can help children in many ways. These include helping with social development, increasing physical activity, managing anxiety or serving as a source of attachment in the face of changing family structures.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Yet, very little research has focused on how dogs perceive and socially engage with children. \"The great news is that this study suggests dogs are paying a lot of attention to the kids that they live with,' said Monique Udell, the lead author of the study. \"One interesting thing we have observed is that dogs are matching children's behavior, but less frequently than what we have seen between dogs and adults. This suggests that while dogs may view children as social companions, there are also some differences that we need to understand better.\" While research has found dogs can have a lot of positive impacts on a child's life, there are also risks associated with the dog-child relationship. For example, other studies have found dogs are more likely to bite children versus adults. \"We still have a lot to learn about the dog-child relationship,\" Udell said. \"But research does show that kids are very capable of training dogs.\"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  24,
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What does the passage say about the findings of a new study from Oregon State University?",
+                "options": {
+                  "A": "Positive.",
+                  "B": "Original.",
+                  "C": "Important.",
+                  "D": "Surprising."
+                },
+                "answer": "C",
+                "analysis": "8 四级 2024.12 [第一套]C) 重要的。 D)令人惊的。文章开头提到，俄勒冈州立大学的一项新研究发现，狗往往会使其行为与家中孩子的行为相匹配。这些发现很重要。C项与文章内容一致，故为正确答案。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：8 四级 2024.12 [第一套]C) 重要的。D)令人惊的。",
+                  "locate": "听力原文开头",
+                  "stemZh": "文章怎么评价俄勒冈州立大学一项新研究的发现?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What does a growing body of evidence show according to the passage?",
+                "options": {
+                  "A": "Dogs match their behavior with kids as much as with adults.",
+                  "B": "Kids and adults alike find in dogs a source of attachment.",
+                  "C": "Kids' attitude to dogs is influenced by adults.",
+                  "D": "Dogs can help kids in many ways."
+                },
+                "answer": "D",
+                "analysis": "文章中提到，越来越多的证据表明，狗能在诸多方面帮助孩子，包括助力社交发展、增加身体活动量、缓解焦虑，或是在家庭结构发生变化时成为情感寄托的对象。D项与文章内容一致，故为正确答案。文中研究人员提到，我们观察到的一个有趣的现象是，虽然狗会配合孩子的行为，但相较于狗与成年人之间的互动情况，这种配合的频率更低一些。由此可知，A项错误。文中虽然明确提到狗会在家庭结构发生变化时成为孩子情感寄托的对象，然而并没有信息提及这同样适用于成人，故【避错】排除B项。C项文章中未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：文章中提到，越来越多的证据表明，狗能在诸多方面帮助孩子，包括助力社交发展、增加身体活动量、缓解焦虑，或是在家庭结构发生变化时成为情感寄托的对象。D项与文章内容一致，故为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "根据文章内容，越来越多的证据表明了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "排除B项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "C项文章中未提及，故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "What did MoniqueUdell say their study suggests?",
+                "options": {
+                  "A": "Dogs pay much attention to the kids they live with.",
+                  "B": "Dogs view both adults and kids as social companions.",
+                  "C": "Kids differ from adults in their behavior towards dogs.",
+                  "D": "Kids need to be aware of the risks in playing with dogs."
+                },
+                "answer": "A",
+                "analysis": "文章中提到，莫妮克·乌德尔说这项研究表明狗会非常关注和它们一起生活的孩子。A项与文章内容一致，故为正确答案。文中仅提及狗可能将孩子视为社交伙伴，B项的表述超出了原文所给信息，存在过度推断的问题，故排除。C项和D项文章中未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：文章中提到，莫妮克·乌德尔说这项研究表明狗会非常关注和它们一起生活的孩子。A项与文章内容一致，故为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "莫妮克·乌德尔说他们的研究表明了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What does research show kids are very capable of doing?",
+                "options": {
+                  "A": "Understanding dogs.",
+                  "B": "Training dogs.",
+                  "C": "Taking care of dogs.",
+                  "D": "Associating with dogs."
+                },
+                "answer": "B",
+                "analysis": "文章最后提到，研究确实表明，孩子非常有能力训练狗。B项与文章内容一致，故为正确答案。析1",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：文章最后提到，研究确实表明，孩子非常有能力训练狗。B项与文章内容一致，故为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "研究显示孩子们非常有能力做什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "Super realistic masks are made from flexible materials such as silicone and are designed to imitate real human face-down to every last detail.\n\nIn a study by the Universities of York and Kyoto, researchers asked participants to look at pairs of photographs and decide which showed a {{26}} face and which showed a person wearing a mask.\n\nSurprisingly, participants made the wrong call in one-in-five cases. The 20% error rate {{27}} in the study likely underestimates the extent to which people would struggle to tell an {{28}} face from the real thing outside of the lab. The researchers collected data from participants from both the UK and Japan to {{29}} any differences according to race. When trial participants were asked to choose between photographs of faces of a different race from theirs, response times were slower and selections were 5% less {{30}}. There are now dozens of criminal cases in which offenders have {{31}} themselves off as people of a different age, race or gender, sending police investigations down the wrong path. In one recent case, an international gang used an {{32}} realistic mask to pose as a French minister, {{33}} business executives out of millions of pounds.\n\nDr Jet Sanders, who worked on the study while a PhD student at the University of York, said: \"Failure to detect synthetic faces may have important implications for security and crime prevention as super realistic masks may {{34}} the key characteristics of a person's appearance to be {{35}} identified.^^ • 2024年12月四级真题(第三套)・",
+      "passageZh": "超逼真的面具由硅胶等柔性材料制成，旨在模仿真实的人脸——细致到每一个细节。\n\n在约克大学和京都大学的一项研究中，研究人员要求参与者观看成对的照片，然后判断哪些是正常的面孔，哪些是戴着面具的人。\n\n令人惊的是，参与者在五分之一的情况下做出了错误的判断。\n\n研究中观察到的20%的错误率可能低估了人们在实验室外区分人造面孔和真实面孔的困难程度。\n\n研究人员收集了来自英国和日本的参与者的数据，以确定种族差异。当实验参与者被要求在与自己已不同的种族的人脸照片中做出选择时，反应时间变慢了，选择的准确性也降低了5%。\n\n现在有几十起刑事案件，罪犯冒充不同年龄、种族或性别的人，使警方的调查工作误入歧途。\n\n在最近的一个案例中，一个国际犯罪团伙用极其逼真的面具冒充法国部长，骗走了企业高管数预防犯罪产生重要影响，因为超逼真的面具可能会让人错误地识别一个人外表的关键特征。",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "accurate",
+          "pos": "adj.",
+          "meaning": "准确的，精确的"
+        },
+        {
+          "letter": "B",
+          "word": "allow",
+          "pos": "v.",
+          "meaning": "使能够；允许"
+        },
+        {
+          "letter": "C",
+          "word": "artificial",
+          "pos": "adj.",
+          "meaning": "人造的；假的"
+        },
+        {
+          "letter": "D",
+          "word": "cheating",
+          "pos": "v.",
+          "meaning": "欺骗，欺诈"
+        },
+        {
+          "letter": "E",
+          "word": "deserted",
+          "pos": "n.",
+          "meaning": "沙漠，荒漠v抛弃，遗弃"
+        },
+        {
+          "letter": "F",
+          "word": "establish",
+          "pos": "v.",
+          "meaning": "确定；证实"
+        },
+        {
+          "letter": "G",
+          "word": "extremely",
+          "pos": "adv.",
+          "meaning": "极度，极其"
+        },
+        {
+          "letter": "H",
+          "word": "immediately",
+          "pos": "adv.",
+          "meaning": "立即，马上"
+        },
+        {
+          "letter": "I",
+          "word": "incorrectly",
+          "pos": "adv.",
+          "meaning": "错误地，不准确地"
+        },
+        {
+          "letter": "J",
+          "word": "normal",
+          "pos": "adj.",
+          "meaning": "正常的；平常的"
+        },
+        {
+          "letter": "K",
+          "word": "observed",
+          "pos": "v.",
+          "meaning": "观察到，注意到"
+        },
+        {
+          "letter": "L",
+          "word": "passed",
+          "pos": "v.",
+          "meaning": "经过，越过；穿过"
+        },
+        {
+          "letter": "M",
+          "word": "reminding",
+          "pos": "v.",
+          "meaning": "提醒；使想起"
+        },
+        {
+          "letter": "N",
+          "word": "reparable",
+          "pos": "adj.",
+          "meaning": "可修复的；能补救的"
+        },
+        {
+          "letter": "O",
+          "word": "resolve",
+          "pos": "v.",
+          "meaning": "解决n.决心，决意"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "J",
+          "analysis": "【语法判断】空格前面为不定冠词a，后面为名词face，故空格处应填一个形容词或分词，修饰后面的名词。【语义判断】此处阐述研究方法，即参与者观看成对的照片，然后判断哪些是a face（...·的面孔），哪些是person wearing a mask（戴着面具的人），二者是对比关系。normal face意为“正常的面孔”，符合此处语义，故答案为normal。",
+          "analysisStructured": {
+            "conclusion": "选 J (normal · adj. 正常的；平常的)：此处阐述研究方法，即参与者观看成对的照片，然后判断哪些是a face（...·的面孔），哪些是person wearing a mask（戴着面具的人），二者是对比关系。normal face意为“正常的面孔”，符合此处语义，故答案为normal。",
+            "locate": "空格前面为不定冠词a，后面为名词face，故空格处应填一个形容词或分词，修饰后面的名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：a / an + 形容词 + [单数名词]（缺中心名词作宾语）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "K",
+          "analysis": "【语法判断】in the study作The20%error rate的后置定语，故空格处应填入一个分词。【语义判断】前面提到了研究方法和研究结果，可知此处提到的数据不是主观判断，也不是猜测或假设，而是通过系统的观察和研究得出的。observed符合此处语境，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 K (observed · v. 观察到，注意到)：前面提到了研究方法和研究结果，可知此处提到的数据不是主观判断，也不是猜测或假设，而是通过系统的观察和研究得出的。observed符合此处语境，故为答案。",
+            "locate": "in the study作The20%error rate的后置定语，故空格处应填入一个分词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：名词 + [动词-ed 过去分词]（表被动“被挣得的钱”，与后面 adjusted 并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "C",
+          "analysis": "【语法判断】空格前面为不定冠词an，后面为名词face，故空格处应填一个形容词或分词，修饰后面的名词。【语义判断】，上文提到，研究人员要求参与者判断哪些是正常的面孔，哪些是戴着面具的人。此处承接上文，artificial face 意为“人造面孔”，符合语境，即“研究中观察到的20%的错误率可能低估了人们在实验室外区分人造面孔和真实面孔的困难程度”。故答案为artificial。",
+          "analysisStructured": {
+            "conclusion": "选 C (artificial · adj. 人造的；假的)：，上文提到，研究人员要求参与者判断哪些是正常的面孔，哪些是戴着面具的人。此处承接上文，artificial face 意为“人造面孔”，符合语境，即“研究中观察到的20%的错误率可能低估了人们在实验室外区分人造面孔和真实面孔的困难程度”。",
+            "locate": "空格前面为不定冠词an，后面为名词face，故空格处应填一个形容词或分词，修饰后面的名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：a / an + 形容词 + [单数名词]（缺中心名词作宾语）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "F",
+          "analysis": "【语法判断】此处考查不定式，空格前面为to，后面为宾语any differences，故空格处应填动词原形。【语义判断】此处的不定式表示目的，研究方法是收集来自英国和日本的参与者的数据，目的是to any differences according to race (_ 种族差异）。代人备选项可知，establish符合此处语境，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 F (establish · v. 确定；证实)：此处的不定式表示目的，研究方法是收集来自英国和日本的参与者的数据，目的是to any differences according to race (_ 种族差异）。代人备选项可知，establish符合此处语境，故为答案。",
+            "locate": "此处考查不定式，空格前面为to，后面为宾语any differences，故空格处应填动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：decide to + [动词原形]（看到不定式 to，后面直接填动词原形）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "A",
+          "analysis": "【语法判断】空格位于句末，前面为并列的比较结构response times were slower and selections were 5%less..，故空格处应填入形容词或分词。【语义判断】上一段提到20%的错误率可能低估了人们区分真伪面孔的困难程度，此处也在说明参与者面对不同种族面孔时表现出的困难，即response times were slower（反应时间变慢）和selections were 5%less（选择少5%………）。选择有困难时反应时间会变慢，准确率会下降，代人选项可知，accurate符合此处语境，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 A (accurate · adj. 准确的，精确的)：上一段提到20%的错误率可能低估了人们区分真伪面孔的困难程度，此处也在说明参与者面对不同种族面孔时表现出的困难，即response times were slower（反应时间变慢）和selections were 5%less（选择少5%………）。",
+            "locate": "空格位于句末，前面为并列的比较结构response times were slower and selections were 5%less..，故空格处应填入形容词或分词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 accurate）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "L",
+          "analysis": "【语法判断】空空格前面为助动词have，后面为themselves off as people，该从句的主语为offenders，故空格处应填入过去分词，与have一起构成现在完成时，充当谓语，且该词能与off构成合理搭配。【语义判断】该句句意为“现在有几十起刑事案件，罪犯不同年龄、种族或性别的人，使警方的调查工作误人歧途”。警方的调查之所以误人歧途，是因为罪犯隐藏了其真实面目。pass oneself off as为固定表达，意为“冒充，假冒”，符合此处语境，故答案为passed。",
+          "analysisStructured": {
+            "conclusion": "选 L (passed · v. 经过，越过；穿过)：该句句意为“现在有几十起刑事案件，罪犯不同年龄、种族或性别的人，使警方的调查工作误人歧途”。警方的调查之所以误人歧途，是因为罪犯隐藏了其真实面目。",
+            "locate": "空空格前面为助动词have，后面为themselves off as people，该从句的主语为offenders，故空格处应填入过去分词，与have一起构成现在完成时，充当谓语，且该词能与off构成合理搭配。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 passed）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "G",
+          "analysis": "【语法判断】空格前面为不定冠词an，后面为realistic mask，故空格处应填副词，修饰后面的形容词。【语义判断】伙用逼真的面具冒充法国部长，企业高管数百万英镑”。被冒充人的身份（法国部长）以及涉案金额（数百万英镑）体现了这起案件的特殊性和复杂性，也反映了罪犯所用面具的高度逼真性，extremely realistic意为“极其逼真”，符合此处语境，故答案为extremely。",
+          "analysisStructured": {
+            "conclusion": "选 G (extremely · adv. 极度，极其)：伙用逼真的面具冒充法国部长，企业高管数百万英镑”。",
+            "locate": "空格前面为不定冠词an，后面为realistic mask，故空格处应填副词，修饰后面的形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 extremely）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "D",
+          "analysis": "【语法判断】分析句子结构可知，句子主语为an international gang，谓语为used，宾语为mask，由此可知，空格处应填入一个非谓语动词，且能与outof构成搭配。【语义判断】上文提到犯罪分子冒充不同年龄、种族或性别的人实施犯罪活动，误导警方，结合前面讲述的超逼真面具的内容可知，此处是说犯罪团伙使用超逼真面具冒充法国部长，导致企业高管损失数百万英镑。cheat sb.out of sth.为固定搭配，意为“骗取某人某物”，符合语境，故cheating为答案。cheating在此处为现在分词，引导结果状语。40 四级 2024.12 第三套",
+          "analysisStructured": {
+            "conclusion": "选 D (cheating · v. 欺骗，欺诈)：上文提到犯罪分子冒充不同年龄、种族或性别的人实施犯罪活动，误导警方，结合前面讲述的超逼真面具的内容可知，此处是说犯罪团伙使用超逼真面具冒充法国部长，导致企业高管损失数百万英镑。",
+            "locate": "分析句子结构可知，句子主语为an international gang，谓语为used，宾语为mask，由此可知，空格处应填入一个非谓语动词，且能与outof构成搭配。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 cheating）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "B",
+          "analysis": "【语法判断】空格前面为助动词may，后面为名词短语the key characteristics of，故空格处应填动词原形，进一步分析，此处考查allow sth.to be done的结构。【语义判断】上文提到犯罪团伙使用超逼真面具冒充法国部长骗取企业高管数百万英镑，本段承接上文，引述该项研究的研究者的话进一步强调这种超逼真面具可能引发的问题。由此可推断此处是说，无法识别合成人脸可能会对安全和预防犯罪产生重要影响，因为超逼真的面具可能会让人错误地识别一个人外表的关键特征。 allow the key characteristics of a person's appearance to be identified符合语境，故答案为allow。",
+          "analysisStructured": {
+            "conclusion": "选 B (allow · v. 使能够；允许)：上文提到犯罪团伙使用超逼真面具冒充法国部长骗取企业高管数百万英镑，本段承接上文，引述该项研究的研究者的话进一步强调这种超逼真面具可能引发的问题。",
+            "locate": "空格前面为助动词may，后面为名词短语the key characteristics of，故空格处应填动词原形，进一步分析，此处考查allow sth.to be done的结构。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：decide to + [动词原形]（看到不定式 to，后面直接填动词原形）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "I",
+          "analysis": "【语法判断】空格前面为be动词，后面为过去分词，故空格处应填副词，修饰后面的分词。【语义判断】误地识别一个人外表的关键特征。incorrectly符合此处语境，故为答案。干扰项注释E)deserted（n.沙漠，荒漠v抛弃，遗弃）H)immediately（adv.立即，马上）M)reminding（v提醒；使想起）N)reparable（adj.可修复的；能补救的）O)resolve（v.解决n.决心，决意）",
+          "analysisStructured": {
+            "conclusion": "选 I (incorrectly · adv. 错误地，不准确地)：误地识别一个人外表的关键特征。incorrectly符合此处语境，故为答案。",
+            "locate": "空格前面为be动词，后面为过去分词，故空格处应填副词，修饰后面的分词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 incorrectly）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "Stop thinking and start doing",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "Most people have a dream in life, a vision of who or what they5d like to be in the future. At a minimum, everyone has interests and values that determine what they want out of their lives. Even so, trying to set achievable goals that you511 work for over the course of many years can be extremely challenging. It can be hard to know where to even begin, and the things you hope to achieve may seem impossible. But, if you're well prepared you may be able to set goals fbr your life that are just as fulfilling to work toward as to achieve.",
+          "zh": "在生活中，大多数人都有一个梦想，一个关于他们未来想成为什么样的人的愿景。至少，每个人都有自己的兴趣和价值观，它们决定了人们想从生活中得到什么。即便如此，试图设定可实现的目标，并为之努力多年，也可能极具挑战性。甚至很难知道从哪里开始。你希望实现的事情似乎是不可能的。但是，如果你做好了充分准备，你也许能够为你的人生设定目标。朝着这些目标而努力和实现目标一样令人充满成就感。"
+        },
+        {
+          "label": "B",
+          "en": "We all have goals that we want to achieve in our lives. These goals may include learning a new language, eating healthier and losing weight, becoming a better parent, saving more money, and so on. It can be easy to assume that the gap between where you are now and where you want to be in the future is caused by a lack of knowledge. This is why we buy courses on how to start a business or how to lose weight fast or how to learn a new language in three months. We assume that if we knew about a better strategy, then we would get better results. We believe that a new result requires new knowledge.",
+          "zh": "我们在生活中都有想要实现的目标。这些目标可能包括学习一门新语言，吃得更健康和减肥，成为更好的父母，存更多的钱，等等。我们很容易认为，你现在所处的位置和你未来想要达到的位置之间的差距是由知识的匮乏所造成的。这就是我们购买关于如何创业、如何快速减肥或者如何在三个月内学会一门新语言的课程的原因。我们假设如果我们知道一个更好的策略，那么我们就会得到更好的结果。我们认为新的结果需要新的知识。"
+        },
+        {
+          "label": "C",
+          "en": "What I'm starting to realize, however, is that new knowledge does not necessarily drive new results. In fact, learning something new can actually be a waste of time if your goal is to make progress and not simply gain additional knowledge.",
+          "zh": "然而，我开始意识到，新的知识并不一定会带来新的结果。事实上，如果你的目标是取得进步，而不仅仅是获得额外的知识，那么学习新东西实际上是在浪费时间。"
+        },
+        {
+          "label": "D",
+          "en": "It all comes down to the difference between learning and practicing. Thomas Sterner, in his book The Practicing Mind, explains the key difference between practicing and learning. He says: \"When we practice something, we are involved in the deliberate repetition of a process with the intention of reaching a specific goal.^^ Here the words \"deliberate\" and \"intention\" are key, because they define the difference between actively practicing something and passively learning it.",
+          "zh": "这一切都归结为学习和实践之间的区别。托马斯·斯特纳在他的《练习心境》一书中解释了练习和学习之间的关键区别。他说：“当我们练习某件事时，我们是在有意识地重复一个过程，目的是达到一个特定的目标。”在这里，“刻意”和“意图”是关键，因为它们定义了主动练习某件事和被动学习某件事之间的区别。"
+        },
+        {
+          "label": "E",
+          "en": "Learning something new and practicing something new may seem very similar, but these two methods can have profoundly different results. Here are some additional ways to think about the difference. Lefs say your goal is to get stronger and more fit. You can research the best instructions on weight lifting technique, but the only way to build strength is to practice lifting weights. Lefs say your goal is to grow your startup. You can learn about the best way to make a sales pitch, but the only way to actually land customers is to practice making sales calls. Let's say your goal is to write a book. You can talk to a best-selling author about writing, but the only way to become a better writer is to practice publishing consistently. ・ 2024年12月四级真题(第三套)•",
+          "zh": "学习新事物和实践新事物可能看起来非常相似，但这两种方法可能产生截然不同的结果。这里有一些其他的方法来思考两者的区别。假如说你的目标是变得更强壮、更健康。你可以研究关于举重技术的最佳指导，但增强力量的唯一方法是练习举重。假如说你的目标是发展你的创业公司。你可以了解推销的最佳方式，但真正获得客户的唯一方法就是练习打销售电话。假如说你的目标是写一本书。你可以和畅销书的作者谈论写作，但是成为一名更好的作家的唯一方法是坚持不懈地练习发表（作品）。"
+        },
+        {
+          "label": "F",
+          "en": "Passive learning creates knowledge. Active practice creates skill. Lefs consider a couple more reasons to prioritize active practice over passive learning. First, passive learning can be a stick that supports inaction. In many cases, learning is actually a way to avoid taking action on the goals and interests that we say are important to us. For example, lefs say you want to learn a foreign language. Reading a book on how to learn a foreign language quickly allows you to feel like you are making progress (\"Hey, I'm figuring out the best way to do this!^^). Of course, you're not actually practicing the action that would deliver your desired outcome (speaking the foreign language).",
+          "zh": "被动学习创造知识。积极的练习创造技能。让我们再考虑几个优先考虑主动练习而不是被动学习的理由首先，被动学习可以是助长不作为的帮凶。在很多情况下，学习实际上是一种逃避的方式，以此逃避对我们认为重要的目标和兴趣采取行动。例如，假如说你想学习一门外语。读一本关于如何快速学习一门外语的书会让你觉得自己在进步（“嘿，我正在弄清楚学习外语的最佳方法！”）。当然，你实际上并没有在练习能让你达到预期效果的行动（说这门外语）。"
+        },
+        {
+          "label": "G",
+          "en": "In situations like this one, we often claim that we are preparing or researching the best method, but these rationalizations allow us to feel like we are moving forward when we are merely spinning our wheels. We make the mistake of being in motion rather than taking action. Learning is valuable until it becomes a form of procrastination (拖延).",
+          "zh": "在这类情况下，我们往往声称我们正在准备或研究最好的方法，但是这些合理化的说法让我们觉得自己在前进，而实际上我们只是在白费力气。我们犯了一个错误，那就是我们只是处于行动的状态却并未采取行动。学习是有价值的，直到它成为一种拖延形式。"
+        },
+        {
+          "label": "H",
+          "en": "Another point to consider is that practice is learning, but learning is not practice. Passive learning is not a form of practice because although you gain new knowledge, you are not discovering how to apply that knowledge. Active practice, meanwhile, is one of the greatest forms of learning because the mistakes you make while practicing reveal important insights.",
+          "zh": "另外需要考虑的一点是，实践就是学习，而学习不是实践。被动学习不是一种实践的形式，因为尽管你获得了新知识，但是你并没有发现如何应用这些知识。与此同时，积极的练习是最好的学习形式之一，因为你在练习过程中犯的错误揭示了重要的见解。"
+        },
+        {
+          "label": "I",
+          "en": "Even more importantly, practice is the only way to make a meaningful contribution with your knowledge. You can watch an online course about how to build a business or read an article about a terrible disaster in a developing nation, but that knowledge is unproductive unless you actually launch your business or donate to those in need. Learning by itself can be valuable for you, but if you want to be valuable to others, then you have to express your knowledge in some way.",
+          "zh": "更重要的是，实践是用你的知识做出有意义贡献的唯一途径。你可以观看一门关于如何创业的在线课程，或者阅读一篇关于一个发展中国家发生可怕灾难的文章，但是这些知识并没有什么益处，除非你真的开始创业或者向那些有需要的人捐款。学习本身对你来说可能是有价值的，但是如果你想对别人有价值，那么你必须用某种方式表达你的知识。"
+        },
+        {
+          "label": "J",
+          "en": "The last important point to consider is that practice focuses your energy on the process. Thomas Sterner once said, \"Progress is a natural result of staying focused on the process of doing anything.^^ The state of your life right now is a result of the habits and beliefs that you have been practicing each day. When you realize this and begin to direct your focus toward practicing better habits day-in and day-out, continual progress will be the logical outcome. It is not the things we learn nor the dreams we visualize that determine our results, but rather the habits that we practice each day. Fall in love with boredom and focus your energy on the process, not the product.",
+          "zh": "最后要考虑的重要一点是，实践将你的精力集中在过程上。托马斯·斯特纳曾经说过：“进步是专注于做任何事情的过程的自然结果。”你现在的生活状态是你每天一直实践的习惯和信念的结果。当你意识到这一点并开始将你的注意力集中在日复一日地养成更好的习惯上，持续的进步将是必然的结果。决定我们结果的不是我们学到的东西，也不是我们想象的梦想，而是我们每天所实践的习惯。爱上无聊，把精力集中在过程上，而不是结果上。"
+        },
+        {
+          "label": "K",
+          "en": "What does this all mean? Is passive learning useless? Of course not. In many cases, learning fbr the sake of learning can be a beautiful thing. Not to mention that soaking up new information can help you make more informed decisions when you do decide to take action. That said, the main point of this article is that learning by itself does not lead to progress. We often hide behind information and use learning as an excuse to delay the more difficult and more important choice of actually doing something. Spend less time passively learning and more time actively practicing. Stop thinking and start doing.",
+          "zh": "这一切意味着什么？被动学习没有用吗？当然不是。在很多情况下，为了学习而学习可以是一件美好的事情。更不用说吸收新信息可以帮助你在决定采取行动时做出更明智的决定。也就是说，本文的重点是学习本身并不能带来进步。我们经常躲在信息背后，以学习为借口，推迟做更困难、更重要的事情——实际采取行动。少花点时间被动学习，多花点时间主动练习。停止思考，开始行动吧"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "Acquisition of new knowledge may not guarantee the progress that you aim to make.",
+          "answer": "C",
+          "evidenceQuote": "In fact, learning something new can actually be a waste of time if your goal is to make progress and not simply gain additional knowledge.",
+          "analysis": "【解析】C。由题干关键信息new knowledge和guarantee the progress that you aim to make定位到C段。该段首句提到，我开始意识到，新的知识并不一定会带来新的结果。下文进一步解释，事实上，如果你的目标是取得进步，而不仅仅是获得额外的知识，那么学习新东西实际上是在浪费时间。由此可知，题干是对上述信息的概括提炼，其中new knowledge是原词复现，而may not guarantee the progress that you aim to make对应原文中的 does not necessarily drive new results和if your goal is to make progress 。",
+          "analysisStructured": {
+            "conclusion": "选 C：C。由题干关键信息new knowledge和guarantee the progress that you aim to make定位到C段。",
+            "locate": "文章 C) 段",
+            "stemZh": "获得新知识可能并不能保证你想要取得的进步。",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "Your current situation in life is built on the beliefs and habits you have been practicing daily.",
+          "answer": "J",
+          "evidenceQuote": "Thomas Sterner once said, \"Progress is a natural result of staying focused on the process of doing anything.^^ The state of your life right now is a result of the habits and beliefs that you have been practicing each day.",
+          "analysis": "【解析】J。由题干关键信息current situation in life和the beliefs and habits you have been practicing daily定位到J段。该段第三句提到，你现在的生活状态是你每天一直实践的习惯和信念的结果。由此可知，题干是对该句内容的同义转述。其中Your current situation in life对应原文中的The state of your life right now，而is built on the beliefs and habits you have been practicing daily对应原文中的is a result of the habits and beliefs that you have been practicing each day o",
+          "analysisStructured": {
+            "conclusion": "选 J：J。由题干关键信息current situation in life和the beliefs and habits you have been practicing daily定位到J段。",
+            "locate": "文章 J) 段",
+            "stemZh": "你现在的生活状况是建立在你每天都在实践的信念和习惯之上的。",
+            "paraphrases": [
+              {
+                "source": "The state of your life right now",
+                "target": "Your current situation in life",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "Knowing the best way to learn a foreign language Will not enable you to speak it without actual practice.",
+          "answer": "F",
+          "evidenceQuote": "Reading a book on how to learn a foreign language quickly allows you to feel like you are making progress (\"Hey, I'm figuring out the best way to do this!^^).",
+          "analysis": "【解析】F。由题干关键信息the best way to learn a foreign language和speak it without actual practice定位到F段。该段最后三句提到，例如，假如说你想学习一门外语。读一本关于如何快速学习一门外语的书会让你达到预期效果的行动（说这门外语）。由此可知，题干是对原文内容的概括总结。题干中的Knowing the best way对应原文中的figuring out the best way，而to learn a foreign language属于原词重现，will not enable42 四级 2024.12 [第三套you to speak it without actual practice对应原文中的you're not actually practicing the action that would deliver your desired outcome (speaking the foreign language)。",
+          "analysisStructured": {
+            "conclusion": "选 F：F。由题干关键信息the best way to learn a foreign language和speak it without actual practice定位到F段。",
+            "locate": "文章 F) 段",
+            "stemZh": "知道学习一门外语的最佳方法并不能使你在没有实际练习的情况下会说这门外语。",
+            "paraphrases": [
+              {
+                "source": "figuring out the best way",
+                "target": "Knowing the best way",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "People may find it demanding to create a goal which will take a long time to achieve.",
+          "answer": "A",
+          "evidenceQuote": "But, if you're well prepared you may be able to set goals fbr your life that are just as fulfilling to work toward as to achieve.",
+          "analysis": "【解析】A。由题干关键信息demanding、create a goal和take a long time to achieve定位到A段。该段第三句提到，即便如此，试图设定可实现的目标，并为之努力多年，也可能极具挑战性。由此可见，题干是对该句的同义转述，其中create a goal which will take a long time to achieve对应原文中的set achievable goals that you'll work for over the course of many years，而 may find it demanding对应原文中的 can be extremelychallengingo",
+          "analysisStructured": {
+            "conclusion": "选 A：A。由题干关键信息demanding、create a goal和take a long time to achieve定位到A段。",
+            "locate": "文章 A) 段",
+            "stemZh": "人们可能会发现制定一个需要很长时间才能实现的目标是很困难的。",
+            "paraphrases": [
+              {
+                "source": "can be extremelychallengingo",
+                "target": "may find it demanding",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "Learning and practicing seem to be very much alike, but the two processes can lead to quite different outcomes.",
+          "answer": "E",
+          "evidenceQuote": "Learning something new and practicing something new may seem very similar, but these two methods can have profoundly different results.",
+          "analysis": "【解析】E。由题干关键信息learning and practicing、very much alike和quite different outcomes定位到E段。该段第一句提到，学习新事物和实践新事物可能看起来非常相似，但这两种方法可能产生截然不同的结果。由此可知，题干是对原文内容的同义转述。题干中的learning and practicing对应原文中的Learning something new and practicing something new，而 seem to be very much alike对应原文中的may seem very similar，而 but the two processes can lead to quite different outcomes对应原文中的but these two methods can have profoundly different results 。",
+          "analysisStructured": {
+            "conclusion": "选 E：E。由题干关键信息learning and practicing、very much alike和quite different outcomes定位到E段。",
+            "locate": "文章 E) 段",
+            "stemZh": "学习和实践似乎非常相似，但这两个过程可能导致完全不同的结果",
+            "paraphrases": [
+              {
+                "source": "Learning something new and practicing something new",
+                "target": "learning and practicing",
+                "note": "同义替换"
+              },
+              {
+                "source": "may seem very similar",
+                "target": "seem to be very much alike",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "Absorbing new information is helpful in making better decisions prior to action. ・2024年12月四级真题(第三套)・",
+          "answer": "K",
+          "evidenceQuote": "Not to mention that soaking up new information can help you make more informed decisions when you do decide to take action.",
+          "analysis": "【解析】K。由题干关键信息Absorbing new information和helpful in making better decisions prior to action定位到K段。该段第五句提到，更不用说吸收新信息可以帮助你在决定采取行动时做出更明智的决定。由此可知，题干是对原文内容的同义转述。题干中的Absorbing new information对应原文中的soaking up new information，而is helpful in making better decisions prior to action对应原文中的can help you make more informed decisions when you do decide to take actiono",
+          "analysisStructured": {
+            "conclusion": "选 K：K。由题干关键信息Absorbing new information和helpful in making better decisions prior to action定位到K段。",
+            "locate": "文章 K) 段",
+            "stemZh": "吸收新信息有助于在行动之前做出更好的决定。",
+            "paraphrases": [
+              {
+                "source": "soaking up new information",
+                "target": "Absorbing new information",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "Sometimes we may feel like we are making progress by doing some research or making preparations, but actually we are staying at the starting point.",
+          "answer": "G",
+          "evidenceQuote": "In situations like this one, we often claim that we are preparing or researching the best method, but these rationalizations allow us to feel like we are moving forward when we are merely spinning our wheels.",
+          "analysis": "【解析】G。由题干关键信息making progress、doing some research or making preparations和we are staying at the starting point定位到G段。该段第一句提到，在这类情况下，我们往往声称我们正在准备或研究最好的方法，但是这些合理化的说法让我们觉得自己在前进，而实际上我们只是在白费力气。由此可知，题干是对该句内容的同义转述。其中Sometimes对应原文中的In situations like this one，而we may feel like we are making progress by doing some research or making preparations 对应原文中的 we often claim that we are preparing or researching the best method, but these rationalizations allow us to feel like we are moving forward,而 actually we are staying at the starting point 对应原文中的 we are merely spinning our wheels 。",
+          "analysisStructured": {
+            "conclusion": "选 G：G。由题干关键信息making progress、doing some research or making preparations和we are staying at the starting point定位到G段。",
+            "locate": "文章 G) 段",
+            "stemZh": "有时我们可能会觉得通过做一些研究或准备我们就在进步，但实际上我们还停留在起点上。",
+            "paraphrases": [
+              {
+                "source": "In situations like this one",
+                "target": "Sometimes",
+                "note": "同义替换"
+              },
+              {
+                "source": "we are merely spinning our wheels",
+                "target": "actually we are staying at the starting point",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "We are inclined to think that a lack of knowledge prevents us from advancing to a better future.",
+          "answer": "B",
+          "evidenceQuote": "It can be easy to assume that the gap between where you are now and where you want to be in the future is caused by a lack of knowledge.",
+          "analysis": "【解析】B。由题干关键信息a lack of knowledge和prevents us from advancing to a better future定位到B段。该段第三句提到，我们很容易认为，你现在所处的位置和你未来想要达到的位置之间的差距是由知识的匮乏所造成的。换句话说，我们倾向于认为知识的匮乏会阻碍我们走向更美好的未来。由此可知，题干是对原文内容的同义转述。题干中的We are inclined to think that对应原文中的It can be easy to assume that，而a lack of knowledge prevents us from advancing to a better future是对原文the gap between where you are now and where you want to be in the future is caused by a lack of knowledge 的概括总结。",
+          "analysisStructured": {
+            "conclusion": "选 B：B。由题干关键信息a lack of knowledge和prevents us from advancing to a better future定位到B段。",
+            "locate": "文章 B) 段",
+            "stemZh": "我们倾向于认为知识的债乏会阻碍我们走向更美好的未来。",
+            "paraphrases": [
+              {
+                "source": "It can be easy to assume that",
+                "target": "We are inclined to think that",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "Learning can benefit you by itself but only practice can turn what you learn into meaningful contributions.",
+          "answer": "I",
+          "evidenceQuote": "Even more importantly, practice is the only way to make a meaningful contribution with your knowledge.",
+          "analysis": "【解析】I。由题干关键信息Learning can benefit you by itself、practice和meaningful contributions定位到I段。该段首句提到，更重要的是，实践是用你的知识做出有意义贡献的唯一途径。接下来举例进行论证，最后一句总结到，学习本身对你来说可能是有价值的，但是如果你想对别人有价值，那么你必须用某种方式表达你的知识。由此可知，题干是对原文内容的概括总结。其中Learning can benefit you by itself对应原文中的Learning by itself can be valuable for you, practice是原词复现; 而but only practice can turn what you learn into meaningful contributions对应原文中的 practice is the only way to make a meaningful contribution with your knowledge。",
+          "analysisStructured": {
+            "conclusion": "选 I：I。由题干关键信息Learning can benefit you by itself、practice和meaningful contributions定位到I段。",
+            "locate": "文章 I) 段",
+            "stemZh": "学习本身可以使你受益，但只有实践才能将你学到的东西转化为有意义的贡献。",
+            "paraphrases": [
+              {
+                "source": "Learning by itself can be valuable for you",
+                "target": "Learning can benefit you by itself",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "Practice involves repeating a process intentionally to attain a particular objective.",
+          "answer": "D",
+          "evidenceQuote": "He says: \"When we practice something, we are involved in the deliberate repetition of a process with the intention of reaching a specific goal.^^ Here the words \"deliberate\" and \"intention\" are key, because they define the difference between actively practicing something and passively learning it.",
+          "analysis": "【解析】D。由题干关键信息Practice、repeating a process intentionally和attain a particular objective定位到D段。该段第三句引用托马斯·斯特纳的话提到，他说：“当我们练习某件事时，我们是在有意识地重复一个过程，目的是达到一个特定的目标。”由此可知，题干是对托马斯·斯特纳原话的同义转述，其中Practice对应原文中的When we practice something， involves对应原文中的 are involved in， repeating a process intentionally对应原文中的the deliberate repetition of a process，而to attain a particular objective对应原文中的with the intention of reaching a specific goal。",
+          "analysisStructured": {
+            "conclusion": "选 D：D。由题干关键信息Practice、repeating a process intentionally和attain a particular objective定位到D段。",
+            "locate": "文章 D) 段",
+            "stemZh": "练习就是有意地重复一个过程以达到一个特定的目标。",
+            "paraphrases": [
+              {
+                "source": "When we practice something",
+                "target": "Practice",
+                "note": "同义替换"
+              },
+              {
+                "source": "are involved in",
+                "target": "involves",
+                "note": "同义替换"
+              },
+              {
+                "source": "the deliberate repetition of a process",
+                "target": "repeating a process intentionally",
+                "note": "同义替换"
+              },
+              {
+                "source": "with the intention of reaching a specific goal",
+                "target": "to attain a particular objective",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "Research in human-vehicle interaction has shown even systems designed to automate driving are far from being error-proof. Recent evidence points to drivers, limited understanding of what these systems can and cannot do as a contributing factor to system misuse. A recent study tackles the issue of over-trusting drivers and the resulting system misuse from a legal viewpoint. It looks at what the manufacturers of self^driving cars should legally do to ensure that drivers understand how to use the vehicles appropriately.",
+            "One solution suggested in the study involves requiring buyers to sign end-user license agreements (EULAs), similar to the terms and conditions that require agreement when using new software products. But this is far from ideal. The agreement may not provide enough information to the driver, leading to confusion about the nature of the requests for agreement and their implications. Further, most end users don't read EULAs. A 2017 study shows 91 percent of people agree to them without reading. Among young people, 97 percent agree without reviewing the terms.",
+            "The issue is that, unlike using a smartphone app, operating a car has serious safety risks, whether the driver is human or software. And human drivers need to consent to take responsibility fbr the outcomes of the software and hardware.",
+            "\"Warning fatigue^^ and distracted driving are also causes fbr concern. For example, a driver, annoyed after receiving continuous warnings, could decide to just ignore the message. Or, if the message is presented while the vehicle is in motion, it could represent a distraction. Given these limitations and concerns, even if this mode of obtaining consent is to move forward, it likely won't folly protect automakers from their legal liability should the system malfunction (发生故障)or an accident occur.",
+            "Driver training fbr sei仔driving vehicles can help ensure that drivers fully understand system capabilities and limitations. This needs to occur beyond the vehicle purchase. Recent evidence shows even relying on the information provided by the seller is not going to answer many questions. All of this considered, the road forward for self-driving cars is not going to be a smooth ride after all."
+          ],
+          "paragraphsZh": [
+            "人车交互领域的研究表明，即使是设计用于自动驾驶的系统也远不能避免出错。最近有证据表明，驾驶者对这些系统能做什么和不能做什么的了解有限是导致系统误用的一个因素。最近的一项研究从法律角度探讨了驾驶者过度信任以及由此导致的系统误用问题。该研究着眼于自动驾驶汽车制造商在法律上应采取何种措施，以确保驾驶者能够了解如何正确使用这些车辆。",
+            "研究中提出的一个解决方案是要求购买者签署终端用户许可协议（EULAs），类似于使用新软件产品时需要同意的条款和条件，但这远远不够理想。该协议可能无法向驾驶者提供足够的信息，导致其对协议要求的性质及其影响产生困惑。此外，大多数终端用户并不会去阅读终端用户许可协议。2017年的一项研究表明，91%的人在没有阅读的情况下就同意了这些协议。在年轻人中，97%的人在未审阅条款的情况下就表示同意。",
+            "问题在于，与使用智能手机应用程序不同，无论驾驶员是人类还是软件，驾驶汽车都存在严重的安全风险。而人类驾驶员需要同意对软件和硬件的结果负责。",
+            "“警告疲劳”和分心驾驶也令人担忧。例如，驾驶员在连续收(EULAs)终端用户许可协议到警告后会感到恼火，可能会选择直接忽视该信息。或者，如果信息是在车辆行驶过程中呈现的，也可能会成为一种分心因素。鉴于这些局限性和顾虑，即使这种获取同意的模式得以推进，也可能无法充分保护汽车制造商在系统出现故障或发生事故时免于承担法律责任。",
+            "自动驾驶车辆的驾驶员培训有助于确保驾驶员充分了解系统的功能和局限性。这种培训需要在购买车辆之后进行。最近有证据表明，即使依靠卖方提供的信息也无法回答许多问题。综合考虑所有这些因素，自动驾驶汽车的未来之路并不会一帆风顺。44 四级 2024.12[第三套的）责任；义务"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What do we learn from research in human-vehicle interaction?",
+              "options": {
+                "A": "Automatic driving systems are by no means immune to errors.",
+                "B": "Driverless vehicles are likely to be misused by some people.",
+                "C": "Self-driving car manufacturers are not aware of the legal matters involved.",
+                "D": "There is a long way to go before humans can interact with driverless vehicles. • 2024年12月四级真题(第三套)«"
+              },
+              "answer": "A",
+              "evidencePara": 1,
+              "analysis": "定？根据题干关键词Research in human-vehicle interaction可以将答案定位到第一段。第一段第一句指出，人车交互领域的研究表明，即使是设计用于自动驾驶的系统也远不能避免出错。由此可知，自动驾驶系统不能保证不会出错，故选项A正确。原文中并没有无人驾驶车辆被误用的表述，故排除B项。第一段提到了该研究着眼于自动驾驶汽车制造商在法律上应采取何种措施，但并未提及自动驾驶汽车制造商是否意识到其中涉及的法律问题，【避错】选项C与原文不符，故排除。文章的讨论是建立在人车可以交互的基础上，D项与此不符，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：定？根据题干关键词Research in human-vehicle interaction可以将答案定位到第一段。",
+                "locate": "文章第 1 段",
+                "stemZh": "我们从人车交互的研究中了解到了什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "文章的讨论是建立在人车可以交互的基础上，D项与此不符，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What is the problem with requiring buyers to sign end-user license agreements?",
+              "options": {
+                "A": "End users, young and old alike, find the terms complex to interpret.",
+                "B": "Most end users sign them without bothering to read the terms.",
+                "C": "Many people are often confused by the wording of the terms.",
+                "D": "Most end users do not understand the terms after reading them through."
+              },
+              "answer": "B",
+              "evidencePara": 2,
+              "analysis": "根据题干关键词sign end-user license agreements可以将答案定位到第二段。第二段最后三句指出，此外，大多数终端用户并不会去阅读终端用户许可协议。2017年的一项研究表明，91%的人在没有阅读的情况下就同意了这些协议。在年轻人中，97%的人在未审阅条款的情况下就表示同意。由此可知，大多数终端用户都懒得阅读条款就签署了协议，故选项B正确。【避错】其他三项在原文中并未提及，故均排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：根据题干关键词sign end-user license agreements可以将答案定位到第二段。第二段最后三句指出，此外，大多数终端用户并不会去阅读终端用户许可协议。",
+                "locate": "文章第 2 段",
+                "stemZh": "要求买家签署终端用户许可协议存在什么问题？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What would drivers do when they suffer from \"warning fatigue\"？",
+              "options": {
+                "A": "Waste no time keeping the car moving.",
+                "B": "Rest a while to avoid fatigue driving.",
+                "C": "Take no action despite repeated warnings.",
+                "D": "Take note of the message though fatigued."
+              },
+              "answer": "C",
+              "evidencePara": 4,
+              "analysis": "根据题干关键词“Warning fatigue”可以将答案定位到第四段。第四段第二句提到，例如，驾驶员在连续收到警告后会感到恼火，可能会选择直接忽视该信息，即尽管他解析们反复收到警告，但不会采取任何行动，故选项C正确。【避错】其他三项在原文中并未提及，故均排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：根据题干关键词“Warning fatigue”可以将答案定位到第四段。第四段第二句提到，例如，驾驶员在连续收到警告后会感到恼火，可能会选择直接忽视该信息，即尽管他解析们反复收到警告，但不会采取任何行动，故选项C正确。",
+                "locate": "文章第 4 段",
+                "stemZh": "当驾驶员遭受“警告疲劳”时，他们会怎么做？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What does the author think of continuing to ask buyers to sign end-user license agreements?",
+              "options": {
+                "A": "It will probably not guarantee the safety of drivers in case of accidents.",
+                "B": "It likely won't ensure that the automatic driving system functions properly.",
+                "C": "It likely won't fully protect automakers against accusations of deliberate cheating.",
+                "D": "It will probably not provide manufacturers adequate protection from legal responsibilities."
+              },
+              "answer": "D",
+              "evidencePara": 4,
+              "analysis": "根据题干关键词continuing to ask buyers to sign end-user license agreements可以将答案定位到第四段最后一句。定位题干中的continuing to ask buyers to sign end-user license agreements和原文中的this mode of obtaining consent解析 is to move forward属于同义替换。第四段最后一句指出，鉴于这些局限性和顾虑，即使这种获取同意的模式得以推进，也可能无法充分保护汽车制造商在系统出现故障或发生事故时免于承担法律责任。由此可知，继续要求购买者签署终端用户许可协议可能无法为制造商提供足够多免除法律责任的保护，故选项D正确。【避错】其他三项在原文中并未提及，故均排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：根据题干关键词continuing to ask buyers to sign end-user license agreements可以将答案定位到第四段最后一句。",
+                "locate": "文章第 4 段",
+                "stemZh": "作者对继续要求购买者签署终端用户许可协议有何看法？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What should be done to help drivers folly understand system capabilities and limitations?",
+              "options": {
+                "A": "Training them to be experts in vehicle automation.",
+                "B": "Familiarizing them with the systems through training.",
+                "C": "Broadening their knowledge of accident-prevention mechanisms.",
+                "D": "Facilitating their access to the information provided by the seller."
+              },
+              "answer": "B",
+              "evidencePara": 5,
+              "analysis": "根据题干关键词fully understand system capabilities and limitations可以将答案定位到最后一段第一句。解析该句指出，自动驾驶车辆的驾驶员培训有助于确保驾驶员充分了解系统的功能和局限性，即通过培训，可以帮助他们更加了解系统，故选项B正确。选项A和选项C在原文中并未提及，故排除。最后一段第三句提到，最近有证据表明，即使依靠卖方提供的信息也无法回答许多问题，因此为驾驶员获取卖方提供的信息提供便利可以帮助他们充分了解系统的功能和局限性的说法是不准确的，故D项可排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：根据题干关键词fully understand system capabilities and limitations可以将答案定位到最后一段第一句。",
+                "locate": "文章第 5 段",
+                "stemZh": "应如何帮助驾驶员充分了解系统的功能和局限性？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "Do you ever blend up a protein drink for breakfast, or grab a protein bar following an afternoon workout? If so, you are likely among the millions of people in search of more protein-rich diets.",
+            "Protein-enriched products are found everywhere. But contrary to all the publicity that everyone needs more protein, most Americans get twice as much as they need.",
+            "Many of us living in the most developed countries are buying into a myth of protein deficiency created by food companies and selMdentified health experts. Global retail sales of protein supplement products reached an astonishing US$18,9 billion in 2020.",
+            "But are we really in need of more protein? Physicians in the U.S. have never actually examined a patient with protein deficiency because simply by eating an adequate number of daily calories we are also most likely getting enough protein.",
+            "In fact, Americans currently consume almost twice the National Academy of Medicine's recommended daily intake of protein although the most desirable protein intake may vary depending on age and activity level.",
+            "For example, if you're a dedicated athlete you might need to consume higher quantities of protein. Generally, though, a 140-pound person should not exceed 120 grams of protein per day, particularly because a high protein diet can strain kidney and liver function and increase risks of developing heart disease and cancer.",
+            "While fats and sugar have taken the beating in turns since over a century ago, protein has managed to remain our red-hot favorite.",
+            "In the 1970s through the 1990s, protein products remained visible but moved back somewhat with the dietary spotlight firmly fixed on low-calorie, low-fat, sugar-free snack foods and beverages following the publication of studies linking sugar and saturated (饱和的)fat consumption to heart disease. ・2024年12月四级真题(第三套)・",
+            "Later research in 2003, however, suggested high-protein diets could aid in weight loss, and protein quickly regained its former nutrient-superstar status.",
+            "Now most people living in high-income nations are consuming enough protein. When we replace meals with a protein bar or drink, we also risk missing out on the rich sources of antioxidants (抗氧化剂), vitamins and many other benefits of real food."
+          ],
+          "paragraphsZh": [
+            "你是否曾为早餐调配一杯蛋白质饮料，或在下午锻炼后吃一根蛋白质棒？如果是这样，你很可能是数百万寻求更多富含蛋白质饮食的人群中的一员。",
+            "富含蛋白质的产品随处可见。但是，与每个人都需要更多蛋白质的宣传相反，大多数美国人摄人的蛋白质是他们所需量的两倍。",
+            "我们许多生活在最发达国家的人们都相信了一个由食品公司和自翊为健康专家的人创造的蛋白质缺乏的错误观念。2020年，全球蛋白质补充剂产品的零售额达到了惊人的189亿美元。但我们真的需要更多蛋白质吗？",
+            "美国的医生从未真正检查过蛋白质缺乏症患者，因为只要每天摄入足够的热量，我们就很可能也摄入了足够的蛋白质。事实上，美国人目前的蛋白质摄入量几乎是美国国家医学科学院建议的每日蛋白质摄入量的两倍，尽管最理想的蛋白质摄入量可能因年龄和活动水平而有所不同。",
+            "例如，如果你是一名专业运动员，你可能需要摄入更多的蛋白质。然而，通常情况下，一个体重140磅的人每天的蛋白质摄入量不应超过120克，特别是因为高蛋白饮食可能会对肾脏和肝脏功能造成压力，增加患心脏病和癌症的风险。",
+            "一个多世纪以来，脂肪和糖一直轮流受到攻击，而蛋白质却一直是我们的最爱。",
+            "从20世纪70年代到90年代，蛋白质产品仍然可见，但在将糖和饱和脂肪的摄入与心脏病联系起来的研究报告发表后，人们饮食的焦点就牢牢锁定在低热量、低脂肪、无糖零食和饮料上，蛋白质产品的关注度有所下降。",
+            "不过，后来2003年的研究表明，高蛋白饮食有助于减肥，蛋白质很快又恢复了其昔日营养素超级明星的地位。",
+            "现在，大多数生活在高收入国家的人都摄入了足够的蛋白质。",
+            "当我们用蛋白棒或蛋白饮料代替正餐时，我们也有可能错过真正食物中丰富的抗氧化剂、维生素和许多其他有益物质46 四级2024.12第三套住；覆取，抢夺supplement n.补充物，增补物，补给品；附录；补编adequate adj.足够的；合格的；合乎dedicatedadj.专用的；专门的；投入的strain v.（使）紧张，（使）承受压损坏；受伤；遭受损失"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What do we learn about publicity over protein in America?",
+              "options": {
+                "A": "It has helped to create the myth of protein deficiency.",
+                "B": "It has helped Americans in search of protein-rich diets.",
+                "C": "It has raised a lot of health concerns among the public.",
+                "D": "It has been funded by food companies and health experts."
+              },
+              "answer": "A",
+              "evidencePara": 2,
+              "analysis": "根据题干关键词publicity over protein in America可定位到原文第二段。该段提到，与每个人都需要更多蛋白质的宣传相反，大多数美国人摄入的蛋白质是他们所需量的两倍。随后第三段进一步指出，我们许多生活在最发达国家的人们都相信了一个由食品公司和自为健康专家的人创造的蛋白质缺乏的错误观念，这表明美国对蛋白质的宣传助长了蛋白质缺乏的错误观念，故本题选A。原文并没有提到对蛋白质的宣传为美国人寻找富含蛋白质的饮食提供了帮助，也没有提到宣传引起了健康担忧或得到了资助，故B、C、D三项可排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：根据题干关键词publicity over protein in America可定位到原文第二段。该段提到，与每个人都需要更多蛋白质的宣传相反，大多数美国人摄入的蛋白质是他们所需量的两倍。",
+                "locate": "文章第 2 段",
+                "stemZh": "我们从美国对蛋白质的宣传中了解到什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 52,
+              "stem": "Why have physicians in the U.S. never actually examined a patient with protein deficiency?",
+              "options": {
+                "A": "Americans can purchase many kinds of protein-rich foods everywhere.",
+                "B": "Americans can absorb the number of calories recommended by food experts.",
+                "C": "Americans can get sufficient protein just by eating adequate foods daily.",
+                "D": "Americans can rely on food supplements to prevent protein deficiency."
+              },
+              "answer": "C",
+              "evidencePara": 4,
+              "analysis": "根据题干关键词Physicians in the U.S. never actually examined a patient with protein deficiency可以定位到第四段第二句。该句指出，美国的医生从未真正检查过蛋白质缺乏症患者，因为只要每天摄入足够的热量，我们就很可能也摄入了足够的蛋白质。原文明确指出美国人通过正常饮食就能获得足够的蛋白质，而不是通过购买富含蛋白质的食品、摄入专家建议的热量或依赖食品补充剂来获取充足的蛋白质，故选项C正确，选项A、B、D均可排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：根据题干关键词Physicians in the U.S. never actually examined a patient with protein deficiency可以定位到第四段第二句。",
+                "locate": "文章第 4 段",
+                "stemZh": "为什么美国医生从未真正检查过蛋白质缺乏症患者？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What should people take into consideration in deciding on the most preferable protein intake?",
+              "options": {
+                "A": "How healthy they are and what food they eat.",
+                "B": "How old they are and what activities they do.",
+                "C": "How much protein they consume and what their body weight is.",
+                "D": "How serious their protein deficiency is and what remedies they use."
+              },
+              "answer": "B",
+              "evidencePara": 5,
+              "analysis": "根据题干关键词the most preferable protein intake可以定位到原文第五段。题干中的preferable和该段中的desirable是同义替换。解该段指出，事实上，美国人目前的蛋白质摄人量几乎是美国国家医学科学院建议的每日蛋白质摄入量的两倍，尽管最理想的蛋白质摄人量可能因年龄和活动水平而有所不同。这表明年龄和活动水平是决定最理想蛋白质摄入量的重要因素，故选项B正确。文章没有提到健康状况、吃的食物、蛋白质摄入量、体重或蛋白质缺乏的严重程度及补救措施是决定蛋白质摄入量的因素，故选项A、C、D可排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：根据题干关键词the most preferable protein intake可以定位到原文第五段。题干中的preferable和该段中的desirable是同义替换。",
+                "locate": "文章第 5 段",
+                "stemZh": "在决定最理想的蛋白质摄入量时，人们应该考虑什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What foods have been largely out of favor for more than a century?",
+              "options": {
+                "A": "Sugar-free snacks.",
+                "B": "Protein-rich foods.",
+                "C": "Both red and white meats.",
+                "D": "Sugary and fatty foods."
+              },
+              "answer": "D",
+              "evidencePara": 7,
+              "analysis": "根据题干关键词a century可以定位到原文第七段。题干中的been largely out of favor表示“基本不再受欢迎或重视”，和原文中的have taken the beating是同义替换；题干中的more than是原文中over的同义替换。该段指出，一个多世纪以来，脂肪和糖一直轮流受到攻击，而蛋白质却一直是我们的最爱。由此可知，含糖和高脂肪的食物是不受人们欢迎的，选项D正确。据此选项A、B、C均可排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：根据题干关键词a century可以定位到原文第七段。",
+                "locate": "文章第 7 段",
+                "stemZh": "一个多世纪以来，哪些食物基本上不受人们欢迎？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What does the author imply people in developed countries should do to keep healthy?",
+              "options": {
+                "A": "Enjoy natural food.",
+                "B": "Eat vegetarian diets.",
+                "C": "Consume enough protein daily.",
+                "D": "Replace meals with protein bars."
+              },
+              "answer": "A",
+              "evidencePara": 10,
+              "analysis": "根据题干关键词people in developed countries可以定位到原文最后一段第一句。题干中的developed countries是原文中 high-income nations的同义替换。解析最后一段第一句指出，现在，大多数生活在高收入国家的人都摄人了足够的蛋白质，并没有提到每天摄人足够的蛋白质是保持健康的方法，故排除选项C。随后第二句指出，当我们用蛋白质棒或蛋白饮料代替正餐时，我们也有可能错过真正食物中丰富的抗氧化剂、维生素和许多其他有益物质。这暗示了作者认为人们应该更多地享用天然食品，而不是过度依赖蛋白质补充品，故本题应选A，【避错】选项D可排除。原文并未提到吃素食，故选项B可排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：根据题干关键词people in developed countries可以定位到原文最后一段第一句。题干中的developed countries是原文中 high-income nations的同义替换。",
+                "locate": "文章第 10 段",
+                "stemZh": "作者暗示发达国家的人们应该如何保持健康？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "敦煌莫高窟( Mogao Grottoes ) 数字展示中心于2014年开放启用，是莫高窟保护利用工程的重要组成部分。展示中心采用数字技术和多媒体展示手段，使游客进入洞窟参观之前就能了解莫高窟的历史文化，鉴赏莫高窟的艺术经典。这将减少开放洞窟的数量，缩短游客在洞窟内的逗留时间，减轻参观对莫高窟造成的影响，以使这一世界文化遗产得到妥善保护、长久利用。• 2024年12月四级真题（第三套）­",
+    "referenceEn": "The Digital Exhibition Center of the Dunhuang Mogao Grottoes, which opened in 2014, serves as a crucial component of the Mogao Grottoes conservation and utilization project. By utilizing digital technology and multimedia displays, the exhibition center enables visitors to familiarize themselves with the history and culture of the Mogao Grottoes and appreciate its artistic masterpieces prior to entering the actual grottoes for sightseeing. This will reduce the ensuring the proper conservation and sustainable utilization of this world cultural heritage.",
+    "keyPhrases": [],
+    "analysis": "1.第一句：本句由两个小句构成，主干是“敦煌莫高窟数字展示中心是莫高窟保护利用工程的重要组成部分\" ，翻译为The Digital Exhibition Center of the Dunhuang Mogao Grottoes serves as a crucial component of the Mogao Grottoes conservation and utilization project；“于2014年开放启用”属于次要信息，起补充说明的作用，可翻译为非限制性定语从句，即which opened in 2014。2.第二句：本句主干为“展示中心使游客进入洞窟参观之前就能了解莫高窟的历史文化，鉴赏莫高窟的艺术经典”，使用了“使...·能够做...”这个结构，即enable...to do..，故主干可翻译为the exhibition center enables visitors to familiarize themselves with the history and culture of the Mogao Grottoes and appreciate its artistic masterpieces prior to entering the actual grottoes for sightseeing；而“采用数字技术和多媒体展示手段”表示方式，可翻译为介词短语，即By utilizing digital technology and multimedia displays。3.第三句：本句主干是“这将减少开放洞窟的数量，缩短游客在洞窟内的逗留时间，减轻参观对莫高窟造成的影响”，谓语部分是由三个并列的动宾结构组成，应由and连接，故主干翻译为This will reduce the number of grottoes open to visitors, shorten their stay within the grottoes, and minimize the impact of visiting; “以使这一世界文化遗产得到妥善保护、长久利用”是上述三个动宾结构表达的动作所要达成的结果，应使用现在分词短语来表达，故翻译为thereby ensuring the proper conservation and sustainable utilization of this world culturalheritageo"
+  }
+}

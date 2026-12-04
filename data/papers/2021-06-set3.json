@@ -1,0 +1,1846 @@
+{
+  "id": "2021-06-set3",
+  "title": "2021年6月英语四级真题（第3套）",
+  "year": 2021,
+  "month": 6,
+  "set": 3,
+  "audioPath": "audio/2021-06-set1.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to write an essay titled \"Do violent video games lead to violence?\". The statement given below is for your reference, You should write at least 120 words but no more than 180 words, A growing body of research finds that violent video games can make kids act aggressively m their real world relationships, causing an increase in violence.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "Do violent video games lead to violence? The explosive growth of video games in recent two decades has aroused grave social concern. One of the main reasons is that 'many people worry violent video games could lead to violence.\n\nThis is true, especially for child players. For one thing, at a young age, children usually don't have good judgement and are prone to imitate the violent behaviours in games and regard them as being cool. For another, many video games are full of violence to boost players\" excitement, thus enhancing their appeal. A growing number of research proves that violent video games contribute to children's aggressive behaviors in their real life. Considering many teenagers are spending a huge amount of time and money on video games, we need to be alert to the possible harm of violent games that could be done to children.",
+    "sampleTranslation": "【1】背景描述,引出话题。 【2】【3】聚焦论点：暴力电子游戏导致儿童玩家产生暴力行为。 [4】【5】 使用 For one thing 和 For another 从两个层面分析暴力产生的原因，层次分明。 【6]】利用题目要求给出的论据,并进行改写，一方面增强说服力，另一方面体现对语言的灵活驾驭能力。 【7】结合现状,提出建议。",
+    "scoringPoints": [
+      "第1段引出话题并表明观点：电子游戏的爆炸性增长引发严重担忧，其中之-是暴力电子游戏会导致暴力行为。",
+      "第2段具体论证电子游戏导致暴力行为的原因：孩子缺乏良好的判断力,易于模仿游戏中的暴力行为；许多电子游戏为了提升游戏者的兴奋度、增加吸引力，游戏中充满了暴力行为；研究表明电子游戏会增加暴力行为。",
+      "第3段提出建议：对暴力电子游戏应保持警惕。"
+    ],
+    "usefulExpressions": [
+      "game player 游戏玩家",
+      "electronic game 电子游戏",
+      "venue 举行场所",
+      "emerge 浮现，出现",
+      "tournament 锦标赛",
+      "spectator 观众",
+      "character 人物,角色",
+      "manipulation 操纵,操控",
+      "cater for 迎合，满足",
+      "physical and mental health 身心健康",
+      "punch 用拳猛击",
+      "aggression 攻击性行为",
+      "bullying 霸凌,强凌弱的行为"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must Choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              154.4
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "And finally in tonight's news, a 9-year-old boy named Joe, told not to draw in class, wins a job decorating a restaurant with his drawings. Rather than shutting down the habit of drawing in his school's workbook, Joe's parents decided to encourage his creativity by sending their son to an after-school art class. His teacher recognized Joe's talent and posted all his work online, which led to something pretty wonderful. A restaurant named \"Number 4\" in Newcastle contacted Joe's teacher to ask if the 9-year-old could come and decorate its dining-room with his drawings. Every day after school, Joe's dad drives him to the restaurant so he can put his ideas straight on the wall. Once he's all done, the work will remain there permanently.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Joe's dad said Joe is a really talented little boy. He's excellent at school. He's great at football. But drawing is definitely what he is most passionate about.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What did Joe's parents decide to do?",
+                "options": {
+                  "A": "Enrolhim in a Newcastle football club.",
+                  "B": "Send him to an after-school art class.",
+                  "C": "Forbid him to draw in his workbook.",
+                  "D": "HelP him post his drawings online."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。新闻开头提到,9岁男孩乔被告知不要在课堂上画画,却得到了一份用他的画装饰餐厅的工作。乔的父母没有改掉他在学校练习册上画画的习惯,而是决定送他去参加一个课外艺术班来鼓励他的创造力,因此 答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻开头提到,9岁男孩乔被告知不要在课堂上画画,却得到了一份用他的画装饰餐厅的工作。乔的父母没有改掉他在学校练习册上画画的习惯,而是决定送他去参加一个课外艺术班来鼓励他的创造力,因此 答案为B)。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What did the restaurant \"Number 4\" do?",
+                "options": {
+                  "A": "Contacted Joe to decorate its dining-room.",
+                  "B": "Hired Joe to paint all the walls of its buildings.",
+                  "C": "Renovated its kitchen and all the dining-rooms.",
+                  "D": "Asked Joe for permission to use his online drawings."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。新闻中提到,纽卡斯尔“4号”餐厅联系了乔的老师,询问乔能否用自己的绘画作品来装饰其餐厅。此后,乔的父亲每天在他放学后开车送他去餐厅画画做装饰用,故答案为 A。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻中提到,纽卡斯尔“4号”餐厅联系了乔的老师,询问乔能否用自己的绘画作品来装饰其餐厅。此后,乔的父亲每天在他放学后开车送他去餐厅画画做装饰用,故答案为 A。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              154.4,
+              265.7
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Kirsten Marshall, a 34-year-old mum of one, posted a tearful video on social media Wednesday. begging for the safe return of her beloved pet dog., After combing through the security video outside a Gorbals shop, Kirsteen has now posted an image of a man suspected of stealing the dog. The image appears to show a man carrying the dog in his arms. Kirsteen also believes the video obtained from the shop shows the dog being stolen by a man before driving off in a car which had been waiting nearby. The family is now offering a 5,000 reward for the safe return of the dog after launching a social media campaign to find the thief.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The dog is six and a half years old and was last seen wearing a red collar.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Kirsteen said: \"We'll pay that to anyone who brings him home as long as they are not responsible for his disappearance.\"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Police are investigating the incident.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What is Kirsteen Marshall trying to do?",
+                "options": {
+                  "A": "Get her pet dog back.",
+                  "B": "Beg for help from the police.",
+                  "C": "Identify the suspect on the security video.",
+                  "D": "Post pictures of her pet dog on social media."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。新闻开头提到，一位 34 岁的母亲克里斯汀·马歇尔周三在社交网站上传了一个声泪俱下的视频,祈求她的宠物狗能平安回家，因此答案为 A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻开头提到，一位 34 岁的母亲克里斯汀·马歇尔周三在社交网站上传了一个声泪俱下的视频,祈求她的宠物狗能平安回家，因此答案为 A)。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What does the news report say about Kirsteen Marshall's family?",
+                "options": {
+                  "A": "It is suffering a great deal from the incident.",
+                  "B": "It is helping the police with the investigation.",
+                  "C": "It is bringing the case to the local district court.",
+                  "D": "It is offering a big reward to anyone who helps."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。新闻中提到,克里斯汀·马歇尔的家人在社交媒体上发起了寻找小偷的活动，并悬赏5,000英镑给帮助自己爱犬安全回家的人，因此答案为 D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻中提到,克里斯汀·马歇尔的家人在社交媒体上发起了寻找小偷的活动，并悬赏5,000英镑给帮助自己爱犬安全回家的人，因此答案为 D)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              265.7,
+              415.2
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "London's Eggs & Bread café offers boiled eggs, toast, jam, and bacon, as well as tea, coffee and orange juice. But at the end of the meal, customers don't have to worry about the bill. Hungry customers can pay whatever amount they can afford to eat at the café, or nothing at all. Owner Guy Wilson says his café aims to build community, rather than profits. He wants to provide a bridge for people to connect in an area that has been divided by class and wealth by providing affordable breakfasts..",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The café is open in the mornings every day of the year and has two members of staff or supervisors on shift every day. The café doesn't use volunteers, but pays its staff to ensure consistency in its service. It doesn't take donations and doesn't want to be seen as a charity.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  6
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Mr. Wilson says, when people start to know other people around them, they realize they're not that different. And whatever their financial background, or their educational background, most people will have something in common with each other. He says it's important that his cafe can offer his customers security and permanence.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What does Guy Wilson say his café aims to do?",
+                "options": {
+                  "A": "Provide free meals to the local poor.",
+                  "B": "Help people connect with each other.",
+                  "C": "Help eliminate class difference in his area.",
+                  "D": "Provide customers with first-class service."
+                },
+                "answer": "B",
+                "analysis": "目的原因题。新闻开头提到,伦敦的一家咖啡馆提供早餐,顾客用餐后可支付他们所能支付的任何价格，或者完全不用支付。咖啡馆主人盖伊·威尔逊说他开咖啡馆目的不是赚钱，而是通过提供人们可以吃得起的早餐,为具有不同阶级和经济背景的人们搭建沟通的桥梁。因此,答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：目的原因题。新闻开头提到,伦敦的一家咖啡馆提供早餐,顾客用餐后可支付他们所能支付的任何价格，或者完全不用支付。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What does the news report say about Eggs & Bread café?",
+                "options": {
+                  "A": "It does not supervise its employees.",
+                  "B": "It donates regularly to a local charity.",
+                  "C": "It does not use volunteers.",
+                  "D": "It is open round the clock. Im\u0007 2021 1¥ 6 \b"
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。新闻中提到,这家鸡蛋面包咖啡馆每天早上提供服务，全年无休。咖啡馆由两名员工或主管轮流值班,不使用志愿者，但会付给员工费用以保证服务的连续性，咖啡馆不接受捐款。与各选项信息比对,答案为 C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻中提到,这家鸡蛋面包咖啡馆每天早上提供服务，全年无休。咖啡馆由两名员工或主管轮流值班,不使用志愿者，但会付给员工费用以保证服务的连续性，咖啡馆不接受捐款。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What happens when people start to know each other according to Guy Wilson?",
+                "options": {
+                  "A": "They will realise the importance of communication.",
+                  "B": "They will come to the cafe even more frequently.",
+                  "C": "They will care less about their own background.",
+                  "D": "They will find they have something in common."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。新闻末尾提到,当人们开始了解周围的人时，他们会意识到他们与别人并无太大不同,不管他们的经济、教育背景怎样，大多数人都有共同之处,因此 答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻末尾提到,当人们开始了解周围的人时，他们会意识到他们与别人并无太大不同,不管他们的经济、教育背景怎样，大多数人都有共同之处,因此 答案为D)。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must Choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              415.2,
+              622.3
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "So what time do you think we should have the party on Saturday?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "How about inviting people to come at 6: 0o p. m.? Then we'll have the afternoon to prepare food and drink, and stuff like that.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Yes, I was thinking that around 6: 00 would be good too. What food should we provide?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Well, I had thought about baking a cake, and some biscuits. And now I think we should prepare some sandwiches and snacks, and some other kinds of food, so that people can just help themselves, rather than getting everyone to sit down at the table to eat a meal. I think that's a bit too formal. It's better to let people walk around and talk to each other, or sit where they like.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Yes, that sounds good. I'll go to the supermarket to get some drinks. I think I might try that big new supermarket on the other side of town and see what they have. I've not been there before. I think we should get some beer and wine, and some fruit juice, and other soft drinks. What do you think?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Sounds great. I think those drinks will be enough. (1o)And I heard that the new supermarket offers some big discounts to attract customers. So going there should be a great idea. What should we do about music?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Maybe we should ask Paul to bring his computer and speakers, so that we can play some music. He has a great collection of different stuff.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Yes. All right.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "What are the speakers mainly talking about?",
+                "options": {
+                  "A": "A surprise party for Paul's birthday.",
+                  "B": "Travel plans for the coming weekend.",
+                  "C": "Preparations for Saturday's get-together.",
+                  "D": "The new market on the other side of town."
+                },
+                "answer": "C",
+                "analysis": "主旨大意题。对话开头，男士询问女士周六聚会的具体时间,女士建议下午六点，这样他们有足够的时间进行准备，随后对话双方进一步讨论了聚会需要准备的食物、音乐等。因此，双方主要讨论的是聚会的准备工作,答案为 C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：主旨大意题。对话开头，男士询问女士周六聚会的具体时间,女士建议下午六点，这样他们有足够的时间进行准备，随后对话双方进一步讨论了聚会需要准备的食物、音乐等。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "Why does the woman say it is a good idea to serve foods that guests can help themselves to?",
+                "options": {
+                  "A": "It makes the hostess's job a whole lot easier.",
+                  "B": "It enables guests to walk around and chat freely.",
+                  "C": "It saves considerable time and labor.",
+                  "D": "It requires fewer tables and chairs."
+                },
+                "answer": "B",
+                "analysis": "目的原因题。男士询问女士准备什么食物时,女士说本想烘焙蛋糕和饼干，但现在想想还是提供三明治和点心,这样客人可以来回走动,互相交流,因此答案为 B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：目的原因题。男士询问女士准备什么食物时,女士说本想烘焙蛋糕和饼干，但现在想想还是提供三明治和点心,这样客人可以来回走动,互相交流,因此答案为 B)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "What does the woman say about the new supermarket?",
+                "options": {
+                  "A": "It offers some big discounts.",
+                  "B": "It is quite close to her house.",
+                  "C": "It is more spacious and less crowded.",
+                  "D": "It sells local wines and soft drinks."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。对话中女士提到,她听说这家新超市为了吸引顾客提供了很大折扣，因此答案为 A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话中女士提到,她听说这家新超市为了吸引顾客提供了很大折扣，因此答案为 A)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "What does the man suggest they ask Paul to do?",
+                "options": {
+                  "A": "Cook a dish for the party.",
+                  "B": "Arrive 10 minutes earlier.",
+                  "C": "Prepare a few opening remarks.",
+                  "D": "Bring his computer and speakers."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。对话末尾女士询问准备什么音乐,男士建议让保罗带着电脑和扬声器,这样他们就可以放点音乐了.因此 答案为D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：对话末尾女士询问准备什么音乐,男士建议让保罗带着电脑和扬声器,这样他们就可以放点音乐了.因此 答案为D）。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              622.3,
+              808.0
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "I'm thinking of buying a car. I wouldn't need to use it every day, but I think it would be very convenient to have one for the weekends.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "That's exciting. Would this be your first car?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "No, I actually owned a car for a little while when I lived in Miami. You see in America, many cities don't have good public transport. So, most people need their own car to get around.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I see. So have you got your mind set on a specific model?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "No, not really. I've heard that German cars are very reliable, but I haven't decided on a specific model",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "I have a friend who sells second-hand cars. In fact, I think his family owns the business. He's a really nice guy, and he knows a lot about cars. I could give you his phone number if you want, and you could call him and ask him questions.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Hmm, that's nice of you, but I don't want to feel obliged to buy one of his cars.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Oh, no, he's not like that. He's a good friend of mine, and he would never try to pressure you or cheat you.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Well, if you trust him, then, I guess it should be OK. To be honest, I could use some help in deciding what type of vehicle would best suit my needs. Speaking to an expert would be a good idea.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Exactly. You have nothing to worry about. He's a lovely guy, and he'll be happy to help.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "Why does the woman want to have a car?",
+                "options": {
+                  "A": "For commuting to work.",
+                  "B": "For long-distance travel.",
+                  "C": "For getting around in Miami.",
+                  "D": "For convenience at weekends."
+                },
+                "answer": "D",
+                "analysis": "目的原因题。对话开头女士说自己想买辆车,虽然她不需要每天都用车，但是她认为周末有辆车出行会很方便,因此答案为 D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：目的原因题。对话开头女士说自己想买辆车,虽然她不需要每天都用车，但是她认为周末有辆车出行会很方便,因此答案为 D)。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What does the woman say about German cars?",
+                "options": {
+                  "A": "They are reliable.",
+                  "B": "They are compact.",
+                  "C": "They are spacious.",
+                  "D": "They are easy to drive."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。对话中女士提到,她听说德国汽车很可靠，因此答案为 A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话中女士提到,她听说德国汽车很可靠，因此答案为 A)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "What does the man recommend the woman do? ¥12",
+                "options": {
+                  "A": "Buy a second-hand car.",
+                  "B": "",
+                  "C": "Seek advice from his friend. -\u0003t Tlll_s! her ownjudgee_! lt.",
+                  "D": "Look around before deciding. - --- - - - - - -- - - -· - -- -···"
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。对话中,女士并不确定自己买哪款车，但她希望买车身小的，以便于驾驶；男士说自己有个卖二手车的朋友，他对汽车非常了解,女士可以给他打电话问一下汽车方面的问题。由此推断,男士建议女士可以请教他的朋友,因此答案为 C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话中,女士并不确定自己买哪款车，但她希望买车身小的，以便于驾驶；男士说自己有个卖二手车的朋友，他对汽车非常了解,女士可以给他打电话问一下汽车方面的问题。由此推断,男士建议女士可以请教他的朋友,因此答案为 C)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What do we learn about the man's friend from the conversation?",
+                "options": {
+                  "A": "He sells new cars.",
+                  "B": "He can be trusted.",
+                  "C": "He is starting a business.",
+                  "D": "He is a successful car dealer."
+                },
+                "answer": "B",
+                "analysis": "细节推断题。对话末尾,女士在听到男士的建议后有些迟疑，她不愿意被迫购买男士朋友的二手车。男士说朋友绝不会施加任何压力，让女士不用担心，而且男士的朋友很乐意帮忙。由此推断，男士的朋友是值得信任的，因此答案为 B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：对话末尾,女士在听到男士的建议后有些迟疑，她不愿意被迫购买男士朋友的二手车。男士说朋友绝不会施加任何压力，让女士不用担心，而且男士的朋友很乐意帮忙。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on AnSwer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              808.0,
+              1013.9
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Pigs are not native to North America. They were first introduced to California by Spanish and Russian explorers and settlers many centuries ago. In the early times, pigs were allowed to wander freely in search of food. This practice also allowed many pigs to escape from farms and live in the wild, which became a problem. In fact, as one of the most damaging invasive species on the continent, wild pigs cause millions of dollars in crop damage yearly. They also harbor dozens of diseases that threaten both humans and farm animals. Forest patches with wild pigs have been found to have considerably reduced plant and animal diversity. In addition to either eating other animals or their food supply, wild pigs damage native habitats by rooting up grasses and rubbing on trees. Their activities may also create opportunities for invasive plants to colonize these areas. Wild pigs will eat almost anything containing calories. Mice, deer, birds, snakes and frogs are among their victims. They can also harm other wild species through indirect competition, rather than eating them or shrinking their food supply. On one particular United States island, wild pigs themselves became an attractive food source for a species of mainland eagle. The eagles began breeding on the island, and also feeding on a species of native fox. The foxes were almost wiped out completely.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What do we learn about early pigs in North America?",
+                "options": {
+                  "A": "Many escaped from farms and became wild.",
+                  "B": "They were actually native to North America.",
+                  "C": "Many got killed in the wild when searching for food.",
+                  "D": "They were hunted by Spanish and Russian explorers."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。短文开头指出,猪并非原产于北美，它们最初是由来自西班牙和俄罗斯的探险者和定居者引入加利福尼亚的。在早期，人们允许猪自由走动寻找食物，这种做法也使得许多猪从农场逃到野外生活。因此,答案为A）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文开头指出,猪并非原产于北美，它们最初是由来自西班牙和俄罗斯的探险者和定居者引入加利福尼亚的。在早期，人们允许猪自由走动寻找食物，这种做法也使得许多猪从农场逃到野外生活。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "Why are wild pigs a threat to humans?",
+                "options": {
+                  "A": "They often make sudden attacks on people.",
+                  "B": "They break up nature's food supply chain.",
+                  "C": "They cause much environmental pollution.",
+                  "D": "They carry a great many diseases."
+                },
+                "answer": "D",
+                "analysis": "目的原因题。短文提到,野猪每年造成数百万美元的作物损失，它们还携带着许多威胁人类和家畜的疾病,因此 答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：目的原因题。短文提到,野猪每年造成数百万美元的作物损失，它们还携带着许多威胁人类和家畜的疾病,因此 答案为D)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What does the passage say about the native foxes on the US island?",
+                "options": {
+                  "A": "They lived peacefully with wild pigs.",
+                  "B": "They ran out of food completely.",
+                  "C": "They fell victim to eagles.",
+                  "D": "They reproduced quickly."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。短文末尾提到,在美国的一个小岛上,野猪本身就成了一种陆地鹰的有吸引力的食物来源。这些鹰在岛上繁殖，,以本土狐狸为食,狐狸几乎被灭绝了，因此 答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文末尾提到,在美国的一个小岛上,野猪本身就成了一种陆地鹰的有吸引力的食物来源。这些鹰在岛上繁殖，,以本土狐狸为食,狐狸几乎被灭绝了，因此 答案为C)。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1013.9,
+              1181.0
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A pair of entrepreneurs are planning to build and launch a spacecraft that would carry and roast coffee beans in outer space.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The craft will use the heat of re-entry to roast coffee beans as they float inside it in a pressurised tank. The effect would be to roast the beans all over, and produce perfect coffee. The businessmen say that on Earth, beans can easily break apart and get burned in the roaster. But if gravity is removed, the beans float around in a heated oven, received 360 degrees of evenly distributed heat and roast to near perfection. The spacecraft will reach a height of around 200 km. The beans would then be roasted in the heat generated by the craft's 20-minute re-entry into Earth's atmosphere. Temperatures in the pressurised tank will be kept to around 200℃. for the first time in Dubai. This is where the pair's company is based. It is not clear how much they would charge for a cup. into space. In 2015, two Italian companies, collaborated on the construction of a similar type of spacecraft, which was the first coffee machine designed for use in space.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  20,
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What are a pair of entrepreneurs planning to do?",
+                "options": {
+                  "A": "Taste coffee while in outer space.",
+                  "B": "Roast coffee beans in outer space.",
+                  "C": "Develop a new strain of coffee bean.",
+                  "D": "Use a pressurised tank to brew coffee."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。短文开头提到,两名企业家正计划建造并发射一艘宇宙飞船，该飞船将携带咖啡豆并在外太空烘焙,因此答案为 B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文开头提到,两名企业家正计划建造并发射一艘宇宙飞船，该飞船将携带咖啡豆并在外太空烘焙,因此答案为 B)。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What does the passage say about coffee beans roasted on Earth?",
+                "options": {
+                  "A": "They can easily get burned.",
+                  "B": "They float around in the oven.",
+                  "C": "They have to be heated to 36D°C.",
+                  "D": "They receive evenly distributed heat."
+                },
+                "answer": "A",
+                "analysis": "细节辨辨认题。短文中提到,在地球上烘焙咖啡豆，咖啡豆容易在烤炉中裂开烤焦，因此 答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：细节辨辨认题。短文中提到,在地球上烘焙咖啡豆，咖啡豆容易在烤炉中裂开烤焦，因此 答案为A)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What did the two Italian companies do in 2015?",
+                "options": {
+                  "A": "They charged a high price for their space-roasted coffee beans.",
+                  "B": "They set up a branch in Dubai to manufacture coffee roasters.",
+                  "C": "They collaborated on building the first space coffee machine.",
+                  "D": "They abandoned the attempt to roast coffee beans in space."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。短文末尾提到,2015 年,两家意大利公司合作建造了一个类航天器，那是第一个专门为在太空使用而设计的咖啡机。由此可知，意大利两家公司合作制造了第一台太空咖啡机，因此答案为 C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文末尾提到,2015 年,两家意大利公司合作建造了一个类航天器，那是第一个专门为在太空使用而设计的咖啡机。由此可知，意大利两家公司合作制造了第一台太空咖啡机，因此答案为 C)。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1181.0,
+              1381.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "In cold and snowy Alaska, there's a village called Takotna. It has a population of a mere 49 souls. Each March, this tiny village swells up in numbers, because it is located in the middle of a race that takes place every year. It is a seven-day race, called the Iditarod Trail and participants stop at Takotna for their obligatory 24-hour rest. Lucky for them, Takotna is famous for its delicious fruit pies. Weeks before the competitors arrive, the residents of Takotna start preparing for what is without question their biggest event of the year. The whole village chips in to help, including the kids, who end up developing their baking skills at an early age. The exhausted and hungry racers are greeted with delightful pies of all kinds, such as apple, orange, lemon or banana. They consume the pies as stomach warming race fuel. - The toughness-of-the-race allows-for-racers -to-eat-pretty -much.-whatever-they-want. -The-more-calories, -the. -better.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23,
+                  24
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Takotna has gained a reputation for its dessert-based hospitality since the 1970s. It started with one person, Jan Newton. Jan moved from Idaho with her husband in 1972 and opened a restaurant. Her rich and filling-fruit pies quickly got the racers' attention, and the village gained some fame as a result. Proud residents then started to refer to Jan as Queen of Takotna.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "Why do a lot of people come to the village of 1 Takotna every March?",
+                "options": {
+                  "A": "It is the best time for sightseeing.",
+                  "B": "A race passes through it annually.",
+                  "C": "They come to clean the Iditarod Trail.",
+                  "D": "It is when the villagers choose a queen."
+                },
+                "answer": "B",
+                "analysis": "目的原因题。短文开头提到,阿拉斯加州的塔科特纳村虽然仅有49人，但每年三月人数会暴增,因为有一个为期 7天的比赛要求参赛者在此地停下来休息24小时,因此 答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：目的原因题。短文开头提到,阿拉斯加州的塔科特纳村虽然仅有49人，但每年三月人数会暴增,因为有一个为期 7天的比赛要求参赛者在此地停下来休息24小时,因此 答案为B)。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What is the village of Takotna famous for?",
+                "options": {
+                  "A": "Its children's baking skills.",
+                  "B": "Its unique winter scenery.",
+                  "C": "Its tasty fruit pies.",
+                  "D": "Its great food variety."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。短文提到,塔科特纳村因其美味的水果派闻名,因此答案为 C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文提到,塔科特纳村因其美味的水果派闻名,因此答案为 C)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "Who comes to help with the event of the year?",
+                "options": {
+                  "A": "The contestants.",
+                  "B": "The entire village.",
+                  "C": "Jan Newton and her friends.",
+                  "D": "People from the state of Idaho."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。短文提到,全村所有的人，包括那些年纪幼小但已经学会烘焙的小孩，都会帮忙办好赛事,因此答案为 B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文提到,全村所有的人，包括那些年纪幼小但已经学会烘焙的小孩，都会帮忙办好赛事,因此答案为 B)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What does the passage say about Jan Newton?",
+                "options": {
+                  "A": "She owned a restaurant in Idaho.",
+                  "B": "She married her husband in 1972.",
+                  "C": "She went to Alaska to compete in a race.",
+                  "D": "She helped the village to become famous."
+                },
+                "answer": "D",
+                "analysis": "细节推断题。短文最后提到,简·牛顿和丈夫在1972年从爱达荷州搬到此地,并开了一家餐馆,她做的水果派很快得到竞赛者的关注,村子也由此名声在外。由此可知,简·牛顿对村子的成名有重要作用,因此 答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文最后提到,简·牛顿和丈夫在1972年从爱达荷州搬到此地,并开了一家餐馆,她做的水果派很快得到竞赛者的关注,村子也由此名声在外。由此可知,简·牛顿对村子的成名有重要作用,因此 答案为D)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "Nowadays you can't buy anything without then being asked to provide a rating of a company's performance on a five-star scale.\n\nI've teen asked to rate my \"store {{26}} \" on the EFTPOS terminal before I can pay. Even the most {{27}} activities, such as calling Telstra or picking up a parcel from Australia Post, are followed by texts or emails with surveys asking, \"How did we do?\"\n\nOnline purchases are {{28}} followed up by a customer satisfaction survey. Companies are so {{29}} for a hit of stars that if you delete the survey the company sends you another one.\n\nWe're {{30}} to rate our apps when we've barely had a chance to use them. One online course provider I use asks you what you think of the course after you've only completed {{31}} 2 per cent of it.\n\nEconomist Jason Murphy says that companies use customer satisfaction rating because a {{32}} display of star feedback has become the nuclear power sources of the modern economy.\n\nHowever, you can't help but {{33}} if these companies are basing their business on fabrications (捏造的东西). I {{34}} that with online surveys 1 just click the {{35}} that's closest to my mouse cursor (光标) to get the damn thing off my screen. Often the star rating I give has far more to do with the kind of day I'm having than the purchase 1 just made.",
+      "passageZh": "如今，你买任何东西都会接着被要求按五星制来为公司的表现评级。\n\n在付款之前,我被要求在EFTPOS终端上对“店铺体验”进行评分。即使是最普通的活动，比如打电话给澳洲电信或从澳大利亚邮政领取包裹，也会收到短信或电子邮件调查，询问“我们做得怎么样？”\n\n网上购物之后照例会有客户满意度调查。很多公司都迫切需要星评，所以如果你删除了调查，公司就会再给你发一个。\n\n：当我们才刚刚有机会使用一些应用软件时,我们就会被催促给它们打分。我使用过的一家在线课程提供商在你只完成了大约2%的课程后，就询问你对这门课程的看法。\n\n经济学家杰森·墨菲表示，公司之所以使用客户满意度评级，是因为一个闪亮的星星反馈已经成为现代经济的核心影响力来源。\n\n然而，你不禁会想，这些公司的业务是否以捏造的东西为基础。我承认，在做网上调查时,我只是点击离我鼠标光标最近的选项，以便把这讨厌的东西从屏幕上弄掉。通常情况下，我给出的星级评价更多的是与我那天的状态有关，而不是与我刚刚购买的东西有关。",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "announce",
+          "pos": "v.",
+          "meaning": "宣布，公布"
+        },
+        {
+          "letter": "B",
+          "word": "commonplace",
+          "pos": "n./adj.",
+          "meaning": "常见事物"
+        },
+        {
+          "letter": "C",
+          "word": "confess",
+          "pos": "v.",
+          "meaning": "承认"
+        },
+        {
+          "letter": "D",
+          "word": "desperate",
+          "pos": "adj.",
+          "meaning": "非常需要..的"
+        },
+        {
+          "letter": "E",
+          "word": "experience",
+          "pos": "n./v.",
+          "meaning": "经历"
+        },
+        {
+          "letter": "F",
+          "word": "fascinated",
+          "pos": "v./adj.",
+          "meaning": "深深吸引，"
+        },
+        {
+          "letter": "G",
+          "word": "option",
+          "pos": "n.",
+          "meaning": "选择,选项"
+        },
+        {
+          "letter": "H",
+          "word": "prompted",
+          "pos": "v.",
+          "meaning": "促使"
+        },
+        {
+          "letter": "I",
+          "word": "roughly",
+          "pos": "adv.",
+          "meaning": "大致上"
+        },
+        {
+          "letter": "J",
+          "word": "routinely",
+          "pos": "n.",
+          "meaning": "例行地，惯常地"
+        },
+        {
+          "letter": "K",
+          "word": "shining",
+          "pos": "v./adj.",
+          "meaning": "发光，发亮"
+        },
+        {
+          "letter": "L",
+          "word": "showering",
+          "pos": "v.",
+          "meaning": "洒落，掉落"
+        },
+        {
+          "letter": "M",
+          "word": "variety",
+          "pos": "n.",
+          "meaning": "种类"
+        },
+        {
+          "letter": "N",
+          "word": "voyage",
+          "pos": "n./v.",
+          "meaning": "航行"
+        },
+        {
+          "letter": "O",
+          "word": "wonder",
+          "pos": "n./v./adj.",
+          "meaning": "惊叹"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "E",
+          "analysis": "【考点】名词辨析题。后，因此空格处需要填入名词。【语义判断】本句意为：在付款之前，,我被要求在EFTPOS终端上对\"店铺”进行评分。由第一段可知，每次购买东西以后，都需要对该公司的表现进行评分，也就是顾客对店铺体验评分，因此空格处应填入含有“体验,经历”意义的名词,故本题 答案为E）experience。",
+          "analysisStructured": {
+            "conclusion": "选 E (experience · n./v. 经历)：本句意为：在付款之前，,我被要求在EFTPOS终端上对\"店铺”进行评分。由第一段可知，每次购买东西以后，都需要对该公司的表现进行评分，也就是顾客对店铺体验评分，因此空格处应填入含有“体验,经历”意义的名词,故本题 答案为E）experience。",
+            "locate": "第 26 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n./v.（本题选 experience）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "B",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格位于 the most 之后、名词activities之前，因此空格处需要填入形容词。【语义判断】本句意为：即使是最的活动，比如打电话给澳洲电信或从澳大利亚邮政领取包裹，也会收到短信或电子邮件调查，询问“我们做得怎么样？”。由列举的例子可知，这些都是很常见的事情，因此空格处应填入含有“常见的，普通的”意义的形容词，故本题 答案为B)commonplace.",
+          "analysisStructured": {
+            "conclusion": "选 B (commonplace · n./adj. 常见事物)：本句意为：即使是最的活动，比如打电话给澳洲电信或从澳大利亚邮政领取包裹，也会收到短信或电子邮件调查，询问“我们做得怎么样？”。",
+            "locate": "空格位于 the most 之后、名词activities之前，因此空格处需要填入形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n./adj.（本题选 commonplace）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "J",
+          "analysis": "【考点】副词辨析题。【语法判断】空格位于本句的谓语 are followed up之间，因此空格处需要填入副词。【语义判断】本句意为：网上购物之后有客户满意度调查。第一段提到，购买任何东西都需要评分，那么网购也不例外。因此空格处应填入含有“通常”意义的副词，备选副词中J）routinely\"例行地，惯常地”最符合句意，故为本题答案。",
+          "analysisStructured": {
+            "conclusion": "选 J (routinely · n. 例行地，惯常地)：本句意为：网上购物之后有客户满意度调查。第一段提到，购买任何东西都需要评分，那么网购也不例外。",
+            "locate": "空格位于本句的谓语 are followed up之间，因此空格处需要填入副词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 routinely）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "D",
+          "analysis": "【考点】形容词辩析题。【语法判断】空格位于副词 so 之后,因此空格处需要填入形容词。【语义判断】本句意为：很多公司都需要星评,所以如果你删除了调查，公司就会再给你发一个。由句意可知,很多公司会锲而不舍地追着顾客让他们点评，因为他们非常需要顾客的评价，因此空格处应填入含有“迫切的，急需的”意义的形容词，故本题答案为 D）desperate。",
+          "analysisStructured": {
+            "conclusion": "选 D (desperate · adj. 非常需要..的)：本句意为：很多公司都需要星评,所以如果你删除了调查，公司就会再给你发一个。由句意可知,很多公司会锲而不舍地追着顾客让他们点评，因为他们非常需要顾客的评价，因此空格处应填入含有“迫切的，急需的”意义的形容词，故本题答案为 D）desperate。",
+            "locate": "空格位于副词 so 之后,因此空格处需要填入形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 desperate）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "H",
+          "analysis": "【考点】语义理解题。【语法判断】空格位于be动词 are 之后,空格处应填入形容词或动词的分词形式。【语义判断】本句意为：当我们才刚刚有机会使用一些应用软件时，我们就会给它们打分。由下一句可知，一个在线课程提供商在顾客刚刚使用不久时，就催促顾客为其打分，因此空格处应填入含有“催促，促使”意义的词，故本题 答案为H) prompted.",
+          "analysisStructured": {
+            "conclusion": "选 H (prompted · v. 促使)：本句意为：当我们才刚刚有机会使用一些应用软件时，我们就会给它们打分。由下一句可知，一个在线课程提供商在顾客刚刚使用不久时，就催促顾客为其打分，因此空格处应填入含有“催促，促使”意义的词，故本题 答案为H) prompted.",
+            "locate": "空格位于be动词 are 之后,空格处应填入形容词或动词的分词形式。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 prompted）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "I",
+          "analysis": "【考点】副词辨析题。【语法判断】分析句子结构可知，空格所在部分结构完整，不缺成分，因此空格处需要填入副词。【语义判断】本句意为：我使用过的一家在线课程提供商在你只完成了 2%的课程后，就询问你对这门课程的看法。由句意可知,2%未必是确切的数字，是强调刚刚使用不久，因此空格处应填入含有“大约”意义的词，故本题 答案为I)roughly。另外一个备选副词J）routinely 不符合句意,因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 I (roughly · adv. 大致上)：本句意为：我使用过的一家在线课程提供商在你只完成了 2%的课程后，就询问你对这门课程的看法。由句意可知,2%未必是确切的数字，是强调刚刚使用不久，因此空格处应填入含有“大约”意义的词，故本题 答案为I)roughly。",
+            "locate": "分析句子结构可知，空格所在部分结构完整，不缺成分，因此空格处需要填入副词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 roughly）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "K",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格位于不定冠词a之后，名词display之前,因此空格处需要填入形容词。【语义判断】空格所在部分意为：因为一个星星反馈已经成为现代经济的核心影响力来源。根据前文可知，商家评分用的是星星，而星星通常给人闪闪发光的联想，因此空格处应填入含有“闪亮的\"意义的形容词,故本题答案为 K)shining.",
+          "analysisStructured": {
+            "conclusion": "选 K (shining · v./adj. 发光，发亮)：空格所在部分意为：因为一个星星反馈已经成为现代经济的核心影响力来源。根据前文可知，商家评分用的是星星，而星星通常给人闪闪发光的联想，因此空格处应填入含有“闪亮的\"意义的形容词,故本题答案为 K)shining.",
+            "locate": "空格位于不定冠词a之后，名词display之前,因此空格处需要填入形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：a / an + 形容词 + [单数名词]（缺中心名词作宾语）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "O",
+          "analysis": "【考点】动词辨析题。【语法判断】空格位于 can't help but 结构中,根据固定搭配，空格处应填入动词原形。【语义判断】本句意为：然而，你不禁 _,这些公司的业务是否以捏造的东西为基础。由句意可知，f在此处意为“是否”，因此空格处应填入含有“想知道，想了解”意义的动词，故本题 答案为O) wonder。",
+          "analysisStructured": {
+            "conclusion": "选 O (wonder · n./v./adj. 惊叹)：本句意为：然而，你不禁 _,这些公司的业务是否以捏造的东西为基础。由句意可知，f在此处意为“是否”，因此空格处应填入含有“想知道，想了解”意义的动词，故本题 答案为O) wonder。",
+            "locate": "空格位于 can't help but 结构中,根据固定搭配，空格处应填入动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n./v./adj.（本题选 wonder）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "C",
+          "analysis": "【考点】动词辨析题。【语法判断】空格位于主语I之后，空格所在部分缺少谓语，因此空格处需要填入动词。【语义判断】本句意为：我 ,在做网上调查时,我只是点击离我鼠标光标最近的 _，以便把这讨厌的东西从屏幕上弄掉。上一句提到，公司的业务也许是基于编造的东西，而本句作者以自身为例进行说明。因此空格处应填入含有“承认”意义的动词，故本题 答案为C）confess。",
+          "analysisStructured": {
+            "conclusion": "选 C (confess · v. 承认)：本句意为：我 ,在做网上调查时,我只是点击离我鼠标光标最近的 _，以便把这讨厌的东西从屏幕上弄掉。上一句提到，公司的业务也许是基于编造的东西，而本句作者以自身为例进行说明。",
+            "locate": "空格位于主语I之后，空格所在部分缺少谓语，因此空格处需要填入动词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 confess）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "G",
+          "analysis": "【考点】名词辨析题。【语法判断】空格位于动词 click 和定冠词 the 之后，因此空格处需要填入名词。【语义判断】本句意为：在做网上调查时，我只是点击离我鼠标光标最近的，以便把这讨厌的东西从屏幕上弄掉。根据常识可知，做问卷调查就是根据实际情况选择不同的回答。因此空格处应填入含有“答案，选项”意义的名词，故本题答案为 G）option。",
+          "analysisStructured": {
+            "conclusion": "选 G (option · n. 选择,选项)：本句意为：在做网上调查时，我只是点击离我鼠标光标最近的，以便把这讨厌的东西从屏幕上弄掉。根据常识可知，做问卷调查就是根据实际情况选择不同的回答。",
+            "locate": "空格位于动词 click 和定冠词 the 之后，因此空格处需要填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：the + [名词] + and + 名词（冠词 the 后面一定跟名词，并与后面并列）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "Science of setbacks： How failure can improve career prospects",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "How do early career setbacks affect our long-term success? Failures can help us learn and overcome our fears. But disasters can still wound us. They can screw us up and set us back. Wouldn't it be nice if there was genuine, scientifically documented truth to the expression \"what doesn't kill you makes you stronger\"?",
+          "zh": "职业生涯早期的挫折如何影响我们的长期成功？失败可以帮助我们学习和克服恐惧。·但灾难仍然会伤害我们。它们会使我们烦恼，让我们倒退。“那些杀不死你的东西会让你更强大”这句话如果是真实的、科学证明的真理,那不是很好吗？"
+        },
+        {
+          "label": "B",
+          "en": "One way social scientists have probed the effects of career setbacks is to look at scientists of very similar qualifications. These scientists, for reasons that are mostly arbitrary, either just missed getting a research grant or just barely made it. In social sciences, this is known as examining \"near misses\" and \"narrow wins\" in areas where merit is subjective. That allows researchers to measure only the effects of being chosen or not. Studies in this area have found conflicting results. In the competitive game of biomedical science, research has been done on scientists who narrowly lost or won grant money. It suggests that narrow winners become even bigger winners down the line. In other words, the rich get richer.",
+          "zh": "社会学家研究职业挫折影响的一种方法是观察资历非常相似的科学家。这些科学家，由于一些武断的原因,要么是刚错过了一项研究资助,要么是勉强得到了。在社会科学中,在价值被主观评判的领域中这被称为考察“接近成功的失败”和“勉强成功的胜利”。这使得研究人员只能衡量被选择与否的影响。这一领域的研究发现了相互矛盾的结果。在生物医学科学这一竞争性行业中,研究人员对以微弱劣势输掉或以微弱优势赢得资助的科学家进行了研究。它表明，险胜的人以后会变成更大的赢家。换言之，富人变得更富。"
+        },
+        {
+          "label": "C",
+          "en": "A 2018 study published in the Proceedings of the National Academy of Sciences, for example, followed researchers in the Netherlands. Researchers concluded that those who just barely qualified for a grant were able to get twice as much money within the next eight years as those who just missed out. And the narrow winners were 50 percent more likely to be given a professorship.",
+          "zh": "例如,2018 年发表在《美国国家科学院院刊》上的一项研究关注了荷兰的研究人员。研究人员得出的结论是,那些勉强有资格获得资助的人在未来8年内能够得到的钱是那些刚刚错失资助的人的两倍。险胜的人获得教授职位的可能性高出 50%。"
+        },
+        {
+          "label": "D",
+          "en": "Others in the US have found similar effects with National Institutes of Health early-career fellowships launching narrow winners far ahead of close losers. The phenomenon is often referred to as the Matthew effect, inspired by the Bible's wisdom that to those who have, more will be given. There's a good explanation for the phenomenon in the book The Formula： The Universal Laws of Success by Albert Laszlo Barabasi. According to Barabasi, it's easier and less risky for those in positions of power to choose to hand awards and funding to those who've already been so recognized.",
+          "zh": "美国的研究人员也发现了类似的效应,美国国立卫生研究院的早期职业奖学金使得险胜者远远领先于略输者。这种现象通常被称为马太效应,这是受《圣经》智慧的启发,对那些拥有的人，会给予更多。艾伯特·拉斯洛·巴拉巴西所著的《公式：成功的普遍法则》一书对这一现象给出了很好的解释。巴拉巴西认为,对于那些掌权者来说,选择把奖项和资金交给那些已经得到认可的人更容易，风险也更小。"
+        },
+        {
+          "label": "E",
+          "en": "This is bad news for the losers. Small early career setbacks seem to have a disproportionate effect down the line. What didn't kill them made them weaker. But other studies using the same technique have shown there's sometimes no penalty to a near miss. Students who just miss getting into top high schools or universities do just as well later in life as those who just manage to get accepted. In this case, what didn't kill them simply didn't matter. So is there any evidence that setbacks might actually improve our career prospects? There is now.",
+          "zh": "这对失败者来说是个坏消息。职业生涯早期的小挫折似乎会对未来产生不成比例的影响。那些没有杀死他们的东西让他们变得更弱了。但其他使用相同技术的研究表明，接近成功的失败有时不会有害处。那些差一点而没进顶尖高中或大学的学生,在以后的生活中表现得和那些刚好被录取的学生一样好。在这种情况下,没有杀死他们的东西并不重要。那么,有没有证据表明挫折实际上可能改善我们的职业前景呢？现在有了。"
+        },
+        {
+          "label": "F",
+          "en": "In a study published in Nature Communications, Northwestern University sociologist Dashun Wang tracked more than 1,100 scientists who were on the border between getting a grant and missing out between 1990 and 2005. He followed various measures of performance over the next decade. These included how many papers they authored and how influential those papers were, as measured by the number of subsequent citations. As expected, there was a much higher rate of attrition (减员)among scientists who didn't get grants. But among those who stayed on, the close losers performed even better than the narrow winners. To make sure this wasn't by chance, Wang conducted additional tests using different performance measures. He examined how many times people were first authors on influential studies, and the like.",
+          "zh": "发表在《自然通讯》上的一项研究中，西北大学社会学家王大顺追踪了1，100多名在1990年至2005年间介于获得资助与错失资助之间的科学家。在接下来的十年里，他遵循了各种表现衡量标准。这些指标包括他们发表了多少篇论文，以及这些论文的影响力有多大，这些都是通过随后被引用的数量来衡量的。正如预期的那样,没有获得资助的科学家的流失率要高得多。但在那些留下来的人中,略输者甚至比险胜者表现得还要好。为了确保这不是偶然的，王大顺用不同的表现衡量标准进行了额外的测试。他调查了人们作为有影响力研究的第一作者的次数,以及诸如此类的事情。"
+        },
+        {
+          "label": "G",
+          "en": "One straightforward reason close losers might outperform narrow winners is that the two groups have comparable ability. In Wang's study, he selected the most determined, passionate scientists from the loser group and culled (剔除) what he deemed the weakest members of the winner group. Yet the persevering losers still came out on top. He thinks that being a close loser might give people a psychological boost, or the proverbial kick in the pants.",
+          "zh": "[ 略输者可能比险胜者表现更好的一个直接原因是，这两组人的能力相当。在王大顺的研究中，他从失败者群体中挑选出最坚定的、最有激情的科学家,并将他认为优胜者中最弱的成员剔除。然或俗话所说的一种有激励效果的意外挫折。乌得勒支大学的社会学家阿诺德·范德里特是2018 年那篇表明富人变得更富的论文的主要作者。他说，这一新发现显然是合理的，值得关注。他自己的研究表明，虽然险胜者在不久的将来确实获得了更多的钱，但略输者的实际表现同样出色。他说，应该关注王大顺论文的人是那些分配政府资助金的资助机构。毕竟，如果略输者表现同样好甚至更好，通过继续把财富积累在少数赢家身上，纳税人并没有得到最大的回报。他说，在选择谁获得资助的过程中，需要花费大量的时间和精力，而最新的研究表明，科研机构并不擅长分配资金。“也许我们应该花更少的钱来弄清楚谁比谁更优秀，”他说，暗示一些更平等的资金分配可能会更有成效，更有效率。范德里特说，他不相信失败会给人带来心理上的鼓励。这可能是一种选择效应。尽管王大顺试图通过剔除最弱的险胜者来解释这一点，但我们不可能知道，如果他们发现自己处在失败的一方，哪位赢家会退出。就他自己而言，王大顺说在他自己的经历中，失败确实点燃了一团激励之火。他回忆起最近他提交给某杂志的一篇论文,该杂志接受了这篇论文,却要求进行大量的编辑，然后又改口拒绝了这篇论文。他将未经编辑的版本提交给了一家更受尊敬的杂志,并被接受了。在体育和生活的许多领域，我们认为失败是我们本可以做得更好的证据。我们将这些失望视为一种我们本可以避免的命运，如果我们有更仔细的准备、不同的训练、更好的策略或更多的专注。因此，失败告诉我们成功之路是有道理的。这些论文讨论的是一种人们几乎无法控制的失败——那就是被拒绝。其他人决定谁赢谁输。但至少,研究开始表明，早期的挫折不一定是致命的。它们甚至可以让我们在工作上做得更好。但是像赢家一样得到报酬？那是另一回事。"
+        },
+        {
+          "label": "H",
+          "en": "Utrecht University sociologist Arnout van de Rijt was the lead author on the 2018 paper showing the rich get richer. He said the new finding is apparently reasonable and worth some attention. His own work showed that although the narrow winners did get much more money in the near future, the actual performance of the close losers was just as good.",
+          "zh": ""
+        },
+        {
+          "label": "I",
+          "en": "He said the people who should be paying regard to the Wang paper are the funding agents who distribute government grant money. After all, by continuing to pile riches on the narrow winners, the taxpayers are not getting the maximum bang for their buck if the close losers are performing just as well or even better. There's a huge amount of time and effort that goes into the process of selecting who gets grants, he said, and the latest research shows that the scientific establishment is not very good at distributing money. \"Maybe we should spend less money trying to figure out who is better than who,\" he said, suggesting that some more equal dividing up of money might be more productive and more efficient. Van de Rijt said he's not convinced that losing out gives people a psychological boost. It may yet be a selection effect. Even though Wang tried to account for this by culling the weakest winners, it's impossible to know which of the winners would have quit had they found themselves on the losing side.",
+          "zh": ""
+        },
+        {
+          "label": "J",
+          "en": "For his part, Wang said that in his own experience, losing did light a motivating fire. He recalled a recent paper he submitted to a journal, which accepted it only to request extensive editing, and then reversed course and rejected it. He submitted the unedited version to a more respected journal and got accepted.",
+          "zh": ""
+        },
+        {
+          "label": "K",
+          "en": "In sports and many areas of life, we think of failures as evidence of something we could have done better. We regard these disappointments as a fate we could have avoided with more careful preparation, different training, a better strategy, or more focus. And there it makes sense that failures show us the road to success. These papers deal with a kind of failure people have little control over—rejection. Others determine who wins and who loses. But at the very least, the research is starting to show that early setbacks don't have to be fatal. They might even make us better at our jobs. Getting paid like a winner, though? That's a different matter.",
+          "zh": ""
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "Being a close loser could greatly motivate one to persevere in their research.",
+          "answer": "G",
+          "evidenceQuote": "He thinks that being a close loser might give people a psychological boost, or the proverbial kick in the pants.",
+          "analysis": "【定位】由题干中的 a close loser 和 persevere in their research 定位到文章 G)段倒数第一、二句。【精析】细节辨认题。倒数第一句提到，作为一个略输者可能会给人们带来心理上的激励，或俗话所说的一种有激励效果的意外挫折。题干中的motivate 对应原文中的 give‧people‧a psychological boost,题干中的 persevere in their research 对应原文中的 persevering losers,故答案为 G)。",
+          "analysisStructured": {
+            "conclusion": "选 G：倒数第一句提到，作为一个略输者可能会给人们带来心理上的激励，或俗话所说的一种有激励效果的意外挫折。",
+            "locate": "由题干中的 a close loser 和 persevere in their research 定位到文章 G)段倒数第一、二句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "persevering losers",
+                "target": "persevere in their research",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "Grant awarders tend to favor researchers alretJ.dy recoized i:11 their repective fif? Jd_s _. __",
+          "answer": "D",
+          "evidenceQuote": "According to Barabasi, it's easier and less risky for those in positions of power to choose to hand awards and funding to those who've already been so recognized.",
+          "analysis": "【定位】由题干中的researchers already recognized定位到文章D)段最后二句。D)[ 【精析】细节归纳题。定位句指出，,巴拉巴西认为，对于那些掌权者来说，选择把奖项和资金交给那些已经得到认可的人更容易，风险也更小。题干中的 Grant awarders 和 researchers already recognized 分别对应定位句中的 those in positions of power 和 those who've already been so recognized,而题干中的 favor 表明颁奖者的倾向,与定位句中的 easier and less risky 相对应,故答案为 D)。",
+          "analysisStructured": {
+            "conclusion": "选 D：定位句指出，,巴拉巴西认为，对于那些掌权者来说，选择把奖项和资金交给那些已经得到认可的人更容易，风险也更小。",
+            "locate": "由题干中的researchers already recognized定位到文章D)段最后二句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "Suffering early setbacks might help people improve their job performance.",
+          "answer": "K",
+          "evidenceQuote": "But at the very least, the research is starting to show that early setbacks don't have to be fatal.",
+          "analysis": "【定位】由题干中的 early setbacks 和 job performance 定位到文章 K)段倒数第三、四句。【精析】同义转述题。定位句提到,但至少,研究开始表明,早期的挫折不一定是致命的。它们甚至可以让我们在工作上做得更好。题干中的 help people improve their job performance 对应原文中的 make us better at our jobs,故答案为 K)。",
+          "analysisStructured": {
+            "conclusion": "选 K：定位句提到,但至少,研究开始表明,早期的挫折不一定是致命的。它们甚至可以让我们在工作上做得更好。",
+            "locate": "由题干中的 early setbacks 和 job performance 定位到文章 K)段倒数第三、四句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "make us better at our jobs",
+                "target": "help people improve their job performance",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "Research by social scientists on the effects of career setbacks has produced contradictory findings. fill€fl! 2021 6 J3",
+          "answer": "B",
+          "evidenceQuote": "One way social scientists have probed the effects of career setbacks is to look at scientists of very similar qualifications.",
+          "analysis": "【定位】由题干中的 contradictory findings 定位到文章 B)段倒数第四句。B)[ 【精析】同义转述题。定位句指出,这一领域的研究发现了相互矛盾的结果。题干中的Research by social scientists on the effects of career setbacks 指的就是定位句中的 Studies in this area,而题干中的 contradictory findings 对应定位句中的 conflicting results,故答案为 B)。",
+          "analysisStructured": {
+            "conclusion": "选 B：定位句指出,这一领域的研究发现了相互矛盾的结果。",
+            "locate": "由题干中的 contradictory findings 定位到文章 B)段倒数第四句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "conflicting results",
+                "target": "contradictory findings",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "It is not to the best interest of taxpayers to keep giving money to narrow winners.",
+          "answer": "I",
+          "evidenceQuote": "After all, by continuing to pile riches on the narrow winners, the taxpayers are not getting the maximum bang for their buck if the close losers are performing just as well or even better.",
+          "analysis": "【定位】由题干中的 the best interest of taxpayers和 narrow winners 定位到文章 I)段第二句。【精析】同义转述题。定位句提到，如果略输者表现同样好甚至更好，通过继续把财富积累在少数赢家身上，纳税人并没有得到最大的回报。定位句中的 riches 指的就是 money。题干中的 the best interest of taxpayers 和 keep giving money to narrow winners 对应原文中的 getting the maximum bang for their buck 和 continuing to pile riches on the narrow winners,故答案为 I)。",
+          "analysisStructured": {
+            "conclusion": "选 I：定位句提到，如果略输者表现同样好甚至更好，通过继续把财富积累在少数赢家身上，纳税人并没有得到最大的回报。定位句中的 riches 指的就是 money。",
+            "locate": "由题干中的 the best interest of taxpayers和 narrow winners 定位到文章 I)段第二句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "Scientists who persisted in research without receiving a grant made greater achievements than those who got one with luck, as suggested in one study.",
+          "answer": "F",
+          "evidenceQuote": "In a study published in Nature Communications, Northwestern University sociologist Dashun Wang tracked more than 1,100 scientists who were on the border between getting a grant and missing out between 1990 and 2005.",
+          "analysis": "【定位】由题干中的 Scientists who persisted in research without. receiving a grant 和 made greater achievements 定位到文章 F)段倒数第三句。【精析】细节辨认题。定位句指出,在那些留下来的人中,略输者甚至比险胜者表现得更好。题干中的 Scientists who persisted in research without receiving a grant 和 made greater achievements分别对应定位句中的 the close losers 和performed even better,而题干中的 those who got one with luck 指的就是定位句中的 the narrow winners，题干中的 persisted in research 是对定位句中的 stayed on 的同义转述,故 答案为F)。",
+          "analysisStructured": {
+            "conclusion": "选 F：定位句指出,在那些留下来的人中,略输者甚至比险胜者表现得更好。",
+            "locate": "由题干中的 Scientists who persisted in research without. receiving a grant 和 made greater achievements 定位到文章 F)段倒数第三句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "A research paper rejected by one journal may get accepted by another.",
+          "answer": "J",
+          "evidenceQuote": "He recalled a recent paper he submitted to a journal, which accepted it only to request extensive editing, and then reversed course and rejected it.",
+          "analysis": "【定位】 由题干中的 rejected、one journal 和 get accepted 定位到文章 J)段第二、三句。【精析】细节归纳题。定位句提到，他回忆起最近他提交给某杂志的一篇论文,该杂志接受了这篇论文,却要求进行大量的编辑，然后又改口拒绝了这篇论文。他将未经编辑的版本提交给了一家更受尊敬的杂志，并被接受了。题干中的A research paper 对应原文中的 a recent paper,题干是对定位句的归纳概括，故 答案为J）。",
+          "analysisStructured": {
+            "conclusion": "选 J：定位句提到，他回忆起最近他提交给某杂志的一篇论文,该杂志接受了这篇论文,却要求进行大量的编辑，然后又改口拒绝了这篇论文。他将未经编辑的版本提交给了一家更受尊敬的杂志，并被接受了。",
+            "locate": "由题干中的 rejected、one journal 和 get accepted 定位到文章 J)段第二、三句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "a recent paper",
+                "target": "A research paper",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "According to one recent study, narrow winners of research grants had better chances to be promoted to professors.",
+          "answer": "C",
+          "evidenceQuote": "And the narrow winners were 50 percent more likely to be given a professorship.",
+          "analysis": "【定位】由题干中的 narrow winners of research grants、better chances 和 be promoted to professors 定位到文章 C)段最后一句。【精析】细节辨认题。定位句指出，险胜的人获得教授职位的可能性高出 50%。题干中的 narrow winners of research grants 和 professors 分别对应定位句中‘的 the‧narrow‧winners 和professorship,而题干中的 had better chances 就是对定位句中的 were 50 percent more likely 的同义转述,故答案为 C)。",
+          "analysisStructured": {
+            "conclusion": "选 C：定位句指出，险胜的人获得教授职位的可能性高出 50%。",
+            "locate": "由题干中的 narrow winners of research grants、better chances 和 be promoted to professors 定位到文章 C)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "One researcher suggests it might be more fruitful to distribute grants on a relatively equal basis.",
+          "answer": "I",
+          "evidenceQuote": "\"Maybe we should spend less money trying to figure out who is better than who,\" he said, suggesting that some more equal dividing up of money might be more productive and more efficient.",
+          "analysis": "【定位】由题干中的more fruitful、distribute grants 和 on a relatively equal basis 定位到文章I)段倒数第四句。【精析】同义转述题。定位句指出，也许我们应该花更少的钱来弄清楚谁比谁更优秀,这暗示一些更平等的资金分配可能会更有成效，更有效率。题干中的 more fruitful 和 on a relatively equal basis 分别对应定位句中的 more productive and more efficient 和 more equal，而题干中的distribute grants 是对定位句中的 dividing up of money的同义转述,故答案为 I)。",
+          "analysisStructured": {
+            "conclusion": "选 I：定位句指出，也许我们应该花更少的钱来弄清楚谁比谁更优秀,这暗示一些更平等的资金分配可能会更有成效，更有效率。",
+            "locate": "由题干中的more fruitful、distribute grants 和 on a relatively equal basis 定位到文章I)段倒数第四句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "Minor setbacks in their early career may have a strong negative effect on the career of close losers.",
+          "answer": "E",
+          "evidenceQuote": "Small early career setbacks seem to have a disproportionate effect down the line.",
+          "analysis": "【定位】由题干中的 Minor setbacks in their early career 和 a strong negative effect 定位到文章 E)段第二、三句。【精析】同义转述题。定位句提到,职业生涯早期的小挫折似乎会对未来产生不成比例的影响。那些没有杀死他们的东西让他们变得更弱了。题干中的 Minor setbacks in their early career 和 a strong negative effect 分别对应原文中的 Small early career setbacks 和 have a disproportionate effect,故答案为 E)。",
+          "analysisStructured": {
+            "conclusion": "选 E：定位句提到,职业生涯早期的小挫折似乎会对未来产生不成比例的影响。那些没有杀死他们的东西让他们变得更弱了。",
+            "locate": "由题干中的 Minor setbacks in their early career 和 a strong negative effect 定位到文章 E)段第二、三句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "Boredom has become trendy. Studies point to how boredom is good for creativity and innovation, as well as mental health. It is found that people are more creative following the completion of a tedious task. When people are bored, they have an increase in \"associative thought\"—the process of making new connections between ideas, which is linked to innovative thinking. These studies are impressive, but in reality, the benefits of boredom may be related to having time to clear your mind, be quiet, or daydream.",
+            "In our stimulation-rich world, it seems unrealistic that boredom could occur at all. Yet, there are valid reasons boredom may feel so painful. As it turns out, boredom might signal the fact that you have a need that isn't being met.",
+            "Our always-on world of social media may result in more connections, but they are superficial and can get in the way of building a real sense of belonging. Feeling bored may signal the desire for a greater sense of community and the feeling that you fit in with others around you. So take the step of joining an organization to build face-to-face relationships. You'll find depth that you won't get from your screen no matter how many likes you get on your post.",
+            "Similar to the need for belonging, bored people often report that they feel a limited sense of meaning. It's a fundamental human need to have a larger purpose and to feel like we're part of something bigger than ourselves. When people are bored, they're more likely to feel less meaning in their lives. If you want to reduce boredom and increase your sense of meaning, seek work where you can make a unique contribution, or find a cause you can support with your time and talent.",
+            "If your definition of boredom is being quiet, mindful, and reflective, keep it up. But if you're struggling with real boredom and the emptiness it provokes, consider whether you might seek new connections and more significant challenges. These are the things that will genuinely relieve boredom and make you more effective in the process."
+          ],
+          "paragraphsZh": [
+            "无聊已经成为一种时尚。研究指出,无聊是如何有利于创造力和创新，以及心理健康。研究发现，人们在完成一项枯燥乏味的任务后更有创造力。当人们感到无聊时，他们会增加“联想思维”——即在思想之间建立新联系的过程，这与创新思维有关。这些研究令人印象深刻，但实际上，无聊的好处可能与有时间理清思路、保持安静或做白日梦有关。",
+            "在我们这个充满刺激的世界里，无聊的发生似乎一点都不现实。然而,无聊可能会让人感到痛苦,这是有合理的理由的。事实证明,无聊可能意味着你的需求没有得到满足。",
+            "我们一直在线的社交媒体世界可能会产生更多的联系，但这些联系是肤浅的，可能会妨碍我们建立真正的归属感。感到无聊可能表明更强烈的群体意识的欲望，并且想要融入到你周围的人之中，因此,采取措施加入一个组织,建立面对面的关系。你会拥有深度的人际交往，这是你无论在你的帖子上得到多少点赞都获得不了的。",
+            "与归属感的需求类似，感到无聊的人经常报告说，他们感觉到有限的意义感。这是一种基本的人类需求,需要有一个更大的目标,感觉自己是比自己更大的事物的一部分。当人们感到无聊时，他们更有可能觉得生活没有什么意义。如果你想减少无聊感，增加你的意义感，找一份你能做出独特贡献的工作,或者找一个你能用时间和才能支持的事业。",
+            "如果你对无聊的定义是安静、专注和反省,那就坚持下去。但是,如果你正与真正的无聊和它所引发的空虚作斗争,考虑一下你是否可能寻求新的联系和更重大的挑战。这些事情将真正缓解无聊，让你在这个过程中更有效率。"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What have studies found about boredom?",
+              "options": {
+                "A": "It facilitates innovative thinking.",
+                "B": "It is a result of doing boring tasks. fill\u000b 2021 \f 6 Ji",
+                "C": "It helps people connect with others.",
+                "D": "It does harm to one's mental health."
+              },
+              "answer": "A",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的 studies 和 boredom 定位到第一段第二、三句。【精析】细节辨认题。文章第一段第二句提到,研究指出，无聊是如何有利于创造力的。第三句提到，研究发现，人们在完成一项枯燥乏味的任务后更有创造力。第四句进一步指出，当人们感到无聊时，他们会增加“联想思维”，这与创新思维有关。由此可见,科学家对无聊所做的研究表明，无聊可以激发人们的创造性思维，故 答案为A)。【避错】文章第一段第三句提到，人们在完成一项枯燥乏味的任务后更有创造力，从事无聊工作的结果是有创造力，而不是更加无聊，故排除B）。C)项是根据第四句中 new connections 设置的干联系的过程，而非无聊帮人们与他人建立联系，故排除。文章第一段第二句提到，无聊如何有利于创造力和创新，以及心理健康。由此可见，无聊对心理健康是有益的，而非有害的,故排除D）。",
+              "analysisStructured": {
+                "conclusion": "选 A：文章第一段第二句提到,研究指出，无聊是如何有利于创造力的。第三句提到，研究发现，人们在完成一项枯燥乏味的任务后更有创造力。",
+                "locate": "由题干中的 studies 和 boredom 定位到第一段第二、三句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "文章第一段第三句提到，人们在完成一项枯燥乏味的任务后更有创造力，从事无聊工作的结果是有创造力，而不是更加无聊，故排除B）"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "C)项是根据第四句中 new connections 设置的干联系的过程，而非无聊帮人们与他人建立联系，故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "文章第一段第二句提到，无聊如何有利于创造力和创新，以及心理健康。由此可见，无聊对心理健康是有益的，而非有害的,故排除D）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What does the author say boredom might indicate?",
+              "options": {
+                "A": "A need to be left alone.",
+                "B": "A desire to be fulfilled.",
+                "C": "A conflict to be resolved.",
+                "D": "A feeling to be validated."
+              },
+              "answer": "B",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的 boredom might indicate 定位到第二段最后一句。【精析】推理判断题。定位句提到,事实证明，无聊可能表明你的需求没有得到满足。由此可知，当人们感到无聊时，这表明人们的某种需求未得到满足,故 答案为B)。【避错】文章第五段第一句提到,如果你对无聊的定义是安静、专注和反省,那就坚持下去。但并未提到无聊意味着需要独处，由此可知，该选项过于片面,故排除A)。文中并未提及无聊意味着需要解决的冲突，故排除C)。文章第三段第二句提到，感到无聊可能表明更强烈的群体意识渴望，并且想要融入你周围的人之中,这与想法或情感被认同有所不同，故排除D）。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句提到,事实证明，无聊可能表明你的需求没有得到满足。由此可知，当人们感到无聊时，这表明人们的某种需求未得到满足,故 答案为B)。",
+                "locate": "由题干中的 boredom might indicate 定位到第二段最后一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "文章第五段第一句提到,如果你对无聊的定义是安静、专注和反省,那就坚持下去。但并未提到无聊意味着需要独处，由此可知，该选项过于片面,故排除A)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "文中并未提及无聊意味着需要解决的冲突，故排除C)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "文章第三段第二句提到，感到无聊可能表明更强烈的群体意识渴望，并且想要融入你周围的人之中,这与想法或情感被认同有所不同，故排除D）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What do we learn about social media from the passage?",
+              "options": {
+                "A": "It may be an obstacle to expanding one's connections.",
+                "B": "It may get in the way of enhancing one's social status.",
+                "C": "It may prevent people from developing a genuine sense of community.",
+                "D": "It may make people feel that they ought to fit in with the outside world."
+              },
+              "answer": "C",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的 social media定位到第三段第一、二句。【精析】推理判断题。定位句指出,我们一直在线的社交媒体世界可能会产生更多的联系，但这些联系是肤浅的，可能会妨碍建立真正的归属感。感到无聊可能表明更强烈的群体意识的欲望，并且想要融入你周围的人之中。由此可见，过多的社交媒体会妨碍我们建立真正的归属感，造成群--体意识的缺失，故 答案为C)。【避错】文章第三段第一句指出，我们一直在线的社交媒体世界可能会产生更多的联系，由此可见，社交媒体是可以扩大人际关系的，故排除 A）。文中并未提及社交媒体会妨碍人们提高社会地位，故排除B）。文章第三段第二句指出，感到无聊可能表明更强烈的群体意识欲望，并且想要融入你周围的人之中，由此可见，社交媒体并不能帮助人们融入周围的人群中，而是妨碍了人们现实生活的粘合度，故排除D)。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句指出,我们一直在线的社交媒体世界可能会产生更多的联系，但这些联系是肤浅的，可能会妨碍建立真正的归属感。感到无聊可能表明更强烈的群体意识的欲望，并且想要融入你周围的人之中。",
+                "locate": "由题干中的 social media定位到第三段第一、二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "偷换概念",
+                    "reason": "文章第三段第一句指出，我们一直在线的社交媒体世界可能会产生更多的联系，由此可见，社交媒体是可以扩大人际关系的，故排除 A）"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "文中并未提及社交媒体会妨碍人们提高社会地位，故排除B）"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "文章第三段第二句指出，感到无聊可能表明更强烈的群体意识欲望，并且想要融入你周围的人之中，由此可见，社交媒体并不能帮助人们融入周围的人群中，而是妨碍了人们现实生活的粘合度，故排除D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What does the author suggest people do to get rid of boredom?",
+              "options": {
+                "A": "Count the likes they get on their posts.",
+                "B": "Reflect on how they relate to others.",
+                "C": "Engage in real-life interactions.",
+                "D": "Participate in online discussions."
+              },
+              "answer": "C",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的 get rid of boredom 定位到第三段第三句和最后一段第二、三句。【精析】推理判断题。第三段第三句提到采取措施加入一个组织，建立面对面的关系。最后一段第二句提到，如果你正与真正的无聊和它所引发的空虚作斗争，考虑一下你是否可能寻求新的联系和更重大的挑战。这些事情将真正缓解无聊，让你在这个过程中更有效率。综合两部分内容可知,答案为 C)。【避错】文章第三段最后一句明确提到，你会拥有深度的人际交往，这是你无论在你的帖子上得到多少点赞都获得不了的。由此可见，社交媒体上获得的关注，并不能满足人们现实生活中的情感需要，故排除A。文章并未提及人们可以通过反思如何与他人相处来摆脱无聊，故排除B）。文章第三段最后一句只提到了发表帖子这种网络社交方式,并未提及在线讨论,D)不符合文义,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：第三段第三句提到采取措施加入一个组织，建立面对面的关系。最后一段第二句提到，如果你正与真正的无聊和它所引发的空虚作斗争，考虑一下你是否可能寻求新的联系和更重大的挑战。",
+                "locate": "由题干中的 get rid of boredom 定位到第三段第三句和最后一段第二、三句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "文章第三段最后一句明确提到，你会拥有深度的人际交往，这是你无论在你的帖子上得到多少点赞都获得不了的。由此可见，社交媒体上获得的关注，并不能满足人们现实生活中的情感需要，故排除A"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "文章并未提及人们可以通过反思如何与他人相处来摆脱无聊，故排除B）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What should people do to enhance their sense of meaning?",
+              "options": {
+                "A": "Try to do something original.",
+                "B": "Confront significant challenges.",
+                "C": "Define boredom in their unique way.",
+                "D": "Devote themselves to a worthy cause."
+              },
+              "answer": "D",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的 enhance their sense of meaning定位到第四段最后一句。·【精析】推理判断题。定位句指出,如果你想减少无聊感,增加你的意义感，找一份你能做出独特贡献的工作，或者找一个你能用时间和才能支持的事业。由此可见，作者认为，人们想要增加意义感的两种方法为：一、找一份可以做出独特贡献的工作；二、找一份能有时间和才能支持的事业。故答案为 D)。【避错】文章第四段最后一句指出，要增加意义感，找一份你能做出独特贡献的工作，但原创的事情并不一定能做出独特的贡献,故排除A)。最后一段第二句提到，寻求新的联系和更重大的挑战可以真正缓解无聊。由此可见，这是缓解无聊的一种方式，与意义感无关，故排除-B)。文中并未提及以独特的方式定义无聊，故排除C)。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句指出,如果你想减少无聊感,增加你的意义感，找一份你能做出独特贡献的工作，或者找一个你能用时间和才能支持的事业。由此可见，作者认为，人们想要增加意义感的两种方法为：一、找一份可以做出独特贡献的工作；二、找一份能有时间和才能支持的事业。",
+                "locate": "由题干中的 enhance their sense of meaning定位到第四段最后一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "文章第四段最后一句指出，要增加意义感，找一份你能做出独特贡献的工作，但原创的事情并不一定能做出独特的贡献,故排除A)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "最后一段第二句提到，寻求新的联系和更重大的挑战可以真正缓解无聊。由此可见，这是缓解无聊的一种方式，与意义感无关，故排除-B)。文中并未提及以独特的方式定义无聊，故排除C)"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "Can you remember what you ate yesterday? If asked, most people will be able to give a vague description of their main meals： breakfast, lunch, dinner. But can you be sure you've noted every snack bar in your car, or every handful of nuts at your desk? Most people will have a feeling that they've missed something out.",
+            "We originally had this suspicion back in 2016, puzzled by the fact that national statistics showed calorie consumption falling dramatically over past decades. We found reliable evidence that people were drastically under-reporting what they ate.",
+            "Now the Office for National Statistics has confirmed that we are consuming 50% more calories than our national statistics claim.",
+            "Why is this happening? We can point to at least three potential causes. One is the rise in obesity levels itself. Under-reporting rates are much higher for obese people, because they simply consume more food, and thus have more to remember.",
+            "Another cause is that the proportion of people who are trying to lose weight has been increasing over time. People who want to lose weight are more likely to under-report their eating—regardless of whether they are overweight or not. This may be driven partly by self-deception or \"wishful thinking\".",
+            "The final potential cause is an increase in snacking and eating out over recent decades—both in terms of how often they happen and how much they contribute to our overall energy intake. Again, there is 四级2021年6月 51evidence that food consumed out of the home is one of the most poorly recorded categories in surveys.",
+            "So, what's the message conveyed? For statistics, we should invest in more accurate measurement options. For policy, we need to focus on options that make it easy for people to eat fewer calories. If people do not know how much they are eating, it can be really hard for them to stick to a diet. Also, we should be looking for new ways to ensure what people eat wouldn't have much impact on their waistlines. If this works, it won't matter if they can't remember what they ate yesterday."
+          ],
+          "paragraphsZh": [
+            "晚餐。但是你能确定你注意到了你在车里吃的小吃,或者你桌子上的每一把坚果吗？大多数人都会觉得自己漏掉了什么。",
+            "早在2016年我们就有了这种怀疑，因为国家统计数据显示，在过去儿十年，卡路里消耗量大幅下降,这让我们感到困惑。我们发现了可靠的证据,证明人们严重地漏报了他们的饮食。",
+            "现在国家统计局已经证实，我们消耗的卡路里比国家统计数据声称的多50%。",
+            "为什么会发生这种情况？我们可以指出至少三个潜在的原因。一是肥胖水平本身的上升。肥胖者的漏报率要高得多，因为他们的确吃了更多的食物，因此需要记住更多的信息。",
+            "另一个原因是，随着时间的推移,试图减肥的人的比例一直在增加。无论超重与否，想要减肥的人更有可能漏报他们的饮食。部分原因可能是自欺欺人或“痴心妄想”。",
+            "最后一个潜在的原因是,近几十年来,吃零食和外出吃饭的人越来越多——不仅体现在此类事情发生的频率上,也体现在此类事情对我们整体能量摄入的贡献上。同样,有证据表明,在调查中,外出吃掉的食物是记录最少的类别之一。",
+            "那么,这传递了什么信息呢？在统计方面,我们应该投资于更精确的计量方法。在政策方面,我们需要关注那些让人们容易摄入更少卡路里的选择。如果人们不知道自己吃了多少,那他们就真的很难坚持节食了。此外,我们应该寻找新的方法来确保人们的饮食不会对他们的腰围产生太大影响。如果这个方法有效,就算他们记不住昨天吃了什么也没关系。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What did the author suspect back in 2016?",
+              "options": {
+                "A": "Calorie consumption had fallen drastically over the decades.",
+                "B": "Most people surveyed were reluctant to reveal what they ate.",
+                "C": "The national statistics did not reflect the actual calorie consumption.",
+                "D": "Most people did not include snacks when reporting their calorie intake."
+              },
+              "answer": "C",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的 suspect 和 back in 2016 定位到第二段。【精析】推理判断题。定位段指出,早在2016 年他们就有了这种怀疑，因为国家统计数据显示，在过去几十年，卡路里消耗量大幅下降，这让他们感到困惑。有可靠的证据证明人们严重地漏报了他们吃的东西。由此可见，有证据显示人们漏报了自己摄入的食物，因此作者怀疑国家统计局数据的真实性,故答案为 C)。【避错】文章第二段指出，国家统计数据显示，过去几十年，卡路里消耗量大幅下降，这让他们感到困惑。由此可见，卡路里消耗量的下降数据令人困惑,这是引起怀疑的原因，并非怀疑的内容，故排除A)。下文中提到人们漏报数据的原因，并非不想透露，而是因为某些原因无法准确汇报，故排除B）。文章第一段倒数第二句提到，你能确定你注意到了你在车里吃的小吃,或者你桌子上的每一把坚果吗,这是一个反问的句子，并不是作者的怀疑,而是一个事实,故排除D)。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位段指出,早在2016 年他们就有了这种怀疑，因为国家统计数据显示，在过去几十年，卡路里消耗量大幅下降，这让他们感到困惑。有可靠的证据证明人们严重地漏报了他们吃的东西。",
+                "locate": "由题干中的 suspect 和 back in 2016 定位到第二段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "文章第二段指出，国家统计数据显示，过去几十年，卡路里消耗量大幅下降，这让他们感到困惑。由此可见，卡路里消耗量的下降数据令人困惑,这是引起怀疑的原因，并非怀疑的内容，故排除A)"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "下文中提到人们漏报数据的原因，并非不想透露，而是因为某些原因无法准确汇报，故排除B）"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "文章第一段倒数第二句提到，你能确定你注意到了你在车里吃的小吃,或者你桌子上的每一把坚果吗,这是一个反问的句子，并不是作者的怀疑,而是一个事实,故排除D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What has the Office for National Statistics verified?",
+              "options": {
+                "A": "People's calorie intake was far from accurately reported.",
+                "B": "The missing out of main meals leads to the habit of snacking.",
+                "C": "The nation's obesity level has much to do with calorie intake.",
+                "D": "Calorie consumption is linked to the amount of snacks one eats."
+              },
+              "answer": "A",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的 the Office for National Statistics 和 verified 定位到第三段。「【精析】细节辨辨认题。定位段提到,现在国家统计局已经证实，我们消耗的卡路里比国家统计数据声称的多50%。由此可知，国家统计局所报道的数据，与人们消耗卡路里的真实数据有很大的出入,故 答案为A)。【避错】文章第三段提到，现在国家统计局已经证实，我们消耗的卡路里比国家统计数据声称的多50%。由此可见，国家统计局仅仅证实了这一个方面，即人们消耗卡路里的真实情况，故排除B）、C)和D)项。",
+              "analysisStructured": {
+                "conclusion": "选 A：细节辨辨认题。定位段提到,现在国家统计局已经证实，我们消耗的卡路里比国家统计数据声称的多50%。",
+                "locate": "由题干中的 the Office for National Statistics 和 verified 定位到第三段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "文章第三段提到，现在国家统计局已经证实，我们消耗的卡路里比国家统计数据声称的多50%。由此可见，国家统计局仅仅证实了这一个方面，即人们消耗卡路里的真实情况，故排除B）、C)和D)项"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "文章第三段提到，现在国家统计局已经证实，我们消耗的卡路里比国家统计数据声称的多50%。由此可见，国家统计局仅仅证实了这一个方面，即人们消耗卡路里的真实情况，故排除B）、C)和D)项"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "文章第三段提到，现在国家统计局已经证实，我们消耗的卡路里比国家统计数据声称的多50%。由此可见，国家统计局仅仅证实了这一个方面，即人们消耗卡路里的真实情况，故排除B）、C)和D)项"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What do we learn about obese people from the passage?",
+              "options": {
+                "A": "They usually keep their eating habits a secret.",
+                "B": "They overlook the potential causes of obesity.",
+                "C": "They cannot help eating more than they should.",
+                "D": "They have difficulty recalling what they have eaten."
+              },
+              "answer": "D",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的obese people定位到第四段最后一句。【精析】推理判断题。定位句指出，肥胖者的漏报率要高得多，因为他们的确吃了更多的食物，因此需要记住更多的信息。由此可见，肥胖者因为自己摄人的食物过多，因此无法事无巨细地将自己所吃的食物完全记住,故 答案为D）。【避错】文章第四段最后一句指出，肥胖者的漏报率要高得多，,因为他们的确吃了更多的食物，因此需要记住更多的信息。由此可见，肥胖者漏报率较高的原因，并不是不愿意泄露自己已的饮食情况，而是记不全,故排除A)。文中并未提及肥胖者忽视了肥胖的潜在原因,故排除 B)。文章第四段最后一句提到,肥胖者吃更多的食物，但未提及他们忍不住吃得比他们应该吃的多,故排除C)。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句指出，肥胖者的漏报率要高得多，因为他们的确吃了更多的食物，因此需要记住更多的信息。由此可见，肥胖者因为自己摄人的食物过多，因此无法事无巨细地将自己所吃的食物完全记住,故 答案为D）。",
+                "locate": "由题干中的obese people定位到第四段最后一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "文章第四段最后一句指出，肥胖者的漏报率要高得多，,因为他们的确吃了更多的食物，因此需要记住更多的信息。由此可见，肥胖者漏报率较高的原因，并不是不愿意泄露自己已的饮食情况，而是记不全,故排除A)"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "文中并未提及肥胖者忽视了肥胖的潜在原因,故排除 B)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "文章第四段最后一句提到,肥胖者吃更多的食物，但未提及他们忍不住吃得比他们应该吃的多,故排除C)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What often goes unnoticed in surveys on food consumption?",
+              "options": {
+                "A": "The growing trend of eating out.",
+                "B": "The potential causes of snacking.",
+                "C": "People's home energy consumption.",
+                "D": "People's changing diet over the years."
+              },
+              "answer": "A",
+              "evidencePara": 6,
+              "analysis": "【定位】由题干中的 unnoticed in surveys on food consumption 和题文同序原则定位到第六段。【精析】细节辨认题。第六段提到，最后一个潜在的原因是，近儿十年来，吃零食和外出吃饭的人越来越多,有证据表明，在调查中，外出吃掉的食物是记录最少的类别之一。由此可见，外出就餐通常被人们忽略，故答案为 A)。【避错】第六段第一句提到吃零食的人越来越多，但并未提及吃零食的潜在原因,故排除 B)。第六段只是提到外出就餐对人们整体能量摄人的影响,并未提及家庭能源的消耗,故排除 C)。文章第六段提到人们在吃零食以及外出就餐这两个方面的变化，但饮食习惯的变化并不是食物摄入量调查中经常被忽视的方面,D)项不符合文义，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：第六段提到，最后一个潜在的原因是，近儿十年来，吃零食和外出吃饭的人越来越多,有证据表明，在调查中，外出吃掉的食物是记录最少的类别之一。由此可见，外出就餐通常被人们忽略，故答案为 A)。",
+                "locate": "由题干中的 unnoticed in surveys on food consumption 和题文同序原则定位到第六段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "第六段第一句提到吃零食的人越来越多，但并未提及吃零食的潜在原因,故排除 B)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "第六段只是提到外出就餐对人们整体能量摄人的影响,并未提及家庭能源的消耗,故排除 C)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "文章第六段提到人们在吃零食以及外出就餐这两个方面的变化，但饮食习惯的变化并不是食物摄入量调查中经常被忽视的方面,D)项不符合文义，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What does the author suggest policymakers do about obesity?",
+              "options": {
+                "A": "Remind people to cut down on snacking.",
+                "B": "Make sure people eat non-fattening food.",
+                "C": "Ensure people don't miss their main meals.",
+                "D": "See that people don't stick to the same diet."
+              },
+              "answer": "B",
+              "evidencePara": 7,
+              "analysis": "【定位】由题干中的 policymakers do about obesity 定位到最后一段第三至五句。【精析】推理判断题。定位句指出,在政策方面,我们需要关注那些让人们容易摄入更少卡路里的选择。如果人们不知道自己吃了多少，那他们就真的很难坚持节食了。此外，我们应该寻找新的方法来确保人们的饮食不会对他们的腰围产生太大影响。由此可见，作者认为，政策制定者应该引导人们多吃一些卡路里较少的食物，使之尽量减少对体重的影响,故答案为 B)。【避错】定位句提到，在政策方面，我们需要关注那些让人们容易摄入更少卡路里的选择。我们应该寻找新的方法来确保人们的饮食不会对他们的腰围产生太大影响。由此可见,这是一个全面低卡饮食的建议,并不是只针对零食，故排除A)。文中提到用低卡路里饮食来确保腰围不再增加,并没有提到主餐的话题,故排除 C)。最后一段第四句指出，如果人们不知道自己吃了多少，那他们就真的很难坚持节食了。由此可见，作者认为肥胖者应坚持节食,而不是让人们坚持不同的饮食,故排除 D)。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句指出,在政策方面,我们需要关注那些让人们容易摄入更少卡路里的选择。如果人们不知道自己吃了多少，那他们就真的很难坚持节食了。",
+                "locate": "由题干中的 policymakers do about obesity 定位到最后一段第三至五句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "定位句提到，在政策方面，我们需要关注那些让人们容易摄入更少卡路里的选择。我们应该寻找新的方法来确保人们的饮食不会对他们的腰围产生太大影响。由此可见,这是一个全面低卡饮食的建议,并不是只针对零食，故排除A)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "文中提到用低卡路里饮食来确保腰围不再增加,并没有提到主餐的话题,故排除 C)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "最后一段第四句指出，如果人们不知道自己吃了多少，那他们就真的很难坚持节食了。由此可见，作者认为肥胖者应坚持节食,而不是让人们坚持不同的饮食,故排除 D)"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "龙井(Longjing)是一种绿茶,主要产自中国东部沿海的浙江省。龙井茶独特的香味和口感为其赢得了“中国名茶”的称号，在中国深受大众的欢迎，在海外饮用的人也越来越多。龙井茶通常手工制作，其价格可能极其昂贵，也可能比较便宜，这取决于茶的生长地、采摘时间和制作工艺。龙井茶富含维生素C和其他多种有益健康的元素。经常喝龙井茶有助于减轻疲劳、延缓衰老。",
+    "referenceEn": "is mainly produced in Zhejiang Province on the east coast of China. Winning the title of \"China's Famous Tea\" for the unique fragrance and taste, it enjoys great popularity in China and attracts a growing number of consumers abroad. Mostly handmade, Longjing ranges in price from costly in an extreme way to fairly cheap, depending on the location of cultivation, time\"of'picking\"and'techniques-of processing. The tea is an excellent source of vitamin C and many other elements important for good health. Therefore, drinking Longjing tea frequently contributes s to allaying tiredness and delaying aging",
+    "keyPhrases": [
+      "顶级龙井 superior Longjing",
+      "保健功能 healthcare function",
+      "白茶 white tea"
+    ],
+    "analysis": "Longjing is a green tea variety which」1．第一句介绍龙井的种类和产地。可将“龙井是一种绿茶\"译作主tea plantation 茶园tea-picking 采茶tea ceremony 茶道fermentation 发酵句,将“主要产自.浙江省”译作 which 引导的定语从句。注意“主要”不要漏译，可译作副词 mainly。故本句可译为“Longjing is a green tea variety which is mainly produced in Zhejiang Province on the east coast of China. \"。2．第二句介绍了龙井茶的受欢迎程度。可将“龙井茶独特的香味·称号”作为主句，“在中国·越来越多”作为状语,译为\"The unique fragrance and taste earn it the title of “\"China's Famous Tea\"， making it greatly popular in China and attracting a growing number of consumers abroad. \"。3.第三句介绍了龙井茶的价格跨度。“手工制作”可译作定语;“取决于….\"是常见的结构,可用现在分词结构depending.on..译作伴随状语,也可用过去分词结构 determined by.··。4.第四句是一个简单句,翻译的难点在于词汇的选择。“富含”可译为 an excellent source of;“有益健康的”可译为 be beneficial to health.5.第五句介绍了龙井茶对人体的好处，与上一句暗含着因果关系，表达方式,译文中选用的 allaying 和 delaying 两词有押韵的效果。"
+  }
+}

@@ -1,0 +1,1730 @@
+{
+  "id": "2019-06-set3",
+  "title": "2019年6月英语四级真题（第3套）",
+  "year": 2019,
+  "month": 6,
+  "set": 3,
+  "audioPath": "audio/2019-06-set1.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to write a news report to your campus newspaper on a visit to a volunteer activity organized by your Student Union to assist elderly people in the neighborhood. You should write at least 120 -words but no more than 180 -words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "A Visit to Elderly People Brings Them Great Laughter and Joy [11 Students from the School of Physics took part in a volunteer activity organized by the Student Union to assist elderly people in the neighborhood this weekend, bringing them great laughter and joy. With the increasing awareness of the aging of population, the whole society sets out to take better care of and show more respect for our senior citizens for their lifelong dedication and commitment to our society.\n\nIn response to the call, this weekend a group of volunteers went to the local community to communicate with the elderly and help them with some housework. Much pleased at their coming, all the elderly people expressed their sincere thanks for young volunteers5 com pany. In the light of many adult children not being able to visit their aging parents frequently, many old people have to endure loneliness. T hus,【5 1 what matters most to them is the company and listening attentively is just a good idea. [6J The Student Union expressed their willingness to sponsor more meaningful activities like this to serve our society with college students5 passion and talents.",
+    "sampleTranslation": "r i ] 介绍志愿活动发生的时间、地点、人物和结果，使用现在分词短语作目的状语，增加了句式的多样性。 [ 2 ] 使用W ith引导的短语介绍活动发生的社会背景。 【3】介绍活动目的及内容。 【4】使用介词短语In the light o f...作状语，表明原因。 [ 5 ] 准确使用主语从句,彰显语法功底。 【6】以活动组织者的表态结束全文。",
+    "scoringPoints": [
+      "第1段介绍志愿活动发生的时间、地点、人物和结果：本周末物理学院的学生参加了帮助社区老人的志愿活动，给老人们带去了笑声与欢乐。 ]",
+      "：第2段具体介绍活动背景及活动内容：随着人们逐渐意识到老龄化现象，社-1--© ：会开始更加重视对老年人的照顾和尊重。本周末志愿者们来到社区与老人；; ：交流并帮助他们做家务，老人们都很高兴，并对他们的陪伴表示感谢。 ]",
+      "第3段以活动组织者的表态结束全文：学生会表示他们愿意举办更多类似的；有意义的活动。 ]"
+    ],
+    "usefulExpressions": [
+      "encouragement 鼓励",
+      "obtain 获得，得到",
+      "a sale of goods for charity 义卖",
+      "initiate 发起",
+      "harmony 和谐;融洽相处",
+      "devotion 奉献，忠心",
+      "responsibility 责任",
+      "be supposed to 应该",
+      "expectation 期望"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A）, B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              157.6
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A 9-year-old Central California boy braved strong currents and cold water to swim from San Francisco to Alcatraz Island and back. A California television station in Fresno reported Tuesday that James Savage set a record as the youngest swimmer to make the journey to the former prison. The TV station reported that by completing the swim, the fourth-grade student from Los Banos broke a record previously held by a 10-year-old boy. James said that waves in the San Francisco Bay hitting him in the face 30 minutes into his swim made him want to give up. ⑵His father said he had offered his son $100 as a reword； to encourage his struggling son, he doubled it to $200. James pushed forward, making it to Alcatraz Island and back in a little more than two hours. Alcatraz is over a mile from the mainland.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What did the boy from Central California do according to the report?",
+                "options": {
+                  "A": "He set a record by swimming to and from an island.",
+                  "B": "He celebrated his ninth birthday on a small island.",
+                  "C": "He visited a prison located on a faraway island.",
+                  "D": "He swam around an island near San Francisco."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。新闻开头提到，一位来自加利福尼亚的九岁男孩从旧金山游泳到了恶魔岛并返回，创造了一项新的纪录。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。新闻开头提到，一位来自加利福尼亚的九岁男孩从旧金山游泳到了恶魔岛并返回，创造了一项新的纪录。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What did the father do to encourage his son?",
+                "options": {
+                  "A": "He doubled the reward.",
+                  "B": "He set him an example.",
+                  "C": "He cheered him on all the way.",
+                  "D": "He had the event covered on TV."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。新闻中提到,这位父亲说他给孩子100美元作为奖励，但为了鼓励儿子，他把奖励金额加倍了。由此可知,父亲通过加倍奖励来鼓励儿子游泳。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。新闻中提到,这位父亲说他给孩子100美元作为奖励，但为了鼓励儿子，他把奖励金额加倍了。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              157.6,
+              288.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "On the 1st of January, new regulations will come into effect which eliminate an annual leave bonus for people who put off marrying until the age of 23 for women, and 25 for men, the South China Morning Post reports. The holiday bonus was designed to encourage young people to delay getting married in line with China's one-child policy. But with that policy now being abolished, this holiday incentive is no longer necessary, the government says. In Shanghai, a young couple at a marriage registration office told the paper that they decided to register their marriage as soon as possible to take advantage of the existing policy, because an extra holiday was a big deal for them. In Beijing, one registration office had about 300 couples seeking to get married the day after the changes were announced, rather than the usual number of between 70 and 80. But one lawyer tells the paper that the changes still have to be adopted by local governments and these procedures take time. So people who are rushing to register for marriage can relax.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3,
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What was the purpose of the annual leave bonus in China?",
+                "options": {
+                  "A": "To end the one-child policy.",
+                  "B": "To encourage late marriage.",
+                  "C": "To increase working efficiency.",
+                  "D": "To give people more time to travel."
+                },
+                "answer": "B",
+                "analysis": "目的原因题。新闻中提到,1 月1 日新的规定将要开始执行，不再为晚婚夫妻提供年假奖励，当初制定这一政策的目的是为了配合独生子女政策，鼓励年轻人晚婚。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：目的原因题。新闻中提到,1 月1 日新的规定将要开始执行，不再为晚婚夫妻提供年假奖励，当初制定这一政策的目的是为了配合独生子女政策，鼓励年轻人晚婚。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What do we learn about the new regulations?",
+                "options": {
+                  "A": "They will not be welcomed by young people.",
+                  "B": "They will help to popularize early marriage.",
+                  "C": "They will boost China's economic growth.",
+                  "D": "They will not come into immediate effect."
+                },
+                "answer": "D",
+                "analysis": "细节推断题。新闻末尾提到，新规必须经过地方政府批准才能生效,而这一过程需要一些时间。由此推断,新规不会马上生效。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻末尾提到，新规必须经过地方政府批准才能生效,而这一过程需要一些时间。由此推断,新规不会马上生效。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              288.3,
+              422.9
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Everyone loves a good house party, but the cleaning-up the next morning isn't as enjoyable. Now, however, a New Zealand-based start-up company aims to bring messy homes-and even splitting headaches— back to normal. The properly-named start-up Morning-After Maids was launched about a month ago in Auckland by roommates Rebecca Foley and Catherine Ashurst. Aside from cleaning-up, the two will also cook breakfast and even get coffee and painkillers for recovering merrymakers. Although they are both gainfully employed, they fit cleaning jobs into their nights and weekends, which is when their service is in most demand anyway. Besides being flooded with requests from across the country, Foley and Ashurst have also received requests from the U. S. and Canada to provide services there. ⑺They are reportedly meeting with lawyers to see how best to take the business forward.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  6,
+                  5
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What is the news report mainly about?",
+                "options": {
+                  "A": "Cleaning service in great demand all over the world.",
+                  "B": "Two ladies giving up well-paid jobs to do cleaning.",
+                  "C": "A new company to clean up the mess after parties.",
+                  "D": "Cleaners gainfully employed at nights and weekends."
+                },
+                "answer": "C",
+                "analysis": "主旨大意题。新闻开头提到*人们喜欢在家里聚会，但第二天早上的卫生清洁却是令人不快，一家专门负责聚会后卫生清洁的公司应运而生了。接下来新闻围绕这家保洁公司展开，介绍了该公司的服务内容及其发展状况*由此可知,新闻的主旨是一家负责聚会后卫生保洁的公司。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：主旨大意题。新闻开头提到*人们喜欢在家里聚会，但第二天早上的卫生清洁却是令人不快，一家专门负责聚会后卫生清洁的公司应运而生了。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What is a common problem with a house party?",
+                "options": {
+                  "A": "It takes a lot of time to prepare.",
+                  "B": "It leaves the house in a mess.",
+                  "C": "It makes party goers exhausted.",
+                  "D": "It creates noise and misconduct."
+                },
+                "answer": "B",
+                "analysis": "细节推断题。新闻开头说,虽然人们喜欢家庭聚会，但聚会后的卫生清扫会是一大难题。由此推断*在家里聚会的普遍问题是家里会被弄得乱七八糟。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻开头说,虽然人们喜欢家庭聚会，但聚会后的卫生清扫会是一大难题。由此推断*在家里聚会的普遍问题是家里会被弄得乱七八糟。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What are Rebecca Foley and Catherine Ashurst planning to do?",
+                "options": {
+                  "A": "Hire an Australian lawyer.",
+                  "B": "Visit the U.S. and Canada.",
+                  "C": "Settle a legal dispute.",
+                  "D": "Expand their business."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。新闻最后提到，Foley和Ashurst两人的生意很受欢迎*接到了国内外的许多订单，她们正在与律师接洽，商讨如何更好地拓展业务。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。新闻最后提到，Foley和Ashurst两人的生意很受欢迎*接到了国内外的许多订单，她们正在与律师接洽，商讨如何更好地拓展业务。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              422.9,
+              640.9
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Kyle, ⑻how did your driver's theory exam go? It was yesterday, right?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Yes. I prepared as much as I could, but I was so nervous since it was my second try. The people who worked at the test center were very kind, though. We had a little conversation which calmed me down a bit, and that was just what I needed. Then, after the exam, they printed out my result, but I was afraid to open it until I was outside. It was such a relief to pass.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Congratulations! I knew you could do it! 1 guess you underestimated how difficult it would be the first time, didn't you? I hear a lot of people make that mistake and go in underpeepared, but good job in passing the second time. I'm so proud of you. Now, all you have to do next is your road test. Have you had any lessons yet?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Yes, thanks. I'm so happy to be actually on the road now. Fve only had two driving lessons so far, and my instructor is very understanding. So I'm really enjoying it. And I can't wait for my next session, although the lessons are rather expensive, £20 an hour. And the instructor says Fil need about 30 to 40 lessons in total. That's what-six to eight hundred pounds. So this time I'll need to make a 10t more effort and hopefully will be successful the first time.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10,
+                  11
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Well, good luck.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "What did the man do yesterday?",
+                "options": {
+                  "A": "He had a driving lesson.",
+                  "B": "He got his driver's license.",
+                  "C": "He took the driver's theory exam.",
+                  "D": "He passed the driver's road test."
+                },
+                "answer": "C",
+                "analysis": "细节推断题。对话开头，女士询问男士昨天的驾驶员理论考试怎么样，由此推断，男士昨天参加了驾驶员理论考试。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话开头，女士询问男士昨天的驾驶员理论考试怎么样，由此推断，男士昨天参加了驾驶员理论考试。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "Why did he fail the exam the first time?",
+                "options": {
+                  "A": "He was not well prepared.",
+                  "B": "He did not get to the exam in time.",
+                  "C": "He was not used to the test format.",
+                  "D": "He did not follow the test procedure."
+                },
+                "answer": "A",
+                "analysis": "目的原因题。对话中男士提到自己通过了驾驶员理论考试，女士向他表示祝贺后，猜测男士第一次考试失败的原因是低估了考试的难度，没有做好充分的准备。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：目的原因题。对话中男士提到自己通过了驾驶员理论考试，女士向他表示祝贺后，猜测男士第一次考试失败的原因是低估了考试的难度，没有做好充分的准备。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "What does the man say about his driving lessons?",
+                "options": {
+                  "A": "They are tough.",
+                  "B": "They are costly.",
+                  "C": "They are helpful.",
+                  "D": "They are too short."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。在谈到自己的驾驶员课程时,男士说教练员善解人意,但课程花费高，每小时20英镑，三四十个小时的课程大约需要六百到八百英镑。B ）选项中的costly与原文中的expensive属于同义替换。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。在谈到自己的驾驶员课程时,男士说教练员善解人意,但课程花费高，每小时20英镑，三四十个小时的课程大约需要六百到八百英镑。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "What does the man hope to do next?",
+                "options": {
+                  "A": "Pass his road test the first time.",
+                  "B": "Test-drive a few times on highways.",
+                  "C": "Find an experienced driving instructor.",
+                  "D": "Earn enough money for driving lessons."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。对话结尾男士提到,他会努力学习，希望一次就能通过路考。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。对话结尾男士提到,他会努力学习，希望一次就能通过路考。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              640.9,
+              825.8
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Emma, I got accepted to the University of Leeds. Since you're going to university in England, do you know how much it is for international students to study there?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Congratulations! Yes, I believe for international students, you'll have to pay around £ 13,000 a year. It's just a bit more than the local students.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Okay, so that, s about $17,000 for the tuition and fees. Anyway, I'm only going to be there for a year, doing my master's. So it's pretty good. If I stayed in the U.S., it'd take two years and cost at least $50,000 in tuition alone. Also, I have a good chance of winning a scholarship at Leeds, which would be pretty awesome, the benefits of being a music genius.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13,
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Yeah, 1 heard you're a talented piano player. So you're doing a postgraduate degree now? I'm still in my last year, graduating next June. Finally, Fil be done with my studies, and could go on to earning loads of money.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Are you still planning on being a teacher? No money in that job then.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "YouM be surprised. I'm still going to be a teacher. But the plan is to work at an international school overseas, after I get a year or so of the experience in England. It5s better pay, and I get to travel, which reminds me I'm late for my class and I've got some documents I need to print out first. I'd better run.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "What does the man want to know?",
+                "options": {
+                  "A": "Where the woman studies.",
+                  "B": "The acceptance rate at Leeds.",
+                  "C": "Leeds' tuition for international students.",
+                  "D": "How to apply for studies at a university."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。对话开头男士说自己被利兹大学录取了，然后接着指出女士也去英国上大学，询问女士是否知道留学生的学费问题。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。对话开头男士说自己被利兹大学录取了，然后接着指出女士也去英国上大学，询问女士是否知道留学生的学费问题。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What is the man going to do?",
+                "options": {
+                  "A": "Apply to an American university.",
+                  "B": "Do research on higher education.",
+                  "C": "Perform in a famous musical.",
+                  "D": "Pursue postgraduate studies."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。对话中女士介绍了学校的收费情况后，男士表示在英国攻读硕士学位一年需要花费17.000美元，并指出无论如何*他只打算在那儿读一年硕士。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。对话中女士介绍了学校的收费情况后，男士表示在英国攻读硕士学位一年需要花费17.000美元，并指出无论如何*他只打算在那儿读一年硕士。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "What might qualify the man for a scholarship at Leeds University?",
+                "options": {
+                  "A": "His favorable recommendations.",
+                  "B": "His outstanding musical talent.",
+                  "C": "His academic excellence.",
+                  "D": "His unique experience."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。对话中男士提到决定去利兹大学攻读硕士学位的原因，一是学费少，二是凭借自己出色的音乐天赋，有可能获得奖学金。女士表示她也听说男士是一名出色的钢琴演奏家。由此可知，男士获得奖学金的资格是他有出色的音乐天赋。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。对话中男士提到决定去利兹大学攻读硕士学位的原因，一是学费少，二是凭借自己出色的音乐天赋，有可能获得奖学金。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What is the woman planning to do after graduation?",
+                "options": {
+                  "A": "Do a master's degree.",
+                  "B": "Settle down in England.",
+                  "C": "Travel widely.",
+                  "D": "Teach overseas."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。对话末尾，男士询问女士是否还在准备从事教师职业，女士给出肯定的答复，并指出她计划去海外的国际学校教学。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。对话末尾，男士询问女士是否还在准备从事教师职业，女士给出肯定的答复，并指出她计划去海外的国际学校教学。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              825.8,
+              1046.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Scientists have identified thousands of known ant species around the world—and only a few of them bug humans. Most ants live in the woods or out in nature. There, they keep other creatures in check, distribute seeds, and clean dead and decaying materials from the ground. A very small percentage of ants do harm to humans. But those are incredibly challenging to control. They are small enough to easily slip inside your house, live in colonies that number in the tens of thousands to the hundreds of thousands, and reproduce quickly. That makes them good at getting in, and hard to kick out. Once they settle in, these insects start affecting your home. In addition to biting ants, other species can cause different kinds of damage. Some, like carpenter ants, can undermine a home's structure, while others interfere with electrical units. Unfortunately, our homes are very attractive to ants, because they provide everything the colony needs to survive, such as food, water, and shelter. So how can we prevent ants from getting into our homes? Most important of all, avoid giving ants any access to food, particularly sugary food, because ants have a sweet tooth. We also need to clean up spills as soon as they occur and store food in airtight containers. Even garbage attracts ants, so empty your trash as often as possible, and store your outside garbage in a lidded can, well away from doors and windows.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What does the passage say about ants?",
+                "options": {
+                  "A": "They help farmers keep diseases in check.",
+                  "B": "Many species remain unknown to scientists.",
+                  "C": "Only a few species cause trouble to humans.",
+                  "D": "They live in incredibly well-organized colonies."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。短文开头提到，科学家们已经在世界各地发现了数千种蚂蚁物种，但其中只有少数会让人类厌烦。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。短文开头提到，科学家们已经在世界各地发现了数千种蚂蚁物种，但其中只有少数会让人类厌烦。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What do we learn from the passage about carpenter ants?",
+                "options": {
+                  "A": "They are larger than many other species.",
+                  "B": "They can cause damage to people's homes.",
+                  "C": "They can survive a long time without water.",
+                  "D": "They like to form colonies in electrical units."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。短文中提到,除了咬人的蚂蚁,其他蚂蚁品种也会造成各种破坏。有些蚂蚁，如木蚁，会破坏房屋的结构*而另一些则会干扰电器。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。短文中提到,除了咬人的蚂蚁,其他蚂蚁品种也会造成各种破坏。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What can we do to prevent ants from getting into our homes?",
+                "options": {
+                  "A": "Deny them access to any food.",
+                  "B": "Keep doors and windows shut.",
+                  "C": "Destroy their colonies close by.",
+                  "D": "Refrain from eating sugary food."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。短文末尾提到，家里容易吸引蚂蚁进入，要避免蚂蚁进入，最重要的是不要让蚂蚁接触到食物，尤其是甜食，因为它们嗜好甜食。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。短文末尾提到，家里容易吸引蚂蚁进入，要避免蚂蚁进入，最重要的是不要让蚂蚁接触到食物，尤其是甜食，因为它们嗜好甜食。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1046.3,
+              1211.9
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "My research focus is on what happens to our immune system as we age. So the job of the immune system is to fight infections. It also protects us from viruses and from auto-immune diseases. We know that as we get older, it's easier for us to get infections. So, older adults have more chances of falling ill. This is evidence that our immune system really doesn't function so well when we age. In most of our work when we're looking at older adults who've got an illness, we always have to have health controls. So we work very closely with a great group of volunteers called \"The 1,000 E lders.T hese volunteers are all 65 or over but in good health. They come to the university to provide us with blood samples, to be interviewed and to help us carry out a whole range of research. The real impact of our research is going to be on health in old age. At the moment we5re living much longer, life expectancy is increasing at two years for every decade. That means an extra five hours a day. I want to make sure that older adults are still able to enjoy their old age and that they're not spending time in hospital with infections, feeling unwell and being generally weak. We want people to be healthy even when they are old.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19,
+                  20,
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What is the focus of the speaker's research?",
+                "options": {
+                  "A": "The function of the human immune system.",
+                  "B": "The cause of various auto-immune diseases.",
+                  "C": "The viruses that may infect the human immune system.",
+                  "D": "The change in people's immune system as they get older."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。讲话者在短文开头提到，他的研究焦点是随着年龄的增长，我们的免疫系统会发生什么变化。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。讲话者在短文开头提到，他的研究焦点是随着年龄的增长，我们的免疫系统会发生什么变化。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What are the volunteers asked to do in the research?",
+                "options": {
+                  "A": "Report their illnesses.",
+                  "B": "Offer blood samples.",
+                  "C": "Act as research assistants.",
+                  "D": "Help to interview patients."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。讲话者提到,参与实验的志愿者都是65 岁或65 岁以上的身体健康的老人，他们需提供血样，接受访谈,还配合研究人员做完整个研究。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。讲话者提到,参与实验的志愿者都是65 岁或65 岁以上的身体健康的老人，他们需提供血样，接受访谈,还配合研究人员做完整个研究。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What does the speaker say will be the impact of his research?",
+                "options": {
+                  "A": "Strengthening people's immunity to infection.",
+                  "B": "Better understanding patients' immune system.",
+                  "C": "Helping improve old people's health conditions.",
+                  "D": "Further reducing old patients' medical expenses."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。短文末尾明确提到,研究能够改善老年人的健康状况,让老人安享晚年，不再因为感染或身体虚弱而跑去医院治疗。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。短文末尾明确提到,研究能够改善老年人的健康状况,让老人安享晚年，不再因为感染或身体虚弱而跑去医院治疗。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1211.9,
+              1406.1
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "When Ted Komada started teaching 14 years ago at Killip Elementary, he didn't know how to manage a classroom and was struggling to connect with students. He noticed a couple of days after school that a group of kids would get together to play chess. \"I know how to play chess. Let me go and show these kids how to do it,\" he said. Now Komada coaches the schoofs chess team. The whole program started as a safe place for kids to come after school. And this week dozens of those students are getting ready to head out to Nashville Tennessee, to compete with about 5,000 other young people at the SuperNationals of chess. The competition only happens every four years and the last time the team went, they won the third place in the nation. Komada says chess gives him, and his students, control. The school has the highest number of kids from low-income families. Police frequent the area day and night, as two months ago, a young man was shot just down the street. Komada likes to teach his students that they should think about their move before they do it. The lessons prove valuable outside the classroom as well. Many parents see these lessons translate into the real world. Students are more likely to think about their actions and see whether they will lead to trouble.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23,
+                  24,
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What did Ted Komada notice one day after he started teaching at Killip Elementary?",
+                "options": {
+                  "A": "His students had trouble getting on with each other.",
+                  "B": "A lot of kids stayed at school to do their homework.",
+                  "C": "His students were struggling to follow his lessons.",
+                  "D": "A group of kids were playing chess after school."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。短文开头提到,Ted Komada在14年前来到Killip小学教书时,不知道如何管理学生，不会与学生沟通。他注意到有几天放学后，一群孩子聚在一起下国际象棋。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。短文开头提到,Ted Komada在14年前来到Killip小学教书时,不知道如何管理学生，不会与学生沟通。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What are dozens of students from Komada's school going to do this week?",
+                "options": {
+                  "A": "Visit a chess team in Nashville.",
+                  "B": "Join the school's chess team.",
+                  "C": "Participate in a national chess competition.",
+                  "D": "Receive training for a chess competition."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。短文提到，来自Komada所在学校的数十名同学本周要前往田纳西州的纳什维尔,与大约5,000名其他的孩子在国际象棋超级联赛中竞争。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。短文提到，来自Komada所在学校的数十名同学本周要前往田纳西州的纳什维尔,与大约5,000名其他的孩子在国际象棋超级联赛中竞争。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "What do we learn about the students of Killip Elementary?",
+                "options": {
+                  "A": "Most of them come from low-income families.",
+                  "B": "Many have become national chess champions.",
+                  "C": "A couple of them have got involved in crimes.",
+                  "D": "Many became chess coaches after graduation."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。短文明确提到，学校里来自低收入家庭的孩子数量最多。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。短文明确提到，学校里来自低收入家庭的孩子数量最多。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What have the students learned from Komada?",
+                "options": {
+                  "A": "Actions speak louder than words.",
+                  "B": "Think twice before taking action.",
+                  "C": "Translate their words into action.",
+                  "D": "Take action before it gets too late."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。短文末尾提到，Komada教孩子们三思而后行，这一做法不仅在课堂上起作用，而且课外也同样适用。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。短文末尾提到，Komada教孩子们三思而后行，这一做法不仅在课堂上起作用，而且课外也同样适用。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one wordf or each blankf rom a list of choices given in a yvord bank following the passage. Read the passage through carefully before making your choices, Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the 'words in the bank more than once.",
+      "passage": "Ships are often sunk in order to create underwater reefs (暗礁、)perfect for scuba diving (水肺式潜泳)and preserving marine {{26}} Turkish authorities have just sunk something a little different than a ship, and it wouldn't normally ever touch water, an Airbus A300. The hollowed-out A300 was {{27}} of everything potentially harmful to the environment and sunk off the Aegean coast today. Not only will the sunken plane {{28}} the perfect skeleton for artificial reef growth, but authorities hope this new underwater attraction will bring tourists to the area. The plane {{29}} a total length of 54 meters, where experienced scuba divers will {{30}} be able to venture through the cabin and around the plane5s {{31}}. Aydin Municipality bought the plane from a private company for just under US $100,000, but they hope to see a return on that {{32}} through the tourism industry. Tourism throughout Turkey is expected to fall this year as the country has been the {{33}} of several deadly terrorist attacks. As far as sunken planes go, this Airbus A300 is the largest {{34}} sunk aircraft ever. Taking a trip underwater and {{35}} the inside of a sunken A300 would be quite an adventure, and that is exactly what Turkish authorities are hoping this attraction will make people think. Drawing in adventure seekers and experienced divers, this new artificial Airbus reef will be a scuba diver's paradise (天堂).",
+      "passageZh": "人们通常将轮船沉入水中以制造水下暗礁*这种暗礁最适合水肺式潜泳,而且有利于保护海洋栖息地。土耳其当局刚刚沉入的东西和轮船有点儿不同*而且正常情况下它绝不会接触到水------ 架空客A300。这架中空的A300被拆除了一切对环境有潜在危害的东西，于今日在爱琴海岸沉入水中。这架沉没的飞机将不仅为人工暗礁的生长创造完美的框架，而且当局希望这一新颖的水下景点能为该地区带来游客。\n\n这架飞机延伸的总长度是54米,经验丰富的潜泳者最终将能够进入机舱内部探险，或围绕飞机外部探险。艾丁市政府以不到100,000美元的价格从一家私营企业买了这架飞机，但是他们希望通过旅游业为这项投资带来回报。今年，整个土耳其的旅游业预计将会出现下滑，因为该国已经成为数次致命恐怖袭击的受害者。就沉没的飞机而言，这架空客A300是人为沉没的最大的飞机。\n\n潜入水下游览、探索一架沉没的A300客机的内部将会是一场大冒险，这正是土耳其当局希望这一景点带给人们的期待。这座新的人工空客珊瑚礁将吸引探险者和经验丰富的潜水者,成为水肺式潜泳者的天堂。",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "create",
+          "pos": "v.",
+          "meaning": "创建,创造"
+        },
+        {
+          "letter": "B",
+          "word": "depressed",
+          "pos": "/adj.",
+          "meaning": "使沮丧，使忧愁"
+        },
+        {
+          "letter": "C",
+          "word": "eventually",
+          "pos": "adv.",
+          "meaning": "终于,最终"
+        },
+        {
+          "letter": "D",
+          "word": "experiences",
+          "pos": "n.",
+          "meaning": "经历"
+        },
+        {
+          "letter": "E",
+          "word": "exploring",
+          "pos": "v.",
+          "meaning": "探险，考"
+        },
+        {
+          "letter": "F",
+          "word": "exterior",
+          "pos": "/adj.",
+          "meaning": "夕卜部，夕卜观"
+        },
+        {
+          "letter": "G",
+          "word": "habitats",
+          "pos": "",
+          "meaning": "栖息地，生活环境"
+        },
+        {
+          "letter": "H",
+          "word": "innovate",
+          "pos": "",
+          "meaning": "革新,创新"
+        },
+        {
+          "letter": "I",
+          "word": "intentionally",
+          "pos": "adv.",
+          "meaning": "故意地，蓄意地"
+        },
+        {
+          "letter": "J",
+          "word": "investment",
+          "pos": "n.",
+          "meaning": "投资"
+        },
+        {
+          "letter": "K",
+          "word": "revealing",
+          "pos": "/adj.",
+          "meaning": "揭示，揭露"
+        },
+        {
+          "letter": "L",
+          "word": "stretches",
+          "pos": "v.",
+          "meaning": "(尤指狭长的)一片地域*一片水域"
+        },
+        {
+          "letter": "M",
+          "word": "stripped",
+          "pos": "v.",
+          "meaning": "拆卸"
+        },
+        {
+          "letter": "N",
+          "word": "territory",
+          "pos": "n.",
+          "meaning": "领土,领地"
+        },
+        {
+          "letter": "O",
+          "word": "victim",
+          "pos": "n.",
+          "meaning": "受害者"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "G",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前面是形容词marine,因此应填入名词。【语义判断】空格所在句的意思是，人们通常将轮船沉入水中以制造水下暗礁*这种暗礁最适合水肺式潜泳，而且有利于保护海洋。preserving marine 和 scuba diving 呈并列关系，作perfect for的宾语，说明水下暗礁的作用。由常识可知*暗礁是很多海洋生物的栖息地，因此本空应填入含有“栖息地，居住地''意义的名词*故本题 答案为G) habitats\"栖息地，生活环境”。",
+          "analysisStructured": {
+            "conclusion": "选 G (habitats ·  栖息地，生活环境)：空格所在句的意思是，人们通常将轮船沉入水中以制造水下暗礁*这种暗礁最适合水肺式潜泳，而且有利于保护海洋。preserving marine 和 scuba diving 呈并列关系，作perfect for的宾语，说明水下暗礁的作用。",
+            "locate": "空格前面是形容词marine,因此应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：形容词 + [名词]（形容词后面缺被修饰的名词）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "M",
+          "analysis": "【考点】动词辨析题。【语法判断】空格前有be动词was,而且空格处与and后面的sunk呈并列关系，因此本空应填入动词的过去分词形式*构成被动语态。【语义判断】空格所在句指出，这架中空的A300被了一切对环境有潜在危害的东西。由空格前面的hollowed-out\"中空的\"可以推知，这架A300已经被处理过了，对海洋环境有害的东西应该被拆除了，因此本题 答案为M) stripped“拆卸”。备选项B) depressed\"使沮丧，使忧愁“不能与o f搭配,也不符合句意，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 M (stripped · v. 拆卸)：空格所在句指出，这架中空的A300被了一切对环境有潜在危害的东西。由空格前面的hollowed-out\"中空的\"可以推知，这架A300已经被处理过了，对海洋环境有害的东西应该被拆除了，因此本题 答案为M) stripped“拆卸”。",
+            "locate": "空格前有be动词was,而且空格处与and后面的sunk呈并列关系，因此本空应填入动词的过去分词形式*构成被动语态。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 stripped）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "A",
+          "analysis": "【考点】动词辨析题。【语法判断】因为Not only位于句首，所以空格所在句为部分倒装,助动词will提前,因此本空应填入动词原形。【语义判断】空格所在句指出，这架沉没的飞机将不仅为人工暗礁的生长完美的框架。由第一段第一句可知，沉船可以用来制造水下暗礁，那么土耳其当局沉没的这架飞机也可以用来制造暗礁。因此，本空应填入含有“创造，制造”意义的动词原形,故本题 答案为A) create\"创建，创造",
+          "analysisStructured": {
+            "conclusion": "选 A (create · v. 创建,创造)：空格所在句指出，这架沉没的飞机将不仅为人工暗礁的生长完美的框架。由第一段第一句可知，沉船可以用来制造水下暗礁，那么土耳其当局沉没的这架飞机也可以用来制造暗礁。",
+            "locate": "因为Not only位于句首，所以空格所在句为部分倒装,助动词will提前,因此本空应填入动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 create）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "L",
+          "analysis": "【考点】动词辨析题。【语法判断】分析句子结构可知，空格所在句缺少谓语，因此应填入动词。空格所在的主句是在介绍这架飞机的长度,宜用一般现在时,且其主语是第三人称单数，因此本空应填入动词的第三人称单数形式。【语义判断】空格所在主句指出*这架飞机总长54米。由此可知，本空应填入能表达长度的动词，只有L) stretches“延伸，绵延”符合题意，故为答案。另外一个备选项D) experiences\"经历，体验”不符合句意，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 L (stretches · v. (尤指狭长的)一片地域*一片水域)：空格所在主句指出*这架飞机总长54米。由此可知，本空应填入能表达长度的动词，只有L) stretches“延伸，绵延”符合题意，故为答案。",
+            "locate": "分析句子结构可知，空格所在句缺少谓语，因此应填入动词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 stretches）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "C",
+          "analysis": "【考点】副词辨析题。【语法判断】空格前有will.空格后有be able to,说明空格所在从句结构完整，因此本空应填入副词作状语，修饰be able to„【语义判断】空格所在从句指出，经验丰富的潜泳者将能够进入机舱探险。结合全文，此处指的应该是在人工暗礁生长完成以后，游客才最终能够进入机舱探险，因此本空应填入表示“最终,终于\"含义的副词，故本题 答案为C） eventually“终于，最终",
+          "analysisStructured": {
+            "conclusion": "选 C (eventually · adv. 终于,最终)：空格所在从句指出，经验丰富的潜泳者将能够进入机舱探险。结合全文，此处指的应该是在人工暗礁生长完成以后，游客才最终能够进入机舱探险，因此本空应填入表示“最终,终于\"含义的副词，故本题 答案为C） eventually“终于，最终",
+            "locate": "空格前有will.空格后有be able to,说明空格所在从句结构完整，因此本空应填入副词作状语，修饰be able to„",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 eventually）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "F",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前有名词所有格the plane's,因此本空应填入名词。【语义判断】空格所在从句指出，游客既可以穿过机舱探险，也可以围绕飞机的探险。and前的内容是指在飞机的内部探险，由此可以推知and后面的内容应该是指到飞机的外部探险，由此可知本题 答案为F） exterior\"外部，外观”。",
+          "analysisStructured": {
+            "conclusion": "选 F (exterior · /adj. 夕卜部，夕卜观)：空格所在从句指出，游客既可以穿过机舱探险，也可以围绕飞机的探险。and前的内容是指在飞机的内部探险，由此可以推知and后面的内容应该是指到飞机的外部探险，由此可知本题 答案为F） exterior\"外部，外观”。",
+            "locate": "空格前有名词所有格the plane's,因此本空应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 /adj.（本题选 exterior）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "J",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前有限定词that,因此本空应填入单数名词或不可数名词。【语义判断】空格所在部分指出，他们希望通过旅游业为这项带来回报。其中that指的是前半句的内容:艾丁市政府以不到100,000美元的价格买下这架飞机。return“收益”与投资有关,本文中政府购买飞机也是一种投资行为，由此可知本题 答案为J） investment“投资",
+          "analysisStructured": {
+            "conclusion": "选 J (investment · n. 投资)：空格所在部分指出，他们希望通过旅游业为这项带来回报。其中that指的是前半句的内容:艾丁市政府以不到100,000美元的价格买下这架飞机。",
+            "locate": "空格前有限定词that,因此本空应填入单数名词或不可数名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 investment）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "O",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前是定冠词the,后面是介词of,因此空格处应填入名词。【语义判断】空格所在句的意思是，今年，整个土耳其的旅游业预计将会出现下滑，因为该国已经成为数次致命恐怖袭击的。由此可知，土耳其遭受到了恐怖袭击的影响,也就是受害者，因此本空应填入含有“受害者”意义的名词.故本题 答案为O） victim“受害者”。",
+          "analysisStructured": {
+            "conclusion": "选 O (victim · n. 受害者)：空格所在句的意思是，今年，整个土耳其的旅游业预计将会出现下滑，因为该国已经成为数次致命恐怖袭击的。由此可知，土耳其遭受到了恐怖袭击的影响,也就是受害者，因此本空应填入含有“受害者”意义的名词.故本题 答案为O） victim“受害者”。",
+            "locate": "空格前是定冠词the,后面是介词of,因此空格处应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：the + [名词] + and + 名词（冠词 the 后面一定跟名词，并与后面并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "I",
+          "analysis": "【考点】副词辨析题。【语法判断】空格前面是形容词最高级the largest,后面是作定语的过去分词sunk和名词aircraft,因此应填入副词修饰sunk。【语义判断】空格所在句的意思是，就沉没的飞机而言，这架空客A300是沉没的最大的飞机。由上文可知，这架A300是人为原因沉没的，而不是因事故沉没的*因此本空应填入含有“故意地”含义的副词，故本题 答案为I） intentionally\"故意地，蓄意地”。",
+          "analysisStructured": {
+            "conclusion": "选 I (intentionally · adv. 故意地，蓄意地)：空格所在句的意思是，就沉没的飞机而言，这架空客A300是沉没的最大的飞机。由上文可知，这架A300是人为原因沉没的，而不是因事故沉没的*因此本空应填入含有“故意地”含义的副词，故本题 答案为I） intentionally\"故意地，蓄意地”。",
+            "locate": "空格前面是形容词最高级the largest,后面是作定语的过去分词sunk和名词aircraft,因此应填入副词修饰sunk。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：the most + [形容词] + 名词（最高级用来修饰后面的名词）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "E",
+          "analysis": "【考点】动词辨析题。【语法判断】空格后面是名词词组the inside of.. .，并且与前面的 Taking a trip underwater 构成并列结构，因此应填入动词的-ing形式。【语义判断】空格所在句指出，潜入水下游览、一架沉没的A300客机的内部将会是一场大冒险。第二段第一句提到venture through the cabin,与空格所在处表达类似的意思，由此可推断本空应填入表示“探险，探索”含义的动词，并且是-ing形式,故本题 答案为E） exploring\"探险，考察”。",
+          "analysisStructured": {
+            "conclusion": "选 E (exploring · v. 探险，考)：空格所在句指出，潜入水下游览、一架沉没的A300客机的内部将会是一场大冒险。",
+            "locate": "空格后面是名词词组the inside of.. .，并且与前面的 Taking a trip underwater 构成并列结构，因此应填入动词的-ing形式。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 exploring）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage 'with ten statements attached to each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once.",
+      "title": "Each paragraph is marked yvith a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2. Make Stuff, Fail, And Learn While You're At It",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "We've always been a hands-on, do-it-yourself kind of nation. Ben Franklin, one of America's founding fathers, didn't just invent the lightning rod. His creations include glasses, innovative stoves and more.",
+          "zh": "我们一直都是亲身实践、自己动手的国家。美国开国元勋之一本• 富兰克林不仅仅发明了避雷针。他的发明还包括眼镜、创新炉灶，以及更多物品。"
+        },
+        {
+          "label": "B",
+          "en": "Franklin, who was largely self-taught, may have been a genius, but he wasn't really an exception when it comes to American making and creativity.",
+          "zh": "富兰克林在很大程度上是自学成才的，他可能是一个天才，但是在体现美国人的动手能力和创造性方面,他并不是一个例外。"
+        },
+        {
+          "label": "C",
+          "en": "The personal computing revolution and philosophy of disruptive innovation of Silicon Valley grew, in part, out of the creations of the Homebrew Computer Club, Which was founded in a garage in Menlo Park, California, in the mid-1970s. Members 一 including guys named Jobs and Wozniak - started making and inventing things they couldn't buy.",
+          "zh": "个人计算机革命以及硅谷的颠覆性创新的理念在一定程度上源自家酿计算机俱乐部的创立。2 0 世纪7 0 年代中期*这家俱乐部成立于加利福尼亚州门洛帕克的一个车库中。俱乐部成员一包括名为乔布斯和沃兹尼亚克的家伙一开始制造并发明他们无法买到的东西。"
+        },
+        {
+          "label": "D",
+          "en": "So it's no surprise that the Maker Movement today is thriving in communities and some schools across America. Making is available to ordinary people who aren't tied to big companies, big defense labs or research universities. The maker philosophy echoes old ideas advocated by John Dewey, Montessori, and even ancient Greek philosophers, as we pointed out recently.",
+          "zh": "所以，如今创客运动在美国各地的社区和一些学校蓬勃发展也就不足为奇了。那些不在大型公司、大型国防实验室、研究型大学的普通人也可以进行创作。正如我们近期提出的，创客哲学与约翰• 杜威、蒙台梭利甚至古希腊哲学家提倡的古老的理念相呼应。"
+        },
+        {
+          "label": "E",
+          "en": "These maker spaces are often outside of classrooms, and are serving an important educational function. The Maker Movement is rediscovering learning by doing, which is Dewey5s phrase from 100 years ago. We are rediscovering Dewey and Montessori and a lot of the practices that they pioneered that have been forgotten or at least put aside. A maker space is a place which can be in a school, but it doesn't look like a classroom. It can be in a library. It can be out in the community. It has tools and materials. Ifs a place where you get to make things based on your interest and on what you5re learning to do.",
+          "zh": "这些创客空间通常位于教室之外，具有重要的教育功能。创客运动重新发现了“通过实践去学习''的理念,而这正是杜威100年前的观点。我们正在重新认识杜威和蒙台梭利，以及他们开创的那些实践，这些都已经被遗忘或至少被搁置了。创客空间可以是学校的某个地方，但是它看起来不像是教室。它可以是在图书馆,可以在外面的社区中，它有工具和材料。在这里，你可以根据自己的兴趣和正在学习的内容来制作东西。"
+        },
+        {
+          "label": "F",
+          "en": "Ideas about learning by doing have struggled to become mainstream educationally, despite being old concepts from Dewey and Montessori, Plato and Aristotle, and in the American Context, Ralph Emerson, on the value of experience and self-reliance. It's not necessarily an efficient way to learn. We learn, in a sense, by trial and error. Learning from experience is something that takes time and patience. It's very individualized. If your goal is to have standardized approaches to learning, where everybody learns the same thing at the same time in the same way, then learning by doing doesn't really fit that mold anymore. It's not the world of textbooks. It's not the world of testing.",
+          "zh": "尽管杜威、蒙台梭利、柏拉图和亚里士多德以及美国思想家拉尔夫• 爱默生很早以前都曾提出过经验和自力更生的价值观念，但是在实践中学习的理念难以成为教育界的主流。这不一定是有效的学习方法。从某种意义上说,我们通过反复试验来学习。从经验中学习需要时间和耐心。这是非常有个人特色的。如果你的目标是有一套标准化的学习方法，就是每个人在同一时间用同样的方式学习同样的内容，那么在实践中学习就不太适用那个模式了。这不是教科书的世界。这也不是考试的世界。"
+        },
+        {
+          "label": "G",
+          "en": "Learning by doing may not be efficient, but it is effective. Project-based learning has grown in popularity with teachers and administrators. However, project-based learning is not making. Although there is a connection, there is also a distinction. The difference lies in whether the project is in a sense defined and developed by the student or whether it's assigned by a teacher. We'll all get the kids to build a small boat. We are all going to learn about X, Y, and Z. That tends to be one form of project-based learning.",
+          "zh": "在实践中学习可能没有效率，但却是有效的。基于项目的学习越来越受到教师和管理者的欢迎。然而*基于项目的学习并不是创作。尽管有一定联系*但也有区别。区别在于这个项目从某种意义上讲是由学生确定并开发的*还是老师布置的项目。我们都让孩子们去建造一艘小船。我们都会学习X、Y 和Z 。这往往是基于项目的学习的一种形式。"
+        },
+        {
+          "label": "H",
+          "en": "I really believe the core idea of making is to have an idea within your head 一 or you just borrow it from someone一and begin to develop i t, repeat it and improve it. Then, realize that idea somehow. That thing that you make is valuable to you and you can share it with others. I'm interested in how these things are expressions of that person, their ideas, and their interactions with the world.",
+          "zh": "我真的认为动手实践的核心理念是在你的头脑中有一个想法一或者你只是从别人那儿借鉴而来的想法一并且开始拓展这个想法，重复并改进它。然后，以某种方式去实现这个想法。你做的那个东西对你来说很有价值,你可以和他人分享。我感兴趣的是这些东西如何体现那个人、他们的想法以及他们与世界的互动。"
+        },
+        {
+          "label": "I",
+          "en": "In some ways, a lot of forms of making in school trivialize (使变得无足轻重) making. The thing that you make has no value to you. Once you are done demonstrating whatever concept was in the textbook, you throw away the pipe cleaners, the straws, the cardboard tubes.",
+          "zh": "在某些方面,学校中实践的多种形式让动手实践本身变得无足轻重。你制作的东西对你而言没什么价值。一旦你演示完教科书中的概念，你就会扔掉管道清洁器、吸管和硬纸管。"
+        },
+        {
+          "label": "J",
+          "en": "Making should be student-directed and student-led, otherwise it's boring. It doesn5t have the motivation of the student. I'm not saying that students should not learn concepts or not learn skills. They do. But to really harness their motivation is to build upon their interest. It5s to let them be in control and to drive the car.",
+          "zh": "动手实践应该由学生管理并以学生为主导，否则就会很无聊。没有学生的积极性。我并不是说学生不应该学习概念或是技能。他们的确需要。但是真正利用他们的积极性就要建立在他们的兴趣之上。这是为了让他们有控制权。"
+        },
+        {
+          "label": "K",
+          "en": "Teachers should aim to build a supportive, creative environment for students to do this work. A very social environment, where they are learning from each other. When they have a problem, it isn't the teacher necessarily coming in to solve it. They are responsible for working through that problem. It might be they have to talk to other students in the class to help get an answer.",
+          "zh": "老师们应该致力于为学生们营造一个支持性的、创造性的、社会化的学习环境，让学生们去做项目并且可以互相学习。当他们遇到问题的时候，并不一定是老师来解决。他们有责任自己解决问题。也许他们必须和班上的其他学生交流来寻求答案。"
+        },
+        {
+          "label": "L",
+          "en": "The teacher's role is more of a coach or observer. Sometimes, to people, it sounds like this is a diminished role fbr teachers. I think it's a heightened role. You're this creating environment, like a maker space. You have 20 kids doing different things. You are watching them and really it's the human behaviors you5re looking at. Are they engaged? Are they developing and repeating their project? Are they stumbling (受挫)? Do they need something that they don't have? Can you help them be aware of where they are?",
+          "zh": "老师的角色更像是一个教练或是观察者。有时候，对人们来说，这听上去像是削弱了教师的角色。我认为这是一个被强化了的角色。你正在创造这个环境，就像一个创客空间。你让20个孩子做着不同的事情。你观察他们,实际上你在观察的是人类的行为。他们参与进来了吗？他们正在开发并重复这些项目吗？他们受挫了吗？他们需要一些自己并不具备的东西吗？你能帮助他们意识到他们到哪一步了吗？"
+        },
+        {
+          "label": "M",
+          "en": "My belief is that the goal of making is not to get every kid to be hands-on, but it enables us to be good learners. Ifs not the knowledge that is valuable; it5s the practice of learning new things and understanding how things work. These are processes that you are developing so that you are able, over time, to tackle more interesting problems, more challenging problems一problems that require many people instead of one person, and many skills instead of one.",
+          "zh": "我的理念是实践的目的并不是让每个孩子都动手，而是让我们成为优秀的学习者。真正有价值的不是知识，而是学习新事物和理解事物运作方式的实践。这些都是你们正在发展的过程，所以久而久之,你们能够处理更有趣、更有挑战性的问题一这些问题需要很多人而不是一个人，需要很多技能而不是一项技能来处理。"
+        },
+        {
+          "label": "N",
+          "en": "If teachers keep it form-free and student-led, it can still be tied to a curriculum and an educational plan. I think a maker space is more like a library in that there are multiple subjects and multiple things that you can learn. What seems to be missing in school is how these subjects integrate, how they fit together in any meaningful way. Rather than saying, \"This is science, over here is history； I see schools taking this idea of projects and looking at: How do they support children in higher level learning?",
+          "zh": "如果老师们能保持实践形式自由,且由学生引导,那么实践仍然可以和课程或教学计划相联系。我认为创客空间更像是一个图书馆，在那里你可以学习多种科目和内容。学校中缺失的似乎是如何将这些科目融合起来，如何让它们以任何合理的方式搭配。而不是说“这是科学,那是历史\"。我看到有的学校秉承这一项目学习理念并在考虑:他们如何支持孩子们向更高水平的学习进阶呢？"
+        },
+        {
+          "label": "O",
+          "en": "I feel like this is a shift away from a subject matter-based curriculum to a more experiential curriculum or learning. It's still in its early stages, but I think it's shifting around not what kids learn but how they learn.",
+          "zh": "我觉得这是从以学科为基础的课程向更多体验式课程或学习的转变。它仍处于发展的早期阶段*但是我认为这种转变不是围绕着孩子们学什么,而是他们如何学习。"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "A maker space is where people make things according to their personal interests.",
+          "answer": "E",
+          "evidenceQuote": "These maker spaces are often outside of classrooms, and are serving an important educational function.",
+          "analysis": "【定位】由题干中的maker space定位到文章E）段,再由题干中的personal interests定位到E）段最后一^句。【精析】同义转述题。定位句提到，在这里,你可以根据自己的兴趣和正在学习的内容来制作东西。题干中的maker place对应定位句中的place,题干中的 according to their personal interests 是对定位句中based on your interest的同义转述，故 答案为E）。",
+          "analysisStructured": {
+            "conclusion": "选 E：定位句提到，在这里,你可以根据自己的兴趣和正在学习的内容来制作东西。",
+            "locate": "由题干中的maker space定位到文章E）段,再由题干中的personal interests定位到E）段最后一^句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "place",
+                "target": "maker place",
+                "note": "同义替换"
+              },
+              {
+                "source": "based on your interest",
+                "target": "according to their personal interests",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "The teachers5 role is enhanced in a maker space as they have to monitor and facilitate during the process.",
+          "answer": "L",
+          "evidenceQuote": "Sometimes, to people, it sounds like this is a diminished role fbr teachers.",
+          "analysis": "【定位】由题干中的teacher's role 定位到文章L）段。【精析】细节归纳题。L）段第三至六句指出，“我”认为这是一个被强化了的角色。你正在创造这个环境，就像一个创客空间。你让2 0 个孩子做着不同的事情。你观察他们，实际上你在观察的是人类的行为。题干中的enhanced对应第三句中的heightened,题干中的monitor是对第六句“You are watching them. . . you're looking at.\" 的概括。题干是对定位段第三至六句的归纳概括，故 答案为L）。",
+          "analysisStructured": {
+            "conclusion": "选 L：L）段第三至六句指出，“我”认为这是一个被强化了的角色。你正在创造这个环境，就像一个创客空间。",
+            "locate": "由题干中的teacher's role 定位到文章L）段。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "Coming up with an idea of one's own or improving one from others is key to the concept of making.",
+          "answer": "H",
+          "evidenceQuote": "I really believe the core idea of making is to have an idea within your head 一 or you just borrow it from someone一and begin to develop i t, repeat it and improve it.",
+          "analysis": "【定位】由题干中的idea of one's own 和improving one from others 定位至!j文章 H ）段第一■句。【精析】同义转述题。定位句提到，“我”真的认为动手实践的核心理念是在你的头脑中有一个想法— 或者你只是从别人那儿借鉴而来的想法— 并且开始拓展这个想法，重复并改进它。题干中的idea of one's own对应定位句中的idea within your head,题干中的 improving one from others 是又寸定位句中 borrow it from someone...improve it 的同义转述，题干中的key to the concept of making 对应定位句中的 the core idea of making,故 答案为H）o",
+          "analysisStructured": {
+            "conclusion": "选 H：定位句提到，“我”真的认为动手实践的核心理念是在你的头脑中有一个想法— 或者你只是从别人那儿借鉴而来的想法— 并且开始拓展这个想法，重复并改进它。",
+            "locate": "由题干中的idea of one's own 和improving one from others 定位至!j文章 H ）段第一■句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "idea within your head",
+                "target": "idea of one's own",
+                "note": "同义替换"
+              },
+              {
+                "source": "the core idea of making",
+                "target": "key to the concept of making",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "Contrary to structured learning, learning by doing is highly individualized.",
+          "answer": "F",
+          "evidenceQuote": "Ideas about learning by doing have struggled to become mainstream educationally, despite being old concepts from Dewey and Montessori, Plato and Aristotle, and in the American Context, Ralph Emerson, on the value of experience and self-reliance.",
+          "analysis": "【定位】由题干中的learning by doing 和individualized定位到文章F）段第四、五句。【精析】同义转述题。定位句指出，从经验中学习需要时间和耐心。这是非常有个人特色的。题干中的learning by doing对应定位句中的Learning from experience,故答案为 F） o",
+          "analysisStructured": {
+            "conclusion": "选 F：定位句指出，从经验中学习需要时间和耐心。这是非常有个人特色的。",
+            "locate": "由题干中的learning by doing 和individualized定位到文章F）段第四、五句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "Learning from experience",
+                "target": "learning by doing",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "America is a nation known for the idea of making things by oneself.",
+          "answer": "A",
+          "evidenceQuote": "We've always been a hands-on, do-it-yourself kind of nation.",
+          "analysis": "【定位】由题干中的America和making things by oneself定位到文章A）段首句。【精析】同义转述题。定位句指出，我们一直都是亲身实践、自己动手的国家。根据下文推断，这里的“我们”指的是美国人。题干中的making things by oneself 是对定位句中 hands-on do-it-yourself的同义转述，两者意思均为“亲身实践、自己动手”，故 答案为A）。",
+          "analysisStructured": {
+            "conclusion": "选 A：定位句指出，我们一直都是亲身实践、自己动手的国家。根据下文推断，这里的“我们”指的是美国人。",
+            "locate": "由题干中的America和making things by oneself定位到文章A）段首句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "hands-on do-it-yourself",
+                "target": "making things by oneself",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "Making will be boring unless students are able to take charge.",
+          "answer": "J",
+          "evidenceQuote": "Making should be student-directed and student-led, otherwise it's boring.",
+          "analysis": "【定位】由题干中的boring和take charge定位到文章J）段第一句。【精析】同义转述题。定位句指出，动手实践应该由学生管理并以学生为主导，否则就会很无聊。题干中的unless引导的让步状语从句和定位句中的otherwise表达的转折含义相同，题干中的take charge意为“掌管，负责”，与定位句中的student-directed and student-led含义一致，故 答案为J）o",
+          "analysisStructured": {
+            "conclusion": "选 J：定位句指出，动手实践应该由学生管理并以学生为主导，否则就会很无聊。",
+            "locate": "由题干中的boring和take charge定位到文章J）段第一句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "Making can be related to a project, but it is created and carried out by students themselves.",
+          "answer": "G",
+          "evidenceQuote": "However, project-based learning is not making.",
+          "analysis": "【定位】由题干中的p ro jec t和by students themselves定位到文章G）段第三至五句。【精析】细节归纳题。定位句指出，基于项目的学习并不是创作。尽管有一定联系,但也有区别。区别在于这个项目从某种意义上讲是由学生确定并开发的，还是老师布置的项目。题干中的created and carried out by students 和定位句中的 defined and developed by the student 所表达的含义一致，故 答案为G )o",
+          "analysisStructured": {
+            "conclusion": "选 G：定位句指出，基于项目的学习并不是创作。尽管有一定联系,但也有区别。",
+            "locate": "由题干中的p ro jec t和by students themselves定位到文章G）段第三至五句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "The author suggests incorporating the idea of a maker space into a school curriculum.",
+          "answer": "N",
+          "evidenceQuote": "I think a maker space is more like a library in that there are multiple subjects and multiple things that you can learn.",
+          "analysis": "【定位】由题干中的the idea of a maker space和school curriculum定位到文章N)段第一句。【精析】同义转述题。定位句指出，如果老师们能保持实践形式自由，且由学生引导,那么实践仍然可以和课程或教学计划相联系。结合上文可知，定位句中的it指the idea of a maker space,题干中的incorporating... into.. . 表示“把....并入....“，对应定位句中的be tied to,故 答案为N )o",
+          "analysisStructured": {
+            "conclusion": "选 N：定位句指出，如果老师们能保持实践形式自由，且由学生引导,那么实践仍然可以和课程或教学计划相联系。",
+            "locate": "由题干中的the idea of a maker space和school curriculum定位到文章N)段第一句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "The maker concept is a modern version of some ancient philosophical ideas.",
+          "answer": "D",
+          "evidenceQuote": "The maker philosophy echoes old ideas advocated by John Dewey, Montessori, and even ancient Greek philosophers, as we pointed out recently.",
+          "analysis": "【定位】由题干中的 maker concept ^modern version和 ancient philosophical ideas 定位到文章 D )段最后一句。【精析】同义转述题。定位句指出，创客哲学与约翰•杜威、蒙台梭利甚至古希腊哲学家提倡的古老的理念相呼应。题干中的maker concept对应定位句中的maker philosophy，题干中的ancient philosophical ideas 对应定位句中的 old ideas,故 答案为D )o",
+          "analysisStructured": {
+            "conclusion": "选 D：定位句指出，创客哲学与约翰•杜威、蒙台梭利甚至古希腊哲学家提倡的古老的理念相呼应。",
+            "locate": "由题干中的 maker concept ^modern version和 ancient philosophical ideas 定位到文章 D )段最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "maker philosophy",
+                "target": "maker concept",
+                "note": "同义替换"
+              },
+              {
+                "source": "old ideas",
+                "target": "ancient philosophical ideas",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "Making is not taken seriously in school when students are asked to make something meaningless to them based on textbooks.",
+          "answer": "I",
+          "evidenceQuote": "In some ways, a lot of forms of making in school trivialize (使变得无足轻重) making.",
+          "analysis": "【定位】由题干中的make something meaningless定位到文章D段第二、三句。【精析】细节归纳题。定位句指出，你制作的东西对你而言没什么价值。一旦你演示完教科书中的概念，你就会扔掉管道清洁器、吸管和硬纸管。题干中的not taken seriously是对定位句中throw away the pipe cleaners the straws the cardboard tubes 的概括，题干中的 make something meaningless 和定位句中的\"The thing that you make has no value to you.”含义一致，故 答案为D 。",
+          "analysisStructured": {
+            "conclusion": "选 I：定位句指出，你制作的东西对你而言没什么价值。一旦你演示完教科书中的概念，你就会扔掉管道清洁器、吸管和硬纸管。",
+            "locate": "由题干中的make something meaningless定位到文章D段第二、三句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "Most kids grow up learning they cannot draw on the walls. But it might be time to unlearn that training 一 this summer, a group of culture addicts, artists and community organizers are inviting New Yorkers to write all over the walls of an old house on Governor's Island.",
+            "The project is called Writing On It All, and it's a participatory writing project and artistic experiment that has happened on Governor's Island every summer since 2013.",
+            "\"Most of the participants are people who are just walking by or are on the island fbr other reasons, or they just kind of happen to be there— Alexandra Chas in, artistic director of Writing On It All, tells Smithsonian.com.",
+            "The 2016 season runs through June 26 and features sessions facilitated by everyone from dancers to domestic workers. Each session has a theme, and participants are given a variety of materials and prompts and asked to cover surfaces with their thoughts and art. This year, the programs range from one that turns the house into a collaborative essay to one that explores the meaning of exile.",
+            "Governor's Island is a national historic landmark district long used for military purposes. Now known as \"New York's shared space for art and play；' the island, which lies between Manhattan and Brooklyn in Upper New York Bay, is closed to cars but open to summer tourists who flock fbr festivals, picnics, adventures, as well as these \"legal graffiti (涂鸦)\"Sessions.",
+            "The notes and art scribbled(涂画) on the walls are an experiment in self-expression. So far, participants have ranged in age from 2 to 85. Though Chasin says the focus of the work is on the activity of writing, rather than the text that ends up getting written, some of the work that comes out of the sessions has stuck with her.",
+            "\"One of the sessions that moved me the most was state violence on black women and black girls/5 says Chasin, explaining that in one room, people wrote down the names of those killed because of it. \"People do beautiful work and leave beautiful messages/5"
+          ],
+          "paragraphsZh": [
+            "大部分孩子在成长过程中都知道他们不能在墙上涂鸦。但也许是时候摒弃这种训练了一今年夏天，一群文化爱好者、艺术家和社区组织者邀请了纽约人来到总督岛的一所老房子处*在墙上到处书写。",
+            "这个项目被称为“尽情书写”*这是自2013年以来，总督岛每年夏天都会举办的一个参与式书写项目和艺术实验。",
+            "“尽情书写''的艺术总监亚历山德拉• 查辛告诉史密森学会网站:“大部分参与者只是路过这里*或因为其他原因来到这座岛上，或者只是恰好在这儿。”",
+            "2016年“尽情书写”活动季持续到6 月2 6 日，以从舞蹈演员到家政工人的每一个人共同推进为活动特色。每个环节都有一个主题，参与者会得到各种各样的资料和提示，并被要求用自己的想法和绘画技巧来涂抹表面。今年的节目范围从把这所房子上的涂鸦通过合作变为散文一样的东西到探索流亡的意义。",
+            "总督岛是全国历史性地标区，长期以来一直用于军事目的。这座岛位于纽约湾北部的曼哈顿和布鲁克林之间，现在被称为“纽约艺术和娱乐的共享空间”。该岛禁止汽车入内，但对那些前来参加节日、野餐、探险以及这些“合法涂鸦''环节的夏季游客开放。",
+            "涂画在墙上的字迹和艺术是一种自我表达的尝试。迄今为止，参与者小到2 岁，大到85岁。尽管查辛说这项工作的重点在于书写活动本身，而不是最终写成的内容，但这些环节中产生的一些作品一直让她无法忘记。",
+            "查辛说「最让我感动的一个环节是以国家对黑人妇女和黑人女孩的暴力为主题。”她解释说*在一个房间里*人们写下那些因此而死去的人的名字。“人们做出漂亮的作品，留下美好的信息。”"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What does the project Writing On It All invite people to do?",
+              "options": {
+                "A": "Unlearn their training in drawing.",
+                "B": "Participate in a state graffiti show.",
+                "C": "Cover the walls of an old house with graffiti.",
+                "D": "Exhibit their artistic creations in an old house."
+              },
+              "answer": "C",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的Writing On It All和invite people to do 定位到首段最后一句。【精析】细节辨认题。定位句指出，今年夏天，一群文化爱好者、艺术家和社区组织者邀请了纽约人来到总督岛的一所老房子处，在墙上到处书写。第二段接着指出，这个项目被称为“尽情书写”。由此可见* “尽情书写''项目邀请人们在一所老房子的墙上涂鸦，故 答案为C）。【避错】A）项是利用定位句中的unlearn设置的干扰项,但此处强调的是摒弃“不能在墙上涂鸦”的训练，而不是摒弃单纯的“绘画培训''，故排除;文章没有提到B）“参加一项国家级涂鸦表演”,故排除;D）“在一所老房子里展示他们的艺术作品”干扰性较强,但要注意文章只是提到邀请人们涂鸦,并没有提及让人们展示艺术作品，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句指出，今年夏天，一群文化爱好者、艺术家和社区组织者邀请了纽约人来到总督岛的一所老房子处，在墙上到处书写。第二段接着指出，这个项目被称为“尽情书写”。",
+                "locate": "由题干中的Writing On It All和invite people to do 定位到首段最后一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "A）项是利用定位句中的unlearn设置的干扰项,但此处强调的是摒弃“不能在墙上涂鸦”的训练，而不是摒弃单纯的“绘画培训''，故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "片面/答非所问",
+                    "reason": "D）“在一所老房子里展示他们的艺术作品”干扰性较强,但要注意文章只是提到邀请人们涂鸦,并没有提及让人们展示艺术作品，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What do we learn about the participants in the project?",
+              "options": {
+                "A": "They are just culture addicts.",
+                "B": "They are graffiti enthusiasts.",
+                "C": "They are writers and artists.",
+                "D": "They are mostly passers-by."
+              },
+              "answer": "D",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的participants in the project定位到第三段。【精析】细节辨认题。定位段提到，大部分参与者只是路过这里，或因为其他原因来到这座岛上，或者只是恰好在这儿.故 答案为D）“他们大部分是过路人【避错】文章第一段提到“一群文化爱好者、艺术家”，但他们是邀请人，而不是参与者*且文章第四段第一句提到,2016年“尽情书写”项目的参与者包括舞蹈演员和家政工人,并非都是作家和艺术家*故排除A )“他们只是文化爱好者”和C) “他们是作家和艺术家”;文章未提及B) “他们是涂鸦热爱者”*故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位段提到，大部分参与者只是路过这里，或因为其他原因来到这座岛上，或者只是恰好在这儿.故 答案为D）“他们大部分是过路人",
+                "locate": "由题干中的participants in the project定位到第三段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "文章第一段提到“一群文化爱好者、艺术家”，但他们是邀请人，而不是参与者*且文章第四段第一句提到,2016年“尽情书写”项目的参与者包括舞蹈演员和家政工人,并非都是作家和艺术家*故排除A )“他们只是文化爱好者”和C) “他们是作家和艺术家”"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What did the project participants do during the 2016 season?",
+              "options": {
+                "A": "They were free to scribble on the walls whatever came to their mind.",
+                "B": "They expressed their thoughts in graffiti on the theme of each session.",
+                "C": "They learned the techniques of collaborative writing.",
+                "D": "They were required to cooperate with other creators."
+              },
+              "answer": "B",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的project participants do 和2016 season定位到第四段第二句。【精析】细节辨认题。定位句指出*每个环节都有一个主题，参与者会得到各种各样的资料和提示,并被要求用自己的想法和绘画技巧来涂抹表面。也就是说,他们通过涂鸦的方式*根据每个环节的主题来表达自己的想法*故 答案为B) “他们以涂鸦的形式就每个环节的主题表达自己的想法【避错】根据定位句可知，项目参与者会根据每个环节的主题和提供的资料或提示来进行涂鸦，而非随意涂画*故排除A )“他们可以随心所欲地将脑海中的任何想法涂画在墙上第四段第三句中提到了 a collaborative essay,但这里是指房屋墙上的书写和画作是很多人共同创作完成的，且重在强调多人完成，并没有提及大家是否学会了合作式书写的技巧，也不代表创作者需要与人进行合作式创作,故排除C)和D )。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句指出*每个环节都有一个主题，参与者会得到各种各样的资料和提示,并被要求用自己的想法和绘画技巧来涂抹表面。也就是说,他们通过涂鸦的方式*根据每个环节的主题来表达自己的想法*故 答案为B) “他们以涂鸦的形式就每个环节的主题表达自己的想法",
+                "locate": "由题干中的project participants do 和2016 season定位到第四段第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "根据定位句可知，项目参与者会根据每个环节的主题和提供的资料或提示来进行涂鸦，而非随意涂画*故排除A )“他们可以随心所欲地将脑海中的任何想法涂画在墙上第四段第三句中提到了 a collaborative essay,但这里是指房屋墙上的书写和画作是很多人共同创作完成的，且重在强调多人完成，并没有提及大家是否学会了合作式书写的技巧，也不代表创作者需要与人进行合作式创作,故排除C)和D )"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What kind of place is Governor's Island?",
+              "options": {
+                "A": "It is a historic site that attracts tourists and artists.",
+                "B": "It is an area now accessible only to tourist vehicles.",
+                "C": "It is a place in Upper New York Bay formerly used for exiles.",
+                "D": "It is an open area for tourists to enjoy themselves year round."
+              },
+              "answer": "A",
+              "evidencePara": 5,
+              "analysis": "【定位】由题干中的 What kind of place和Governor's Island定位到第五段。【精析】推理判断题。定位段提到*总督岛是全国历史性地标区，长期以来一直用于军事目的。这座岛位于纽约湾北部的曼哈顿和布鲁克林之间，现在被称为“纽约艺术和娱乐的共享空间”。该岛禁止汽车入内，但对那些前来参加节日、野餐、探险以及这些“合法涂鸦''环节的夏季游客开放。A) “它是一个吸引游客和艺术家的历史古迹”符合原文描述，故为答案。【避错】定位段提到，总督岛禁止汽车入内*只对夏季游客开放,故排除B)“这个地区现在只对旅游车辆开放”;C)项是根据第四段最后一句中的exile设置的干扰项,但是第四段最后一句只是说今年项目的节目范围包括探索流亡的意义，并没有提到这座岛是用于流放人员的*故排除C)“它是一个位于纽约湾北部的曾用于流放人员的地方定位段提到，该岛对那些前来参加节日、野餐、探险以及这些“合法涂鸦”环节的夏季游客开放*并非全年开放，故排除D)“它是为游客全年开放的游玩景点”。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位段提到*总督岛是全国历史性地标区，长期以来一直用于军事目的。这座岛位于纽约湾北部的曼哈顿和布鲁克林之间，现在被称为“纽约艺术和娱乐的共享空间”。",
+                "locate": "由题干中的 What kind of place和Governor's Island定位到第五段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "定位段提到，总督岛禁止汽车入内*只对夏季游客开放,故排除B)“这个地区现在只对旅游车辆开放”"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "C)项是根据第四段最后一句中的exile设置的干扰项,但是第四段最后一句只是说今年项目的节目范围包括探索流亡的意义，并没有提到这座岛是用于流放人员的*故排除C)“它是一个位于纽约湾北部的曾用于流放人员的地方定位段提到，该岛对那些前来参加节日、野餐、探险以及这些“合法涂鸦”环节的夏季游客开放*并非全年开放，故排除D)“它是为游客全年开放的游玩景点”"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What does Chasin say about the project?",
+              "options": {
+                "A": "It just focused on the sufferings of black females.",
+                "B": "It helped expand the influence of graffiti art.",
+                "C": "It has started the career of many creative artists.",
+                "D": "It has created some meaningful artistic works."
+              },
+              "answer": "D",
+              "evidencePara": 6,
+              "analysis": "【定位】由题干中的Chasin say about the project定位到第六段最后一句和第七段。【精析】推理判断题。第六段最后一句提到，尽管查辛说这项工作的重点在于书写活动本身，而不是最终写成的内容,但这些环节中产生的一些作品一直让她无法忘记。第七段则举了一个关于黑人女性的作品的例子来说明这一艺术作品具有的意义。由此可知,D )“它创造了一些有意义的艺术作品''为答案。【避错】虽然第七段举了一个关于黑人女性的作品的例子，但这并不能说明这一项目的所有作品都是关于这一主题的,故排除A )“它仅关注黑人女性的遭遇”;文章未提及“它能帮助扩大涂鸦艺术的影响力''和\"它开启了许多有创作力的艺术家的职业生涯\"，故排除B)和C )。",
+              "analysisStructured": {
+                "conclusion": "选 D：第六段最后一句提到，尽管查辛说这项工作的重点在于书写活动本身，而不是最终写成的内容,但这些环节中产生的一些作品一直让她无法忘记。第七段则举了一个关于黑人女性的作品的例子来说明这一艺术作品具有的意义。",
+                "locate": "由题干中的Chasin say about the project定位到第六段最后一句和第七段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "虽然第七段举了一个关于黑人女性的作品的例子，但这并不能说明这一项目的所有作品都是关于这一主题的,故排除A )“它仅关注黑人女性的遭遇”"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "文章未提及“它能帮助扩大涂鸦艺术的影响力''和\"它开启了许多有创作力的艺术家的职业生涯\"，故排除B)和C )"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "文章未提及“它能帮助扩大涂鸦艺术的影响力''和\"它开启了许多有创作力的艺术家的职业生涯\"，故排除B)和C )"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "Online programs to fight depression are already commercially available. While they sound efficient and cost-saving, a recent study reports that they are not effective, primarily because depressed patients are not likely to engage with them or stick with them.",
+            "The study looked at computer-assisted cognitive (认知的)behavioral therapy (CBT) and found that it was no more effective in treating depression than the usual care patients receive from a primary care doctor.",
+            "Traditional CBT is considered an effective form of talk therapy for depression, helping people challenge negative thoughts and change the way they think in order to change their mood and behaviors. However, online CBT programs have been gaining popularity, with the attraction of providing low-cost help wherever someone has access to a computer.",
+            "A team of researchers from the University of Y ork conducted a randomized (随机的) control trial with 691 depressed patients from 83 physician practices across England. The patients were split into three groups: one group received only usual care from a physician while the other two groups received usual care from a physician plus one of two computerized CBT programs. Participants were balanced across the three groups fbr age, sex, educational background, severity and duration of depression, and use of antidepressants (抗抑郁药).",
+            "After four months, the patients using the computerized CBT programs had no improvement in depression levels over the patients who were only getting usual care from their doctors.",
+            "\"It's an important, cautionary note that we shouldn't get too carried away with the idea that a computer system can replace doctors and therapists,55 says Christopher Dowrick, a professor of primary medical care at the University of Liverpool. \"We do still need the human touch or the human interaction, particularly when people are depressed.",
+            "Being depressed can mean feeling \"lost in your own small, negative, dark world/5 Dowrick says. Having a person, instead of a computer, reach out to you is particularly important in combating that sense of isolation. \"When you5re emotionally vulnerable, you're even more in need of a caring human being he says."
+          ],
+          "paragraphsZh": [
+            "对抗抑郁症的在线项目已经可以购买了。尽管它们听上去有效率且省钱，但近期的一项研究指出它们并不是很有效，主要是因为抑郁的病人不会参与其中或是坚持下去。",
+            "这项研究关注电脑辅助的认知行为治疗，发现在治疗抑郁症方面*电脑辅助的认知行为治疗并不比病人们从一个初级护理医生那里得到的普通的治疗更有效。",
+            "传统的认知行为治疗是一种对抑郁症有效的谈话治疗，它帮助人们挑战消极思想，并且改变思考方式*从而改变情绪和行为„ 然而,在线的认知行为治疗项目越来越受到欢迎，只要有电脑的地方都能够提供低成本的帮助,这一点非常具有吸引力。",
+            "约克大学的研究团队对来自全英国83个诊所的691位抑郁症患者进行了随机的对照实验。这些病人被分为三组:一组病人只接受来自医生的常规治疗,而其他两组则在接受医生的常规治疗的同时还接受两种电脑化认知行为治疗项目之一。根据年龄、性别、教育背景、严重程度、抑郁持续时间和抗抑郁药的使用情况,参与者被平均分配到三组中。",
+            "四个月后,使用电脑化认知行为治疗方式的病人在抑郁程度的改善上并未超过只接受医生常规治疗的病人。",
+            "利物浦大学初级医疗保健的教授克里斯多弗• 多利克说「这是一个非常重要的、有警告性的信号,告诉我们不能过于相信电脑系统可以取代医生和治疗师。”他还说:“我们依旧需要人文关怀或是人际交往，尤其当人们抑郁的时候」",
+            "他说，抑郁意味着感觉“迷失在你自己小小的消极而黑暗的世界里。”能有一个人而非电脑向你伸出援手，对于对抗孤独感是非常重要的。他还说:“当你情绪脆弱的时候，你更加需要一个关心你的人。”"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What does the recent study say about online CBT programs?",
+              "options": {
+                "A": "Patients may not be able to carry them through for effective cure.",
+                "B": "Patients cannot engage with them without the use of a computer.",
+                "C": "They can save patients trouble visiting physicians.",
+                "D": "They have been well received by a lot of patients."
+              },
+              "answer": "A",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的recent study定位到第一段最后一■句。【精析】细节辨认题。定位句提到*近期的一项研究指出对抗抑郁症的在线项目不是很有效，主要是因为抑郁的病人不会参与其中或是坚持下去。选项A）中的carry them through对应定位句中的stick with them,故答案为 A）。【避错】虽然没有电脑的确无法进行在线治疗，但是这并非近期的研究得出的结论,故排除B）“病人不使用电脑是无法参与其中的”;研究并未指出在线项目可以省去拜访医生的麻烦，故排除C）“它们可以省去病人拜访医生的麻烦”;文中并未提及它们被很多病人很好地接受*故排除D）“它们已经被很多病人很好地接受了",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句提到*近期的一项研究指出对抗抑郁症的在线项目不是很有效，主要是因为抑郁的病人不会参与其中或是坚持下去。选项A）中的carry them through对应定位句中的stick with them,故答案为 A）。",
+                "locate": "由题干中的recent study定位到第一段最后一■句。",
+                "stemZh": "",
+                "paraphrases": [
+                  {
+                    "source": "stick with them",
+                    "target": "carry them through",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "虽然没有电脑的确无法进行在线治疗，但是这并非近期的研究得出的结论,故排除B）“病人不使用电脑是无法参与其中的”"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "研究并未指出在线项目可以省去拜访医生的麻烦，故排除C）“它们可以省去病人拜访医生的麻烦”"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "文中并未提及它们被很多病人很好地接受*故排除D）“它们已经被很多病人很好地接受了"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What has made online CBT programs increasingly popular?",
+              "options": {
+                "A": "Their effectiveness in combating depression.",
+                "B": "The low efficiency of traditional talk therapy.",
+                "C": "Their easy and inexpensive access by patients.",
+                "D": "The recommendation by primary care doctors."
+              },
+              "answer": "C",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的online CBT和increasingly popular定位到第三段第二句。【精析】细节辨认题。定位句提到，在线的认知行为治疗项目越来越受到欢迎，只要有电脑的地方都能够提供低成本的帮助，这一点非常具有吸引力。选项C）中的easy. .. access对应定位句中的 wherever someone has access to a computer, inexpensive 对应定位句中的 low-cost,故 答案为C）。【避错】文章多次提到传统治疗更为有效,而非在线治疗*故排除A）“它们治疗抑郁的有效性”;虽然相比较而言,在线治疗效率更高*但文中并未提及传统治疗效率低,故排除B）“传统谈话治疗的低效率文中未说明医疗师推荐在线治疗项目，故排除D）“初级医疗师的推荐",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句提到，在线的认知行为治疗项目越来越受到欢迎，只要有电脑的地方都能够提供低成本的帮助，这一点非常具有吸引力。",
+                "locate": "由题干中的online CBT和increasingly popular定位到第三段第二句。",
+                "stemZh": "",
+                "paraphrases": [
+                  {
+                    "source": "wherever someone has access to a computer",
+                    "target": "access",
+                    "note": "同义替换"
+                  },
+                  {
+                    "source": "low-cost",
+                    "target": "inexpensive",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "文章多次提到传统治疗更为有效,而非在线治疗*故排除A）“它们治疗抑郁的有效性”"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "虽然相比较而言,在线治疗效率更高*但文中并未提及传统治疗效率低,故排除B）“传统谈话治疗的低效率文中未说明医疗师推荐在线治疗项目，故排除D）“初级医疗师的推荐"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What is the major finding by researchers at the University of York?",
+              "options": {
+                "A": "Online CBT programs are no more effective than regular care from physicians.",
+                "B": "The process of treating depression is often more complicated than anticipated.",
+                "C": "The combination of traditional CBT and computerized CBT is most effective.",
+                "D": "Depression is a mental condition which is to be treated with extreme caution."
+              },
+              "answer": "A",
+              "evidencePara": 5,
+              "analysis": "【定位】由题干中的 major finding 和 the University of Y ork定位到第五段。【精析】推理判断题。第四段介绍了约克大学研究人员的相关研究。定位段则介绍了研究结果：四个月后，使用电脑化认知行为治疗方式的病人在抑郁程度的改善上并未超过只接受医生常规治疗的病人。由此可知，在线的认知行为治疗项目并不比医生的常规治疗更有效，故 答案为A）。【避错】文章未提及B）“治疗抑郁的过程通常比预想的更为复杂”、C）“传统的认知行为治疗和电脑化的认知行为治疗的结合是最有效的''和D）\"抑郁是一个需要被极度谨慎对待的精神状态”，故均排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：第四段介绍了约克大学研究人员的相关研究。定位段则介绍了研究结果：四个月后，使用电脑化认知行为治疗方式的病人在抑郁程度的改善上并未超过只接受医生常规治疗的病人。",
+                "locate": "由题干中的 major finding 和 the University of Y ork定位到第五段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What is Professor Dowrick's advice concerning online CBT programs?",
+              "options": {
+                "A": "They should not be neglected in primary care.",
+                "B": "Their effectiveness should not be overestimated.",
+                "C": "They should be used by strictly following instructions.",
+                "D": "Their use should be encouraged by doctors and therapists."
+              },
+              "answer": "B",
+              "evidencePara": 6,
+              "analysis": "【定位】由题干中的Professor Dowrick's advice定位到第六段第一句。【精析】推理判断题。定位句提到,教授克里斯多弗• 多利克认为这是一个非常重要的、有警告性的信号，告诉我们不能过于相信电脑系统可以取代医生和治疗师。由此可知，如果人们太相信电脑*则在线治疗效果就被夸大了，而多利克教授不赞成这样，故 答案为B）。【避错】文中多利克教授是支持传统治疗的，但并未提及初级阶段可以采用在线治疗，故排除A）“在初级治疗方面不应忽视它们”；文中未提及在线治疗需要严格按照要求来进行，故排除C）“应该严格按照要求使用它们“；多利克教授并不鼓励使用在线治疗*故排除D ）“医生和治疗师应该鼓励大家使用它们”。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句提到,教授克里斯多弗• 多利克认为这是一个非常重要的、有警告性的信号，告诉我们不能过于相信电脑系统可以取代医生和治疗师。由此可知，如果人们太相信电脑*则在线治疗效果就被夸大了，而多利克教授不赞成这样，故 答案为B）。",
+                "locate": "由题干中的Professor Dowrick's advice定位到第六段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "文中多利克教授是支持传统治疗的，但并未提及初级阶段可以采用在线治疗，故排除A）“在初级治疗方面不应忽视它们”"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "文中未提及在线治疗需要严格按照要求来进行，故排除C）“应该严格按照要求使用它们“"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "多利克教授并不鼓励使用在线治疗*故排除D ）“医生和治疗师应该鼓励大家使用它们”"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What is more important to an emotionally vulnerable person?",
+              "options": {
+                "A": "A positive state of mind.",
+                "B": "Appropriate medication.",
+                "C": "Timely encouragement.",
+                "D": "Human interaction."
+              },
+              "answer": "D",
+              "evidencePara": 7,
+              "analysis": "【定位】由题干中的emotionally vulnerable person定位到最后一段末句。【精析】细节辨认题。定位句提到，当你情绪脆弱的时候，你更加需要一个关心你的人。由此可知，答案为D）。【避错】文章未提及A）“积极的精神状态”、B）“适当的用药''和C）\"及时的鼓励”，故均排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句提到，当你情绪脆弱的时候，你更加需要一个关心你的人。由此可知，答案为D）。",
+                "locate": "由题干中的emotionally vulnerable person定位到最后一段末句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "剪纸是中国民间艺术的一种独特形式，已有2000多年历史。剪纸很可能源于汉代，继纸张发明之后。从此，它在中国的许多地方得到了普及。剪纸用的材料和工具很简单：纸和剪刀。剪纸作品通常是用红纸做成的，因为红色在中国传统文化中与幸福相联。因此，在婚礼、春节等喜庆场合，红颜色的剪纸是门窗装饰的首选。",
+    "referenceEn": "Paper cutting is a unique form of Chinese folk art and has a history of more than 2,000 years. Paper cutting probably originates in the Han Dynasty, following the invention of paper. Since then, it has gained popularity in many places of China. The materials and tools used for paper cutting are simple： paper and scissors. Paper-cuts are usually made of red paper, because red is associated with happiness in traditional Chinese culture. Therefore, on festive occasions such as weddings and the Chinese New Year, red paper-cuts are the first choice for decorating doors and windows.",
+    "keyPhrases": [
+      "手工艺品 handicraft",
+      "设计 design",
+      "图像 image"
+    ],
+    "analysis": "1 . 翻译第一句时，注意“中国民间艺术的一种独特形式''是描述剪纸的性质,可以用a unique form of Chinese folk art来表达。前半句可以像参考译文一样处理为句子的主干，也可以用“as + 名词短语”来表达。2 . 第二句较短,主干是“剪纸……源于汉代…… \"继纸张发明之后''进一步补充说明剪纸的起源时间,可处理为现在分词短语作伴随状语，也可处理为after引导的时间状语。3 . 第三句中的\"从此\"可译为Since then/From then on；\" .. 得到了普及”可译为... has gained popularity/has been popular/has beenpopularized/has widely spread o4 . 第四句中的“剪纸用的''用来修饰“材料和工具”，可处理为过去分词短语作后置定语；冒号后的“纸和剪刀”可翻译为前面“材料和工具”的同位语，可用冒号或破折号引出。5 . 第五句中的“因为……相联''可处理为原因状语从句。6 . 第六句中的\"因此\"可译为 Therefore/Consequently/As a result 等。“在婚礼、春节等喜庆场合”暗含举例，可翻译为on festive occasions such as. 红颜色的剪纸是门窗装饰的首选“可译为red paper-cuts are the first choice for decorating doors and windows。"
+  }
+}

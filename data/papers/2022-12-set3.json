@@ -1,0 +1,2037 @@
+{
+  "id": "2022-12-set3",
+  "title": "2022年12月英语四级真题（第3套）",
+  "year": 2022,
+  "month": 12,
+  "set": 3,
+  "audioPath": "audio/2022-12-set1.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "In this task, you are to write an essay on the necessity of developing social skills for college students. You will have 30 minutes for the task. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "In recent years, with the development of Internet, the term \"social phobia\" comes to our everyday talking and causes quite a stir among a considerable number of people, particularly young men and women. For college students, social skills, undoubtedly, are of great importance.\n\nFirst of all, college is the last stage before college students enter the society. Learning social skills can help them realize the transformation from students to social being more quickly. Additionally, social skills, just like language, are the tools that enable people to communicate and interact appropriately. A college student who knows how to talk to teachers respectfully and make friends sincerely tends to have a big social network in future. heavily on his or her social skills. Professional skills are necessary, but without good social skills, a good teamwork is hardly imaginable, which would undoubtedly hinder the full play of professional skills. In conclusion, if we are to lead a happy life and succeed in the future, we must improve the social skills of communication, coordination, building good relationships and so on.",
+    "sampleTranslation": "【1】利用“社恐”这一概念，引入主题。 【2】提出论点：社交技能是必要的。 【3】【4】【5】 使用 First of all、 Additionally 及 Last but not least分层论证社交技能的必要性。 【3】论证社交技能对于大学生实现身份转变的重要性； 【4】说明社交技能的工具性； 【5】说明社交技能有利于专业技能的充分发挥。 【6】结尾段，指出我们应从哪些方面提升社交技能。",
+    "scoringPoints": [
+      "第1段引出话题：以流行词“社恐”引入话题，强调社交技能的重要性。The Necessity of",
+      "第2段分层论证：社交技能有利于学生进入社会时进行身份转变，有利于建立DevelopingSocial Skills 良好的社交网络，有利于充分发挥专业技能。",
+      "第3段结尾：重述掌握基本社交技能的必要性。"
+    ],
+    "usefulExpressions": [
+      "social competence 社交能力",
+      "overcomeshyness 克服羞快",
+      "boost social skills 提升社交技能",
+      "findlike-mindedpeople 找到志同道合的人",
+      "strikeupa conversation 开启谈话",
+      "expand one's network 拓展人脉",
+      "slife 融入某人的生活",
+      "conquer social anxiety 攻克社交焦虑",
+      "avoidnegativityandcomplaints 避免消极和抱怨",
+      "bodylanguage 肢体语言",
+      "break the ice 破冰",
+      "verbal 言语的",
+      "nonverbal 非言语的"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              156.0
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Operations at one of Australia's largest gold mines had to be temporarily suspended on Friday after a partial wall collapse at one of the mine's dams.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The wall collapse at the Cadia mine came just a few days after two earthquakes hit the area. The damage to the dam wall was noticed in the late afternoon on Friday when workers found a section of the northern dam wall had collapsed into the southern dam.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The dams contain waste products of mining and can contain materials which are harmful to the environment and human health.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The dams are generally constructed using earth-fill and are gradually raised over time. The company was unable to confirm whether the recent earthquakes had contributed to the dam's wall collapse, but said it was conducting a thorough investigation. A company spokesperson said the operations at the site had been halted while the investigation is ongoing and that the break had posed no safety threat to workers.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What happened at one of Australia's largest gold mines?",
+                "options": {
+                  "A": "Part of its dam wall collapsed.",
+                  "B": "It released a lot of harmful gases.",
+                  "C": "It was destroyed by an earthquake.",
+                  "D": "Some miners were trapped underground."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。新闻开头指出，澳大利亚最大的金矿之一发生部分坝墙倒塌事故，不得不暂时停止运营。因此，答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。新闻开头指出，澳大利亚最大的金矿之一发生部分坝墙倒塌事故，不得不暂时停止运营。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What did the spokesperson say about the incident?",
+                "options": {
+                  "A": "It posed a safety threat to the miners.",
+                  "B": "It caused damage too heavy to assess.",
+                  "C": "It brought the mine's operations to a halt.",
+                  "D": "It was followed by two more earthquakes."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。新闻结尾处提到，公司发言人表示，在事故调查期间，现场作业已经停止，事故未对矿工的安全造成威胁。因此，答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。新闻结尾处提到，公司发言人表示，在事故调查期间，现场作业已经停止，事故未对矿工的安全造成威胁。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              156.0,
+              280.9
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Two boys and four girls were born on Monday to the surprise of a young couple and doctors who had expected five babies.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "This was the first record of six babies being born at the same time in that region. The doctors prepared from early in the morning to help deliver five tiny citizens. They were in the operating room with five teams of doctors, one for each baby.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The first five babies were delivered successfully, and all baby beds were occupied. And then all of a sudden, it turned out there was another waiting to come out. The doctor said the babies were in healthy condition, but could not go home immediately. They needed to stay in the hospital for two to three months for medical supervision.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  4
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The mother who is in stable condition could return home a day later if all physical tests came back normal. The babies' mother commented that they had already prepared room for five babies at home, so they will have to rearrange things for their happy surprise. The new parents have yet to name the sixth baby but are considering either Lily or Rose.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What did the hospital do for the delivery of the babies?",
+                "options": {
+                  "A": "It prepared beds for all the six new citizens.",
+                  "B": "It assigned a team of doctors for each expected baby.",
+                  "C": "It made ample preparations for various possibilities.",
+                  "D": "It brought in the most advanced instruments."
+                },
+                "answer": "B",
+                "analysis": "细节推断题。新闻中指出，医生们从一大早就着手准备帮助接生五个小公民，手术室里有五组医生团队，每个团队负责一个婴儿。因此，答案22年12月四级真题第1套详解第2页，共14页为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻中指出，医生们从一大早就着手准备帮助接生五个小公民，手术室里有五组医生团队，每个团队负责一个婴儿。因此，答案22年12月四级真题第1套详解第2页，共14页为B)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What did the doctor say about the newborns?",
+                "options": {
+                  "A": "They had to undergo 2-3 physical checkups.",
+                  "B": "They were all of normal size except the sixth.",
+                  "C": "They could go home together with their mother a day later.",
+                  "D": "They needed to stay in the hospital for a couple of months."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。新闻中提到，医生说宝宝们身体健康，但是不能立即回家。他们需要在医院待两三个月接受医疗监护。因此，答案为D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。新闻中提到，医生说宝宝们身体健康，但是不能立即回家。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              280.9,
+              438.0
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A Spanish island called Palmador has been bought by a family from Europe for 18 million euros. The island is often described as heaven on earth by holidaymakers. For decades tourists have been flocking to Palmador, which is located off the southeast coast of Spain. They come to enjoy its unspoiled beaches and crystal clear waters. Its natural beauty is protected as it lies inside a natural park.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Although Palmador is one of the most famous private islands in the world, its seafront is public land and is a favorite destination for famous people. When the island was put up for sale, it was offered to the local government but proved too expensive for the local authorities. It is unclear whether the new owners have the power to ban tourists from the island. But with their newfound luxury comes the responsibility for its protection and maintenance. The island is less than two miles long and half a mile wide. It is said to have a remarkable location that few other private islands of this size can match, according to estate agents. Palmador is the perfect place to retreat to, somewhere to get away from the city noise and relax in beautiful surroundings with zero stress.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What do we learn from the news report about the Spanish island Palmador?",
+                "options": {
+                  "A": "It is owned by the local government.",
+                  "B": "It has been turned into a public park.",
+                  "C": "It has been bought by an American.",
+                  "D": "It is a perfect tourist destination."
+                },
+                "answer": "D",
+                "analysis": "细节推断题。新闻开头提到，一个欧洲家庭以1，800万欧元买下了一座名为帕尔马多的西班牙岛屿。度假者常将该岛描述为人间天堂。由此可推断，西班牙帕尔马多岛是完美的度假胜地，因此 答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻开头提到，一个欧洲家庭以1，800万欧元买下了一座名为帕尔马多的西班牙岛屿。度假者常将该岛描述为人间天堂。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What do holidaymakers come to Palmador to enjoy?",
+                "options": {
+                  "A": "Its seafood.",
+                  "B": "Its unusual coastline.",
+                  "C": "Its unspoiled beaches.",
+                  "D": "Its architecture."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。新闻中提到,数十年来，游客一直涌向位于西班牙东南海岸的帕尔马多岛，他们来这里享受未受污染的海滩和清澈的海水。因此，答案为 C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。新闻中提到,数十年来，游客一直涌向位于西班牙东南海岸的帕尔马多岛，他们来这里享受未受污染的海滩和清澈的海水。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What do estate agents say about Palmador?",
+                "options": {
+                  "A": "It has an unmatched location.",
+                  "B": "It is worth over 18 million euros.",
+                  "C": "It has beautiful weather all year round.",
+                  "D": "It is an ideal place to meet famous stars."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。新闻最后提到，据房地产经纪人介绍，帕尔马多岛的地理位置非常优越，几乎没有类似面积的私人岛屿能与之媲美。因此，答案为A).",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。新闻最后提到，据房地产经纪人介绍，帕尔马多岛的地理位置非常优越，几乎没有类似面积的私人岛屿能与之媲美。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              438.0,
+              647.8
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Hi, Christie's Gym Center. How can I help you?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Hi, I'm calling to ask about the newly scheduled gym classes. I'm just wondering if I can get a discount on them.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Are you already a member?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Yes, I signed up two months ago, but I haven't been to any of the group classes yet.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Can I take your name please?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Yes. My name is Carol Friedman.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Carol Friedman. That's right. And you signed up two months ago. Currently we are offering existing members discounts off two of our brand new classes, hot yoga, and advanced spinning, but the discount doesn't apply to any of our regular classes I'm afraid.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "I'm only interested in the new classes. So how much of a discount is there on these two new classes?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "The same discount of 20% is being offered to everyone at the door on a \"first come, first served\" basis for the first month. It's a shame you missed out on the general discount.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "I see.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "But you can get 25% off if you sign up in advance. Which of the two classes are you thinking about?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well, I guess I am only really interested in hot yoga. Can you sign me up for the 10-week course on Thursday evenings?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Sure. Would you prefer to pay in advance?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "No, I don't like giving my card details over the phone anyway.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Okay, then. As you are already a member, the fee of the class will just be added to your monthly bill.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "That's perfect. Thanks for your help.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "See you Thursday. 22年12月四级真题第1套详解",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "What do we learn about the woman from the conversation?",
+                "options": {
+                  "A": "She has been attending some group classes.",
+                  "B": "She has registered for two new gym classes.",
+                  "C": "She became a member of the gym two months ago.",
+                  "D": "She is entitled to a discount on all the gym exercises."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。对话中,男士询问女士是否是健身中心的会员，女士表示两个月前就报名了，但目前还没有上过任何小组课程。由此可知，女士两个月前已经是健身中心的会员了。因此,答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。对话中,男士询问女士是否是健身中心的会员，女士表示两个月前就报名了，但目前还没有上过任何小组课程。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "What is the gym center doing right now?",
+                "options": {
+                  "A": "Considering the promotion of its regular classes.",
+                  "B": "Taking measures to expand its exercise programs.",
+                  "C": "Recruiting coaches for hot yoga and advanced spinning.",
+                  "D": "Offering existing members a discount off two new classes."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。男士了解到女士已经是会员后，告诉女士健身中心正在为现有会员提供热瑜伽和高级动感单车两个全新课程的折扣，但常规课程没有折扣。由此可知，健身中心正在为现有会员提供新课程的折扣。因此,答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。男士了解到女士已经是会员后，告诉女士健身中心正在为现有会员提供热瑜伽和高级动感单车两个全新课程的折扣，但常规课程没有折扣。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "What does the man say is a pity for the woman?",
+                "options": {
+                  "A": "She missed the deadline for the 10-week course.",
+                  "B": "She missed out on the gym's general discount.",
+                  "C": "She didn't sign up for membership in time.",
+                  "D": "She wasn't so much interested in hot yoga."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。女士说她只对新课程感兴趣，然后询问这两门新课程的折扣是多少，男士说首月先到先得，每人可享受20%折扣，但很遗憾女士错过了这次普通折扣。因此，答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。女士说她只对新课程感兴趣，然后询问这两门新课程的折扣是多少，男士说首月先到先得，每人可享受20%折扣，但很遗憾女士错过了这次普通折扣。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "Why is the woman unwilling to pay in advance?",
+                "options": {
+                  "A": "She doesn't want to reveal her card details over the phone.",
+                  "B": "She doesn't think it wise to pay before attending any class.",
+                  "C": "She might have to cancel her registration any minute.",
+                  "D": "She prefers to have the fee added to her monthly bill."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。对话中，男士问女士是否愿意提前付款，女士表示反对，理由是她不喜欢在电话里提供自己的信用卡详细信息。因此，答案为 A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。对话中，男士问女士是否愿意提前付款，女士表示反对，理由是她不喜欢在电话里提供自己的信用卡详细信息。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              647.8,
+              831.6
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Well, I think that was quite a successful trip in the end. Don't you think, Jenny?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Absolutely. There are lots of great potential markets here in China. So I'm sure that the head office in London will be pleased once we get back and present our research.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Okay. We've got a bit of spare time now. Can we discuss the return trip to the head office?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Sure. I've checked the availability of flights from Beijing to London on the 22nd and you have a choice. There's a flight arriving the following morning, with a two-hour stopover in Dubai, or a flight arriving at 11: 30 in the evening, with a five-hour stopover in Amsterdam.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Right. Well, that's obvious then, isn't it?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Okay, so that's Dubai. I've booked a room in a hotel about a mile from the office. The nearest metro station is Earl's Court.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Great. Can you find a map that shows where the hotel is and send it to me online? I've never been to the head office, you know. I want to see if I can get one of those rental bicycles and ride to the office just for fun. For the presentation, I'll bring my own laptop and hook it up to their projector. Do you remember the capacity of their meeting room?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "No, but I'll check.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Just one more thing. I'll pay everything with my own card, right? And I'll submit my claims form afterwards.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "No problem. Just remember to keep all your receipts. You remember the trouble you had last time.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Oh, don't remind me.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "Why are the speakers in China?",
+                "options": {
+                  "A": "To make investments.",
+                  "B": "To sign a business contract.",
+                  "C": "To research new markets.",
+                  "D": "To open a new office."
+                },
+                "answer": "C",
+                "analysis": "细节推断题。对话开头，男士表示这次旅行很成功。女士表示认同，并进一步指出中国有很多巨大的潜在市场，她相信回到伦敦总部汇报调研结果，总部会很高兴。由此推断，说话者来中国的目的是调研新的市场。因此,答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话开头，男士表示这次旅行很成功。女士表示认同，并进一步指出中国有很多巨大的潜在市场，她相信回到伦敦总部汇报调研结果，总部会很高兴。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "Where will the man stop over on his way to London?",
+                "options": {
+                  "A": "Dubai.",
+                  "B": "Beijing.",
+                  "C": "Amsterdam.",
+                  "D": "Earl's Court."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。对话中两人讨论了回伦敦的航班，女士提供了两种供选择的路线，次日早上抵达的航班需要在迪拜停留两小时，晚上11:30抵达的航班需要在阿姆斯特丹停留五小时。男士表示22年12月四级真题第1套详解结果很明显了，女士确认那就订在迪拜停留的航班。因此,答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。对话中两人讨论了回伦敦的航班，女士提供了两种供选择的路线，次日早上抵达的航班需要在迪拜停留两小时，晚上11:30抵达的航班需要在阿姆斯特丹停留五小时。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "What does the man ask the woman to do?",
+                "options": {
+                  "A": "Rent a bike for him to get around the town",
+                  "B": "Reserve a meeting room in the head office.",
+                  "C": "Help him prepare his presentation.",
+                  "D": "Send him a map of the hotel area."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。在确定了返程的路线后，男士请女士找一张显示酒店位置的地图并发送给他。因此,答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。在确定了返程的路线后，男士请女士找一张显示酒店位置的地图并发送给他。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What did the woman remind the man to do at the end of the conversation?",
+                "options": {
+                  "A": "Bring his projector.",
+                  "B": "Keep all his receipts.",
+                  "C": "Submit his claims form.",
+                  "D": "Pay with his credit card."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。对话末尾，男士跟女士确认自己用信用卡支付，之后提交报销申请表。女士表示没问题，并提醒男士记得保留所有收据，避免再出现上次遇到的麻烦。因此,答案为B)。早第4页，共14页",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。对话末尾，男士跟女士确认自己用信用卡支付，之后提交报销申请表。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              831.6,
+              1042.1
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A new study has demonstrated the importance of women's rights. The researchers behind the study state that many parts of the world have made good economic progress, but women's rights are often overlooked. Thus, they wanted to determine if there was a link between protection of women's rights and public health. The researchers analyzed databases which held information from 162 countries for the period 2004 to 2010. Countries were classified according to the respect they gave to women's economic and social rights. There were three categories. They were high, moderate, and poor.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Analysis of the data showed that countries with strong women's rights had better health than those where women's rights were not as respected.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The health indicators studied included disease prevention, reproductive health, death rates, and life expectancy.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Furthermore, in countries where women's rights were most respected, but where access to hospitals and doctors was below average, health outcomes were still better than in countries rated as moderate or poor. This confirms that even with a lack of resources, if a country has strong women's rights, the health outcomes are better.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  17
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Thus, the researchers argued that gender equality is not just a women's rights issue. It is also a development issue. This is because better health aids economic development. They note that the value of women's rights has often been questioned from an economic standpoint. Some have argued that ensuring those rights would limit progress, but this study indicates the opposite.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What did the researchers of the new study try to determine?",
+                "options": {
+                  "A": "Whether a country's educational level is linked to women's rights.",
+                  "B": "Whether women's rights are making good progress around the world.",
+                  "C": "Whether a country's protection of women's rights is related to its public health.",
+                  "D": "Whether women's rights are more often overlooked in less-developed countries."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。短文开头提到，一项新的研究证明了妇女权利的重要性。研究人员表示，世，界上许多地方都取得了良好的经济进步，但妇女的权利往往被忽视。因此，他们想确定保护妇女权利与公共健康之间是否存在联系。由此可知，答案为 C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。短文开头提到，一项新的研究证明了妇女权利的重要性。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What does the passage say about countries lacking in medical resources?",
+                "options": {
+                  "A": "Their people still have better health if women's rights are respected.",
+                  "B": "They must make efforts to increase women's access to health care.",
+                  "C": "Their people tend to attach importance to women's rights.",
+                  "D": "They need to invest more in hospital staff and facilities."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。短文中提到，在妇女权利最受尊重但医院和医生比例低于平均水平的国家，健康状况仍优于对妇女权利一般尊重或不太重视的国家。这证实了即使在缺乏资源的情况下，如果一个国家重视妇女权利,健康状况也会更好。因此,答案为A)。1",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。短文中提到，在妇女权利最受尊重但医院和医生比例低于平均水平的国家，健康状况仍优于对妇女权利一般尊重或不太重视的国家。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What has often been questioned regarding women's rights?",
+                "options": {
+                  "A": "Their link with a country's public health.",
+                  "B": "Their potential impact on social progress.",
+                  "C": "Their value to a country's international image.",
+                  "D": "Their positive effect on economic development."
+                },
+                "answer": "D",
+                "analysis": "细节推断题。短文末尾提到,研究人员认为，性别平等不仅仅是一个妇女权利问题，这也是一个发展问题，这是因为更好的健康有助于经济发展。他们指出，妇女权利的价值经常从经济的角度受到质疑。因此，答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文末尾提到,研究人员认为，性别平等不仅仅是一个妇女权利问题，这也是一个发展问题，这是因为更好的健康有助于经济发展。他们指出，妇女权利的价值经常从经济的角度受到质疑。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1042.1,
+              1210.7
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Sunshine and high temperatures can mean picnics and parks and trips to beaches, but they can make your body react in some strange ways.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "First, sunshine can actually affect your breath. You may think that summer is the perfect time to go on a date or chat with an attractive boy or girl. But excessive heat can cause you to lose water, which has been proven to have a pretty unattractive side effectbad breath.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  20
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "When you are lacking water, your mouth becomes dry. Bacteria accumulate because there isn't enough water in your mouth to wash it away. Sunshine can stop you from sweating, too. The body's normal temperature is 36 to 37 degrees centigrade. But if it heats up to 40 to 41 degrees, you may find yourself getting heatstroke. At that point, your heat regulatory system can essentially quit, which stops you from sweating as your body tries to keep water around your vital organs. However, the sun can have a positive influence on your body by raising your energy levels. You might 22年12月四级真题第1套详解 2第5页，共14页 feel like the sun is giving you extra energy for your day, which is actually happening: And vitamin D from sunshine can help your body to absorb certain minerals, which are linked to building stronger bones. Therefore, I suggest you spend more time in the park with your friends, but make sure you apply lots of skin protection and fill up those water bottles, too.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What does the passage say about hot sunshine?",
+                "options": {
+                  "A": "It creates a wonderful setting for dating.",
+                  "B": "It may cause strange physical reactions.",
+                  "C": "It turns parks into picnic sites.",
+                  "D": "It may result in a crowded beach."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。短文开头提到，阳光和高温可能意味着享受野餐、公园游玩和海滩旅行，但它们会让你的身体产生一些奇怪的反应。因此，答案为 B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。短文开头提到，阳光和高温可能意味着享受野餐、公园游玩和海滩旅行，但它们会让你的身体产生一些奇怪的反应。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What does the passage say is a negative side effect of water loss?",
+                "options": {
+                  "A": "Breathing difficulty.",
+                  "B": "Bad breath.",
+                  "C": "Excessive sweating.",
+                  "D": "High blood pressure."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。短文中提到，夏天过热会导致失水，这会产生一种非常令人不爽的作用口臭。因此，答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。短文中提到，夏天过热会导致失水，这会产生一种非常令人不爽的作用口臭。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What is said to be a positive effect of sunshine?",
+                "options": {
+                  "A": "It protects people against bacteria.",
+                  "B": "It enables people to build up endurance.",
+                  "C": "It accelerates people's blood circulation.",
+                  "D": "It provides people with extra energy."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。短文中提到，太阳可以通过提高你的能量水平对你的身体产生积极影响，你可能会感觉太阳像是为你的一天提供了额外的能量，而这是实际发生的。因此,答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。短文中提到，太阳可以通过提高你的能量水平对你的身体产生积极影响，你可能会感觉太阳像是为你的一天提供了额外的能量，而这是实际发生的。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1210.7,
+              1410.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Left-handed people can find it inconvenient to do certain things, writing in a notebook for example, but there are a number of advantages of being left-handed. Research found that they were overrepresented among fighters in combat sports. Left-handed fighters also had higher chances to win. This confirms the fighter theory. Left-handers may also be better at remembering events. The explanation is that the two brain spheres of left-handers are more strongly connected.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Being left-handed might be a factor in mathematical ability. An Italian study found that for simple arithmetic there was little difference between right-and left-handed performance, but for more difficult problem-solving, left-handers won out. No one understands the feason for this. Left-handed people may think differently. In one study, researchers showed the participants columns of abstract illustrations and asked them which ones they would prefer. Left-handed people were more likely to prefer the images on the left. Right-handed people preferred the ones on the right. Both groups disliked stuff on their opposite side.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  24
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Left-handers are also overrepresented in professional, interactive sports. Researchers have looked at the influence of being left-handed on performance and interactive sports. Those that require the fastest reaction give left-handers the biggest advantage. So if you have a left-handed child, you should encourage them to play table tennis, baseball and tennis. Being left-handed maximizes their chances of success in these sports.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What does the passage say about left-handed people?",
+                "options": {
+                  "A": "They are more likely to win in combat sports.",
+                  "B": "They are in the minority among the population.",
+                  "C": "They have a higher chance of joining sports teams.",
+                  "D": "They have more disadvantages in getting ahead."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。短文开头提到,研究发现，在格斗运动中格斗选手是左利手的比例更高，是左利手的格斗选手获胜机会也更大。因此，答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。短文开头提到,研究发现，在格斗运动中格斗选手是左利手的比例更高，是左利手的格斗选手获胜机会也更大。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What is said to be special about left-handed people?",
+                "options": {
+                  "A": "Their brain is more powerful than that of right-handed people.",
+                  "B": "The left side of their brain is more powerful than its right side.",
+                  "C": "They tend to be a lot more aggressive than right-handed people.",
+                  "D": "Their brain has a stronger connection between its two sides."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。短文中提到，左利手可能更善于记忆事件，原因是左利手的两个大脑半球之间的联系更紧密。因此,答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。短文中提到，左利手可能更善于记忆事件，原因是左利手的两个大脑半球之间的联系更紧密。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "Why 'are left-handed people better at solving more difficult problems? 22年12月四级真题第1套详解第6页，共14页",
+                "options": {
+                  "A": "They have a larger brain.",
+                  "B": "It still remains unknown.",
+                  "C": "It is related to their genes.",
+                  "D": "They are better at reasoning."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。短文中提到，意大利的一项研究发现，对于简单的算术，左利手和右利手的表现几乎没有差别,而对于解决更困难的问题，左利手更胜一筹。没有人能理解这其中的原因。由此可知，左利手更擅长解决难题仍是未解之谜，因此 答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。短文中提到，意大利的一项研究发现，对于简单的算术，左利手和右利手的表现几乎没有差别,而对于解决更困难的问题，左利手更胜一筹。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What should parents do about a left-handed child?",
+                "options": {
+                  "A": "Teach them how to perform tasks with their right hand.",
+                  "B": "Help them fully develop their mathematical abilities.",
+                  "C": "Encourage them to play fast-paced interactive sports.",
+                  "D": "Advise them to choose jobs that require quick reactions."
+                },
+                "answer": "C",
+                "analysis": "细节推断题。短文最后提到,那些需要做出快速反应的运动给了左利手最大的优势，所以如果你有一个左利手孩子，你应该鼓励他们去打乒乓球、棒球和网球。他们作为左利手在这些运动中最有可能获得成功。因此,答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文最后提到,那些需要做出快速反应的运动给了左利手最大的优势，所以如果你有一个左利手孩子，你应该鼓励他们去打乒乓球、棒球和网球。他们作为左利手在这些运动中最有可能获得成功。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "Phones influence all aspects of teenage life. Ninety-five percent of Americans ages 13 to 17 have a smartphone or have access to one, and nearly half report using the internet \"almost {{26}} \"\n\nBut as recent survey data and interviews have suggested, many teens find much of that time to be unsatisfyingly spent. Continuous {{27}} shouldn't be mistaken for endless enjoyment. A new {{28}} representative survey about \"screen time and device distractions\" from the Pew Research Center indicates that it's not just parents who think teenagers are worryingly {{29}} from their phones-many teens themselves do too. Fifty-four percent of the 13-to-17-year-olds surveyed said they spend too much time {{30}} in their phones.\n\nVicky Rideout, who runs a research firm that studies children's interactions with media and technology, was not surprised by this finding. She says it's hardly {{31}} to teenagers. \"They are dealing with the same challenges that adults are, as far as they are living in the {{32}} of a tech environment designed to suck as much of their time onto their devices as possible,\" Rideout says.\n\nThe way parents interact with technology can {{33}} the way they interact with their kids. Rideout thus thinks it's up to parents to model good {{34}}: Kids tend to take note if their parents put their phone away at dinner or charge it in another room while they sleep. Witnessing habits like that can help kids \"realize that they can {{35}} some more control over their devices,\" she says.",
+      "passageZh": "手机影响着青少年生活的方方面面。13岁至17岁的美国人中，95%的人拥有智能手机或可以使用智能手机，近一半的人表示“几乎一直”使用互联网。\n\n但正如最近的调查数据和访谈所显示的那样，许多青少年对花在手机上的大部分时间并不满意。连续的使用不应被误认为是无尽的享受。佩尤研究中心关于“屏幕使用时间与设备干扰”的一项新的全国代表性调查表明，不仅父母担忧青少年与手机的密不可分，许多青少年自己也是如此。在接受调查的13岁至17岁的青少年中，54%的人说他们把太多的时间耗费于手机。\n\n薇姬·赖德奥特经营着一家研究儿童与媒体和科技互动的研究公司，她对这一发现并不感到惊。她说，这并不是青少年所特有的。赖德奥特说：“只要他们生活在科技环境的情景中，即旨在将尽可能多的时间吸到设备上的环境中，他们就面临着和成年人一样的挑战。”\n\n父母与科技互动的方式可以影响他们与孩子互动的方式。因此，赖德奥特认为父母应该树立良好的行为榜样：如果父母吃饭时把手机收起来，或者睡觉时把手机放在另一个房间充电，孩子们往往会注意到。她说，见证这样的习惯可以帮助孩子们“意识到他们可以对他们的设备进行更多的控制”。",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "absorbed",
+          "pos": "v./adj.",
+          "meaning": "消耗，花去"
+        },
+        {
+          "letter": "B",
+          "word": "addicted",
+          "pos": "adj.",
+          "meaning": "上瘾的，有瘾的"
+        },
+        {
+          "letter": "C",
+          "word": "behavior",
+          "pos": "n.",
+          "meaning": "行为，举止"
+        },
+        {
+          "letter": "D",
+          "word": "constantly",
+          "pos": "adv.",
+          "meaning": "持续不断地，经常地"
+        },
+        {
+          "letter": "E",
+          "word": "context",
+          "pos": "n.",
+          "meaning": "背景"
+        },
+        {
+          "letter": "F",
+          "word": "exercise",
+          "pos": "n./v.",
+          "meaning": "锻炼"
+        },
+        {
+          "letter": "G",
+          "word": "inseparable",
+          "pos": "adj.",
+          "meaning": "分不开的，不可分离的"
+        },
+        {
+          "letter": "H",
+          "word": "nationally",
+          "pos": "adv.",
+          "meaning": "全国性地"
+        },
+        {
+          "letter": "I",
+          "word": "recruited",
+          "pos": "v.",
+          "meaning": "招收"
+        },
+        {
+          "letter": "J",
+          "word": "shape",
+          "pos": "n./v.",
+          "meaning": "形状"
+        },
+        {
+          "letter": "K",
+          "word": "solution",
+          "pos": "n.",
+          "meaning": "解"
+        },
+        {
+          "letter": "L",
+          "word": "specific",
+          "pos": "adj.",
+          "meaning": "特有的，特定的"
+        },
+        {
+          "letter": "M",
+          "word": "summary",
+          "pos": "n./adj.",
+          "meaning": "总结"
+        },
+        {
+          "letter": "N",
+          "word": "usage",
+          "pos": "n.",
+          "meaning": "使用"
+        },
+        {
+          "letter": "O",
+          "word": "vaguely",
+          "pos": "adv.",
+          "meaning": "含糊地"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "D",
+          "analysis": "【考点】副词辨析题。【语法判断】空格所在分句结构完整，不缺成分。空格前为动词短语 using the internet 与副词almost，因此本空应填入副词。【语义判断】空格所在句的意思是,13岁至17岁的美国人中，95%的人拥有智能手机或可以使用智能手机，近一半的人表示“几乎”使用互联网。由句意可知，本句说明美国青少年使用网络的频率,因此本空应填入程度副词，由此确定 答案为D）constantly。备选的其他副词均没有此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 D (constantly · adv. 持续不断地，经常地)：空格所在句的意思是,13岁至17岁的美国人中，95%的人拥有智能手机或可以使用智能手机，近一半的人表示“几乎”使用互联网。由句意可知，本句说明美国青少年使用网络的频率,因此本空应填入程度副词，由此确定 答案为D）constantly。",
+            "locate": "空格所在分句结构完整，不缺成分。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 constantly）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "N",
+          "analysis": "【考点】名词辨析题。【语法判断】分析句子结构可知，空格处为句子主语，应填入名词。【语义判断】空格所在句的意思是，连续不应被误认为是无尽的享受。本句是对上一句“许多青少年对花在手机上的大部分时间并不满意”的进一步阐述，因此本空指的是使用手机，应填入含有“使用”意义的名词，由此确定 答案为N)usage.",
+          "analysisStructured": {
+            "conclusion": "选 N (usage · n. 使用)：空格所在句的意思是，连续不应被误认为是无尽的享受。本句是对上一句“许多青少年对花在手机上的大部分时间并不满意”的进一步阐述，因此本空指的是使用手机，应填入含有“使用”意义的名词，由此确定 答案为N)usage.",
+            "locate": "分析句子结构可知，空格处为句子主语，应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 usage）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "H",
+          "analysis": "【考点】副词辨析题。【语法判断】分析句子结构可知，本句不缺主语和谓语，且空格前后都是形容词，因此本空应填入副词。【语义判断】空格所在分句的意思是，佩尤研究中心关于“屏幕使用时间与设备干扰”的一项新的代表性调查表明……。由句意可知,本空应填入表达某个级别的副词，以限定 representative的范围，由此确定 答案为H）nationally。",
+          "analysisStructured": {
+            "conclusion": "选 H (nationally · adv. 全国性地)：空格所在分句的意思是，佩尤研究中心关于“屏幕使用时间与设备干扰”的一项新的代表性调查表明……。由句意可知,本空应填入表达某个级别的副词，以限定 representative的范围，由此确定 答案为H）nationally。",
+            "locate": "分析句子结构可知，本句不缺主语和谓语，且空格前后都是形容词，因此本空应填入副词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 nationally）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "G",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前有系动词are和副词worryingly,空格后有介词from，因此本空应填入形容词作表语。【语义判断】空格所在句的意思是，佩尤研究中心的调查表明，不仅父母担忧青少年与手机,许多青少年自己也是如此。下一句提到，在接受调查的13岁至17岁的青少年中，54%的人说他们花太多时间在手机上。因此本空应填入能够说明青少年与手机密不可分的关系的形容词。备选形容词中，A）absorbed、B）addicted和G）inseparable都有此含义，但是A）absorbed和B）addicted均不能与from搭配，因此确定本题答案为 G)inseparable。",
+          "analysisStructured": {
+            "conclusion": "选 G (inseparable · adj. 分不开的，不可分离的)：空格所在句的意思是，佩尤研究中心的调查表明，不仅父母担忧青少年与手机,许多青少年自己也是如此。下一句提到，在接受调查的13岁至17岁的青少年中，54%的人说他们花太多时间在手机上。",
+            "locate": "空格前有系动词are和副词worryingly,空格后有介词from，因此本空应填入形容词作表语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：to be + [形容词]（系动词 be 后接形容词；to be exact = 确切地说）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "A",
+          "analysis": "【考点】动词辨析题。【语法判断】空格前有spend too much time，常用搭配为doingsth.，但是备选项中没有动词-ing形式。分析句子结构可知，空格处与介词短语in their phones为后置定语，修饰time，因此本空应填入形容词或过去分词。【语义判断】空格所在句的意思是，在接受调查的13岁至17岁的青少年中，54%的人说他们花太多时间于手机。结合上一句内容可知，本空应填入能表达青少年浪费太多时间在手机上的词。A）absorbed有“耗费，耗去（大量金钱、时间等)”的意思，符合句意与句子结构，因此，答案为A) absorbed。",
+          "analysisStructured": {
+            "conclusion": "选 A (absorbed · v./adj. 消耗，花去)：空格所在句的意思是，在接受调查的13岁至17岁的青少年中，54%的人说他们花太多时间于手机。结合上一句内容可知，本空应填入能表达青少年浪费太多时间在手机上的词。",
+            "locate": "空格前有spend too much time，常用搭配为doingsth.，但是备选项中没有动词-ing形式。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：名词 + [动词-ed 过去分词]（表被动“被挣得的钱”，与后面 adjusted 并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "L",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前有系动词is和副词hardly，因此本空应填入形容词。【语义判断】空格所在句的意思是，她说这并不是青少年一。结合下一句可知，他们（青少年）面临着和成年人一样的挑战。所以这并不是青少年所特有的，因此本空应填入含有“特有的，特定的”意义的形容词，由此确定 答案为L）specific。",
+          "analysisStructured": {
+            "conclusion": "选 L (specific · adj. 特有的，特定的)：空格所在句的意思是，她说这并不是青少年一。结合下一句可知，他们（青少年）面临着和成年人一样的挑战。",
+            "locate": "空格前有系动词is和副词hardly，因此本空应填入形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：to be + [形容词]（系动词 be 后接形容词；to be exact = 确切地说）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "E",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前是定冠词the，空格后是介词of,因此本空应填入名词。【语义判断】空格所在句的意思是，只要他们生活在科技环境的中，即旨在将尽可能多的时间吸到设备上的环境中，他们就面临着和成年人一样的挑战。由句意可知,科技环境是青少年生活的大背景，因此本空应填入含有“背景，环境”意义的名词，由此确定 答案为E）context。",
+          "analysisStructured": {
+            "conclusion": "选 E (context · n. 背景)：空格所在句的意思是，只要他们生活在科技环境的中，即旨在将尽可能多的时间吸到设备上的环境中，他们就面临着和成年人一样的挑战。由句意可知,科技环境是青少年生活的大背景，因此本空应填入含有“背景，环境”意义的名词，由此确定 答案为E）context。",
+            "locate": "空格前是定冠词the，空格后是介词of,因此本空应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：the + [名词] + and + 名词（冠词 the 后面一定跟名词，并与后面并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "J",
+          "analysis": "【考点】动词辨析题。【语法判断】空格前有情态动词can，因此本空应填入动词原形。【语义判断】空格所在句的意思是，父母与科技互动的方式可以他们与孩子互动的方式。将备选动词原形分别代入句子中，只有shape“影响,形成”符合句意，由此确定 答案为J）shape。",
+          "analysisStructured": {
+            "conclusion": "选 J (shape · n./v. 形状)：空格所在句的意思是，父母与科技互动的方式可以他们与孩子互动的方式。将备选动词原形分别代入句子中，只有shape“影响,形成”符合句意，由此确定 答案为J）shape。",
+            "locate": "空格前有情态动词can，因此本空应填入动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n./v.（本题选 shape）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "C",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前有动词model和形容词good，因此本空应填入名词。【语义判断】空格所在句的意思是，赖德奥特认为父母应该树立良好的榜样。下一句提到了一些良好的父母的行为，比如吃饭时把手机收起来，或者睡觉时把手机放在另一个房间充电，因此本空应填入含有“行为”意义的名词，由此确定 答案为C)behavior。",
+          "analysisStructured": {
+            "conclusion": "选 C (behavior · n. 行为，举止)：空格所在句的意思是，赖德奥特认为父母应该树立良好的榜样。下一句提到了一些良好的父母的行为，比如吃饭时把手机收起来，或者睡觉时把手机放在另一个房间充电，因此本空应填入含有“行为”意义的名词，由此确定 答案为C)behavior。",
+            "locate": "空格前有动词model和形容词good，因此本空应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：形容词 + [名词]（形容词后面缺被修饰的名词）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "F",
+          "analysis": "【考点】动词辨析题。【语法判断】空格前有情态动词can，因此本空应填入动词原形。【语义判断】空格所在句的意思是，见证这样的习惯可以帮助孩子们“意识到他们可以对他们的设更多的控制”。备选动词原形只有F)exercise，意为“行使（权利、权力或自身特质）”，由此确定 答案为F）exercise。",
+          "analysisStructured": {
+            "conclusion": "选 F (exercise · n./v. 锻炼)：空格所在句的意思是，见证这样的习惯可以帮助孩子们“意识到他们可以对他们的设更多的控制”。备选动词原形只有F)exercise，意为“行使（权利、权力或自身特质）”，由此确定 答案为F）exercise。",
+            "locate": "空格前有情态动词can，因此本空应填入动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n./v.（本题选 exercise）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by making the corresponding letter on Answer Sheet 2.",
+      "title": "Evil Genius",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "A few years ago I found myself teaching a university class on evil. It was for third-year criminology students to help them contextualize theory and research within controversial current topics. It was a huge success. The debates were heated and interesting. I could see people's views change within the course of a single lecture. Over the past 13 years, as a student, lecturer and researcher, I've enjoyed discussing the science of evil with anyone willing to listen. What I like most is destroying the cliche (陈词滥调) of good and evil, and replacing them with scientific insight. We need a more informed way of discussing behavior that at first we cannot, or should not, begin to understand.",
+          "zh": "几年前，我在大学里教一门关于邪恶的课程。这是为犯罪学三年级的学生准备的,帮助他们结合当前一些有争议的话题背景来理解理论和研究。这是一个巨大的成功。辩论激烈而有趣。我可以看到大家的观点仅在一次演讲的过程中就发生了变化。在过去的13年里，作为一名学生、讲师和研究人员，我喜欢与任何愿意倾听的人讨论关于邪恶的科学。我最喜欢的是摧毁关于善与恶的陈词滥调，并用科学的洞察力取代它们。我们需要一种更明智的方式来讨论一开始我们无法或不应该开始理解的行为。"
+        },
+        {
+          "label": "B",
+          "en": "Without understanding, we risk dehumanizing others, writing off human beings simply because we don't comprehend them. We must try to understand what we have labeled evil. We tend to think evil is something that other people are. We think of ourselves as \"good people\", and even when we do morally wrong things, we understand the context of our decisions. With others, however, it is far easier to write them off. If their actions deviate (偏离) substantially from what we consider acceptable, we may label them evil. We need to be careful with this. Calling someone evil is often similar to saying they cannot change, and perhaps aren't even a human at all. However, when you actually go monster-hunting, and you look deeply at the people behind shocking behavior, you may be surprised.",
+          "zh": "如果没有理解，仅仅因为我们不理解他人，我们很可能会失去人性，觉得他们一文不值。我们必须努力理解我们给邪恶贴上的标签。我们倾向于认为邪恶是别人的本性。我们认为自己是“好人”，甚至当我们做了不道德的事情，我们也理解自己这样做决定的背景。然而，面对别人，认定他们一文不值要容易得多。如果别人的行为严重偏离我们认为可以接受的范围，我们可能会给他们贴上邪恶的标签。我们需要谨慎点。称某人邪恶通常类似于说他们无法改变，甚至可能根本不是人。然而，当你真的去猎杀怪物，并深人观察那些令人震惊的行为背后的人时，你可能会感到惊诉。"
+        },
+        {
+          "label": "C",
+          "en": "As a child I used to love the Scooby-Doo cartoons. Arriving in their \"Mystery Machine\", the gang would have to find a monster who was terrorizing a neighborhood. They would run around looking for clues and at the end unmask the bad guy. It was always a normal person in a costume. There were no monsters. Like the Scooby crew, we may find ourselves hunting for an easy fix, one word for people who do bad things. But if we take a good look, the word \"evil' is insufficient-there are no simple explanations for why humans do bad things: instead there are many, and they are all marvelously different.",
+          "zh": "作为一个孩子，我曾经喜欢史酷比卡通剧。驾驶他们的“神秘机器”到达后，这伙人必须找到一个正在恐吓邻居的怪物。他们会四处寻找线索，最终揭露坏人的身份。坏人总是一个穿着戏服的正常人。没有怪物。像史酷比团队一样，我们可能会发现自己在寻找一个简单的解决方案，用一个词来形容那些做坏事的人。但如果我们仔细观察，“邪恶”这个词是不够的——人类为什么做坏事并没有简单的解释：相反，有很多，而且都惊人地不同。"
+        },
+        {
+          "label": "D",
+          "en": "Evil is typically referred to when there is deviance from social norms: formal deviance is the violation of laws, like theft, murder, and attacks, while informal deviance involves violations of social norms, like lying. Evil behavior is typically thought to embrace one or both forms. However, deviance can also describe a behavior that simply differs from the norm.",
+          "zh": "邪恶通常指的是偏离社会规范的行为：正式的反常行为是违反法律的，如盗窃、谋杀和袭击，而非正式的反常行为涉及违反社会规范，如撒谎。邪恶行为通常被认为包含一种或两种形式。然而，反常也可以描述一种只是与正常不同的行为。"
+        },
+        {
+          "label": "E",
+          "en": "Perhaps this is where we can find the good side of our bad side. Deviating from the norm can make us villains (恶棍), but it can also make us heroes. A child deviates from social pressures when they stand up for another child being bullied in school. A soldier deviates when they choose not to follow orders to kill an innocent civilian. An employee in a big tech company deviates when they expose its wrongdoings.",
+          "zh": "也许这就是我们可以从坏的一面中找到好的一面的地方。偏离常规会让我们成为恶棍，但也可能让我们成为英雄。当一个孩子为另一个在学校受到欺负的孩子挺身而出时，他们就偏离了社会压力。当一名士兵选择不服从命令杀害无辜平民时，他们就会偏离正轨。一家大型科技公司的员工在揭露公司错误行为时也是偏离正轨。"
+        },
+        {
+          "label": "F",
+          "en": "Creativity is also a deviation. Here, too, things are complex. Thinking creatively has given us modern medicine, technology and modern political structures, but it has also given us poison and nuclear weapons. Great benefit and great harm can come from the same human tendency.",
+          "zh": "创造力也是一种偏差。这里的情况也很复杂。创造性思维给了我们现代医学、技术和现代政治结构，但也给了我们毒药和核武器。人类的同一种倾向会带来巨大的利益，也会带来巨大的伤害。特·威尔特穆斯想要研究，即使在控制了基线创作技能的差异之后，在一项任务中表现不道德的人在后续任务中是否比其他人更有创造力。他们选择的不道德行为是不诚实。"
+        },
+        {
+          "label": "G",
+          "en": "In a research paper, Evil Genius, published in 2014, the behavioral scientists Francesca Gino and Scott Wiltermuth wanted to examine whether people who behave unethically in one task are more creative than others on a subsequent task, even after controlling for differences in baseline creative skills. The unethical behavior they chose was dishonesty.",
+          "zh": ""
+        },
+        {
+          "label": "H",
+          "en": "Over five experiments researchers gave participants tasks in which they could cheat. In one study, they were given matrixes (矩阵) and had to find two numbers that added up to 10. Participants were asked to self-report how well they did at the end of the study: 59% cheated by saying that they solved more matrixes than they actually had.",
+          "zh": "在5个实验中，研究人员给参加者布置了任务，在任务中他们可以作弊。在一项研究中，他们得到了矩阵，并必须从中找到两个加起来等于10的数字。参与者需要在研究结束时自我报告自己的表现：59%的人作弊说他们解出的矩阵比实际解出的要多。"
+        },
+        {
+          "label": "I",
+          "en": "After each task, the researchers measured participants' performance on the Remote Associates Test. This shows participants three words at a time that appear to be unrelated, and the person has to think of a fourth word that is associated with all of them. For example, you might get \"Fox, Man, Peep\", or \"Dust, Cereal, Fish\". In order to find the linking words (\"Hole\" for the first, \"Bowl\" for the second)you need to be creative. The more you get right, the more creative you are thought to be because you have come up with uncommon associations.",
+          "zh": "在完成每项任务后，研究人员测量了参与者在远程关联测试中的表现。这个测试是一次向参与者展示3个看似不相关的单词，参与者必须想出与所有单词相关的第4个单词。例如，你可能会得到狐狸、男人、窥视”或“灰尘、谷物、鱼”。为了找到连接词(第一个是“洞”,第二个是“碗”),你需要有创意。你答对的越多，人们就认为你越有创造力，因为你产生了不同寻常的联想。"
+        },
+        {
+          "label": "J",
+          "en": "For every one of the five studies, they found the same thing-participants who cheated in the first task did better on the creativity task. Why? Like other forms of unethical behavior, lying means breaking rules. It involves being deviant, going against the social principle that people should tell the truth. Similarly, being creative involves \"thinking outside the box\", deviating from expectations. They involve similar thought patterns, so stimulating one stimulates the other. Can we learn from this? Perhaps. To be more creative, we could try lying in a controlled environment. Find online logic games and cheat at them, play Scrabble (拼字游戏) with a dictionary, or write a story about something that is untrue? Such tasks can get our brains thinking flexibly, beyond our normal comfort zone. This is not a call to become a compulsive (强迫性的) liar, but a controlled liar.",
+          "zh": "对于五项研究中的每一项，他们都发现了同样的事情——在第一项任务中作弊的参与者在创造性任务中表现得更好。为什么？像其他形式的不道德行为一样，撒谎意味着违反规则。这涉及到离经叛道，违背了人们应该说真话的社会原则。同样地，创造性也包括“跳出框架思考”，偏离预期。它们涉及相似的思维模式，因此刺激一个也会刺激另一个。我们能从中学到什么吗？也许吧。为了更有创造力，我们可以试着在一个可控的环境中撒谎。找一些在线逻辑游戏并作弊，用字典玩拼字游戏，或者写一个不真实的故事？这样的任务可以让我们的大脑灵活思考，超出我们正常的舒适区。这不是号召你成为一个强迫性的说谎者，而是一个可控的说谎者。"
+        },
+        {
+          "label": "K",
+          "en": "In addition to benefits for creativity, deviance can be a good thing in other ways. Even Philip Zimbardo, the author of the Stanford prison experiment, who showed how easily we can be led to behave badly, believes that the future of deviance research may lie more in understanding extreme pro-social behavior, such as heroism. Like evil, we often view heroism as only a possibility for outliers for people who are abnormal. But Zimbardo asks: \"What if the capability to act heroically is also fundamentally ordinary and available to all of us?\" Some say we should never meet our heroes, lest they disappoint us when we find out how normal they are. But this should be liberating, not disappointing. We are all capable of behaving like outliers. It's time for us to understand deviance, and realize its potential for good as well as for harm.",
+          "zh": "除了对创造力有好处外，偏离常规在其他方面也是一件好事。就连斯坦福监狱实验的作者菲利普·津巴多也认为，反常行为研究的未来可能更多地在于理解极端亲社会行为，比如英雄主义。津巴多展示了我们是多么容易被引导做出不良行为。与邪恶一样，我们常常把英雄主义仅仅看作是异常者的一种可能——对于不正常的人来说。但津巴多问道：“如果英雄行为的能力从根本上来说也是普通的，我们所有人都有呢？”有人说，我们永远不应该见到我们的英雄，以免在发现他们有多普通时感到失望。但这应该是解脱，而不是令人失望。我们都有能力表现得像异类。现在是我们理解反常的时候了，我们应该认识到反常既可能带来好处，也可能带来坏处。"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "A behavior that does not conform to social norms may be described as being deviant.",
+          "answer": "D",
+          "evidenceQuote": "Evil is typically referred to when there is deviance from social norms: formal deviance is the violation of laws, like theft, murder, and attacks, while informal deviance involves violations of social norms, like lying.",
+          "analysis": "【定位】由题干中的 behavior、social norms、be described as 和 deviant 定位到文章 D)段最后一句。【精析】同义转述题。定位句提到，反常也可以描述一种只是与正常不同的行为。题干中的A behavior that does not conform to social norms对应定位句中的 a behavior that simply differs from the norm;题干中的 be described as 对应定位句中的 describe;题干中的 being deviant 对应定位句中的deviance。题干是对定位句的同义转述,故 答案为D)。",
+          "analysisStructured": {
+            "conclusion": "选 D：定位句提到，反常也可以描述一种只是与正常不同的行为。",
+            "locate": "由题干中的 behavior、social norms、be described as 和 deviant 定位到文章 D)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "a behavior that simply differs from the norm",
+                "target": "A behavior that does not conform to social norms",
+                "note": "同义替换"
+              },
+              {
+                "source": "describe",
+                "target": "be described as",
+                "note": "同义替换"
+              },
+              {
+                "source": "deviance",
+                "target": "being deviant",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "Various experiments found that participants who cheated in the initial task performed better in the creativity test.",
+          "answer": "J",
+          "evidenceQuote": "For every one of the five studies, they found the same thing-participants who cheated in the first task did better on the creativity task.",
+          "analysis": "【定位】由题干中的Various experiments、participants who cheated in the initial task.better和 creativity test定位到文章J)段第一句。【精析】同义转述题。定位句提到，对于五项研究中的每一项，他们都发现了同样的事情——在第一项任务中作弊的参与者在创造性任务中表现得更好。题干中的Various experiments对应定位句中的 every one of the five studies;题干中的participants who cheated in the initial task performed better in the creativity test 对应定位句中的 participants who cheated in the first task did better on the creativity task。题干是对定位句的同义转述，故 答案为J)。",
+          "analysisStructured": {
+            "conclusion": "选 J：定位句提到，对于五项研究中的每一项，他们都发现了同样的事情——在第一项任务中作弊的参与者在创造性任务中表现得更好。",
+            "locate": "由题干中的Various experiments、participants who cheated in the initial task.better和 creativity test定位到文章J)段第一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "every one of the five studies",
+                "target": "Various experiments",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "People may be simply considered evil if their behaviors are morally unacceptable to us.",
+          "answer": "B",
+          "evidenceQuote": "We tend to think evil is something that other people are.",
+          "analysis": "【定位】由题干中的evil、behaviors和unacceptable to us定位到文章B)段第六句。【精析】同义转述题。定位句提到，如果别人的行为严重偏离我们认为可以接受的范围，我们可能会给他们贴上邪恶的标签。题干中的People may be simply considered evil 对应定位句中的 we may label them evil;题干中的 their behaviors are morally unacceptable to us对应定位句中的 their actions deviate substantially from what we consider acceptable。题干是对定位句的同义转述,故 答案为B)。",
+          "analysisStructured": {
+            "conclusion": "选 B：定位句提到，如果别人的行为严重偏离我们认为可以接受的范围，我们可能会给他们贴上邪恶的标签。",
+            "locate": "由题干中的evil、behaviors和unacceptable to us定位到文章B)段第六句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "we may label them evil",
+                "target": "People may be simply considered evil",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "The research published by two scientists was intended to examine the relationship between dishonesty and creativity.",
+          "answer": "G",
+          "evidenceQuote": "In a research paper, Evil Genius, published in 2014, the behavioral scientists Francesca Gino and Scott Wiltermuth wanted to examine whether people who behave unethically in one task are more creative than others on a subsequent task, even after controlling for differences in baseline creative skills.",
+          "analysis": "【定位】由题干中的research、published、two scientists 和 the relationship between dishonesty and creativity定位到文章G)段。【精析】细节归纳题。定位段提到,在2014年发表的一篇名为《邪恶天才》的研究论文中，科学家弗朗西斯卡·吉诺和斯科特·威尔特穆斯想要研究，在一项任务中表现不道德的人在后续任务中是否比其他人更有创造力。他们选择的不道德行为是不诚实。题干中的 The research published by two scientists 对应定位段中的 a research paper Evil Genius... the behavioral scientists Francesca Gino and Scott Wiltermuth;题干中的intended to examine the relationship between dishonesty and creativity对应定位段中的 wanted to examine whether people who behave unethically in one task are more creative than others on a subsequent task... The unethical behavior they chose was dishonesty。题干是对定位段的概括归纳,故 答案为G)。",
+          "analysisStructured": {
+            "conclusion": "选 G：定位段提到,在2014年发表的一篇名为《邪恶天才》的研究论文中，科学家弗朗西斯卡·吉诺和斯科特·威尔特穆斯想要研究，在一项任务中表现不道德的人在后续任务中是否比其他人更有创造力。他们选择的不道德行为是不诚实。",
+            "locate": "由题干中的research、published、two scientists 和 the relationship between dishonesty and creativity定位到文章G)段。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "The author's lectures sparked lively discussions in his class.",
+          "answer": "A",
+          "evidenceQuote": "A few years ago I found myself teaching a university class on evil.",
+          "analysis": "【定位】由题干中的 The author's lectures 和 sparked lively discussions 定位到文章 A)段第一至四句。【精析】细节归纳题。定位句提到，几年前，“我”在大学里教一门关于邪恶的课程。这是为犯罪学三年级的学生准备的，帮助他们结合当前一些有争议的话题背景来理解理论和研究。这是一个巨大的成功。辩论激烈而有趣。题干中The author's lectures对应定位句中的I found myself teaching a university class; 题干中的 sparked lively discussions 对应定位句中的The debates were heated and interesting。题干是对定位句的概括归纳，故 答案为A)。",
+          "analysisStructured": {
+            "conclusion": "选 A：定位句提到，几年前，“我”在大学里教一门关于邪恶的课程。这是为犯罪学三年级的学生准备的，帮助他们结合当前一些有争议的话题背景来理解理论和研究。",
+            "locate": "由题干中的 The author's lectures 和 sparked lively discussions 定位到文章 A)段第一至四句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "I found myself teaching a university class",
+                "target": "The author's lectures",
+                "note": "同义替换"
+              },
+              {
+                "source": "The debates were heated and interesting",
+                "target": "sparked lively discussions",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "The researchers tested the participants' creativity by asking them to play a word game.",
+          "answer": "I",
+          "evidenceQuote": "After each task, the researchers measured participants' performance on the Remote Associates Test.",
+          "analysis": "【定位】由题干中的 tested the participants'”creativity和play a word game定位到文章I)段。【精析】细节归纳题。定位段提到，在完成每项任务后，研究人员测量了参与者在远程关联测试中的表现。这个测试是一次向参与者展示 3个看似不相关的单词,参与者必须想出与所有单词相关的第4个单词。你答对的越多，人们就认为你越有创造力,因为你产生了不同寻常的联想。题干中的 tested the participants' creativity 对应定位段中的 The more you get right, the more creative you are thought to be;题干中的 play a word game对应定位段中的 This shows participants three words...a fourth word that is associated with all of them。题干是对定位段的概括归纳,故答案为 I)。",
+          "analysisStructured": {
+            "conclusion": "选 I：定位段提到，在完成每项任务后，研究人员测量了参与者在远程关联测试中的表现。这个测试是一次向参与者展示 3个看似不相关的单词,参与者必须想出与所有单词相关的第4个单词。",
+            "locate": "由题干中的 tested the participants'”creativity和play a word game定位到文章I)段。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "It is time we realized that deviance may be capable of doing both good and harm to individuals and society.",
+          "answer": "K",
+          "evidenceQuote": "It's time for us to understand deviance, and realize its potential for good as well as for harm.",
+          "analysis": "【定位】由题干中的 It is time、deviance 和 good and harm 定位到文章 K)段最后一句。【精析】同义转述题。定位句提到，现在是我们理解反常的时候了，我们应该认识到反常既可能带来好处,也可能带来坏处。题干中的 It is time we realized 对应定位句中的 It's time for us to understand;题干中的deviance在定位句中直接出现;题干中的 both good and harm 对应定位句中的 its potential for good as well as for harm。题干是对定位句的同义转述,故 答案为K)。11",
+          "analysisStructured": {
+            "conclusion": "选 K：定位句提到，现在是我们理解反常的时候了，我们应该认识到反常既可能带来好处,也可能带来坏处。",
+            "locate": "由题干中的 It is time、deviance 和 good and harm 定位到文章 K)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "It's time for us to understand",
+                "target": "It is time we realized",
+                "note": "同义替换"
+              },
+              {
+                "source": "its potential for good as well as for harm",
+                "target": "both good and harm",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "The reasons for people's evil behaviors can be explained in more ways than one.",
+          "answer": "C",
+          "evidenceQuote": "It was always a normal person in a costume.",
+          "analysis": "【定位】由题干中的 The reasons、evil behaviors 和more ways than one 定位到文章 C)段最后一句。【精析】同义转述题。定位句提到,如果我们仔细观察，“邪恶”这个词是不够的——人类为什么做坏事并没有简单的解释：相反，有很多，而且都惊人地不同。题干中The reasons for people's evil behaviors对应定位句中的 explanations for why humans do bad things;题干中的 can be explained in more ways than one对应定位句中的there are many and they are all marvelously different。题干是对定位句的同义转述，故 答案为C)。",
+          "analysisStructured": {
+            "conclusion": "选 C：定位句提到,如果我们仔细观察，“邪恶”这个词是不够的——人类为什么做坏事并没有简单的解释：相反，有很多，而且都惊人地不同。",
+            "locate": "由题干中的 The reasons、evil behaviors 和more ways than one 定位到文章 C)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "explanations for why humans do bad things",
+                "target": "The reasons for people's evil behaviors",
+                "note": "同义替换"
+              },
+              {
+                "source": "there are many and they are all marvelously different",
+                "target": "can be explained in more ways than one",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "The math task in one experiment was designed to test participants' tendency to cheat.",
+          "answer": "H",
+          "evidenceQuote": "Over five experiments researchers gave participants tasks in which they could cheat.",
+          "analysis": "【定位】由题干中的math task和tendency to cheat定位到文章H)段第一、二句。【精析】细节归纳题。定位句提到,在5个实验中，研究人员给参加者布置了任务，在任务中他们可以作弊。在一项研究中，他们得到了矩阵，并必须从中找到两个加起来等于10的数字。题干中的The math task in one experiment 对应定位句中的 In one study they were given matrixes...and had to find two numbers that added up to 10;,题干中的 designed to test participants'’ tendency to cheat对应定位句中的Over five experiments researchers gave participants tasks in which they could cheat。题干是对定位句的概括总结，故答案为 H)。",
+          "analysisStructured": {
+            "conclusion": "选 H：定位句提到,在5个实验中，研究人员给参加者布置了任务，在任务中他们可以作弊。在一项研究中，他们得到了矩阵，并必须从中找到两个加起来等于10的数字。",
+            "locate": "由题干中的math task和tendency to cheat定位到文章H)段第一、二句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "Some creative ideas have turned out to do harm to human society.",
+          "answer": "F",
+          "evidenceQuote": "Great benefit and great harm can come from the same human tendency.",
+          "analysis": "【定位】由题干中的 creative ideas 和 do harm to定位到文章F)段第三句。【精析】同义转述题。定位句提到，创造性思维给了我们现代医学、技术和现代政治结构，但也给了我们毒药和核武器。题干中的 Some creative ideas对应定位句中Thinking creatively；题干中的 have turned out to do harm to human society对应定位句中的 has also given us poison and nuclear weapons。题干是对定位句的同义转述，故 答案为F)。",
+          "analysisStructured": {
+            "conclusion": "选 F：定位句提到，创造性思维给了我们现代医学、技术和现代政治结构，但也给了我们毒药和核武器。",
+            "locate": "由题干中的 creative ideas 和 do harm to定位到文章F)段第三句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "has also given us poison and nuclear weapons",
+                "target": "have turned out to do harm to human society",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C)and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "Even though we are living in an age where growing old is thought of as an inevitable misery, this doctor has been changing the game for seniors over the last 25 years.",
+            "It all started in 1991 when the Harvard-educated physician was transferred from working in a stressful emergency room to being the medical director of a nursing home in upstate New York. The depressing and regimented (严格管制的) environment got him thinking on what exactly could improve the residents' conditions.",
+            "Even though animals in nursing homes were illegal at the time, Dr. Bill Thomas took a chance. Based on a hunch (直觉), he brought in two dogs, four cats, hens, rabbits, 100 birds, a multitude of plants, a flower garden, and a vegetable patch.",
+            "The change was dramatic. There was a 50% drop in medical prescriptions along with a dramatic decrease in death rates—but most importantly, the residents were simply happier.",
+            "Dr. Thomas's approach, named the Eden Alternative, has driven nursing homes to allow a more autonomous （自主的) and creative living space for their elderly. It erases the belief that growing old means growing useless. He encourages residents to think of their age as an enriching new phase of life rather than the end of it.",
+            "Thomas, now a speaker and author of several books, also created small, independently-run residences with their own bedrooms and bathrooms, and he has been preaching a singular message that getting old is not a bad thing.",
+            "\"Within six weeks, they had to send a truck around to pick up all the wheelchairs,\" Thomas told the Washington Post. \"You know why most people in nursing homes use wheelchairs? Because the buildings are so big.\"",
+            "The 56-year-old doctor's methods have been adopted in Australia, Japan, Canada, and America with enormous success. Last year he published Second Wind: Navigating the Passage to a Slower, Deeper, and More Connected Life, a guide on how to shift our perspectives on aging and growth.",
+            "He is currently traveling through North America performing with his guitar and his enthusiasm on his Age of Disruption Tour."
+          ],
+          "paragraphsZh": [
+            "尽管在我们生活的时代，变老被认为是一种不可避免的痛苦，但在过去的25年里，这位医生一直在改变这场老年人的游戏。",
+            "这一切都始于1991年，当时这位受过哈佛大学教育的医生从压力很大的急诊室工作调到了纽约州北部一家养老院任医疗主管。这种压抑而严格管制的环境让他开始思考究竟怎样才能改善养老院里老年人的生活条件。",
+            "尽管当时在养老院饲养动物是违法的，比尔·托马斯医生还是冒险一试。基于直觉，他带来了2只狗、4只猫、母鸡、兔子、100只鸟、大量植物、一个花园和一块菜地。",
+            "变化是巨大的。医疗处方减少了50%，同时死亡率也大幅下降但最重要的是，老人们更快乐了。",
+            "托马斯博士的方法被命名为“伊甸园替代方案”，它促使养老院为老年人提供更自主、更有创意的生活空间。它消除了变老意味着变得无用的观念。他鼓励老年人把他们的年龄看作是生命中的一个丰富多彩的新阶段，而不是生命的结束。",
+            "托马斯现在还是一名演说家和几本书的作者，他还建造了一些独立经营的小型住所,这些住所都有自己的卧室和浴室，他一直在宣扬一个特别的信息：变老并不是一件坏事。",
+            "“在6周内，他们不得不派一辆卡车把所有的轮椅都运走。”托马斯在接受《华盛顿邮报》采访时表示，“你知道为什么养老院里的大多数人都用轮椅吗？因为这些建筑太大了。”",
+            "这位56岁的医生的方法已经被澳大利亚、日本、加拿大和美国采用，并取得了巨大的成功。去年，他出版了《第二股风：通往更慢、更深人、更紧密的生活之路》，指导我们如何改变对衰老和成长的看法。",
+            "他目前正在北美，带着他的吉他和热情在他的“颠覆年龄”巡演中表演。"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What has Bill Thomas been doing for a quarter of a century?",
+              "options": {
+                "A": "Transforming people's lifestyle.",
+                "B": "Honoring his Harvard education.",
+                "C": "Changing people's philosophy of life.",
+                "D": "Shifting people's perspective on aging."
+              },
+              "answer": "D",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的Bill Thomas和a quarter of a century定位到第一段、第五段和第八段。【精析】推理判断题。本文第一段概括托马斯医生的主要成就：在过去的25年里，这位医生一直在改变这场老年人的游戏。第五段末句指出，他鼓励老年人把他们的年龄看作是生命中的一个丰富多，彩的新阶段，而不是生命的结束。第八段末句指出，他的书指导我们如何改变对衰老和成长的看法。由此可见，比尔·托马斯在努力改变人们对衰老的看法，故 答案为D)。【避错】第二段第一句提到，比尔·托马斯接受过哈佛大学的教育，但并未提及他一直在纪念自己已的大学教育，故排除B）。文中并未涉及改变人们的生活方式和生活哲学,故排除A)和C)。",
+              "analysisStructured": {
+                "conclusion": "选 D：本文第一段概括托马斯医生的主要成就：在过去的25年里，这位医生一直在改变这场老年人的游戏。第五段末句指出，他鼓励老年人把他们的年龄看作是生命中的一个丰富多，彩的新阶段，而不是生命的结束。",
+                "locate": "由题干中的Bill Thomas和a quarter of a century定位到第一段、第五段和第八段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "文中并未涉及改变人们的生活方式和生活哲学,故排除A)和C)"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "第二段第一句提到，比尔·托马斯接受过哈佛大学的教育，但并未提及他一直在纪念自己已的大学教育，故排除B）"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "文中并未涉及改变人们的生活方式和生活哲学,故排除A)和C)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 47,
+              "stem": "Why did Bill Thomas try something different in the nursing home?",
+              "options": {
+                "A": "He wanted to make it more pleasant for seniors.",
+                "B": "He wanted to apply his Harvard training to practice.",
+                "C": "He felt it his duty to revolutionize its management.",
+                "D": "He felt disappointed working in the environment."
+              },
+              "answer": "A",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的Why、different和the nursing home定位到第二至四段。【精析】推理判断题。文章第二段末句提到,养老院压抑而严格管制的环境让他开始思考究竟怎样才能改善院里老年人的生活条件。由第四段可知,在比尔·托马斯采取了一系列措施后，养老院的老人们更快乐了，故 答案为A)。【避错】文中并未提及比尔·托马斯把他在哈佛的训练应用到实践中，故排除B)。文中第二段提到托马斯成为养老院的医疗主管，但并没有提及他要改革养老院的管理体制，故排除C)。第二段第二句提到,养老院的环境压抑且严格管制，并没有说比尔·托马斯对这样的工作环境感到失望，故排除 D)。",
+              "analysisStructured": {
+                "conclusion": "选 A：文章第二段末句提到,养老院压抑而严格管制的环境让他开始思考究竟怎样才能改善院里老年人的生活条件。由第四段可知,在比尔·托马斯采取了一系列措施后，养老院的老人们更快乐了，故 答案为A)。",
+                "locate": "由题干中的Why、different和the nursing home定位到第二至四段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "文中并未提及比尔·托马斯把他在哈佛的训练应用到实践中，故排除B)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "文中第二段提到托马斯成为养老院的医疗主管，但并没有提及他要改革养老院的管理体制，故排除C)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "第二段第二句提到,养老院的环境压抑且严格管制，并没有说比尔·托马斯对这样的工作环境感到失望，故排除 D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What do we learn about Bill Thomas bringing animals and plants into the nursing home?",
+              "options": {
+                "A": "He made a mess of the nursing home.",
+                "B": "He did something all professionals would do.",
+                "C": "He won instant support from the state authorities.",
+                "D": "He acted in violation of the state law."
+              },
+              "answer": "D",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的 bringing animals and plants into the nursing home定位到第三段第一句。【精析】细节辨认题。定位句指出，尽管当时在养老院饲养动物是违法的，比尔·托马斯医生还是冒险一试。由此可见，他将动物带进养老院是违法的，故 答案为D）。【避错】文章第四段第二句提到，医疗处方减少了50%，死亡率也大幅下降，老人们更快乐了。由此可知，养老院的状况变好了，故排除A)。文中没有提到其他专业人士的做法，故排除B）。文中倒数第二段提到，托马斯医生的方法已经被一些国家采用，但这并不代表他得到了政府当局的支持，文中也并未提及政府当局的态度，故排除C)。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句指出，尽管当时在养老院饲养动物是违法的，比尔·托马斯医生还是冒险一试。由此可见，他将动物带进养老院是违法的，故 答案为D）。",
+                "locate": "由题干中的 bringing animals and plants into the nursing home定位到第三段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "文章第四段第二句提到，医疗处方减少了50%，死亡率也大幅下降，老人们更快乐了。由此可知，养老院的状况变好了，故排除A)"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "文中没有提到其他专业人士的做法，故排除B）"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "文中倒数第二段提到，托马斯医生的方法已经被一些国家采用，但这并不代表他得到了政府当局的支持，文中也并未提及政府当局的态度，故排除C)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What has Bill Thomas been persistently advocating?",
+              "options": {
+                "A": "Good health is not just a privilege of the young.",
+                "B": "Nursing homes should be strictly limited in size.",
+                "C": "Getting old is by no means something miserable.",
+                "D": "Residences for seniors should be run independently."
+              },
+              "answer": "C",
+              "evidencePara": 6,
+              "analysis": "【定位】由题干中的persistently advocating定位到第六段。【精析】细节辨认题。定位段提到，托马斯一直在宣扬一个特别的信息：变老并不是一件坏事，故答案为 C)。【避错】文中没有提及身体健康是否是年轻人的特权，故排除A）。第七段末句提到，托马斯觉得养老院建筑太大了，但未提及要严格限制养老院的规模，故排除B)。第六段提到,托马斯建造了一些独立经营的小型住所，但并不代表他倡导老年人公寓应该独立运营，故排除D）。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位段提到，托马斯一直在宣扬一个特别的信息：变老并不是一件坏事，故答案为 C)。",
+                "locate": "由题干中的persistently advocating定位到第六段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "文中没有提及身体健康是否是年轻人的特权，故排除A）"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "第七段末句提到，托马斯觉得养老院建筑太大了，但未提及要严格限制养老院的规模，故排除B)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "第六段提到,托马斯建造了一些独立经营的小型住所，但并不代表他倡导老年人公寓应该独立运营，故排除D）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 50,
+              "stem": "How is Bill Thomas's new concept received?",
+              "options": {
+                "A": "It is gaining ground in many countries.",
+                "B": "It is being heatedly debated worldwide.",
+                "C": "It is considered revolutionary everywhere.",
+                "D": "It is winning approval from the government."
+              },
+              "answer": "A",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的new concept received定位到倒数第二段第一句。A】【精析】推理判断题。定位句指出，托马斯的方法已经被澳大利亚、日本、加拿大和美国采用，并取得了巨大的成功。由此可见，很多国家都接受了托马斯的新观念，故 答案为A)。【避错】文中并未提及托马斯的新观念被全世界热烈讨论或被认为是革命性的，可以排除B)和C)。倒数第二段第一句指出，托马斯的方法已经被澳大利亚、日本、加拿大和美国采用，并取得了巨大的成功，但没有提到是否赢得政府的认可，故排除 D)。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句指出，托马斯的方法已经被澳大利亚、日本、加拿大和美国采用，并取得了巨大的成功。由此可见，很多国家都接受了托马斯的新观念，故 答案为A)。",
+                "locate": "由题干中的new concept received定位到倒数第二段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "文中并未提及托马斯的新观念被全世界热烈讨论或被认为是革命性的，可以排除B)和C)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "文中并未提及托马斯的新观念被全世界热烈讨论或被认为是革命性的，可以排除B)和C)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "倒数第二段第一句指出，托马斯的方法已经被澳大利亚、日本、加拿大和美国采用，并取得了巨大的成功，但没有提到是否赢得政府的认可，故排除 D)"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "Research shows that in developed countries, more affluent and educated people tend to consume higher-quality diets-including more fruits and vegetables, fish and whole grains. On the contrary, economically disadvantaged people report diets that are nutrient-poor and energy-dense. They are less likely to have food-purchasing habits that conform to public health recommendations.",
+            "These dietary differences are often accompanied by higher rates of obesity and diabetes among lower-income people. This relationship between social class and diet quality and health is extensively documented. However, the research does not explain why this is the case—a question that has significant implications for designing effective policies and initiatives to improve diets and prevent chronic diseases.",
+            "Public-health initiatives to promote healthy diets often focus on providing nutrition education and recipes (食谱). These approaches, however, often presume less food literacy (i.e. food knowledge and skills) among low-income people. Are unhealthy diets really the result of poor choices, limited food skills and knowledge?",
+            "Research suggests that adults in food-insecure households are just as likely as those in food-secure households to adjust recipes to make them more healthy. They are also just as proficient in food preparation and cooking skills. There is no indication that increasing food skills or budgeting skills will reduce food insecurity.",
+            "Instead, disadvantaged groups are constrained by their economic, material and social circumstances. For example, low income is the strongest predictor of food insecurity in Canada, where one in eight households experiences insufficient access to nutritious foods.",
+            "It's well-established that food prices are an important determinant of food choice. Low-income households report that they find it difficult to adopt dietary guidelines because food prices are a barrier to improving their diets.",
+            "When researchers estimate the cost of diets people actually eat, higher-quality diets are typically more costly.",
+            "While this may be so, it does not, in itself, prove that healthy diets are necessarily more expensive or cost-prohibitive. After all, not all socioeconomically disadvantaged people consume poor diets.",
+            "We can easily think of a number of foods and recipes that are both inexpensive and nutritious. The internet is full of recipes for \"eating well on a budget.\""
+          ],
+          "paragraphsZh": [
+            "研究表明，在发达国家，更富裕和受教育程度更高的人倾向于消费更高质量的饮食，包括更多的水果和蔬菜、鱼和全谷物。相反，经济困难的人报告饮食低营养、高能量。他们不太可能有符合公共卫生建议的食品购买习惯。",
+            "在低收入人群中，这些饮食差异往往伴随着更高的肥胖和糖尿病发病率。有充分的文献证明社会阶层与饮食质量和健康之间的关系。然而，这项研究并没有解释为什么会出现这种情况——这个问题对于设计有效的、用来改善饮食和预防慢性疾病的政策和计划具有重要意义。",
+            "促进健康饮食的公共卫生举措往往侧重于提供营养教育和食谱。然而，这些方法往往假设低收入人群的食品能力（即食品知识和技能）较少。不健康的饮食真的是错误选择、有限的饮食技能和知识造成的结果吗？",
+            "研究表明，生活在食物不足的家庭中的成年人和生活在食物充足的家庭的成年人一样，有可能调整食谱，使自己更健康。他们也同样精通食物准备和烹饪技巧。没有迹象表明提高食物技能或预算技能可以减少食物不足的情况。",
+            "相反，经济困难的群体受到其经济、物质和社会环境的制约。例如，在加拿大，低收入最有可能预示着食物不足的情况，八分之一的家庭无法获得有营养的食物。",
+            "众所周知，食品价格是食品选择的重要决定因素。低收入家庭报告说，他们发现很难采用膳食指南，因为食品价格是他们改善饮食的一个障碍。",
+            "当研究人员估计人们实际饮食的成本时，高质量的饮食通常更昂贵。",
+            "虽然有可能是这样，但它本身并不能证明健康饮食一定更贵或成本高昂。毕竟，并非所有社会经济弱势群体都有不良的饮食习惯。",
+            "我们可以很容易地想到许多既便宜又有营养的食物和食谱。互联网上到处都是“省钱吃得好”的食谱。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What can we learn from research on diets in developed countries?",
+              "options": {
+                "A": "Dietary recommendations are not fit for underprivileged people.",
+                "B": "People from different social groups vary in their dietary habits.",
+                "C": "People's choice of food depends on their individual taste.",
+                "D": "There is no consensus on what high-quality diets are."
+              },
+              "answer": "B",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的research on diets in developed countries定位到首段第一、二句。【精析】推理判断题。定位句指出，研究表明，在发达国家，更富裕和受教育程度更高的人倾向于消费更高质量的饮食，包括更多的水果和蔬菜、鱼和全谷物；相反，经济困难的人饮食低营养、高能量。由此可见，在发达国家，不同社会群体的人饮食习惯不相同，故 答案为B)。【避错】首段第三句提到，经济困难的人不太可能有符合公共卫生建议的食品购买习惯，但并不能由此推出膳食建议不适合贫困人群，故排除A)；第六段第一句提到，食品价格是食品选择的重要决定因素。即人们对食物的选择与食物的价格息息相关，并不取决于他们的口味，故排除C)；文中没有提到关于高质量饮食的定义，故排除D）。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句指出，研究表明，在发达国家，更富裕和受教育程度更高的人倾向于消费更高质量的饮食，包括更多的水果和蔬菜、鱼和全谷物；相反，经济困难的人饮食低营养、高能量。由此可见，在发达国家，不同社会群体的人饮食习惯不相同，故 答案为B)。",
+                "locate": "由题干中的research on diets in developed countries定位到首段第一、二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "首段第三句提到，经济困难的人不太可能有符合公共卫生建议的食品购买习惯，但并不能由此推出膳食建议不适合贫困人群，故排除A)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "第六段第一句提到，食品价格是食品选择的重要决定因素。即人们对食物的选择与食物的价格息息相关，并不取决于他们的口味，故排除C)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "文中没有提到关于高质量饮食的定义，故排除D）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What does the author say is important in formulating policies to improve diets and health?",
+              "options": {
+                "A": "A better understanding of the relationship between social class and health.",
+                "B": "A greater emphasis on studying the cause of obesity and chronic diseases.",
+                "C": "Prioritizing the provision of better nutrition for lower classes.",
+                "D": "Designing education programs and initiatives on public health."
+              },
+              "answer": "A",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的important和formulating policies to improve diets and health定位到第二段第二、三句。【精析】细节辨认题。定位句提到，有充分的文献证明社会阶层与饮食质量和健康之间的关系；然而，这项研究并没有解释为什么会出现这种情况这个问题对于设计有效的、用来改善饮食和预防慢性疾病的政策和计划具有重要意义。由此可知,在制定改善饮食和健康的政策时，更好地理解社会阶层与健康之间的关系很重要，故 答案为A)。【避错】第二段第一句提到，在低收入人群中，这些饮食差异往往伴随着更高的肥胖和糖尿病发病率，但并不能由此推出在制定改善饮食和健康的政策时要更加重视研究肥胖和慢性病的原因，故排除B)。首段第三句提到,经济困难的人不太可能有符合公共卫生建议的食品购买习惯，但并未提及优先为下层阶级提供更好的营养，故排除C）。第三段第一句提到，促进健康饮食的公共卫生举措往往侧重于提供营养教育和食谱，但D)提及的“设计公共健康教育项目和计划”指的就是题干中的“制定改善饮食和健康的政策”，故排除D）。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句提到，有充分的文献证明社会阶层与饮食质量和健康之间的关系；然而，这项研究并没有解释为什么会出现这种情况这个问题对于设计有效的、用来改善饮食和预防慢性疾病的政策和计划具有重要意义。",
+                "locate": "由题干中的important和formulating policies to improve diets and health定位到第二段第二、三句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "第二段第一句提到，在低收入人群中，这些饮食差异往往伴随着更高的肥胖和糖尿病发病率，但并不能由此推出在制定改善饮食和健康的政策时要更加重视研究肥胖和慢性病的原因，故排除B)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "首段第三句提到,经济困难的人不太可能有符合公共卫生建议的食品购买习惯，但并未提及优先为下层阶级提供更好的营养，故排除C）"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "第三段第一句提到，促进健康饮食的公共卫生举措往往侧重于提供营养教育和食谱，但D)提及的“设计公共健康教育项目和计划”指的就是题干中的“制定改善饮食和健康的政策”，故排除D）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What does research reveal about adults in food-insecure households?",
+              "options": {
+                "A": "Their eating habits need to be changed.",
+                "B": "Their food literacy has been improving.",
+                "C": "They do not pay much attention to their food recipes.",
+                "D": "They do not lack food knowledge or budgeting skills."
+              },
+              "answer": "D",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的research和adults in food-insecure households定位到第四段第一、二句。【精析】细节辨认题。定位句指出，研究表明，生活在食物不足的家庭中的成年人和生活在食物充足的家庭的成年人一样，有可能调整食谱，使自己更健康。他们也同样精通食物准备和烹饪技巧。由此可知，生活在食物不足家庭的成年人也具备食物知识或预算技巧，故 答案为D）。【避错】A)和B)在文中均未提及，故排除。第四段第一句指出，研究表明，生活在食物不足家庭的成年人也有可能调整食谱，使自己更健康，因此C)说法错误，可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句指出，研究表明，生活在食物不足的家庭中的成年人和生活在食物充足的家庭的成年人一样，有可能调整食谱，使自己更健康。他们也同样精通食物准备和烹饪技巧。",
+                "locate": "由题干中的research和adults in food-insecure households定位到第四段第一、二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "A)和B)在文中均未提及，故排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "A)和B)在文中均未提及，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What would help improve food security among the disadvantaged groups in Canada?",
+              "options": {
+                "A": "Teaching them budgeting skills.",
+                "B": "Increasing their food choices.",
+                "C": "Enabling them to have more access to nutritious foods.",
+                "D": "Taking more effective measures to increase food supplies."
+              },
+              "answer": "C",
+              "evidencePara": 5,
+              "analysis": "【定位】由题干中的improve food security among the disadvantaged groups in Canada 定位到第五段最后一句。【精析】推理判断题。定位句提到，在加拿大，低收最有可能预示着食物不足的情况，八分之一的家庭无法获得有营养的食物。由此可见，促使加拿大弱势群体食物充足的有效措施是使他们有更多机会获得有营养的食品，故 答案为C）。【避错】第四段最后一句提到，没有迹象表明提高食物技能或预算技能可以减少食物不足的情况，故排除A）。第六段第二句提到，食品价格是食品选择的重要决定因素，但并未提及增加食物选择，故排除B)。文中并未提及采取有效措施增加食物供应，故排除D）。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句提到，在加拿大，低收最有可能预示着食物不足的情况，八分之一的家庭无法获得有营养的食物。由此可见，促使加拿大弱势群体食物充足的有效措施是使他们有更多机会获得有营养的食品，故 答案为C）。",
+                "locate": "由题干中的improve food security among the disadvantaged groups in Canada 定位到第五段最后一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "第四段最后一句提到，没有迹象表明提高食物技能或预算技能可以减少食物不足的情况，故排除A）"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "第六段第二句提到，食品价格是食品选择的重要决定因素，但并未提及增加食物选择，故排除B)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "文中并未提及采取有效措施增加食物供应，故排除D）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What does the author suggest disadvantaged people do to improve their health?",
+              "options": {
+                "A": "Adopt a positive attitude towards dietary guidelines.",
+                "B": "Choose diets that are both healthy and affordable.",
+                "C": "Make sure to purchase healthy foods on the internet.",
+                "D": "Change their eating habits and consumption patterns."
+              },
+              "answer": "B",
+              "evidencePara": 6,
+              "analysis": "【定位】由题干中的disadvantaged和improve their health定位到最后两段。【精析】推理判断题。定位段指出，研究并不能证明健康饮食一定更贵或成本高昂；我们可以很容易地想到许多既便宜又有营养的食物和食谱；互联网上到处都是“省钱吃得好”的食谱。由此可推断，弱势群体可以选择便宜且有营养的食物和食谱，故答案为 B)。【避错】第六段第二句指出，低收入家庭发现很难采用膳食指南，因为食品价格是他们改善饮食的一个障碍，但作者并没有建议弱势群体对膳食指南持积极的态度，故排除A)。最后一段指出，互联网上到处都是“省钱吃得好”的食谱，但作者并没有建议弱势群体在网上购买健康食品，故排除C）。文中并没有提及建议弱势群体改变饮食习惯和消费模式，故排除D)。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位段指出，研究并不能证明健康饮食一定更贵或成本高昂；我们可以很容易地想到许多既便宜又有营养的食物和食谱；互联网上到处都是“省钱吃得好”的食谱。由此可推断，弱势群体可以选择便宜且有营养的食物和食谱，故答案为 B)。",
+                "locate": "由题干中的disadvantaged和improve their health定位到最后两段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "第六段第二句指出，低收入家庭发现很难采用膳食指南，因为食品价格是他们改善饮食的一个障碍，但作者并没有建议弱势群体对膳食指南持积极的态度，故排除A)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "最后一段指出，互联网上到处都是“省钱吃得好”的食谱，但作者并没有建议弱势群体在网上购买健康食品，故排除C）"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "文中并没有提及建议弱势群体改变饮食习惯和消费模式，故排除D)"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "冬至(Winter Solstice)是全年白昼最短、黑夜最长的一天,标志着一年中最寒冷时节的开始。冬至过后,气温越来越低,人们的户外活动逐渐减少。农民地里活儿不多,主要忙于灌溉系统的维护和农作物的防冻,同时为来年春天播种做准备。中国人历来很重视冬至,许多地方都把冬至当作一个节日,庆祝方式各地不尽相同。北方人有冬至吃饺子(jiaozi)的习俗，南方人有冬至吃汤圆(tangyuan)的传统。",
+    "referenceEn": "Winter Solstice is the day with the shortest daytime and the longest nighttime, marking the beginning of the coldest time of the year. After Winter Solstice, as the temperature gets colder, people's outdooractivities gradually decrease. Without much work in the field, farmers are mainly busy with the maintenance of the irrigation system and the protection of crops from freezing as well as the preparation for planting in the coming spring. The Chinese people have always been attaching great importance to Winter Solstice, which is regarded as a festival in many places and celebrated in different ways. On Winter Solstice, northerners have the custom of eating jiaozi, while southerners have the tradition of eating tangyuan.",
+    "keyPhrases": [
+      "象征，意味着 symbolize",
+      "逐渐衰弱 onthewane",
+      "忙于..... be engaged in",
+      "躲避，遮挡 shelterfrom",
+      "小吃 snack",
+      "烹饪，风味 cuisine"
+    ],
+    "analysis": "1.第一句中的“白昼最短、黑夜最长”修饰“一天”,可以处理成由with引导，其后接名词短语的介宾结构，也可以译为which引导的定语从句。译为 which 引导的非限制性定语从句,即 which marks the beginning ofthe coldest time of the year.2.第二句较短，句中的“冬至过后”为时间状语。“气温越来越低”既可译为as引导的伴随状语从句，也可译为由with引导的介宾短语表示伴随，即with the temperature getting colder。3.第三句在翻译时，可将“农民主要忙于…….\"译为主句，将“地里活儿不多”处理为without引导的介宾短语表示原因。“维护”“防冻”和“做准备”可以译为并列的名词性短语，也可以处理成多个并列的动名词，即maintaining the irrigation system, protecting the crops from freezing and preparing for planting in the coming spring.4.第四句在翻译时，可将“中国人历来很重视冬至”处理为主句，根据本句的副词“历来”以及文段的现在时语境，可确定译文应使用现在完成进行时。本句后半部分与前半部分联系紧密，可以结合被动语态，译作which引导的非限制性定语从句修饰“冬至”。5.第五句中的两个分句并列，且构成对比关系，可用连词while连接。“冬至”可译作时间状语放置句首，“吃饺子的习惯”可译为the custom of eating jiaozi，“吃汤圆的传统”可译为the tradition of eating tangyuan。"
+  }
+}

@@ -1,0 +1,1784 @@
+{
+  "id": "2018-06-set2",
+  "title": "2018年6月英语四级真题（第2套）",
+  "year": 2018,
+  "month": 6,
+  "set": 2,
+  "audioPath": "audio/2018-06-set2.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30minutes to write a short essay on the importance of writing ability and how to develop it. You should write at least 120 words but no more than 180 words. ________________________________________________________________________ ________________________________________________________________________ ________________________________________________________________________",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "The Importance of Writing Ability and How to Develop It ①As the most productive and communicative way to express ourselves, writing is attached great importance to. ②Whether we want to improve our writing skills as creative writer or simply perfect our skills for schoolwork, we can take some steps to learn how to be a better writer. ③Firstly, in order to make our writing creative and imaginative enough, brainstorming is one of the key elements to build up a unique topic. Don't hesitate to take down all the ideas that come into our mind. ④Secondly, the good development of our writing is based on a clear structure or paragraph organization. Even a simple outline helps us see the big picture and save us hours of rewriting. ⑤Finally, a varuety of vocabulary or grammar used in writing is highly recommended for the reason that one of the most common manifestations of bad writing is the overuse or reuse of simple language. ⑥To sum up, becoming a great writer takes knowledge and practice, but with enough hard work and scientific techniques, we will amaze not only ourselves but also anybody else.",
+    "sampleTranslation": "写作技能的重要性以及如何提高写作能力",
+    "scoringPoints": [
+      "这是四级考试中常见的议论文话题。通过审题可知，文章需要着重从两个方面展开，分别为写作技能的重要性",
+      "以及如果提高写作能力。其中，如何提高写作能力是需要重点展开的内容，应通过衔接性词汇和短语分层次表达。",
+      "另外，文章结尾需要总结全文，并进一步强调勤奋和科学的方法的重要性。"
+    ],
+    "usefulExpressions": [
+      "productive 富有成效的",
+      "communicative 表达能力的",
+      "imaginative 富有想象力的",
+      "outline 纲要，梗概",
+      "a variety of 各种各样的",
+      "technique 方法"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              161.1
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Kelly Swisher, an Arkansas woman, escaped injury and managed to safely stop her car after a 4-foot-long rat snake came out from under her car seat and slid across her feet as she was driving down the highway. Rat snakes aren't poisonous or a threat to people generally. But the woman says the snake she encountered Thursday terrified her out of her wits. \"It was rough, with big scales，\" said Swisher, who was on her way to pick up her friend at the airport when it happened. \"I don't know whether I had my hands on the steering wheel or not. I am not the most flexible person in the world, but I can guarantee my knees were up next to my ears.\" She said the snake first slid back under the seat, and she hoped it would stay there until she was able to get off the high way and stop. \"That didn't work out,\" she said. \"Here he comes, and he wound up in my back seat before I could finally get off the road, stop and get out of the car.\" She called for help. And Washington County animal control officers came and captured the snake.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "How did Kelly Swisher feel when she first came across the rat snake?",
+                "options": {
+                  "A": "Annoyed.",
+                  "B": "Scared.",
+                  "C": "Confused.",
+                  "D": "Offended."
+                },
+                "answer": "B",
+                "analysis": "新闻中女士提到，她在周四遇到的那条蛇把她吓得魂不附体。因此 答案为B。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻中女士提到，她在周四遇到的那条蛇把她吓得魂不附体。因此 答案为B。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "",
+                "options": {
+                  "A": "It crawled over the woman's hands.",
+                  "B": "It wound up on the steering wheel.",
+                  "C": "It was killed by the police on the spot.",
+                  "D": "It was covered with large scales."
+                },
+                "answer": "D",
+                "analysis": "What does the report say about the snake？详解：新闻中提到了Swisher 对食鼠蛇的描述：它身上粗糙，鳞片很大。因此 答案为D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：What does the report say about the snake？详解：新闻中提到了Swisher 对食鼠蛇的描述：它身上粗糙，鳞片很大。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              161.1,
+              301.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Fast food, it turns out, isn't quite as fast as it used to be. A new study finds that MacDonald's posted its slowest drives-through times since this survey was first conducted fifteen years ago. As MacDonald's, customers will spend on average three minutes and nine seconds from the time they placed their orders until they received their food. That's about ten seconds more than the industry average--and a lot slower than a decade ago, according to the study, which was commissioned by QSR, an industry trade publication. And MacDonald's wasn't alone in slowing down: Other chains also saw their drive-through performance slow down. Among the reasons for the slower service, today there are more choices on the menu, and the products themselves are more complex and take longer to prepare. Speed, of course, is essential to the drive-through experience. And drive-throughs are hugely important to chains, such as MacDonald's, Burger King and Taco Bell. \"Usually the drive-through accounts for sixty to seventy percent of all business that goes through a fast-food restaurant,\" notes Sam Ochers, editor of QSR. Of course, consumers also want their orders prepared correctly and on that score, Ochers says, \"accuracy is still really high.\"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3,
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "",
+                "options": {
+                  "A": "A study of the fast-food service.",
+                  "B": "Fast food customer satisfaction.",
+                  "C": "McDonald's new business strategies.",
+                  "D": "Competition in the fast-food industry."
+                },
+                "answer": "A",
+                "analysis": "What is the news report mainly about？详解。新闻开头就提到，事实证明快餐没有以前那么快了，接下来就讲到了得出这一结论的依据——针对快餐业的一项新研究。因此 答案为A。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：What is the news report mainly about？详解。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "",
+                "options": {
+                  "A": "Customers' higher demands.",
+                  "B": "The inefficiency of employees.",
+                  "C": "Increased variety of products.",
+                  "D": "The rising number of customers."
+                },
+                "answer": "C",
+                "analysis": "What has slowed down MacDonald’s drive-through service？详解：新闻中提到，服务速度变慢的原因是如今菜单上的选择多了，而且商品本身更复杂，需要更多的时间去准备。因此 答案为C。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：What has slowed down MacDonald’s drive-through service？详解：新闻中提到，服务速度变慢的原因是如今菜单上的选择多了，而且商品本身更复杂，需要更多的时间去准备。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              301.8,
+              448.4
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "The first private mission outside of Earth's orbit is closed to many of our think. U.S. government officials are set to approve a mission by privately-held space company Moon Express to travel outside of Earth's orbit in late 2017. Moon Express's mission involves plans to land a suitcase-sized package of scientific equipment on the moon for ongoing exploration and commercial development. The decision involved months of lobbying and coordinated conversations between a number of factual agencies. Under international treaties, the U.S. is responsible for the cargo of both public and private spacecraft. This makes commercial space travel a complex legal issue not just domestically, but abroad. A Moon Express representative declined to comment on the story but noted that the company is very optimistic about its proposal. Moon Express is not the only company seeking for the rights to travel to outerspace. Elon Musk's space X aims to send an unmanned aircraft to Mars by 2018.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "",
+                "options": {
+                  "A": "International treaties regarding space travel programs.",
+                  "B": "Legal issues involved in commercial space exploration.",
+                  "C": "U.S. government's approval of private space missions.",
+                  "D": "Competition among public and private space companies."
+                },
+                "answer": "C",
+                "analysis": "What is the news report mainly about？详解：新闻开头提到，第一个私人外太空任务越来越近了，比我们想象中要快。美国政府官员将会批准一个私人控股航天公司Moon Express 的一项任务：2017 年底穿越外太空。因此 答案为C。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：What is the news report mainly about？详解：新闻开头提到，第一个私人外太空任务越来越近了，比我们想象中要快。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "",
+                "options": {
+                  "A": "Deliver scientific equipment to the moon.",
+                  "B": "Approve a new mission to travel into outer space.",
+                  "C": "Work with federal agencies on space programs.",
+                  "D": "Launch a manned spacecraft to Mars."
+                },
+                "answer": "A",
+                "analysis": "What is Moon Express planning to do？详解：新闻中提到，Moon Express 的任务包括在月球上放一个行李箱大小的包裹，里面是科技设备，以方便正在进行中的探测和商业方面的发展。因此 答案为A。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：What is Moon Express planning to do？详解：新闻中提到，Moon Express 的任务包括在月球上放一个行李箱大小的包裹，里面是科技设备，以方便正在进行中的探测和商业方面的发展。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "",
+                "options": {
+                  "A": "It is significant.",
+                  "B": "It is promising.",
+                  "C": "It is unpredictable.",
+                  "D": "It is unprofitable."
+                },
+                "answer": "B",
+                "analysis": "What does Moon Express think of its mission？详解：新闻中提到，Moon Express 的一位代表拒绝对这件事进行评论，但提到该公司对这个提议还是非常乐观的。因此 答案为B。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：What does Moon Express think of its mission？详解：新闻中提到，Moon Express 的一位代表拒绝对这件事进行评论，但提到该公司对这个提议还是非常乐观的。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will bespoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1with a si ngle line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              448.4,
+              661.7
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Hey, Sophia, how are you doing？",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Hi, Bob. I'm good, thanks. Actually, I'm on holiday with my family in Thailand at the moment, although I wish it were with my friends instead.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Really? You never said you are going to Thailand. How I envy you!",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "I've only been in here a week. But you know, Thailand is an amazing place. I'm having a great time here. In fact, I am now lying on the beach in Phuket. I've been in the sun for around fifteen minutes only and I'm already getting sunburnt. Have you been here before?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "No, I wish I had. What else have you been doing in Thailand besides enjoying the sun?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well, I met a guy from Germany yesterday. He showed me around the orphanage he works at. Then, I met many volunteer teachers who are mainly young people from Europe.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Ah, that's interesting.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Yes. I also made a new little friend, Sarah. She was so cute. I was so sad that we were to leave at the end of the day. If I ever come back to Thailand, I'd definitely visit this place again as a volunteer.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Well, you can tell me all about it when you get back. My phone battery is almost dead now. Remember to get me something from the souvenir shops. I like to collect bits and pieces from different parts of the world. Bye now. Enjoy yourself Sophia.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10,
+                  11
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Bye.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "",
+                "options": {
+                  "A": "Visiting her family in Thailand.",
+                  "B": "Showing friends around Phuket.",
+                  "C": "Swimming around a Thai island.",
+                  "D": "Lying in the sun on a Thai beach."
+                },
+                "answer": "D",
+                "analysis": "What does the woman say she is doing now？详解：对话中女士提到，她现在正在普吉岛的沙滩上躺着，在太阳底下仅仅待了大约15 分钟就已经要晒伤了。因此 答案为D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：What does the woman say she is doing now？详解：对话中女士提到，她现在正在普吉岛的沙滩上躺着，在太阳底下仅仅待了大约15 分钟就已经要晒伤了。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "",
+                "options": {
+                  "A": "She visited a Thai orphanage.",
+                  "B": "She met a Thai girl's parents.",
+                  "C": "She learned some Thai words.",
+                  "D": "She sunbathed on a Thai beach."
+                },
+                "answer": "A",
+                "analysis": "What did the woman do yesterday？详解：对话中女士提到，她昨天遇到了一个来自德国的男子，而且这名男子带她参观了他所工作的孤儿院。因此 答案为A。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：What did the woman do yesterday？详解：对话中女士提到，她昨天遇到了一个来自德国的男子，而且这名男子带她参观了他所工作的孤儿院。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "",
+                "options": {
+                  "A": "His class will start in a minute.",
+                  "B": "He has got an incoming phone call.",
+                  "C": "Someone is knocking at his door.",
+                  "D": "His phone is running out of power."
+                },
+                "answer": "D",
+                "analysis": "Why does the man have to end the conversation？详解：对话中，男士对女士说等她从泰国回来再告诉他旅游的情况，他的手机电池马上就没电了。因此 答案为D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：Why does the man have to end the conversation？详解：对话中，男士对女士说等她从泰国回来再告诉他旅游的情况，他的手机电池马上就没电了。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "",
+                "options": {
+                  "A": "He is interested in Thai artworks.",
+                  "B": "He is going to open a souvenir shop.",
+                  "C": "He collects things from different countries.",
+                  "D": "He wants to know more about Thai culture."
+                },
+                "answer": "C",
+                "analysis": "Why does the man ask the woman to bring him something from Thailand？详解：对话最后，男士叮嘱女士记得给他在纪念品商店里带点东西回来，并且提到他喜欢收集来自世界各地的小物件。因此 答案为C。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：Why does the man ask the woman to bring him something from Thailand？详解：对话最后，男士叮嘱女士记得给他在纪念品商店里带点东西回来，并且提到他喜欢收集来自世界各地的小物件。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              661.7,
+              848.1
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Hi, David. There's a new gym opening in town today. Would you like to go with me this afternoon?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Yes, more than glad to. I haven't been to a gym for ages. I need to do some exercise to tone up.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Then this is a good chance. They sent me an invitation with a note saying I could take a friend for free on the first day. Also, if we both sign up before Friday, we can get a discount on a six-month membership.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Great. Count me in. I really want to lose some of these belly fat and turn it into muscle. But I'm not sure which of the gym equipment with best help.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well, I know expert of that, but I think you can try lifting weights and do at least 200 sit-ups twice a day.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I've never tried weight-lifting before. Is it dangerous?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "No, not at all, if you know some of the basics. Don't worry, I'll show you the rules. I used to practice this at another gym before my membership ended. I'll be your personal trainer.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Thank you. What other equipment do they have?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well, like all gyms, they have all sorts of things to help build up muscles in different parts of the body, like applied bicycles, chest stretching machines, and running machines. You could use any of these to suit your purpose. Now the gym opens at noon. So can we meet up in town at 1:30 p.m.?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Perfect. See you there, coach.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "What are the speakers talking about?",
+                "options": {
+                  "A": "Buying some fitness equipment for the new gym.",
+                  "B": "Opening a gym and becoming personal trainers.",
+                  "C": "Signing up for a weight-loss course.",
+                  "D": "Trying out a new gym in town."
+                },
+                "answer": "D",
+                "analysis": "对话开头，女士提到今天镇上有一家新的健身房开业，并且邀请男士下午一起去看一下，男士欣然接受了邀请，对话由此展开。因此 答案为D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：对话开头，女士提到今天镇上有一家新的健身房开业，并且邀请男士下午一起去看一下，男士欣然接受了邀请，对话由此展开。因此 答案为D。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What does the gym offer at its opening?",
+                "options": {
+                  "A": "Professional personal training.",
+                  "B": "Free exercise for the first week.",
+                  "C": "A discount for a half-year membership.",
+                  "D": "Additional benefits for young couples."
+                },
+                "answer": "C",
+                "analysis": "对话中女士提到，健身房给的邀请函中写着开业第一天女士可以免费带一位朋友，而且如果女士和朋友都在周五前报名的话，办理半年期会员会有折扣。因此 答案为C。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话中女士提到，健身房给的邀请函中写着开业第一天女士可以免费带一位朋友，而且如果女士和朋友都在周五前报名的话，办理半年期会员会有折扣。因此 答案为C。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "What is the man concerned about?",
+                "options": {
+                  "A": "The safety of weight-lifting.",
+                  "B": "The high membership fee.",
+                  "C": "The renewal of his membership.",
+                  "D": "The operation of fitness equipment."
+                },
+                "answer": "A",
+                "analysis": "对话中，男士提到他以前从来没有尝试过举重，并问女士举重是否危险。由此可知，男士担心的是举重的安全问题，答案为A。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话中，男士提到他以前从来没有尝试过举重，并问女士举重是否危险。由此可知，男士担心的是举重的安全问题，答案为A。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What do we learn about the woman from the conversation?",
+                "options": {
+                  "A": "She wants her invitation renewed.",
+                  "B": "She used to do 200 sit-ups every day.",
+                  "C": "She knows the basics of weight-lifting.",
+                  "D": "She used to be the gym's personal trainer."
+                },
+                "answer": "C",
+                "analysis": "对话中，女士对男士说如果知道一些基本知识，那么举重一点都不危险。女士让男士不要担心，她会交给他一些窍门（the ropes），并且告诉男士她过去常常在另一家健身房练习举重。由此可知，女士知道举重的基本知识，答案为C。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话中，女士对男士说如果知道一些基本知识，那么举重一点都不危险。女士让男士不要担心，她会交给他一些窍门（the ropes），并且告诉男士她过去常常在另一家健身房练习举重。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After yo u hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              848.1,
+              1057.9
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "In today's job market, it's now common for job seekers to send applications for many positions. That involves lots of time and lots of work to organize. Certainly, you can't wait to waste your precious hours on following the developments in a disorderly fashion and miss important deadlines, confuse interview times, or forget to follow up a result. Accordingly, managing your job search properly is just as important as identifying job opportunities and submitting your applications. If you are familiar with Microsoft Excel or a similar program, creating a table is a simple and effective way to keep track of your job applications. If Excel isn't quite your cup of tea，don't worry, you can create a table in Microsoft Word or a similar word processor. Google is another tool to help you get organize effectively. If you have a Gmail account, you can create, safe and send tables in addition to written document like your cover letter and resume. You can also link up with Google calendar to make sure you stay on top of important dates. Clearly, there are plenty of ways to keep track of your job search and making the effort to simplify your job search will paid off. Nevertheless, you should always focus on quality, not quantity. Only apply for position you are qualified for, and make each application count, personalizing each cover letters, and updating and editing your resume.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "",
+                "options": {
+                  "A": "They tend to be nervous during interviews.",
+                  "B": "They often apply for a number of positions.",
+                  "C": "They worry about the results of their applications.",
+                  "D": "They search extensively for employers' information."
+                },
+                "answer": "B",
+                "analysis": "What does the speaker say about today’s job seekers？详解：短文开头提到，在如今的就业市场上，求职者申请多个职位是很常见的。因此 答案为B。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：What does the speaker say about today’s job seekers？详解：短文开头提到，在如今的就业市场上，求职者申请多个职位是很常见的。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "",
+                "options": {
+                  "A": "Get better organized.",
+                  "B": "Edit their references.",
+                  "C": "Find better-paid jobs.",
+                  "D": "Analyze the searching process."
+                },
+                "answer": "A",
+                "analysis": "What can job applicants do with the help of the Google？详解：短文中提到，谷歌是另一个可以有效地帮你变得有条理的工具。因此 答案为A。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：What can job applicants do with the help of the Google？详解：短文中提到，谷歌是另一个可以有效地帮你变得有条理的工具。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "",
+                "options": {
+                  "A": "Provide their data in detail.",
+                  "B": "Personalize each application.",
+                  "C": "Make use of better search engines.",
+                  "D": "Apply for more promising positions."
+                },
+                "answer": "B",
+                "analysis": "What does the speaker suggest job seekers do？详解：短文最后讲话者提到，求职者应该注重质量而不是数量，至申请那些自己可以胜任的职位，让每个申请都有意义，而且每逢求职者都要个性化，要不断更新和编辑自己的简历。因此 答案为B。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：What does the speaker suggest job seekers do？详解：短文最后讲话者提到，求职者应该注重质量而不是数量，至申请那些自己可以胜任的职位，让每个申请都有意义，而且每逢求职者都要个性化，要不断更新和编辑自己的简历。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1057.9,
+              1231.6
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Some people say, if kids didn't happen to go to school, they'd all be out in the streets. My reply is \"No, they wouldn't.\" First, even if schools stay just what they are, children would spend at least some time there, because that's where they'd be likely to find their friends. Second, schools wouldn't stay the way they are. They'd get better, because we would have to start making them what they ought to be right now. Last, if we stirred up our brains and gave children a little help, those who did not want to go to school could find other things to do—things many children now do during their holidays. There's something easier we could do. We need to get kids out of the school buildings, give them a chance to learn about the world at first hand. In Philadelphia and Portland, Oregon, plans are being drawn up for public schools that won't have any school buildings at all. That will take the students out into the city and help them to use it and its people as a resource. In others words, students perhaps in groups, perhaps independently, will go to libraries, museums, exhibitions, courtrooms, radios and TV stations, meetings, businesses, and laboratories to learn about their world and society at first hand. A small private school in Washington is already doing this. It makes sense. We need more of it.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19,
+                  20,
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "",
+                "options": {
+                  "A": "If kids did not like school, real learning would not take place.",
+                  "B": "If not forced to go to school, kids would be out in the streets.",
+                  "C": "If schools stayed the way they are, parents were sure to protest.",
+                  "D": "If teaching failed to improve, kids would stay away from school."
+                },
+                "answer": "B",
+                "analysis": "What are some people worried about according to the speaker？详解：短文开头提到，有些人说，如果孩子们不需要去上学，那么他们都会在大街上（乱跑）。因此 答案为B。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：What are some people worried about according to the speaker？详解：短文开头提到，有些人说，如果孩子们不需要去上学，那么他们都会在大街上（乱跑）。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "",
+                "options": {
+                  "A": "Allow them to play interesting games in class.",
+                  "B": "Try to stir up their interest in lab experiments.",
+                  "C": "Let them stay home and learn from their parents.",
+                  "D": "Design activities they now enjoy doing on holidays."
+                },
+                "answer": "D",
+                "analysis": "What does the speaker think we could do for the kids who dislike school？详解：短文中提到，如果我们动脑筋给孩子们一点帮助，那些不愿意去上学的孩子就可以找到其他的事情（很多孩子目前在假期里做的事情）去做。也就是说，对于那些不愿意去学校上学的孩子，我们可以给他们设计一些他们在假期里喜欢做的活动，答案为D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：What does the speaker think we could do for the kids who dislike school？",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "",
+                "options": {
+                  "A": "Allow kids to learn at their own pace.",
+                  "B": "Encourage kids to learn from each other.",
+                  "C": "Organize kids into various interest groups.",
+                  "D": "Take kids out of school to learn at first hand."
+                },
+                "answer": "D",
+                "analysis": "What does the speaker say is the easier thing we could do？详解：短文中提到，有一件事情比较简单，我们可以做到。我们需要把孩子们带出教学楼，给他们一个直接了解这个世界的机会。因此 答案为D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：What does the speaker say is the easier thing we could do？详解：短文中提到，有一件事情比较简单，我们可以做到。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1231.6,
+              1428.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Before there was the written word, there was the language of dance. Dance expresses love and hate, joy and sorrow, life and death, and everything else in between, Dance in America is everywhere. We dance from Florida to Alaska, from horizon to horizon, and coast to coast. We dance at weddings, birthdays, office parties, or just to fill the time. \"I can't imagine doing anything else with my life,\" Bridges runs dance classes for all ages. \"Teaching dance is wonderful. My older students say it makes them feel young. It's marvelous to watch them. For many of them, it's a way of meeting people and having a social life. So why do we dance? I can tell you about one young couple，\" says Bridges. \"They arrive at the class in a bad mood, and they leave with a smile. Dancing seems to change their mood completely.\"So do we dance in order to make ourselves feel better, calmer, healthier? Andrea Hillier, a dance teacher says, \"Dance, like the rhythm of a beating heart, is life. Even after all these years, I want to get better and better. I keep practicing even when I'm exhausted. I find it hard to stop. Dancing reminds me I'm alive.\"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23,
+                  24,
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "",
+                "options": {
+                  "A": "It is especially popular in Florida and Alaska.",
+                  "B": "It is a major social activity among the young.",
+                  "C": "It is seen almost anywhere and on any occasion.",
+                  "D": "It is even more expressive than the written word."
+                },
+                "answer": "C",
+                "analysis": "What does the passage say about the dance in America？详解：短文中提到，跳舞在美国处处可见，从佛罗里达到阿拉斯加、从地平线的一端到地平线的另一端、从东海岸到西海岸的美国人都跳舞。婚礼上、生日会上、办公室派对上，甚至是仅仅为了打发时间时，美国人都喜欢跳舞。因此 答案为C。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：What does the passage say about the dance in America？详解：短文中提到，跳舞在美国处处可见，从佛罗里达到阿拉斯加、从地平线的一端到地平线的另一端、从东海岸到西海岸的美国人都跳舞。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "",
+                "options": {
+                  "A": "It is located in a big city in Iowa.",
+                  "B": "It is really marvelous to look at.",
+                  "C": "It offers free dance classes to seniors.",
+                  "D": "It offers people a chance to socialize."
+                },
+                "answer": "D",
+                "analysis": "What do we know about the Lester Bridges’ dance studio？详解：短文中提到，Lester Bridges 说，对他的很多学生来说，跳舞是一种与人交往、拥有社交生活的方式。也就是说，Lester Bridges 的舞蹈工作室给人们提供了社交的机会，答案为D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：What do we know about the Lester Bridges’ dance studio？详解：短文中提到，Lester Bridges 说，对他的很多学生来说，跳舞是一种与人交往、拥有社交生活的方式。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "",
+                "options": {
+                  "A": "Their state of mind improved.",
+                  "B": "They became better dancers.",
+                  "C": "They enjoyed better health.",
+                  "D": "Their relationship strengthened."
+                },
+                "answer": "A",
+                "analysis": "What happened to the young couple after they attended Lester Bridges’ in class？详解：短文中提到，Lester Bridges 说他的学生中有一对年轻夫妻，他们来上课的时候情绪不好，但却是带着微笑离开的，看来跳舞彻底改变了他们的情绪。因此 答案为A。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：What happened to the young couple after they attended Lester Bridges’ in class？",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What does Andrea Hillier say about dancing?",
+                "options": {
+                  "A": "It is fun.",
+                  "B": "It is life.",
+                  "C": "It is exhausting.",
+                  "D": "It is rhythmical."
+                },
+                "answer": "B",
+                "analysis": "短文最后提到了舞蹈老师Andrea Hillier 的话：跳舞就像心脏跳动的节奏，是生命之所在。因此 答案为B。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文最后提到了舞蹈老师Andrea Hillier 的话：跳舞就像心脏跳动的节奏，是生命之所在。因此 答案为B。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with10 blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "Since the 1940s, southern California has had a reputation for smog. Things are not as bad as they once were but, according to the American Lung Association, Los Angeles is still the worst city in the United States for levels of {{26}} Gazing down on the city from the Getty Center, an art museum in the Santa Monica Mountains, one would find the view of the Pacific Ocean blurred by the haze (霾). Nor is the state's bad air {{27}} to its south. Fresno, in the central valley, comes top of the list in America for year-round pollution. Residents' hearts and lungs are affected as a {{28}} All of which, combined with California's reputation as the home of technological {{29}}, makes the place ideal for developing and testing systems designed to monitor pollution in {{30}} And that is just what Aclima, a new firm in San Francisco, has been doing over the past few months. It has been trying out monitoring stations that are {{31}} to yield minute-to-minute maps of {{32}} air pollution. Such stations will also be able to keep an eye on what is happening inside buildings, including offices.\n\nTo this end, Aclima has been {{33}} with Google's Street View system. Davida Herzl, Aclima's boss, says they have revealed pollution highs on days when San Francisco's transit workers went on strike and the city's {{34}} were forced to use their cars. Conversely, \"cycle to work\" days have done their job by {{35}} pollution lows.",
+      "passageZh": "自从20 世纪40 年代以来，加利福尼亚州南部一直有雾霾出名。虽然现在的情况比以前好一些，但是根据美国肺脏协会，洛杉矶仍然是美国污染物水平最高的城市。从圣塔莫妮卡山上的一家艺术博物馆盖蒂中心俯瞰该城市，你会发现太平洋的景色被雾霾所遮掩。该州糟糕的空气也不仅限于南部。位于中央山谷区的夫勒斯诺市在美国全年污染排行榜上列于首位。居民的心肺因此而受损。\n\n所有这些，再加上加利福尼亚州科技创新之州而闻名，使得该州成为开发和测试详细监测污染系统的理想之地。这也正是旧金山一家名为Aclima 的新公司过去几个月以来一直在做的事情。该公司一直在尝试建立监测站，这些监测站打算用来生成精确至分钟的室外空气污染地图。这些监测站也能监测包括办公室在内的建筑物内的空气情况。\n\n为了达到这个目的，Aclima 一直与谷歌的街景系统合作。Aclima 的老板戴维达·赫茨尔说，他们发现污染值高的时候正是旧金山的运输工人罢工而居民不得不使用私家车的时候。相反，“骑车上班”创造了污染低值，效果明显。名词：C)consequence 后果；D)consumers 消费者；F) detail 细节；I) inhabitants 居民；J) innovation 新；M) pollutants 污染物；O) sum 金额，总和动词：A) assisted 帮助，协助；B) collaborating 合作；E) creating 创造；K) intended 打算，想要；N) restricted 制；形容词：G)domestic 国内的，家庭的；L) outdoor 户外的；N) restricted 狭小的，有限的",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "assisted",
+          "pos": "v.",
+          "meaning": "援助,帮助"
+        },
+        {
+          "letter": "B",
+          "word": "collaborating",
+          "pos": "v.",
+          "meaning": ""
+        },
+        {
+          "letter": "C",
+          "word": "consequence",
+          "pos": "n.",
+          "meaning": "结果；重要性；推论"
+        },
+        {
+          "letter": "D",
+          "word": "consumers",
+          "pos": "n.",
+          "meaning": "消费者；用户，顾客"
+        },
+        {
+          "letter": "E",
+          "word": "creating",
+          "pos": "v.",
+          "meaning": "创造，创作；造成"
+        },
+        {
+          "letter": "F",
+          "word": "detail",
+          "pos": "n.",
+          "meaning": "细节，琐事；具体信息；次要部分；分队，支队；vt. 详述；选派；vi. 画详图"
+        },
+        {
+          "letter": "G",
+          "word": "domestic",
+          "pos": "adj.",
+          "meaning": "国内的；家庭的；驯养的；一心只管家务的；n. 国货；佣人"
+        },
+        {
+          "letter": "H",
+          "word": "frequently",
+          "pos": "adv.",
+          "meaning": "频繁地，经常地；时常，屡次"
+        },
+        {
+          "letter": "I",
+          "word": "inhabitants",
+          "pos": "n.",
+          "meaning": "居民；居住者"
+        },
+        {
+          "letter": "J",
+          "word": "innovation",
+          "pos": "n.",
+          "meaning": "创新，革新；新方法"
+        },
+        {
+          "letter": "K",
+          "word": "intended",
+          "pos": "v.",
+          "meaning": "打算；想要；意指；vi. 有打算"
+        },
+        {
+          "letter": "L",
+          "word": "outdoor",
+          "pos": "adj.",
+          "meaning": "户外的；露天的；野外的（等于out-of-door）"
+        },
+        {
+          "letter": "M",
+          "word": "pollutants",
+          "pos": "",
+          "meaning": ""
+        },
+        {
+          "letter": "N",
+          "word": "restricted",
+          "pos": "v.",
+          "meaning": "限制；约束；限定"
+        },
+        {
+          "letter": "O",
+          "word": "sum",
+          "pos": "n.",
+          "meaning": "金额；总数；vi. 概括；vt. 总结；合计"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "M",
+          "analysis": "污染物详解：名词辨析题。空格前有介词of，应填入名词。本段第一句提到，加利福尼亚州以雾霾闻名。接着第二句指出，虽然现在的情况比以前好一些，但是洛杉矶仍然是美国______水平最高的城市。而下一句也提到了haze（霾）。综合以上信息可知，洛杉矶的污染非常严重。所以本空应填入与“污染”相关的名词，因此 答案为M) pollutants 污染物。在备选名词中，能与levels 搭配的只有J) innovation 和M) pollutants，而innovation 放在此处不符合上下文意思，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 M (pollutants ·  )：污染物详解：名词辨析题。空格前有介词of，应填入名词。",
+            "locate": "第 26 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "N",
+          "analysis": "狭小的，有限的详解：动词辨析题。本句是一个倒装句，正常的语序是“The state’s bad air is not_____to its south.”，空格前有is，应填入形容词或动词分词。本句意为“该州糟糕的空气也不仅______南部。”而下一句指出中央山谷区的夫勒斯诺市在美国全年污染排行榜上列于首位，说明加利福尼亚州不仅仅是南部污染严重，其他地区也如此。由此可知本题应填入含有“仅仅是，限于”含义的词，因此本题 答案为N) restricted 狭小的，有限的。在备选项中，能与to 搭配的只有K) intended 和N) restricted，而intended 不符合句意，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 N (restricted · v. 限制；约束；限定)：狭小的，有限的详解：动词辨析题。本句是一个倒装句，正常的语序是“The state’s bad air is not_____to its south.”，空格前有is，应填入形容词或动词分词。",
+            "locate": "第 27 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 restricted）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "C",
+          "analysis": "后果详解：名词辨析题。空格前有不定冠词a，因此应填入名词的单数形式。本句意为“居民的心肺_____受损。”第一段主要介绍了加利福尼亚州的空气污染之严重，由常识可知空气污染的后果之一就是会影响人们的心肺功能。所以，本句与前文有因果关系，应填入含有“结果”意义的名词，因此本题 答案为C)consequence 后果。在备选名词中，单数形式有C)consequence、F) detail、J) innovation 和O) sum，而只有consequence 能和as a 搭配构成词组，意为“因此”，所以排除其他选项。",
+          "analysisStructured": {
+            "conclusion": "选 C (consequence · n. 结果；重要性；推论)：后果详解：名词辨析题。空格前有不定冠词a，因此应填入名词的单数形式。",
+            "locate": "第 28 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：a / an + 形容词 + [单数名词]（缺中心名词作宾语）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "J",
+          "analysis": "新详解：名词辨析题。空格前有形容词technological，因此应填入名词。该处意为“加利福尼亚州以科技_____之州而闻名”。由常识可知，加利福尼亚州是许多科技公司的总部所在地，以创新闻名，因此该空应填J) innovation 新。本段提到Aclima 是一家新公司，也会让人想到创新，而且其他备选名词均不符合句意，所以排除。",
+          "analysisStructured": {
+            "conclusion": "选 J (innovation · n. 创新，革新；新方法)：新详解：名词辨析题。空格前有形容词technological，因此应填入名词。",
+            "locate": "第 29 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：形容词 + [名词]（形容词后面缺被修饰的名词）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "F",
+          "analysis": "细节详解：名词辨析题。空格前有介词in，应填入名词。该处意为“用来______监测污染的系统”而第32 题所在句提到了精确至分钟的空气污染地图，说明这些系统非常全面、详细，因此应填入F) detail 细节。在备选名词中，只有in detail 和in sum 是固定搭配，而in sum 意思是“总之”，不符合句意，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 F (detail · n. 细节，琐事；具体信息；次要部分；分队，支队；vt. 详述；选派；vi. 画详图)：细节详解：名词辨析题。空格前有介词in，应填入名词。",
+            "locate": "第 30 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 detail）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "K",
+          "analysis": "打算，想要详解：动词辨析题。空格前有are，空格后是to，因此该空很可能填入动词名词。空格所在的定语从句修饰stations，意为“______生成精确至分钟的_______空气污染地图”。下一句指出监测站还能监测室内的空气情况。由此可知本句是在说明监测站的作用，应填入含有“（打算）用来”意义的动词，因此本题 答案为K) intended 打算，想要。be intended to 意为“打算……，是用来……”。在备选动词中，能与to 搭配的只有K) intended 和N) restricted，而restricted 不符合句意，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 K (intended · v. 打算；想要；意指；vi. 有打算)：打算，想要详解：动词辨析题。空格前有are，空格后是to，因此该空很可能填入动词名词。",
+            "locate": "第 31 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 intended）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "L",
+          "analysis": "户外的详解：形容词辨析题。空格前是of，空格后是名词短语，因此该空很可能填入形容词。本句及下一句都在介绍这些监测站的作用，而且下一句提到这些监测站也能监测室内的空气情况，关键词是also，说明本句提到的是相对于室内的室外空气污染情况，因此本题 答案为L) outdoor 户外的。在备选形容词中，G)domestic 和N) restricted 不符合句意，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 L (outdoor · adj. 户外的；露天的；野外的（等于out-of-door）)：户外的详解：形容词辨析题。空格前是of，空格后是名词短语，因此该空很可能填入形容词。",
+            "locate": "第 32 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 outdoor）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "B",
+          "analysis": "合作详解：动词辨析题。空格前有has been，因此应填动词的现在分词或过去分词形式。本句意为“为了达到这个目的，Aclima 一直与谷歌的街景系统_______。”谷歌的街景系统可以实时显示街道情况，有助于Aclima 的监测站收集空气信息，由此可推断Aclima 在与谷歌合作，因此本题 答案为B) collaborating 合作。在备选动词中可以首先排除O) sum，而其他动词都不能与with 搭配，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 B (collaborating · v. )：合作详解：动词辨析题。空格前有has been，因此应填动词的现在分词或过去分词形式。",
+            "locate": "第 33 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 collaborating）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "I",
+          "analysis": "居民详解：名词辨析题。空格前有名词所有格the city’s，空格后是were，因此应填入名词复数形式。此处是说，旧金山的运输工人罢工使得该城市的______不得不使用私家车。由句意可知，运输工人罢工的话，人们无法利用公共交通工具出行，只能被迫开车。本空应填入含有“人们，居民”意义的名词，因此本题 答案为I) inhabitants 居民。在备选的复数名词中，D) consumers 也指人，但是“消费者”覆盖面不够广泛，inhabitants 更加符合句意。",
+          "analysisStructured": {
+            "conclusion": "选 I (inhabitants · n. 居民；居住者)：居民详解：名词辨析题。空格前有名词所有格the city’s，空格后是were，因此应填入名词复数形式。",
+            "locate": "第 34 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 inhabitants）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "E",
+          "analysis": "创造详解：动词辨析题。空格前是介词by，空格后是名词短语，因此该空很可能填入动词现在分词形式。本句意为“相反，‘骑行上班’效果明显，______污染低值。”本句与上一句形成对比，上一句提到运输工人罢工的时候人们都在开车出行，所以污染值高，而骑行上班会减少汽车的使用，因此污染值低。“cycle to work”产生了这样的效果，因此本空应填含有“产生、带来”含义的词，本题 答案为E) creating 创造。在备选动词中，现在分词有B) collaborating和E) creating，collaborating 是不及物动词，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 E (creating · v. 创造，创作；造成)：创造详解：动词辨析题。空格前是介词by，空格后是名词短语，因此该空很可能填入动词现在分词形式。",
+            "locate": "第 35 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：by + [副词] + 数字（数字前面填副词表“大约/将近”，如 nearly 40%）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "As Tourists Crowd Out Locals, Venice Faces 'Endangered' List",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "On a recent fall morning, a large crowd blocked the steps at one of Venice's main tourist sites, the Rialto Bridge. The Rialto Bridge is one of the four bridges spanning the Grand Canal. It is the oldest bridge across the canal, and was the dividing line between the districts of San Marco and San Polo. But on this day, there was a twist: it was filled with Venetians, not tourists.",
+          "zh": "最近一个秋天的早晨，一大群人堵住了威尼斯最主要的旅游景点之———里亚托桥——的台阶。里亚托桥是横跨大运河的四座桥梁之一。它是横跨大运河的最古老的桥梁，也是圣马可和圣保罗区之间的分界线。但是在这一天，事情却有一个意外转折：桥上挤满了威尼斯人，而不是游客。"
+        },
+        {
+          "label": "B",
+          "en": "\"People are cheering and holding their carts in the air,\" says Giovanni Giorgio, who helped organize the march with a grass-roots organization called Generazione '90. The carts he refers to are small shopping carts—the symbol of a true Venetian. \"It started as a joke,\" he says with a laugh. \"The idea was to put blades on the wheels! You know? Like Ben Hur. Precisely like that, you just go around and run people down.\"",
+          "zh": "“人们欢呼着，把手推车举到半空中，”乔凡尼·乔治说道。他与一个名为“90 一代”的草根组织一起帮助组织了这次游行。他所说的手推车是指小型购物车，这是真正的威尼斯人的象征。“一开始这只是一个玩笑，”他笑着说。“当时的想法是把刀片装在车轮上。你知道吗？像宾虚那样。就是像那样，你只需要出去转转，把人撞"
+        },
+        {
+          "label": "C",
+          "en": "Venice is one of the hottest tourist destinations in the world. But that's a problem. Up to 90,000 tourists crowd its streets and canals every day—far outnumbering the 55,000 permanent residents. The tourist increase is one key reason the city's population is down from 175,000 in the 1950s. The outnumbered Venetians have been steadily fleeing. And those who stick around are tired of living in a place where they can't even get to the market without swimming through a sea of picture-snapping tourists. Imagine, navigating through 50,000 people while on the way to school or to work.",
+          "zh": "威尼斯是世界上最热门的旅游目的地之一。但那就是一个问题。每天都有高达9 万的游客挤在威尼斯的街道和运河上——远远超过威尼斯5.5 万名永久居民的数量。游客人数的增长是导致该城市人口从20 世纪50年代的17.5 万人下降到目前人数的一个关键原因。被游客人数远远超过的威尼斯人正在不断的逃离。那些还留在这里的人去趟市场都要穿过一大片不停咔咔咔拍照的游客，他们已经厌烦了这样的生活。想象一下，在去学校或者上班的路上要穿过5 万人的人群是怎样的感觉。"
+        },
+        {
+          "label": "D",
+          "en": "Laura Chigi, a grandmother at the march, says the local and national governments have failed to do anything about the crowds for decades, because they're only interested in tourism—the primary industry in Venice, worth more than $3 billion in 2015. \"Venice is a cash cow,\" she says, \"and everyone wants a piece.\"",
+          "zh": "游行队伍中已经当了奶奶的劳拉·齐吉说，当地政府和国家政府几十年来一直没有对拥挤的游客采取任何措施，因为他们只对旅游业——威尼斯的主要产业——感兴趣。2015 年威尼斯旅游业价值超过30 亿美元。“威尼斯就是一棵摇钱树，”她说，“每个人都想要分一杯羹。”"
+        },
+        {
+          "label": "E",
+          "en": "Just beyond St. Mark's Square, a cruise ship passes, one of hundreds every year that appear over their medieval (中世纪的) surroundings. Their massive wake creates waves at the bottom of the sea, weakening the foundations of the centuries-old buildings themselves. \"Every time I see a cruise ship, I feel sad,\" Chigi says. \"You see the mud it drags; the destruction it leaves in its wake? That hurts the ancient wooden poles holding up the city underwater. One day we'll see Venice break down.\"",
+          "zh": "就在圣马克广场那边，一艘游轮经过，每年都有数百艘这样的游轮出现在这些中世纪建筑的周围。它们巨大的尾流在水底翻起波浪，导致这些具有数百年历史的建筑的根基松动。“每次一看见游轮，我就会觉得很难过，”齐吉说。“你看到它拖起的烂泥了吗？你看到紧随它而来的毁坏了吗？这对水下支撑着威尼斯城的古老木柱造成了损害。总有一天，我们将会看到威尼斯土崩瓦解。”"
+        },
+        {
+          "label": "F",
+          "en": "For a time, UNESCO, the cultural wing of the United Nations, seemed to agree. Two years ago, it put Italy on notice, saying the government was not protecting Venice. UNESCO considers the entire city a World Heritage Site, a great honor that means Venice, at the cultural level, belongs to all of the world's people. In 2014, UNESCO gave Italy two years to manage Venice's flourishing tourism or the city would be placed on another list—World Heritage In Danger, joining such sites as Aleppo and Palmyra, destroyed by the war in Syria.",
+          "zh": "有一段时间，联合国教科文组织——联合国的文化组织似乎也这样认为。两年前，它就曾警告意大利，指出意大利政府并没有保护威尼斯。联合国教科文组织将整个威尼斯城列为世界遗产地，这是一项极大的荣誉，意味着在文化层面，威尼斯属于世界上所有的人。2014 年，联合国教科文组织给了意大利两年的时间来管理威尼斯繁荣的旅游业，否则这个城市将被列入另一个名单——世界濒危遗产，加入被叙利亚战争摧毁的阿勒颇和巴尔米拉等遗址的行列。"
+        },
+        {
+          "label": "G",
+          "en": "Venice's deadline passed with barely a murmur (嘟哝) this summer, just as UNESCO was meeting in Istanbul. Only one representative, Jad Tabet from Lebanon, tried to raise the issue. \"For several years, the situation of heritage in Venice has been worsening, and it has now reached a dramatic situation,\" Tabet told UNESCO. \"We have to act quickly—there is not a moment to waste.\"",
+          "zh": "威尼斯的最后期限就在今年夏天毫无声息的过去了，那时联合国教科文组织正在伊斯坦布尔召开大会。只有来自黎巴嫩的一位代表佳德·塔贝特试图提出这个问题。“多年来，威尼斯的遗产状况一直在恶化，现在已经到了极度危险的境界，”塔贝特告诉联合国教科文组织。“我们必须采取行动；没有时间让我们浪费了。”"
+        },
+        {
+          "label": "H",
+          "en": "But UNESCO didn't even hold a vote. \"It's been postponed until 2017,\" says Anna Somers, the founder and CEO of The Art Newspaper and the former head of Venice in Peril, a group devoted to restoring Venetian art. She says the main reason the U.N. cultural organization didn't vote to declare Venice a World Heritage Site In Danger is because UNESCO has become \"intensely politicized. There would have been some back-room negotiations.\"",
+          "zh": "但是，联合国的教科文组织甚至都没有进行投票。“它已被推迟至2017 年，”安娜·萨默斯说。安娜·萨默斯是《艺术报》的创始人兼首席执行官，同时也是“危在旦夕的威尼斯“组织的前负责人，该组织致力于恢复威尼斯的艺术。她说，联合国的这一文化组织之所以没有投票宣布威尼斯成为世界濒危遗产地，主要原因是联合国教科文组织已经变得“极度政治化了。会有一些幕后谈判。”"
+        },
+        {
+          "label": "I",
+          "en": "Italy boasts more UNESCO World Heritage Sites than any other country in the world, granting it considerable power and influence within the organization. The former head of the UNESCO World Heritage Centre, which oversees heritage sites, is Francesco Bandarin, a Venetian who now serves as UNESCO's assistant director-general for culture.",
+          "zh": "意大利以拥有比世界上其他任何国家都多的联合国教科文组织世界遗产地而自豪，这也赋予了它在联合国教科文组织内相当大的权力和影响力。联合国教科文组织世界遗产中心负责监管遗产地，其前任负责人是威尼斯人弗朗西斯科·班德林，他现在担任联合国教科文组织文化助理总干事。"
+        },
+        {
+          "label": "J",
+          "en": "Earlier this year, Italy signed an accord with UNESCO to establish a task force of police art detectives and archaeologists (考古学家) to protect cultural heritage from natural disasters and terror groups, such as ISIS. The accord underlined Italy's global reputation as a good steward of art and culture.",
+          "zh": "今年早些时候，意大利与联合国教科文组织签署了一项正式协议，建议一个由警察艺术侦探和考古学家组成的工作组，以保护文化遗产免受自然灾害和诸如“伊斯兰国”等恐怖组织都破坏。该协议强调了意大利作为艺术和文化的良好保护者的全球声誉。"
+        },
+        {
+          "label": "K",
+          "en": "But adding Venice to the UNESCO endangered list—which is dominated by sites in developing and conflict-ridden countries—would be an international embarrassment, and could even hurt Italy's profitable tourism industry. The Italian Culture Ministry says it is unaware of any government efforts to pressure UNESCO. As for the organization itself, it declined a request for an interview.",
+          "zh": "但将威尼斯列入联合国教科文组织濒危名单——这一名单主要被发展中国家和冲突缠身的国家所占据——将会是一个国际尴尬局面，甚至可能会伤害意大利有利可图的旅游业。意大利文化部表示，它并未察觉政府试图向联合国教科文组织施加压力。至于联合国教科文组织本身，它拒绝了采访的要求。"
+        },
+        {
+          "label": "L",
+          "en": "The city's current mayor, Luigi Brugnaro, has ridiculed UNESCO and told it to mind its own business, while continuing to support the cruise ship industry, which employs 5,000 Venice residents.",
+          "zh": "该市现任市长路易吉·布鲁加洛嘲笑了联合国教科文组织，让它少管闲事，同时他继续支持雇用了5,000 名威尼斯人的游轮行业。"
+        },
+        {
+          "label": "M",
+          "en": "As for Venetians, they're beyond frustrated and hoping for a solution soon. \"It's a nightmare for me. Some situations are really difficult with tourists around,\" says Giorgio as he navigates around a swelling crowd at the Rialto Bridge. \"There are just so many of them. They never know where they are going, and do not walk in an orderly manner. Navigating the streets can be exhausting.\"",
+          "zh": "而对于威尼斯人来说，他们极度沮丧，希望很快能有解决方案。“这对我来说是一场噩梦。到处都是游客，有些局面真的很难，”乔治在里亚托桥上穿越人山人海时这样说道。“他们人真的是太多了。他们永远不知道他们要去哪里，也不会有条不紊地走路。在街道上穿行会让人感到筋疲力尽。”"
+        },
+        {
+          "label": "N",
+          "en": "Then it hits him: This crowd isn't made up of tourists. They're Venetians. Giorgio says he's never experienced the Rialto Bridge this way in all his 22 years. \"For once, we are the ones who are blocking the traffic,\" he says delightedly. \"It feels unreal. It feels like we're some form of endangered species. It's just nice. The feeling is just pure.\" But, he worries, if tourism isn't managed and his fellow locals continue to move to the mainland, his generation might be the last who can call themselves native Venetians.",
+          "zh": "接着他突然意识到：这个人群不是游客组成的。他们都是威尼斯人。乔治说22 年来他从未在里亚托桥上有过这样的经历。“这一次是我们正在堵塞交通，”他开心地说道。“这让人感到不真实。感觉我们就像是某种形式的濒危物种。这很好。这种感觉很纯粹。”但是，他也担心，如果旅游也得不到管控，他的威尼斯同乡们继续移居大陆，他们这一代人可能就是最后一代可以称自己为威尼斯人的人了。详解详析："
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "The passing cruise ships will undermine the foundations of the ancient buildings in Venice.",
+          "answer": "E",
+          "evidenceQuote": "Their massive wake creates waves at the bottom of the sea, weakening the foundations of the centuries-old buildings themselves.",
+          "analysis": "译文：穿行的游轮将会破坏威尼斯古建筑的根基。定位：由题干中的undermine、foundations和buildings 定位到文章E 段画线处。E) Just beyond St. Mark's Square, a cruise ship passes, one of hundreds every year that appear over their medieval (中世纪的) surroundings. Their详解：定位段第一句指出，就在圣马克广场那边，每年都有数百艘游轮出现在这些中世纪建筑的周围。第二句接着指出，这些游轮的巨大尾流在水底翻起波浪，导致这些具有数百年历史的建筑的根基松动。由此可见，穿行的游轮将会破坏威尼斯古建筑的根基，题干是对定位句地同意转述，故 答案为E。",
+          "analysisStructured": {
+            "conclusion": "选 E：译文：穿行的游轮将会破坏威尼斯古建筑的根基。定位：由题干中的undermine、foundations和buildings 定位到文章E 段画线处。",
+            "locate": "文章 E) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "The Italian government has just reached an agreement with UNESCO to take measures to protect its cultural heritage.",
+          "answer": "J",
+          "evidenceQuote": "Earlier this year, Italy signed an accord with UNESCO to establish a task force of police art detectives and archaeologists (考古学家) to protect cultural heritage from natural disasters and terror groups, such as ISIS.",
+          "analysis": "译文：意大利政府最近刚刚与联合国教科文组织达成协议，将采取措施保护期文化遗产。定位：由题干中的Italian、UNESCO、protect 和cultural heritage定位到文章J 段画线处。J) Earlier this year, Italy signed an accord withand archaeologists ( 考古学家) to protect cultural详解：文章J 段第一句提到，今年早些时候，意大利与联合国教科文组织签署了一项正式协议，建立一个由警察艺术侦探和考古学家组成的工作组，以保护文化遗产免受自然灾害和诸如“伊斯兰国”等恐怖组织的破坏。题干中的reached an agreement 对应原文中的signed an accord；题干中的take measures to protect its cultural heritage 对应原文中的establish a task force…to protect cultural heritage，故 答案为J。",
+          "analysisStructured": {
+            "conclusion": "选 J：译文：意大利政府最近刚刚与联合国教科文组织达成协议，将采取措施保护期文化遗产。定位：由题干中的Italian、UNESCO、protect 和cultural heritage定位到文章J 段画线处。",
+            "locate": "文章 J) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "signed an accord",
+                "target": "reached an agreement",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "The heritage situation in Venice has been deteriorating in the past few years.",
+          "answer": "G",
+          "evidenceQuote": "\"For several years, the situation of heritage in Venice has been worsening, and it has now reached a dramatic situation,\" Tabet told UNESCO.",
+          "analysis": "译文：在过去几年里，威尼斯的遗产状况一直在恶化。定位：由题干中的heritage situation in Venice 和in the past few years 定位到文章G 段画线处。G) Venice's deadline passed with barely a murmur (嘟哝) this详解：文章G 段第三句引用了联合国教科文组织代表佳德·塔贝特的话：多年来，威尼斯的遗产状况一直在恶化，现在已经到了极度危险的境地。题干中的The heritage situation in Venice 对应原文中的the situation of heritage in Venice;题干中的has been deteriorating 对应原文中的has been worsening;题干中的in the past few years 对应原文中的For several years，故本题 答案为G。",
+          "analysisStructured": {
+            "conclusion": "选 G：译文：在过去几年里，威尼斯的遗产状况一直在恶化。定位：由题干中的heritage situation in Venice 和in the past few years 定位到文章G 段画线处。",
+            "locate": "文章 G) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "the situation of heritage in Venice",
+                "target": "The heritage situation in Venice",
+                "note": "同义替换"
+              },
+              {
+                "source": "has been worsening",
+                "target": "has been deteriorating",
+                "note": "同义替换"
+              },
+              {
+                "source": "For several years",
+                "target": "in the past few years",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "The decrease in the number of permanent residents in Venice is mainly due to the increase of tourists.",
+          "answer": "C",
+          "evidenceQuote": "Up to 90,000 tourists crowd its streets and canals every day—far outnumbering the 55,000 permanent residents.",
+          "analysis": "译文：威尼斯永久居民人数的减少主要是由于游客的增加。定位：由题干中的permanent residents和the increase of tourists 定位到文章C段画线处。C) Venice is one of the hottest tourist destinations in the world. But that's详解：定位句提到，每天都有高达9 万的游客挤在威尼斯的街道和运河上——远远超过威尼斯5.5 万名永久居民的数量。游客人数的增长是导致该城市人口从20 世纪50 年代的17.5 万人下降到目前人数的一个关键原因。题干是对这两句的概括归纳，故 答案为C。",
+          "analysisStructured": {
+            "conclusion": "选 C：译文：威尼斯永久居民人数的减少主要是由于游客的增加。定位：由题干中的permanent residents和the increase of tourists 定位到文章C段画线处。",
+            "locate": "文章 C) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "If tourism gets out of control, native Venetians may desert the city altogether one day.",
+          "answer": "N",
+          "evidenceQuote": "The feeling is just pure.\" But, he worries, if tourism isn't managed and his fellow locals continue to move to the mainland, his generation might be the last who can call themselves native Venetians.",
+          "analysis": "译文：如果旅游业失控，威尼斯当地人终有一天可能会全部离开这座城市。定位：由题干中的tourism 和native Venetians 定位到文章N 段画线处。N) Then it hits him: This crowd isn't made up of tourists. They're Venetians.详解：定位段最后一句提到乔治的担心：如果旅游业得不到管控，他的威尼斯同乡们继续移居大陆，他们这一代人可能就是最后一代可以称自己为威尼斯人的人了。换句话说，如果旅游业失控，威尼斯当地人终有一天可能会全部离开这座城市，故 答案为N。",
+          "analysisStructured": {
+            "conclusion": "选 N：译文：如果旅游业失控，威尼斯当地人终有一天可能会全部离开这座城市。定位：由题干中的tourism 和native Venetians 定位到文章N 段画线处。",
+            "locate": "文章 N) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "UNESCO urged the Italian government to undertake its responsibility to protect Venice.",
+          "answer": "F",
+          "evidenceQuote": "Two years ago, it put Italy on notice, saying the government was not protecting Venice.",
+          "analysis": "译文：联合国教科文组织敦促意大利政府承担保护威尼斯的责任。定位：由题干中的UNESCO、The Italian government 和protect Venice 定位到文章F段画线处。F) For a time UNESCO the cultural wing of the United Nations,详解：定位段第二句提到，两年前，联合国教科文组织警告意大利，指出意大利政府并没有保护威尼斯；接着第四句又指出2014 年，联合国教科文组织给了意大利两年的时间来管理威尼斯繁荣的旅游业，否则这个城市将被列入世界濒危遗产名单。换句话说，联合国教科文组织在敦促意大利政府保护威尼斯，如果做不到，会采取惩罚措施。题干是对定位句的概括归纳，故 答案为F。",
+          "analysisStructured": {
+            "conclusion": "选 F：译文：联合国教科文组织敦促意大利政府承担保护威尼斯的责任。定位：由题干中的UNESCO、The Italian government 和protect Venice 定位到文章F段画线处。",
+            "locate": "文章 F) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "The participants in the Venetian march used shopping carts to show they were 100% local residents.",
+          "answer": "B",
+          "evidenceQuote": "The carts he refers to are small shopping carts—the symbol of a true Venetian.",
+          "analysis": "译文：威尼斯人游行的参与者使用购物车证明他们是100%的当地人。定位：由题干中的march 和shopping carts 定位到文章B 段画线处。B) \"People are cheering and holding their carts in the air,\" says详解：定位段首句引用乔凡尼·乔治的话，介绍了游行的情况：人们欢呼着，把手推车举到半空中。第二句接着指出，乔治所说的手推车是小型购物车，这是真正的威尼斯人的象征。题干中的100% local residents 对应原文中的a true Venetian，故本题 答案为B。",
+          "analysisStructured": {
+            "conclusion": "选 B：译文：威尼斯人游行的参与者使用购物车证明他们是100%的当地人。定位：由题干中的march 和shopping carts 定位到文章B 段画线处。",
+            "locate": "文章 B) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "a true Venetian",
+                "target": "local residents",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "Ignoring UNESCO's warning, the mayor of Venice maintains his support of the city's tourism industry.",
+          "answer": "L",
+          "evidenceQuote": "The city's current mayor, Luigi Brugnaro, has ridiculed UNESCO and told it to mind its own business, while continuing to support the cruise ship industry, which employs 5,000 Venice residents.",
+          "analysis": "译文：无视联合国教科文组织的警告，威尼斯市长继续支持该市的旅游业。定位：由题干中的mayor、support 和industry 定位到文章L 段画线详解：定位段提到，威尼斯市现任市长路易吉·布鲁加洛嘲笑了联合国教科文组织，让它少管闲事，同时他继续支持雇佣了5，000 名威尼斯人的游轮行业。题干中的maintains his support of the city's tourism industry 与原文中的continuing to support the cruise ship industry 意思相近，题干是对原文的概括归纳，故本题 答案为L。",
+          "analysisStructured": {
+            "conclusion": "选 L：译文：无视联合国教科文组织的警告，威尼斯市长继续支持该市的旅游业。",
+            "locate": "文章 L) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "One woman says that for decades the Italian government and local authorities have only focused on the revenues from tourism.",
+          "answer": "D",
+          "evidenceQuote": "Laura Chigi, a grandmother at the march, says the local and national governments have failed to do anything about the crowds for decades, because they're only interested in tourism—the primary industry in Venice, worth more than $3 billion in 2015.",
+          "analysis": "译文：一位女士说，几十年来，意大利政府和地方当局只关注旅游收入。定位：由题干中的government and local authorities 和tourism 定位到文章D 段画线处。D) Laura Chigi a grandmother at the march says the local and详解：定位句提到，劳拉·齐吉说，当地政府和国家政府几十年来一直没有对拥挤的游客群采取任何措施，只对旅游业感兴趣，2015 年威尼斯旅游业价值超过30 亿美元。换句话说，意大利政府和地方当局只关注旅游收入，题干中的only focused on the revenues from tourism 是对原文中的only interested in tourism的同义转述，故本题 答案为D。",
+          "analysisStructured": {
+            "conclusion": "选 D：译文：一位女士说，几十年来，意大利政府和地方当局只关注旅游收入。定位：由题干中的government and local authorities 和tourism 定位到文章D 段画线处。",
+            "locate": "文章 D) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "UNESCO has not yet decided to put Venice on the list of World Heritage Sites In Danger.",
+          "answer": "H",
+          "evidenceQuote": "She says the main reason the U.N. cultural organization didn't vote to declare Venice a World Heritage Site In Danger is because UNESCO has become \"intensely politicized.",
+          "analysis": "译文：联合国教科文组织尚未决定是否将威尼斯列入世界濒危遗产名录。定位：由题干中的UNESCO、has not yet decided和World Heritage Sites In Danger 定位到文章H 段画线处。H) But UNESCO didn't even hold a vote. \"It's been postponed until详解：定位段第三句提到，安娜·萨默斯说，联合国的这一文化组织之所以没有投票宣布威尼斯成为世界濒危遗产地，主要原因是联合国教科文组织已经变得“极度政治化了”。换句话说，联合国教科文组织还没有决定是否将威尼斯列入世界濒危遗产名录，题干是对定位句的概括归纳，故本题的 答案为H。",
+          "analysisStructured": {
+            "conclusion": "选 H：译文：联合国教科文组织尚未决定是否将威尼斯列入世界濒危遗产名录。定位：由题干中的UNESCO、has not yet decided和World Heritage Sites In Danger 定位到文章H 段画线处。",
+            "locate": "文章 H) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "Living in an urban area with green spaces has a long-lasting positive impact on people's mental well-being, a study has suggested. UK researchers found moving to a green space had a sustained positive effect, unlike pay rises or promotions, which only provided a short-term boost. Co-author Mathew White, from the University of Exeter, UK, explained that the study showed people living in greener urban areas were displaying fewer signs of depression or anxiety. \"There could be a number of reasons,\" he said, \"for example, people do many things to make themselves happier: they strive for promotion or pay rises, or they get married. But the trouble with those things is that within six months to a year, people are back to their original baseline levels of well-being. So, these things are not sustainable; they don't make us happy in the long term. We found that for some lottery (彩票) winners who had won more than ￡500,000 the positive effect was definitely there, but after six months to a year, they were back to the baseline.\"",
+            "Dr. White said his team wanted to see whether living in greener urban areas had a lasting positive effect on people's sense of well-being or whether the effect also disappeared after a period of time. To do this, the team used data from the British Household Panel Survey compiled by the University of Essex.",
+            "Explaining what the data revealed, he said: \"What you see is that even after three years, mental health is still better, which is unlike many other things that we think will make us happy.\" He observed that people living in green spaces were less stressed, and less stressed people made more sensible decisions and communicated better.",
+            "With a growing body of evidence establishing a link between urban green spaces and a positive impact on human well-being, Dr. White said, \"There's growing interest among public policy officials, but the trouble is who funds it. What we really need at a policy level is to decide where the money will come from to help support good quality local green spaces.\""
+          ],
+          "paragraphsZh": [
+            "一项研究表明，在城市中，居住在有绿色空间的地方会对人们的心理健康产生持久的积极影响。英国研究人员发现，不同于升职、加薪那样只会让人们得到短期的激励，搬到绿色空间居住会给人们带来持续的积极影响。来自英国埃克塞特大学的合著者马修·怀特解释说，这项研究表明，生活在绿色更好的城市地区的人们表现出的抑郁或焦虑迹象较少。“其原因可能有很多，”他说，“比如，人们为了让自己更快乐，会做很多事情：他们会争取晋升或加薪，或者结婚。但问题是，在六个月到一年的时间内，人们的幸福水平又会恢复到最初的基准状态。因此，这些事情不具有可持续性；从长远来看，这些事情并不会让我们快乐。我们发现，对于那些中了50 多万英镑的彩票得主，这种积极的影响确实是存在的，但六个月到一年时间以后，他们又会回到基准状态。”",
+            "怀特博士说，他的研究小组想知道生活在绿化更好的城市地区是否会对人们的幸福感产生持久的积极影响以及这种积极影响是否在一段时间以后也会消失。为了做到这一点，该研究小组使用了埃塞克斯大学编制的“英国家庭小组调查”中的数据。",
+            "在解释数据所揭示的内容时，他说：“你所看到的是，即使在三年后，人们的心理健康仍然更好，这不同于许多我们认为会让自己快乐的事情。”他评论道，生活在绿色空间的人们压力更小，而压力小的人会做出更明智的决定，且与人交流也会更顺畅。",
+            "越来越多的证据表明，城市绿色空间与其对人类的幸福的积极影响之间存在联系，怀特博士说：“公共政策官员对此兴趣越来越浓厚，但问题是谁来提供资金。在政策层面上，我们真正需要做的决定是从哪里获得资金来支持高质量的当地绿色空间。”"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "According to one study, what do green spaces do to people?",
+              "options": {
+                "A": "Improve their work efficiency.",
+                "B": "Add to their sustained happiness.",
+                "C": "Help them build a positive attitude towards life.",
+                "D": "Lessen their concerns about material well-being."
+              },
+              "answer": "B",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的study 和green spaces 定位到首段第一句：Living in an urban area with green spaces has a long-lasting positive impact on people's mental well-being, a study has suggested.【精析】判断推理题。文章首段第一句指出，一项研究表明，在城市，居住在有绿色空间的地方会对人们的心理健康产生持久的积极影响。由此可知，绿色空间会增加入们的持续幸福感，故 答案为B。【避错】A)“提高他们的工作效率”，原文并未提及相关信息，故排除；C)“帮助他们建立积极的人生态度”，首段第三句提到，生活在绿化更好的城市地区的人们表现出抑郁或焦虑迹象较少，而非帮助他们建立积极的人生态度，本选项为过度推理，故排除；D)“减少他们对物质生活水平的忧虑”，首段第一句提到，居住在有绿色空间的地方会对人们的心理健康产生持久的积极影响，而非减少他们对物质生活水平的忧虑，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：判断推理题。文章首段第一句指出，一项研究表明，在城市，居住在有绿色空间的地方会对人们的心理健康产生持久的积极影响。",
+                "locate": "由题干中的study 和green spaces 定位到首段第一句：Living in an urban area with green spaces has a long-lasting positive impact on people's mental well-being, a study has suggested.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "A)“提高他们的工作效率”，原文并未提及相关信息，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "C)“帮助他们建立积极的人生态度”，首段第三句提到，生活在绿化更好的城市地区的人们表现出抑郁或焦虑迹象较少，而非帮助他们建立积极的人生态度，本选项为过度推理，故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "D)“减少他们对物质生活水平的忧虑”，首段第一句提到，居住在有绿色空间的地方会对人们的心理健康产生持久的积极影响，而非减少他们对物质生活水平的忧虑，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What does Dr. White say people usually do to make themselves happier?",
+              "options": {
+                "A": "Earn more money.",
+                "B": "Settle in an urban area.",
+                "C": "Gain fame and popularity.",
+                "D": "Live in a green environment."
+              },
+              "answer": "A",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的Dr. White 和make themselves happier 定位到首段第四句：\"There could be a number of reasons,\"he said, \"for example people do many things to make themselves happier: they strive for promotion or pay rises or they get married…”【精析】事实细节题。文章首段第四句提到，怀特博士认为人们为了让自己更快乐，会做很多事情：他们会争取晋升或加薪，或者结婚。由此可知，人们为了让自己更快乐，经常会去赚更多的钱，故 答案为A。【避错】B)“在城市定居”和C)“赢得名誉和声望”，文中并没有提到，故均排除；D)“生活在绿色环境中”，并非人们的常规做法，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：事实细节题。文章首段第四句提到，怀特博士认为人们为了让自己更快乐，会做很多事情：他们会争取晋升或加薪，或者结婚。",
+                "locate": "由题干中的Dr. White 和make themselves happier 定位到首段第四句：\"There could be a number of reasons,\"he said, \"for example people do many things to make themselves happier: they strive for promotion or pay rises or they get married…”",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "B)“在城市定居”和C)“赢得名誉和声望”，文中并没有提到，故均排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "D)“生活在绿色环境中”，并非人们的常规做法，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What does Dr. White try to find out about living in a greener urban area?",
+              "options": {
+                "A": "How it affects different people.",
+                "B": "How strong its positive effect is.",
+                "C": "How long its positive effect lasts.",
+                "D": "How it benefits people physically."
+              },
+              "answer": "C",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的find out 和living in a greener urban area 定位到第二段第一句：Dr. White said his team wanted tosee whether living in greener urban areas had a lasting positive effect on people's sense of well-being or whether the effect also disappeared after a period of time.【精析】事实细节题。文章第二段第一句指出，怀特博士说，他的研究小组想知道生活在绿化更好的城市地区是否会对人们的幸福感产生持久的积极影响以及这种积极影响是否在一段时间以后也会消失。由此可知，怀特博士想发现生活在绿化更好的城市地区对人们有多长时间的积极影响，故 答案为C。【避错】A)“它是如何影响不同人群的”，原文并未提及，故排除；B)“其积极影响会有多大”，定位句指出，怀特博士想研究的是这种积极影响是否在一段时间以后会消失，即想知道这种影响的持续时长，而非强度，故排除；D)“它是如何使人类的身体受益的”，原文未提及，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：事实细节题。文章第二段第一句指出，怀特博士说，他的研究小组想知道生活在绿化更好的城市地区是否会对人们的幸福感产生持久的积极影响以及这种积极影响是否在一段时间以后也会消失。",
+                "locate": "由题干中的find out 和living in a greener urban area 定位到第二段第一句：Dr. White said his team wanted tosee whether living in greener urban areas had a lasting positive effect on people's sense of well-being or whether the effect also disappeared after a period of time.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "A)“它是如何影响不同人群的”，原文并未提及，故排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "B)“其积极影响会有多大”，定位句指出，怀特博士想研究的是这种积极影响是否在一段时间以后会消失，即想知道这种影响的持续时长，而非强度，故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "D)“它是如何使人类的身体受益的”，原文未提及，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What did Dr. White's research reveal about people living in a green environment?",
+              "options": {
+                "A": "Their stress was more apparent than real.",
+                "B": "Their decisions required less deliberation.",
+                "C": "Their memories were greatly strengthened.",
+                "D": "Their communication with others improved."
+              },
+              "answer": "D",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的Dr. White's research 和reveal 定位到第三段：Explaining what the data revealed he said: \"What You see is that even after three years, mental health is still better, which is unlike many other things that we think will make us happy.\" He observed that people living in green spaces were less stressed, and less stressed people made more sensible decisions and communicated better.【精析】事实细节题。第三段第二句提到，他评论道。生活在绿色空间的人们压力更小，而压力小的人经常会做出更明智的决定，且与人交流也会更顺畅。由此可知，生活在绿色环境中，可以改善与他人的沟通，故 答案为D)。【避错】A)“他们的压力比实际的更明显”，定位句指出生活在绿色空间的人们压力会更小，该项与原文表述不一致，故排除；B)“他们做决定不需要深思熟虑”，定位句指出，生活在绿色空间的人们因为压力小，所以经常会做出更明智的决定，而非做决定不需要深思熟虑，本选项表述与定位句不一致，故排除；C)“他们的记忆力得到极大的加强”，原文并未提及，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：事实细节题。第三段第二句提到，他评论道。",
+                "locate": "由题干中的Dr. White's research 和reveal 定位到第三段：Explaining what the data revealed he said: \"What You see is that even after three years, mental health is still better, which is unlike many other things that we think will make us happy.\" He observed that people living in green spaces were less stressed, and less stressed people made more sensible decisions and communicated better.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "A)“他们的压力比实际的更明显”，定位句指出生活在绿色空间的人们压力会更小，该项与原文表述不一致，故排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "B)“他们做决定不需要深思熟虑”，定位句指出，生活在绿色空间的人们因为压力小，所以经常会做出更明智的决定，而非做决定不需要深思熟虑，本选项表述与定位句不一致，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "C)“他们的记忆力得到极大的加强”，原文并未提及，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 50,
+              "stem": "According to Dr. White, what should the government do to build more green spaces in cities?",
+              "options": {
+                "A": "Find financial support.",
+                "B": "Improve urban planning.",
+                "C": "Involve local residents in the effort.",
+                "D": "Raise public awareness of the issue."
+              },
+              "answer": "A",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的the government 和build 定位到最后一段最后一句：What we really need at a policy level is to decide where the money will come from to help support good quality local green spaces.【精析】推理判断题。最后一段最后一句提到，在政策层面上，我们真正需要做的决定是从哪里获得资金来支持高质量的当地绿色空间。由此可知，政府应找到资金来支持绿色空间的构建，故 答案为A)。【避错】B)“改善城市规划”、C)“让当地居民一起努力”和D)“提高公众对于此问题的意识”文中均没有提及，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：最后一段最后一句提到，在政策层面上，我们真正需要做的决定是从哪里获得资金来支持高质量的当地绿色空间。由此可知，政府应找到资金来支持绿色空间的构建，故 答案为A)。",
+                "locate": "由题干中的the government 和build 定位到最后一段最后一句：What we really need at a policy level is to decide where the money will come from to help support good quality local green spaces.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "B)“改善城市规划”、C)“让当地居民一起努力”和D)“提高公众对于此问题的意识”文中均没有提及，故排除"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "You probably know about the Titanic, but it was actually just one of three state-of-the-art (先进的) ocean ships back in the day. The Olympic class ships were built by the Harland &amp; Wolff ship makers in Northern Ireland for the White Star Line company. The Olympic class included the Olympic, the Britannic and the Titanic. What you may not know is that the Titanic wasn't even the flagship of this class. All in all, the Olympic class ships were marvels of sea engineering, but they seemed cursed to suffer disastrous fates.",
+            "The Olympic launched first in 1910, followed by the Titanic in 1911, and lastly the Britannic in 1914. The ships had nine decks, and White Star Line decided to focus on making them the most luxurious ships on the water.",
+            "Stretching 269.13 meters, the Olympic class ships were wonders of naval technology, and everyone thought that they would continue to be so for quite some time. However, all suffered terrible accidents on the open seas. The Olympic got wrecked before the Titanic did, but it was the only one to survive and maintain a successful career of 24 years. The Titanic was the first to sink after famously hitting a huge iceberg in 1912. Following this disaster, the Britannic hit a naval mine in 1916 and subsequently sank as well.",
+            "Each ship was coal-powered by several boilers constantly kept running by exhausted crews below deck. Most recognizable of the ship designs are the ship's smoke stacks, but the fourth stack was actually just artistic in nature and served no functional purpose. While two of these ships sank, they were all designed with double hulls (船体) believed to make them \"unsinkable\", perhaps a mistaken idea that led to the Titanic's and the Britannic's tragic end.",
+            "The Olympic suffered two crashes with other ships and went on to serve as a hospital ship and troop transport in World War I. Eventually, she was taken out of service in 1935, ending the era of the luxurious Olympic class ocean liners."
+          ],
+          "paragraphsZh": [
+            "你可能听说过泰坦尼克号，但实际上它只是当时最先进的三艘海轮之一。奥林匹克级邮轮是北爱尔兰的哈兰德与沃尔夫船厂为英国白星航运公司建造的。该级别的邮轮共有三艘，分别是奥林匹克号、不列颠号和泰坦尼克号。你可能不知道的是，泰坦尼克号甚至不是奥林匹克级邮轮的旗舰。总而言之，奥林匹克级邮轮是海上工程的奇迹，但他们似乎注定要遭受灾难性的命运。",
+            "奥林匹克号于1910 年首次起航，泰坦尼克号也于1911 年第一次下水，最后不列颠号于1914 年起航。这些邮轮共有九层甲板，白星航运公司决定把重点放在将它们打造成水上最豪华的船只。",
+            "奥林匹克级邮轮长达269.13 米，是舰船技术的奇迹，每个人都认为在很长时间内，这些轮船都会保持这个桂冠。然而，这些豪华邮轮都在公海上遭遇了可怕的事故。在泰坦尼克号沉没之前，奥林匹克号就曾失事，但只有奥林匹克号幸存下来并持续航行了24 年成功的航运生涯。1912 年，众所周知，泰坦尼克号撞上了一座巨大的冰山，成为第一艘沉没的奥林匹克级邮轮。这场灾难之后，不列颠号于1916 年触雷沉没。",
+            "每艘船都有几台锅炉燃煤已产生动力，这些锅炉由甲板下面精疲力竭的船员持续运转。最容易辨认的船型设计是船上的烟囱，但实际上第四个烟囱本质上只有具有艺术价值，没有任何实际功能。虽然这两艘船只沉没了，但它们都是双船体设计，据说这种设计可令船只“永不沉没”，也许正是这个错误的想法导致了泰坦尼克号和不列颠号的悲剧结局。",
+            "在第一次世界大战中，奥林匹克号与其他船只发生了两次碰撞，后来又负责医疗和军队的运输。奥林匹克号最终于1935 年退役，结束了豪华的奥林匹克级远洋客轮时代。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What does the passage say about the three Olympic class ships?",
+              "options": {
+                "A": "They performed marvellously on the sea.",
+                "B": "They could all break the ice in their way.",
+                "C": "They all experienced terrible misfortunes.",
+                "D": "They were models of modern engineering."
+              },
+              "answer": "C",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的three Olympic class ships 定位到第一段最后一句：All in all, the Olympic class ships were marvels of sea engineering, but they seemed cursed to suffer disastrous fates.【精析】事实细节题。第一段最后一句指出，总而言之，奥林匹克级邮轮是海上工程的奇迹，但他们似乎注定要遭受灾难性的命运。由此可知，三艘奥林匹克级邮轮都遭受了可怕的灾难，故 答案为C。【避错】A)“它们在海上表现非凡”，本选项是对定位句中的marvels 所设的干扰项，定位句指出，奥林匹克级邮轮是海上工程的奇迹，但似乎注定要遭受灾难性的命运，由此可知它们的表现并不好，故排除；B)“它们都可以撞碎前进道路上的冰”，本文第三段倒数第二句指出，1912 年，泰坦尼克号撞上了一座巨大的冰山，成为第一艘沉没的奥林匹克级邮轮，由此可知，它们并非不怕冰山，故排除；D)“它们曾是现代工程的典范”，文章第一段最后一句指出，奥林匹克级邮轮是海上工程的奇迹，而非现代工程的典范，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：事实细节题。第一段最后一句指出，总而言之，奥林匹克级邮轮是海上工程的奇迹，但他们似乎注定要遭受灾难性的命运。",
+                "locate": "由题干中的three Olympic class ships 定位到第一段最后一句：All in all, the Olympic class ships were marvels of sea engineering, but they seemed cursed to suffer disastrous fates.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "A)“它们在海上表现非凡”，本选项是对定位句中的marvels 所设的干扰项，定位句指出，奥林匹克级邮轮是海上工程的奇迹，但似乎注定要遭受灾难性的命运，由此可知它们的表现并不好，故排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "B)“它们都可以撞碎前进道路上的冰”，本文第三段倒数第二句指出，1912 年，泰坦尼克号撞上了一座巨大的冰山，成为第一艘沉没的奥林匹克级邮轮，由此可知，它们并非不怕冰山，故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "D)“它们曾是现代工程的典范”，文章第一段最后一句指出，奥林匹克级邮轮是海上工程的奇迹，而非现代工程的典范，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What did White Star Line have in mind when it purchased the three ships?",
+              "options": {
+                "A": "Their capacity of sailing across all waters.",
+                "B": "The utmost comfort passengers could enjoy.",
+                "C": "Their ability to survive disasters of any kind.",
+                "D": "The long voyages they were able to undertake."
+              },
+              "answer": "B",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的White Star Line 和purchased 定位到第二段第二句：The ships had nine decks, and White Star Line decided to focus on making them the most luxurious ships on the water.【精析】事实细节题。文章第二段第二句指出，白星航运公司决定把重点放在将它们打造成水上最豪华的船只。由此可知，白星航运公司在购买这三艘邮轮时，想让顾客体验到最舒适的享受，故 答案为B。【避错】A)“它们可在各种水域中行驶的能力”，C)“它们可以抵御各种灾难的能力”和D)“它们可以进行长途航行”，原文均未提及，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：事实细节题。文章第二段第二句指出，白星航运公司决定把重点放在将它们打造成水上最豪华的船只。",
+                "locate": "由题干中的White Star Line 和purchased 定位到第二段第二句：The ships had nine decks, and White Star Line decided to focus on making them the most luxurious ships on the water.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "A)“它们可在各种水域中行驶的能力”，C)“它们可以抵御各种灾难的能力”和D)“它们可以进行长途航行”，原文均未提及，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What is said about the fourth stack of the ships?",
+              "options": {
+                "A": "It was a mere piece of decoration.",
+                "B": "It was the work of a famous artist.",
+                "C": "It was designed to let out extra smoke.",
+                "D": "It was easily identifiable from afar."
+              },
+              "answer": "A",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的the fourth stack of the ships 定位到第四段第二句：Most recognizable of the ship designs are The ships smoke stacks, but the fourth stack was actually just artistic in nature and served no functional purpose.【精析】事实细节题。第四段第二句提到，最容易辨认的船型设计是船上的烟囱，但实际上第四个烟囱本质上只具有艺术价值，没有任何实际功能。由此可知，第四个烟囱只是一个装饰品，故 答案为A。【避错】D)“它是一名著名艺术家的作品”，原文并未提及，故排除；C)“该设计旨在排出额外的烟”，定位句指出，该设计没有任何实际功能，本选项与原文表述不一致，故排除；D)“从远处就可以很容易地辨认出它来”，原文并未提及，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：事实细节题。第四段第二句提到，最容易辨认的船型设计是船上的烟囱，但实际上第四个烟囱本质上只具有艺术价值，没有任何实际功能。",
+                "locate": "由题干中的the fourth stack of the ships 定位到第四段第二句：Most recognizable of the ship designs are The ships smoke stacks, but the fourth stack was actually just artistic in nature and served no functional purpose.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "C)“该设计旨在排出额外的烟”，定位句指出，该设计没有任何实际功能，本选项与原文表述不一致，故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "D)“它是一名著名艺术家的作品”，原文并未提及，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What might have led to the tragic end of the Titanic and the Britannic?",
+              "options": {
+                "A": "Their unscientific designs.",
+                "B": "Their captains' misjudgment.",
+                "C": "The assumption that they were built with the latest technology.",
+                "D": "The belief that they could never sink with a double-layer body."
+              },
+              "answer": "D",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的the tragic end of the Titanic and the Britannic 定位到第四段第三句：While two of these ships sank, they were all designed with double hulls (船体) believed to make them \"unsinkable\", perhaps a mistaken idea that ledto the Titanic's and the Britannic's tragic end.【精析】事实细节题。第四段第三句指出，这两艘轮船都是双船体设计，据说这种设计可令船只“永不沉没”，也许正是这个错误的想法导致了泰坦尼克号和不列颠号的悲剧结局。由此可知，泰坦尼克号和不列颠号的悲剧有可能是因为“双船体设计”可以令船永不沉没的想法，故 答案为D。【避错】A)“它们的设计不科学”和B)“船长判断失误”，原文并未提及，故排除；C)“它们是用最新的技术建造而成的假象”与定位句表述不一致，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：事实细节题。第四段第三句指出，这两艘轮船都是双船体设计，据说这种设计可令船只“永不沉没”，也许正是这个错误的想法导致了泰坦尼克号和不列颠号的悲剧结局。",
+                "locate": "由题干中的the tragic end of the Titanic and the Britannic 定位到第四段第三句：While two of these ships sank, they were all designed with double hulls (船体) believed to make them \"unsinkable\", perhaps a mistaken idea that ledto the Titanic's and the Britannic's tragic end.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "A)“它们的设计不科学”和B)“船长判断失误”，原文并未提及，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "C)“它们是用最新的技术建造而成的假象”与定位句表述不一致，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What happened to the ship Olympic in the end?",
+              "options": {
+                "A": "She was used to carry troops.",
+                "B": "She was sunk in World War I.",
+                "C": "She was converted into a hospital ship.",
+                "D": "She was retired after her naval service."
+              },
+              "answer": "D",
+              "evidencePara": 5,
+              "analysis": "【定位】由题干中的the ship Olympic in the end 定位到文章最后一段最后一句：Eventually, she was taken out of service in 1935, ending the era of the luxurious Olympic class ocean liners.【精析】事实细节题。最后一段最后一句提到，奥林匹克号最终于1935 年退役，结束了豪华的奥林匹克级远洋客轮时代。由此可知，奥林匹克号在海军服役后，于1935 年退役了，故 答案为D。【避错】A)“它被用来运输军队”，这是奥林匹克号之前的用途，并非最终结局，故排除；B)“它在第一次世界大战中沉没了”，文章最后一段第一句指出，在第一次世界大战中，奥林匹克号与其他船只发生了两次碰撞，但并没有沉没，故排除；C)“它被改成了一艘医用船”，文章最后一段第一句指出，奥林匹克号曾负责医疗和军队的运输，这是奥林匹克号之前的用途，并非最终结局，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：事实细节题。最后一段最后一句提到，奥林匹克号最终于1935 年退役，结束了豪华的奥林匹克级远洋客轮时代。",
+                "locate": "由题干中的the ship Olympic in the end 定位到文章最后一段最后一句：Eventually, she was taken out of service in 1935, ending the era of the luxurious Olympic class ocean liners.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "A)“它被用来运输军队”，这是奥林匹克号之前的用途，并非最终结局，故排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "B)“它在第一次世界大战中沉没了”，文章最后一段第一句指出，在第一次世界大战中，奥林匹克号与其他船只发生了两次碰撞，但并没有沉没，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "C)“它被改成了一艘医用船”，文章最后一段第一句指出，奥林匹克号曾负责医疗和军队的运输，这是奥林匹克号之前的用途，并非最终结局，故排除"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "公交车曾是中国人出行的主要交通工具。近年来，由于私家车数量不断增多，城市的交通问题越来越严重。许多城市为了鼓励更多人乘坐公交车出行，一直在努力改善公交车的服务质量。车辆的设施不断更新，车速也有了显著提高。然而，公交车的票价却依然相当低廉。现在，在大多数城市，许多当地老年市民都可以免费乘坐公交车。",
+    "referenceEn": "Buses used to be the main means of transportation for the Chinese people. In recent years, with the number of private cars increasing, cities have been facing increasingly severe traffic problems. To encourage more people to travel by bus, many cities have been making efforts to improve their bus service quality. Bus facilities have been continuously renovated, and the bus speed has also increased dramatically. However, the prices of buses are still quite cheap. Noe, in most cities, many local elderly citizens can take a bus for free.",
+    "keyPhrases": [
+      "主要交通工具 the main/major means of transportation",
+      "私家车数量 the number of private cars",
+      "交通问题 traffic problems",
+      "乘坐公交车出行 travel/get around by bus",
+      "改善公交车的服务质量 improve bus service",
+      "车辆的设施 bus facilities",
+      "相当低廉 quite cheap/affordable",
+      "当地老年市民 local elderly/senior citizens",
+      "免费乘坐公交车 take a bus for free"
+    ],
+    "analysis": "难点注释1.第一句中有时态提示词“曾”，因此要用过去时；“主要交通工具”可以译为the main/major means of transportation。2.翻译第二句时，要注意应该用现在完成时；“私家车数量”可以译为the number of private cars 或private car ownership；“交通问题”可以直译为traffic problems，也可以具体翻译为traffic jams。3.翻译第三句时，要注意时态的确定，“一直在……”表示一直进行的事情，且属于已经发生的事，应该用现在完成进行时；“乘坐公交车出行”可译为travel/get around by bus；“改善公交车的服务质量”可译为improve bus service4.翻译第四句时，“车辆的设施不断……，车速也……”前后属于并列关系；“车辆的设施”可译为Bus facilities; “车速”可译为the bus speed。5.翻译第五句时，注意前后的转折关系；“相当低廉”可译为quite cheap/affordable。6.翻译第六句时，“当地老年市民”可译为local elderly/senior citizens；“免费乘坐公交车”可译为take a bus for free或者意译为be entitled to free bus rides."
+  }
+}

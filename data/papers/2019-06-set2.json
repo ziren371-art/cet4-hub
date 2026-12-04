@@ -1,0 +1,1735 @@
+{
+  "id": "2019-06-set2",
+  "title": "2019年6月英语四级真题（第2套）",
+  "year": 2019,
+  "month": 6,
+  "set": 2,
+  "audioPath": "audio/2019-06-set2.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to write a news report to your campus newspaper on a visit to a Hope elementary school organized by your Student Union. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "A Visit to Fanhai Hope Elementary School Received a Warm Welcome [11 A two-day visit to Fanhai Hope Elementary School organized by the Student Union of our university has been completed as scheduled this weekend. [21 Aiming at fostering college students5 service awareness and helping pupils of rural areas better understand the colorful college life so as to motivate them to study harder, the Student Union organized an activity named A Trip of Love S eed.\n\nA team of 30 college students participated in this tr ip. The visit was warmly welcomed by all the students and staff of Fanhai, followed by a range of colorful activities [51 such as the interaction among students about the fascinating college life, a visit to the school art show of students' works of painting and handicraft and teaching activities focusing on showing the magical science world to the pupils. [61 Both the pupils and our college students were actively involved in all these brilliant activities. 171 And the headmaster of Fanhai spoke highly of this trip as well as the devotion, enthusiasm and creativity of our students.",
+    "sampleTranslation": "[ 1 ] 开门见山，介绍新闻要素：时间、地点和事件。 【2】介绍活动的目的，使用现在分词短语Aiming a t.. .作目的状语，增加句式多样性。 【3】恰当使用短句点明参加活动的人数*体现长短句相间原则。 【4】使用长句详细介绍活动经过，内容翔实，增加新闻可信度。 [ 5 ] 通过列举法详细说明活动内容*语言凝练,符合新闻稿文体特征。 【6 ] [ 7 ] 描述活动的效果:学生积极参与，希望小学的校长给予了高度评价。",
+    "scoringPoints": [
+      "第1段介绍新闻的要素一时间、地点和事件：这个周末，学生会组织的为期两天的希望小学之旅如期圆满结束。",
+      "; 第2段阐述活动目的及经过：为了培养大学生的服务意识并帮助乡村小学生了解大学生活以激发其学习热情，学生会组织了本次参观活动。一行30人;受到热烈欢迎，随后参加了各种活动。",
+      "第3段评价活动效果：学生都积极参与其中，希望小学的校长高度评价了大学生们的奉献、热情和创造力。"
+    ],
+    "usefulExpressions": [
+      "higher education 高等教育",
+      "freshman 大一新生",
+      "sophomore 大二学生",
+      "junior 大三学生",
+      "senior 大四学生",
+      "be admitted to university 被大学录取",
+      "scholarship 奖学金",
+      "curriculum 课程",
+      "achieve one's potential 发挥某人的潜力",
+      "partnership 合作关系"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A）, B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              176.4
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "France is facing potentially more than $1 billion in lost revenue this year due to huge declines in tourism. ⑴ Safety concerns have been one of the biggest reasons why the country has lost over half a billion in revenue already in the first six months of 2016. The terror attacks in Paris last November were called Europe's worst in the past decade. Besides violence, workers' strikes and heavy floods are said to have also been why international tourists have stayed away. So far in the Paris region, there's been a 46% decline in Japanese visitors, 35% fewer Russians and 27% fewer Italians. American travelers seem the least affected. Their numbers have only dropped by roughly 5%. ⑵According to the French government, the country is the No. 1 tourist destination in the world, and tourism is extremely important to the French economy. The sector represents roughly 9% of its GDP. The head of Paris' tourism board said, \"It's time to realize that the tourism sector is going through an industrial disaster.,,",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What accounts most for the huge declines in tourism in France?",
+                "options": {
+                  "A": "Heavy floods.",
+                  "B": "Safety concerns.",
+                  "C": "Bad economy.",
+                  "D": "Workers' strikes."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。新闻中提到*对安全的担忧一直是造成法国在2016年上半年财政收入损失超过五亿美元的最大原因之一。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。新闻中提到*对安全的担忧一直是造成法国在2016年上半年财政收入损失超过五亿美元的最大原因之一。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What do we learn from the report about tourism in France?",
+                "options": {
+                  "A": "It is competitive with its numerous tourist destinations.",
+                  "B": "It provides many job opportunities for French people.",
+                  "C": "It is the biggest concern of the French government.",
+                  "D": "It plays an important role in the nation's economy."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。新闻中提到，据法国政府所说，法国是世界上第一大旅游目的地，旅游业对法国的经济极其重要。也就是说，旅游业在法国经济中起着重要的作用。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。新闻中提到，据法国政府所说，法国是世界上第一大旅游目的地，旅游业对法国的经济极其重要。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              176.4,
+              298.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "⑶ A small plane with two sick US workers arrived safely in Chile late Wednesday after leaving Antarctica in a daring rescue mission from a remote South Pole research station. After making a stop for a few hours at a British station on the edge of Antarctica, the two workers were flown to the southernmost Chilean city of Punta Arenas. In a chaotic two days of flying, the rescue team flew 3,000 miles round-trip from the British station Rothera to pick up the workers at the US Amundsen-Scott station at the South Pole. \"The two patients aboard will be transported to a medical facility that can provide a level of care that is not available at Amundsen-Scott, says a spokesperson. Normally planes don't go to the polar post from February to October because of the dangers of flying in the pitch-dark and cold. uAntarctica creates a hostile environment,\" says the operations director for the British Antarctic Survey. \"If you're not careful, it'll come round and bite you.\"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What was the small plane's mission to Antarctica?",
+                "options": {
+                  "A": "To carry out a scientific survey.",
+                  "B": "To establish a new research station.",
+                  "C": "To rescue two sick American workers.",
+                  "D": "To deliver urgent medical supplies."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。新闻开头提到，周三晚些时候，一架载有两名患病的美国工作者的小型飞机安全抵达智利*这架飞机从南极洲一个偏远的科考站出发,执行一项大胆的救援任务。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。新闻开头提到，周三晚些时候，一架载有两名患病的美国工作者的小型飞机安全抵达智利*这架飞机从南极洲一个偏远的科考站出发,执行一项大胆的救援任务。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What makes flying to Antarctica dangerous from February to October?",
+                "options": {
+                  "A": "The darkness and cold.",
+                  "B": "The heavy snow and fog.",
+                  "C": "The biting winds.",
+                  "D": "The ice all around."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。新闻中提到，由于黑暗和寒冷，通常在二月到十月不会有飞机飞往南极点。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。新闻中提到，由于黑暗和寒冷，通常在二月到十月不会有飞机飞往南极点。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              298.8,
+              448.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A pilot from Virginia removed his son's loose tooth using a helicopter. Rick Rahim, from Virginia, flies helicopters for a living, and when his seven-year-old son's tooth became loose, he did not waste time by tying it to a door handle. Instead, Mr. Rahim tied one end of a string around his son's tooth and the other end to his full-sized commercial helicopter. The father of four posted a video clip of his playful venture on Facebook, advising parents to do fun and creative stuff with their kids. The video shows him launching the helicopter into the air and flying just far enough to successfully remove the loose tooth. ⑹ At the end of the video, Mr. Rahim assures watchers that the circumstances were safe, and that he has 13 years of helicopter flying experience behind him. \"You've got to do everything safe in life, and that's what I did today,\" he said. Mr. Rahim later said that although some parents have used remote control helicopters to pull teeth before, he might be the first to use a full-sized aircraft, as he can't find evidence that it has been done before.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "How did Rick Rahim remove his son's loose tooth?",
+                "options": {
+                  "A": "By tying it to a door handle.",
+                  "B": "By shaking it back and forth.",
+                  "C": "With a remote control craft.",
+                  "D": "With a full-sized helicopter."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。新闻开头提到，弗吉尼亚的一位飞行员用一架直升机把他儿子松动的牙齿拔了下来。这位飞行员叫作Rick Rahim,在7 岁的儿子牙齿松动后，他没有浪费时间把儿子的牙齿系在门把手上，而是将绳子的一端系在儿子的牙齿上，另一端系在他的全尺寸商业直升机上。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。新闻开头提到，弗吉尼亚的一位飞行员用一架直升机把他儿子松动的牙齿拔了下来。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What does the news report say about Rick Rahim?",
+                "options": {
+                  "A": "He has lots of fans on Facebook.",
+                  "B": "He has rich experience in flying.",
+                  "C": "He often suffers from toothaches.",
+                  "D": "He has learned to pull teeth from a video."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。新闻中提到，在视频最后，Rahim先生向观看者保证他是在安全的情况下进行（拔牙）的，他有13年的直升机驾驶经验。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻中提到，在视频最后，Rahim先生向观看者保证他是在安全的情况下进行（拔牙）的，他有13年的直升机驾驶经验。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What did Rick Rahim advise parents to do with their kids?",
+                "options": {
+                  "A": "Spend more time together.",
+                  "B": "Tell them adventure stories.",
+                  "C": "Do something fun and creative.",
+                  "D": "Play with them in a safe place."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。讲座中提到,这位有着四个孩子的父亲把他的快乐冒险视频片段发布到了脸书上，建议父母们和孩子一起做一些有趣又有创意的事情。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。讲座中提到,这位有着四个孩子的父亲把他的快乐冒险视频片段发布到了脸书上，建议父母们和孩子一起做一些有趣又有创意的事情。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B），C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              448.3,
+              650.9
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Hi, Emma's speaking. Who's this?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Hi, Emma. ⑻ I'm Paul from Hennes Delivery Service. Here is a package for you. Are you at home to collect it?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Oh, sorry, Paul. ⑼I'm out at the moment. Can you put it in my mailbox?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I'm afraid I can't do that. Sorry. The package is too big and it needs a signature to confirm you have received it, so I would need to deliver it at a time when you are in.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Okay, well, I'm out all day today, but I should be in tomorrow morning before I go out for lunch. And then Fil be at home again later in the afternoon. Will either of those times be convenient for you?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "They're not, unfortunately, rm sorry. 1 won't be in the area tomorrow as I have some other deliveries to make on the other side of town. I could come the day after if that suits you.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Okay. Yes, that should be fine. I have a friend coming round in the afternoon, but I'll be at home. So the day after tomorrow will be great. Do I need to pay for the package?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "No, you don't. It says here that you paid for it when you ordered it online.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Oh, yes, I did. I got mixed up.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "So you just need to sign the form to say you've received it.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Okay, great. See you the day after tomorrow then.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Yes, see you then.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "Why is the man making the phone call?",
+                "options": {
+                  "A": "To confirm an urgent appointment.",
+                  "B": "To collect a package from the woman.",
+                  "C": "To ask the woman to sign a document.",
+                  "D": "To arrange the delivery of a package."
+                },
+                "answer": "D",
+                "analysis": "目的原因题。对话开头，男士给女士打电话，男士说自己是快递公司的，他那里有女士的一个包裹，问女士是否在家。因此*男士给女士打电话的目的是安排递送一个包裹。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：目的原因题。对话开头，男士给女士打电话，男士说自己是快递公司的，他那里有女士的一个包裹，问女士是否在家。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "Why can, t the woman meet the man today?",
+                "options": {
+                  "A": "She is doing shopping.",
+                  "B": "She is visiting a friend.",
+                  "C": "She is not at home.",
+                  "D": "She is not feeling well."
+                },
+                "answer": "C",
+                "analysis": "目的原因题。女士听男士讲完之后说自己现在不在家*问男士能否把包裹放在她的邮箱里。因此，女士今天不能见男士是因为她不在家。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：目的原因题。女士听男士讲完之后说自己现在不在家*问男士能否把包裹放在她的邮箱里。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "Why is the man unable to see the woman tomorrow?",
+                "options": {
+                  "A": "He will be off duty the whole day.",
+                  "B": "He will be working somewhere else.",
+                  "C": "He will have to have his car repaired.",
+                  "D": "He will be too busy to spare any time."
+                },
+                "answer": "B",
+                "analysis": "目的原因题。对话中男士提到，他明天不在这个地区，因为他要去城镇的另一头送货。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：目的原因题。对话中男士提到，他明天不在这个地区，因为他要去城镇的另一头送货。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "What should the woman do to receive her purchase?",
+                "options": {
+                  "A": "Sign her name.",
+                  "B": "Confirm online.",
+                  "C": "Pay a small fee.",
+                  "D": "Show up in person."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。对话最后,男士对女士说，她只需要在表格上签上名字以示收到就可以了。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。对话最后,男士对女士说，她只需要在表格上签上名字以示收到就可以了。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              650.9,
+              831.2
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Hi, Emily, 1 hear you are leaving for Italy soon. Do you plan to have a going-away party before you disappear? It'd be really nice for us to hang out together before you go.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "I'm not sure. I'm leaving in just two more days, and I'm going to miss all my friends here and especially this place. Why don't you come over? I'm feeling rather sad, actually. I'm cuirently sitting alone at a table outside the Black Cat Cafe, listening to the rain and watching people passing by.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "I'm sorry. 1 can't just now. I need to get this assignment finished by Monday, and I'm way behind. Anyhow, cheer up. You're not leaving for good, and you'll absolutely love Italy.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Yeah, you're right. But I just feel like I'm not quite ready to go. And studying in n foreign country seems a bit overwhelming.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Just think of your life in Milan. In the mornings, you can go down to a small local cafe, soaking up the sun's rays and drinking coffee. I envy you. You can buy lots of gorgeous Italian clothes. W ： all come visit me.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Of course we will. When is your flight?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "On Saturday, after lunch, at 1 ：45. M： matter what.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "What is the woman going to do?",
+                "options": {
+                  "A": "Vacation in Italy.",
+                  "B": "Study abroad.",
+                  "C": "Throw a farewell party.",
+                  "D": "Go to a fashion show in Milan."
+                },
+                "answer": "B",
+                "analysis": "细节推断题。对话开头男士提到,他听说女士很快就要去意大利了，之后女士提到在外国学习似乎有点让人不知所措。由此推断,女士将要出国学习。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：对话开头男士提到,他听说女士很快就要去意大利了，之后女士提到在外国学习似乎有点让人不知所措。由此推断,女士将要出国学习。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "How does the woman feel at the moment?",
+                "options": {
+                  "A": "Quite sleepy.",
+                  "B": "Very excited.",
+                  "C": "Rather depressed.",
+                  "D": "Nearly exhausted."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。对话中女士提到*她实际上感觉很难过,她正独自坐在黑猫咖啡厅外面的一That does sound nice. And of course I can keep in touch with everyone through Facebook. Maybe you canOkay, (15)11 try and come to the airport on Saturday to sae you off, fll give you a call that morning no张桌子旁边，听着雨声，看着来来往往的人们。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "Why can't the man meet the woman now?",
+                "options": {
+                  "A": "He has to attend a party.",
+                  "B": "He has to meet a friend.",
+                  "C": "He has to make a presentation.",
+                  "D": "He has to finish an assignment."
+                },
+                "answer": "D",
+                "analysis": "目的原因题。女士想让男士现在过来，但男士说他现在不能过来，他需要在星期一之前完成作业，而他现在已经落后很多了。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：目的原因题。女士想让男士现在过来，但男士说他现在不能过来，他需要在星期一之前完成作业，而他现在已经落后很多了。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What will the man possibly do on Saturday?",
+                "options": {
+                  "A": "Say goodbye to the woman at the airport.",
+                  "B": "Meet the woman at the Black Cat Cafe.",
+                  "C": "Drive the Woman to the airport.",
+                  "D": "Have lunch with the woman."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。对话最后男士说*他星期六会设法去机场为女士送行。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。对话最后男士说*他星期六会设法去机场为女士送行。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              831.2,
+              1055.6
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Mount Etna is one of the most active volcanoes on Earth. The mountain has been in a state of near continuous eruption for half a million years. Exploring the Etna geographical area reveals a history written in fire. Before the eruptions, it was covered by forests of pine trees. Located in southern Italy, Etna is the highest active volcano in Europe. However, its height often changes when volcanic material accumulates during eruptions and subsequently collapses. Few volcanoes in the world have an eruption history so thoroughly documented by historical records-Etna's eruption history dates back as far as 1500 BC. Some 200 eruptions have been recorded down through the centuries, but compared with other volcanoes, most of its eruptions have so far been fairly light in terms of death and destruction. Only about 100 deaths have been attributed to the volcano. The mountain hasn't been entirely harmless, however； in 1928 it destroyed the town of Mascali. Over the centuries, Etna's lower slopes have been shaped by human hands to take advantage of rich soils for growing grapes, apples and nuts. Local people have also carved out over 200 caves in the soft rock and used them for everything from sacred burial places to food storage. Large mammals once wandered the volcano's slopes, but today foxes, wild cats, rabbits and mice are more common. Some of those small mammals help to sustain such big birds as golden eagles.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What does the speaker say about Mount Etna?",
+                "options": {
+                  "A": "It has kept growing over the centuries.",
+                  "B": "Its top is hidden in clouds of volcanic smoke.",
+                  "C": "Its height changes with each volcanic eruption.",
+                  "D": "It has a recorded history of 1500 years."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。短文中提到,埃特纳火山的高度经常随着火山物质在喷发过程中的堆积和随后的坍塌而变化。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。短文中提到,埃特纳火山的高度经常随着火山物质在喷发过程中的堆积和随后的坍塌而变化。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What do we learn about the lower slopes of Mount Etna?",
+                "options": {
+                  "A": "They are now a tourist destination.",
+                  "B": "They attract a lot of migrating birds.",
+                  "C": "They provide shelter for the farmers.",
+                  "D": "They make good fields for farming."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。短文中提到，几个世纪以来，人们用双手改造了埃特纳火山较低的斜坡,人们利用其肥沃的土壤种植葡萄、苹果和坚果。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。短文中提到，几个世纪以来，人们用双手改造了埃特纳火山较低的斜坡,人们利用其肥沃的土壤种植葡萄、苹果和坚果。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What does the speaker say about big birds like golden eagles at Mount Etna?",
+                "options": {
+                  "A": "They nest on the volcano's slopes.",
+                  "B": "They feed on certain small mammals.",
+                  "C": "They compete with each other for food.",
+                  "D": "They match large mammals in strength."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。短文最后提到，一些小型的哺乳动物养活了像金雕这样的大型鸟。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。短文最后提到，一些小型的哺乳动物养活了像金雕这样的大型鸟。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1055.6,
+              1221.2
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "My name is Brendan Leonard and I'm an author, magazine writer, filmmaker and public speaker. I'm self-employed, which means I work for myself and I do what I love. We have a popular saying in America which goes, \"Do what you love and you'll never work a day in your life.\" But I'm here to tell you that instead of focusing on doing what we love, I think we should focus on loving what we do. In my line of work, you hear a lot about talent, which is an idea we've mostly invented to give ourselves an excuse to be lazy. Here's why： If you see someone doing something really well, you would say it's because they're talented. You think they're somehow special. You discount the tremendous amount of work they've done to get to where they are. Research has shown that talent is nothing without hard work. I choose to believe in hard work, but not so much in talent. There are no special people, just people who put in enough hard work until something special happens. I can promise you one thing： whatever you choose to do for a career, if you work hard at it, eventually, special things will happen. They may not happen as quickly as you'd like them to, and they may turn out to be completely different from the special things you imagined at the beginning, but they will happen.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19,
+                  20,
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What do we learn about the speaker?",
+                "options": {
+                  "A": "He is self-employed.",
+                  "B": "He is a career advisor.",
+                  "C": "He studies talent.",
+                  "D": "He owns a magazine."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。讲话者提到,他是自由职业者，也就是为自己工作*做的是自己喜欢的事情。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。讲话者提到,他是自由职业者，也就是为自己工作*做的是自己喜欢的事情。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What is the speaker's advice to his audience?",
+                "options": {
+                  "A": "Doing what they like best.",
+                  "B": "Loving the work they do.",
+                  "C": "Making no excuses for failures.",
+                  "D": "Following their natural instinct."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。讲话者提到,他在这里要告诉大家不要专注于做自己热爱的事情，而是应该专注于热爱自己所做的事情。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。讲话者提到,他在这里要告诉大家不要专注于做自己热爱的事情，而是应该专注于热爱自己所做的事情。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What does the speaker say about talent?",
+                "options": {
+                  "A": "It does not come to anything without hard work.",
+                  "B": "It may prove to be quite different from hard work.",
+                  "C": "It is a natural gift only some special people can possess.",
+                  "D": "It does not come to you until something special happens."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。讲话者提到*研究表明*天资离开了努力就什么都不是。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。讲话者提到*研究表明*天资离开了努力就什么都不是。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1221.2,
+              1412.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A question we often ask others and are also frequently asked by others is \"What do you normally do after school or work?\" Some commonplace answers are, \"Well, I go to the gym.\" \"Um, I just go home and watch TV.\" \"I meet my friends for dinner. \" or \"I just go to bed because it's so late and I'm tired. \" Unlike any of these typical responses, I'm proud to say that I love to dance salsa after a long and tiring day of work. Salsa is a kind of dancing that evolved in the mid-1970s in New York. My dancing life began not because I wanted to do it, but because my mother was sick and tired of seeing me running around after school doing nothing. So she enrolled me into a ballet course when I was six. I fell in love with it instantly and continued with ballet dancing for about 10 years. Then I left my native country of New Zealand to start my career as an English teacher, which eventually brought my dancing life to a halt. It wasn't until I rediscovered salsa in a lovely studio while working in Asia that I renewed my passion for dancing. Since then I have been trying to attend dancing classes twice a week after work. It's a great way for me to relieve stress and pressure, and dance my way towards feeling energetic and happy again.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23,
+                  24,
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What does the speaker say about the dance salsa?",
+                "options": {
+                  "A": "It is a bit difficult to learn.",
+                  "B": "It was popular in New Zealand.",
+                  "C": "It is a traditional type of ballet.",
+                  "D": "It evolved in the mid-1970s."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。讲话者提到,萨尔萨是一种舞蹈，在20世纪70年代中期逐渐发展起来。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。讲话者提到,萨尔萨是一种舞蹈，在20世纪70年代中期逐渐发展起来。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "Why did the speaker's mother enroll her in a ballet course?",
+                "options": {
+                  "A": "She wanted her to be a ballet dancer.",
+                  "B": "She used to be a ballet dancer herself.",
+                  "C": "She hated to see her idling about.",
+                  "D": "She was too busy to look after her."
+                },
+                "answer": "C",
+                "analysis": "目的原因题。讲话者提到*她开始舞蹈生涯并不是因为她想跳舞，而是因为她的母亲讨厌看她放学后无所事事地跑来跑去。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：目的原因题。讲话者提到*她开始舞蹈生涯并不是因为她想跳舞，而是因为她的母亲讨厌看她放学后无所事事地跑来跑去。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "When did the speaker's dancing life come to a halt?",
+                "options": {
+                  "A": "After she started teaching English.",
+                  "B": "Before she left for New Zealand.",
+                  "C": "When she moved to New York city.",
+                  "D": "Once she began to live on her own."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。讲话者提到，她后来离开新西兰开始了作为一名英语老师的职业生涯*这最终使她的舞蹈生涯停止了。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。讲话者提到，她后来离开新西兰开始了作为一名英语老师的职业生涯*这最终使她的舞蹈生涯停止了。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "In what way has salsa dancing benefited the speaker?",
+                "options": {
+                  "A": "It has renewed her passion for life.",
+                  "B": "It has made her happy and energetic.",
+                  "C": "It has helped her make new friends.",
+                  "D": "It has enabled her to start a new career."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。讲话者在最后提到*跳舞是她缓解压力的好方法，可以让她再度充满活力并且感到快乐。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。讲话者在最后提到*跳舞是她缓解压力的好方法，可以让她再度充满活力并且感到快乐。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once．",
+      "passage": "Just because they can't sing opera or ride a bicycle doesn't mean that animals don't have culture. There's no better example of this than killer whales. As one of the most {{26}} predators(食肉动物)，killer whales may not fit the {{27}} of a cultured creature. However, these beasts of the sea do display a vast range of highly {{28}} behaviors that appear to be driving their genetic development.\n\nThe word \"culture\" comes from the Latin \"colere,\" which {{29}} means \"to cultivate.\" In other words, it refers to anything that is {{30}} or learnt, rather than instinctive or natural. Among human populations, culture not only affects the way we live, but also writes itself into our genes, affecting who we are. For instance, having spent many generations hunting the fat marine mammals of the Arctic, the Eskimos of Greenland have developed certain genetic {{31}} that help them digest and utilize this fat-rich diet, thereby allowing them to {{32}} in their cold climate.\n\nLike humans, killer whales have colonized a range of different {{33}} across the globe, occupying every ocean basin on the planet, with an empire that {{34}} from pole to pole. As such, different populations of killer whales have had to learn different hunting techniques in order to gain the upper hand over their local prey(猎物). This, in turn, has a major effect on their diet, leading scientists to {{35}} that the ability to learn population-specific hunting methods could be driving the animals' genetic development.",
+      "passageZh": "动物不能演唱歌剧或不能骑自行车，并不意味着它们没有文化。在这点上，虎鲸就是最好的例子。作\n\n为最凶残的食肉动物之一，虎鲸也许不符合有教养的生物的形象。但是，这些海中猛兽确实表现出许多\n\n非常有教养的行为，这些行为似乎正在推动着它们基因的发展。\n\n“文化”一词来源于拉丁语“colere”,字面意思就是“培养换句话说，它指的是任何习得或学到的东\n\n西,而不是本能的或与生俱来的东西。在人类群体中，文化不仅影响着我们的生活方式，而且也写进了我\n\n们的基因里,影响着我们成为怎样的人。例如:格陵兰岛的爱斯基摩人数代都以猎杀北极高脂肪的海洋\n\n哺乳动物为生，他们产生了某些基因适应性来帮助他们消化和利用这种富含脂肪的食物,从而使他们能\n\n在寒冷的气候中繁衍生息。\n\n同人类一样,虎鲸聚居在全球许多不同的栖息地，占据着地球上的每一处海洋盆地，拥有一个从南极\n\n延伸至北极的帝国。正因为如此,不同种群的虎鲸必须学习不同的捕猎技巧，才能在追捕当地猎物时占\n\n据上风。这反过来又对它们的饮食习惯产生重大影响，这使科学家猜测，学习特定种群的捕猎方法的能\n\n力也许正在推动着虎鲸的基因发展。",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "acquired",
+          "pos": "v.",
+          "meaning": "学至"
+        },
+        {
+          "letter": "B",
+          "word": "adaptations",
+          "pos": "",
+          "meaning": "适应"
+        },
+        {
+          "letter": "C",
+          "word": "brutal",
+          "pos": "adj.",
+          "meaning": "野蛮的，凶残的"
+        },
+        {
+          "letter": "D",
+          "word": "deliberately",
+          "pos": "adv.",
+          "meaning": "故意地，蓄意地"
+        },
+        {
+          "letter": "E",
+          "word": "expressed",
+          "pos": "v.",
+          "meaning": "表达，表现"
+        },
+        {
+          "letter": "F",
+          "word": "extends",
+          "pos": "v.",
+          "meaning": "延伸"
+        },
+        {
+          "letter": "G",
+          "word": "habitats",
+          "pos": "",
+          "meaning": "栖息地，生活环境"
+        },
+        {
+          "letter": "H",
+          "word": "humble",
+          "pos": "adj.",
+          "meaning": "谦虚的，谦卑的"
+        },
+        {
+          "letter": "I",
+          "word": "image",
+          "pos": "n.",
+          "meaning": "形象，印象"
+        },
+        {
+          "letter": "J",
+          "word": "literally",
+          "pos": "adv.",
+          "meaning": "根据字面意思，按照原义"
+        },
+        {
+          "letter": "K",
+          "word": "refined",
+          "pos": "/adj.",
+          "meaning": "改进，完善"
+        },
+        {
+          "letter": "L",
+          "word": "revolves",
+          "pos": "v.",
+          "meaning": "(使)旋转"
+        },
+        {
+          "letter": "M",
+          "word": "speculate",
+          "pos": "v.",
+          "meaning": "猜测*推测"
+        },
+        {
+          "letter": "N",
+          "word": "structure",
+          "pos": "n.",
+          "meaning": "结构"
+        },
+        {
+          "letter": "O",
+          "word": "thrive",
+          "pos": "v.",
+          "meaning": "茁壮成长，兴旺"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "C",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前面是最高级标志词the most,后面是名词predators,因此本空应填入形容词作定语。【语义判断】空格所在句指出，作为最食肉动物之一，虎鲸也许不符合。本句的主语是killer whales,空格处表示它们是最食肉动物之一。由名字killer whales可以推断这种动物很凶残，下一句提到these beasts of the sea,由beasts也可以得出同样的判断。因此，本空应填入含有“凶猛的，凶残的”意义的形容词，故C)brutal “野蛮的，凶残的”为本题答案。",
+          "analysisStructured": {
+            "conclusion": "选 C (brutal · adj. 野蛮的，凶残的)：空格所在句指出，作为最食肉动物之一，虎鲸也许不符合。本句的主语是killer whales,空格处表示它们是最食肉动物之一。",
+            "locate": "空格前面是最高级标志词the most,后面是名词predators,因此本空应填入形容词作定语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：the most + [形容词] + 名词（最高级用来修饰后面的名词）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "I",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前面是定冠词th e,后面是介词of*因此应填入名词。【语义判断】空格所在句指出，作为最凶残的食肉动物之一，虎鲸也许不符合有教养的生物的。前半句指出虎鲸是最凶残的食肉动物之一，推测后半句指出它们不像是有教养的生物。由此可知，本空应填入含有“形象”意义的名词，故I) image\"形象，印象”为本题答案。",
+          "analysisStructured": {
+            "conclusion": "选 I (image · n. 形象，印象)：空格所在句指出，作为最凶残的食肉动物之一，虎鲸也许不符合有教养的生物的。前半句指出虎鲸是最凶残的食肉动物之一，推测后半句指出它们不像是有教养的生物。",
+            "locate": "空格前面是定冠词th e,后面是介词of*因此应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 image）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "K",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前面是副词highly*后面是名词behaviors*因此本空应填入形容词作定语。【语义判断】空格所在句指出，但是，这些海中猛兽确实展现出许多非常行为，这些行为似乎正在推动着它们基因的发展。前一句提到，虎鲸也许不符合有教养的生物的形象。本句与前一句构成转折关系，说明虎鲸的许多行为可以体现出它们是有教养的*因此本空填入的形容词应该是褒义的,而且与“有教养”相关。备选形容词中，只有K) refined“优雅的，有教养的''符合要求。",
+          "analysisStructured": {
+            "conclusion": "选 K (refined · /adj. 改进，完善)：空格所在句指出，但是，这些海中猛兽确实展现出许多非常行为，这些行为似乎正在推动着它们基因的发展。前一句提到，虎鲸也许不符合有教养的生物的形象。",
+            "locate": "空格前面是副词highly*后面是名词behaviors*因此本空应填入形容词作定语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 /adj.（本题选 refined）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "J",
+          "analysis": "【考点】副词辨析题。【语法判断】空格前面是关系代词which,后面是动词means*且which引导的定语从句成分完整，因此应填入副词修饰动词。【语义判断】空格所在句指出，“文化”一词来源于拉丁语“colere” , 意思就是“培养”。本句解释“文化”一词的词源* which引导的非限制性定语从句又是对拉丁语“colere”的一种解释。结合备选副词可知,J) literally\"根据字面意思,按照原义”符合句意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 J (literally · adv. 根据字面意思，按照原义)：空格所在句指出，“文化”一词来源于拉丁语“colere” , 意思就是“培养”。本句解释“文化”一词的词源* which引导的非限制性定语从句又是对拉丁语“colere”的一种解释。",
+            "locate": "空格前面是关系代词which,后面是动词means*且which引导的定语从句成分完整，因此应填入副词修饰动词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：动词 + [副词]（修饰动词动作怎么发生，填 -ly 副词）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "A",
+          "analysis": "【考点】动词辨析题。【语法判断】空格前面是be动词is,且空格处所填词和空格后的过去分词learnt是由o r 连接的并列成分，因此本空应填入动词的过去分词形式。【语义判断】空格所在句指出，换句话说，它指的是任何或学到的东西，而不是本能的或与生俱来的东西。由句意推断,空格处应填入learnt的近义词，结合备选项可知，本题 答案为A) acquired\"学到\"。",
+          "analysisStructured": {
+            "conclusion": "选 A (acquired · v. 学至)：空格所在句指出，换句话说，它指的是任何或学到的东西，而不是本能的或与生俱来的东西。由句意推断,空格处应填入learnt的近义词，结合备选项可知，本题 答案为A) acquired\"学到\"。",
+            "locate": "空格前面是be动词is,且空格处所填词和空格后的过去分词learnt是由o r 连接的并列成分，因此本空应填入动词的过去分词形式。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 acquired）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "B",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前面是形容词genetic,后面是that引导的定语从句*因此应填入名词。【语义判断】空格所在句指出，格陵兰岛的爱斯基摩人产生了某些基因来帮助他们消化和利用富含脂肪的食物。由此可推断，爱斯基摩人的基因为了适应环境发生了变化*故本题 答案为B) adaptations\"适应\"。developed certain geneticadaptations在该语境中可意译为“产生了某些基因适应性",
+          "analysisStructured": {
+            "conclusion": "选 B (adaptations ·  适应)：空格所在句指出，格陵兰岛的爱斯基摩人产生了某些基因来帮助他们消化和利用富含脂肪的食物。由此可推断，爱斯基摩人的基因为了适应环境发生了变化*故本题 答案为B) adaptations\"适应\"。",
+            "locate": "空格前面是形容词genetic,后面是that引导的定语从句*因此应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：形容词 + [名词]（形容词后面缺被修饰的名词）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "O",
+          "analysis": "【考点】动词辨析题。【语法判断】空格处于allow sb. to do sth.的结构中，因此应填入动词原形。【语义判断】空格所在句指出*格陵兰岛的爱斯基摩人数代都以猎杀北极高脂肪的海洋哺乳动物为生，他们产生了某些基因适应性来帮助他们消化和利用这种富含脂肪的食物，因此他们能在寒冷的气候中。由此可推断,爱斯基摩人能消化和利用富含脂肪的食物，这使得他们能在寒冷的气候中生活。因此，本空应填入含有“生活，生存”意义的动词原形。结合备选项可知，本题 答案为O） thrive\"茁壮成长，兴旺”。",
+          "analysisStructured": {
+            "conclusion": "选 O (thrive · v. 茁壮成长，兴旺)：空格所在句指出*格陵兰岛的爱斯基摩人数代都以猎杀北极高脂肪的海洋哺乳动物为生，他们产生了某些基因适应性来帮助他们消化和利用这种富含脂肪的食物，因此他们能在寒冷的气候中。由此可推断,爱斯基摩人能消化和利用富含脂肪的食物，这使得他们能在寒冷的气候中生活。",
+            "locate": "空格处于allow sb. to do sth.的结构中，因此应填入动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：decide to + [动词原形]（看到不定式 to，后面直接填动词原形）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "G",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前面是词组a range of 和形容词different，因此应填入复数名词。【语义判断】空格所在句指出*同人类一样*虎鲸聚居在全球许多不同的。本句说明虎鲸在地球上分布很广泛，由此可推断空格处应填入含有“居住地，栖息地”意义的复数名词*故本题 答案为G） habitats“栖息地,生活环境”。另外一个备选复数名词B） adaptations\"适应;改编版”不符合句意，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 G (habitats ·  栖息地，生活环境)：空格所在句指出*同人类一样*虎鲸聚居在全球许多不同的。本句说明虎鲸在地球上分布很广泛，由此可推断空格处应填入含有“居住地，栖息地”意义的复数名词*故本题 答案为G） habitats“栖息地,生活环境”。",
+            "locate": "空格前面是词组a range of 和形容词different，因此应填入复数名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "F",
+          "analysis": "【考点】动词辨析题。【语法判断】分析句子结构可知，空格位于由that引导的定语从句中*从句中缺少谓语，因此应填入动词。本文通篇用的是现在时，而且此定语从句的先行词是an empire,因此应填入动词的第三人称单数形式。【语义判断】空格所在句指出，同人类一样，虎鲸聚居在全球许多不同的栖息地*占据着地球上的每一处海洋盆地，拥有一个从南极________ 至北极的帝国。由句意可知*从南极到北极都分布着虎鲸的栖息地。因此，本空应填入含有“扩展，延伸”意义的动词。结合备选项可知，本题 答案为F）extends“延伸另外一个动词的第三人称单数L） revolves\"（使）旋转”不符合句意，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 F (extends · v. 延伸)：空格所在句指出，同人类一样，虎鲸聚居在全球许多不同的栖息地*占据着地球上的每一处海洋盆地，拥有一个从南极________ 至北极的帝国。由句意可知*从南极到北极都分布着虎鲸的栖息地。",
+            "locate": "分析句子结构可知，空格位于由that引导的定语从句中*从句中缺少谓语，因此应填入动词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 extends）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "M",
+          "analysis": "【考点】动词辨析题。【语法判断】空格位于lead sb. to do sth.的结构中*因此应填入动词原形。【语义判断】空格所在句前一句提到，不同种群的虎鲸必须学习不同的捕猎技巧，才能在追捕当地猎物时占据上风。空格所在句指出，这反过来又对它们的饮食习惯产生重大影响*这使科学家，学习特定种群的捕猎方法的能力也许正在推动着虎鲸的基因发展。文中并未说明“学习某一种群特有的捕猎方法的能力也许正在驱动着虎鲸的基因发展''这一论断是否得到证实，因此空格处应填入含有“猜测，猜想，推测”意义的动词原形,故本题 答案为M） speculate\"猜测，推测”。",
+          "analysisStructured": {
+            "conclusion": "选 M (speculate · v. 猜测*推测)：空格所在句前一句提到，不同种群的虎鲸必须学习不同的捕猎技巧，才能在追捕当地猎物时占据上风。空格所在句指出，这反过来又对它们的饮食习惯产生重大影响*这使科学家，学习特定种群的捕猎方法的能力也许正在推动着虎鲸的基因发展。",
+            "locate": "空格位于lead sb. to do sth.的结构中*因此应填入动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：decide to + [动词原形]（看到不定式 to，后面直接填动词原形）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "Living with parents edges out other living arrangements for 18-to 34-year-olds",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "Broad demographic (人口的) shifts in marital status, educational attainment and employment have transformed the way young adults in the U.S. are living, and a new Pew Research Center analysis highlights the implications of these changes for the most basic element of their lives-where they call home. In 2014, for the first time in more than 130 years, adults aged 18 to 34 were slightly more likely to be living in their parents' home than they were to be living with a spouse or partner in their own household.",
+          "zh": "由婚姻状况、受教育程度和就业等引起的广泛的人口变化已经改变了美国年轻人的生活方式。皮尤研究中心的一项最新的分析报告强调了这些变化对他们生活中最基本的要素一他们称之为家的地方一的影响。2014年,与和配偶或伴侣同住在他们自己家里相比，18至34 岁的成年人似乎更愿意住在父母家，这是130多年来首次出现的情况。"
+        },
+        {
+          "label": "B",
+          "en": "This turn of events is fueled primarily by the dramatic drop in the share of young Americans who are choosing to settle down romantically before age 35. Dating back to 1880, the most common living arrangement among young adults has been living with a romantic partner, whether a spouse or a significant other. This type of arrangement peaked around 1960, when 62% of the nation's 18-to 34-year-olds were living with a spouse or partner in their own household, and only one-in-five were living with their parents.",
+          "zh": "这种转变主要是因为在35岁之前选择与伴侣浪漫地安定下来的美国年轻人的比例急剧下降。早在1880年,年轻人最常见的居住方式就是与伴侣生活在一起，这个伴侣可能是配偶*也可能是重要的另一半。这样的居住方式在1960年左右达到顶峰，当时全国18至34岁的人中，有62% 的人与配偶或伴侣同住在自己家中*只有五分之一的人与父母同住。"
+        },
+        {
+          "label": "C",
+          "en": "By 2014, 31.6% of young adults were living with a spouse or partner in their own household, below the share living in the home of their parent(s) (32.1%). Some 14% of young adults lived alone, were a single parent or lived with one or more roommates. The remaining 22% lived in the home of another family member (such as a grandparent, in-law or sibling (兄弟姐妹) ，a non-relative, or in group quarters like college dormitories.",
+          "zh": "截至2014年,31.6% 的年轻人与配偶或伴侣住在自己家中，低于住在父母家中的比例.1%）。约14% 的年轻人或独自居住*或成为单身父母，或与一个或更多室友同住。剩下的22% 住在另一个家庭成员的家中（如祖父母、公婆/岳父母或兄弟姐妹）、没有血缘关系的朋友家或者团体宿舍（如大学宿舍）。"
+        },
+        {
+          "label": "D",
+          "en": "It's worth noting that the overall share of young adults living with their parents was not at a record high in 2014. This arrangement peaked around 1940, when about 35% of the nation's 18-to 34-year-olds lived with mom and/or dad (compared with 32% in 2014). What has changed, instead, is the relative share adopting different ways of living in early adulthood, with the decline of romantic coupling pushing living at home to the top of a much less uniform list of living arrangements.",
+          "zh": "值得注意的是,2014年,与父母同住的年轻人总体比例并未达到历史最高水平。这种居住方式在1940年左右达到顶峰，当时，美国18至34岁的人群中约有35%与父母或父母中的一方同住14年的比例为32%）。相反，发生变化的是成年早期选择不同居住方式的相对占比，随着与伴侣同住的减少，与父母同住在形形色色的居住方式中成了占比最大的居住方式。"
+        },
+        {
+          "label": "E",
+          "en": "Among young adults, living arrangements differ significantly by gender. For men aged 18 to 34, living at home with mom and/or dad has been the dominant living arrangement since 2009, In 2014, 28% of young men were living with a spouse of partner in their own home, while 35% were living in the home of their parent(s). Young women, however, are still more likely to be living with a spouse of romantic partner (35%) than they are to be living with their parent (s) (29%).",
+          "zh": "在年轻人中,居住安排因性别不同有显著差异。对于18至中岁的男性而言，自2009年以来，住在父母或其中一方的家里就一直是他们的主流居住方式。2014年,28% 的年轻男性在自己的家中和配偶或伴侣一同生活，而35% 的入住在父母或其中一方的家中。但是对于年轻女性而言,跟与父母或其中一方同住相比（占比29%）, 她们依旧更倾向于与配偶或伴侣一起生活（占比35%）。"
+        },
+        {
+          "label": "F",
+          "en": "In 2014, more young women (16%) than young men (13%) were heading up a household without a spouse or parther. This is mainly because women are more likely than men to be single parents living with their children. For their part, young men (25%) are more likely than young women (19%) to be living in the home of another family member, a non-relative or in some type of group quarters.",
+          "zh": "2014年*更多的年轻女性%）比年轻男性%）在没有配偶或伴侣的情况下拥有自己的家庭。这主要是因为女性比男性更有可能成为与孩子一起生活的单亲父母。对于年轻男性来说，他们（占比25%）则比年轻女性（占比19%）更倾向于住在其他家庭成员的家里、没有血缘关系的朋友家或某种类型的集体宿舍中。"
+        },
+        {
+          "label": "G",
+          "en": "A variety of factors contribute to the long-run increase in the share of young adults living with their parents. The first is the postponement of, if not retreat from, marriage. The average age of first marriage has risen steadily for decades. In addition, a growing share of young adults may be avoiding marriage altogether. A previous Pew Research Center analysis projected that as many as one-in-fbur of today's young adults may never marry. While cohabitation ( R ) has been on the rise, the overall share of young adults either married or living with an unmarried partner has substantially fallen since 1990.",
+          "zh": "与父母同住的年轻人所占比例的长期增长是由多种因素造成的。第一个因素是结婚时间的推迟（如果不是拒绝结婚的话）。人们的平均初婚年龄几十年来一直在不断往后推延。另外，越来越多的年轻人可能会完全拒绝结婚。皮尤研究中心此前的一项分析报告预测，如今多达四分之一的年轻人可能永远不会结婚。尽管同居现象呈上升趋势，但自1990年以来*所有已婚和未婚同居的年轻人的总体比例大幅下降。"
+        },
+        {
+          "label": "H",
+          "en": "In addition, trends in both employment status and wages have likely contributed to the growing share of young adults who are living in the home of their parent(s), and this is especially true of young men. Employed young men are much less likely to live at home than young men without a job, and employment among young men has fallen significantly in recent decades. The share of young men with jobs peaked around 1960 at 84%, In 2014, only 71% of 18-to 34-year-old men were employed. Similarly with earnings, young men's wages (after adjusting for inflation) have been on a downward trajectory (轨迹)since 1970 and fell significantly from 2000 to 2010. As wages have fallen, the share of young men living in the home of their parent(s) has risen.",
+          "zh": "此外*就业状况和工资水平的趋势可能是导致越来越多的年轻入住在父母或其中一方的家中的原因之一,对于年轻男性来说尤其如此。和没有工作的年轻男性相比，有工作的年轻男性居住在父母家的可能性更小。近几十年来，年轻男性的就业率大幅下降。有工作的年轻男性比例在I960年左右达到顶峰，占比84%。2014年，在18至34岁的男性中，只有71% 的人有工作。薪酬的变化趋势也是如此。年轻男性的工资（经通胀调整后）自1970年以来一直处于下降趋势,并且从2000年到2010年下降显著。随着工资的下降，住在父母或其中一方的家中的年轻男性的比例开始上升。"
+        },
+        {
+          "label": "I",
+          "en": "Economic factors seem to explain less of why young adult women are increasingly likely to live at home. Generally, young women have had growing success in the paid labor market since 1960 and hence might increasingly be expected to be able to afford to afford to live independently of their parents. For women, delayed marriage-which is related, in part, to labor market outcomes for men-may explain more of the increase in their living in the family home.",
+          "zh": "经济因素似乎没有那么容易解释为什么年轻女性越来越喜欢居住在父母家里。总体来说，自I960年以来,年轻女性在有偿劳动力市场中取得了越来越大的成功。因此，人们对女性能独立于父母生活的能力越来越期待。对女性而言，推迟结婚一这在某种程度上与劳动力市场上男性就业不景气相关一或许能更好地解释为什么越来越多的女性选择在父母家居住。"
+        },
+        {
+          "label": "J",
+          "en": "The Great Recession (and modest recovery) has also been associated with an increase in young adults living at home. Initially in the wake of the recession, college enrollments expanded, boosting the ranks of young adults living at home. And given the weak job opportunities facing young adults, living at home was part of the private safety net helping young adults to weather the economic storm.",
+          "zh": "经济大萧条（以及轻微的经济复苏）也与越来越多的年轻入住在父母家这一情况有所关联。最初，在经济衰退之后，大学入学人数增加，这使得居住在父母家的年轻人更多了。并且，鉴于年轻人面临的就业机会不足,住在父母家就成了个人安全体系的一部分，使他们平安度过经济风暴。"
+        },
+        {
+          "label": "K",
+          "en": "Beyond gender, young adult's living arrangements differ considerably by education— which is tied to financial means. For young adults without a bachelor's degree, as of 2008 living at home with their parents was more prevalent than living with a romantic partner. By 2014, 36% of 18-to 34-year-olds who had not completed a bachelor's degree were living with their parent(s) while 27% were living with a spouse or partner. Among college graduates, in 2014 46% were married or living with a partner, and only 19% were living with their parent(s). Young adults with a college degree have fared much better in the labor market than their less-educated counterparts, which has in turn made it easier to establish their own households.",
+          "zh": "除性别差异外，年轻人的居住方式还因受教育程度的不同而有很大差异一受教育情况与经济状况息息相关。对于没有学士学位的年轻人而言,如在2008年,与父母同住就比与伴侣同住更普遍。到2014年，在18至34岁未获得学士学位的成年人中.有36% 的人与父母同住，27% 的人与配偶或伴侣同住。在2014年的大学毕业生中，有46% 的人已婚或与伴侣同居，只有19% 的人与父母或其中一方同住。拥有大学学历的年轻人在劳动力市场上的表现要比受教育程度较低的同龄人好得多,这反过来使他们更容易建立自己的家庭。"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "Unemployed young men are more likely to live with their parents than the employed.",
+          "answer": "H",
+          "evidenceQuote": "Employed young men are much less likely to live at home than young men without a job, and employment among young men has fallen significantly in recent decades.",
+          "analysis": "【定位】由题干中的Unemployed young men 和live with their parents定位到文章H）段第二句。【精析】同义转述题。定位句提到*和没有工作的年轻男性相比,有工作的年轻男性居住在父母家的可能性更小。由此可知，与有工作的年轻男性相比，没有工作的年轻男性更倾向于和父母同住。题干中的Unemployed young men对应原文中的young men without a job,题干中的 the employed对应原文中的Employed young men,题干是对定位句的同义转述，只是将比较对象调换顺序，故 答案为H）。",
+          "analysisStructured": {
+            "conclusion": "选 H：定位句提到*和没有工作的年轻男性相比,有工作的年轻男性居住在父母家的可能性更小。由此可知，与有工作的年轻男性相比，没有工作的年轻男性更倾向于和父母同住。",
+            "locate": "由题干中的Unemployed young men 和live with their parents定位到文章H）段第二句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "young men without a job",
+                "target": "Unemployed young men",
+                "note": "同义替换"
+              },
+              {
+                "source": "Employed young men",
+                "target": "the employed",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "In 2014, the percentage of men aged 18 to 34 living with their parents was greater than that of their female counterparts.",
+          "answer": "E",
+          "evidenceQuote": "For men aged 18 to 34, living at home with mom and/or dad has been the dominant living arrangement since 2009, In 2014, 28% of young men were living with a spouse of partner in their own home, while 35% were living in the home of their parent(s).",
+          "analysis": "【定位】由题干中的2014、men aged 18 to 34 和female counterparts定位到文章E ）段第二至四句。【精析】细节归纳题。定位句指出*对于18 至34岁的男性而言，自2009年以来，住在父母或其中一方的家里就一直是他们的主流居住方式。2014年,28% 的年轻男性在自己的家中和配偶或伴侣一同生活，而35% 的入住在父母或其中一方的家中。但是对于年轻女性而言，跟与父母或其中一方同住相比（占比29%）, 她们依旧更倾向于与配偶或伴侣一起生活（占比35%）。由此可知，2014年,和父母同住的18 至34 岁成年男性所占比例比相同年龄段的女性要高。题干是对定位段的归纳概括，故 答案为E）。",
+          "analysisStructured": {
+            "conclusion": "选 E：定位句指出*对于18 至34岁的男性而言，自2009年以来，住在父母或其中一方的家里就一直是他们的主流居住方式。2014年,28% 的年轻男性在自己的家中和配偶或伴侣一同生活，而35% 的入住在父母或其中一方的家中。",
+            "locate": "由题干中的2014、men aged 18 to 34 和female counterparts定位到文章E ）段第二至四句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "The percentage of young people who are married or live with a partner has greatly decreased in the past three decades or so.",
+          "answer": "G",
+          "evidenceQuote": "While cohabitation ( R ) has been on the rise, the overall share of young adults either married or living with an unmarried partner has substantially fallen since 1990.",
+          "analysis": "【定位】由题干中的percentage of young people和 married or live with a partner 定位到文章 G）段最后一■句。【精析】同义转述题。定位句指出，尽管同居现象呈上升趋势，但自1990年以来，所有已婚和未婚同居的年轻人的总体比例大幅下降。题干中的greatly decreased 和 in the past three decades 分别对应定位句中的substantially fallen和since 1990*故 答案为G）。",
+          "analysisStructured": {
+            "conclusion": "选 G：定位句指出，尽管同居现象呈上升趋势，但自1990年以来，所有已婚和未婚同居的年轻人的总体比例大幅下降。",
+            "locate": "由题干中的percentage of young people和 married or live with a partner 定位到文章 G）段最后一■句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "Around the mid-20th century, only 20 percent of 18-to 34-year-olds lived in their parents' home.",
+          "answer": "B",
+          "evidenceQuote": "This type of arrangement peaked around 1960, when 62% of the nation's 18-to 34-year-olds were living with a spouse or partner in their own household, and only one-in-five were living with their parents.",
+          "analysis": "【定位】由题干中的the mid-20th century和20 percent定位到文章B）段最后一句。【精析】同义转述题。定位句指出，这样的居住方式（与伴侣同住）在I960年左右达到顶峰，当时全国18至34 岁的人中，有62% 的人与配偶或伴侣同住在自己的家中，只有五分之一的人与父母同住。题干中的the mid-20th century指的就是定位句中的around 1960,而题干中的20 percent对应定位句中的one-in-five,故 答案为B）。",
+          "analysisStructured": {
+            "conclusion": "选 B：定位句指出，这样的居住方式（与伴侣同住）在I960年左右达到顶峰，当时全国18至34 岁的人中，有62% 的人与配偶或伴侣同住在自己的家中，只有五分之一的人与父母同住。",
+            "locate": "由题干中的the mid-20th century和20 percent定位到文章B）段最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "one-in-five",
+                "target": "percent",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "Young adults with a college degree found it easier to live independently of their parents.",
+          "answer": "K",
+          "evidenceQuote": "Young adults with a college degree have fared much better in the labor market than their less-educated counterparts, which has in turn made it easier to establish their own households.",
+          "analysis": "【定位】由题干中的college degree定位到文章K）段最后一■句。【精析】同义转述题。定位句指出，拥有大学学历的年轻人在劳动力市场上的表现要比受教育程度较低的同龄人好得多，这反过来使他们更容易建立自己的家庭。题干中的live independently of their parents 对应定位句中的 establish their own households,故答案为 K）o",
+          "analysisStructured": {
+            "conclusion": "选 K：定位句指出，拥有大学学历的年轻人在劳动力市场上的表现要比受教育程度较低的同龄人好得多，这反过来使他们更容易建立自己的家庭。",
+            "locate": "由题干中的college degree定位到文章K）段最后一■句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "establish their own households",
+                "target": "live independently of their parents",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "Young men are less likely to end up as single parents than young women.",
+          "answer": "F",
+          "evidenceQuote": "This is mainly because women are more likely than men to be single parents living with their children.",
+          "analysis": "【定位】由题干中的are less likely to 和single parents定位到文章F）段第二句。【精析】同义转述题。定位句指出，这主要是因为女性比男性更有可能成为与孩子一起生活的单亲父母。题干中的 less likely to end up as single parents 对应定位句中的 more likely than men to be single parents,故答案为 F） „",
+          "analysisStructured": {
+            "conclusion": "选 F：定位句指出，这主要是因为女性比男性更有可能成为与孩子一起生活的单亲父母。",
+            "locate": "由题干中的are less likely to 和single parents定位到文章F）段第二句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "more likely than men to be single parents",
+                "target": "less likely to end up as single parents",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "More young adult women live with their parents than before due to delayed marriage.",
+          "answer": "I",
+          "evidenceQuote": "Economic factors seem to explain less of why young adult women are increasingly likely to live at home.",
+          "analysis": "【定位】由题干中的delayed marriage定位到文章I）段最后一■句。【精析】同义转述题。定位句指出，对女性而言，推迟结婚一这在某种程度上与劳动力市场上男性就业不景气相关一或许能更好地解释为什么越来越多的女性选择在父母家居住。题干中的due to 对应定位句中的explain,故 答案为I）。",
+          "analysisStructured": {
+            "conclusion": "选 I：定位句指出，对女性而言，推迟结婚一这在某种程度上与劳动力市场上男性就业不景气相关一或许能更好地解释为什么越来越多的女性选择在父母家居住。题干中的due to 对应定位句中的explain,故 答案为I）。",
+            "locate": "由题干中的delayed marriage定位到文章I）段最后一■句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "explain",
+                "target": "due to",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "The percentage of young men who live with their parents has grown due to their decreased pay in recent decades.",
+          "answer": "H",
+          "evidenceQuote": "Employed young men are much less likely to live at home than young men without a job, and employment among young men has fallen significantly in recent decades.",
+          "analysis": "【定位】由题干中的grown和decreased pay定位到文章H）段最后一句。【精析】同义转述题。定位句指出，随着工资的下降，住在父母或其中一方的家中的年轻男性的比例开始上升。题干中的their decreased pay对应定位句中的wages have fallen,故 答案为H） „",
+          "analysisStructured": {
+            "conclusion": "选 H：定位句指出，随着工资的下降，住在父母或其中一方的家中的年轻男性的比例开始上升。题干中的their decreased pay对应定位句中的wages have fallen,故 答案为H） „",
+            "locate": "由题干中的grown和decreased pay定位到文章H）段最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "wages have fallen",
+                "target": "their decreased pay",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "The rise in the number of college students made more young adults live with their parents.",
+          "answer": "J",
+          "evidenceQuote": "Initially in the wake of the recession, college enrollments expanded, boosting the ranks of young adults living at home.",
+          "analysis": "【定位】由题干中的rise in the number of college students定位到文章J）段第二句。【精析】同义转述题。定位句指出，最初，在经济衰退之后,大学入学人数增加,这使得居住在父母家的年轻人更多了。题干中的The rise in the number of college students 对应定位句中的college enrollments expanded,故答案为 J）。",
+          "analysisStructured": {
+            "conclusion": "选 J：定位句指出，最初，在经济衰退之后,大学入学人数增加,这使得居住在父母家的年轻人更多了。",
+            "locate": "由题干中的rise in the number of college students定位到文章J）段第二句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "college enrollments expanded",
+                "target": "The rise in the number of college students",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "One reason for young adults to live with their parents is that they get married late or stay single all their lives.",
+          "answer": "G",
+          "evidenceQuote": "A variety of factors contribute to the long-run increase in the share of young adults living with their parents.",
+          "analysis": "【定位】由题干中的reason,get married la te和stay single定位到文章G）段第一至四句。【精析】同义转述题。定位句指出，与父母同住的年轻人所占比例的长期增长是由多种因素造成的。第一个因素是结婚时间的推迟（如果不是拒绝结婚的话）。人们的平均初婚年龄几十年来一直在不断往后推延。另夕卜，越来越多的年轻人可能会完全拒绝结婚。题干中的get married late 对应定位句中的postponement of if not retreat from marriage,故 答案为G） „",
+          "analysisStructured": {
+            "conclusion": "选 G：定位句指出，与父母同住的年轻人所占比例的长期增长是由多种因素造成的。第一个因素是结婚时间的推迟（如果不是拒绝结婚的话）。",
+            "locate": "由题干中的reason,get married la te和stay single定位到文章G）段第一至四句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "postponement of if not retreat from marriage",
+                "target": "get married late",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "According to the majority of Americans, women are every bit as capable of being good political leaders as men. The same can be said of their ability to dominate the corporate boardroom. And according to a new Pew Research Center survey on women and leadership, most Americans find women indistinguishable from men on key leadership traits such as intelligence and capacity for innovation, with many saying they're stronger than men in terms of being passionate and organized leaders.",
+            "So why, then, are women in short supply at the top of government and business in the United States? According to the public, at least, it's not that they lack toughness, management talent or proper skill sets.",
+            "It's also not all about work-life balance. Although economic research and previous survey findings have shown that career interruptions related to motherhood may make it harder for women to advance in their careers and compete for top executive jobs, relatively few adults in the recent survey point to this as a key barrier for women seeking leadership roles. Only about one-in-five say women's family responsibilities are a major reason why there aren't more females in top leadership positions in business and politics.",
+            "Instead, topping the list of reasons, about four-in-ten Americans point to a double standard for women seeking to climb to the highest levels of either politics or business, where they have to do more than their male counterparts to prove themselves. Similar shares say the electorate(选民)and corporate America are just not ready to put more women in top leadership positions.",
+            "As a result, the public is divided about whether the imbalance in corporate America will change in the foreseeable future, even though women have made major advances in the workplace. While 53% believe men will continue to hold more top executive positions in business in the future, 44% say it's only a matter of time before as many women are in top executive positions as men. Americans are less doubtful when it comes to politics: 73% expect to see a female president in their lifetime."
+          ],
+          "paragraphsZh": [
+            "大多数美国人认为，女性和男性同样有能力成为优秀的政治领袖。她们也同样有能力主持公司董事会。皮尤研究中心一项有关女性和领导力的新的调查显示，大多数美国人认为，在智力和创新能力等关键的领导力特质上*女性与男性没有什么区别。很多人表示,在热情和组织力方面，女性比男性更强。",
+            "那么，为什么女性在美国政府和商界担任高层职位的人数并不是很多呢？至少在公众看来,这并不是因为她们缺乏韧性、管理才能或适当的技能。",
+            "这也不全是因为女性很难平衡工作和生活。虽然经济研究和之前的调查结果表明*女性因为生育造成的职业中断可能会使她们更难在职业生涯中取得进步,更难竞争高管职位，但在最近的调查中，相对来说只有很少的人认为这是构成女性寻求领导角色的主要障碍。只有大约五分之一的人表示,商界和政界的女性高管之所以不多，其主要原因是女性肩负了太多的家庭责任。",
+            "相反，约40% 的美国人认为，最主要的原因是那些想要跻身政界或商界高层的女性需要面对双重标准,她们需要比男性做得更多来证明自己。同样多的人表示，选民和美国企业还没有准备好让更多的女性担任高层领导职位。",
+            "因此,尽管女性在职场上取得了重大进步，但在不久的未来,公众对美国公司内部的不平衡状况是否会发生改变意见不一。53% 的人认为*未来男性将继续担任更多的高层管理职位,44% 的人表示，女性担任高层管理职位的人数与男性一样多只是时间问题。在政治方面*美国人对此更有信心：73%的人希望在有生之年能见到一位女性总统。"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What do most Americans think of women leaders according to a new Pew Research Center survey?",
+              "options": {
+                "A": "They have to do more to distinguish themselves.",
+                "B": "They have to strive harder to win their positions.",
+                "C": "They are stronger than men in terms of willpower.",
+                "D": "They are just as intelligent and innovative as men."
+              },
+              "answer": "D",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的a new Pew Research Center survey定位到首段最后一句。【精析】细节辨认题。定位句指出，皮尤研究中心一项有关女性和领导力的新的调查显示，大多数美国人认为,在智力和创新能力等关键的领导力特质上，女性与男性没有什么区别。故 答案为D) “她们和男性一样聪明，一样有创新能力【避错】选项A)和B)是根据第四段第一句设置的干扰项。第四段第一句提到，那些想要跻身政界或商界高层的女性需要面对双重标准，她们需要比男性做得更多来证明自己。但是这是约40%的美国人的观点，并不是皮尤研究中心新的调查中显示的大多数美国人的观点，故排除A )“她们必须做得更多才能脱颖而出”和B)“她们必须更加努力才能赢得她们的职位”。文章并未提及有关女性的意志力的问题，故排除C )“她们的意志力比男性强",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句指出，皮尤研究中心一项有关女性和领导力的新的调查显示，大多数美国人认为,在智力和创新能力等关键的领导力特质上，女性与男性没有什么区别。故 答案为D) “她们和男性一样聪明，一样有创新能力",
+                "locate": "由题干中的a new Pew Research Center survey定位到首段最后一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "选项A)和B)是根据第四段第一句设置的干扰项。第四段第一句提到，那些想要跻身政界或商界高层的女性需要面对双重标准，她们需要比男性做得更多来证明自己。但是这是约40%的美国人的观点，并不是皮尤研究中心新的调查中显示的大多数美国人的观点，故排除A )“她们必须做得更多才能脱颖而出”和B)“她们必须更加努力才能赢得她们的职位”。文章并未提及有关女性的意志力的问题，故排除C )“她们的意志力比男性强"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What do we learn from previous survey findings about women seeking leadership roles?",
+              "options": {
+                "A": "They have unconquerable difficulties on their way to success.",
+                "B": "They are lacking in confidence when competing with men.",
+                "C": "Their failures may have something to do with family duties.",
+                "D": "Relatively few are hindered in their career advancement."
+              },
+              "answer": "C",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的previous survey findings和seeking leadership roles定位到第三段第二句。【精析】推理判断题。定位句提到,虽然经济研究和之前的调查结果表明，女性因为生育造成的职业中断可能会使她们更难在职业生涯中取得进步，更难竞争高管职位，但在最近的调查中，相对来说只有很少的人认为这是构成女性寻求领导角色的主要障碍。由此可知，之前的调查认为，女性的家庭责任会令其更难推进职业生涯，也很难在工作中去竞争高管职位，故 答案为C)“她们的失败可能与家庭责任有关”。【避错】文中未提及A)“她们在通往成功的道路上遇到了不可克服的困难''和B)“她们在与男性竞争时缺乏自信”*故排除;定位句指出*之前的调查结果表明，女性因为生育造成的职业中断可能会使她们更难在职业生涯中取得进步，更难竞争高管职位,D) “相对较少的人在她们的职业发展中受到阻碍”与定位句的意思刚好相反，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句提到,虽然经济研究和之前的调查结果表明，女性因为生育造成的职业中断可能会使她们更难在职业生涯中取得进步，更难竞争高管职位，但在最近的调查中，相对来说只有很少的人认为这是构成女性寻求领导角色的主要障碍。",
+                "locate": "由题干中的previous survey findings和seeking leadership roles定位到第三段第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What is the primary factor keeping women from taking top leadership positions according to the recent survey?",
+              "options": {
+                "A": "Personality traits.",
+                "B": "Family responsibilities.",
+                "C": "Gender bias.",
+                "D": "Lack of vacancies."
+              },
+              "answer": "B",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的the primary factor和taking top leadership positions定位到第四段第一句。【精析】细节辨认题。定位句指出，约40% 的美国人认为，最主要的原因是那些想要跻身政界或商界高层的女性需要面对双重标准*她们需要比男性做得更多来证明自己。由此可见，根据最近的调查*阻碍女性担任高层领导职位的主要因素是女性需要面对双重标准，即人们对女性有性别歧视*故 答案为B)。【避错】文中未提及A)“个性特征''和D)\"缺少职位空缺''.故排除;第三段最后一句指出，只有约五分之一的人认为女性肩负太多的家庭责任是她们担任高层领导的主要障碍,故排除C)“家庭责任",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句指出，约40% 的美国人认为，最主要的原因是那些想要跻身政界或商界高层的女性需要面对双重标准*她们需要比男性做得更多来证明自己。由此可见，根据最近的调查*阻碍女性担任高层领导职位的主要因素是女性需要面对双重标准，即人们对女性有性别歧视*故 答案为B)。",
+                "locate": "由题干中的the primary factor和taking top leadership positions定位到第四段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "第三段最后一句指出，只有约五分之一的人认为女性肩负太多的家庭责任是她们担任高层领导的主要障碍,故排除C)“家庭责任"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What does the passage say about corporate America in the near future?",
+              "options": {
+                "A": "More and more women will sit in the boardroom.",
+                "B": "Gender imbalance in leadership is likely to change.",
+                "C": "The public is undecided about whether women will make good leaders.",
+                "D": "People have opposing opinions as to whether it will have more women leaders."
+              },
+              "answer": "D",
+              "evidencePara": 5,
+              "analysis": "【定位】由题干中的corporate America和in the near future定位到第五段第一、二句。【精析】推理判断题。定位句提到,尽管女性在职场上取得了重大进步，但在不久的未来，公众对美国公司内部的不平衡状况是否会发生改变意见不一。53%的人认为,未来男性将继续担任更多的高层管理职位;44%的人表示,女性担任高层管理职位的人数与男性一样多只是时间问题。由此可知，关于是否会有更多的女性领导人，人们有不同的意见，故 答案为D )。【避错】定位句指出*在不久的未来，公众对美国公司内部的不平衡状况是否会发生改变意见不一，故排除A)“越来越多的女性将进入董事会”和B)“领导层的性别失衡可能会改变原文中未提及C) “公众不确定女性是否会成为优秀的领导者”，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句提到,尽管女性在职场上取得了重大进步，但在不久的未来，公众对美国公司内部的不平衡状况是否会发生改变意见不一。53%的人认为,未来男性将继续担任更多的高层管理职位;44%的人表示,女性担任高层管理职位的人数与男性一样多只是时间问题。",
+                "locate": "由题干中的corporate America和in the near future定位到第五段第一、二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "定位句指出*在不久的未来，公众对美国公司内部的不平衡状况是否会发生改变意见不一，故排除A)“越来越多的女性将进入董事会”和B)“领导层的性别失衡可能会改变原文中未提及C) “公众不确定女性是否会成为优秀的领导者”，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What do most Americans expect to see soon on America's political stage?",
+              "options": {
+                "A": "A woman in the highest position of government.",
+                "B": "More and more women actively engaged in politics.",
+                "C": "A majority of women voting for a female president.",
+                "D": "As many women in top government positions as men."
+              },
+              "answer": "A",
+              "evidencePara": 5,
+              "analysis": "【定位】由题干中的America's political stage定位到最后一■段最后一■句。【精析】推理判断题。定位句指出，在政治方面，美国人对此更有信心,73%的人希望在有生之年能见到一位女性总统。由此可知*大多数美国人希望能有女性在政府中担任最高职位，故 答案为A)。【避错】文中未提及B) “越来越多的女性积极参与政治”和C )“大多数女性投票选举女总统”，故排除;最后一段第二句提到，44%的人表示，女性担任高层管理职位的人数与男性一样多只是时间问题*但这是人们对商界的看法，而非政界,故排除D) “政府高层职位上的女性与男性一样多",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句指出，在政治方面，美国人对此更有信心,73%的人希望在有生之年能见到一位女性总统。由此可知*大多数美国人希望能有女性在政府中担任最高职位，故 答案为A)。",
+                "locate": "由题干中的America's political stage定位到最后一■段最后一■句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "最后一段第二句提到，44%的人表示，女性担任高层管理职位的人数与男性一样多只是时间问题*但这是人们对商界的看法，而非政界,故排除D) “政府高层职位上的女性与男性一样多"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "People have grown taller over the last century, with South Korean women shooting up by more than 20cm on average, and Iranian men gaining 16.5cm. A global study looked at the average height of 18-year-olds in 200 countries between 1914 and 2014.",
+            "The results reveal that while Swedes were the tallest people in the world in 1914, Dutch men have risen from 12th place to claim top spot with an average height of 182.5cm. Latvian women， meanwhile, rose from 28th place in 1914 to become the tallest in the world a century later, with an average height of 169.8cm.",
+            "James Bentham, a co-author of the research from Imperial College, London, says the global trend is likely to be due primarily to improvements in nutrition and healthcare. \"An individual's genetics has a big influence on their height, but once you average over whole populations, genetics plays a less key role,\" he added.",
+            "A little extra height brings a number of advantages, says Elio Riboli of Imperial College. \"Being taller is associated with longer life expectancy,\" he said. \"This is largely due to a lower risk of dying of cardiovascular(心血管的)disease among taller people.\"",
+            "But while height has increased around the world, the trend in many countries of north and sub-Saharan Africa causes concern, says Riboli. While height increased in Uganda and Niger during the early 20th century, the trend has reversed in recent years, with height decreasing among 18-year-olds.",
+            "\"One reason for these decreases in height is the economic situation in the 1980s,\" said Alexander Moradi of the University of Sussex. The nutritional and health crises that followed the policy of structural adjustment, he says, led to many children and teenagers failing to reach their full potential in terms of height.",
+            "Bentham believes the global trend of increasing height has important implications. \"How tall we are now is strongly influenced by the environment we grew up in,\" he said. \"If we give children the best possible start in life now, they will be healthier and more productive for decades to come.\""
+          ],
+          "paragraphsZh": [
+            "在过去的一个世纪里，人们的身高不断增长*其中韩国女性的平均身高增加了 2 0 多厘米*伊朗男性的平均身高增加了 16.5 厘米。一项全球研究调查了 1914年至2014年间200个国家18岁人群的平均身 iWl O",
+            "调查结果显示，虽然在1914年时,瑞典人是世界上最高的人群,但目前荷兰男性的平均身高为182.5 厘米，从第12位跃居首位。与此同时,拉脱维亚女性的平均身高为169. 8 厘米，从1914年的第28位升至一个世纪后的世界第一位。",
+            "伦敦帝国理工学院的詹姆斯• 边沁是这项研究的合著者之一，他认为全球身高增长的趋势可能主要是由于营养和医疗保健的改善。他补充说:“一个人的基因对其身高有很大的影响，但是一旦把他们的身高平均到整个人口基数中.基因的作用就不那么重要了。”",
+            "帝国理工学院的埃利奥•诺里博利说*身高稍微高一点儿会带来很多好处。他说:“个子越高，预期寿命越长。这主要是由于高个子人群死于心血管疾病的风险较低。”",
+            "诺里博利说，虽然世界各地的人们身高都在增长,但是北非和撒哈拉以南非洲地区的许多国家的身高变化趋势引起了人们的关注。尽管乌干达人和尼日尔人的身高在管世纪初呈增长趋势，但近年来这一趋势发生了逆转,1 8 岁人群的身高呈下降趋势。",
+            "苏塞克斯大学的亚历山大• 莫拉迪说:“身高下降的原因之一是20世纪80年代的经济形势。''他表示，结构调整政策带来了营养和健康危机，从而导致许多儿童和青少年未能充分发挥身高方面的潜力。",
+            "边沁认为,全球身高增长趋势具有重要意义。“我们现在的身高很大程度上受到成长环境的影响.”他说。“如果我们现在就给孩子们最好的人生开端，那么他们在未来几十年里会更健康”会成为更有价值的人。”"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What does the global study tell us about people's height in the last hundred years?",
+              "options": {
+                "A": "There is a remarkable difference across continents.",
+                "B": "There has been a marked increase in most countries.",
+                "C": "The increase in people's height has been quickening.",
+                "D": "The increase in women's height is bigger than in men's."
+              },
+              "answer": "B",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的global study和people's height in the last hundred years 定位到首段。【精析】推理判断题。定位段指出，在过去的一个世纪里，人们的身高不断增长，其中韩国女性的平均身高增加了 20多厘米*伊朗男性的平均身高增加了 16. 5 厘米。一项全球研究调查了 1914年至2014年间200个国家18岁人群的平均身高。第二段接着指出调查结果，列举的几个国家身高均有显著增长。由此可推断,全球大多数国家身高都有明显的增长，故 答案为B）。【避错】由第二段指出的全球研究调查结果可知，几个国家身高均有显著增长。但由此无法得出各大洲身高之间存在着显著的差异.A ）为过度推断,故排除。第二段并未指出人们身高的增长一直在加快,故排除C）。根据第二段无法推出女性身高增长大于男性,D）属于过度推断*故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位段指出，在过去的一个世纪里，人们的身高不断增长，其中韩国女性的平均身高增加了 20多厘米*伊朗男性的平均身高增加了 16. 5 厘米。一项全球研究调查了 1914年至2014年间200个国家18岁人群的平均身高。",
+                "locate": "由题干中的global study和people's height in the last hundred years 定位到首段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "第二段并未指出人们身高的增长一直在加快,故排除C）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What does James Bentham say about genetics in the increase of people's height?",
+              "options": {
+                "A": "It counts less than generally thought.",
+                "B": "It outweighs nutrition and healthcare.",
+                "C": "It impacts more on an individual than on a population.",
+                "D": "It plays a more significant role in females than in males."
+              },
+              "answer": "C",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的James Bentham和genetics定位到第三段。【精析】推理判断题。定位段第二句提到*伦敦帝国理工学院的詹姆斯• 边沁认为一个人的基因对其身高有很大的影响，但是一旦把他们的身高平均到整个人口基数中，基因的作用就不那么重要了。由此可以推断，基因对于个体的影响大于对整个人群的影响，故 答案为C）。【避错】定位段并未提及基因的作用比人们普遍认为的要少,故排除A ）。定位段指出，边沁认为全球身高增长趋势可能主要是由于营养和医疗保健的改善。一个人的基因对其身高有很大的影响，但是一旦把他们的身高平均到整个人口基数中，基因的作用就不那么重要了。由此可见，对于整个群体来说,营养和医疗保健改善的作用要大于基因,故排除B）。定位段并未提及基因对女性的身高增长所起的作用大于男性*故排除D ）。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位段第二句提到*伦敦帝国理工学院的詹姆斯• 边沁认为一个人的基因对其身高有很大的影响，但是一旦把他们的身高平均到整个人口基数中，基因的作用就不那么重要了。由此可以推断，基因对于个体的影响大于对整个人群的影响，故 答案为C）。",
+                "locate": "由题干中的James Bentham和genetics定位到第三段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "定位段并未提及基因的作用比人们普遍认为的要少,故排除A ）"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "定位段指出，边沁认为全球身高增长趋势可能主要是由于营养和医疗保健的改善。一个人的基因对其身高有很大的影响，但是一旦把他们的身高平均到整个人口基数中，基因的作用就不那么重要了。由此可见，对于整个群体来说,营养和医疗保健改善的作用要大于基因,故排除B）"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "定位段并未提及基因对女性的身高增长所起的作用大于男性*故排除D ）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What does Elio Riboli say about taller people?",
+              "options": {
+                "A": "They tend to live longer.",
+                "B": "They enjoy an easier life.",
+                "C": "They generally risk fewer fatal diseases.",
+                "D": "They have greater expectations in life."
+              },
+              "answer": "A",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的Elio Riboli定位到第四段。【精析】细节辨认题。定位段指出,埃利奥•诺里博利认为稍微高一点儿会带来很多好处。个子越高，预期寿命越长。由此可见*个子越高，活得越久，故 答案为A ）。【避错】定位段并未提及高个子的人活得更轻松，故排除B）。定位段指出,埃利奥•诺里博利认为*个子越高，预期寿命越长。这主要是由于高个子人群死于心血管疾病的风险较低。但由此无法得出高个子的人通常患有致命疾病的风险要少，故排除C）。定位段指出,个子越高*活得越久。但由此并不能得出高个子的人对生活有更高的期望,D ）选项的干扰来自 life expectancy\"预期寿命\"和 expectations in life\"对生活的期望”之间的区别，故排除）。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位段指出,埃利奥•诺里博利认为稍微高一点儿会带来很多好处。个子越高，预期寿命越长。",
+                "locate": "由题干中的Elio Riboli定位到第四段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "定位段并未提及高个子的人活得更轻松，故排除B）"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "定位段指出,埃利奥•诺里博利认为*个子越高，预期寿命越长。这主要是由于高个子人群死于心血管疾病的风险较低。但由此无法得出高个子的人通常患有致命疾病的风险要少，故排除C）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What do we learn about 18-year-olds in Uganda and Niger?",
+              "options": {
+                "A": "They grow up slower than their peers in other countries.",
+                "B": "They are actually shorter than their earlier generations.",
+                "C": "They find it hard to bring their potential into full play.",
+                "D": "They have experienced many changes of government."
+              },
+              "answer": "B",
+              "evidencePara": 5,
+              "analysis": "【定位】由题干中的18-year-olds和in Uganda and Niger定位到第五段第二句。【精析】推理判断题。定位句提到,尽管乌干达人和尼日尔人的身高在2 0 世纪初呈增长趋势，但近年来这一趋势发生了逆转,1 8 岁人群的身高呈下降趋势。由此可知，乌干达和尼日尔的1 8 岁人群实际上比他们的前几代人更矮，故 答案为B ）。【避错】定位句是说近年来乌干达和尼日尔的18岁人群比他们前几代人要矮，而并不是比其他国家的同龄人成长得慢* A ）与定位句表述相矛盾,故排除。第六段第二句指出，结构调整政策带来了营养和健康危机，从而导致许多儿童和青少年未能充分发挥身高方面的潜力。但由此并不能得出乌干达和尼日尔的18岁人群很难充分发挥自己其他方面的潜力,C ）与文章表述不一致，故排除。第六段第一句指出，苏塞克斯大学的亚历山大• 莫拉迪认为，身高下降的原因之一是2 0 世纪8 0 年代的经济形势。但根据本句无法推出乌干达和尼日尔的18岁人群经历了政府的许多变化,故排除D ）。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句提到,尽管乌干达人和尼日尔人的身高在2 0 世纪初呈增长趋势，但近年来这一趋势发生了逆转,1 8 岁人群的身高呈下降趋势。由此可知，乌干达和尼日尔的1 8 岁人群实际上比他们的前几代人更矮，故 答案为B ）。",
+                "locate": "由题干中的18-year-olds和in Uganda and Niger定位到第五段第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "第六段第一句指出，苏塞克斯大学的亚历山大• 莫拉迪认为，身高下降的原因之一是2 0 世纪8 0 年代的经济形势。但根据本句无法推出乌干达和尼日尔的18岁人群经历了政府的许多变化,故排除D ）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What does James Bentham suggest we do?",
+              "options": {
+                "A": "Watch closely the global trend in children's development.",
+                "B": "Make sure that our children grow up to their full height.",
+                "C": "Try every means possible to improve our environment.",
+                "D": "Ensure our children grow up in an ideal environment."
+              },
+              "answer": "D",
+              "evidencePara": null,
+              "analysis": "【定位】由题干中的James Bentham suggest定位到最后一■段最后两句。【精析】推理判断题。定位句指出，边沁认为我们现在的身高很大程度上受到成长环境的影响。如果我们现在就给孩子们最好的人生开端,那么他们在未来几十年里会更健康、会成为更有价值的人。由此可知，边沁认为我们应确保我们的孩子在一个理想的环境中成长.故 答案为D ）。【避错】文中没有提及“应密切关注全球孩子发展趋势”的相关信息*故排除A ）。根据文章无法得出“要确保我们的孩子可以充分长高”，故排除B）。根据定位句无法推出“尽一切可能要改善我们的环境”,C ）为迷惑性选项，改善环境与保证孩子在理想环境中成长为两个概念，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句指出，边沁认为我们现在的身高很大程度上受到成长环境的影响。如果我们现在就给孩子们最好的人生开端,那么他们在未来几十年里会更健康、会成为更有价值的人。",
+                "locate": "由题干中的James Bentham suggest定位到最后一■段最后两句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "文中没有提及“应密切关注全球孩子发展趋势”的相关信息*故排除A ）"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "根据文章无法得出“要确保我们的孩子可以充分长高”，故排除B）"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "舞狮作为中国传统民间表演已有2 000多年历史。在狮子舞中，两位表演者同披一件狮子服，一个舞动头部，另一个舞动身体和尾巴。他们熟练配合，模仿狮子的各种动作。狮子是兽中之王，象征幸福和好运，所以人们通常在春节和其他节日期间表演狮子舞。狮子舞也可能出现在其他重要场合，如商店开业和结婚典礼，往往吸引许多人观赏。",
+    "referenceEn": "Lanterns originated in the Eastern Han Dynasty, and were at first used primarily for lighting. In the Tang Dynasty, people used red lanterns to celebrate a stable life. Since then, lanterns have become popular in many parts of China. Lanterns are usually made of brightly-colored tissue paper in a variety of shapes and sizes. In traditional Chinese culture, red lanterns symbolize a happy life and flourishing business, usually hung during festivals like the Spring Festival, the Lantern Festival and the National Day. Today, red lanterns can also be seen in many other parts of the world.",
+    "keyPhrases": [
+      "手提灯 hand-lamp",
+      "容器 container",
+      "火焰 flam e",
+      "点亮灯笼 light the lantern",
+      "纸灯笼 paper lantern",
+      "照亮 illuminate",
+      "老式的 old-fashioned",
+      "用于发信号 be used for signaling"
+    ],
+    "analysis": "1 . 第一句也可处理为“状语+ 主干”结构，译为“Dating back to the Eastern Han Dynasty, lanterns were at first used mainly for lighting. \\2 . 第二句中的“人们用红灯笼来庆祝安定的生活”也可使用被动结构，译为 red lanterns were used by people to celebrate a stable lifeo3 . 第三句中的“从那时起”是典型的完成时的时间状语，注意句子应用完成时态，可译为 lanterns have become popular in many parts of China或 lanterns have widely spread in much of Chinao4 . 第四句中的“用色彩鲜艳的薄纸制作”可译为are made of brightly-colored tissue paper；\"形状和尺寸各异”可处理为独立的句子“Theycome in a variety of shapes and sizes.”或译为介词短语 in various/a variety of shapes and sizes 作状语 o5 . 第五句中的“象征生活美满和生意兴隆”还可译为are a symbol of the happiness in life and the prosperity of businesso “通常在春节、元宵节和国庆等节日期间悬挂”可处理为过去分词短语作状语，译为usually hung during festivals like the Spring Festival, the Lantern Festival and the National Day,也可处理为独立的句子，译为“They are usually hung during festivals such as…”。6 . 第六句也可以处理为主动结构“Today, red lanterns appear in many other parts of the world."
+  }
+}

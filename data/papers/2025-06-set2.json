@@ -1,0 +1,1888 @@
+{
+  "id": "2025-06-set2",
+  "title": "2025年6月英语四级真题（第2套）",
+  "year": 2025,
+  "month": 6,
+  "set": 2,
+  "audioPath": "audio/2025-06-set2.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "Suppose your university is conducting a survey to collect students' opinions on the appropriate use of AI technology in assisting learning. You are now to write an essay to express your view. You will have 30 minutes to write the essay. You should write at least且Q words but no more than垃Q words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "offering students personalized learning experiences and efficient academic support. However, its use must be carefully managed to ensure it enhances, rather than hinders, genuine learning.\n\nFirstly, AI can assist in simplifying complex concepts through intelligent tutoring systems, providing instant feedback and tailored study plans. For example, language-learning apps use AI to adapt exercises to individual progress. Secondly, A-powered tools for writing help improve writing skills without replacing students original thinking. Nevertheless, over-reliance on AI may weaken critical thinking and creativity. Therefore, students should use AI as a supplement, not a substitute, for independent learning.\n\nIn conclusion, AI technology, when used appropriately, can greatly benefit students by offering support and enhancing efficiency. Universities should guide students in balancing AI assistance with active engagement in learning to maximize its advantages while maintaining academic integrity.",
+    "sampleTranslation": "术的使用，让其发挥作用而不是成为简化复杂概念。提高写作技能。削弱批判性思维和创造力。学生极大受益。智能辅助与主动学习的关系。\n\n人工智能技术已成为教育领域的重要工具，它能为学生提供个性化学习体验和高效的学术支持。然而,其使用必须得到谨慎管理，以确保其促进而非阻碍真正的学习。\n\n首先，人工智能可以通过智能辅导系统帮助简化复杂概念，提供即时反馈和量身定制的学习计划。例如，语言学习类应用利用人工智能技术调整练习内容以适应个人进度。其次，人工智能驱动的写作辅助工具能在不取代学生原创思考的前提下提升其写作能力。尽管如此，过度依赖人工智能可能会削弱批判性思维和创造力。因此，学生应将人工智能作为自主学习的补充而非替代。\n\n总之，如果使用得当，人工智能技术可以通过提供支持和提高效率，使学生受益匪浅。高校应引导学生在利用人工智能辅助与主动学习之间取得平衡，在保持学术诚信的同时，充分发挥其优势。想知道四级第二套试题如何考查写作、听力、阅读和段落翻译吗？请跟随老师一起领略四级真题的真谛吧！扫描上方二维码便可一探究竞！",
+    "scoringPoints": [
+      "作文要求考生假设自己所在的大学正在进行一项调查，收集学生对于正确使用人工智能技术辅助学习的看法，考生应就此话题写一篇短文发表自己的看法",
+      "对于人工智能辅助学习，一方面我们要擅于利用人工智能技术带来的便利，帮助自己提高学习效率，另一方面，我们应避免过度依赖人工智能，导致自己思维能力下降，考生应着眼于这两个方面展开论述"
+    ],
+    "usefulExpressions": [
+      "personalized 个性化的 tailored量身定制的",
+      "genuine 真正的 nevertheless 然而",
+      "simplify 简化 over-reliance过度依赖",
+      "instant feedback 即时反馈 critical thinking 批判性思维",
+      "supplement 补充",
+      "substitute 替代",
+      "maximize 充分利用",
+      "integrity 诚信"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              168.6
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A Florida teenager and an Atlanta woman won the overall men's and women's divisions Saturday at the annual 7 Mile Bridge Run. Vaclav Bursa, 15, of Big Pine Key, Florida, finished first overall. He completed the race in 41 minutes and 1 second and claimed the top spot in the men's division. Bursa won third place in the 2022 race. He is a student at Marathon High School. Joanna Stephens, 28, of Atlanta, completed the course in 41 minutes and 12 seconds. She won the women's division title and placed second overall. The race drew competitors from 41 US states. There were also runners from other countries, including Canada, the UK and Switzerland. The run closed the span between the Middle and Lower Keys to traffic for 3 hours Saturday. The April contest is one of the most popular running events in the southeastern United States. The race field filled within minutes after online registration opened in January.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What does the news report say about Vaclav Bursa and Joanna Stephens?",
+                "options": {
+                  "A": "They are young teenagers from Atlanta.",
+                  "B": "They won this year's 7 Mile Bridge Run.",
+                  "C": "They completed the race in less than 40 minutes.",
+                  "D": "They are both students at Marathon High School."
+                },
+                "answer": "B",
+                "analysis": "新闻开头提到，周六，在一年一度的七英里大桥赛跑中，一名佛罗里达州青少年和一名亚特兰大女子分别赢得了男子组和女子组的冠军，故选项B为正确答案，同时可【避错】排除选项A。根据新闻中的细节描述可知，男子组冠军瓦茨拉夫·布尔萨的比赛成绩为41分1秒，女子组冠军乔安娜·斯蒂芬斯的比赛成绩为41分12秒，两人用时均超过40分钟，故排除选项C。新闻中只提到瓦茨拉夫·布尔萨是马拉松高中的学生，而28岁的乔安娜·斯蒂芬斯显然不可能是马拉松高中的在读生，故排除选项D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻开头提到，周六，在一年一度的七英里大桥赛跑中，一名佛罗里达州青少年和一名亚特兰大女子分别赢得了男子组和女子组的冠军，故选项B为正确答案，同时可",
+                  "locate": "听力原文开头",
+                  "stemZh": "关于瓦茨拉夫·布尔萨和乔安娜·斯蒂芬斯，新闻报道说了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What do we learn about the April contest?",
+                "options": {
+                  "A": "It drew competitors from more than 40 countries.",
+                  "B": "It is watched live online by fans all over the world.",
+                  "C": "It closed the city of Big Pine Key to traffic for three hours.",
+                  "D": "It is one of the most popular running events in the southeastern U.S."
+                },
+                "answer": "D",
+                "analysis": "新闻结尾部分提到，四月的这场比赛是美国东南部最受欢迎的跑步赛事之一，故选项D为正确答案。新闻中提到，此次比赛吸引了美国41个州的参赛者，而非41个国家，故【避错】排除选项A。比赛时，中礁岛与下礁岛之间的交通封闭，而非大松礁岛的交通封闭，故排除选项C。选项B在新闻中并未提及，故可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻结尾部分提到，四月的这场比赛是美国东南部最受欢迎的跑步赛事之一，故选项D为正确答案。新闻中提到，此次比赛吸引了美国41个州的参赛者，而非41个国家，故",
+                  "locate": "听力原文结尾",
+                  "stemZh": "关于四月的这场比赛，我们可以得知什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              168.6,
+              284.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "British astronaut Tim Peake is stepping down permanently from his role as a European astronaut. He's going to take up a full-time position as ambassador for science and space instead-work he's been doing since 2019. The former British Army Air Corps helicopter pilot was selected as a European Space Agency astronaut in 2009. He flew helped dock two spacecraft. Tim said, \"Being an astronaut has been the most extraordinary experience. I've had the privilege of working with an exceptional team of individuals during the past 13 years with the agency. It has been incredibly exciting and rewarding. By assuming the role of an ambassador for human flights to space, I'll continue to support the European and the UK space agencies.\"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3,
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What do we learn from the news report about Tim Peake?",
+                "options": {
+                  "A": "He was once a full-time ambassador.",
+                  "B": "He was soon to retire from the army.",
+                  "C": "He became an astronaut in 2015.",
+                  "D": "He used to be a helicopter pilot."
+                },
+                "answer": "D",
+                "analysis": "解本篇新闻全程在介绍宇航员蒂姆·皮克，新闻中间部分提到，这位英国陆军航空兵团前直升机飞行员于2009年被选为欧洲宇航局的宇航员。由此可知，选项D为正确答案，同时【避错】排除选项C。其余两项新闻中均未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：解本篇新闻全程在介绍宇航员蒂姆·皮克，新闻中间部分提到，这位英国陆军航空兵团前直升机飞行员于2009年被选为欧洲宇航局的宇航员。由此可知，选项D为正确答案，同时",
+                  "locate": "听力原文细节处",
+                  "stemZh": "关于蒂姆·皮克，我们可以得知什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What does Tim Peake say about his work with the European Space Agency?",
+                "options": {
+                  "A": "It has been unbelievably exciting and rewarding.",
+                  "B": "It has been extraordinarily tough and demanding.",
+                  "C": "It has contributed a great deal to human flights to space.",
+                  "D": "It has given him exceptional privilege as an ambassador."
+                },
+                "answer": "A",
+                "analysis": "新闻后半部分蒂姆评价自己在欧洲宇航局13年的工作时说，这是一段极其令人振奋且有意义的经历。由此可知，选项A为正确答案。【避错】其余三项新闻中均未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻后半部分蒂姆评价自己在欧洲宇航局13年的工作时说，这是一段极其令人振奋且有意义的经历。由此可知，选项A为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "关于在欧洲宇航局的工作，蒂姆·皮克说了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              284.5,
+              432.6
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "An Asda store in Wales is now home to five cats after they wandered in and made themselves comfortable. The supermarket is known for its loyal customers, but now has a different kind of visitor that has appeared over the last year. Regular shoppers at the supermarket are familiar with the sight of several cats settling down in the shop aisles. The unusual situation started about 12 months ago, when one cat routinely started visiting the store. Local newspapers reported that puzzled customers posted on Facebook groups to try to find out if the cat was lost. But its owner assured the concerned customers it was very much loved and fed at home. It just enjoyed visiting the shop. Staff did their best to discourage the pet from hanging around. But instead of leaving and never coming back, it invited its friends round. There are now at least five different cats who come almost on a daily basis. They visit the store so much that staff have been forced to put up signs, asking their customers not to feed them.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What do we learn about the five cats seen in the Asda store?",
+                "options": {
+                  "A": "They are known for their loyalty to their owners.",
+                  "B": "They are brought in by the store's customers.",
+                  "C": "They are regular visitors to the store.",
+                  "D": "They are pets kept by the store staff."
+                },
+                "answer": "C",
+                "analysis": "22四级2025.6 [第二套A)它们以对主人的忠诚而闻名。B)它们是由商店的顾客带进来的。C)它们是商店的常客。D)它们是商店员工养的宠物。新闻开头就提到，威尔士的一家阿斯达超市如今成了五只猫的家。新闻末尾部分也提到，现在至少有五只不同的猫几乎每天都来超市，非常频繁地光顾超市。由此可知，选项C为正确答案。其余三个选项新闻中均未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：22四级2025.6 [第二套A)它们以对主人的忠诚而闻名。B)它们是由商店的顾客带进来的。",
+                  "locate": "听力原文开头",
+                  "stemZh": "关于在阿斯达超市看到的那五只猫，我们可以得知什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What did some customers think when they saw the first cat routinely appear in the store?",
+                "options": {
+                  "A": "It might be a nuisance to the loyal shoppers.",
+                  "B": "It might have been abandoned by its owner.",
+                  "C": "It might be 12 months old.",
+                  "D": "It might have got lost."
+                },
+                "answer": "D",
+                "analysis": "新闻中提到，12个月前，有一只猫开始定期光顾这家超市，一头雾水的顾客在脸书群组中发帖，试图弄清楚这只猫是否迷路了。由此可知，选项D为正确答案。其余三个选项新闻中均未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻中提到，12个月前，有一只猫开始定期光顾这家超市，一头雾水的顾客在脸书群组中发帖，试图弄清楚这只猫是否迷路了。由此可知，选项D为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "当看见第一只猫定期出现在超市里时，一些顾客是怎么想的?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What are customers asked not to do?",
+                "options": {
+                  "A": "Feed the cats.",
+                  "B": "Remove any store signs.",
+                  "C": "Sit in the shop aisles.",
+                  "D": "Bring in pets with them."
+                },
+                "answer": "A",
+                "analysis": "新闻末尾提到，五只猫每天都来超市，如此频繁地光顾超市，以至于员工们不得不张贴告示，要求顾客们不要投喂它们。故选项A为正确答案。其余三个选项新闻中均未提及，可排除。Section(B",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻末尾提到，五只猫每天都来超市，如此频繁地光顾超市，以至于员工们不得不张贴告示，要求顾客们不要投喂它们。故选项A为正确答案。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "顾客们被要求不要做什么?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 yvith a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              432.6,
+              647.0
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "I've been thinking about moving off campus next semester.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Hmm... I don't know if that's a good idea as your mother and I would worry about you living all by yourself in an apartment so far from home. And then there's the expense, too. I'm not sure we can afford it.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Well, I wouldn't be alone, actually. Three of my friends from the dormitory would share the place with me. And with four of us, it wouldn't cost any more than living in the dorm.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Are you sure about that? Rents in big cities are high, and then there's the cost of electricity and gas. Have you factored those in?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "We've budgeted for those, and for Internet and transportation. And if we move far enough from the city center, the rent is low enough for us to afford all of it.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "What's about the commute to and from campus? It sounds like you'll be wasting several hours every day on the road instead of studying.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "It's about an hour to campus, but there's no reason I can't study on the bus. After all, I did that during high school and my commute was even longer then.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "That's true. But I'm not sure why you want to leave campus and go through all that trouble when the cost is the same.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "For a lot of reasons. We'd have a kitchen, so we could cook ourselves. And we'd each have our own bedroom, where we could study instead of going to the library. We just have more space and privacy.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I'm not convinced that the benefits are greater than the disadvantages, but I'll discuss this with your mother.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "What has the woman been thinking of doing next semester?",
+                "options": {
+                  "A": "Sharing her room with friends.",
+                  "B": "Cutting down her living expenses.",
+                  "C": "Living off campus.",
+                  "D": "Moving to the city center."
+                },
+                "answer": "C",
+                "analysis": "【解析】在对话开头，女士就开门见山地提出自己一直在考虑下学期搬出校园居住，所以答案是C项。对话中女士表示搬出校园后她将和宿舍的三个朋友合租公寓，每人均有自己的卧室，而非与朋友合住同一间房，故【避错】排除A项；对话中女士提到，四个人分摊的话，住在校外的费用不会比住宿舍高，这说明削减生活开支并不是女士的目的，故排除B项；对话中女士提到，如果搬到离市中心足够远的地方住，费用将足够便宜，D项与此完全相反，显然不在女士考虑之中，故也排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：在对话开头，女士就开门见山地提出自己一直在考虑下学期搬出校园居住，所以答案是C项。对话中女士表示搬出校园后她将和宿舍的三个朋友合租公寓，每人均有自己的卧室，而非与朋友合住同一间房，故",
+                  "locate": "听力原文开头",
+                  "stemZh": "女士一直在考虑下学期做什么?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "排除A项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "对话中女士提到，四个人分摊的话，住在校外的费用不会比住宿舍高，这说明削减生活开支并不是女士的目的，故排除B项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "与原文相反",
+                      "reason": "对话中女士提到，如果搬到离市中心足够远的地方住，费用将足够便宜，D项与此完全相反，显然不在女士考虑之中，故也排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "What does the man suggest the woman take into consideration?",
+                "options": {
+                  "A": "The facilities available.",
+                  "B": "Various costs involved.",
+                  "C": "Changes in living conditions.",
+                  "D": "The distance to her home."
+                },
+                "answer": "B",
+                "analysis": "起，后面又明确提到大城市的房租很高，还有电费和煤气费，问女士是否把这些因素都考虑在内，他使用了factor...in这一固定短语，意为“把.….考虑在内”，这与问题中出现的固定短语take...into consideration（把考虑在内）属于同义转述关系，故 答案为B项。【避错】A项在对话中没有提到，故排除；虽然女士提到了搬出去住后生活条件的一些变化，但这并非男士建议女士考虑的内容，故排除C项；男士担心的是女士上学的通勤距离，而非女士到家的距离，故排除D项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：起，后面又明确提到大城市的房租很高，还有电费和煤气费，问女士是否把这些因素都考虑在内，他使用了factor...in这一固定短语，意为“把.….考虑在内”，这与问题中出现的固定短语take...into consideration（把考虑在内）属于同义转述关系，故 答案为B项。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "男士建议女士考虑什么?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "A项在对话中没有提到，故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "与原文相反",
+                      "reason": "虽然女士提到了搬出去住后生活条件的一些变化，但这并非男士建议女士考虑的内容，故排除C项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "与原文相反",
+                      "reason": "男士担心的是女士上学的通勤距离，而非女士到家的距离，故排除D项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "What does the woman say she did during high school?",
+                "options": {
+                  "A": "Went through much trouble.",
+                  "B": "Commuted to save money.",
+                  "C": "Studied on the bus.",
+                  "D": "Lived on campus."
+                },
+                "answer": "C",
+                "analysis": "对话中，当男士提出担心女士每天会浪费好几个小时在通勤路上而无法学习时，女士回应说她到学校大约需要一个小时，但她完全可以在公交车上学习，毕竟高中时她就这样做过，所以 答案为C项。其他选项女士在描述自己的高中生活时均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话中，当男士提出担心女士每天会浪费好几个小时在通勤路上而无法学习时，女士回应说她到学校大约需要一个小时，但她完全可以在公交车上学习，毕竟高中时她就这样做过，所以 答案为C项。其他选项女士在描述自己的高中生活时均未提及，故排除。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "女士说她高中时做过什么?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "What does the man say he'll do at the end of the conversation?",
+                "options": {
+                  "A": "Discuss the matter with the woman's mother.",
+                  "B": "Make a decision within a few days.",
+                  "C": "Try his best to persuade his wife.",
+                  "D": "Weigh the benefits against the disadvantages."
+                },
+                "answer": "A",
+                "analysis": "【解析】在对话结尾，男士提到自己不觉得（女士住在校外）利大于弊，但他会和女士的妈妈商量一下这件事，所以 答案为A项，由此也可以【避错】排除D项。B、C两项对话中都没有提到，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：在对话结尾，男士提到自己不觉得（女士住在校外）利大于弊，但他会和女士的妈妈商量一下这件事，所以 答案为A项，由此也可以",
+                  "locate": "听力原文结尾",
+                  "stemZh": "在对话结尾，男士说他将做什么?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "B、C两项对话中都没有提到，故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "B、C两项对话中都没有提到，故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "排除D项"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              647.0,
+              840.0
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Good morning. I'm looking for a present for my nephew, Lawrence.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Hi. Do you have anything in mind?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "I'm not sure. No. Do you know what boys aged around ten typically like?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "For that age group, our biggest seller this year has been this action figure. It's called Bobo Man, and it's incredibly popular.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Does it do anything?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Not by itself. It has no batteries, if that's what you mean. There's a Bobo Man cartoon popular amongst young children, you see. And this toy is the lead character from the show.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Oh, I understand now. I've never heard of it, but I do know little Lawrence loves cartoons. Do you have any other popular toys? Perhaps something educational.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Yes, of course. Right over here, we have dozens of puzzles for children of all ages. They are fun, great for exercising the mind and can be played either alone or in groups.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "I like this sort of idea. Lawrence has a sister who is slightly older, so maybe a game that they can play together would be good.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "What do you think of Battleships, then? It's a total classic. It has been around since the 1930s.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Oh, yeah. We had one of those when growing up.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Of course you did. Everyone did. And kids enjoy it just as much today as you and I did when we were young. Some games just never get old.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "I suppose you are right. I have fond memories playing Battleships when it was raining outside and we had to stay indoors. That's decided then. How much?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "19 pounds and 90 pence, please.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "There you are. Have a nice day.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Thank you. You too.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "What is the woman doing?",
+                "options": {
+                  "A": "Interviewing the man.",
+                  "B": "Looking for Lawrence.",
+                  "C": "Choosing a present for her nephew.",
+                  "D": "Helping the man with his shopping."
+                },
+                "answer": "C",
+                "analysis": "【解析】C项。【避错】其他三项均与对话内容不符，可直接排除。C)为侄子挑选礼物。D)帮助男士购物。对话开头女士明确表示她要给侄子劳伦斯挑礼物，然后请男士推荐玩具，并最终选定了一款，所以答案为",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：C项。",
+                  "locate": "听力原文开头",
+                  "stemZh": "女士在做什么?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "How does the man describe Bobo Man, the action figure?",
+                "options": {
+                  "A": "Quite educational.",
+                  "B": "Incredibly popular.",
+                  "C": "Driven by batteries.",
+                  "D": "Obviously childish."
+                },
+                "answer": "B",
+                "analysis": "对话中，男士提到，对于十岁左右的男孩来说，今年最畅销的是一款叫做波波侠的动作玩偶，特别受欢迎，所以答案是B项。A项“很有教育意义”是女士对她要挑选的玩具的要求，故排除；对话中男士提到波波侠没有电池，C项与此相悖，故排除；【避错】D项在对话中没有相关内容，故也排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：对话中，男士提到，对于十岁左右的男孩来说，今年最畅销的是一款叫做波波侠的动作玩偶，特别受欢迎，所以答案是B项。A项“很有教育意义”是女士对她要挑选的玩具的要求，故排除；对话中男士提到波波侠没有电池，C项与此相悖，故排除；",
+                  "locate": "听力原文细节处",
+                  "stemZh": "男士如何描述动作玩偶波波侠？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "D项在对话中没有相关内容，故也排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "What kind of game does the woman think would be good for Lawrence?",
+                "options": {
+                  "A": "One he loves for helping exercise his mind.",
+                  "B": "One he can play together with his sister.",
+                  "C": "One he finds interesting and challenging.",
+                  "D": "One he can play either alone or in a group."
+                },
+                "answer": "B",
+                "analysis": "解？C)一种他觉得有趣且具有挑战性的游戏。D)一种他可以独自玩或与他人一起玩的游戏。对话中，女士提到劳伦斯有个姐姐，年纪比他稍大一点，所以也许一款他们可以一起玩的游戏会很好，因此答案是B项。A项中“有助于锻炼思维的游戏”和D项中“可以独自玩或与他人一起玩的游戏”都是男士对拼图游戏的描述，并不是女士的需求，故均排除；【避错】C项在对话中没有相关内容，故也排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：解？C)一种他觉得有趣且具有挑战性的游戏。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "女士认为什么样的游戏适合劳伦斯?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "C",
+                      "tag": "干扰项",
+                      "reason": "C项在对话中没有相关内容，故也排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What do we learn from the conversation about the game Battleships?",
+                "options": {
+                  "A": "It has been enjoyed by kids for decades.",
+                  "B": "It always reminds people of times of war.",
+                  "C": "It has been played both indoors and outdoors.",
+                  "D": "It distinguishes itself as one of the oldest games."
+                },
+                "answer": "A",
+                "analysis": "对话中，男士向女士推荐海战棋游戏时提到它是一款经典游戏，从上世纪30年代就有了，女士回应说他们小时候就有一款，男士接着说每个人都有过这款游戏，而且现在的孩子和他们小时候一样喜欢它。由此可知，海战棋游戏几十年来一直受孩子们的喜爱，答案是A项。【避错】B项在对话中没有相关信息，故排除；对话中虽提到，女士说自己有过在外面下雨不得不待在室内时玩海战棋的美好回忆，但并未提及海战棋游戏在室内和室外都可以玩，故排除C项；虽然对话中提到海战棋游戏从上世纪30年代就有了，但是并没有明确说明它是最古老的游戏之一，故排除D项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话中，男士向女士推荐海战棋游戏时提到它是一款经典游戏，从上世纪30年代就有了，女士回应说他们小时候就有一款，男士接着说每个人都有过这款游戏，而且现在的孩子和他们小时候一样喜欢它。由此可知，海战棋游戏几十年来一直受孩子们的喜爱，答案是A项。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "关于海战棋游戏，我们从对话中了解到什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "B项在对话中没有相关信息，故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "对话中虽提到，女士说自己有过在外面下雨不得不待在室内时玩海战棋的美好回忆，但并未提及海战棋游戏在室内和室外都可以玩，故排除C项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "虽然对话中提到海战棋游戏从上世纪30年代就有了，但是并没有明确说明它是最古老的游戏之一，故排除D项"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              840.0,
+              1041.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "We assume that if we offer our customers more choices, then they'll be more likely to buy our products. But here's the paradox of choice: if a person is presented with too many choices, they are actually less likely to buy. In 2012, psychologists published a study about jams. On a regular day at a local food market, people would find a display table with 24 different kinds of jams. Then on another day, at that same food market, people were given only 6 different types of jam choices. Guess which display table led to more sales?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The study found that while the bigger display table created more interest, people were almost 10 times less likely to purchase a jar of jam than in the case of the smaller display. Customer satisfaction takes a hit as well. In the study, the bigger display of jams leads to lower customer satisfaction than the smaller display. In an extensive study published in 2015, researchers analyzed a total of 99 choice studies and specifically looked at those cases in which reducing choices helped to boost sales. They found four rules that motivate consumers to buy: when people want to make a quick and easy choice, when the product is complex, when it's difficult to compare alternatives, and when consumers don't have clear preferences. So as you can see, when it comes to choices, less is more.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What do we learn from the passage about the paradox of choice?",
+                "options": {
+                  "A": "A display of a variety of products increases consumers? interest.",
+                  "B": "Too many choices decrease one's desire to buy.",
+                  "C": "Fewer choices lead to lower customer satisfaction.",
+                  "D": "Customers given more choices are more likely to get confused."
+                },
+                "answer": "B",
+                "analysis": "文章开头部分明确提到，人们原本认为给顾客提供更多选择，他们就会更愿意购买产品，但“选择悖论”表明，当人们面对过多的选择时，他们购买的可能性反而更低。选项B与文章表述一致，故为正确答案。虽然文章中提到大展示台吸引了更多关注，但这并非“选择论”涉及的方面，故【避错】排除A选项。文章表明更少的果酱种类展示带来的顾客满意度更高，C选项与原文相悖，故排除。文章中未提及顾客是否会困惑，属于无中生有，故D选项可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：文章开头部分明确提到，人们原本认为给顾客提供更多选择，他们就会更愿意购买产品，但“选择悖论”表明，当人们面对过多的选择时，他们购买的可能性反而更低。选项B与文章表述一致，故为正确答案。",
+                  "locate": "听力原文开头",
+                  "stemZh": "关于“选择论”，我们从文章中了解到什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "与原文相反",
+                      "reason": "排除A选项。文章表明更少的果酱种类展示带来的顾客满意度更高，C选项与原文相悖，故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What did the psychologists want to find out in their 2012 study about jams?",
+                "options": {
+                  "A": "What kind of display results in more sales.",
+                  "B": "What kind of display creates more interest. -2025年6月四级真题(第二套)・",
+                  "C": "What kind of display attracts a greater crowd of customers.",
+                  "D": "What kind of display leads to greater customer satisfaction."
+                },
+                "answer": "A",
+                "analysis": "文章中提到，心理学家在2012年关于果酱的研究中设置了展品种类数量不同的展示台（24种果酱和6种果酱），目的就是探究哪种展示方式能带来更多销量，A选项符合研究目的，故为正确答案。该研究主要探究的是销量，【避错】其余三项并不是此次研究的目的，均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：文章中提到，心理学家在2012年关于果酱的研究中设置了展品种类数量不同的展示台（24种果酱和6种果酱），目的就是探究哪种展示方式能带来更多销量，A选项符合研究目的，故为正确答案。该研究主要探究的是销量，",
+                  "locate": "听力原文细节处",
+                  "stemZh": "在2012年关于果酱的研究中，心理学家想要探究什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What is the finding of an extensive study published in 2015?",
+                "options": {
+                  "A": "There are situations where customers buy nothing.",
+                  "B": "There are tricks to increase customer satisfaction.",
+                  "C": "There are ways to predict customer preferences.",
+                  "D": "There are rules that motivate customers to buy."
+                },
+                "answer": "D",
+                "analysis": "【解析】C)存在预测顾客偏好的方法。D)存在激励顾客购买的规则。文章最后提到，2015年发表的大规模研究发现了四条促使消费者购买的规则，D选项与原文表述相符，故为正确答案。文中未提及顾客什么都不买的情况，A选项无中生有，故排除。该研究发现的是促使消费者购买的规则，并非提高顾客满意度的技巧和预测顾客偏好，B和C选项可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：C)存在预测顾客偏好的方法。D)存在激励顾客购买的规则。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "2015年发表的大规模研究有什么发现?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1041.8,
+              1222.6
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "The New Year has come and gone, and many may have already forgotten what they had resolved to do on January 1st. But if that resolution was to volunteer more, now is the best time to start. Volunteering can drop after the holiday season, and by February, some organizations lack the volunteers they had in surplus just a month ago. According to Why such a disconnect? Most people cite time and conflicting work schedules as major barriers, but employees and employers would actually benefit if companies made employee volunteering part of the job. Researchers have found donating our time and talent to others can lower blood pressure, boost happiness and improve mental and physical health. Studies have also linked employee volunteer programs with more productive employees. With so much emphasis on employee wellness these days, company volunteer programs could be the perfect 2025 resolution. But for volunteering to benefit employees and the workplace, the entire organization needs to be involved. By allowing employees to donate their time during work hours, the workplace becomes an outlet for personal fulfillment without affecting personal time. In one survey, 89% of employees perceived companies that sponsored volunteer activities as creating a better working environment, and 75% said volunteering was critical to their well-being.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19,
+                  20,
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "",
+                "options": {
+                  "A": "Stressful.",
+                  "B": "Burdensome.",
+                  "C": "Worthwhile.",
+                  "D": "Energy-boosting."
+                },
+                "answer": "C",
+                "analysis": "【解析】C)是值得的。D)让人充满活力文章中提到，一项调查显示，许多美国人认为志愿服务是值得的，【避错】选项C是原文原词复现，故为答案。文章中没有任何信息表明美国人觉得志愿服务会带来压力，以及将志愿服务视为负担，故可排除A、B两项。虽然文中提到志愿服务对健康有益，但未提及它让人充满活力，故排除选项D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：C)是值得的。D)让人充满活力文章中提到，一项调查显示，许多美国人认为志愿服务是值得的，",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "选项C是原文原词复现，故为答案。文章中没有任何信息表明美国人觉得志愿服务会带来压力，以及将志愿服务视为负担，故可排除A、B两项。虽然文中提到志愿服务对健康有益，但未提及它让人充满活力，故排除选项D"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "选项C是原文原词复现，故为答案。文章中没有任何信息表明美国人觉得志愿服务会带来压力，以及将志愿服务视为负担，故可排除A、B两项。虽然文中提到志愿服务对健康有益，但未提及它让人充满活力，故排除选项D"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "How could companies ensure both employees and employers benefit from volunteering?",
+                "options": {
+                  "A": "By linking it with employees5 salary.",
+                  "B": "By taking it as the New Year resolution.",
+                  "C": "By improving work schedules.",
+                  "D": "By making it part of the job."
+                },
+                "answer": "D",
+                "analysis": "文章中间部分提到，如果公司将员工志愿服务作为工作的一部分，员工和雇主都将从中受益，D选项符合文意，故为正确答案。文章未提及将志愿服务和工资关联的内容，故【避错】排除A选项。新年决心只是文章开头引入话题的内容，并非公司让双方受益的方式，故排除B选项。文章强调的是公司把志愿服务作为员工工作的一部分，而非改进工作安排，C选项与原文不符，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：文章中间部分提到，如果公司将员工志愿服务作为工作的一部分，员工和雇主都将从中受益，D选项符合文意，故为正确答案。文章未提及将志愿服务和工资关联的内容，故",
+                  "locate": "听力原文开头",
+                  "stemZh": "公司怎样才能确保员工和雇主都从志愿服务中受益？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "与原文相反",
+                      "reason": "排除A选项。新年决心只是文章开头引入话题的内容，并非公司让双方受益的方式，故排除B选项。文章强调的是公司把志愿服务作为员工工作的一部分，而非改进工作安排，C选项与原文不符，故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What did 75% of employees say about volunteering in a survey?",
+                "options": {
+                  "A": "It was very important to their well-being.",
+                  "B": "It had taken little of their spare time.",
+                  "C": "It was an outlet for their personal fulfillment.",
+                  "D": "It helped improve their working environment."
+                },
+                "answer": "A",
+                "analysis": "文章最后提到，在一项调查中，89%的员工认为赞助志愿活动的公司能营造更好的工作环境，75%的员工表示志愿服务对他们的健康快乐至关重要。A选项中的very important是原文中的critical的同义转述，故为正确答案。文中未提及志愿服务没占用员工多少业余时间的内容，属于无中生有，故【避错】排除B选项。文中虽提到职场可成为实现个人价值的渠道，但并未指出这是这项调查中75%的员工对志愿服务的看法，故可排除C选项。原文表明89%的员工认为赞助志愿活动的公司能营造更好的工作环境，并非75%员工对志愿服务的评价，故排除D选项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：文章最后提到，在一项调查中，89%的员工认为赞助志愿活动的公司能营造更好的工作环境，75%的员工表示志愿服务对他们的健康快乐至关重要。A选项中的very important是原文中的critical的同义转述，故为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "在一项调查中，75%的员工对志愿服务有何评价?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "与原文相反",
+                      "reason": "排除B选项。文中虽提到职场可成为实现个人价值的渠道，但并未指出这是这项调查中75%的员工对志愿服务的看法，故可排除C选项。原文表明89%的员工认为赞助志愿活动的公司能营造更好的工作环境，并非75%员工对志愿服务的评价，故排除D选项"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1222.6,
+              1425.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "The vast majority of the UK's 200,000 tonnes of retail sectors annual food waste comes from supermarkets. But it's a problem that impacts independent luxury food suppliers too. The scale is small. It's estimated at less than one per cent of the UK's food waste total. But the quality from these suppliers is high. Everything from specialist cheeses to sought-after coffee beans gets thrown away every day in the current food system. This is where French entrepreneur Sophie André comes in. In 2016 she moved to London and began by setting up a business delivering luxury hand-made food across the city. Food delivery seems to be a big thing here,\" She says. \"So I started delivering products by bicycle. Talking with local producers I learned that a small part of the production is sometimes wasted due to problems with size or shape, but the quality of the products remains redistribute waste food, but to provide a high-quality product. Andre's company Elysia offers breakfasts and snacks straightforward' meals and snacks. Perhaps unlike other waste food, the supply is regular. Suppliers will always her customers.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23,
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What do we learn about the UK's retail sector food waste?",
+                "options": {
+                  "A": "It amounts to 2,000 tons daily.",
+                  "B": "It mostly comes from supermarkets.",
+                  "C": "It is estimated at 11% of the UK's total food supply.",
+                  "D": "It has a lot to do with independent luxury food suppliers."
+                },
+                "answer": "B",
+                "analysis": "文章开头提到，英国零售业每年产生的20万吨食物浪费中，绝大部分来自超市。B选项符合原文，故为正确答案。根据文章内容，每年产生20万吨食物浪费，通过换算可知每天浪费的数量为数百吨，而非2000吨，故【避错】排除A选项。文中提到独立高端食品供应商的浪费量不足英国食物浪费总量的1%，并未提及11%这一数据，故排除C、D两个选项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：文章开头提到，英国零售业每年产生的20万吨食物浪费中，绝大部分来自超市。B选项符合原文，故为正确答案。",
+                  "locate": "听力原文开头",
+                  "stemZh": "关于英国零售业的食物浪费，我们了解到什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "排除A选项。文中提到独立高端食品供应商的浪费量不足英国食物浪费总量的1%，并未提及11%这一数据，故排除C、D两个选项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "",
+                "options": {
+                  "A": "It rents bicycles to deliver food.",
+                  "B": "It sells sought-after coffee beans.",
+                  "C": "It delivers luxury hand-made food.",
+                  "D": "It recycles waste food from the city."
+                },
+                "answer": "C",
+                "analysis": "文章中间提到，2016年，她（索菲·安德烈）搬到伦敦，创办了一家在全城配送高端手工制作食品的公司，可知索菲·安德烈在伦敦创办的公司是配送高端手工制作食品的，C选项与原文一致，故为正确答案。文中提到索菲·安德烈最初是用自行车配送食品，而非出租自行车用于配送，A选项曲解文意。文中提到每天包括备受追捧的咖啡豆在内的食品被丢弃，并未提及索菲·安德烈是否销售咖啡豆，故【避错】排除B选项。公司虽利用废弃食品制作产品，但核心是配送高端手工制作食品，回收城市废弃食品并非其主要业务，故D选项错误。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：文章中间提到，2016年，她（索菲·安德烈）搬到伦敦，创办了一家在全城配送高端手工制作食品的公司，可知索菲·安德烈在伦敦创办的公司是配送高端手工制作食品的，C选项与原文一致，故为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "What does SophieAndré's business do inLondon？索菲·安德烈在伦敦的生意是做什么的？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "与原文相反",
+                      "reason": "排除B选项。公司虽利用废弃食品制作产品，但核心是配送高端手工制作食品，回收城市废弃食品并非其主要业务，故D选项错误"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "In what way does Sophie Andre's business differ from many food waste projects?",
+                "options": {
+                  "A": "It pays special attention to the size and shape of its products.",
+                  "B": "It tries to escape the constraints of the current food system.",
+                  "C": "It cooperates closely with local producers.",
+                  "D": "It aims to provide high-quality products."
+                },
+                "answer": "D",
+                "analysis": "文章中提到，与近年来涌现出的许多食物浪费处理项目不同，安德烈的想法不只是重新分配废弃食品，而是要提供高品质的产品。也就是说，安德烈的生意与其他食物浪费处理项目的不同之处在于她的生意旨在提供高品质产品，D选项正确。文中提及伦敦本地食品生产商将部分因尺寸或形状不符合要求的食品废弃，并未提及安德烈的公司特别关注产品尺寸和形状，故A选项错误。文中未提及安德烈的公司试图摆脱当前食品体系的限制，故【避错】排除B选项。与当地生产商合作是获取废弃食品的方式，而并非是安德烈的公司与其他食物浪费处理项目的区别所在，C选项错误。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：文章中提到，与近年来涌现出的许多食物浪费处理项目不同，安德烈的想法不只是重新分配废弃食品，而是要提供高品质的产品。也就是说，安德烈的生意与其他食物浪费处理项目的不同之处在于她的生意旨在提供高品质产品，D选项正确。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "索菲·安德烈的生意与许多食物浪费处理项目有何不同?",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "与原文相反",
+                      "reason": "排除B选项。与当地生产商合作是获取废弃食品的方式，而并非是安德烈的公司与其他食物浪费处理项目的区别所在，C选项错误"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "Why will suppliers always have a certain amount of surplus?",
+                "options": {
+                  "A": "To ensure a regular supply.",
+                  "B": "To maintain a unique menu.",
+                  "C": "To make up for the waste products.",
+                  "D": "To meet customers5 urgent demand."
+                },
+                "answer": "A",
+                "analysis": "文章最后提到，或许与其他废弃食品不同，这些食品的供应很稳定，供应商总会有一定数量的盈余食品，所以菜单也能保持稳定。由此可知，供应商总会有一定数量的盈余产品，使得公司的菜单能够保持稳定，从而确保产品供应的稳定性，满足业务需求，A选项符合文意，故为答案。文章强调的是菜单保持“regular（稳定的）”，而非“unique（独特的）”，且保持菜单稳定是确保稳定供应带来的结果，并非供应商有盈余产品的原因，B选项错误。虽然生产过程中存在因尺寸或形状问题导致的浪费，但原文未提及供应商储备盈余产品是为了弥补这些浪费，C选项属于过度推断。文中未提及客户存在紧急需求，也未表明供应商的盈余产品与满足紧急需求相关，D选项属于无中生有。28四级 2025.6 [第二套)",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：文章最后提到，或许与其他废弃食品不同，这些食品的供应很稳定，供应商总会有一定数量的盈余食品，所以菜单也能保持稳定。由此可知，供应商总会有一定数量的盈余产品，使得公司的菜单能够保持稳定，从而确保产品供应的稳定性，满足业务需求，A选项符合文意，故为答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "为什么供应商总会有一定数量的盈余产品？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list o f choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "Sir Alfred Hitchcock was an English movie director and producer. Famously {{26}} to as 4The Master of Suspense/ Hitchcock is one of the most influential filmmakers in the history of {{27}}. He was an extraordinary director who entertained his audience with {{28}} and gripping suspense movies. •2025年6 月四级真题(第二套)・ His fascination with crime began at an early age when he was {{29}} by his father who made him spend a few minutes inside a prison for his misconduct. Hence, his movies are {{30}} of the guilt and innocence of the wrongdoer and the victim. He had a gift fbr creating stories that consisted of deceit, robbery, murder, corruption, and other criminal {{31}} with incredible plot twists in the storyline. The principal characters in his movies were often ordinary people {{32}} in unwanted and unavoidable situations.\n\nHe was {{33}} productive and his amazing body of work is considered fascinating by the critics. Most of his movies have {{34}} the test of time and are considered to be masterpieces. He is also remembered by other filmmakers, fbr he continues to inspire them to be passionate about their work. He is also {{35}} by people around the world fbr his entertaining and exciting stories.",
+      "passageZh": "阿尔弗雷德·希区柯克爵士是一位英国电影导演兼制片人。被誉为“悬疑大师”的希区柯克，是电影史上最具影响力的电影制作人之一。他是一位出色的导演，以引入人胜、扣人心弦的悬疑电影为观众带来观影享受\n\n他对犯罪题材的痴迷始于幼年，当时他因行为不端被父亲惩罚，在监狱里关押了几分钟。因此，他的电影总是充满加害者的罪孽与受害者的无辜这种象征意味。他天赋异，擅长创作充斥着欺诈、抢劫、凶杀、腐败及其他刑事犯罪的故事，情节中那些惊人的反转令人拍案叫绝。其影片中的主角往往都是陷人身不由已之境的普通人。\n\n他非常高产，其令人惊叹的作品体系被评论家视为瑰宝，极具吸引力。他的多数电影都经受住了时间的考验，被视为杰作。其他电影制作人也对他缅怀不已，因为他始终激励着后来者以热忧投身创作。他还因其充满娱乐性与刺激性的故事，被世界各地的人们崇拜。",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "caught",
+          "pos": "v.",
+          "meaning": "抓住，捕获；赶上，接住"
+        },
+        {
+          "letter": "B",
+          "word": "cinema",
+          "pos": "n.",
+          "meaning": "电影业"
+        },
+        {
+          "letter": "C",
+          "word": "engaging",
+          "pos": "adj.",
+          "meaning": "有吸引力的；引入入胜的"
+        },
+        {
+          "letter": "D",
+          "word": "graphically",
+          "pos": "adv.",
+          "meaning": "以图表形式；生动地"
+        },
+        {
+          "letter": "E",
+          "word": "highly",
+          "pos": "adv.",
+          "meaning": "非常，极"
+        },
+        {
+          "letter": "F",
+          "word": "incentive",
+          "pos": "n.",
+          "meaning": "激励，刺激"
+        },
+        {
+          "letter": "G",
+          "word": "instincts",
+          "pos": "n.",
+          "meaning": "本能，直觉；天性"
+        },
+        {
+          "letter": "H",
+          "word": "offences",
+          "pos": "n.",
+          "meaning": "犯罪，违法行为"
+        },
+        {
+          "letter": "I",
+          "word": "punished",
+          "pos": "v.",
+          "meaning": "惩罚，处罚"
+        },
+        {
+          "letter": "J",
+          "word": "referred",
+          "pos": "v.",
+          "meaning": "称......为"
+        },
+        {
+          "letter": "K",
+          "word": "stood",
+          "pos": "v.",
+          "meaning": "经受，承受"
+        },
+        {
+          "letter": "L",
+          "word": "symbolic",
+          "pos": "adj.",
+          "meaning": "象征的，象征性的"
+        },
+        {
+          "letter": "M",
+          "word": "tuned",
+          "pos": "v.",
+          "meaning": "调整，调节"
+        },
+        {
+          "letter": "N",
+          "word": "visually",
+          "pos": "adv.",
+          "meaning": "视觉上；直观地；外表上"
+        },
+        {
+          "letter": "O",
+          "word": "worshipped",
+          "pos": "v.",
+          "meaning": "崇拜；崇敬"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "J",
+          "analysis": "【语法判断】空格位于句子的状语结构中，逻辑主语与主句主语一致，为被动关系。空格前面为副词Famously，后面为to as..，空格处应填过去分词。【语义判断】由Hitchcock is one of the most influential filmmakers可知，他享有盛誉，而下一句提到，他以扣人心弦的悬疑电影为观众带来观影享受，由此可知，此处是说被誉为“悬疑大师”的希区柯克。(be)refer red to as为固定搭配，意为“被称为…….”，(be)famously referred to as意为“被誉为”，符合此处语境，故答案为referred。",
+          "analysisStructured": {
+            "conclusion": "选 J (referred · v. 称......为)：由Hitchcock is one of the most influential filmmakers可知，他享有盛誉，而下一句提到，他以扣人心弦的悬疑电影为观众带来观影享受，由此可知，此处是说被誉为“悬疑大师”的希区柯克。",
+            "locate": "空格位于句子的状语结构中，逻辑主语与主句主语一致，为被动关系。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 referred）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "B",
+          "analysis": "【语法判断】空格位于句末，前面为in the history of，故空格处应填名词。【语义判断】从前文的movie director（电影导演）、filmmakers（电影制作人），以及后文的suspense movies（悬疑电影）可推断，上下文与电影领域有关，此处应填cinema。",
+          "analysisStructured": {
+            "conclusion": "选 B (cinema · n. 电影业)：从前文的movie director（电影导演）、filmmakers（电影制作人），以及后文的suspense movies（悬疑电影）可推断，上下文与电影领域有关，此处应填cinema。",
+            "locate": "空格位于句末，前面为in the history of，故空格处应填名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 cinema）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "C",
+          "analysis": "【语法判断】1空格前面为entertained his audience with，后面为and gripping suspense movies，and连接并列成分，gripping为形容词，故空格处应填形容词，与gripping共同修饰suspense movies。【语义判断】空格所填词与gripping（扣人心弦的）共同描述电影的特点，逻辑上需保持情感色彩一致，形成语义递进。engaging意为“引入人胜的”，符合语境，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 C (engaging · adj. 有吸引力的；引入入胜的)：空格所填词与gripping（扣人心弦的）共同描述电影的特点，逻辑上需保持情感色彩一致，形成语义递进。engaging意为“引入人胜的”，符合语境，故为答案。",
+            "locate": "1空格前面为entertained his audience with，后面为and gripping suspense movies，and连接并列成分，gripping为形容词，故空格处应填形容词，与gripping共同修饰suspense movies。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 engaging）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "I",
+          "analysis": "【语法判断】空格前面为he Was，后面为动作执行者by his father，空格处需填入动词的过去分词形式，构成完整的被动语态。【语义判断】］句中提到他行为不端，父亲让他在监狱里待了几分钟，由此可知，父亲为了“惩罚”他才让他在监狱里待了几分钟，punished符合语境，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 I (punished · v. 惩罚，处罚)：］句中提到他行为不端，父亲让他在监狱里待了几分钟，由此可知，父亲为了“惩罚”他才让他在监狱里待了几分钟，punished符合语境，故为答案。",
+            "locate": "空格前面为he Was，后面为动作执行者by his father，空格处需填入动词的过去分词形式，构成完整的被动语态。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 punished）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "L",
+          "analysis": "【语法判断】空格前面为系动词are，后面为介词短语of the guilt.，空格处应填形容词。【语义判断】前一句提到导演童年时被惩罚的经历，hence（因此）引出结果，即童年经历影响了电影的主题，be symbolic of为固定搭配，意为“象征……….”，用 symbolic更能体现电影对现实的映射。故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 L (symbolic · adj. 象征的，象征性的)：前一句提到导演童年时被惩罚的经历，hence（因此）引出结果，即童年经历影响了电影的主题，be symbolic of为固定搭配，意为“象征……….”，用 symbolic更能体现电影对现实的映射。故为答案。",
+            "locate": "空格前面为系动词are，后面为介词短语of the guilt.，空格处应填形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：to be + [形容词]（系动词 be 后接形容词；to be exact = 确切地说）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "H",
+          "analysis": "【语法判断】空格前面为形容词criminal（当然criminal也可以是名词，意为“罪犯”，但它是可数名词，且在此处有other修饰，如果它是名词，应使用其复数形式，故排除其名词词性），后面为介词短语with incredible plot...，故空格处应填名词。能概括前面的具体罪行（deceit、robbery、murder、corrupt i on），符合语境，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 H (offences · n. 犯罪，违法行为)：",
+            "locate": "空格前面为形容词criminal（当然criminal也可以是名词，意为“罪犯”，但它是可数名词，且在此处有other修饰，如果它是名词，应使用其复数形式，故排除其名词词性），后面为介词短语with incredible plot...，故空格处应填名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 offences）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "A",
+          "analysis": "【语法判断】空格前面为ordinary people，后面为in unwanted and..，空格处应填过去分词，作后置定语，修饰people.【语义判断】ordinary people（普通人）与unwanted and unavoidable situations（身不由已之境）二者为人“陷人”身不由已之境的关系。（be)caught in意为“陷人”，符合语境，故答案为caught。",
+          "analysisStructured": {
+            "conclusion": "选 A (caught · v. 抓住，捕获；赶上，接住)：ordinary people（普通人）与unwanted and unavoidable situations（身不由已之境）二者为人“陷人”身不由已之境的关系。（be)caught in意为“陷人”，符合语境，故答案为caught。",
+            "locate": "空格前面为ordinary people，后面为in unwanted and..，空格处应填过去分词，作后置定语，修饰people.",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：名词 + [动词-ed 过去分词]（表被动“被挣得的钱”，与后面 adjusted 并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "E",
+          "analysis": "【语法判断】空格所在句子主系表结构完整，前面为系动词was，后面为形容词productive，故空格处应填副词，修饰后面的形容词。【语义判断】由空格后的productive（高产的）以及his amazing body of work（其令人惊叹的作品体系）可知，此处是说希区柯克十分高产，代人副词选项可知，highly“非常，极”符合此处语境，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 E (highly · adv. 非常，极)：由空格后的productive（高产的）以及his amazing body of work（其令人惊叹的作品体系）可知，此处是说希区柯克十分高产，代人副词选项可知，highly“非常，极”符合此处语境，故为答案。",
+            "locate": "空格所在句子主系表结构完整，前面为系动词was，后面为形容词productive，故空格处应填副词，修饰后面的形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：to be + [形容词]（系动词 be 后接形容词；to be exact = 确切地说）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "K",
+          "analysis": "【语法判断】空格所在句为现在完成时，前面为助动词have，后面为名词短语the test of time and.，故空格处应填过去分词，构成完成时态【语义判断】由下文与“have 34 the test of time”构成并列关系的and are considered to be masterpiece（被视为杰作）可知，此处是作者高度评价希区柯克的电影，杰作自然能“经受住”时间的考验，而stand the test of time为固定短语，意为“经受时间的考验”，符合此处语境，故答案为stood。",
+          "analysisStructured": {
+            "conclusion": "选 K (stood · v. 经受，承受)：由下文与“have 34 the test of time”构成并列关系的and are considered to be masterpiece（被视为杰作）可知，此处是作者高度评价希区柯克的电影，杰作自然能“经受住”时间的考验，而stand the test of time为固定短语，意为“经受时间的考验”，符合此处语境，故答案为stood。",
+            "locate": "空格所在句为现在完成时，前面为助动词have，后面为名词短语the test of time and.，故空格处应填过去分词，构成完成时态",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 stood）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "O",
+          "analysis": "【语法判断】空格前面为He is also，后面为动作执行者by people，空格处需填入动词的过去分词形式，构成完整的被动语态。【语义判断】前文提到“其他电影制作人也对他缅怀不已，因为他始终激励着后来者以热忧投身创作”，而空格所在句承接上文，且使用了also一词，可知此处作者仍在正面评价希区柯克，突出其影响力。代入选项可知，worshipped“崇拜；崇敬”符合此处语境，故为答案。干扰项注释D)graphically（adv.以图表形式；生动地）F)incentive（n.激励，刺激）G)instincts（n.本能，直觉；天性）M)tuned（v 调整，调节）N)visually（adv.视觉上；直观地；外表上）",
+          "analysisStructured": {
+            "conclusion": "选 O (worshipped · v. 崇拜；崇敬)：前文提到“其他电影制作人也对他缅怀不已，因为他始终激励着后来者以热忧投身创作”，而空格所在句承接上文，且使用了also一词，可知此处作者仍在正面评价希区柯克，突出其影响力。代入选项可知，worshipped“崇拜；崇敬”符合此处语境，故为答案。",
+            "locate": "空格前面为He is also，后面为动作执行者by people，空格处需填入动词的过去分词形式，构成完整的被动语态。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 worshipped）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "Is juicing actually good for you?",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "Freshly juiced fruit has become a basic dietary item—especially fbr busy, health-conscious consumers who can save time on making (and perhaps even chewing) their food without missing out on nutrients. Fruit juice also has been linked to claims that it can help you both lose weight and stay healthy. All of which, of course, has made it highly profitable. The global fruit and vegetable juices market was valued at $154 billion in 2016 and is expected to grow.",
+          "zh": "鲜榨果汁已经成为一种基本的饮食项目——对于那些忙碌且注重健康的消费者来说尤其如此，他们既能节省制作（甚至咀嚼）食物的时间，还不会错过营养摄入。果汁还与一些助力减肥和保持健康的说法相关联。当然，所有这一切使其利润十分可观。2016年，全球果蔬汁市场价值为1540亿美元，这一数字预计还将增长。"
+        },
+        {
+          "label": "B",
+          "en": "But is juicing really as healthy as we think? Most foods containing fructose-a naturally occurring sugar found in all fruits and fruit juices—don't seem to have harmful effects as long as they're not contributing to excess daily calories. This is because the fibre found in whole fruits is intact, and the sugar is contained within the fruifs cells. It takes our digestive system a while to break these cells down and for fructose to enter the bloodstream.",
+          "zh": "但是榨汁真的像我们认为的那样健康吗？大多数含有果糖的食物——果糖是一种天然存在于所有水果和果汁中的糖——似乎不会产生有害的影响，只要它们没有导致每日热量过剩。这是因为整个水果中的纤维是完整的，糖分被包含在水果的细胞中。我们的消化系统需要一些时间来分解这些细胞，然后果糖才会进入血液中。"
+        },
+        {
+          "label": "C",
+          "en": "But this is not the case with fruit juice. Unlike whole fruit, fruit juice has most of the fibre removed. This is why the fructose in fruit juices counts as 'free sugars'- which also include honey and the sugars added to foods. Ifs recommended by the World Health Organisation that adults have no more than 30g of added ・2025年6 月四级真题(第二套)・ sugar, the equivalent of 150ml of fruit juice, per day. The problem is that, with the fibre removed, fruit juice's fructose is absorbed more quickly. Sudden increases in blood sugar cause the release of insulin (胰岛素) to bring it back down to a stable level. Over time, this mechanism can wear out, increasing the risk of developing type 2 diabetes. In 2013, researchers analysed the health data of 100,000 people collected between 1986 and 2009 and found that fruit juice consumption was linked with increased risk of type 2 diabetes. Another study found a relationship between fruit juice and type 2 diabetes after following the diets and diabetes status of more than 70,000 nurses over 18 years. The researchers explain that the possible reason fbr this may partly have been the lack of the other components found in whole fruit, like fibre.",
+          "zh": "但是如果是果汁的话，情况就不是这样的了。与整个水果不同，果汁中的大部分纤维已被去除。这就是为什么果汁中的果糖属于“游离糖”——这类糖还包括蜂蜜和食品添加糖。世界卫生组织建议，成年人每天摄入的添加糖不应超过30克，相当于150毫升果汁。问题是，纤维被去除后，果汁中的果糖会被更快地吸收。血糖突然上升会导致胰岛素的释放，以将其恢复到稳定水平。随着时间的推移，这种机制可能会损耗，增加患2型糖尿病的风险。2013年，研究人员分析了1986年至2009年间收集的10万人的健康数据，发现果汁摄入与2型糖尿病风险的增加有关。另一项研究在18年内追踪了超过7万名护士的饮食和糖尿病状况后，发现果汁与2型糖尿病之间有关联。研究人员解释称，部分原因可能是整个水果中的其他成分缺失了，比如纤维。"
+        },
+        {
+          "label": "D",
+          "en": "Juices containing vegetables can provide more nutrients and less sugar than juices made up of just fruit-but they still lack valuable fibre. Diets high in fibre have been linked to a lower risk of developing heart disease, stroke, high blood pressure and diabetes, and ifs recommended adults consume 30g per day.",
+          "zh": "相比纯果汁，果蔬汁富含更多的营养，且含糖量更低——但它们仍然缺乏宝贵的纤维。高纤维饮食与降低患心脏病、中风、高血压和糖尿病的风险存在关联，建议成年人每天摄人30克。"
+        },
+        {
+          "label": "E",
+          "en": "Aside from the link to type 2 diabetes, many studies agree that fruit juice is harmful if it contributes to an excess in calories. In an analysis of 155 studies, John Sievenpiper, associate professor at the University of Toronto's Department of Nutritional Sciences, set out to understand if the associations between sugary soft drinks and health-including risk of diabetes and heart disease-were applicable to the food and drink we generally consume as part of a healthy diet. He compared studies looking into the effects of fructose-containing sugars with control diets free from or lower in these sugars. His aim? To isolate the effects of consuming too many calories from the effects of foods containing different sugars.",
+          "zh": "除了与2型糖尿病的关联外，许多研究一致认为，如果果汁导致热量过剩，它就是有害的。在对155项研究的分析中，多伦多大学营养科学系的副教授约翰·西文皮珀旨在弄清楚含糖软饮料与健康（包括糖尿病和心脏病风险）之间的关联，是否适用于我们通常将其作为健康饮食的一部分而摄入的那种食物和饮料。他将有关果糖类糖分摄入影响的研究与不含此类糖分或此类糖分含量较低的对照饮食的研究进行了对比。他的目标是什么呢？是为了将摄入过多热量所带来的影响与含有不同糖分的食物所带来的影响区分开来。"
+        },
+        {
+          "label": "F",
+          "en": "He found negative effects on blood sugar and insulin levels when food provided excess calories from sugars, including fruit juice. However, when the calories weren't in excess overall, there were some advantages to consuming whole fruit—and even fruit juice. Sievenpiper concludes that the recommended 150ml of fruit juice per day, which is an average serving, is reasonable. The paper concluded that foods containing fructose may have some small benefits fbr long-term blood sugar control when they don? t lead to over-consumption of calories. But when they do lead to too many calories, they risk raising blood sugar and insulin levels.",
+          "zh": "他发现，当食物（包括果汁）中提供的热量过多来自糖分时，会对血糖和胰岛素水平产生负面影响。然而，如果总热量摄人不超标，食用整个水果，甚至是果汁，还是有一些益处的。西文皮珀得出结论：每天推荐的150毫升果汁（这是平均一份的量）是合理的。该论文得出结论：含有果糖的食物在不导致热量摄人过度的情况下，对长期血糖控制可能有一些小的益处。但是当它们确实导致热量摄入过多时，就有升高血糖和胰岛素水平的风险。"
+        },
+        {
+          "label": "G",
+          "en": "So while we know that fruit juice can cause diabetes if it's part of a diet that has more calories overall, it's less clear how juice affects the long-term health of those who aren't overweight. But we have a higher risk of consuming more than the recommended daily number of calories (around 2,000 fbr women and 2,500 fbr men) on the days we drink juice, according to research. Numerous studies have shown that drinking fruit juice doesn't make us consume any less of other foods throughout the day.",
+          "zh": "因此，尽管我们知道，如果果汁是总体热量超标的饮食的一部分，它会导致糖尿病，但对于体重正常的人来说，果汁对其长期健康的影响还不太明确。但研究显示，在我们喝果汁的时间段内，我们摄入的热量更有可能会超过每日推荐的摄入量（女性约为2000卡路里，男性约为2500卡路里）。大量的研究已经表明，喝果汁不会减少全天其他食物的摄入量。"
+        },
+        {
+          "label": "H",
+          "en": "As it is easy to consume large amounts of fruit juice quite quickly, extra calories are taken in. And extra calories can contribute to weight gain. One way we can improve the effects of fruit juice on our health is making sure we select ripe fruit to retain as much of its goodness as possible, according to Roger Clemens, professor of pharmaceutical sciences at the University of Southern California.",
+          "zh": "由于很容易快速喝下大量果汁，人们会摄入额外的热量。而额外的热量可能导致体重增加。40]南加州大学药物科学教授罗杰·克莱门斯表示，一种办法是，我们可以通过确保选择成熟的水果来榨汁，以保留尽可能多的营养价值，从而改善果汁对健康的影响。"
+        },
+        {
+          "label": "I",
+          "en": "Another reason fbr fruit juice's recent popularity is the argument that it can help to remove poisonous or harmful substances from the body. However, \"the whole concept of a juice diet helping to remove poisonous or harmful substances from the body is completely false, says Clemens. <4We consume compounds every day that may be poisonous and our bodies do a wonderful job of removing and eliminating anything harmful from our bodies?",
+          "zh": "果汁近来受欢迎的另一个原因是它能帮助清除体内有毒或有害物质的说法。然而，“果汁饮食有助于清除体内有毒或有害物质的整个概念完全是错误的，”克莱门斯说。“我们每天都会摄入可能有毒的化合物，而我们的身体在清除体内任何有害物质方面做得非常好。”"
+        },
+        {
+          "label": "J",
+          "en": "And juice isn't a cure-all fbr getting your nutrients, either. uThere are a lot of nutrients contained in the parts • 2025年6月四级真题(第二套)・ of the fruits, such as in apple skins, that are excluded when you juice them,^^ says Heather Ferris, a professor of medicine. t4You end up with sugary water with some vitamins.",
+          "zh": "果汁也不是获取营养的万能药。“水果的某些部分，如苹果皮中，含有很多营养物质，而这些部分在"
+        },
+        {
+          "label": "K",
+          "en": "Plus, she adds, ifs not an ideal way to reach the advised \"five a day'. \"People try to get five servings of fruit and vegetables per day and don't realise this isn't just about getting vitamins, she says. \"It's also about reducing the amount of grain carbs (碳水化合物)and protein and fats in our diet, and increasing fibre.\" So while fruit juice is better than no fruit at all, there are limits. It particularly comes with risks when we consume more than 150ml of free sugars per day, or when it puts us over our recommended calorie intake. It provides us with vitamins-but fruit juice is far from a quick fix.",
+          "zh": "而且，她补充说，这不是实现建议的“每日五份”的理想方法。“人们试图每天摄人五份水果和蔬菜，却没有意识到这不仅仅是为了获取维生素，”她说。“这也是为了减少我们饮食中的碳水化合物、蛋白质和脂肪的摄入量，并增加纤维的摄人。”所以，尽管喝果汁比完全不吃水果要好，但喝果汁也是需要限量的。当我们每天摄人超过150毫升的游离糖，或者摄入的热量超过推荐的热量摄入时，它尤其会带来风险。果汗能为我们提供维生素，但它绝非一种立竿见影的速效方案。"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "Fruit juice is different from whole fruit in that it contains much less fibre.",
+          "answer": "C",
+          "evidenceQuote": "Unlike whole fruit, fruit juice has most of the fibre removed.",
+          "analysis": "【定位】到C段。C段第二句提到，与整个水果不同，果汁中的大部分纤维已被去除。题干与该句内容同义，其中Fruit juice属于原词重现，different from whole fruit对应原文中的Unlike whole fruit，contains much less fibre与原文中的has most of the fibre removed同义，故 答案为C。",
+          "analysisStructured": {
+            "conclusion": "正确答案为 C。",
+            "locate": "到C段。",
+            "stemZh": "果汁与整个水果不同的地方在于，它含有的纤维少得多。答案解 C。",
+            "paraphrases": [
+              {
+                "source": "Unlike whole fruit",
+                "target": "different from whole fruit",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "Some people believe a juice diet helps to rid our body of harmful or poisonous substances.",
+          "answer": "I",
+          "evidenceQuote": "However, \"the whole concept of a juice diet helping to remove poisonous or harmful substances from the body is completely false, says Clemens. <4We consume compounds every day that may be poisonous and our bodies do a wonderful job of removing and eliminating anything harmful from our bodies?",
+          "analysis": "【解析】I。由题干关键信息a juice diet、rid our body of harmful or poisonous substances定位到I段。I段第一句提到，果汁近来受欢迎的另一个原因是它能帮助清除体内有毒或有害物质的说法。题干与该句同义，其中Some people believe对应原文中的the argument，a juice diet属于第二句中的原词重现，helps to rid our body of harmful or poisonous substances 对应原文中的help to remove poisonous or harmful substances from the body，故 答案为I。",
+          "analysisStructured": {
+            "conclusion": "选 I：I。由题干关键信息a juice diet、rid our body of harmful or poisonous substances定位到I段。",
+            "locate": "文章 I) 段",
+            "stemZh": "有些人认为果汁饮食有助于清除我们体内的有毒或有害物质。",
+            "paraphrases": [
+              {
+                "source": "the argument",
+                "target": "Some people believe",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "A lot of research comes to the same conclusion that fruit juice does harm to the human body when it leads to surplus calories.",
+          "answer": "E",
+          "evidenceQuote": "Aside from the link to type 2 diabetes, many studies agree that fruit juice is harmful if it contributes to an excess in calories.",
+          "analysis": "【解析】E。由题干关键信息A lot of research、the same conclusion、does harm to the human body和surplus calories定位到E段。E段第一句提到，除了与2型糖尿病的关联外，许多研究一致认为，如果果汁导致热量过剩，它就是有害的。题干与这句话同义，其中A lot of research comes to the same conclusion与原文中的many studies agree that同义， fruit juice does harm to the human body对应原文中的fruit juice is harmful, when it leads to surplus calories对应原文中的if it contributes to an excess in calories，故 答案为E。",
+          "analysisStructured": {
+            "conclusion": "选 E：E。由题干关键信息A lot of research、the same conclusion、does harm to the human body和surplus calories定位到E段。",
+            "locate": "文章 E) 段",
+            "stemZh": "许多研究得出相同的结论，即果汁在导致热量过剩时确实会对人体有害。",
+            "paraphrases": [
+              {
+                "source": "fruit juice is harmful",
+                "target": "fruit juice does harm to the human body",
+                "note": "同义替换"
+              },
+              {
+                "source": "if it contributes to an excess in calories",
+                "target": "when it leads to surplus calories",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "The claimed health benefits of fruit and vegetable juices have rendered the industry very profitable.",
+          "answer": "A",
+          "evidenceQuote": "The global fruit and vegetable juices market was valued at $154 billion in 2016 and is expected to grow.",
+          "analysis": "【解析】A。由题干关键信息claimed health benefits of fruit and vegetable juices和the industry very profitable定位到A段。A段最后两句提到，当然，所有这一切使其利润十分可观，2016年，全球果蔬汁市场价值为1540亿美元，这一数字预计还将增长。而“所有这一切”指的就是前面几句提到的：鲜榨果汁已经成为一种基本的饮食项目——特别是对于那些忙碌且注重健康的消费者来说；果汁还与一些减肥和保持健康的说法相关联。故题干是对该段内容的概括总结，其中The claimed health benefits是对原文Fruit juice also has been linked to claims that it can help you both lose weight and stay healthy 的机括总结 , fruit and vegetable juices属于该段最后一句中的原词重现，have rendered the industry very profitable对应原文中的has made it highly profitable，故 答案为A。",
+          "analysisStructured": {
+            "conclusion": "选 A：A。由题干关键信息claimed health benefits of fruit and vegetable juices和the industry very profitable定位到A段。",
+            "locate": "文章 A) 段",
+            "stemZh": "人们所声称的果蔬汁的健康益处使得该行业利润丰厚。",
+            "paraphrases": [
+              {
+                "source": "has made it highly profitable",
+                "target": "have rendered the industry very profitable",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "To increase the benefits of fruit juice to our health, we'd better choose ripe fruit to make juice.",
+          "answer": "H",
+          "evidenceQuote": "One way we can improve the effects of fruit juice on our health is making sure we select ripe fruit to retain as much of its goodness as possible, according to Roger Clemens, professor of pharmaceutical sciences at the University of Southern California.",
+          "analysis": "【解析】] H。由题干关键信息increase the benefits、Fruit juice、our health和choose ripe fruit to make juice定位到H段。H段最后一句提到，南加州大学药物科学教授罗杰·克莱门斯表示，一种办法是，我们可以通过确保选择成熟的水果来榨汁，以保留尽可能多的营养价值，从而改善果汁对健康的影响。题干是对这句话的概括，其中To increase the benefits of fruit juice to our health对应原文中的One way we can improve the effects of fruit juice on our health, we'd better choose ripe fruit to make juice 与原文中的making sure we select ripe fruit同义，故 答案为H。",
+          "analysisStructured": {
+            "conclusion": "选 H：] H。由题干关键信息increase the benefits、Fruit juice、our health和choose ripe fruit to make juice定位到H段。",
+            "locate": "文章 H) 段",
+            "stemZh": "为了增加果汁对我们健康的益处，我们最好选用成熟的水果来榨汁。",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "Diets containing large amounts of fibre reduce the risk of heart disease, diabetes and other health hazards.",
+          "answer": "D",
+          "evidenceQuote": "Diets high in fibre have been linked to a lower risk of developing heart disease, stroke, high blood pressure and diabetes, and ifs recommended adults consume 30g per day.",
+          "analysis": "【解析】D。由题干关键信息Diets containing large amounts of fibre、reduce the risk、heart disease、diabetes和other health hazards定位到D段。D段第二句提到，高纤维饮食与降低患心脏病、中风、高血压和糖尿病的风险存在关联。题干与该句属于同义转述，其中Diets containing large amounts of fibre对应原文中的Diets high in fibre, reduce the risk of heart disease, diabetes and other health hazards是对原文中的have been linked toa lower risk of developing heart disease, stroke, high blood pressure and diabetes 的括，, 故 答案为D。",
+          "analysisStructured": {
+            "conclusion": "选 D：D。由题干关键信息Diets containing large amounts of fibre、reduce the risk、heart disease、diabetes和other health hazards定位到D段。",
+            "locate": "文章 D) 段",
+            "stemZh": "，含有大量纤维的饮食可以降低患心脏病、糖尿病和其他健康危害的风险。",
+            "paraphrases": [
+              {
+                "source": "Diets high in fibre",
+                "target": "Diets containing large amounts of fibre",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "According to a research paper, drinking fruit juice is beneficial on condition that it is consumed in reasonable amounts.",
+          "answer": "F",
+          "evidenceQuote": "Sievenpiper concludes that the recommended 150ml of fruit juice per day, which is an average serving, is reasonable.",
+          "analysis": "【解析】F。由题干关键信息a research paper、drinking fruit juice、beneficial和consumed in reasonable amounts定位到F段。F段第二至四句提到，如果总热量摄入不超标，食用整个水果，甚至是果汁，还是有32四级2025.6 第二套一些益处的。西文皮珀得出结论：每天推荐的150毫升果汁是合理的。该论文得出结论：含有果糖的食物在不导致热量摄入过度的情况下，对长期血糖控制可能有一些小的益处。题干是对这几句内容的概括，其中According to a research paper对应原文中的The paper concluded，Fruit juice属于原词重现，beneficial对应原文中的have some small benefits; consumed in reasonable amounts是对原文中when they don t lead to over-consumption of calories 的概括总结，故 答案为F。",
+          "analysisStructured": {
+            "conclusion": "选 F：F。由题干关键信息a research paper、drinking fruit juice、beneficial和consumed in reasonable amounts定位到F段。",
+            "locate": "文章 F) 段",
+            "stemZh": "根据一篇研究论文，只要果汁的摄入量合理，则喝果汁就是有益的。",
+            "paraphrases": [
+              {
+                "source": "The paper concluded",
+                "target": "According to a research paper",
+                "note": "同义替换"
+              },
+              {
+                "source": "have some small benefits",
+                "target": "beneficial",
+                "note": "同义替换"
+              },
+              {
+                "source": "when they don t lead to over-consumption of calories",
+                "target": "consumed in reasonable amounts",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "One expert claims that juicing wastes a lot of nutrients contained in fruits.",
+          "answer": "J",
+          "evidenceQuote": "And juice isn't a cure-all fbr getting your nutrients, either. uThere are a lot of nutrients contained in the parts • 2025年6月四级真题(第二套)・ of the fruits, such as in apple skins, that are excluded when you juice them,^^ says Heather Ferris, a p",
+          "analysis": "【解析】J。由题干关键信息One expert claims、juicing、wastes a lot of nutrients和contained in fruits定位到J段。J段第二句提到，“水果的某些部分，如苹果皮中，含有很多营养物质，而这些部分在榨汁时会被过滤掉，”医学教授希瑟·费里斯说。题干与这句话同义，其中One expert claims对应原文中的says Heather Ferris a professor of medicine，juicing与原文中的when you juice them (fruits)同义，wastes对应原文中的are excluded, a lot of nutrients contained in fruits 对应原文中的a lot of nutrients contained in the parts of the fruits,故 答案为J。",
+          "analysisStructured": {
+            "conclusion": "选 J：J。由题干关键信息One expert claims、juicing、wastes a lot of nutrients和contained in fruits定位到J段。",
+            "locate": "文章 J) 段",
+            "stemZh": "一位专家称，榨汁浪费了水果中含有的大量营养成分。",
+            "paraphrases": [
+              {
+                "source": "says Heather Ferris a professor of medicine",
+                "target": "One expert claims",
+                "note": "同义替换"
+              },
+              {
+                "source": "are excluded",
+                "target": "wastes",
+                "note": "同义替换"
+              },
+              {
+                "source": "a lot of nutrients contained in the parts of the fruits",
+                "target": "a lot of nutrients contained in fruits",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "It takes some time for fruifs cells to be digested and for fructose to be absorbed.",
+          "answer": "B",
+          "evidenceQuote": "It takes our digestive system a while to break these cells down and for fructose to enter the bloodstream.",
+          "analysis": "【定位】到B段。B段最后一句提到，我们的消化系统需要一些时间来分解这些细胞，然后果糖才会进入血液中。“这些细胞”指的就是前一句中提到的“水果的细胞”，故题干与该句同义，其中It takes some time对应原文中的It takes...a while，fruit's cells 属于倒数第二句中的原词重现，to be digested对应原文中的our digestive system... to break... down， for fructose to be absorbed与原文中的for fructose to enter the bloodstream同义，故 答案为B。",
+          "analysisStructured": {
+            "conclusion": "正确答案为 B。",
+            "locate": "到B段。",
+            "stemZh": "水果的细胞需要一些时间才能被消化，果糖也需要一些时间才能被吸收。答案解 B。",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "A lot of research has demonstrated that drinking fruit juice does not reduce our daily consumption of other foods.",
+          "answer": "G",
+          "evidenceQuote": "Numerous studies have shown that drinking fruit juice doesn't make us consume any less of other foods throughout the day.",
+          "analysis": "【解析】G。由题干关键信息A lot of research、drinking fruit juice和reduce our daily consumption of other foods定位到G段。G段最后一句提到，大量的研究已经表明，喝果汁不会减少全天其他食物的摄入量。题干与该句属于同义转述，其中A lot of research has demonstrated that对应原文中的Numerous studies have shown that, drinking fruit juice does not reduce our daily consumption of other foods 与原文中的drinking Fruit juice doesn't make us consume any less of other foods throughout the day同义，故 答案为G。",
+          "analysisStructured": {
+            "conclusion": "选 G：G。由题干关键信息A lot of research、drinking fruit juice和reduce our daily consumption of other foods定位到G段。",
+            "locate": "文章 G) 段",
+            "stemZh": "许多研究已经表明，喝果汁不会减少我们每日对其他食物的摄入量。",
+            "paraphrases": [
+              {
+                "source": "Numerous studies have shown that",
+                "target": "A lot of research has demonstrated that",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "We all take a little extra effort to look nice for special occasions. But most of us have conflicting feelings about dressing up and feel guilty about taking the time to focus on clothes. Science now suggests the right dress may give ourselves the extra edge in our professional and personal lives.",
+            "We hear sayings like \"dress for the job you want; not the job you have\". Most people don't really believe in them, but research into the impact of clothes on behavior now suggests that there may actually be a grain of truth in these sayings. Science says that the clothes we wear affect our behavior, our mood and even the way we interact with others because of the symbolic meaning that we assign to different types of clothing.",
+            "We consider some clothes to be powerful, some to be fan, and so on. We even evaluate people whom we have just met based on their clothes. We also evaluate ourselves based on what we are wearing because of the ・2025年6 月四级真题(第二套)・ way they make us feel. This means that the experience of wearing something affects our attitudes and our choice of behavior.",
+            "There's a reason tailored jackets are associated with being 'dressed for success5. It seems that wearing formal office wear puts us in the right frame of mind to conduct business. Wearing power clothing makes us feel more confident and even increases hormones needed for displaying dominance. This in turn helps us become better negotiators and abstract thinkers.",
+            "While a good suit works wonders for our performance in the boardroom, wearing formal wear isn't a great idea when we want to socialize. Studies have found that people tend to be less open and less able to relax when they wear formal clothes.",
+            "On the other hand, a casual dress helps us become more friendly and creative. These findings support the idea of wearing business casuals on a Friday; since colleagues are most likely to take out time to socialize on the last work day of the week. I mean, who wants to hang out with people in their suits?"
+          ],
+          "paragraphsZh": [
+            "我们都会在特殊场合多花一点心思打扮自己。但是，我们中的大多数人都会对穿衣打扮有着矛盾的情感，并对花时间关注衣着感到愧疚。现在的科学表明，合适的着装可能会给我们的职业和个人生活提供额外的我们听过诸如此类说法：“为你想要的工作着装，而不是为你现有的工作着装”。",
+            "大多数人并不真正相信这些话，但有关服装对行为的影响的研究表明，这些说法或许确有几分道理。科学表明，我们的着装会影响我们的行为、情绪，甚至与他人交往的方式，因为我们赋予了不同类型的服装象征性的意义。我们认为有些衣服是有力量的，有些衣服是有趣的，等等。",
+            "我们甚至 ·assign v赋予；分配会根据服装来评价初次见面的人。我们也会根据自己的穿着来评价自己，因为它们会影响我们的感觉。这意味着穿某件衣服的体验会影响我们合身的的态度和行为选择。· be associated with和......联系定制夹克与“为成功着装”联系在一起是有原因的。",
+            "穿着正式的在一起；与…··有关职业装似乎能让我们以正确心态开展业务。穿上力量型服装会让我们感觉更自信，甚至会增加展现支配力所需的荷尔蒙。这反过来又帮助我们成为更好的谈判者和抽象思维者。",
+            "虽然一套好西装能让我们在会议室里表现出色，但当我们想要社交时，穿正装并不是一个好主意。研究发现，人们穿正装时往往没那么放得开，更难放松。",
+            "另一方面，休闲装能让我们变得更友好、更具创造力。这些发现支casual adj.休闲的，便装的持在周五穿商务便装的想法——因为同事们最有可能在一周的最后一个工作日抽出时间来社交。我的意思是，谁会愿意和穿着西装的人一起出去玩呢？"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What does science suggest the right dress may do?",
+              "options": {
+                "A": "Add to our advantage in work and life.",
+                "B": "Enable us to look a lot more attractive.",
+                "C": "Help us to enjoy a fuller personal life.",
+                "D": "Provide extra energy fbr what we do."
+              },
+              "answer": "A",
+              "evidencePara": 1,
+              "analysis": "根据题干关键词science suggest the right dress可将答案定位到原文第一段最后一句。第一段最后一句指出，现在的科学表明，合适的着装可能会给我们的职业和个人生活提供额外的优势，故选项A正确。选项中的Add to our advantage和原文中的give ourselves the extra edge属于同义替换，edge作名词时，除了“边缘”“刀口”的含义，还有“优势”的含义。原文并未提及吸引力与能量，故选项B和选项D可以排除；原文仅提及着装给个人生活带来额外优势，未具体说明“更充实”，故选项C也排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：根据题干关键词science suggest the right dress可将答案定位到原文第一段最后一句。第一段最后一句指出，现在的科学表明，合适的着装可能会给我们的职业和个人生活提供额外的优势，故选项A正确。",
+                "locate": "文章第 1 段",
+                "stemZh": "科学表明合适的着装可以起到什么作用？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 47,
+              "stem": "Why does science say the clothes one wears may affect their interaction with others?",
+              "options": {
+                "A": "Clothes usually represent one's social and economic status.",
+                "B": "Clothes largely determine one's likability by people around.",
+                "C": "Different types of clothing markedly reflect different personalities.",
+                "D": "Different types of clothing convey different messages symbolically."
+              },
+              "answer": "D",
+              "evidencePara": 2,
+              "analysis": "根据题干关键词science say和affect their interaction with others可将答案定位到原文第二段第三句。解！第二段第三句话指出，科学表明，我们的着装会影响我们的行为、情绪，甚至与他人交往的方式，因为我们赋予了不同类型的服装象征性的意义，这说明服装的象征意义影响穿衣者与他人的交往，故选项D正确。选项中的symbolically对应原文中的symbolic。【避错】其他三个选项在原文中均未提及，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：根据题干关键词science say和affect their interaction with others可将答案定位到原文第二段第三句。解！",
+                "locate": "文章第 2 段",
+                "stemZh": "为什么科学表明一个人的着装可能会影响其与他人的交往？",
+                "paraphrases": [
+                  {
+                    "source": "symbolic",
+                    "target": "symbolically",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 48,
+              "stem": "How do the clothes we wear sway our evaluation of ourselves?",
+              "options": {
+                "A": "By exerting an effect on our power of judgment.",
+                "B": "By impacting how we feel about ourselves.",
+                "C": "By affecting what we take as the basis fbr assessment.",
+                "D": "By influencing our interpretation of symbolic messages."
+              },
+              "answer": "B",
+              "evidencePara": 3,
+              "analysis": "根据题干关键词evaluation of ourselves可将答案定位到第三段第三句。解析第三段第三句指出，我们也会根据自己的穿着来评价自己，因为它们会影响我们的感觉，故选项B正确。选项中的impacting how we feel对应原文中的the way they make us feel。【避错】其他三个选项在原文中并未提及,均排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：根据题干关键词evaluation of ourselves可将答案定位到第三段第三句。解析第三段第三句指出，我们也会根据自己的穿着来评价自己，因为它们会影响我们的感觉，故选项B正确。",
+                "locate": "文章第 3 段",
+                "stemZh": "我们的着装如何影响我们对自己的评价？",
+                "paraphrases": [
+                  {
+                    "source": "the way they make us feel",
+                    "target": "impacting how we feel",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 49,
+              "stem": "Why does the author say tailored jackets are associated with being 'dressed fbr success5?",
+              "options": {
+                "A": "They are necessary for formal business dealings.",
+                "B": "They may help people concentrate on their business.",
+                "C": "They are vital to keeping a dominant position in business transactions.",
+                "D": "They may enable people to have the right mentality fbr doing business."
+              },
+              "answer": "D",
+              "evidencePara": 4,
+              "analysis": "34四级 2025.6 (第二套)根据题干中的tailored jackets和‘dressed for success'可将答案定位到第四段第一、二句。定位解析第四段第一句指出，定制夹克与“为成功着装”联系在一起是有原因的。然后在第二句表明原因，穿着正式的职业装似乎能让我们以正确心态开展业务，故选项D正确。选项中的the right mentalityfor doing business和原文中的the right frame of mind to conduct business属于同义替换。原文强调的是正确心态（如自信），而非专注度，故【避错】选项B可排除，选项A和选项C在原文中并未提及，也可排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：34四级 2025.6 (第二套)根据题干中的tailored jackets和‘dressed for success'可将答案定位到第四段第一、二句。定位解析第四段第一句指出，定制夹克与“为成功着装”联系在一起是有原因的。",
+                "locate": "文章第 4 段",
+                "stemZh": "为什么作者说定制夹克与“为成功着装”有关？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What are people advised to do when they want to socialize?",
+              "options": {
+                "A": "Focus on clothing.",
+                "B": "Wear a good suit.",
+                "C": "Dress casually.",
+                "D": "Look unusual."
+              },
+              "answer": "C",
+              "evidencePara": 5,
+              "analysis": "定？根据题干关键词socialize可将答案定位到原文第五段和第六段。第五段第一句指出，但当我们想要社交时，穿正装并不是一个好主意，故【避错】选项B可排除；第六段第一句指解析出，休闲装能让我们变得更友好、更具创造力，下一句提到了周五穿便装进行社交的内容，由此可知，选项C符合原文；选项A和选项D在原文中并未提及，均可排除，故选项C正确。",
+              "analysisStructured": {
+                "conclusion": "选 C：定？根据题干关键词socialize可将答案定位到原文第五段和第六段。",
+                "locate": "文章第 5 段",
+                "stemZh": "建议人们在想要社交时怎么做？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "With the rise of pop music, jazz, and electronic music, both opera and classical music started to fade away from the public eye. Some people are beginning to wonder whether opera and classical music are still •2025年6 月四级真题(第二套)・ relevant to the modem world of music. Granted, you will not typically see today's teenagers lending their ears to Bach anytime soon, but there are some major indicators that both opera and classical music are now still quite alive.",
+            "The most major indicator of classical music's importance in society today is the fact that much of the popular music that is currently being produced uses similar beats, harmonies, and melodies (旋律)as those that were used in some of classical music's best works. Even so, it can be difficult for those who do not study music theory to see this as an indicator, since it is subtle and just shows the impact symphonic (交响乐的) orchestras have had on society's taste in music.",
+            "A better example fbr the relevance of opera and classical music can be seen in the invention of the rock opera. Opera, in its simplest definition, is telling a story using music as its form. The art of telling a story using music has not faded in the least bit. In fact, sometimes actual orchestras are used fbr major parts of the opera itself. Some of the world's greatest hits have been parts of rock operas.",
+            "Fans of classical music can also tell you that there are few types of music that are more expressive. So, it should come as no surprise to anyone that classical music pieces are still used as background music in modem movies. Symphonic orchestra compositions have also been created solely fbr the purpose of being included in major motion pictures. These are often very well received amongst mainstream music fans.",
+            "Classical music and opera are the very foundation of what our modem music is based upon. Considering the huge impact they have had on our current society, it is without doubt that we can expect them to continue to remain important fbr centuries to come."
+          ],
+          "paragraphsZh": [
+            "随着流行音乐、爵士乐和电子音乐的兴起，歌剧和古典音乐都开始淡出公众的视野。有些人开始怀疑，歌剧和古典音乐是否仍与现代音乐世界息息相关。当然，你通常不会看到今天的青少年很快就去聆听巴赫的作品，但有一些重大的迹象表明，歌剧和古典音乐至今仍然充满活力。",
+            "古典音乐在当今社会中仍具重要性的最主要标志是，目前制作的许多流行音乐都使用了与古典音乐中一些最佳作品相似的节拍、和声和旋律。即便如此，不学习音乐理论的人可能很难将此视为一个标志，因为它很微妙，只是体现了交响乐团对社会音乐品味的影响。",
+            "关于歌剧和古典音乐重要性的一个更好的例子是摇滚歌剧的发明。从最简单的定义看，歌剧就是以音乐为形式讲述故事。用音乐讲故事的艺术丝毫没有衰退。事实上，有时歌剧本身的主要部分会使用真正的管弦乐队。一些世界上最伟大的热门歌曲就出自摇滚歌剧。",
+            "古典音乐爱好者也可以告诉你，几乎没有比古典音乐更具表现力的音乐类型了。因此，古典音乐作品仍被用作现代电影的背景音乐也就不足为奇了。交响乐团的作品也是专门为在大型电影中出现而创作的。这些作品往往深受主流音乐爱好者的欢迎。",
+            "古典音乐和歌剧正是现代音乐的基础。考虑到它们对当今社会产生的巨大影响，毫无疑问，我们可以期待它们在未来几个世纪中继续保持重要地位。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What does the author think of classical music and opera in today's world?",
+              "options": {
+                "A": "They still make their presence felt.",
+                "B": "They have given way to electronic music.",
+                "C": "They will not fade away from the public eye.",
+                "D": "They are no longer relevant to teenagers5 lives."
+              },
+              "answer": "A",
+              "evidencePara": 1,
+              "analysis": "根据出题顺序与原文顺序基本一致的原则以及题干关键词today's world，可将答案定位到第一段。解+ 第一段第一句指出，随着流行音乐、爵士乐和电子音乐的兴起，歌剧和古典音乐都开始淡出公众的视野，【避错】选项C与原文表述不符，故排除；本段最后一句指出，你通常不会看到今天的青少年很快就去聆听巴赫的作品，但有一些重大的迹象表明，歌剧和古典音乐至今仍然充满活力，所以选项A符合原文，且选项中的make their presence felt对应原文中的alive。选项B与原文表述不符，可排除。原文并没有否定歌剧和古典音乐与青少年生活的相关性，故选项D也可排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：根据出题顺序与原文顺序基本一致的原则以及题干关键词today's world，可将答案定位到第一段。解+ 第一段第一句指出，随着流行音乐、爵士乐和电子音乐的兴起，歌剧和古典音乐都开始淡出公众的视野，",
+                "locate": "文章第 1 段",
+                "stemZh": "作者如何看待当今世界中的古典音乐和歌剧?",
+                "paraphrases": [
+                  {
+                    "source": "alive",
+                    "target": "make their presence felt",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What do we learn about much of the popular music currently produced?",
+              "options": {
+                "A": "It can be difficult for many classical music fans to appreciate.",
+                "B": "It can be seen as an indicator of refinement on classical music.",
+                "C": "It caters to society's taste in music in a more subtle way than classical music.",
+                "D": "It contains elements similar to those in some masterpieces of classical music."
+              },
+              "answer": "D",
+              "evidencePara": 2,
+              "analysis": "根据题干关键词the popular music currently produced可将答案定位到第二段第一句。第二段第一句指出，古典音乐在当今社会中仍具重要性的最主要标志是，目前制作的许多流行音乐都使用了与古典音乐中一些最佳作品相似的节拍、和声和旋律，即流行音乐包含了与一些古典音乐杰作相似的元素，并非说流行音乐是古典音乐改良的标志，故选项D正确，同时排除选项B。选项D中的elements对应原文中的beats harmonies and melodies，similar属于原词重现，masterpieces和原文中的best works属于同义替换。本段第二句说的是，不学习音乐理论的人可能很难将此视为一个标志，因为它很微妙，只是体现了交响乐团对社会音乐品味的影响，选项C是利用这一信息设置的干扰项，故排除。【避错】选项A在文中未提及，故排除",
+              "analysisStructured": {
+                "conclusion": "选 D：根据题干关键词the popular music currently produced可将答案定位到第二段第一句。",
+                "locate": "文章第 2 段",
+                "stemZh": "关于当下制作的许多流行音乐，我们可以了解到什么？",
+                "paraphrases": [
+                  {
+                    "source": "beats harmonies and melodies",
+                    "target": "elements",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 53,
+              "stem": "Why does the author mention the invention of the rock opera?",
+              "options": {
+                "A": "To illustrate how to tell a story using music.",
+                "B": "To present the simplest definition of opera.",
+                "C": "To show the relevance of opera and classical music.",
+                "D": "To justify the necessity of using orchestras in opera."
+              },
+              "answer": "C",
+              "evidencePara": 3,
+              "analysis": "【定位】根据题干关键词the invention of the rock opera可将答案定位到第三段第一句。第三段第一句指出，关于歌剧和古典音乐重要性的一个更好的例子是摇滚歌剧的发明，故选项C正确。【避错】其他三个选项均不是作者提到摇滚歌剧的发明的目的，故排除。",
+              "analysisStructured": {
+                "conclusion": "正确答案为 C。",
+                "locate": "根据题干关键词the invention of the rock opera可将答案定位到第三段第一句。",
+                "stemZh": "作者为什么提到摇滚歌剧的发明？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 54,
+              "stem": "Why are classical music pieces still used as background music in modem movies?",
+              "options": {
+                "A": "There are few types of music fbr movie producers to choose from.",
+                "B": "They are considered to be the most expressive type of music.",
+                "C": "They are well received by movie fans from all over the world.",
+                "D": "They are essential for movies to become the world's greatest hits. • 2025年6 月四级真题(第二套)・"
+              },
+              "answer": "B",
+              "evidencePara": 4,
+              "analysis": "根据题干关键词background music in modern movies可将答案定位到第四段第一、二句。第四段前两句指出，古典音乐爱好者也可以告诉你，几乎没有比古典音乐更具表现力的音乐类型了，因此，古典音乐作品仍被用作现代电影的背景音乐也就不足为奇了，B项符合题意，故为答案，且选项中的the most expressive type是对原文中的few types...more expressive的同义转述。原文说的是出现在电影中的音乐作品往往深受主流音乐爱好者的欢迎，不是深受世界电影爱好者的欢迎，故排除C；A、D两项文中未提及，可排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：根据题干关键词background music in modern movies可将答案定位到第四段第一、二句。",
+                "locate": "文章第 4 段",
+                "stemZh": "为什么古典音乐仍被用作现代电影的背景音乐？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What do we learn about our modem music?",
+              "options": {
+                "A": "It could not have come into being without classical music and opera as its foundation.",
+                "B": "It cannot outcompete classical music and opera in its impact on our current society.",
+                "C": "It will not enjoy as much popularity as classical music and opera among music fans.",
+                "D": "It might not be able to rival classical music and opera in importance for centuries to come."
+              },
+              "answer": "A",
+              "evidencePara": 5,
+              "analysis": "根据题干关键词our modern music可将答案定位到最后一段第一句。最后一段首句指出，古典音乐和歌剧正是现代音乐的基础，故选项A正确。原文强调的是古典音乐和歌剧会在未来几个世纪中继续保持重要地位，并未将其与现代音乐的重要性作比较，故排除D；B、C两项文中未提及，可排除。36四级 2025.6 [第二套",
+              "analysisStructured": {
+                "conclusion": "选 A：根据题干关键词our modern music可将答案定位到最后一段第一句。最后一段首句指出，古典音乐和歌剧正是现代音乐的基础，故选项A正确。",
+                "locate": "文章第 5 段",
+                "stemZh": "关于现代音乐，我们可以了解到什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "近年来，中国东北地区正在大力开发冰雪资源。例如，哈尔滨利用丰富的冰雪资源打造了极具地方特色的“冰雪大世界”，让游客在欣赏冰雪之美的同时也能体验当地独特的民俗文化。如今，曾令人畏惧的冰天雪地正吸引着四面八方的游客，成为深受欢迎的旅游胜地。冰雪旅游业正为当地的经济发展做出越来越大的贡献。,2025年6 月四级真题（第二套）・",
+    "referenceEn": "In recent years, Northeast China has been vigorously developing its ice and snow resources. For instance, Harbin has created the highly distinctive \"Ice and Snow World\" by leveraging its abundant ice and snow resources, allowing visitors to appreciate the beauty of ice and snow while experiencing the region's unique folk culture. What was once an intimidating frozen landscape is now attracting tourists from all directions, becoming a highly popular tourist destination. The ice and snow tourism industry is making an increasingly significant contribution to local economic development.",
+    "keyPhrases": [
+      "旅游胜地 tourist attraction",
+      "冰雪旅游业 The ice and snow tourism industry"
+    ],
+    "analysis": "1.第一句：“近年来”翻译为In recent years；“中国东北地区”翻译为Northeast China；“正在大力开发”翻译为has been vigorously developing.2.第二句：本句较长，先进行拆分，主体句是“哈尔滨利用丰富的冰雪资源打造了极具地方特色的‘冰雪大世界’”，翻译为Harbin has created the highly distinctive “Ice and Snow World\" by leveraging its abundant ice and snow resources；“让游客在欣赏冰雪之美的同时也能体验当地独特的民俗文化”是补充说明性内容，表示动作，且逻辑主语即整个句子的主语“哈尔滨”，故翻译为现在分词短语，充当伴随状语，即allowing visitors to appreciate the beauty of ice and snow while experiencing the region's unique folk culture, 注意“在…的同时”强调“在的过程中同时进行另外一项活动”，需使用while连接；句首的“例如”翻译为For example或For instance。3.第三句：主体句是“曾令人畏惧的冰天雪地正吸引着四面八方的游客”，其中“曾令人畏惧的冰天雪地”可翻译为The once-feared frozen wilderness、The formerly daunting ice and snow landscape或What was directions；“成为深受欢迎的旅游胜地”表示补充说明，是伴随情况，翻译为现在分词短语becoming a highly popular tourist destination，“旅游胜地”还可翻译为tourist attraction。4.第四句：“冰雪旅游业”翻译为The ice and snow tourism industry；谓语“正为当地的经济发展做出越来越大的贡献”翻译为is making an increasingly significant contribution to local economic development。"
+  }
+}

@@ -1,0 +1,1925 @@
+{
+  "id": "2023-12-set1",
+  "title": "2023年12月英语四级真题（第1套）",
+  "year": 2023,
+  "month": 12,
+  "set": 1,
+  "audioPath": "audio/2023-12-set1.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "Suppose the university newspaper is inviting submissions from the students for its coming edition on a campus event that has impressed them most. You are now to write an essay for submission. You will have 30minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "Among a variety of campus events, the New Year's Eve Gala stands out as a remarkable occasion that has left an enduring mark on my university experience. This celebration captured the essence of cultural richness and community spirit, bringing together students from various backgrounds in an atmosphere of shared joy.\n\nThe gala began with traditional performances, showing the diversity of Chinese culture. From fascinating dances, such as the elegant movements of classical Chinese dance, to wonderful musical performances featuring traditional instruments like Guzheng and Pipa, the event became a kaleidoscope of artistic expressions. As students participated in interactive activities like group performances and fun party games, the enthusiasm of everyone on site was mobilized, and the party reached its climax.\n\nIn conclusion, the New Year's Eve Gala goes beyond mere entertainment; it serves as a powerful symbol of cultural diversity on our campus. Reflecting on this event, I'm reminded of the harmonious blend of traditions and modernity that defines our university experience.",
+    "sampleTranslation": "象深刻的校园活动—一元旦联印象深刻——抓住了文化丰富性和社区精神的精髓，让学生启——以传统表演拉开惟幕，展示了中国文化的多样性。仅是娱乐活动，更是文化多样伸—传统与现代的和谐融合，定义大学体验。\n\n在各种各样的校园活动中，“元旦联欢晚会”是一场引入注目的盛会，给我的大学经历留下了不可磨灭的印记。这一庆祝活动抓住了文化丰富性和社区精神的精髓，将来自不同背景的学生聚集在一个共享欢乐的氛围中。\n\n元旦联欢晚会以传统表演拉开惟幕，展示了中国文化的多样性。从迷人的舞蹈，如中国古典舞的优雅动作，到以古筝和琵琶等传统乐器为特色的精彩的音乐表演，这场活动成为艺术表达的万花筒。当学生们参加集体表演和趣味派对游戏等互动环节时，现场所有人的积极性都被调动起来，晚会达到了高潮。\n\n总之，元旦联欢晚会不仅仅是娱乐活动，它也是我们校园文化多样性的有力象征。回想这一活动，我便会想起传统与现代的和谐融合，这定义了我们的大学体验。",
+    "scoringPoints": [
+      "本作文的要求是，假设校报正在为其下一期内容征稿，征稿主题是“最令人印象深刻的校园活动”，考生需要围绕这一主题进行投稿",
+      "写作时应展开介绍，着力从活动的具体内容、意义等方面进行陈述",
+      "此外，应注意写作句式和用语的多样性，使文章更有层次，表达更丰富"
+    ],
+    "usefulExpressions": [
+      "avarietyof 各种各样的 stand out脱颖而出 remarkable引入注目的",
+      "essence 精髓",
+      "cultural richness 文化丰富性 climax高潮",
+      "fascinating 令人着迷的 go beyond超出",
+      "kaleidoscope 万花筒 cultural diversity文化多样性"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              233.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Have you noticed how similar you are to your friends? It may be because your brains operate in harmony with each other. We know that friends are more likely to be the same age, gender and ethnic background as each other. Now it seems their brains are alike, too.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Researchers at the University of California scanned the brains of 42 classmates while they watched videos intended to provoke varying responses. Some people might find a romantic scene touching, for instance, while others would feel it was embarrassing. The activity of friends' brains was more similar than that of people who didn't know each other, particularly in regions involved in attention, emotion and language. This similarity was strong enough that it could be used to predict whether two people were already friends or not. The relationship probably goes two ways. We are drawn to people who think like us; we then influence their thoughts over time, which may push their brain activity into more closely resembling our own.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What may be the reason that friends are similar to each other according to the recent research?",
+                "options": {
+                  "A": "Their brains work in harmony.",
+                  "B": "They are generally the same age.",
+                  "C": "Their interests are quite similar.",
+                  "D": "They have the same ethnic background."
+                },
+                "answer": "A",
+                "analysis": "新闻开头提到，我们与自己的朋友非常相似。紧接着说了原因：这可能是因为我们与朋友的大脑运作协调一致，故A项为正确答案。新闻中提到，朋友之间更可能在年龄、性别和种族背景方面相似，但新闻并未提到这就是我们与朋友相似的原因，故【避错】排除B项和D项。C项新闻并未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻开头提到，我们与自己的朋友非常相似。紧接着说了原因：这可能是因为我们与朋友的大脑运作协调一致，故A项为正确答案。",
+                  "locate": "听力原文开头",
+                  "stemZh": "根据最新研究，朋友之间彼此相似的原因可能是什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "排除B项和D项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "C项新闻并未提及，可排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "排除B项和D项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What does the news report say about the relationship between friends?",
+                "options": {
+                  "A": "It can be touching.",
+                  "B": "It is hard to predict.",
+                  "C": "It can work both ways.",
+                  "D": "It resembles family ties."
+                },
+                "answer": "C",
+                "analysis": "新闻末尾部分提到，朋友关系可能是双向的。与我们想法相似的人会吸引我们，然后我们也会影响朋友的想法，故C项为正确答案。新闻后面提到，朋友间的大脑活动更为相似，这种相似性非常强大，足以用来预测两个人是否已经成为朋友，因此可【避错】排除B项。其余两项新闻并未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻末尾部分提到，朋友关系可能是双向的。与我们想法相似的人会吸引我们，然后我们也会影响朋友的想法，故C项为正确答案。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "关于朋友间的关系，新闻报道说了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "排除B项"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              233.3,
+              342.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Two men who have been best friends for 60 years have just realized they are actually brothers. It's reported that Alan Robinson and Walter MacDonald met in the 6th grade at a school in Hawaii. They have been best friends ever since. Alan was given away for adoption soon after he was born, and Walter never knew his father. So astonished to find that he matched with website user Robi737. He knew immediately that this was his best friend Alan, whose friends call him Robi and flew 737 airplanes when he was a pilot. The pair were born to the same mother 15 months apart.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3,
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What did both Alan Robinson and Walter MacDonald attempt to do on DNA matching websites?",
+                "options": {
+                  "A": "Search for their half-brothers.",
+                  "B": "Identify their biological fathers.",
+                  "C": "Find out more about their ancestry.",
+                  "D": "See whether they are actually related."
+                },
+                "answer": "C",
+                "analysis": "新闻中提到，艾伦·罗宾逊和沃尔特·麦克唐纳最近分别在DNA匹配网站上做了匹配，希望能发现更多关于他们家世的信息，故C项为正确答案。其余三个选项新闻并未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻中提到，艾伦·罗宾逊和沃尔特·麦克唐纳最近分别在DNA匹配网站上做了匹配，希望能发现更多关于他们家世的信息，故C项为正确答案。其余三个选项新闻并未提及，可排除。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "艾伦·罗宾逊和沃尔特·麦克唐纳两个人在DNA匹配网站都尝试做了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What did the news report say about Alan Robinson and Walter MacDonald?",
+                "options": {
+                  "A": "They were both given up for adoption.",
+                  "B": "They were born to the same mother.",
+                  "C": "They flew 737 airplanes as pilots.",
+                  "D": "They were both 60 years of age."
+                },
+                "answer": "B",
+                "analysis": "新闻末尾提到，艾伦·罗宾逊和沃尔特·麦克唐纳是同一个母亲所生，年龄相差15个月，故B项为正确答案。新闻中提到，艾伦出生后不久就被送人收养，并没有提到沃尔特也是被送人收养，故A项错误。新闻中提到，艾伦曾是737飞机的飞行员，并没有说艾伦和沃尔特都是该飞机的飞行员，故C项错误。新闻开头提到，艾伦·罗宾逊和沃尔特·麦克唐纳在上六年级时认识并成为好朋友，相交60年，并不是说他们俩的年龄是60岁，故D项错误。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻末尾提到，艾伦·罗宾逊和沃尔特·麦克唐纳是同一个母亲所生，年龄相差15个月，故B项为正确答案。新闻中提到，艾伦出生后不久就被送人收养，并没有提到沃尔特也是被送人收养，故A项错误。",
+                  "locate": "听力原文开头",
+                  "stemZh": "关于艾伦·罗宾逊和沃尔特·麦克唐纳，新闻报道说了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              342.8,
+              473.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Amid all the election drama, air pollution problems and disease outbreaks, five tourists' good work is being spread online. Yesterday two male and three female tourists were spotted walking the kilometer-long beach, picking up trash. One of the male tourists from Australia commented that although there was a lot of trash, nobody was doing anything. The beach was not as nice or beautiful as it should be. He felt so sad to see such a gorgeous place littered with so much trash. Thus, he and his friends decided to grab a few trash bags and clean it all up. A man passing by decided to video their good deed and put it on the internet. It was unclear where the rest of the group was from, but they were most likely traveling together. One local woman commented on being embarrassed that tourists were cleaning up their beach. Another mentioned that it was actually the natives who brought food and drinks then left trash all along the island",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "Why did one of the male tourists feels ad?",
+                "options": {
+                  "A": "One of his friends was caught littering.",
+                  "B": "Other tourists refused to join in the cleanup.",
+                  "C": "The beautiful beach was spoiled with lots of trash.",
+                  "D": "The kilometer-long beach was practically deserted."
+                },
+                "answer": "C",
+                "analysis": "新闻中提到，一位来自澳大利亚的男游客评论说，虽然海滩上有很多垃圾，但没有人管。海滩失去了它应有的美丽。看到如此美丽的地方到处都是垃圾，他感到非常难过，故C项为正确答案。其余三个选项新闻均未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻中提到，一位来自澳大利亚的男游客评论说，虽然海滩上有很多垃圾，但没有人管。海滩失去了它应有的美丽。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "为什么其中一位男游客感到难过？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "Who put the good deed video on the internet?",
+                "options": {
+                  "A": "A passerby.",
+                  "B": "A local woman.",
+                  "C": "The beach authorities.",
+                  "D": "One of the five tourists."
+                },
+                "answer": "A",
+                "analysis": "新闻中提到，一名路过的男子把游客在海滩捡垃圾的善举录下来并发布到网上，故A项为正确答案。新闻中提到，一位当地女士对善举视频发表了自己的评论，而非她把视频发布到网上，故B项错误。其余两项新闻均未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻中提到，一名路过的男子把游客在海滩捡垃圾的善举录下来并发布到网上，故A项为正确答案。新闻中提到，一位当地女士对善举视频发表了自己的评论，而非她把视频发布到网上，故B项错误。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "是谁把这段善举视频发布到了网上？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "Why did one local woman say she was embarrassed?",
+                "options": {
+                  "A": "The tourists' good deed was not noticed by the locals.",
+                  "B": "Some natives were selling poor-quality food to tourists.",
+                  "C": "The number of tourists to the beach is on a steady decline.",
+                  "D": "It was tourists not natives who were cleaning up the beach."
+                },
+                "answer": "D",
+                "analysis": "新闻中提到，海滩到处都是垃圾，但没有人管，因此那几位游客决定把海滩上的垃圾清理干净。对此，一位当地女士表示很难堪，因为清理海滩垃圾的是游客，而不是当地人，故D项为正确答案。新闻中明确提到，一个路人将那几位游客的善举录下来并发布到网上，故A项表述错误。其余两个选项新闻均未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻中提到，海滩到处都是垃圾，但没有人管，因此那几位游客决定把海滩上的垃圾清理干净。对此，一位当地女士表示很难堪，因为清理海滩垃圾的是游客，而不是当地人，故D项为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "为什么一位当地女士说自己感到难堪？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversations and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              473.5,
+              678.9
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Hello Benjamin, Dan and I will be going for a run along the canal Saturday morning. Would you like to join us?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I'd love to, but I hurt my ankle last weekend playing football with work colleagues.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8,
+                  11
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Oh dear, is it serious?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "No, not at all. I landed badly during a fall and twisted it a little, but it's no big deal. It's just a little swollen and I should be fine for next Saturday if you still want to go for a jog then.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "I won't be here next Saturday. I'm going to the zoo.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "The zoo?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Yeah. My little nephew turns six, and he loves the zoo, so the whole family is going.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Oh, okay then. I haven't been to a zoo since I was a kid.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "They are nowhere near as popular as they used to be when we were children. I personally feel sorry for the poor animals stuck in cages, but there's no denying they are fun and educational for children.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Do you know if Dan will be around next Saturday?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Yeah, I think he will. Just send him a text message. He's always keen on physical activities.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "That's true. Dan is extremely fit and healthy. He goes to the gym most days, plus tennis two or three times a week.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "So, what have you been doing to stay busy while you've had that swollen ankle?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I've been catching up on some reading. I was given three books over Christmas, and I'm only now getting around to reading them.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "Whycan'tthemangoforarunSaturdaymorning?",
+                "options": {
+                  "A": "He has to play football with workmates.",
+                  "B": "He has got some books to read.",
+                  "C": "He is going to visit a friend.",
+                  "D": "He is physically unfit for it."
+                },
+                "answer": "D",
+                "analysis": "在对话一开始，女士询问男士是否愿意周六早上和他们一起沿着运河跑步，男士说他很想去，但是他在上周末和同事踢足球时伤到了脚踝，所以他的身体状况不适合去跑步，故答案是D项。男士上周末和同事踢了足球，没有说周六早上也要踢足球，故【避错】排除A项；在对话末尾，男士提到自己脚受伤后一直在读书，但是这并非他周六早上不能去跑步的直接原因，故排除B项；C项对话中没有提到，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：在对话一开始，女士询问男士是否愿意周六早上和他们一起沿着运河跑步，男士说他很想去，但是他在上周末和同事踢足球时伤到了脚踝，所以他的身体状况不适合去跑步，故答案是D项。男士上周末和同事踢了足球，没有说周六早上也要踢足球，故",
+                  "locate": "听力原文结尾",
+                  "stemZh": "为什么男士周六早上不能去跑步？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "排除A项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "与原文相反",
+                      "reason": "在对话末尾，男士提到自己脚受伤后一直在读书，但是这并非他周六早上不能去跑步的直接原因，故排除B项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "C项对话中没有提到，故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "Whyis the woman'swholefamilygoingto the zoo next Saturday?",
+                "options": {
+                  "A": "To teach kids about animal protection.",
+                  "B": "To learn how popular zoos could be.",
+                  "C": "To see some rare animals in cages.",
+                  "D": "To give her little nephew a treat."
+                },
+                "answer": "D",
+                "analysis": "在对话中，女士提到下周六她要去动物园，因为她的小侄子很喜欢动物园，所以她全家都要陪他去，故 答案为D项。女士提到现在的动物园远不如他们小时候那么受欢迎了，但她全家去动物园并非是为了了解动物园有多受欢迎，故【避错】排除B项；女士提到她个人很同情那些被关在笼子里的可怜动物，C项“看看笼子里的珍稀动物”的“珍稀动物”与此不一致，也不是她去动物园的目的，故排除；A项在对话中没有相关信息，故也排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：在对话中，女士提到下周六她要去动物园，因为她的小侄子很喜欢动物园，所以她全家都要陪他去，故 答案为D项。女士提到现在的动物园远不如他们小时候那么受欢迎了，但她全家去动物园并非是为了了解动物园有多受欢迎，故",
+                  "locate": "听力原文细节处",
+                  "stemZh": "为什么女士全家下周六都要去动物园？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "A项在对话中没有相关信息，故也排除"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "排除B项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "干扰项",
+                      "reason": "女士提到她个人很同情那些被关在笼子里的可怜动物，C项“看看笼子里的珍稀动物”的“珍稀动物”与此不一致，也不是她去动物园的目的，故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "What do we learn aboutD an from the man'sdescription?",
+                "options": {
+                  "A": "He enjoys excellent health.",
+                  "B": "He is keen on extreme sports.",
+                  "C": "He coaches tennis players every week.",
+                  "D": "He spends most of his time in the gym."
+                },
+                "answer": "A",
+                "analysis": "解？）C)他每周都训练网球运动员。D)他把大部分时间都花在健身房里。对话中男士和女士都对丹有一些评价，其中男士提到，丹的身体非常强健，所以 答案为A项。女士提到，丹总是热衷于体育活动，B项的“极限运动”与此信息不一致，故排除；男士提到，丹每周还打两三次网球，C项的“训练网球运动员”与此信息不一致，故排除；男士提到，丹大多数日子（most days）都去健身房，这和D项“他把大部分时间都花在健身房里”语义有差别，most days表示大多数日子，指去的次数频繁，但他在健身房待的时间长短未知，most of his time（他的大部分时间）则表示他几乎每天都花大量的时间在健身房，故【避错】排除D项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：解？）C)他每周都训练网球运动员。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "从男士的描述中，我们对丹有什么了解？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "排除D项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "Whathasthemanbeendoingsincelastweekend?",
+                "options": {
+                  "A": "Tending to his swollen ankle.",
+                  "B": "Concentrating on reading.",
+                  "C": "Writing three book reports.",
+                  "D": "Planning Christmas celebrations."
+                },
+                "answer": "B",
+                "analysis": "在对话一开始，男士提到自己上个周末和同事踢足球的时候伤到了脚踝，在对话最后，女士问男士他脚踝肿了后都在忙什么，男士回答道他一直忙着读一些书，综合两处信息可知，从上周末伤了脚踝后，男士一直都在专心读书，故选B项。男士提到自己一直在读圣诞节期间收到的三本书，但并没有提到自己在写三份读书报告，故【避错】排除C项；A项和D项对话中都没有相关信息，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：在对话一开始，男士提到自己上个周末和同事踢足球的时候伤到了脚踝，在对话最后，女士问男士他脚踝肿了后都在忙什么，男士回答道他一直忙着读一些书，综合两处信息可知，从上周末伤了脚踝后，男士一直都在专心读书，故选B项。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "从上周末开始，男士一直在做什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "A项和D项对话中都没有相关信息，故均排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "干扰项",
+                      "reason": "排除C项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "A项和D项对话中都没有相关信息，故均排除"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              678.9,
+              882.2
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Our guest on today's Book Talk is John Black, the author of the new bestseller, Retire Early.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Thanks for having me on the show, Lisa.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "John, your book is getting a lot of attention, partly because you write that most people can retire by 40. Is that realistic?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Definitely. When researching this book, I interviewed hundreds of people who retired by 40.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Okay, but how much money does a person need to retire? I've read articles recommending one million dollars as a good figure for retirement.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "While most financial planners do give numbers, I don't think that's useful, as people are living in different areas with different costs of living, and have different needs and wants, which is why I suggest that people aim for financial independence.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "What do you mean by financial independence?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Having investment income that's greater than monthly expenses.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "That sounds risky to me. What if an accident happens or you get ill and need medical treatment? Shouldn't people have extra cash for emergencies?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Too many people spend their lives working on jobs they hate because they're afraid, so I counsel people to take risks. Retirement doesn't have to be permanent, and if people need to, they can go back to work.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "But it's not always easy to get back into the workforce after an extended absence.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "True, but if you keep current with your skills, you will be attracted to employers.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Maybe, but how can anyone save enough to retire by 40 when most people can't retire at 60?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Simple, by cutting housing, food, and transport expenses, and investing half your monthly income.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "That sounds impossible.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I admit it's difficult, but it has worked for thousands.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "What do we learn about the man'sbookpublishedrecently?",
+                "options": {
+                  "A": "It is being debated by hundreds of retirees.",
+                  "B": "It is attracting many people's attention.",
+                  "C": "It partly records his own experience.",
+                  "D": "It argues for postponing retirement."
+                },
+                "answer": "B",
+                "analysis": "在访谈一开始，女士提到男士的书当下受到很多人的关注，所以 答案为B项。访谈中男士提到在为这本书做调研时，他采访了数百位在40岁之前退休的人，A项与此信息不符，故排除；女士提到男士的书中写道大多数人都可以在40岁之前退休，所以书中主张的是提前退休，而不是延迟退休，故【避错】排除D项；C项在访谈中没有相关信息，故也排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：在访谈一开始，女士提到男士的书当下受到很多人的关注，所以 答案为B项。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "关于男士最近出版的书，我们了解到什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "C",
+                      "tag": "干扰项",
+                      "reason": "C项在访谈中没有相关信息，故也排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "排除D项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What do the articles the woman read recommend?",
+                "options": {
+                  "A": "One should foresee a financial crisis.",
+                  "B": "One should trust financial planners' figures.",
+                  "C": "One should have one million dollars to retire.",
+                  "D": "One should start saving as early as possible."
+                },
+                "answer": "C",
+                "analysis": "解在访谈中，女士提了一个问题，即一个人需要多少钱才能退休，然后她说自己读过一些文章，建议将一百万美元作为退休的理想数字，也就是说，一个人应该有一百万美元才能退休，所以正确答案是C项。虽然访谈中男士提到大多数理财规划师都会给出数字，即退休储备金额，但女士读的文章并没有建议应该相信理财规划师的数据，故【避错】排除B项；虽然女士提到人们应该有额外的现金以备不时之需，但没有提到尽早开始储蓄，这也不是女士读的文章提供的建议，故排除D项；选项A在访谈中没有相关信息，故也排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：解在访谈中，女士提了一个问题，即一个人需要多少钱才能退休，然后她说自己读过一些文章，建议将一百万美元作为退休的理想数字，也就是说，一个人应该有一百万美元才能退休，所以正确答案是C项。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "女士读过的文章提供了什么建议？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "排除B项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "虽然女士提到人们应该有额外的现金以备不时之需，但没有提到尽早开始储蓄，这也不是女士读的文章提供的建议，故排除D项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "Whatdoesthemansayaboutretirement?",
+                "options": {
+                  "A": "It doesn't need to be permanent.",
+                  "B": "It shouldn't be considered risky.",
+                  "C": "It helps to reduce travel expenses.",
+                  "D": "It is the way to quit a job one hates."
+                },
+                "answer": "A",
+                "analysis": "解，在访谈中，男士提到有太多人因为害怕而终其一生都在从事自己讨厌的工作，所以他建议人们去冒险，而且他补充说退休不一定是永久性的，如果人们需要，他们可以回去工作，所以正确答案是A项。男士提到他建议人们去冒险，即辞去工作，早点退休，但男士并未提及退休是否有风险，故【避错】排除B项；男士提到有太多人因为害怕而终其一生都在从事自己讨厌的工作，但并非是说，退休是辞去讨厌的工作的方式，故排除D项；C项在访谈中没有相关信息，故也排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：解，在访谈中，男士提到有太多人因为害怕而终其一生都在从事自己讨厌的工作，所以他建议人们去冒险，而且他补充说退休不一定是永久性的，如果人们需要，他们可以回去工作，所以正确答案是A项。男士提到他建议人们去冒险，即辞去工作，早点退休，但男士并未提及退休是否有风险，故",
+                  "locate": "听力原文细节处",
+                  "stemZh": "关于退休，男士说了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "排除B项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "干扰项",
+                      "reason": "C项在访谈中没有相关信息，故也排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "与原文相反",
+                      "reason": "男士提到有太多人因为害怕而终其一生都在从事自己讨厌的工作，但并非是说，退休是辞去讨厌的工作的方式，故排除D项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "How does the man say his proposal about retirement can be carried out?",
+                "options": {
+                  "A": "By keeping close contact with one's employers.",
+                  "B": "By retiring when one reaches sixty years old.",
+                  "C": "By investing half of one's monthly income.",
+                  "D": "By following the counsel of financial planners."
+                },
+                "answer": "C",
+                "analysis": "【解析】在访谈最后，女士提出问题，即如何在40岁之前就存够钱退休呢？男士提供的方法包括减少住房、食物和交通开支，并把每月收入的一半用来投资，C项与此信息一致，故为正确答案。其他选项在访谈中都没有提到，均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：在访谈最后，女士提出问题，即如何在40岁之前就存够钱退休呢？男士提供的方法包括减少住房、食物和交通开支，并把每月收入的一半用来投资，C项与此信息一致，故为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "关于男士提出的退休的建议，他说如何实施？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passages and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              882.2,
+              1092.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "New research from America studies the role that the presence of individuals from different social or racial groups has in influencing consumers' food choices. This research found college students were more likely to choose healthy food in the presence of an observer of a different race, as opposed to an observer from their own race. The same was true when they were with someone from a different university, compared to someone from their own. Researchers say this was because participants anticipated more negative judgment from an outsider group. In contrast, they felt less judged by members of their own group.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "In one experiment, participants were offered the choice between candy and fruit as a snack. When in the presence of an unknown student from their own university, only 12 per cent of students selected the healthier option. However, this number was 31 per cent when in the presence of an unknown student from another university. Other experiments showed similar results based on racial group.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  17
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "What's the reason for this pattern? The study found that people feel judged to a larger extent by members of other groups. Because of this, they strategically use healthy food choices to make a positive impression. There have been many attempts to help consumers make healthier choices, but consumers often struggle to maintain a healthy diet. This research finds that one way to promote a healthy diet could be to advertise the social benefits of healthy choices.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What was the finding of the new research from America about consumers' food choices?",
+                "options": {
+                  "A": "They tended to be easily anticipated by those belonging to their own race.",
+                  "B": "They tended to be arbitrarily judged by individuals of opposing groups.",
+                  "C": "They were readily shared among members of the same social or racial group.",
+                  "D": "They were influenced by the presence of someone from an outsider group."
+                },
+                "answer": "D",
+                "analysis": "文章中提到，这项研究发现，与来自同种族的观察者在场时相比，大学生更有可能在与自己不同种族的观察者在场的情况下选择健康食品。比起与同大学的人在一起时，当他们与来自不同大学的人在一起时，也是如此。研究人员表示，这是因为参与者预测外部群体会做出更多的负面评判。由此可知，消费者食物选择受到了来自外部群体的人的影响。选项D与文章内容一致，因此为正确答案。选项A、B和C文章中均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：文章中提到，这项研究发现，与来自同种族的观察者在场时相比，大学生更有可能在与自己不同种族的观察者在场的情况下选择健康食品。比起与同大学的人在一起时，当他们与来自不同大学的人在一起时，也是如此。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "美国关于消费者食物选择的新研究发现了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "When did 31 per cent of students in the experiment select the healthier option?",
+                "options": {
+                  "A": "When they tried to make a positive impression on the researchers.",
+                  "B": "When an unknown student from another university was present.",
+                  "C": "When an experimenter from the research team took notice.",
+                  "D": "When they were offered both candy and fruit as a snack."
+                },
+                "answer": "B",
+                "analysis": "文章中提到，当有一个来自自己大学的陌生学生在场时，只有12%的学生选择了更健康的食物。然而，当有一个来自另一所大学的陌生学生在场时，这一数字为31%。选项B与文章内容一致，因此为正确答案。选项A、C和D文章中均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：文章中提到，当有一个来自自己大学的陌生学生在场时，只有12%的学生选择了更健康的食物。然而，当有一个来自另一所大学的陌生学生在场时，这一数字为31%。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "实验中31%的学生什么时候选择了更健康的食物？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "How could a healthy diet be promoted according to the findings of the new research?",
+                "options": {
+                  "A": "By advertising its social benefits.",
+                  "B": "By teaching consumers diet strategies.",
+                  "C": "By supporting struggling consumers.",
+                  "D": "By maintaining its positive image."
+                },
+                "answer": "A",
+                "analysis": "文章最后提到，这项研究发现，促进健康饮食的一种方法可能是宣传健康选择的社会效益。选项A与文章内容一致，因此为正确答案。选项B、C和D文章中均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：文章最后提到，这项研究发现，促进健康饮食的一种方法可能是宣传健康选择的社会效益。选项A与文章内容一致，因此为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "根据这项新研究的发现，如何促进健康饮食？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1092.3,
+              1275.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "For college students under pressure, a dog may be the best stress fighter around, according to the finding of a recent study. \"It's a really powerful finding,' said Patricia Pendry, who led the study. \"Universities are doing a lot of great work trying to help students succeed academically, especially those who may be at risk due to a history of mental health issues or academic and learning issues. This study shows that traditional stress management approaches aren't as effective for this population compared with programs that focus on providing opportunities to interact with therapy dogs.\" The researchers measured executive functioning in the students involved in the study. Executive function is a term for the skills one needs to plan, organize, motivate, concentrate and memorize. These are skills students need to succeed in college. The researchers found that students who were most at risk had the most improvements in executive functioning after interacting with therapy dogs. These results remained when researchers followed up six weeks later.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19,
+                  20
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Many universities provide academic stress management programs and workshops. These are traditionally very similar to college classes. They often talk about ways to get more sleep, set goals, or manage stress or anxiety. Pendry acknowledges that these are really important topics and these workshops help typical students succeed. But they're less helpful for struggling students. Pendry believes those students may experience the programs as another lecture and feel even more stressed.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What does the recent study led by Patricia Pendry aim to examine?",
+                "options": {
+                  "A": "The academic and learning issues struggling students encounter.",
+                  "B": "The risk students face due to a history of mental health problems.",
+                  "C": "The effect of interacting with therapy dogs on students under pressure.",
+                  "D": "The work universities are doing to help students succeed academically."
+                },
+                "answer": "C",
+                "analysis": "文章开头提到，最近的一项研究发现，对于承受压力的大学生来说，狗可能是最好的减压帮手。随后主导这项研究的帕特里夏·彭德里说道：这项研究表明，与专注于提供跟治疗犬互动机会的项目相比，传统的压力管理方法对这人群并没有那么有效。由此可知，这项研究旨在调查与治疗犬互动对承受压力的学生的影响。选项C与文章内容一致，因此为正确答案。A、B、D三项在文中均有提及，但都不是这项研究的调查目的，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：文章开头提到，最近的一项研究发现，对于承受压力的大学生来说，狗可能是最好的减压帮手。随后主导这项研究的帕特里夏·彭德里说道：这项研究表明，与专注于提供跟治疗犬互动机会的项目相比，传统的压力管理方法对这人群并没有那么有效。",
+                  "locate": "听力原文开头",
+                  "stemZh": "帕特里夏·彭德里最近主导的这项研究旨在调查什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What did the new studymeasure in the participants?",
+                "options": {
+                  "A": "Their communicative skills.",
+                  "B": "Their executive functioning.",
+                  "C": "Their academic networking.",
+                  "D": "Their leadership capacities."
+                },
+                "answer": "B",
+                "analysis": "文章中提到，研究人员评估了参与研究的学生的执行功能。选项B与文章内容一致，因此为正确答案。选项A、C和D文章中均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：文章中提到，研究人员评估了参与研究的学生的执行功能。选项B与文章内容一致，因此为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "这项新研究评估了参与者的什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What does Patricia Pendry think traditional stress management programs may do?",
+                "options": {
+                  "A": "Rid students of their anxiety.",
+                  "B": "Add to some students' stress.",
+                  "C": "Contribute little to typical students' success.",
+                  "D": "Help students with mental issues pull through."
+                },
+                "answer": "B",
+                "analysis": "文章最后提到，彭德里承认这些研讨会帮助典型的学生取得成功。但它们对陷入困境的学生帮助甚微。彭德里认为，这些学生可能会把这些课程当成另一种形式的讲座，并感到更有压力。也就是说，这些课程会给陷入困境的学生增加压力，选项B与文章内容一致，因此为正确答案。这些研讨会帮助典型的学生取得成功，而对陷入困境的学生帮助甚微，选项A以偏概全，选项C和D表述与文章内容相悖，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：文章最后提到，彭德里承认这些研讨会帮助典型的学生取得成功。但它们对陷入困境的学生帮助甚微。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "帕特里夏·彭德里认为传统的压力管理课程可能有什么影响？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1275.5,
+              1488.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Taking risks in business does not mean going into business blindly and then expecting great results. On the contrary, taking risks in entrepreneurship involves careful planning and hard work. Nobody can really be sure if risks will be met with success, no matter how calculated they may be. But this should not stop you from taking risks, as risks are necessary if you want your business to succeed.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Some risks may not work out, but an optimistic risk-taker will always look at failure as an opportunity to learn. The willingness to experiment with new ideas is key to business growth. As the old saying goes, \"Nothing ventured, nothing gained.\" Failure will teach you how to think and plan strategically. But just remember that not all risks aregood ones, and when youfail, learn from it andmove forward. Since most people tend to avoid risk, businesses that are brave enough to take risks already have a competitive advantage. They are the ones setting the standard with new ideas, fresh offers and bold inventions. Risk-takers are best at adapting in difficult times. Simply put, when most individuals stay away from risk, it means less competition for risk-takers. We don't know if you'll achieve what these risk-takers have achieved. But for as long as you want to stay safe, and for as long as you are content with where your business is right now, you will never find out.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  23,
+                  24,
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What do entrepreneurs have to do when taking risks according to the passage?",
+                "options": {
+                  "A": "Work hard and plan carefully.",
+                  "B": "Attempt to succeed at any cost.",
+                  "C": "Aim high and expect great results.",
+                  "D": "Remain optimistic even in difficulty."
+                },
+                "answer": "A",
+                "analysis": "文章开头提到，在商业中承担风险并不意味着盲目地创业，然后期望取得好的成果。相反，在创业中承担风险需要悉心规划和努力工作。选项A与文章内容一致，因此为正确答案。选项B、C和D文章中均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：文章开头提到，在商业中承担风险并不意味着盲目地创业，然后期望取得好的成果。相反，在创业中承担风险需要悉心规划和努力工作。",
+                  "locate": "听力原文开头",
+                  "stemZh": "根据文章，企业家在承担风险时需要做什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What does the passage say is key to business growth?",
+                "options": {
+                  "A": "Regarding failure as something inevitable.",
+                  "B": "Trying out innovative marketing strategies.",
+                  "C": "Venturing into sectors never explored before.",
+                  "D": "Being willing to experiment with novel ideas."
+                },
+                "answer": "D",
+                "analysis": "文章中提到，愿意尝试新想法是企业发展的关键。选项D与文章内容一致，因此为正确答案。选项A、B和C文章中均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：文章中提到，愿意尝试新想法是企业发展的关键。选项D与文章内容一致，因此为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "文章认为企业发展的关键是什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "What are we advised to do when we fail?",
+                "options": {
+                  "A": "Expect future success so as to move forward.",
+                  "B": "Learn from our failure and forge ahead.",
+                  "C": "Distinguish between good and bad risks.",
+                  "D": "Examine our strategies and find out weaknesses."
+                },
+                "answer": "B",
+                "analysis": "文章中提到，失败时，要从中吸取教训，继续前进。选项B与文章内容一致，因此为正确答案。文章中提到并非所有的风险都是好的，但这并不是建议我们区分好的风险和不良风险，故【避错】排除选项C。选项A和D文章中均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：文章中提到，失败时，要从中吸取教训，继续前进。选项B与文章内容一致，因此为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "失败时，建议我们做什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What does it mean to risk-taking businesses when most people tend to avoid risk?",
+                "options": {
+                  "A": "Fresher offers.",
+                  "B": "Safer operation.",
+                  "C": "More challenges.",
+                  "D": "Less competition."
+                },
+                "answer": "D",
+                "analysis": "文章中提到，由于大多数人都倾向于规避风险，因此勇于承担风险的企业已经具有竞争优势。简单地说，当大多数人远离风险时，就意味着风险承担者的竞争会减少。选项D与文章内容一致，因此为正确答案。文章提及，勇于承担风险的企业是用新的想法、新的提议和大胆的发明来树立标准，【避错】选项A是根据文章中出现的fresh offers而设置的干扰项，故排除。选项B和C文章中均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：文章中提到，由于大多数人都倾向于规避风险，因此勇于承担风险的企业已经具有竞争优势。简单地说，当大多数人远离风险时，就意味着风险承担者的竞争会减少。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "当大多数人都倾向于规避风险时，这对于承担风险的企业来说意味着什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "Exercising for just 10 minutes a week is linked to a longer life, according to a new study published in The British Journal of Sports Medicine.\n\nSeveral recent studies have found that even low-intensity exercise, done for a short amount of time, can have a meaningful {{26}} on health. Still, the idea that exercising for just 10 minutes a week may be enough to increase your lifespan is novel. It's also somewhat {{27}}, since the federal physical activity guidelines recommend getting at least 75 minutes of vigorous exercise or 150 minutes of {{28}} exercise each week.\n\nThe study was based on data from more than 88,000 U.S. adults who {{29}} in the National Health Interview Survey between 1997 and 2008.\n\nContrary to some research that has found an {{30}} limit to the amount of exercise that is healthy, the researchers found that there was {{31}} no limit to the longevity (长寿) benefits of exercise. Even the small group of people who got 10 times the amount of exercise recommended by the federal government had a 46% lower {{32}} of death than the least active group.\n\nStill, observational studies like this one cannot prove cause and effect; they can only find {{33}} The researchers also were not able to {{34}} for certain lifestyle factors that could affect lifespan, including dietary habits and changes in physical activity over time. Despite these {{35}}, the study's results are yet another indication of the power of physical activity, even in small amounts.",
+      "passageZh": "根据发表在《英国运动医学杂志》上的一项新研究，每周只锻炼10分钟就有助于延年益寿。最近的一些研究发现，即使是短时间的低强度运动，也能对健康产生重要影响。尽管如此，每周只锻炼10分钟可能就足以延长寿命的想法还是很新颖的。这也有一定的争议性，因为联邦体育活动指南建议每周至少进行75分钟的剧烈运动或150分钟的适度运动。该研究基于1997年至2008年间参加全国健康访谈调查的88,000多名美国成年人的数据。一些研究发现，健康的运动量是有上限的，与此相反，该研究的研究人员发现，运动对长寿的好处似乎没有上限。即使运动量是联邦政府建议的10倍的那一小群人，其死亡风险也比运动量最小的人群不过，像这样的观察性研究并不能证明因果关系；它们只能发现规律。研究人员也无法调整某些可能影响寿命的生活方式因素，包括饮食习惯和体育锻炼随时间的变化。尽管存在这些局限性，但这项研究的结果再次表明了体育锻炼的影响，即使是少量的体育锻炼。",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "adjust",
+          "pos": "v.",
+          "meaning": "调整；适应"
+        },
+        {
+          "letter": "B",
+          "word": "alter",
+          "pos": "v.",
+          "meaning": "改变；更改"
+        },
+        {
+          "letter": "C",
+          "word": "approximately",
+          "pos": "adv.",
+          "meaning": "大概；大约"
+        },
+        {
+          "letter": "D",
+          "word": "controversial",
+          "pos": "adj.",
+          "meaning": "有争议的；引起争论的"
+        },
+        {
+          "letter": "E",
+          "word": "coordinates",
+          "pos": "v.",
+          "meaning": "使协调；使相配合"
+        },
+        {
+          "letter": "F",
+          "word": "impact",
+          "pos": "n.",
+          "meaning": "影响；作用v.<对某事物>有影响，有作用"
+        },
+        {
+          "letter": "G",
+          "word": "limitations",
+          "pos": "n.",
+          "meaning": "局限性；限制"
+        },
+        {
+          "letter": "H",
+          "word": "moderate",
+          "pos": "adj.",
+          "meaning": "适度的；适中的v使适中"
+        },
+        {
+          "letter": "I",
+          "word": "participated",
+          "pos": "v.",
+          "meaning": "参与，参加"
+        },
+        {
+          "letter": "J",
+          "word": "patterns",
+          "pos": "n.",
+          "meaning": "模式；方式v形成图案"
+        },
+        {
+          "letter": "K",
+          "word": "populated",
+          "pos": "v.",
+          "meaning": "生活于；居住于adj.有人口居住的"
+        },
+        {
+          "letter": "L",
+          "word": "risk",
+          "pos": "n.",
+          "meaning": "凤险；危险v冒...的风险"
+        },
+        {
+          "letter": "M",
+          "word": "seemingly",
+          "pos": "adv.",
+          "meaning": "似乎；看似"
+        },
+        {
+          "letter": "N",
+          "word": "type",
+          "pos": "n.",
+          "meaning": "类型；种类v打字"
+        },
+        {
+          "letter": "O",
+          "word": "upper",
+          "pos": "adj.",
+          "meaning": "上面的；上层的"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "F",
+          "analysis": "【语法判断】空格前面为have a meaningful，后面为on health，故空格处应填名词。【语义判断】该句意为“最近的一些研究发现，即使是短时间的低强度运动，也能对健康产生重要由此可知，impact符合此处句意。",
+          "analysisStructured": {
+            "conclusion": "选 F (impact · n. 影响；作用v.<对某事物>有影响，有作用)：该句意为“最近的一些研究发现，即使是短时间的低强度运动，也能对健康产生重要由此可知，impact符合此处句意。",
+            "locate": "空格前面为have a meaningful，后面为on health，故空格处应填名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 impact）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "D",
+          "analysis": "【语法判断】空格前面为It's also somewhat，后面为逗号，故空格处应填形容词或分词，作表语。【语义判断】该空需结合上文进行分析，上句意为“尽管如此，每周只锻炼10分钟可能就足以延长寿命的想法还是很新颖的”。而该句句意为“这也有一定的，因为联邦体育活动指南建议每周至少进行75分钟的剧烈运动或150分钟的运动”。前后句子之间存在转折对比关系，代人选项可知，controversial符合此处句意。",
+          "analysisStructured": {
+            "conclusion": "选 D (controversial · adj. 有争议的；引起争论的)：该空需结合上文进行分析，上句意为“尽管如此，每周只锻炼10分钟可能就足以延长寿命的想法还是很新颖的”。而该句句意为“这也有一定的，因为联邦体育活动指南建议每周至少进行75分钟的剧烈运动或150分钟的运动”。",
+            "locate": "空格前面为It's also somewhat，后面为逗号，故空格处应填形容词或分词，作表语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 controversial）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "H",
+          "analysis": "【语法判断】空格前面为介词of，后面为名词exercise，故空格处应填形容词或分词，修饰后面的名词。【语义判断】该句意为“这也有一定的争议性，因为联邦体育活动指南建议每周至少进行75分钟的剧烈运动或150分钟的运动”。moderate exercise意为“适度运动”，符合此处句意，故答案为moderate。",
+          "analysisStructured": {
+            "conclusion": "选 H (moderate · adj. 适度的；适中的v使适中)：该句意为“这也有一定的争议性，因为联邦体育活动指南建议每周至少进行75分钟的剧烈运动或150分钟的运动”。moderate exercise意为“适度运动”，符合此处句意，故答案为moderate。",
+            "locate": "空格前面为介词of，后面为名词exercise，故空格处应填形容词或分词，修饰后面的名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 moderate）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "I",
+          "analysis": "【语法判断】空格所在句为定语从句，从句缺少谓语，其主语为关系代词who，指代前面的more than 88 000 U.S.adults，主句时态为过去时，故空格处应填动词过去式，且该词能与in构成合理搭配。【语义判断】该句意为“该研究基于1997年至2008年间全国健康访谈调查的88,000多名美国成年人的数据”。participated in意为“参与，参加”，符合此处句意，故答案为participated。",
+          "analysisStructured": {
+            "conclusion": "选 I (participated · v. 参与，参加)：该句意为“该研究基于1997年至2008年间全国健康访谈调查的88,000多名美国成年人的数据”。participated in意为“参与，参加”，符合此处句意，故答案为participated。",
+            "locate": "空格所在句为定语从句，从句缺少谓语，其主语为关系代词who，指代前面的more than 88 000 U.S.adults，主句时态为过去时，故空格处应填动词过去式，且该词能与in构成合理搭配。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词过去式]（从句缺谓语动词，且上下文讲过去的事，用过去式）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "O",
+          "analysis": "【语法判断】空格前面为不定冠词an，后面为名词limit，故空格处应填形容词或分词，修饰后面的名词。【语义判断】该句意为“一些研究发现，健康的运动量是有限制的，与此相反，该研究的研究人员发10四级2023.12第一套）现，运动对长寿的好处没有上限”。前后句表达相反语义，由后面提到的there was...no limit（没有上限）可知，此空格处表述“有上限”之意，upper limit意为“上限”，符合此处句意，故答案为upper。",
+          "analysisStructured": {
+            "conclusion": "选 O (upper · adj. 上面的；上层的)：该句意为“一些研究发现，健康的运动量是有限制的，与此相反，该研究的研究人员发10四级2023.12第一套）现，运动对长寿的好处没有上限”。",
+            "locate": "空格前面为不定冠词an，后面为名词limit，故空格处应填形容词或分词，修饰后面的名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：a / an + 形容词 + [单数名词]（缺中心名词作宾语）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "M",
+          "analysis": "【语法判断】空格所在句结构完整，故空格处应填副词。【语义判断】该句意为“一些研究发现，健康的运动量是有上限的，与此相反，该研究的研究人员发现，运动对长寿的好处没有上限”。代人选项可知，seemingly符合此处句意。",
+          "analysisStructured": {
+            "conclusion": "选 M (seemingly · adv. 似乎；看似)：该句意为“一些研究发现，健康的运动量是有上限的，与此相反，该研究的研究人员发现，运动对长寿的好处没有上限”。代人选项可知，seemingly符合此处句意。",
+            "locate": "空格所在句结构完整，故空格处应填副词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 seemingly）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "L",
+          "analysis": "【语法判断】] 空格前面为had a 46%lower，后面为of death，故空格处应填名词。【语义判断】该句意为“即使运动量是联邦政府建议的10倍的那一小群人，其死亡也比运动量最小的人群低46%”。代人选项可知，risk符合此处句意。",
+          "analysisStructured": {
+            "conclusion": "选 L (risk · n. 凤险；危险v冒...的风险)：该句意为“即使运动量是联邦政府建议的10倍的那一小群人，其死亡也比运动量最小的人群低46%”。代人选项可知，risk符合此处句意。",
+            "locate": "] 空格前面为had a 46%lower，后面为of death，故空格处应填名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 risk）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "J",
+          "analysis": "【语法判断】空格位于句末，前面为find，故空格处应填名词，作宾语。【语义判断】该句意为“不过，像这样的观察性研究并不能证明因果关系；它们只能发现”。代人选项可知，patterns意为“模式；方式”，符合此处句意，但此处应根据上下文将其转译为“规律”",
+          "analysisStructured": {
+            "conclusion": "选 J (patterns · n. 模式；方式v形成图案)：该句意为“不过，像这样的观察性研究并不能证明因果关系；它们只能发现”。代人选项可知，patterns意为“模式；方式”，符合此处句意，但此处应根据上下文将其转译为“规律”",
+            "locate": "空格位于句末，前面为find，故空格处应填名词，作宾语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 patterns）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "A",
+          "analysis": "【语法判断】空格前面为were not able to，后面为for certain lifestyle factors，故空格处应填动词原形。【语义判断】该句意为“研究人员也无法某些可能影响寿命的生活方式因素，包括饮食习惯和体育锻炼随时间的变化”。代人选项可知，adjust符合此处句意。",
+          "analysisStructured": {
+            "conclusion": "选 A (adjust · v. 调整；适应)：该句意为“研究人员也无法某些可能影响寿命的生活方式因素，包括饮食习惯和体育锻炼随时间的变化”。代人选项可知，adjust符合此处句意。",
+            "locate": "空格前面为were not able to，后面为for certain lifestyle factors，故空格处应填动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：decide to + [动词原形]（看到不定式 to，后面直接填动词原形）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "G",
+          "analysis": "【语法判断】空格前面为Despite these，后面为逗号，故空格处应填名词复数。【语义判断】该句意为“尽管存在这些，但这项研究的结果再次表明了体育锻炼的影响，即使是少量的体育锻炼”。代入选项可知，limitations符合此处句意。干扰项注释B）alter（v改变；更改）C）approximately（adv大概；大约）E）coordinates（v使协调；使相配合）K）populated（v生活于；居住于adj.有人口居住的）N)type（n.类型；种类v打字）",
+          "analysisStructured": {
+            "conclusion": "选 G (limitations · n. 局限性；限制)：该句意为“尽管存在这些，但这项研究的结果再次表明了体育锻炼的影响，即使是少量的体育锻炼”。代入选项可知，limitations符合此处句意。",
+            "locate": "空格前面为Despite these，后面为逗号，故空格处应填名词复数。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 limitations）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by making the corresponding letter on Answer Sheet 2.",
+      "title": "How Climate Change Will Affect What You Eat",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "Earlier this year, scientists warned that one in six animal species could go extinct (灭绝的) due to climate change. Could the same thing happen to our crops and other foodstuffs too?",
+          "zh": "今年早些时候，科学家们警告称，六分之一的动物物种可能会因气候变化而灭绝。同样的事情也会发生在我们的农作物和其他食物上吗？"
+        },
+        {
+          "label": "B",
+          "en": "It's clear that farmers in many parts of the world are going to find things harder in the coming decades. Last week, BBC Future explored one scientist's efforts to help crops cope with the increased probability of droughts. By using the genes from resurrection (复活) plants, Jill Farrant of the University of Cape Town is exploring whether she can design crops to survive for much longer periods without water.",
+          "zh": "显然，在未来几十年里，世界上许多地方的农民会发现事情将变得更加困难。上周，英国广播公司基因，开普敦大学的吉尔·法兰特正在探索她是否能设计出在没有水的情况下可以存活更长时间的农作物。"
+        },
+        {
+          "label": "C",
+          "en": "But if we can't find ways to protect other foods, will they survive climate change? Fortunately, there is some good news on this front. Despite alarmist headlines about \"foods that are going extinct,\" there is no evidence that major food types like beans, chocolate, wine, corn or wheat will cease to exist.",
+          "zh": "但是，如果我们不能找到保护其他食物的方法，它们能在气候变化中存活下来吗？幸运的是，在这方面，有一些好消息。尽管有耸人听闻的标题称“正在灭绝的食物”，但没有证据表明诸如豆类、巧克力、葡萄酒、玉米或小麦等主要食物种类将不复存在。"
+        },
+        {
+          "label": "D",
+          "en": "But that doesn't mean it's all good news for future food. We will probably have to change where we grow certain crops, as some regions get too hot. The disadvantage, obviously, is that local farmers will suffer under this situation. And some people may struggle to get the same access to certain foods. \"Even if overall food production may be unaffected, food security can still be impacted,\" says Margaret Walsh, a scientist at the Us Department of Agriculture's Climate Change Program Office. In other words, even if a certain food is still grown on some corner of the Earth, it doesn't mean that everyone will continue to have the same degree of access as today.",
+          "zh": "但这并不意味着，那对未来的食物来说都是好消息。由于一些地区变得太热，我们可能将不得不改变某些农作物的种植地点。显然，在这种情况下，不利之处是当地农民将遭受损失。而且有些人可能很难像以前一样获得某些食物。美国农业部气候变化项目办公室的科学家玛格丽特·沃尔什表示：“即使总体粮食产量可能不受影响，但粮食安全仍然会受到影响。”换言之，即使地球的某个角落仍然种植着某种食物，但这并不意味着每个人对这种食物的获取程度都能继续像今天一样。"
+        },
+        {
+          "label": "E",
+          "en": "Overall, the yields of many foods, from staples to life-enhancing extras such as coffee and chocolate, will likely be impacted by climate change too. How those decreases will be felt will depend on the degree of.warming and the crop in question, but in general, \"anything over about 30C is very bad for crops,\" says Wolfram Schlenker, an associate professor of international and public affairs at Columbia University. For example, statistical studies that he and a colleague built of corn and soybean (大豆) production in the Us show a steep decline after crossing the 30℃ temperature threshold (临界点).",
+          "zh": "总体而言，很多食物的产量，从主食到诸如咖啡和巧克力等提高生活质量的额外之物，也可能受到气候变化的影响。哥伦比亚大学国际和公共事务副教授沃尔弗拉姆·施伦克尔说，这些食物产量的减少如何被（人们）感受到，将取决于气候变暖的程度和所涉及的作物，但总的来说，“超过大约30C的气温都对作物非常不利。”例如，他和一位同事对美国玉米和大豆的产量进行的统计研究显示，气温超过30这一临界点后，玉米和大豆的产量会急剧下降。"
+        },
+        {
+          "label": "F",
+          "en": "In the US-the world's largest producer of corn and soybeans-farms can move north to some degree, Schlenker says. But eventually, yields will likely suffer because the soil north of Iowa declines in quality-a legacy of glacial (冰川的) expansion. Other studies, including studies of wheat in India and corn in Africa, also found that there is a threshold above which yields sharply decline: crops can adapt and move, but only to a point. \"What's common to all studies is the finding that extreme heat is damaging to crop growth, although exact cutoffs vary by crop,\" Schlenker says. \"If predictions for the end of the century are true, though, I think a lot of agricultural areas in the US will see significant hits.\"",
+          "zh": "在美国——世界上最大的玉米和大豆生产国——农场可以在一定程度上向北迁移，施伦克尔说。但最终，产量可能会受到影响，因为爱荷华州北部的土壤质量下降——这是冰川扩张的遗留问题。其他的研究，包括对印度小麦和非洲玉米的研究，也发现有一个临界点，超过这个临界点产量就会急剧下降：作物可以适应和移动，但只是在一定程度上。施伦克尔表示：“所有研究的共同之处是发现极端高温对作物生长有害，尽管确切的临界点因作物而异。不过，如果对于本世纪末的预测属实，我认为美国的很多农业地区都将遭受重大打击。”"
+        },
+        {
+          "label": "G",
+          "en": "Under current conditions, about 4% of the world's croplands experience drought in any given year, but by the end of the century those conditions are forecasted to jump to about 18% per year. Some studies indicate that horticulture crops—generally, everything besides staples—may be impacted most severely, largely because they tend to be confined to a smaller geographic area. Researcher Andrew Jarvis and his colleagues found that 80% of coffee-growing zones in Central America and Brazil could become unsuitable by 2050, for example, while climate change will likely have \"great impacts\" on cocoa (可可粉) production in West Africa. \"High quality chocolate will be less available in the future, and if you want it, you'll have to pay a lot more for it,\" Jarvis says.",
+          "zh": "在目前的情况下，世界上每年约有4%的农田都会遭遇干旱。但截至本世纪末，这一比例预计将跃升至每年18%左右。一些研究表明，园艺作物——通常是主食之外的所有作物——可能会受到最为严重的影响，这主要是因为它们（的种植地）往往局限于更小的地理区域。例如，研究人员安德鲁·贾维斯和他的同事们发现，截至2050年，中美洲和巴西80%的咖啡种植区可能会变得不适合种植，而气候变化很可能会对西非可可粉的生产产生“巨大影响”。贾维斯说：“未来优质巧克力的供应将减少，如果你想要它，你就得花更多的钱。”"
+        },
+        {
+          "label": "H",
+          "en": "This means that, for those who can afford it, some foods will simply cost them more in the future. But for poorer people, those same price jumps will likely cause certain foods to go extinct from their diets. \"The more you reduce, the shorter the supply, and the higher the price will jump,\" Schlenker says.",
+          "zh": "这意味着，对于那些能负担得起的人来说，有些食物今后只是会花费他们更多的钱。但对于穷人来说，同样的价格上涨很可能会导致某些食物从他们的饮食中消失。施伦克尔说：“你饮食中减少的食物越多，其供应就越短缺，价格就会飙升得越高。”"
+        },
+        {
+          "label": "I",
+          "en": "Another potential climate change-induced problem is our dependence on commodity crops-wheat, soybeans, corn and rice—which currently provide humanity with 75% of its calories, either directly or indirectly through the animals we raise on those crops. Jarvis and his colleagues also found that, over the past five decades, the world has seen an increasing standardisation of diets; the foods we eat globally today are 36% more similar than they were in 1961. While this can be good news for the world's poorest people who now consume more calories, protein and fat than in the past, homogeneity (同一性) and over-dependence on a handful of staples leaves us vulnerable to threats such as drought, disease and pests—all of which are predicted to worsen in many parts of the world as a result of climate change.",
+          "zh": "气候变化引发的另一个潜在问题是我们对商品农作物——小麦、大豆、玉米和大米——的依赖，这些作物目前直接或通过我们靠其饲养的动物间接地为人类提供了75%的卡路里。贾维斯和他的同事们还发现，在过去的50年里，世界上的饮食越来越标准化；与1961年相比，今天我们在全球范围内吃的食物相似度提高了36%。虽然这对世界上最贫穷的人来说可能是个好消息，因为他们现在消耗的卡路里、蛋白质和脂肪比过去更多，但食物的同质化和对少数几种主食的过度依赖让我们容易受到干旱、疾病和虫害等威肋的影响——据预测，由于气候变化，所有这些威胁在世界上的许多地方都将恶化。"
+        },
+        {
+          "label": "J",
+          "en": "There are ways we could soften the coming blow to the global food supply, however. Like Farrant's work with resurrection crops, a number of companies, organisations and researchers are aiming to create drought-and temperature-resistant crops through genetic engineering and conventional breeding. For now, the jury is still out as to how successful those endeavours will be. \"The people at Monsanto who I've talked to are much more optimistic that they'll be able to engineer heat-tolerant crops,\" Schlenker says. \"On the other hand, scientists at the USDA who I've spoken with are much more cautious.\"",
+          "zh": "然而，我们有办法减轻全球粮食供应即将受到的打击。像法兰特在复活农作物方面所做的工作一样，很多公司、组织和研究人员正在致力于通过基因工程和传统培育创造耐旱和耐高温的农作物。目前，这些努力能否取得成功尚无定论。“与我交谈过的孟山都公司的人更乐观地认为，他们将能够设计出耐高温作物，”施伦克尔说。“另一方面，与我交谈过的美国农业部的科学家们则要谨慎得多。”"
+        },
+        {
+          "label": "K",
+          "en": "Until genetic engineering comes to fruition, other strategies might also help in some places, including applying more fertiliser, implementing better irrigation, using machinery that gets crops out of the field faster or installing storage facilities to delay spoilage. \"Many places could benefit a great deal just by using technologies that already exist,\" Walsh says. \"General farm management can go a long way toward easing changes.\"",
+          "zh": "在基因工程取得成果之前，其他策略也可能在一些地方有所帮助，包括施用更多的肥料，施行更好的灌溉，使用更快地将农作物从田地中收割的机器或者安装延缓腐烂的储存设施。沃尔什说：“很多地方只要使用现有的技术就可以受益很多。一般的农场管理可以对缓解变化大有帮助。”"
+        },
+        {
+          "label": "L",
+          "en": "Finally, diversifying our diet away from heat-sensitive wheat, corn, rice and other crops could also help. \"We've seen profound changes in the last decades in what we eat largely as a result of international trade, and I think that trend toward more diversification will continue,\" Jarvis says. \"Depending on a greater number of plant species creates a more vigorous and less risky food system—and one that provides a broader range of nutritional requirements.\"",
+          "zh": "最后，让我们的饮食多样化，远离对热敏感的小麦、玉米、大米和其他作物也会有所帮助。贾维斯说：“在过去的几十年里，我们看到我们的饮食发生了深刻的变化，这主要是国际贸易的结果，我认为这种更多样化的趋势将会持续下去。依靠更多的植物物种可以创造一个更有活力、风险更小的食物系统，一个可以提供更广泛的营养需求的系统。”12四级2023.12第一套）"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "One consequence of climate change is that some people may not have adequate access to certain foods.",
+          "answer": "D",
+          "evidenceQuote": "And some people may struggle to get the same access to certain foods.",
+          "analysis": "【解析】D。由题干关键信息One consequence of climate change、adequate access和 certain foods定位到D段。该段第二句提到气候变暖可能会导致人们改变农作物的种植地点，接着第三句和第四句讲述由此带来的不利影响：当地农民将遭受损失，有些人可能很难像以前一样获得某些食物。换言之，气候变化的一个后果是，有些人可能无法充分获得某些食物。由此可见，题干是对原文内容的同义转述，其中One consequence of climate change 对应原文中的The disadvantage, 而 some people may not have adequate access to certain foods对应原文中的 some people may struggle to get the same access to certain foods。",
+          "analysisStructured": {
+            "conclusion": "选 D：D。由题干关键信息One consequence of climate change、adequate access和 certain foods定位到D段。",
+            "locate": "文章 D) 段",
+            "stemZh": "气候变化的一个后果是，有些人可能无法充分获得某些食物。",
+            "paraphrases": [
+              {
+                "source": "The disadvantage",
+                "target": "One consequence of climate change",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "People around the world are eating foods more similar than what they used to eat.",
+          "answer": "I",
+          "evidenceQuote": "Jarvis and his colleagues also found that, over the past five decades, the world has seen an increasing standardisation of diets; the foods we eat globally today are 36% more similar than they were in 1961.",
+          "analysis": "【解析】I。由题干关键信息People around the world、more similar和what they used to eat定位到I段。该段第二句提到，贾维斯和他的同事们还发现，在过去的50年里，世界上的饮食越来越标准化；与1961年相比，今天我们在全球范围内吃的食物相似度提高了36%。由此可知，题干是对该句内容的同义转述。其中People around the world对应原文中的the world, 而 are eating foods more similar than what they used to eat是对原文中the foods we eat globally today are 36% more similar than they were in 1961的概括总结。",
+          "analysisStructured": {
+            "conclusion": "选 I：I。由题干关键信息People around the world、more similar和what they used to eat定位到I段。",
+            "locate": "文章 I) 段",
+            "stemZh": "与过去相比，世界各地的人们现在吃的食物更加相似。",
+            "paraphrases": [
+              {
+                "source": "the world",
+                "target": "People around the world",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "A recent news report talked about scientific efforts to help crops survive droughts through genetic engineering.",
+          "answer": "B",
+          "evidenceQuote": "Last week, BBC Future explored one scientist's efforts to help crops cope with the increased probability of droughts.",
+          "analysis": "【解析】B。由题干关键信息A recent news report、scientific efforts、survive droughts和genetic engineering定位到B段。该段第二句提到，上周，英国广播公司“未来”栏目探究了一位科学家为帮助农作物应对日益增加的干旱概率所做的努力。接着下一句具体介绍：通过使用复活植物的基因，开普敦大学的吉尔·法兰特正在探索她是否能设计出在没有水的情况下可以存活更长时间的农作物。由此可知，题干是对原文内容的概括总结。题干中的A recent news report对应原文中的Last week BBC Future，而talked about scientific efforts to help crops survive droughts对应原文中的explored one scientist's efforts to help crops cope with the increased probability of droughts，而 through genetic engineering 对应原文中的By using the genes from resurrection plants",
+          "analysisStructured": {
+            "conclusion": "选 B：B。由题干关键信息A recent news report、scientific efforts、survive droughts和genetic engineering定位到B段。",
+            "locate": "文章 B) 段",
+            "stemZh": "最近的一篇新闻报道谈到了通过基因工程帮助农作物在干旱中存活的科学努力。",
+            "paraphrases": [
+              {
+                "source": "Last week BBC Future",
+                "target": "A recent news report",
+                "note": "同义替换"
+              },
+              {
+                "source": "By using the genes from resurrection plants",
+                "target": "through genetic engineering",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "It is predicted that climate change will affect the availability and price of quality chocolate.",
+          "answer": "G",
+          "evidenceQuote": "Researcher Andrew Jarvis and his colleagues found that 80% of coffee-growing zones in Central America and Brazil could become unsuitable by 2050, for example, while climate change will likely have \"great impacts\" on cocoa (可可粉) production in West Africa.",
+          "analysis": "【解析】G。由题干关键信息affect the availability and price of quality chocolate定位到G段。该段倒数第二句提到，研究人员安德鲁·贾维斯和他的同事们发现气候变化将很可能会对西非可可粉的生产产生“巨大影响”，接着最后一句通过引用贾维斯的话指出，未来优质巧克力的供应将减少，如果你想要它，你就得花更多的钱。换言之，气候变化将影响优质巧克力的供应和价格。由此可见，题干是对原文内容的同义转述，其中Climate Change和quality chocolate属于原词重现，affect对应原文中的have“great impacts”on，而the availability and price of quality chocolate是对原文中will be less available in the future, and if you want it, you'll have to pay a lot more for it的概括总结。",
+          "analysisStructured": {
+            "conclusion": "选 G：G。由题干关键信息affect the availability and price of quality chocolate定位到G段。",
+            "locate": "文章 G) 段",
+            "stemZh": "据预测，气候变化将影响优质巧克力的供应和价格。",
+            "paraphrases": [
+              {
+                "source": "will be less available in the future",
+                "target": "the availability and price of quality chocolate",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "People wonder if certain crops and foodstuffs could disappear like some animal species due to climate change.",
+          "answer": "A",
+          "evidenceQuote": "Earlier this year, scientists warned that one in six animal species could go extinct (灭绝的) due to climate change.",
+          "analysis": "【解析】A。由题干关键信息certain crops and foodstuffs、some animal species和Climate Change定位到A段。该段提到，今年早些时候，科学家们警告称，六分之一的动物物种可能会因气候变化而灭绝。同样的事情也会发生在我们的农作物和其他食物上吗？由此可知，题干是对原文内容的同义转述。题干中的certain crops and foodstuffs对应原文中的our crops and other foodstuffs，而disappear对应原文中的go extinct，而animal species和due to climate change属于原词重现。People wonder if对应原文中的设问句Could the same thing...too?",
+          "analysisStructured": {
+            "conclusion": "选 A：A。由题干关键信息certain crops and foodstuffs、some animal species和Climate Change定位到A段。",
+            "locate": "文章 A) 段",
+            "stemZh": "人们想知道，某些农作物和食物是否会像某些动物物种一样因气候变化而消失。",
+            "paraphrases": [
+              {
+                "source": "our crops and other foodstuffs",
+                "target": "certain crops and foodstuffs",
+                "note": "同义替换"
+              },
+              {
+                "source": "go extinct",
+                "target": "disappear",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "Although farms in the US can move a bit northward, crop yields may decrease.",
+          "answer": "F",
+          "evidenceQuote": "Other studies, including studies of wheat in India and corn in Africa, also found that there is a threshold above which yields sharply decline: crops can adapt and move, but only to a point.",
+          "analysis": "【解析】F。由题干关键信息farms in the US、move a bit northward和crop yields定位到F段。该段前两句引用施伦克尔的话提到，在美国，农场可以在一定程度上向北迁移，但最终，产量可能会受到影响。由此可知，题干是对原文内容的同义转述。题干中的farms和in the Us属于原词重现，而can move a bit northward对应原文中的can move north to some degree，而crop yields对应原文中的yields，而may decrease对应原文中的will likely suffer。",
+          "analysisStructured": {
+            "conclusion": "选 F：F。由题干关键信息farms in the US、move a bit northward和crop yields定位到F段。",
+            "locate": "文章 F) 段",
+            "stemZh": "尽管美国的农场可以稍微向北迁移，但农作物的产量可能会下降。",
+            "paraphrases": [
+              {
+                "source": "can move north to some degree",
+                "target": "can move a bit northward",
+                "note": "同义替换"
+              },
+              {
+                "source": "yields",
+                "target": "crop yields",
+                "note": "同义替换"
+              },
+              {
+                "source": "will likely suffer",
+                "target": "may decrease",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "One possible solution to the food security problem is diversification of diet.",
+          "answer": "L",
+          "evidenceQuote": "Finally, diversifying our diet away from heat-sensitive wheat, corn, rice and other crops could also help.",
+          "analysis": "【解析】L。由题干关键信息One possible solution、the food security problem和diversification of diet定位到L段。该段首句提到，最后，让我们的饮食多样化，远离对热敏感的小麦、玉米、大米和其他作物也会有所帮助。由此可知，题干是对该句内容的同义转述。其中One possible solution对应原文中的could also help，而diversification of diet对应原文中的diversifying our diet away...other crops。",
+          "analysisStructured": {
+            "conclusion": "选 L：L。由题干关键信息One possible solution、the food security problem和diversification of diet定位到L段。",
+            "locate": "文章 L) 段",
+            "stemZh": "【题干译文】 应对粮食安全问题的一个可能的解决办法是饮食多样化。",
+            "paraphrases": [
+              {
+                "source": "could also help",
+                "target": "One possible solution",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "It remains unsettled whether the global food supply problem can be solved by creating heat-tolerant crops through genetic engineering.",
+          "answer": "J",
+          "evidenceQuote": "Like Farrant's work with resurrection crops, a number of companies, organisations and researchers are aiming to create drought-and temperature-resistant crops through genetic engineering and conventional breeding.",
+          "analysis": "【解析】J。由题干关键信息remains unsettled、the global food supply problem和creating heat-tolerant crops through genetic engineering定位到段。该段前几句提到，我们有办法减轻全球粮食供应即将受到的打击。像法兰特在复活作物方面所做的工作一样，很多公司、组织和研究人员们正在致力于通过基因工程和传统培育创造耐旱和耐高温的农作物。目前，这些努力能否取得成功尚无定论。由此可知，题干是对原文内容的同义转述。题干中的It remains unsettled对应原文中的the jury is still out，the global food supply属于原词重现， whether...can be solved对应原文中的how successful those endeavours will be，而by creating heat-tolerant crops through genetic engineering对应原文中的 create drought-and temperature-resistant crops through genetic engineering and conventional breeding",
+          "analysisStructured": {
+            "conclusion": "选 J：J。由题干关键信息remains unsettled、the global food supply problem和creating heat-tolerant crops through genetic engineering定位到段。",
+            "locate": "文章 J) 段",
+            "stemZh": "全球粮食供应问题能否通过基因工程培育出耐热农作物来解决，目前尚无定论。",
+            "paraphrases": [
+              {
+                "source": "the jury is still out",
+                "target": "It remains unsettled",
+                "note": "同义替换"
+              },
+              {
+                "source": "how successful those endeavours will be",
+                "target": "can be solved",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "Poor people may have to give up eating certain foods because of their high prices.",
+          "answer": "H",
+          "evidenceQuote": "But for poorer people, those same price jumps will likely cause certain foods to go extinct from their diets.",
+          "analysis": "【解析】H。由题干关键信息Poor people、give up eating certain foods和 high prices定位到H段。该段第二句提到，但对于穷人来说，同样的价格上涨很可能会导致某些食物从他们的饮食中消失。由此可知，题干是对该句内容的同义转述。其中Poor people对应原文中的poorer people，而may have to give up eating certain foods because of their high prices对应原文中的 those same price jumps will likely cause certain foods to go extinct from their diets。",
+          "analysisStructured": {
+            "conclusion": "选 H：H。由题干关键信息Poor people、give up eating certain foods和 high prices定位到H段。",
+            "locate": "文章 H) 段",
+            "stemZh": "穷人可能因为其高定价而不得不放弃吃某些食物。",
+            "paraphrases": [
+              {
+                "source": "poorer people",
+                "target": "Poor people",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "A number of existing farming technologies could be used to reduce the negative effect of climate change on food production.",
+          "answer": "K",
+          "evidenceQuote": "\"Many places could benefit a great deal just by using technologies that already exist,\" Walsh says.",
+          "analysis": "答案解析K。由题干关键信息existing farming technologies、reduce the negative effect、Climate Change和food production定位到K段。该段提到，在基因工程取得成果之前，其他策略也可能在一些地方有所帮助，包括施用更多的肥料，施行更好的灌溉，使用更快地将农作物从田地中收割的机器或者安装延缓腐烂的储存设施。沃尔什说：“很多地方只要使用现有的技术就可以受益更多……….”由此可知，题干是对原文内容的概括总结，其中A number of existing farming technologies could be used对应原文中的by using technologies that already exist，而reduce the negative effect of climate change on food production对应原文中的might also help和could benefit a great deal。",
+          "analysisStructured": {
+            "conclusion": "选 K：答案解析K。由题干关键信息existing farming technologies、reduce the negative effect、Climate Change和food production定位到K段。",
+            "locate": "文章 K) 段",
+            "stemZh": "答案解析K。",
+            "paraphrases": [
+              {
+                "source": "by using technologies that already exist",
+                "target": "er of existing farming technologies could be used",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C)and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "One of my bad habits is saying \"busy\" when people ask me how I'm doing. Sometimes it's because I actually am busy, but other times it's because that's what I think I'm supposed to say. That's what important people say. That's what people who get promoted say. But working long hours doesn't drive better results. Never taking a vacation won't lead to a promotion. So why are we so proud to talk about how busy we are all the time?",
+            "In 2016, researchers from Columbia, Harvard, and Georgetown conducted a study to figure it out. They found busy people are perceived to be of high status, and interestingly, these status attributions are heavily influenced by our own beliefs about social mobility. In other words, the more we believe that one has the opportunity for success based on hard work, the more we tend to think that people who skip leisure and work all the time are of higher standing.",
+            "That's why we feel like we have to appear busy, and there's a real perception that if someone is knee-deep in meetings, emails, and stress, then they're probably a big deal. This culture of busyness is making it hard for employees to find work-life balance. According to a recent study, one in five highly engaged employees is at risk of burnout (精疲力竭).",
+            "Personally, I'm going to stop saying \"busy\" when people ask me how I am. It sounds self-righteous (自以为是的) and sets the wrong tone. Phrases like \"I have limited access to email\" and \"I'll respond as soon as I get back\" sound like you're being held against your will from working as opposed to making the most of your time off.",
+            "That's why we recently launched the Out of Office Email Generator, a free tool you can use before your next long weekend or trip. You can share loud and proud that you won't be checking email until you're back. Managers need to think twice about emailing their teams on the weekend and talking about how busy they are. Leaders should take time off themselves and encourage employees to do the same."
+          ],
+          "paragraphsZh": [
+            "我有一个坏习惯，就是当人们问我最近怎么样时，我都会回答说“忙”。有时是因为我真的很忙，但有的时候是因为我觉得我应该这么回答。重要人物都是这么回答的。那些升职的人也是这么回答的。但长时间工作并不能带来更好的结果。从不休假也不会让你得到普升。那么，为什么我们总是如此自豪地谈论我们有多忙呢？",
+            "14四级2023.12第一套）2016年，来自哥伦比亚大学、哈佛大学和乔治城大学的研究人员进行了一项研究来弄清楚这个问题。他们发现，人们认为忙碌的人地位高，而且有趣的是，地位归属很大程度上受到我们自己对社会流动的看法的影响。换句话说，我们越是相信一个人有机会通过努力工作获得成功，我们就越倾向于认为那些不休息、一直工作的人地位更高。",
+            "这就是为什么我们认为自己必须要显得很忙，而且有一种真实的看法是，如果有人深陷于会议、电子邮件和压力之中，那么他们很可能是大人物。这种忙碌的文化使得员工很难找到工作与生活之间的平衡。根据最近的一项研究，每五名高度投入工作的员工，就有一人处在精疲力竭的风就我个人而言，当人们问我最近怎么样时，我不会再说“忙”了。",
+            "这听起来很自以为是，而且定下了错误的基调。像“我不方便查阅电子邮件”和“我一回来就回复”这样的表达，听起来就像是你不得不停止工作了，而不是你想充分利用自己的休息时间。",
+            "这就是为什么我们最近推出了“外出电子邮件生成器”，这是一款免费工具，你可以在下一个长周末或出行之前使用。你可以大声而又自豪地分享，在你回来之前，你不会查看电子邮件。经理们在周末给团队发电子邮件，说他们有多忙之前需要再三考虑。领导们自己应该抽出时间休假，并鼓励员工也这样做。"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What is a reason for the author to be in the habit of saying \"busy\" when asked how he is doing?",
+              "options": {
+                "A": "He just follows successful people's example.",
+                "B": "He is actually proud to be fully occupied.",
+                "C": "He thinks everyone should be devoted to work.",
+                "D": "He believes busyness ensures accomplishments."
+              },
+              "answer": "A",
+              "evidencePara": 1,
+              "analysis": "【定位】根据题干关键词saying“busy”when asked how he is doing可以将答案定位到第一段。生·figure out弄清楚；想出；理解'perceive v.将....视为；认为；注意到·status n.地位·attributionn.归属；归因；属性·social mobility社会流动（个人或群体社会地位的变化）·skipv不做；不参加；跳过·standingn.地位；名声·perceptionn.看法；认识；洞察力·knee-deepadj.没膝的；缠人的·big deal大人物；大事·engaged adj.忙于..…·的；正从事的；使用中的·set the wrong tone定下错误的·limitedadj.有限的as opposed to而不是；与.....相反第一段第一句指出，当被问到最近怎么样时，作者都会回答说“忙”。接下来的几句话给出了原因，有时是因为作者真的很忙，但有时是因为作者觉得应该这么回答。重要人物都是这么回答的。那些升职的人也是这么回答的。由此可知，作者习惯于回答“忙”是因为成功人士都是这样回答的，他是在效仿他们，故本题选A。【避错】其他三项的内容都不是作者给出的原因，均排除。",
+              "analysisStructured": {
+                "conclusion": "正确答案为 A。",
+                "locate": "根据题干关键词saying“busy”when asked how he is doing可以将答案定位到第一段。",
+                "stemZh": "当被问到过得怎么样时，作者习惯于说“忙”的原因是什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 47,
+              "stem": "Why do we tend to think that busy people are of high status?",
+              "options": {
+                "A": "Our status can be attributed to our social mobility.",
+                "B": "We hold the belief that hard work leads to success.",
+                "C": "Our own opportunity for success never comes easily.",
+                "D": "We find few people of high status have time for leisure."
+              },
+              "answer": "B",
+              "evidencePara": 2,
+              "analysis": "根据题干关键词busy people are of high status可以将答案定位到第二段。第二段第二、三句指出，人们认为忙碌的人地位高，我们越是相信一个人有机会通过努力工作获得成功，我们就越倾向于认为那些不休息、一直工作的人地位更高。由此可知，因为我们相信努力工作能让我们获得成功，所以我们认为工作忙碌的人地位更高，故本题选B。选项A比较容易误选，虽然原文也出现了social mobility，但是文章中的意思是，我们地位的高低受到我们自己对社会流动的看法的影响，并不是说地位归因于社会流动性。在原文中attribution是“归属”的意思，status attributions是“地位归属，地位高低”的意思。选项C和D与原文不符，均排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：根据题干关键词busy people are of high status可以将答案定位到第二段。第二段第二、三句指出，人们认为忙碌的人地位高，我们越是相信一个人有机会通过努力工作获得成功，我们就越倾向于认为那些不休息、一直工作的人地位更高。",
+                "locate": "文章第 2 段",
+                "stemZh": "为什么我们倾向于认为忙碌的人地位高？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What do we learn about the culture of busyness from a recent study?",
+              "options": {
+                "A": "It places employees in endless meetings, emails and stress.",
+                "B": "It compels some 20% of employees to appear always busy.",
+                "C": "It distorts many employees' belief of what a satisfying life is.",
+                "D": "It does much harm to many busy employees' well-being."
+              },
+              "answer": "D",
+              "evidencePara": 3,
+              "analysis": "根据题干关键词the culture of busyness和a recent study可以将答案定位到第三段第二、三句。第三段第二句和第三句指出，这种忙碌的文化使得员工很难找到工作与生活之间的平衡。根据最近的一项研究，每五名高度投入工作的员工，就有一人处在精疲力竭的风险当中。由此可见，高强度的工作会让员工过于疲，有精疲力竭的风险，即对他们的健康伤害很大，故本题选D。【避错】其他三个选项虽然有部分原文词汇，但是表达的意思与原文不符，均排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：根据题干关键词the culture of busyness和a recent study可以将答案定位到第三段第二、三句。第三段第二句和第三句指出，这种忙碌的文化使得员工很难找到工作与生活之间的平衡。",
+                "locate": "文章第 3 段",
+                "stemZh": "关于忙碌的文化，我们从最近的一项研究中得知了什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What do such utterances as \"I have limited access to email\" sound like according to the author?",
+              "options": {
+                "A": "One is too busy to check all emails in time.",
+                "B": "One is opposed to the prevailing work culture.",
+                "C": "One is forced by circumstances to stop working.",
+                "D": "One is simply enjoying their time off work."
+              },
+              "answer": "C",
+              "evidencePara": 2,
+              "analysis": "根据题干关键词I have limited access to email可以将答案定位到倒数第二段最后一句。倒数第二段最后一句指出，像“我不方便查阅电子邮件”和“我一回来就回复”这样的表达，听起来就像是你不得不停止工作了，而不是你想充分利用自己的休息时间。也就是说，这样的说法听起来就像是一个人希望继续工作，但是因为某种原因而不得不暂停工作，故本题选C。【避错】选项D与原文的意思相反，原文是说这样的表达听起来就像是你不得不停止工作了，而不是享受自己不工作的时间。选项A和B原文未提及，均排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：根据题干关键词I have limited access to email可以将答案定位到倒数第二段最后一句。倒数第二段最后一句指出，像“我不方便查阅电子邮件”和“我一回来就回复”这样的表达，听起来就像是你不得不停止工作了，而不是你想充分利用自己的休息时间。",
+                "locate": "文章第 2 段",
+                "stemZh": "根据作者的说法，诸如“我不方便查阅电子邮件”这样的表达听起来像什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 50,
+              "stem": "Why did the author and his colleagues launch the Out of Office Email Generator?",
+              "options": {
+                "A": "To enable busy employees to spend less time checking emails.",
+                "B": "To ensure employees as well as employers truly have time off.",
+                "C": "To stop managers from talking about how busy their teams usually are.",
+                "D": "To encourage both employers and employees to answer emails promptly."
+              },
+              "answer": "B",
+              "evidencePara": 5,
+              "analysis": "根据题干关键词launch the Out of Office Email Generator可以将答案定位到最后一段。最后一段前两句指出，这就是为什么我们最近推出了“外出电子邮件生成器”。你可以大声而又自豪地分享，在你回来之前，你不会查看电子邮件。接着继续建议经理们尽量不要在周末给团队发电子邮件，或者谈论他们有多忙。建议领导们抽出时间休假，并鼓励员工也这样做。由此可见，作者和他的同事们推出这个“外出电子邮件生成器”是为了确保大家真正有休假时间，而不是休假的时候还要想着处理邮件等事情，故本题选B。选项A和D原文均未提及，属于按常识或者逻辑杜撰的选项，均排除。【避错】选项C与原文不符，虽然原文提到经理们在周末谈论他们有多忙之前需要再三考虑，但是推出这一工具并不是为了阻止经理们谈论其团队有多忙，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：根据题干关键词launch the Out of Office Email Generator可以将答案定位到最后一段。最后一段前两句指出，这就是为什么我们最近推出了“外出电子邮件生成器”。",
+                "locate": "文章第 5 段",
+                "stemZh": "为什么作者和他的同事们要推出“外出电子邮件生成器”？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "Female employees consistently pay lower airfares than men do for the same flights because they tend to book earlier.",
+            "We compared the airfare paid by employees in the same position within a company for the same class of travel and used a common statistical technique to account for other factors that might affect differences in airfares. We found that women paid on average $18 less per ticket than their male colleagues. Further investigation allowed us to conclude that this gap is largely explained by the fact that women tended to book earlier than men, 1.8 days on average.",
+            "We wanted to determine what was causing these gender differences in booking business trips so we tested a variety of possible explanations, such as women choosing to plan ahead or male frequent travelers being inclined to book late. None of these explained away the gender gap, so we applied data collected from surveys that express consumer preferences that play a central role in economic decisions, such as patience and risk avoidance.",
+            "We found that only the concept of \"negative reciprocity\"—in which an employee who feels unfairly treated engages in negative behaviors, such as spending their company's money less carefully-explains these differences. The surveys showed men tend to exhibit more of these negative behaviors than women. This isn't to say that all men engage in these behaviors—or that booking relatively late is a sign of abnormal behavior. It only means that the gender gap disappears when we plug in the negative reciprocity variable.",
+            "Prior research on negative reciprocity among workers found that it can result in lower employee motivation, business performance and workplace morale (士气) and culture.",
+            "Our results show another way these negative behaviors can manifest themselves, like in airline bookings, and add to evidence that women are less likely to engage in them.",
+            "Companies spend significant sums of money on business travel. While that $18 difference per ticket may seem small, it adds up. Our analysis suggests early booking by women can translate into savings of $1 million a year for a large multinational company with 20,000 regular travelers."
+          ],
+          "paragraphsZh": [
+            "我们比较了一家公司中同一职位的员工为同样舱位的行程所支付的机票价格，并使用了一种常用的统计技术来解释可能影响机票价格差异的其他因素。",
+            "我们发现，女员工平均每张机票都比她们的男同事少支付18美元。通过进一步16四级2023.12第一套调查，我们得出结论：造成这种差距的主要原因是女性往往比男性更早预订机 ·account for解释票，平均早1.8天。· explain away 为.....作我们想确定是什么造成了在预订商务行程方面的这些性别差异，所以我们辩解测试了各种可能的解释，例如女性选择提前计划或者经常出差的男性倾向于较晚预 preferencen.偏好，偏订机票。",
+            "这些都无法解释性别差异，因此我们使用了从调查中收集的数据，这些数据表达了在经济决策中扮演核心角色的消费者偏好，如耐心和风险规避。我们发现，只有“消极互惠”的概念——感觉遭遇不公平对待的员工会做出一些负面行为，比如在花公司的钱时更不在乎——能解释这些差异。",
+            "这些调查显示， ·engage in从事；参加男性往往比女性表现出更多的负面行为。这并不是说所有男性都会有这些行为，或 ·exhibitv表现；展现者说相对较晚预订机票是不正常行为的表现。这只意味着当我们插人消极互惠 ·plugin把（插头）插入的变量时，性别差距就消失了。",
+            "（插座）；接通（电之前针对员工之间消极互惠的研究发现，它可能会导致员工的积极性下源)降，业务绩效降低，工作场所士气和文化低落。",
+            "prioradj.之前的我们的研究结果显示了这些负面行为表现出来的另一种方式，比如在预订机票方面，并进一步证明了女性不太可能会做出这些负面行为。",
+            "·addup积少成多公司在公务出行方面花费巨大。虽然每张票18美元的差额看似不大，但积少成多。我们的分析表明，对于一家拥有2万名需要经常出差的员工的大型跨国公变为司来说，女性提前预订机票每年可以节省100万美元，"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What did the author's team conclude about the gender difference in airfares from their further investigation?",
+              "options": {
+                "A": "It is largely attributed to women booking earlier than men.",
+                "B": "It is largely explained by women's choosing cheaper flights.",
+                "C": "It is mainly accounted for by male employees' readiness to pay more.",
+                "D": "It is due to the fact that women care more about their company's money."
+              },
+              "answer": "A",
+              "evidencePara": 2,
+              "analysis": "根据题干关键词author's team conclude和from their further investigation可以将答案定位到第二段最后一句。解析第二段最后一句指出，通过进一步调查，我们得出结论：造成这种差距的主要原因是女性往往比男性更早预订机票，平均早1.8天。由此可知，选项A正确。选项B和C的内容文章没有提及，可以排除。下文虽然提到男员工更不在乎公司的钱，但并不是作者团队通过调查得出的结论，故排除D。",
+              "analysisStructured": {
+                "conclusion": "选 A：根据题干关键词author's team conclude和from their further investigation可以将答案定位到第二段最后一句。",
+                "locate": "文章第 2 段",
+                "stemZh": "通过进一步调查，作者的团队对机票价格的性别差异得出了什么结论？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What did the researchers want to determine by testing a variety of possible explanations?",
+              "options": {
+                "A": "What made male frequent travelers book air tickets late.",
+                "B": "What caused women to plan ahead in booking business trips.",
+                "C": "What motivated women to book cheaper flights.",
+                "D": "What accounted for the gender gap in airfares."
+              },
+              "answer": "D",
+              "evidencePara": 3,
+              "analysis": "【定位】解！第三段第一句指出，我们想确定是什么造成了在预订商务行程方面的这些性别差异，所以我们测试了各种可能的解释，例如女性选择提前计划或者经常出差的男性倾向于较晚预订机票。由此可知，研究人员想确定是什么造成了机票价格的性别差异，故选项D正确。选项中的gender gap与原文中的gender differences是同义替换，而airfares与booking business trips对应。其余三个选项都与原文内容不符，均可以排除。",
+              "analysisStructured": {
+                "conclusion": "正确答案为 D。",
+                "locate": "解！第三段第一句指出，我们想确定是什么造成了在预订商务行程方面的这些性别差异，所以我们测试了各种可能的解释，例如女性选择提前计划或者经常出差的男性倾向于较晚预订机票。",
+                "stemZh": "研究人员想通过测试各种可能的解释来确定什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What happened when the negative reciprocity variable was taken into account?",
+              "options": {
+                "A": "Both men and women were found to engage in negative behaviors.",
+                "B": "Neither men nor women viewed booking late as a bad behavior.",
+                "C": "The gender difference in airfare expenses no longer existed.",
+                "D": "The gender gap tended to narrow to a significant degree."
+              },
+              "answer": "C",
+              "evidencePara": 4,
+              "analysis": "【定位】根据题干关键词the negative reciprocity variable was taken into account可以将答案定位到第四段最后一句。题干中的was taken into account与原文中的plug in是同义替换。第四段最后一句指出，这只意味着当我们插入消极互惠的变量时，性别差距就消失了。由此可知，当考虑消极互惠变量时，机票价格的性别差异就不复存在了，故选项C正确。选项中的no longer existed与原文中的disappears是同义替换。其余三个选项原文都没有提及，均可以排除。",
+              "analysisStructured": {
+                "conclusion": "正确答案为 C。",
+                "locate": "根据题干关键词the negative reciprocity variable was taken into account可以将答案定位到第四段最后一句。",
+                "stemZh": "如果考虑消极互惠变量，结果会怎样？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What did prior research on negative reciprocity among workers find?",
+              "options": {
+                "A": "It can do more harm to the workplace than to employees.",
+                "B": "It contributes to the male-female divide in the workplace.",
+                "C": "It proves to be counterproductive in a number of ways.",
+                "D": "It can result in increasing labor-management conflicts."
+              },
+              "answer": "C",
+              "evidencePara": 5,
+              "analysis": "【定位】根据题干关键词Prior research on negative reciprocity among workers可以将答案定位到第五段。解析第五段指出，之前针对员工之间消极互惠的研究发现，它可能会导致员工的积极性下降，业务绩效降低，工作场所士气和文化低落。由此可知，消极互惠在很多方面都会产生不良影响，让事情适得其反，故选项C正确。counter productive概括了原文中提到的几种不利影响。其余三个选项原文都没有提及，均可以排除。",
+              "analysisStructured": {
+                "conclusion": "正确答案为 C。",
+                "locate": "根据题干关键词Prior research on negative reciprocity among workers可以将答案定位到第五段。",
+                "stemZh": "之前关于员工之间消极互惠的研究发现了什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What does the author emphasize about their analysis in the last paragraph?",
+              "options": {
+                "A": "It can help companies increase their savings significantly.",
+                "B": "It can duly contribute to companies' business performance.",
+                "C": "It can translate women's booking practice into men's behavior.",
+                "D": "It can enhance large multinational companies' competitiveness."
+              },
+              "answer": "A",
+              "evidencePara": 7,
+              "analysis": "根据题干关键词analysis in the last paragraph可以将答案定位到最后一段末句。定位解析最后一段末句指出，我们的分析表明，对于一家拥有2万名需要经常出差的员工的大型跨国公司来说，女性提前预订机票每年可以为公司节省100万美元。由此可知，作者强调，他们的分析可以帮公司节省一大笔钱，故选项A正确。选项B和C原文都没有提及，可以排除。选项D属于过度推断，原文只是说可以帮大型跨国公司省钱，没有说可以增强其竞争力，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：根据题干关键词analysis in the last paragraph可以将答案定位到最后一段末句。定位解析最后一段末句指出，我们的分析表明，对于一家拥有2万名需要经常出差的员工的大型跨国公司来说，女性提前预订机票每年可以为公司节省100万美元。",
+                "locate": "文章第 7 段",
+                "stemZh": "在最后一段中，关于他们的分析作者强调了什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "中国政府十分重视人民的健康饮食(diet)。通过大力提倡健康饮食,人们对合理营养增进健康的重要性有了更加深刻的认识。“吃得安全、吃得营养、吃得健康”是人民对美好生活的基本需要,是提升人民幸福感的必然要求,也为食品产业的发展提供了新机遇。目前,各级政府都在采取多种举措确保人民饮食健康,推进健康中国的建设。",
+    "referenceEn": "The Chinese government attaches great importance to the healthy diet of people. By vigorously advocating healthy diet, people have gained a deeper understanding of the importance of reasonable nutrition in promoting health. \"Eating safely, nutritiously, and healthily\" is a basic need for people to have a better life, an inevitable requirement for enhancing people's sense of happiness, and also provides new opportunities for the development of the food industry. At present, governments at all levels are taking various measures to ensure the healthy diet of people and promote the construction of a healthy China.",
+    "keyPhrases": [],
+    "analysis": "1.第一句：本句需要注意“十分重视”的翻译，可译为attaches great importance to。2.第二句：“通过大力提倡健康饮食”可翻译成介词短语By vigorously advocating healthy diet；“对……·的重要性有了更加深刻的认识”翻译成have gained a deeper understanding of the importance of..；“合理营养增进健康”翻译成名词短语reasonable nutrition in promoting health。3.第三句：“吃得安全、吃得营养、吃得健康”充当句子主语，故翻译为动名词短语Eating safely nutritiously and healthily；“是.....的基本需要，是..·的必然要求”翻译为is a basic need for people to have a better life,18四级2023.12第一套an inevitable requirement for enhancing people's sense of happiness；“也为食品产业的发展提供了新机遇”翻译为and also provides new opportunities for the development of the food industry。译为are taking various measures；“确保人民饮食健康，推进健康中国的建设”表示目的，故翻译为不定式短语to ensure the healthy diet of people and promote the construction of a healthy Chinao"
+  }
+}

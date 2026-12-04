@@ -1,0 +1,1687 @@
+{
+  "id": "2016-06-set2",
+  "title": "2016年6月英语四级真题（第2套）",
+  "year": 2016,
+  "month": 6,
+  "set": 2,
+  "audioPath": "audio/2016-06-set2.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to write a letter to express your thanks to one of your friends who helped you most when you were in difficulty. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "I'm writing this letter to express my deep thanks to you for helping me out when I failed my first college entrance examination. It is no exaggeration to say that it was the worst time of my life when I completely lost the faith in my life and began to abandon myself. Then you came to encourage me not to give up.\n\nIt was you who convinced me that the failure to college entrance examination should not be the end of my efforts and that I should pull myself together to give myself a second chance; otherwise, I would become a real loser. Thanks to such a frank friend as you， I restored my confidence, and finally fulfilled my college dream. Thanks again, from the bottom of my heart, my dear friend. Best wishes! Yours sincerely, Mary",
+    "sampleTranslation": "名师点评 【1】开门见山，表达谢意并说明原因。 【2】说明遇到的困难。运用包含多个从句的主从复合句，彰显语言驾驭能力。 【3】具体说明朋友对自己的帮助。强调句的运用不仅体现句式的多样性，还体现了朋友的重要性。 【4】再次表达感谢。",
+    "scoringPoints": [
+      "第1段向朋友表达自己的谢意，并简要说明感谢的原因。",
+      "第2段具体说明朋友对自己的帮助及影响。",
+      "第3段再次表达对朋友的感谢。"
+    ],
+    "usefulExpressions": [
+      "assist 帮助",
+      "urgent 紧急的",
+      "wound 使受伤",
+      "emergency 紧急情况",
+      "ambulance 救护车",
+      "downhearted 情绪低落的，垂头丧气的",
+      "selfless 无私的",
+      "gratitude 感激"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the. end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the COrreSPOnding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              273.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "You probably think college students are experts at sleeping, but parties, preparations for tests, personal problems and general stress can wreck a student's sleep habits, which can be bad for the body and the mind. Texas Tech University is even offering a class called Improving Your Sleep Habits. People suffering from sleep loss are at an increased risk from obesity, psychological problems and car crashes. Students who don't get enough sleep have poor attendance and lower grades. On top of all that, a new study published in the journal Learning and Memory finds you are probably better off sleeping than making last-minute preparations for a test. Two hundred college kids were taught to play some unfamiliar video games. Subjects who learned the games in the morning lost some skills when they played again 12 hours later, but they did much better after getting a good night's sleep. So if you really want to do your job well, don't forget to get some sleep.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What is the news report mainly about?",
+                "options": {
+                  "A": "How college students can handle their psychological problems.",
+                  "B": "Why college students are more likely to have stress problems.",
+                  "C": "Why sufficient sleep is important for college students.",
+                  "D": "How college students can improve their sleep habits."
+                },
+                "answer": "C",
+                "analysis": "主旨大意题。新闻的主旨大意一般出现在新闻的开头部分。新闻开头便提到，缺乏睡眠会影响大学生的身心健康,接下来新闻又列举了具体的例子来证明这一观点。由此可知,本则新闻关注的是为什么充足的睡眠对大学生非常重要。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：主旨大意题。新闻的主旨大意一般出现在新闻的开头部分。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What is the finding of the new study published in the journal Learning and Memory?",
+                "options": {
+                  "A": "It is not easy to improve one, s sleep habits.",
+                  "B": "It is not good for students to play video games.",
+                  "C": "Making last-minute preparations for tests may be less effective than sleeping.",
+                  "D": "Students who are better prepared generally get higher scores in examinations."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。新闻中间部分提到，一项发表于《学习与记忆》的新研究发现，与其在考试的最后阶段复习还不如好好地睡一觉，也就是说，考试前最后的准备不如睡觉更高效。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。新闻中间部分提到，一项发表于《学习与记忆》的新研究发现，与其在考试的最后阶段复习还不如好好地睡一觉，也就是说，考试前最后的准备不如睡觉更高效。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              273.3,
+              396.4
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Long queues, delayed flights and overcrowding at airports have become almost as much a topic for conversation in Britain as the traditional complaining about the weather. Meanwhile there are complaints that poor service at London's major airports is discouraging foreigners from doing business in Britain. Much of the criticism is directed at the British Airports Authority, which runs seven major airports, including the three main ones serving London. The Competition Commission is now to investigate whether the British Airports Authority needs to sell off some of its assets. The idea is that competition between rival operators would lead to better service at airports. The British Airports Authority, recently bought by a Spanish company, says the root cause of the problem is not the ownership structure but a lack of runway and terminal capacity, which it is addressing through a program of heavy investment.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3,
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What is the Competition Commission going to investigate?",
+                "options": {
+                  "A": "Whether adequate investment is being made to improve airport facilities.",
+                  "B": "Whether the British Airports Authority should sell off some of its assets.",
+                  "C": "Whether the Spanish company could offer better service.",
+                  "D": "Whether more airports should be built around London."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。新闻中明确提到,竞争委员会将要调查英国机场管理局是否需要出售一部分它们的资产。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。新闻中明确提到,竞争委员会将要调查英国机场管理局是否需要出售一部分它们的资产。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What is the root cause of the poor service at British airports according to the British Airports Authority?",
+                "options": {
+                  "A": "Poor ownership structure.",
+                  "B": "Inefficient management.",
+                  "C": "Lack of innovation and competition.",
+                  "D": "Lack of runway and terminal capacity."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。新闻最后提到,英国机场服务不给力的根本原因不是产权结构，而是机场跑道的缺乏和终端容纳能力的不足。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻最后提到,英国机场服务不给力的根本原因不是产权结构，而是机场跑道的缺乏和终端容纳能力的不足。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              396.4,
+              554.6
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Under the law in Massachusetts, tobacco companies have to measure the nicotine content of every type of cigarette and report the results. The Department of Public Health in Boston gathers and carefully examines the figures and then draws its conclusions. A hundred and sixteen brands were looked at for this study. Ninety-two were found to have higher nicotine yields than they did six years previously. The biggest increases tended to be in brands that were popular with young smokers. That worries the department because of the addictive nature of nicotine. Stand Glance, a professor of medicine in San Francisco explains why. \"The amount of nicotine that's delivered in every cigarette is 10% higher than it was six years ago, which means that it is easier to get hooked and harder to quit. The big tobacco companies have always insisted that they are frank with their customers about the dangers of smoking and provide them with enough detail to make an informed decision. However, none of them were prepared to comment on this study or discuss the detailed nicotine content of their products.\"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What do tobacco companies have to do under the law in Massachusetts?",
+                "options": {
+                  "A": "Study the effects of nicotine on young smokers.",
+                  "B": "Set a limit to the production of their cigarettes.",
+                  "C": "Take steps to reduce nicotine in their products.",
+                  "D": "Report the nicotine content of their cigarettes. 四级2016年6月 25"
+                },
+                "answer": "D",
+                "analysis": "事实细节题。新闻开头提到，根据马萨诸塞州的法律，烟草公司必须测量每类烟草的尼古丁含量并且公布调查结果。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。新闻开头提到，根据马萨诸塞州的法律，烟草公司必须测量每类烟草的尼古丁含量并且公布调查结果。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What do we learn from the study by the Department of Public Health in Boston?",
+                "options": {
+                  "A": "The biggest increase in nicotine content tended to be in brands young smokers like.",
+                  "B": "Brands which contain higher nicotine content were found to be much more popular.",
+                  "C": "Tobacco companies refused to discuss the detailed nicotine content of their products.",
+                  "D": "Big tobacco companies were frank with their customers about the hazards of smoking."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。新闻中间提到，波士顿的公共卫生部的研究结果表明，92种烟草的尼古丁含量比六年前的含量高了许多，而且尼古丁含量增幅最大的烟草都是年轻吸烟者喜欢的牌子。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻中间提到，波士顿的公共卫生部的研究结果表明，92种烟草的尼古丁含量比六年前的含量高了许多，而且尼古丁含量增幅最大的烟草都是年轻吸烟者喜欢的牌子。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What do we learn from the news report about the big tobacco companies?",
+                "options": {
+                  "A": "They will pay more attention to the quality of their products.",
+                  "B": "They were not prepared to comment on the cigarette study.",
+                  "C": "They promised to reduce the nicotine content in cigarettes.",
+                  "D": "They have not fully realized the harmful effect of nicotine."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。新闻最后提到,这些大的烟草公司都没有准备好来评论这项调查，或者讨论他们产品中的尼古丁的具体含量。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻最后提到,这些大的烟草公司都没有准备好来评论这项调查，或者讨论他们产品中的尼古丁的具体含量。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you Will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              554.6,
+              785.1
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "And you know, one thing that I want to ask you. It's great that you have had this experience of teaching in Indonesia and following up on what you just mentioned. What would you recommend for students who do not live in an English-speaking country? And, you know, they want to learn. I don't know about perfecting but they want at least to be able to communicate decently. How can they go about this?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Yeah, it's really hard. That's the real struggle because, right now, I do live in Holland, but I really don't socialize much with Dutch people and my boyfriend's English is so good that we just basically speak English all the time. So I have to make a real effort to practice. There is as much listening exposure as I wantall I have to do is turn on the TV.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "And reading also, right?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Yeah, reading. There is plenty I can get to read and listen to. But for speaking, there really is no substitute for trying to speak and use the language in a relaxed atmosphere. So I think that's really the challenge for people who live in a country where their target language isn't spoken. And for that, gosh, what would I do? If I didn't have people here, probably try to find a club? In Sweden, they have a really cool system called Study Circles; well, it's not... it's like a course. But really, you just have a course leader who is there, sort of, as a coach and guide and to help out, and you don't get grades, and you go just because you want to learn.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10,
+                  9,
+                  11
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "Where does the woman live right now?",
+                "options": {
+                  "A": "Holland.",
+                  "B": "Indonesia.",
+                  "C": "England.",
+                  "D": "Sweden."
+                },
+                "answer": "A",
+                "analysis": "信息明示题。对话中女士明确提到自己住在荷兰。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：信息明示题。对话中女士明确提到自己住在荷兰。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "What does the woman say is the real challenge?",
+                "options": {
+                  "A": "Talking with her boyfriend in Dutch.",
+                  "B": "Getting a coach who can offer real help.",
+                  "C": "Acquiring the necessary ability to socialize.",
+                  "D": "Learning a language where it is not spoken."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。对话中间部分女士提到，她认为真正的挑战是,语言学习者所生活的环境里面不使用目的语。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：对话中间部分女士提到，她认为真正的挑战是,语言学习者所生活的环境里面不使用目的语。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "What does the woman suggest doing to learn to speak a foreign language?",
+                "options": {
+                  "A": "Practicing reading aloud as often as possible.",
+                  "B": "Listening to language programs on the radio.",
+                  "C": "Trying to speak it as much as one can.",
+                  "D": "Making friends with native speakers."
+                },
+                "answer": "C",
+                "analysis": "细节推断题。对话中女士表示,对于口语,建议在一个放松的语言环境中,尽可能地多讲、多使用外语。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话中女士表示,对于口语,建议在一个放松的语言环境中,尽可能地多讲、多使用外语。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "What does the woman say about the Study Circles in Sweden?",
+                "options": {
+                  "A": "It provides opportunities for language practice.",
+                  "B": "It trains young people, s leadership abilities.",
+                  "C": "It offers various courses with credit points.",
+                  "D": "It creates an environment for socializing."
+                },
+                "answer": "A",
+                "analysis": "推理判断题。对话结尾部分女士提到了瑞典的学习圈子，她说这个圈子类似一门课程，课程带头人就像一名老师一样，会引导和帮忙，学生们不会被评分，而且他们愿意去学习。由此可见，这个圈子提供了语言实践的机会。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话结尾部分女士提到了瑞典的学习圈子，她说这个圈子类似一门课程，课程带头人就像一名老师一样，会引导和帮忙，学生们不会被评分，而且他们愿意去学习。由此可见，这个圈子提供了语言实践的机会。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              785.1,
+              991.1
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Okay, Nathan. So we are talking about driving and are there any rules or regulations that you'd like to change?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "I'm not sure I want to change rules, but I'd like the police to be stricter on the rules. Like if people jump the traffic lights, I don't know why there isn't a camera at the traffic lights to stop people doing that. Or like speeding. It's very easy to put speed cameras in certain places.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Maybe car manufacturers should have some responsibility in limiting the power of their engines. What's the point in producing an engine that is big and powerful enough to go like 20Okm/h when the speed limit is only 100?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Right, but do you know there are no speed limits in Germany.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "People there do drive responsibly, though. Often people break laws simply because the laws are there. If the law isn't there, people will drive within their ability range. When you've got speed limits, this creates situations that actually present dangers on the road.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Do you think Germans have better education about personal responsibility when driving?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Possibly. They also have very good cars.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Right.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "If you've got a good car that can go at a high speed then it's really nice to do that.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "But still with care.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "So I think it's the restrictions that create the dangers sometimes.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Okay.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Obviously, when driving through a residential area or where there is a school, you've got to have speed policemen.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Speed bumps.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Yes, speed bumps, those speed bumps that force you to slow down. I think they are a good idea.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "So you don't think fining people is useful.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Not really, because the police don't have time to police every single driver.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "What are the speakers mainly talking about?",
+                "options": {
+                  "A": "A sense of freedom driving gives.",
+                  "B": "Rules and regulations for driving.",
+                  "C": "The role policemen play in traffic safety.",
+                  "D": "The impact of engine design on road safety."
+                },
+                "answer": "B",
+                "analysis": "推理判断题。对话一开始,女士指出他们在谈论的是驾驶,并问男士是否有想改变的一些规则和规定，男士表示他不确定想改变规则，接下来，对话围绕驾驶规则展开。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：对话一开始,女士指出他们在谈论的是驾驶,并问男士是否有想改变的一些规则和规定，男士表示他不确定想改变规则，接下来，对话围绕驾驶规则展开。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What does the woman think car manufacturers could do?",
+                "options": {
+                  "A": "Make cars with automatic control.",
+                  "B": "Make cars with higher standards.",
+                  "C": "Make cars that are less powerful.",
+                  "D": "Make cars that have better brakes."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。对话中间部分，女士提到她认为汽车制造商有责任限制汽车引擎动力。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。对话中间部分，女士提到她认为汽车制造商有责任限制汽车引擎动力。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "What can we learn about people driving in Germany?",
+                "options": {
+                  "A": "They follow traffic rules closely.",
+                  "B": "They keep within speed limits.",
+                  "C": "They like to go at high speed.",
+                  "D": "They tend to drive responsibly."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。对话中间部分，女士提到德国人开车时比较有责任感，之后男士问女士德国人开车时的责任感是否与良好的教育有关。由此可知，德国人开车时有责任感。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：对话中间部分，女士提到德国人开车时比较有责任感，之后男士问女士德国人开车时的责任感是否与良好的教育有关。由此可知，德国人开车时有责任感。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What does the woman think of the police fining drivers?",
+                "options": {
+                  "A": "It is a bad idea.",
+                  "B": "It is as effective as speed bumps.",
+                  "C": "It is not useful.",
+                  "D": "It should be combined with education. 四级2016年6月 26"
+                },
+                "answer": "C",
+                "analysis": "观点态度题。对话结尾部分，男士问女士是否认为警察罚款的方式没有效果，女士回答没有什么效果。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：观点态度题。对话结尾部分，男士问女士是否认为警察罚款的方式没有效果，女士回答没有什么效果。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question 9 you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              991.1,
+              1215.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Behind the cash register at a store in downtown San Francisco, Sam Azar swiped his credit card to pay for a pack of cigarettes. The store's card reader failed to scan the card's magnetic stripe. Azar tried again and again. No luck. As customers began to queue, Mr. Azar reached beneath the counter for a black plastic bag. He wrapped one layer of the plastic around the card and tried again. Success! The sale was completed. \"I don't know how it works. It just does,\" said Mr. Azar who learned the trick from another clerk. Verifone, the company that makes the store's card reader, would not confirm or deny that the plastic bag trick worked. But it's one of many low-tech fixes for high-tech failures that people without engineering degrees have discoveredoften out of desperationand shared. Today's shaky economy is likely to produce many more such tricks. \"In post-war Japan, the economy wasn't doing so great, so you couldn't get everyday-use items like household cleaners,\" says Lisa Katayama, author of Urawaza, a book named after the Japanese term for clever lifestyle tips and tricks. \"So people look for ways to do with what they had.\" Today, Americans are finding their own tips and tricks for fixing malfunctioning devices with supplies as simple as paper and glue. Some, like Mr. Azar's plastic bag, are open to argument as to how they work or whether they really work at all. But many tech home remedies can be explained by a little science.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What happened when Sam Azar swiped his credit card to pay for his purchase?",
+                "options": {
+                  "A": "The card got damaged.",
+                  "B": "The card was found invalid.",
+                  "C": "The card reader broke down unexpectedly.",
+                  "D": "The card reader failed to do the scanning."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。短文开始部分提到，当Sam Azar刷卡付钱的时候，商店的读卡器无法扫描卡片的磁条。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。短文开始部分提到，当Sam Azar刷卡付钱的时候，商店的读卡器无法扫描卡片的磁条。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "How did Sam Azar manage to complete the sale?",
+                "options": {
+                  "A": "By seeking help from the card reader maker Verifone.",
+                  "B": "By covering the credit card with a layer of plastic.",
+                  "C": "By calling the credit card company for confirmation.",
+                  "D": "By typing the credit card number into the cash register."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。短文中间部分提到，Sam Azar将卡片裹了一层塑料，然后再试，就成功完成了购买。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。短文中间部分提到，Sam Azar将卡片裹了一层塑料，然后再试，就成功完成了购买。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What is today's shaky economy likely to do?",
+                "options": {
+                  "A": "Produce many low-tech fixes for high-tech failures.",
+                  "B": "Give birth to many new technological inventions.",
+                  "C": "Change the lifestyle of many Americans.",
+                  "D": "Affect the sales of high-tech appliances."
+                },
+                "answer": "A",
+                "analysis": "推理判断题。短文中间部分提到,许多低技术含量的方案可以解决高科技的问题，读卡器的例子只是其中之一。之后又讲到,在如今经济萧条的情况下,这样的技术还有很多。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文中间部分提到,许多低技术含量的方案可以解决高科技的问题，读卡器的例子只是其中之一。之后又讲到,在如今经济萧条的情况下,这样的技术还有很多。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1215.3,
+              1410.9
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "If you are a graduate student, you may depend on your adviser for many things, including help with improving grades, acquiring financial support, forming an examining committee and getting letters of recommendation. If you're a graduate teaching assistant, your adviser also may be your boss. Academic departments vary in their procedures for assigning academic advisers to graduate students. In some departments, either the chairman or the director of graduate studies serves for at least the first semester as a new student adviser. Then students select an adviser based on shared academic interests. In other departments, a new student is assigned a faculty adviser based on some system of distribution of the department's advising load. Later, students may have the opportunity of selecting the adviser that they prefer. In any case, new graduate students can learn who their advisers or temporary advisers are by visiting or emailing the departmental office and asking for the information. Graduation requirements specify the number of credits you must earn, the minimum grade point average you must achieve and the distribution of credits you must have from among differing departments or fields of study. In addition, it is necessary to apply for graduation when you are near the time that you will be completing your graduation requirements. Since graduation requirements vary among divisions of the university, you should consult the Bulletin of Information. You should also direct your questions to your departmental office or academic adviser.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19,
+                  20,
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What does the speaker say about the procedures for assigning academic advisers?",
+                "options": {
+                  "A": "They vary among different departments.",
+                  "B": "They leave much room for improvement.",
+                  "C": "They are determined by the advising board.",
+                  "D": "They are set by the dean of the graduate school."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。短文中间部分提到，每个院系给研究生分配学术导师的程序都有所不同。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文中间部分提到，每个院系给研究生分配学术导师的程序都有所不同。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "How can new graduate students learn who their advisers are?",
+                "options": {
+                  "A": "By consulting the examining committee.",
+                  "B": "By reading the Bulletin of Information.",
+                  "C": "By visiting the university, s website.",
+                  "D": "By contacting the departmental office."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。短文中间部分提到,研究生新生可以通过拜访院系办公室或者用电子邮件的方式询问院系，来得知他们的导师或者临时导师是谁。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。短文中间部分提到,研究生新生可以通过拜访院系办公室或者用电子邮件的方式询问院系，来得知他们的导师或者临时导师是谁。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What does the speaker say about graduation requirements?",
+                "options": {
+                  "A": "They are harder to meet than those for undergraduates.",
+                  "B": "They specify the number of credits students must earn.",
+                  "C": "They have to be approved by the examining committee.",
+                  "D": "They are the same among various divisions of the university."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。短文结尾部分提到，毕业条件中详细说明了每一位研究生毕业所需要的学分数、最少的平均成绩以及你必须获得的不同院系或专业的学分分配。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文结尾部分提到，毕业条件中详细说明了每一位研究生毕业所需要的学分数、最少的平均成绩以及你必须获得的不同院系或专业的学分分配。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1410.9,
+              1615.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Jody Hubbard is a diet and nutrition expert who travels around the state to speak in middle and high schools. She primarily speaks to students in health classes, but sometimes the school will arrange for her to speak to several different groups of girls. Her biggest concern is the emphasis American culture places on thinness and the negative ways this affects girls today. Jody has a Ph. D. in nutrition, but more importantly, she has personal experience. Her mother taught her to diet when she was only eight years old. Jody has created several different presentations, which she gives to different types of audiences, and she tries to establish an emotional connection with the students so that they will feel comfortable asking questions or talking to her privately. She shows them pictures and images from popular culture of beautiful women and explains how computers are used to make the women look even more thin and \"beautiful\" than they are in real life. She describes how the definition of beauty has changed over the years and even from culture to culture. She then talks about health issues and the physical damage that can occur as a result of dieting. Finally, she addresses self-respect and the notion that a person's sense of beauty must include more than how much a person feels that she fails.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23,
+                  24,
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "Who does Jody Hubbard primarily speak to?",
+                "options": {
+                  "A": "Ph.D. candidates in dieting.",
+                  "B": "Students majoring in nutrition.",
+                  "C": "Students in health classes.",
+                  "D": "Middle and high school teachers."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。短文开头提到，Jody Hubbard 的主要授课群体是健康教育课堂中的学生们。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。短文开头提到，Jody Hubbard 的主要授课群体是健康教育课堂中的学生们。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What is Jody Hubbard's biggest concern about American culture?",
+                "options": {
+                  "A": "Its overemphasis on thinness.",
+                  "B": "Its changing criteria for beauty.",
+                  "C": "Its mistaken conception of nutrition.",
+                  "D": "Its overestimate of the effect of dieting."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。短文中间部分提到，Jody Hubbard最大的担忧就是美国文化对瘦的重视以及这带给女孩子的消极方式。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。短文中间部分提到，Jody Hubbard最大的担忧就是美国文化对瘦的重视以及这带给女孩子的消极方式。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "Why does Jody Hubbard show pictures of beautiful women to her audiences?",
+                "options": {
+                  "A": "To demonstrate the magic effect of dieting on women.",
+                  "B": "To explain how computer images can be misleading.",
+                  "C": "To prove that technology has impacted our culture.",
+                  "D": "To illustrate her point that beauty is but skin deep. 四级2016年6月 27"
+                },
+                "answer": "B",
+                "analysis": "目的原因题。短文中间部分提到，Jody Hubbard给她的听众展示流行文化中的美女的图片，并以此来解释电脑是怎样让女性看起来比在现实生活中更瘦更漂亮的，也就是为了解释电脑图片的误导性。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：目的原因题。短文中间部分提到，Jody Hubbard给她的听众展示流行文化中的美女的图片，并以此来解释电脑是怎样让女性看起来比在现实生活中更瘦更漂亮的，也就是为了解释电脑图片的误导性。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What is Jody Hubbard's main purpose in giving her speeches?",
+                "options": {
+                  "A": "To help students rid themselves of bad living habits.",
+                  "B": "To establish an emotional connection with students.",
+                  "C": "To promote her own concept of beauty.",
+                  "D": "To persuade girls to stop dieting."
+                },
+                "answer": "D",
+                "analysis": "推理判断题。短文最后部分讲到,Jody Hubbard提出自尊和她对于美的理念，人的美不仅仅包括体重数字。有时候，她感到她成功地说服一些学生停止节食,其他时候，她感到没能说服她们。由此可知,Jody Hubbard演讲的目的是说服女孩子们停止节食。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文最后部分讲到,Jody Hubbard提出自尊和她对于美的理念，人的美不仅仅包括体重数字。有时候，她感到她成功地说服一些学生停止节食,其他时候，她感到没能说服她们。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "Signs barring cell-phone use are a familiar sight to anyone who has ever sat in a hospital waiting room. But the {{26}} popularity of electronic medical records has forced hospital-based doctors to become {{27}} on computers throughout the day, and desktops-which keep doctors from bedsides-are {{28}} giving way to wireless devices.\n\nAs clerical loads increased, \"something had to {{29}}, and that was always face time with\n\npatients,\" says Dr. Bhakti Patel, a former chief resident in the University of Chicago'S internal-medicine program. In fall 2010, she helped {{30}} a pilot project in Chicago to see if the iPad could improve working conditions and patient care. The experiment was so {{31}} that all internal-medicine residents at the university now get iPads when they begin the program. Johns Hopkins, internal-medicine program adopted the same {{32}} in 2011. Medical schools at Yale and Stanford now have paperless, iPad-based curriculums. \"You'll want an iPad just so you can wear this\"is the slogan for one of the new lab coats {{33}} with large pockets to accommodate tablet computers.\n\nA study of the University of Chicago iPad project found that patients got tests and {{34}} faster if they were cared for by iPad-equipped residents. Many patients also {{35}} a better understanding of the illnesses that landed them in the hospital in the first place.",
+      "passageZh": "任何在医院候诊室等候过的人都很熟悉禁止使用手机的标志。但是随着电子病历越来越普及，医院里的医生不得不整天都依赖电脑，而使医生远离病床的台式电脑正快速地被无线设备替代。\n\n随着文书工作量的不断增加，“总有些事要做出让步，而需要让步的总是与病人面对面的时间，”芝加试点项目，以检验Pad能否改善工作条件和对病人的护理。这个试验如此成功，以至于现在这所大学里所有的内科住院医师在项目之初就能拿到iPad。约翰·霍普金斯大学的内科项目于2011年采取了同样的策略。耶鲁大学和斯坦福大学的医学院现在拥有无纸化的、基于Pad的课程。“为了能穿这件衣服，你也想有一个iPad”是其中一款新实验服的标语，这款实验服的口袋设计得大大的，以便于携带平板电脑。\n\n对芝加哥大学iPad项目的一项研究发现，如果病人被配有iPad的住院医师治疗，他们能更快地接受化验并得到治疗，许多病人也在一开始就对让他们住院的疾病获得了更好的认识。答案详解",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "dependent",
+          "pos": "adj.",
+          "meaning": "依靠的；从属的；取决于…的；n. 依赖他人者；受赡养者"
+        },
+        {
+          "letter": "B",
+          "word": "designed",
+          "pos": "n.",
+          "meaning": "设计；构思；设计图样；装饰图案；打算；v. 设计，构思；计划；制造，意欲"
+        },
+        {
+          "letter": "C",
+          "word": "fast",
+          "pos": "adj.",
+          "meaning": "快速的，迅速的；紧的，稳固的；adv. 迅速地；紧紧地；彻底地；vi. 禁食，斋戒；n. 斋戒；绝食"
+        },
+        {
+          "letter": "D",
+          "word": "flying",
+          "pos": "v.",
+          "meaning": "飞；驾驶飞机；飘扬；vt. 飞行；飞越；使飘扬；n. 飞行；苍蝇；两翼昆虫；adj. 敏捷的"
+        },
+        {
+          "letter": "E",
+          "word": "gained",
+          "pos": "n.",
+          "meaning": "增加；利润；收获；vt. 获得；增加；赚到；vi. 增加；获利"
+        },
+        {
+          "letter": "F",
+          "word": "give",
+          "pos": "v.",
+          "meaning": "给；产生；让步；举办；授予；n. 弹性；弯曲；伸展性；vi. 捐赠；面向；有弹性；气候转暖"
+        },
+        {
+          "letter": "G",
+          "word": "growing",
+          "pos": "v.",
+          "meaning": "发展；生长；渐渐变得…；vt. 使生长；种植；扩展"
+        },
+        {
+          "letter": "H",
+          "word": "launch",
+          "pos": "v.",
+          "meaning": "发射（导弹、火箭等）；发起，发动；使……下水；开始；起飞；n. 发射；发行，投放市场；下水；汽艇"
+        },
+        {
+          "letter": "I",
+          "word": "policy",
+          "pos": "n.",
+          "meaning": "政策，方针；保险单"
+        },
+        {
+          "letter": "J",
+          "word": "prospect",
+          "pos": "n.",
+          "meaning": "前途；预期；景色；vi. 勘探，找矿；vt. 勘探，勘察"
+        },
+        {
+          "letter": "K",
+          "word": "rather",
+          "pos": "adv.",
+          "meaning": "宁可，宁愿；相当；准确地说；或多或少地；conj. 而不是；int. 当然啦（回答问题时用）"
+        },
+        {
+          "letter": "L",
+          "word": "reliable",
+          "pos": "adj.",
+          "meaning": "可靠的；可信赖的；n. 可靠的人"
+        },
+        {
+          "letter": "M",
+          "word": "signal",
+          "pos": "n.",
+          "meaning": "信号；暗号；导火线；vt. 标志；用信号通知；表示；adj. 显著的；作为信号的；vi. 发信号"
+        },
+        {
+          "letter": "N",
+          "word": "successful",
+          "pos": "adj.",
+          "meaning": "成功的；一帆风顺的"
+        },
+        {
+          "letter": "O",
+          "word": "treatments",
+          "pos": "n.",
+          "meaning": "治疗，疗法；处理；对待"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "G",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格位于定冠词the 和名词 popularity之间，因此应填入形容词或分词作修饰语。【语义判断】空格所在部分表示的是电子病历在普及方面的某种趋势变化迫使医生做出了某种改变。在备选形容词中，能修饰趋势变化的形容词只有fast 和growing，其中 fast与 popularity不能搭配，故排除，所以答案为growing，此处意为“越来越普及”。",
+          "analysisStructured": {
+            "conclusion": "选 G (growing · v. 发展；生长；渐渐变得…；vt. 使生长；种植；扩展)：空格所在部分表示的是电子病历在普及方面的某种趋势变化迫使医生做出了某种改变。在备选形容词中，能修饰趋势变化的形容词只有fast 和growing，其中 fast与 popularity不能搭配，故排除，所以答案为growing，此处意为“越来越普及”。",
+            "locate": "空格位于定冠词the 和名词 popularity之间，因此应填入形容词或分词作修饰语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：the + [名词] + and + 名词（冠词 the 后面一定跟名词，并与后面并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "A",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格位于系动词become之后，因此应填入形容词或分词。【语义判断】本句大意是电子病历的某种普及程度迫使医生不得不整天电脑。由常识可知，医生应该是越来越离不开电脑，因此本题答案为dependent。be dependent on sth.意为“依赖某物”。",
+          "analysisStructured": {
+            "conclusion": "选 A (dependent · adj. 依靠的；从属的；取决于…的；n. 依赖他人者；受赡养者)：本句大意是电子病历的某种普及程度迫使医生不得不整天电脑。由常识可知，医生应该是越来越离不开电脑，因此本题答案为dependent。",
+            "locate": "空格位于系动词become之后，因此应填入形容词或分词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：to be + [形容词]（系动词 be 后接形容词；to be exact = 确切地说）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "C",
+          "analysis": "【考点】副词辨析题。【语法判断】空格所在分句主谓宾结构（desk tops are giving way to wireless devices)完整，因此应填入副词修饰谓语动词。【语义判断】空格所在部分指出，台式电脑正被无线设备取代。由第二段可知，很多大学的内科项目都为住院医师提供了Pad，而非传统的台式电脑。由此可知，所填副词应表示被替代的程度或速度。备选副词中，只有fast符合句意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 C (fast · adj. 快速的，迅速的；紧的，稳固的；adv. 迅速地；紧紧地；彻底地；vi. 禁食，斋戒；n. 斋戒；绝食)：空格所在部分指出，台式电脑正被无线设备取代。由第二段可知，很多大学的内科项目都为住院医师提供了Pad，而非传统的台式电脑。",
+            "locate": "空格所在分句主谓宾结构（desk tops are giving way to wireless devices)完整，因此应填入副词修饰谓语动词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 fast）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "F",
+          "analysis": "【考点】动词辨析题。【语法判断】空格位于had to 之后，因此应填入动词原形。【语义判断】空格所在句在讲医生的文书工作和与病人面对面交流的时间之间的关系。由常识可知,医生要做填写病例等文书工作，这些工作的增加会占用做其他事情的时间，因此本题答案为give\"让步”。",
+          "analysisStructured": {
+            "conclusion": "选 F (give · v. 给；产生；让步；举办；授予；n. 弹性；弯曲；伸展性；vi. 捐赠；面向；有弹性；气候转暖)：空格所在句在讲医生的文书工作和与病人面对面交流的时间之间的关系。由常识可知,医生要做填写病例等文书工作，这些工作的增加会占用做其他事情的时间，因此本题答案为give\"让步”。",
+            "locate": "空格位于had to 之后，因此应填入动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：decide to + [动词原形]（看到不定式 to，后面直接填动词原形）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "H",
+          "analysis": "【考点】动词辨析题。【语法判断】空格位于动词helped 后面，因此应填入动词原形。【语义判断】此处指出，她帮助一个试点项目。由此可推断，空格处应填入含有“开展，发起”等含义的动词，因此本题答案为launch。",
+          "analysisStructured": {
+            "conclusion": "选 H (launch · v. 发射（导弹、火箭等）；发起，发动；使……下水；开始；起飞；n. 发射；发行，投放市场；下水；汽艇)：此处指出，她帮助一个试点项目。由此可推断，空格处应填入含有“开展，发起”等含义的动词，因此本题答案为launch。",
+            "locate": "空格位于动词helped 后面，因此应填入动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 launch）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "N",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格位于系动词was和副词so之后，that之前,因此应填入形容词,构成“be so + a．+that\"结构。【语义判断】本句大意为：这个试验如此以至于现在这所大学里所有的内科住院医师在项目之初就能拿到 iPad。The experiment 指前一句中的a pilot project。由常识可知，只有试点成功了才会被推广，因此推断空格处应填入successful。",
+          "analysisStructured": {
+            "conclusion": "选 N (successful · adj. 成功的；一帆风顺的)：本句大意为：这个试验如此以至于现在这所大学里所有的内科住院医师在项目之初就能拿到 iPad。The experiment 指前一句中的a pilot project。",
+            "locate": "空格位于系动词was和副词so之后，that之前,因此应填入形容词,构成“be so + a．+that\"结构。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：to be + [形容词]（系动词 be 后接形容词；to be exact = 确切地说）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "I",
+          "analysis": "【考点】名词辨析题。【语法判断】空格位于定冠词 the 和形容词 same 之后，且本句缺少宾语中心词，因此空格处应填入名词。【语义判断】本句意为：约翰·霍普金斯大学的内科项目于2011年采取了同样的。上句提到,芝加哥大学的内科项目为住院医师提供iPad。本句中的 the same说明约翰·霍普金斯大学也是这样做的，因此空格处应填入含有“做法，策略”含义的名词,因此本题答案为policy。",
+          "analysisStructured": {
+            "conclusion": "选 I (policy · n. 政策，方针；保险单)：本句意为：约翰·霍普金斯大学的内科项目于2011年采取了同样的。上句提到,芝加哥大学的内科项目为住院医师提供iPad。",
+            "locate": "空格位于定冠词 the 和形容词 same 之后，且本句缺少宾语中心词，因此空格处应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：the + [名词] + and + 名词（冠词 the 后面一定跟名词，并与后面并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "B",
+          "analysis": "【考点】动词辨析题。【语法判断】空格位于名词coats 和介词with 之间，应填入形容词或动词的过去分词形式，与with构成后置定语修饰coats。【语义判断】本句意为：“为了能穿这件衣服，你也想有一个iPad”是其中一款新实验服的标语，这款实验服的口袋得大大的，以便于携带平板电脑。由此可知，能携带平板电脑的大口袋是实验服的“设计”特点，因此本题答案为designed。在形容词和动词备选项中，能与with搭配的只有designed，因此可排除其他选项。",
+          "analysisStructured": {
+            "conclusion": "选 B (designed · n. 设计；构思；设计图样；装饰图案；打算；v. 设计，构思；计划；制造，意欲)：本句意为：“为了能穿这件衣服，你也想有一个iPad”是其中一款新实验服的标语，这款实验服的口袋得大大的，以便于携带平板电脑。由此可知，能携带平板电脑的大口袋是实验服的“设计”特点，因此本题答案为designed。",
+            "locate": "空格位于名词coats 和介词with 之间，应填入形容词或动词的过去分词形式，与with构成后置定语修饰coats。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：名词 + [动词-ed 过去分词]（表被动“被挣得的钱”，与后面 adjusted 并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "O",
+          "analysis": "【考点】名词辨析题。【语法判断】空格位于and之后，与tests共同构成got 的宾语,因此应填入名词。【语义判断】此处意为：如果病人被配有iPad的住院医师治疗，他们能更快地接受化验并得到。病人在医院化验后肯定是要得到“治疗”,因此本题答案为 treatments。",
+          "analysisStructured": {
+            "conclusion": "选 O (treatments · n. 治疗，疗法；处理；对待)：此处意为：如果病人被配有iPad的住院医师治疗，他们能更快地接受化验并得到。病人在医院化验后肯定是要得到“治疗”,因此本题答案为 treatments。",
+            "locate": "空格位于and之后，与tests共同构成got 的宾语,因此应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 treatments）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "E",
+          "analysis": "【考点】动词辨析题。【语法判断】分析句子结构可知，本句缺少谓语，因此应填入动词，且该词可以与understanding搭配。【语义判断】由空格前的also判断，该动词应和上句中的动词got在语义上相关，含有“获得，得到”的含义。第三段介绍对芝加哥大学iPad项目研究的结果，且时态为过去时，故空格处应填入动词的过去式形式。备选项中只有gained符合题意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 E (gained · n. 增加；利润；收获；vt. 获得；增加；赚到；vi. 增加；获利)：由空格前的also判断，该动词应和上句中的动词got在语义上相关，含有“获得，得到”的含义。第三段介绍对芝加哥大学iPad项目研究的结果，且时态为过去时，故空格处应填入动词的过去式形式。",
+            "locate": "分析句子结构可知，本句缺少谓语，因此应填入动词，且该词可以与understanding搭配。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 gained）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage With ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked With a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "Ancient Greek Wisdom Inspires Guidelines to Good Life",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "Is it possible to enjoy a peaceful life in a world that is increasingly challenged by threats and uncertainties from wars, terrorism, economic crises and a widespread outbreak of infectious diseases? 四级2016年6月 28 The answer is yes, according to a new book The 10 Golden Rules ： Ancient Wisdom from the Greek Philosophers on Living a Good Life. The book is co-authored by Long Island University5S philosophy professor Michael Soupios and economics professor Panos Mourdoukoutas.",
+          "zh": "在一个越来越遭受战争、恐怖主义、经济危机和广泛爆发的传染病所带来的威胁和不确定性挑战的世界里，还有可能享受和平的生活吗？根据一本名为《十条黄金法则：来自希腊哲学家关于过上美好生活的古代智慧》的新书，答案是肯定的。这本书由长岛大学的哲学教授迈克尔·苏皮尔斯和经济学教授帕诺斯·莫杜库塔斯合著。"
+        },
+        {
+          "label": "B",
+          "en": "The wisdom of the ancient Greek philosophers is timeless, says Soupios. The philosophy professor says it is as relevant today as when it was first written many centuries ago. \"There is no expiration (失效)date on wisdom,\" he says. \"There is no shelf life on intelligence. I think that things have become very gloomy these days, lots of misunderstanding, misleading cues, a lot of what the ancients would have called sophistry (诡辩). The nice thing about ancient philosophy as offered by the Greeks is that they tended to see life clear and whole, in a way that we tend not to see life today.,, Examine your life",
+          "zh": "苏皮尔斯说，古希腊哲学家的智慧永不过时。这位哲学教授说，诞生在很多世纪以前的智慧如今依然有用。“智慧不会有失效日期，”他说。“才智没有保质期。我认为现在事情变得令人十分沮丧，有很多让人误解、误导人的暗示，有很多古代先贤称之为诡辩的东西。希腊人提出的古代哲学的过人之处是他们往往把生活看作清晰和完整的，而如今我们却往往不这样认为。审视自己的生活"
+        },
+        {
+          "label": "C",
+          "en": "Soupios, along with his co-author Panos Mourdoukoutas, developed their 10 golden rules by turning to the men behind that philosophy—Aristotle, Socrates, Epictetus and Pythagoras, among others. The first rule一 examine your life-is the common thread that runs through the entire book. Soupios says that it is based on Plato, s observation that the unexamined life is not worth living. \"The Greeks are always concerned about boxing themselves in, in terms of convictions (信念)，\" he says. \"So take a step back, switch off the automatic pilot and actually stop and reflect about things like our priorities, our values, and our relationships.,, Stop worrying about what you can not control",
+          "zh": "苏皮尔斯和他的合著者帕诺斯·莫杜库塔斯借助古希腊哲学背后的那些人亚里士多德、苏格拉底、爱比克泰德和毕达哥拉斯等，提出了他们的十条黄金法则。第一条法则 ———审视自己的生活是贯穿整本书的主线。苏皮尔斯说，这一法则是基于柏拉图的论述，即“浑浑的生活不值得过”。“希腊人总是担心在信念上困住了自己，”他说。“因此，退后一步，关闭自动导航仪，真正停下来，反思一下诸如我们的当务之急、价值观和人际关系等东西。”不要担心你无法控制的事情"
+        },
+        {
+          "label": "D",
+          "en": "As we begin to examine our life, Soupios says, we come to Rule No. 2： Worry only about things that you can control. \"The individual who promoted this idea was a Stoic philosopher. His name is Epictetus,\" he says. \"And what the Stoics say in general is simply this： There is a larger plan in life. You are not really going to be able to understand all of the dimensions of this plan. You are not going to be able to control the dimensions of this plan.,,",
+          "zh": "苏皮尔斯说，当我们开始审视自己的生活时，我们就要遵循第二条黄金法则：只担心你能控制的事情。“倡导这一观点的人是一位斯多葛学派的哲学家，他的名字是爱比克泰德，”他说。“简单来说，斯多葛学派的观点大体上是:生活中有一个更大的计划。你并不能真正理解这个计划的所有维度。你不能控制这个计划的所有维度。”"
+        },
+        {
+          "label": "E",
+          "en": "So, Soupios explains, it is not worth it to waste our physical, intellectual and spiritual energy worrying about things that are beyond our control. \"I can not control whether or not I wind up getting the disease swine flu, for example,\" he says. \"I mean, there are some cautious steps I can take, but ultimately I can not guarantee myself that. So what Epictetus would say is sitting at home worrying about that would be wrong and wasteful and irrational. You should live your life attempting to identify and control those things which you can genuinely control.\" Seek true pleasure",
+          "zh": "因此，苏皮尔斯解释道，不值得浪费我们的体力、智力和精力来担忧我们无法控制的事情。“比如，我不能控制我最终是否会染上猪流感，”他说。“我的意思是，我可以采取一些谨慎的措施，但是最终我无法给自己保证。因此，爱比克泰德会说，坐在家里担心这个是错误的、浪费时间的、不理智的。你应该尝试确定和控制那些你真正能控制的事情这才是你应该过的生活。”寻找真正的快乐"
+        },
+        {
+          "label": "F",
+          "en": "To have a meaningful, happy life we need friends. But according to Aristotle--a student of Plato and teacher of Alexander the Great-most relationships don, t qualify as true friendships. \"Just because I have a business relationship with an individual and I can profit from that relationship, it does not necessarily mean that this person is my friend,\"Soupios says. \"Real friendship is when two individuals share the same soul. It is a beautiful and uncharacteristically poetic image that Aristotle offers.\"",
+          "zh": "要过上有意义、快乐的生活，我们需要朋友。但是根据柏拉图的学生、亚历山大大帝的老师亚里士多德的观点，大部分人际关系都不能算作真正的友谊。“仅仅因为我和某个人有生意上的往来，我能从这种关系中获利,这不一定就意味着这个人就是我的朋友，”苏皮尔斯说。“真正的友谊是两个人共享相同的灵魂。亚里士多德描绘的是一幅美丽而又异常有诗意的画面。”"
+        },
+        {
+          "label": "G",
+          "en": "In our pursuit of the good life, he says, it is important to seek out true pleasures-advice which was originally offered by Epicurus. But unlike the modern definition of Epicureanism as a life of indulgence (放纵)and luxury, for the ancient Greeks, it meant finding a state of calm, peace and mental ease.",
+          "zh": "他说，在追求美好生活的过程中，寻找真正的快乐是很重要的——这个建议最初是由伊壁鸠鲁提出的。但是，跟现在将伊壁鸠鲁主义定义为放纵和奢侈的生活不同，对古希腊人来说，它意味着寻求平静、平和与精神放松的状态。"
+        },
+        {
+          "label": "H",
+          "en": "\"This was the highest and most desirable form of pleasure and happiness for the ancient Epicureans,\" Soupios says. \"This is something that is very much well worth considering here in the modem era. I do not think that we spend nearly enough time trying to concentrate on achieving a sort of calmness, a sort of contentment in a mental and spiritual way, which was identified by these people as the highest form of happiness and pleasure.,, 四级2016年6月 29 Do good to others",
+          "zh": "“对古代伊壁鸠鲁主义者而言，这就是最高程度的、最值得拥有的快乐和幸福的形式，”苏皮尔斯说。“在如今这个时代，这一点是非常值得思考的。我认为我们没有花足够的时间去尝试专注获得一种心理和精神层面的平和与满足，而这种平和与满足是伊壁鸠鲁主义者认为的最高形式的幸福和快乐。”与人为善"
+        },
+        {
+          "label": "I",
+          "en": "Other golden rules counsel us to master ourselves, to avoid excess and not to be a prosperous (发迹的)fool. There are also rules dealing with interpersonal relationships： Be a responsible human being and do not do evil things to others.",
+          "zh": "其他黄金法则建议我们掌控自己，避免过度，不要做一个发迹的傻瓜。也有处理人际关系的法则：做一个负责任的人，不要对别人做邪恶的事情。"
+        },
+        {
+          "label": "J",
+          "en": "\"This is Hesiod, of course, a younger contemporary poet, we believe, with Homer, w Soupios says. \"Hesiod offers an idea-which you very often find in some of the world, s great religions, in the Judeo-Christian tradition and in Islam and others-that in some sense, when you hurt another human being, you hurt yourself. That damaging other people in your community and in your life, trashing relationships, results in a kind of self-inflicted (自己招致的)spiritual wound.,,",
+          "zh": "“当然，这是赫西俄德的观点，我们认为他是一位与荷马同时代的年轻诗人，”苏皮尔斯说。“赫西俄德提出了这样一个观点——你经常可以在世界上的几大宗教中发现的一个观点，如犹太教与基督教共有的传统、伊斯兰教等——从某种意义上来说，当你伤害另一个人的时候，你也伤害了自己。伤害你所在群体和生活中的其他人，破坏彼此的关系，会自食其果，造成自我的精神伤害。”"
+        },
+        {
+          "label": "K",
+          "en": "Instead, Soupios says, ancient wisdom urges US to do good. Golden Rule No. 10 for a good life is that kindness toward others tends to be rewarded.",
+          "zh": "苏皮尔斯说，相反地，古代智慧强烈要求我们行善。过上美好生活的第十条黄金法则是：对别人的善意往往会得到回报。"
+        },
+        {
+          "label": "L",
+          "en": "\"This is Aesop, the fabulist (寓言家)，the man of these charming little tales, often told in terms of animals and animal relationships,\"he says. \"I think what Aesop was suggesting is that when you offer a good turn to another human being, one can hope that that good deed will come back and sort of pay a profit to you, the doer of the good deed. Even if there is no concrete benefit paid in response to your good deed, at the very least, the doer of the good deed has the opportunity to enjoy a kind of spiritually enlightened moment.,,",
+          "zh": "“这是伊索的观点。伊索是一位寓言家，一位经常从动物和动物关系的角度讲述一些迷人小故事的人，”他说。“我认为伊索暗示的是，当你向他人行善时，可以期望善有善报，并且会给你这个行善的人带来某种好处。即使善举并没有获得具体的好处，行善之人最起码有机会享受精神愉悦的一刻。”"
+        },
+        {
+          "label": "M",
+          "en": "Soupios says following the 10 Golden Rules based on ancient wisdom can guide us to the path of the good life where we stop living as onlookers and become engaged and happier human beings. And that, he notes, is a life worth living.",
+          "zh": "苏皮尔斯说，遵循这十条基于古代智慧的黄金法则，可以弓引导我们走上美好生活的道路，在这条路上，我们不再是旁观者，而是成为身处其中的更加快乐的人。而且他指出，这样的生活才值得过。"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "According to an ancient Greek philosopher, it is impossible for us to understand every aspect of our life.",
+          "answer": "D",
+          "evidenceQuote": "As we begin to examine our life, Soupios says, we come to Rule No. 2： Worry only about things that you can control.",
+          "analysis": "【定位】由题干中的 an ancient Greek philosopher,understand和 every aspect定位到D)段最后三句。【精析】细节归纳题。定位句提到，简单来说，斯多葛学派的观点大体上是：生活中有一个更大的计划。你并不能真正理解这个计划的所有维度。你不能控制这个计划的所有维度。题干中的 every aspect of our life对应定位句中的the dimensions of this plan，故答案为 D）。",
+          "analysisStructured": {
+            "conclusion": "选 D：定位句提到，简单来说，斯多葛学派的观点大体上是：生活中有一个更大的计划。你并不能真正理解这个计划的所有维度。",
+            "locate": "由题干中的 an ancient Greek philosopher,understand和 every aspect定位到D)段最后三句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "the dimensions of this plan",
+                "target": "every aspect of our life",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "Ancient philosophers saw life in a different light from people of today.",
+          "answer": "B",
+          "evidenceQuote": "The nice thing about ancient philosophy as offered by the Greeks is that they tended to see life clear and whole, in a way that we tend not to see life today.,, Examine your life",
+          "analysis": "【定位】由题干中的Ancient philosophers 和 saw life定位到B)段最后一句。【精析】同义转述题。定位句提到，希腊人提出的古代哲学的过人之处是他们往往把生活看作清晰和完整的，而如今的我们却往往不这样认为。换句话说，古希腊哲学家与我们看待生活的角度不同。题干中的 saw life in a different light是对定位句中 in a way that we tend not to see life today的同义转述，故 答案为B)。",
+          "analysisStructured": {
+            "conclusion": "选 B：定位句提到，希腊人提出的古代哲学的过人之处是他们往往把生活看作清晰和完整的，而如今的我们却往往不这样认为。换句话说，古希腊哲学家与我们看待生活的角度不同。",
+            "locate": "由题干中的Ancient philosophers 和 saw life定位到B)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "in a way that we tend not to see life today",
+                "target": "saw life in a different light",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "Not all your business partners are your soul mates.",
+          "answer": "F",
+          "evidenceQuote": "\"Just because I have a business relationship with an individual and I can profit from that relationship, it does not necessarily mean that this person is my friend,\"Soupios says.",
+          "analysis": "【定位】由题干中的 business partners 和 soul mates 定位到 F)段倒数第二、三句。【精析】细节归纳题。定位句指出，仅仅因为和某个人有生意上的往来，并能从这种关系中获利，这不一定就意味着这个人就是朋友，真正的友谊是两个人共享相同的灵魂。题干是对这两句的归纳总结，故 答案为F）。",
+          "analysisStructured": {
+            "conclusion": "选 F：定位句指出，仅仅因为和某个人有生意上的往来，并能从这种关系中获利，这不一定就意味着这个人就是朋友，真正的友谊是两个人共享相同的灵魂。题干是对这两句的归纳总结，故 答案为F）。",
+            "locate": "由题干中的 business partners 和 soul mates 定位到 F)段倒数第二、三句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "We can live a peaceful life despite the various challenges of the modern world.",
+          "answer": "A",
+          "evidenceQuote": "Is it possible to enjoy a peaceful life in a world that is increasingly challenged by threats and uncertainties from wars, terrorism, economic crises and a widespread outbreak of infectious diseases? 四级2016年6月 28 The answer is yes, according to a new book The 10 Golden Rules ： Ancient Wisdom from the Greek Philosophers on Living a Good Life.",
+          "analysis": "【定位】由题干中的a peaceful life 和 challenges定位到A)段前两句。【精析】细节推断题。A)段首句是一个问句:在一个越来越遭受战争、恐怖主义、经济危机和广泛爆发的传染病所带来的威胁和不确定性挑战的世界里，还有可能享受和平的生活吗？第二句给出了答案：答案是肯定的。题干是对这两句的总结推断，故 答案为A）。",
+          "analysisStructured": {
+            "conclusion": "选 A：A)段首句是一个问句:在一个越来越遭受战争、恐怖主义、经济危机和广泛爆发的传染病所带来的威胁和不确定性挑战的世界里，还有可能享受和平的生活吗？第二句给出了答案：答案是肯定的。",
+            "locate": "由题干中的a peaceful life 和 challenges定位到A)段前两句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "The doer of a good deed can feel spiritually rewarded even when they gain no concrete benefits.",
+          "answer": "L",
+          "evidenceQuote": "Even if there is no concrete benefit paid in response to your good deed, at the very least, the doer of the good deed has the opportunity to enjoy a kind of spiritually enlightened moment.,,",
+          "analysis": "【定位】由题干中的 The doer of a good deed,spiritually rewarded 和 concrete benefits 定位到L)段最后一句。【精析】同义转述题。定位句提到，即使善举并没有获得具体的好处，行善之人最起码有机会享受精神愉悦的一刻。题干中的 feel spiritually rewarded 是对定位句中 enjoy a kind of spiritually enlightened moment 的同义转述，题干中的 they gain no concrete benefits 是对定位句中 there is no concrete benefit 的同义转述，故 答案为L）。",
+          "analysisStructured": {
+            "conclusion": "选 L：定位句提到，即使善举并没有获得具体的好处，行善之人最起码有机会享受精神愉悦的一刻。",
+            "locate": "由题干中的 The doer of a good deed,spiritually rewarded 和 concrete benefits 定位到L)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "enjoy a kind of spiritually enlightened moment",
+                "target": "feel spiritually rewarded",
+                "note": "同义替换"
+              },
+              {
+                "source": "there is no concrete benefit",
+                "target": "they gain no concrete benefits",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "How to achieve mental calmness and contentment is well worth our consideration today.",
+          "answer": "H",
+          "evidenceQuote": "I do not think that we spend nearly enough time trying to concentrate on achieving a sort of calmness, a sort of contentment in a mental and spiritual way, which was identified by these people as the highest form of happiness and pleasure.,, 四级2016年6月 29 Do good to others",
+          "analysis": "【定位】由题干中的 mental calmness，contentment和 well worth our consideration 定位到 H）段第二、三句。【精析】细节归纳题。H)段第二句指出，在如今这个时代,这一点是非常值得思考的。该句中,This 指G)段末句中提到的“寻求平静、平和与精神放松的状态”。题干是对定位句的概括归纳,故 答案为H)。",
+          "analysisStructured": {
+            "conclusion": "选 H：H)段第二句指出，在如今这个时代,这一点是非常值得思考的。该句中,This 指G)段末句中提到的“寻求平静、平和与精神放松的状态”。",
+            "locate": "由题干中的 mental calmness，contentment和 well worth our consideration 定位到 H）段第二、三句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "Michael Soupios suggests that we should stop and think carefully about our priorities in life.",
+          "answer": "C",
+          "evidenceQuote": "Soupios says that it is based on Plato, s observation that the unexamined life is not worth living.",
+          "analysis": "【定位】由题干中的 Soupios，stop 和 priorities 定位到 C)段最后一句。【精析】同义转述题。定位句提到，苏皮尔斯认为我们应该退后一步，关闭自动导航仪，真正停下来，反思一下诸如我们的当务之急、价值观和人际关系等东西。题干中的 stop and think 是对定位句中 stop and reflect的同义转述，故答案为 C)。",
+          "analysisStructured": {
+            "conclusion": "选 C：定位句提到，苏皮尔斯认为我们应该退后一步，关闭自动导航仪，真正停下来，反思一下诸如我们的当务之急、价值观和人际关系等东西。题干中的 stop and think 是对定位句中 stop and reflect的同义转述，故答案为 C)。",
+            "locate": "由题干中的 Soupios，stop 和 priorities 定位到 C)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "stop and reflect",
+                "target": "stop and think",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "Ancient philosophers strongly advise that we do good.",
+          "answer": "K",
+          "evidenceQuote": "Instead, Soupios says, ancient wisdom urges US to do good.",
+          "analysis": "【定位】由题干中的Ancient philosophers，strongly 和Do good定位到K)段首句。【精析】同义转述题。定位句提到苏皮尔斯的观点，即古代智慧强烈要求我们行善。题干中的strongly advise与定位句中的 urges意思相近，题干是对定位句的同义转述，故 答案为K）。",
+          "analysisStructured": {
+            "conclusion": "选 K：定位句提到苏皮尔斯的观点，即古代智慧强烈要求我们行善。题干中的strongly advise与定位句中的 urges意思相近，题干是对定位句的同义转述，故 答案为K）。",
+            "locate": "由题干中的Ancient philosophers，strongly 和Do good定位到K)段首句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "The wise teachings of ancient Greek thinkers are timeless, and are applicable to contemporary life.",
+          "answer": "B",
+          "evidenceQuote": "The wisdom of the ancient Greek philosophers is timeless, says Soupios.",
+          "analysis": "【定位】由题干中的timeless，applicable 和contemporary定位到 B)段第一、二句。【精析】同义转述题。定位句提到苏皮尔斯的观点，他指出，古希腊哲学家的智慧永不过时，诞生在很多世纪以前的智慧如今依然有用。题干中的are applicable to contemporary life是对定位句中is as relevant today的同义转述，故 答案为B）。",
+          "analysisStructured": {
+            "conclusion": "选 B：定位句提到苏皮尔斯的观点，他指出，古希腊哲学家的智慧永不过时，诞生在很多世纪以前的智慧如今依然有用。题干中的are applicable to contemporary life是对定位句中is as relevant today的同义转述，故 答案为B）。",
+            "locate": "由题干中的timeless，applicable 和contemporary定位到 B)段第一、二句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "is as relevant today",
+                "target": "are applicable to contemporary life",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "Do harm to others and you do harm to yourself.",
+          "answer": "J",
+          "evidenceQuote": "\"Hesiod offers an idea-which you very often find in some of the world, s great religions, in the Judeo-Christian tradition and in Islam and others-that in some sense, when you hurt another human being, you hurt yourself.",
+          "analysis": "【定位】由题干中的Do harm to others 和 do harm to yourself定位到J)段倒数第二句。【精析】同义转述题。定位句提到，从某种意义上来说，当你伤害另一个人的时候，你也伤害了自己。题干中的harm是对定位句中 hurt 的同义转述，故 答案为J）。",
+          "analysisStructured": {
+            "conclusion": "选 J：定位句提到，从某种意义上来说，当你伤害另一个人的时候，你也伤害了自己。题干中的harm是对定位句中 hurt 的同义转述，故 答案为J）。",
+            "locate": "由题干中的Do harm to others 和 do harm to yourself定位到J)段倒数第二句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "hurt",
+                "target": "harm",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre, Passage One",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "Attitudes toward new technologies often fall along generational lines. That is, generally, younger people tend to outnumber older people on the front end of a technological shift.",
+            "It is not always the case, though. When you look at attitudes toward driverless cars, there doesn, t seem to be a clear generational divide. The public overall is split on whether they, d like to use a driverless car. In a study last year, of all people surveyed, 48 percent said they wanted to ride in one, while 50 percent did not.",
+            "The fact that attitudes toward self-driving cars appear to be so steady across generations suggests how transformative the shift to driverless cars could be. Not everyone wants a driverless car now—and no one can get one yet-but among those who are open to them, every age group is similarly engaged.",
+            "四级2016年6月 30",
+            "Actually, this isn, t surprising. Whereas older generations are sometimes reluctant to adopt new technologies, driverless cars promise real value to these age groups in particular. Older adults, especially those with limited mobility or difficulty driving on their own, are one of the classic usecases for driverless cars.",
+            "This is especially interesting when you consider that younger people are generally more interested in travel-related technologies than older ones.",
+            "When it comes to driverless cars, differences in attitude are more pronounced based on factors not related to age. College graduates, for example, are particularly interested in driverless cars compared with those who have less education： 59 percent of college graduates said they would like to use a driverless car compared with 38 percent of those with a high-school diploma or less.",
+            "Where a person lives matters, too. More people who lived in cities and suburbs said they wanted to try driverless cars than those who lived in rural areas.",
+            "While there, s reason to believe that interest in self-driving cars is going up across the board, a person, s age will have little to do with how self-driving cars can become mainstream. Once driverless cars are actually available for sale, the early adopters will be the people who can afford to buy them."
+          ],
+          "paragraphsZh": [
+            "对新技术的热情通常随着年龄的增长而下降。换句话说，一般情况下，在一项技术革新的前沿，年轻人的数量往往超过年长的人。",
+            "但是事情并不总是这样。在对待无人驾驶汽车的态度上，年龄的差异似乎就没有那么明显。公众在是否愿意使用无人驾驶汽车这件事上存在不同意见。根据去年的一项研究，在所有参与调查的人中，48%的人表示他们愿意乘坐无人驾驶汽车，而50%的人则表示不愿意。",
+            "革命性。现在不是人人都想要无人驾驶汽车——并且还没有人能买到但是在那些对无人驾驶汽车持",
+            "欢迎态度的人中，每个年龄阶段的都有。",
+            "实际上，这并不令人惊。尽管年长的人有时候不愿意接受新技术，无人驾驶汽车却尤其会给这些人带来真正的价值。上了年纪的人，尤其是活动受限制或自己开车有困难的,是无人驾驶汽车典型的用户之一。",
+            "当考虑到年轻人通常比年长的人对与旅行相关的技术更加感兴趣时，这一点尤为有趣。",
+            "一谈到无人驾驶汽车,与年龄无关的因素引起的态度的不同则更加显著。例如：与其他受教育更少的人比起来，大学毕业生对无人驾驶汽车尤为感兴趣：59%的大学毕业生表示愿意使用无人驾驶汽车，相比之下，高中或更低学历的人中只有38%表示愿意使用。",
+            "人们的居住区域也很重要。相比住在农村的人，住在城市或郊区的人更愿意试乘无人驾驶汽车。",
+            "虽然有理由相信对无人驾驶汽车的兴趣在普遍提高，但是一个人的年龄与无人驾驶汽车能否成为主流几乎没有关系。一旦无人驾驶汽车真正开始销售，最早的使用者将是那些买得起的人。答案详解"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What happens when a new technology emerges?",
+              "options": {
+                "A": "It further widens the gap between the old and the young.",
+                "B": "It often leads to innovations in other related fields.",
+                "C": "It contributes greatly to the advance of society as a whole.",
+                "D": "It usually draws different reactions from different age groups."
+              },
+              "answer": "D",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的a new technology定位至文章第一段。【精析】推理判断题。定位段第一句指出，对新技术的热情通常随年龄的增长而下降。第二句对此进行了进一步的解释：年轻人往往比年长的人更愿意接受新技术。由此可知,D)“通常在不同年龄群体中引起不同的反应”符合原文表述，故 答案为D)。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位段第一句指出，对新技术的热情通常随年龄的增长而下降。第二句对此进行了进一步的解释：年轻人往往比年长的人更愿意接受新技术。",
+                "locate": "由题干中的a new technology定位至文章第一段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What does the author say about the driverless car?",
+              "options": {
+                "A": "It does not seem to create a generational divide.",
+                "B": "It will not necessarily reduce road accidents.",
+                "C": "It may start a revolution in the car industry.",
+                "D": "It has given rise to unrealistic expectations."
+              },
+              "answer": "A",
+              "evidencePara": 2,
+              "analysis": "【定位】根据题文同序原则和题干中的the driverless car定位至文章第二段第二句。【精析】细节辨认题。文章第二段开始讨论人们对无人驾驶汽车的态度。定位句指出，在对待无人驾驶汽车的态度上，年龄差异似乎没有那么明显。因此A)“似乎没有造成年龄差异”符合原文表述，而且generational divide是原文中的用词，故本题 答案为A)。",
+              "analysisStructured": {
+                "conclusion": "选 A：文章第二段开始讨论人们对无人驾驶汽车的态度。定位句指出，在对待无人驾驶汽车的态度上，年龄差异似乎没有那么明显。",
+                "locate": "根据题文同序原则和题干中的the driverless car定位至文章第二段第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 48,
+              "stem": "Why does the driverless car appeal to some old people?",
+              "options": {
+                "A": "It saves their energy.",
+                "B": "It helps with their mobility.",
+                "C": "It adds to the safety of their travel.",
+                "D": "It stirs up their interest in life."
+              },
+              "answer": "B",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的 appeal to some old people 定位至文章第四段第三句。【精析】细节辨认题。第四段解释为什么老年人同样对无人驾驶汽车感兴趣：虽然年长的人通常不愿意接受新技术，但是无人驾驶汽车对他们来说可能有真正的价值，尤其是对那些活动受限或自己开车有困难的人。换句话说，无人驾驶汽车可以帮助他们出行。由此可知B)“帮助他们活动”为本题答案。",
+              "analysisStructured": {
+                "conclusion": "选 B：第四段解释为什么老年人同样对无人驾驶汽车感兴趣：虽然年长的人通常不愿意接受新技术，但是无人驾驶汽车对他们来说可能有真正的价值，尤其是对那些活动受限或自己开车有困难的人。换句话说，无人驾驶汽车可以帮助他们出行。",
+                "locate": "由题干中的 appeal to some old people 定位至文章第四段第三句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What is likely to affect one, s attitude toward the driverless car?",
+              "options": {
+                "A": "The location of their residence.",
+                "B": "The field of their special interest.",
+                "C": "The amount of training they received.",
+                "D": "The length of their driving experience."
+              },
+              "answer": "A",
+              "evidencePara": 7,
+              "analysis": "【定位】由题干中的affect one s attitude定位至文章第七段。【精析】细节辨认题。原文第六、七段解释了影响人们对无人驾驶汽车态度的其他因素。第六段提到的因素是受教育程度，第七段提到的因素是人们居住的地方。因此A)“他们的居住地”符合文意，故本题 答案为A)。",
+              "analysisStructured": {
+                "conclusion": "选 A：原文第六、七段解释了影响人们对无人驾驶汽车态度的其他因素。第六段提到的因素是受教育程度，第七段提到的因素是人们居住的地方。",
+                "locate": "由题干中的affect one s attitude定位至文章第七段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 50,
+              "stem": "Who are likely to be the first to buy the driverless car?",
+              "options": {
+                "A": "The seniors.",
+                "B": "The educated.",
+                "C": "The wealthy.",
+                "D": "The tech fans."
+              },
+              "answer": "C",
+              "evidencePara": 9,
+              "analysis": "【定位】由题干中的 the first to buy the driverless car定位至文章最后一段末句。【精析】推理判断题。定位句指出，一且无人驾驶汽车真正开始销售，最早的使用者将是那些买得起的人。C）是对定位句中 the people who can afford to buy them的同义表述，故本题 答案为C)。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句指出，一且无人驾驶汽车真正开始销售，最早的使用者将是那些买得起的人。C）是对定位句中 the people who can afford to buy them的同义表述，故本题 答案为C)。",
+                "locate": "由题干中的 the first to buy the driverless car定位至文章最后一段末句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "In agrarian (农业的)，pre-industrial Europe, \"you'd want to wake up early, start working with the sunrise, have a break to have the largest meal, and then you, d go back to work,\" says Ken Albala, a professor of history at the University of the Pacific. \"Later, at 5 or 6, you'd have a smaller supper.,,",
+            "This comfortable cycle, in which the rhythms of the day helped shape the rhythms of the meals, gave rise to the custom of the large midday meal, eaten with the extended family. \"Meals are the foundation of the family,\" says Carole Counihan, a professor at Millersville University in Pennsylvania, \"so there was a very important interconnection between eating together\" and strengthening family ties.",
+            "四级2016年6月 31",
+            "Since industrialization, maintaining such a slow cultural metabolism has been much harder, with the long midday meal shrinking to whatever could be stuffed into a lunch bucket or bought at a food stand. Certainly, there were benefits. Modern techniques for producing and shipping food led to greater variety and quantity, including a tremendous increase in the amount of animal protein and dairy products available, making us more vigorous than our ancestors.",
+            "Yet plenty has been lost too, even in cultures that still live to eat. Take Italy. It, s no secret that the Mediterranean diet is healthy, but it was also a joy to prepare and eat. Italians, says Counihan, traditionally began the day with a small meal. The big meal came at around 1 p.m. In between the midday meal and a late, smaller dinner came a small snack. Today, when time zones have less and less meaning, there is little tolerance for offices, closing for lunch, and worsening traffic in cities means workers can, t make it home and back fast enough anyway. So the formerly small supper after sundown becomes the big meal of the day, the only one at which the family has a chance to get together. \"The evening meal carries the full burden that used to be spread over two meals,\"says Counihan."
+          ],
+          "paragraphsZh": [
+            "在农业的、工业化之前的欧洲，“你早晨会起得很早，太阳一升起就开始工作，休息一下吃最丰盛的一顿饭，然后回去接着工作，”太平洋大学历史学教授肯·阿巴拉说。“之后五六点钟的时候，你再吃一顿简单点的晚餐。",
+            "”在这种舒适的循环中，一天的节奏有助于形成用餐的节奏，让人们养成了与大家庭共同吃丰盛的午餐的习惯。“饭食是家庭的基础，”宾夕法尼亚州米勒斯维尔大学的卡罗尔·库尼汉教授说，“所以共同用餐和加强家庭关系之间有很重要的关联。",
+            "”自从工业化以来，维持这样缓慢的文化新陈代谢变得愈加困难，原来占时较长的午饭现在缩减为随便塞进午餐盒里点东西或者随便在小吃摊买点东西。",
+            "当然，这样也有好处。生产和运输食品的现代工艺增加了食品的种类和数量，包括可获得的动物蛋白和奶制品数量的激增，让我们比我们的祖先更加有活力。",
+            "然而我们也失去了很多,甚至在以食为天的文化中也是如此。以意大利为例。地中海的饮食很健康，这不是秘密，但是在过去准备和食用也是一件乐事。库尼汉说，传统上来讲，意大利人早餐吃得很简单，下午一点左右吃大餐，在午餐和之后较简单的晚餐之间有一顿小点心。现在，时区的影响越来越不明显，人们不能容忍公司为了吃午餐关门停业，城市里不断恶化的交通意味着工作者无法赶回家并快速地赶回来。因此，以前日落后简单的晚餐变成了一天中的大餐，只有这时一家人才有机会聚在一起。库尼汉说，“晚餐完全担负起了原来分担在两顿饭之上的重担。”答案详解"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What do we learn from the passage about people in pre-industrial Europe?",
+              "options": {
+                "A": "They had to work from early morning till late at night.",
+                "B": "They were so busy working that they only ate simple meals.",
+                "C": "Their daily routine followed the rhythm of the natural cycle.",
+                "D": "rΓheir life was much more comfortable than that of today."
+              },
+              "answer": "C",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的pre-industrial Europe定位到第一段第一句。【精析】推理判断题。第一段介绍了工业化之前欧洲人的生活方式：日出而作，中午休息吃一顿丰盛的午餐，五六点钟吃一顿简单点的晚餐。第二段首句接着指出,在这种舒适的循环中，一天的节奏有助于形成用餐的节奏。由此可以推断，工业化之前欧洲人每日的习惯遵循自然循环的节奏，所以 答案为C)。",
+              "analysisStructured": {
+                "conclusion": "选 C：第一段介绍了工业化之前欧洲人的生活方式：日出而作，中午休息吃一顿丰盛的午餐，五六点钟吃一顿简单点的晚餐。第二段首句接着指出,在这种舒适的循环中，一天的节奏有助于形成用餐的节奏。",
+                "locate": "由题干中的pre-industrial Europe定位到第一段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What does Professor Carole Counihan say about pre-industrial European families eating meals together?",
+              "options": {
+                "A": "It was helpful to maintaining a nation, s tradition.",
+                "B": "It brought family members closer to each other.",
+                "C": "It was characteristic of the agrarian culture.",
+                "D": "It enabled families to save a lot of money."
+              },
+              "answer": "B",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的Professor Carole Counihan和eating meals together 定位到第二段第二句。【精析】推理判断题。定位句提到，卡罗尔·库尼汉教授认为，饭食是家庭的基础，所以共同用餐与加强家庭关系之间有很重要的关联。由此可以推断，卡罗尔·库尼汉教授认为共同用餐可以使家庭成员之间关系更加亲密，故本题 答案为B）。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句提到，卡罗尔·库尼汉教授认为，饭食是家庭的基础，所以共同用餐与加强家庭关系之间有很重要的关联。由此可以推断，卡罗尔·库尼汉教授认为共同用餐可以使家庭成员之间关系更加亲密，故本题 答案为B）。",
+                "locate": "由题干中的Professor Carole Counihan和eating meals together 定位到第二段第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What does \"cultural metabolism\"(Line 1, Para. 3) refer to?",
+              "options": {
+                "A": "Evolutionary adaptation.",
+                "B": "Changes in lifestyle.",
+                "C": "Social progress.",
+                "D": "Pace of life."
+              },
+              "answer": "D",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的“cultural metabolism”（Line1，Para.3)定位到第三段第一句。【精析】推理判断题。“cultural metabolism”本意是“文化新陈代谢”。根据上下文语境可知，such a slow cultural metabolism 指的是第二段提到的工业化之前欧洲人缓慢的生活节奏，因此D)“生活节奏”为本题答案。",
+              "analysisStructured": {
+                "conclusion": "选 D：“cultural metabolism”本意是“文化新陈代谢”。根据上下文语境可知，such a slow cultural metabolism 指的是第二段提到的工业化之前欧洲人缓慢的生活节奏，因此D)“生活节奏”为本题答案。",
+                "locate": "由题干中的“cultural metabolism”（Line1，Para.3)定位到第三段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What does the author think of the food people eat today?",
+              "options": {
+                "A": "Its quality is usually guaranteed.",
+                "B": "It is varied, abundant and nutritious.",
+                "C": "It is more costly than what our ancestors ate.",
+                "D": "Its production depends too much on technology."
+              },
+              "answer": "B",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的 the food people eat today定位到第三段第三句。【精析】推理判断题。定位句提到，工业化为人们的食物带来的好处包括生产和运输食品的工艺使食物种类增多，数量增加，包括动物蛋白和奶制品数量的激增，使我们比祖先更有活力。由此可知，B)“食品多样化、丰富、有营养”是对定位句的总结，故本题 答案为B)。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句提到，工业化为人们的食物带来的好处包括生产和运输食品的工艺使食物种类增多，数量增加，包括动物蛋白和奶制品数量的激增，使我们比祖先更有活力。由此可知，B)“食品多样化、丰富、有营养”是对定位句的总结，故本题 答案为B)。",
+                "locate": "由题干中的 the food people eat today定位到第三段第三句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What does the author say about Italians of the old days?",
+              "options": {
+                "A": "They enjoyed cooking as well as eating.",
+                "B": "They ate a big dinner late in the evening.",
+                "C": "They ate three meals regularly every day.",
+                "D": "They were expert at cooking meals."
+              },
+              "answer": "A",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的Italians of the old days 定位到第四段第二、三句。【精析】细节辨辨认题。原文第四段以意大利为例介绍工业化给饮食带来的不好的影响。由定位句可知，众所周知，地中海的饮食很健康，但是在过去准备和食用也是一件乐事。A）“他们既享受做饭也享受吃饭”是对第四段第三句的同义转述，故本题 答案为A）。",
+              "analysisStructured": {
+                "conclusion": "选 A：细节辨辨认题。原文第四段以意大利为例介绍工业化给饮食带来的不好的影响。",
+                "locate": "由题干中的Italians of the old days 定位到第四段第二、三句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 80 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "在山东省潍坊市，风筝不仅仅是玩具，而且还是这座城市文化的标志。潍坊以“风筝之都”而闻名，已有将近2,400年放飞风筝的历史。传说中国古代哲学家墨子用了三年时间在潍坊制作了世界上首个风筝,但放飞的第一天风筝就坠落并摔坏了。也有人相信风筝是中国古代木匠鲁班发明的。据说他的风筝用木头和竹子制作，飞了三天后才落地。四级2016年6月 32",
+    "referenceEn": "In Weifang, Shandong symbol of thiscity. symbolize the culture of this city. history of nearly 2,400 Being famous as \"the capital of kites\", Weifang has a history of nearly 2,400 philosopherspent t three that the kite was invented and bamboo， had been invented。 flying for three days before",
+    "keyPhrases": [
+      "被用作 beusedfor",
+      "娱乐，消遣 entertainment",
+      "主办国际风筝节 host an international kite festival",
+      "飞行高度为 fly at an altitude of",
+      "庆祝 celebrate",
+      "传统 tradition",
+      "一个菱形的风筝 a diamond-shaped kite"
+    ],
+    "analysis": "1．翻译第一句时，“不仅仅·...…而且·…....”可以用 not only.·.but also.·.结构。“这Province, kites are not only 座城市文化的标志”中的“标志”既可以译为名词 symbol，将此处处理为thetoys, but also the cultural cultural symbol of this city，也可以译为动词 symbolize，将此处处理为Weifang is famous as “\"the 2．第二句有两种翻译方式。一种是将“潍坊已有将近2,400年放飞风筝的历capital of kites\", with a 史”处理为句子主干，把“以风筝之都'而闻名”翻译为非谓语结构，整句可译为years inflying kites. years in flying kites.另一种译法是将“潍坊以‘风筝之都’而闻名”作为句子主Legend has it that Mozi- 干,把“已有将近2，400年放飞风筝的历史”翻译为with引导的短语作后置定years making the first kite according to legend,也可以译为 legend has it that。“中国古代哲学家墨子”如of the world right in 果译为 the ancient Chinese philosopher Mozi，主语则显得有些长，可以将 theWeifang, but the kite fell ancient Chinese philosopher放在破折号之间，作 Mozi的同位语。“在潍坊”如and broke on its first day of 果直译为 In Weifang，则体现不出潍坊的重要性，可加上副词right\"正好，恰好”，flying. It is also believed 强调墨子恰恰是在潍坊制作出了世界上第一个风筝，而不是在其他地方。by the ancient Chinese 态,也可以用主动语态 the ancient Chinese carpenter Luban invented the kite,carpenter Luban. It is said 还可以采用强调句型 it was the ancient Chinese carpenter Luban who invented that his kite, made of wood the kite 或 it was by the ancient Chinese carpenter Luban that the kite was5.最后一句需注意“飞了三天后才落地”的翻译。“飞了三天”强调鲁班制作的风falling on the ground. 筝飞行时间长，可将“才落地”作为句子状语，译为before falling on the ground。"
+  }
+}

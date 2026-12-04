@@ -1,0 +1,1641 @@
+{
+  "id": "2020-12-set2",
+  "title": "2020年12月英语四级真题（第2套）",
+  "year": 2020,
+  "month": 12,
+  "set": 2,
+  "audioPath": "audio/2020-12-set2.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to write an essay on the topic Changes in the way of Transportation. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "The Changes in the Way As the Internet is developing transportation keeps changing on transportation emerge abundantly, that people􀆳s lifestyle has been The changes in the way of as follows. First of all, the \"tickets\". We can take the bus QR code or simply swiping our more, transportation apps consumers great convenience in have made it possible for people trouble of waiting in a line for not least, shared bicycles are which are not only environment-friendly a short distance, but also people to take some exercise in From my perspective, the transportation bring us great that there will be more striking (1) …has gained/enjoyed (2) High-speed rail develops widespread adj. 广泛的 popularity. rapidly and an increasing number of air routes are opened, which\n\ngreatly improves our travel modes. (3) I am certain that…",
+    "sampleTranslation": "",
+    "scoringPoints": [
+      "这篇作文要求考生以“交通方式的变化”为题进行讨论。",
+      "第一段:描述现象并引出话题:交通方式发生了很多变化,改变了人们的生活方式。",
+      "第二段:列举具体的变化:①用手机可以乘车;②滴滴等打车软件为人们叫车提供了便利;③共享",
+      "自行车的出现既方便又环保,还可以使身体得到锻炼。",
+      "第三段:总结全文:交通方式的变化方便了我们的生活,相信日后的发展还将带来更多福祉。"
+    ],
+    "usefulExpressions": []
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              138.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A waiter has returned a check lost it. The waiter found a bank restaurant. He ran outside but the shock. After an unsuccessful search, The \"relieved\" customer was reunited her apartment sale, already planned for tip the waiter after her meal. She declined. The waiter, who􀆳s working apology and gratitude and said he was",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "",
+                "options": {
+                  "A": "He wanted to buy a home.",
+                  "B": "He suffered from a shock.",
+                  "C": "He lost a huge sum of money.",
+                  "D": "He did an unusual good deed."
+                },
+                "answer": "D",
+                "analysis": "What does the news report say about a) He wanted to buy a home.B) He suffered from a shock.C) He lost a huge sum of money.D) He did an unusual good deed.CBCDB 11~15 : DACDABCACBworth nearly $424,000 to the retired social worker who envelope while cleaning off a table last Saturday at a customer was gone. He opened the envelope and got athe restaurant􀆳s owner called the Daily News for help.with her check on Wednesday. It contained money froma down payment on a new home. The customer did nottried to give him money later on, but he graciously his way through school, did accept the customer􀆳shappy to have helped her.The waiter? 新闻报道了这个服务员的什么情况?A) 他想买一套房子。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 他受到了惊吓。C) 他损失了一大笔钱。D) 他做了一件不寻常的好事。解析:新闻开篇指出这名服务员所做的事情,即他将一张面值四十多万美元的支票还给了失主———一位退休的社工。可知,这位服务员做了一件不寻常的好事。故答案选D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：What does the news report say about a) He wanted to buy a home.B) He suffered from a shock.C) He lost a huge sum of money.D) He did an unusual good deed.CBCDB 11~15 : DACDABCACBworth nearly $424,000 to the retired social worker who envelope while cleaning off a table last Saturday at a customer was gone. He opened the envelope and got athe restaurant􀆳s owner called the Daily News for help.with her check on Wednesday. It contained money froma down payment on a new home. The customer did nottried to give him money later on, but he graciously his way through school, did accept the customer􀆳shappy to have helped her.The waiter? 新闻报道了这个服务员的什么情况?A) 他想买一套房子。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "",
+                "options": {
+                  "A": "Invite the waiter to a fancy dinner.",
+                  "B": "Tell her story to the Daily News.",
+                  "C": "Give some money to the waiter.",
+                  "D": "Pay the waiter's school tuition."
+                },
+                "answer": "C",
+                "analysis": "What did the customer try to do when check back?A) Invite the waiter to a fancy dinner.B) Tell her story to the Daily News.C) Give some money to the waiter.D) Pay the waiter􀆳s school tuition.she her 当顾客拿回支票后,她试图做什么?gotA) 邀请服务员去吃一顿丰盛的晚餐。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋B) 把她的故事告诉《每日新闻》。C) 给服务员一些钱。D) 支付服务员的学费。解析:新闻中提到,那位丢失支票的顾客想给服务员一笔钱,但服务员婉言谢绝了。故答案选C)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：What did the customer try to do when check back?A) Invite the waiter to a fancy dinner.B) Tell her story to the Daily News.C) Give some money to the waiter.D) Pay the waiter􀆳s school tuition.she her 当顾客拿回支票后,她试图做什么?gotA) 邀请服务员去吃一顿丰盛的晚餐。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              138.3,
+              258.2
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "The village of Maref in Alaska voted move is due to global warming and rising sea took part in the town hall meeting. They on Sarichef Island, near the Arctic Circle. on Tuesday to move to the state􀆳s mainland. The levels. Most of the village􀆳s registered voters decided in a vote of to to move from their land Maref Council Secretary Donna Barr said the vote was largely symbolic. It will be costly estimated the cost at $180 million. don􀆳t see the move happening in our residents have seen warming temperatures resulted in houses falling into the water. due to climate change, the Government",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3,
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "",
+                "options": {
+                  "A": "Whether or not to move to the state's mainland.",
+                  "B": "How to keep the village from sinking into the sea.",
+                  "C": "Where to get the funds for rebuilding their village.",
+                  "D": "What to do about the rising level of the seawater."
+                },
+                "answer": "A",
+                "analysis": "What is Maref􀆳s vote on TuesdayA) Whether or not to move to theB) How to keep the village from sinkingC) Where to get the funds for rebuildingD) What to do about the rising level financially to the community. “About 15 years ago, theyI would figure it􀆳s much higher now,” Barr said. “We lifetime because of the funding.” The village􀆳s roughly 650melt sea ice and permanently frozen land. This hasAt least 31 village s in Alaska face “immediate threats”Accountability Office reported in 2009.about? 周二在马廖夫村的投票是关于什么的?state􀆳s mainland. A) 是否该搬到本州的内陆去。into the sea. 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 如何防止村庄沉入大海。their C) 到哪里去筹集重建村庄的资金。village.of the seawater. D) 如何应对海水水位的不断上升。解析:新闻开篇提到,马廖夫村的村民周二投票是为了决定是否搬往该州的内陆地区。故答案选A)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：What is Maref􀆳s vote on TuesdayA) Whether or not to move to theB) How to keep the village from sinkingC) Where to get the funds for rebuildingD) What to do about the rising level financially to the community. “About 15 years ago, theyI would figure it􀆳s much higher now,” Barr said. “We lifetime because of the funding.” The village􀆳s roughly 650melt sea ice and permanently frozen land. This hasAt least 31 village s in Alaska face “immediate threats”Accountability Office reported in 2009.about? 周二在马廖夫村的投票是关于什么的?state􀆳s mainland. A) 是否该搬到本州的内陆去。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "",
+                "options": {
+                  "A": "It takes too long a time.",
+                  "B": "It costs too much money.",
+                  "C": "It has to wait for the state's final approval.",
+                  "D": "It faces strong opposition from many villagers."
+                },
+                "answer": "B",
+                "analysis": "Why did Donna Barr say they carried out any time soon?A) It takes too long a time.B) It costs too much money.C) It has to wait for the state􀆳sD) It faces strong opposition解析:新闻中提到,Donnawouldn􀆳t see the plan 为什么Donna Barr说他们短期内不会看到该计划的实施?A) 它耗时太长。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋B) 它耗资太多。final C) 它必须等待州政府的最终批准。approval.from D) 它面临着许多村民的强烈反对。many villagers.Barr说这次投票基本上是象征性的,此举会对社区造成经济损失。15年前,预计搬迁成本是1.8亿美元,现如今的费用只会更高。Barr认为,由于资金问题, 这一项目恐怕难以实施。故答案选B)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：Why did Donna Barr say they carried out any time soon?A) It takes too long a time.B) It costs too much money.C) It has to wait for the state􀆳sD) It faces strong opposition解析:新闻中提到,Donnawouldn􀆳t see the plan 为什么Donna Barr说他们短期内不会看到该计划的实施?A) 它耗时太长。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              258.2,
+              407.6
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A man in Halifax, Canada, wanted holding the door open for them. The social expressed gratitude. \"I didn􀆳t think we were pleasantly surprised because it went beyond with us,\" said Steve Foran, CEO of Gratitude from grateful people come good things,\" he people is opening doors and so we went to six experiment, Foran􀆳s team went to a shopping shop. The door was held for 15 to 20 people didn􀆳t say thank you. We􀆳re not here to judge or you. I suspect out of the 100 people, day, but grateful people make people grateful,\"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What is the purpose of the social experiment?",
+                "options": {
+                  "A": "To investigate whether people are grateful for help.",
+                  "B": "To see whether people hold doors open for strangers.",
+                  "C": "To explore ways of inducing gratitude in people.",
+                  "D": "To find out how people express gratitude."
+                },
+                "answer": "A",
+                "analysis": "A) To investigate whether people are grateful to find out if people were thankful for someone experiment showed that 99 out of 100 people going to get 99. I don􀆳t know why, but I wasjust ‘thank you.’ People got into conversations at Work. “What we know from research is thatsaid. [6]“A simple way to induce gratitude in places and opened the doors for people.” For the Center, a mall, two office buildings, and a coffeeat a time at each location. “We did have one thatthem because on any given day, that could be methere were probably a bunch of them having a badsaid Foran.这项社会实验的目的是什么?􀪋􀪋􀪋􀪋for A) 研究人们是否会对帮助心存感激。help.2020-12四级试题(第2套) · ·B) To see whether people holdC) To explore ways of inducingD) To find out how people doors for B) 看看人们是否会为陌生人开门。open strangers.in 􀪋􀪋􀪋􀪋􀪋􀪋 C) 探索激发人们感恩之情的方法。gratitude people.D) 探究人们如何表达感激。express gratitude.解析:新闻开篇提到,加拿大哈利法克斯的一位男士想要弄清楚人们是否会对那些帮他们开门的人表达感谢。故答案选A)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：A) To investigate whether people are grateful to find out if people were thankful for someone experiment showed that 99 out of 100 people going to get 99. I don􀆳t know why, but I wasjust ‘thank you.’ People got into conversations at Work. “What we know from research is thatsaid. [6]“A simple way to induce gratitude in places and opened the doors for people.” For the Center, a mall, two office buildings, and a coffeeat a time at each location. “We did have one thatthem because on any given day, that could be methere were probably a bunch of them having a badsaid Foran.这项社会实验的目的是什么?􀪋􀪋􀪋􀪋for A) 研究人们是否会对帮助心存感激。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "",
+                "options": {
+                  "A": "They induced strangers to talk with them.",
+                  "B": "They helped 15 to 20 people in a bad mood.",
+                  "C": "They held doors open for people at various places.",
+                  "D": "They interviewed people who didn't say thank you."
+                },
+                "answer": "C",
+                "analysis": "What did Steve Foran and his experiment?A) They induced strangers to talkB) They helped 15 to 20 people inC) They held doors open for peopleD) They interviewed people who didn􀆳tteam do in the Steve Foran和他的团队在实验中做了什么?with them. A) 他们诱导陌生人与他们交谈。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋a bad mood. B) 他们帮助了15至20个心情不好的人。at various C) 他们在不同的地方为人们开门。places.thank D) 他们采访了那些不说谢谢的人。say you.解析:新闻中提到,人心存感激的一个方法就是帮他们敞开方便之门,在实验中Foran的团队去了几个不同的地方,分别是一个购物中心、一个大型商场、两栋办公楼和一家咖啡馆。故答案选C)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：What did Steve Foran and his experiment?A) They induced strangers to talkB) They helped 15 to 20 people inC) They held doors open for peopleD) They interviewed people who didn􀆳tteam do in the Steve Foran和他的团队在实验中做了什么?with them. A) 他们诱导陌生人与他们交谈。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "",
+                "options": {
+                  "A": "People can be educated to be grateful.",
+                  "B": "Most people express gratitude for help.",
+                  "C": "Most people have bad days now and then.",
+                  "D": "People are ungrateful when in a bad mood."
+                },
+                "answer": "B",
+                "analysis": "What do we learn from the newsA) People can be educated to beB) Most people express gratitudeC) Most people have bad daysD) People are ungrateful when解析:新闻中提到,实验发现,99%对帮助表达感谢。故答案选B)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：What do we learn from the newsA) People can be educated to beB) Most people express gratitudeC) Most people have bad daysD) People are ungrateful when解析:新闻中提到,实验发现,99%对帮助表达感谢。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversations and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              407.6,
+              630.1
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Rays Solar. Lisa􀆳s speaking.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Hi, my name is Winston.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Yes. What would you like to",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Well. My neighbor installed He tells me it has saved him",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well. I􀆳m not familiar with definitely possible. I can tell roof with 50 square meters of a family of four around $300",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "OK. That sounds about right neighbor􀆳s is bigger. I􀆳m not large family of six.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Are you interested in installing",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Yes, I􀆳m considering it.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "If you wish to come into our grateful. help. in a bad mood. D) 人在心情不好时不懂感恩。 How can I help? I wish to enquire about solar panel installations. know? panels on his roof about a year ago in order to power his hot water. over $500 thus far. Does that sound about right to you? your neighbor or his particular setup, but that amount is you that the average four-bedroom house may typically have a surface area. Four panels on one side of that roof could save a year. then. My house is about the size you described, but my sure how many panels he has up there, but he does have a some solar panels on your roof, sir? office, we could show you the different solutions we offer.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "OK. I might do that. But approximately how much a typical",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Prices do vary depending on different But you know a typical household",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "OK. I see. Thank you.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "",
+                "options": {
+                  "A": "To order a solar panel installation.",
+                  "B": "To report a serious leak in his roof.",
+                  "C": "To enquire about solar panel installations.",
+                  "D": "To complain about the faulty solar panels."
+                },
+                "answer": "C",
+                "analysis": "What is the man􀆳s purpose forA) To order a solar panel installation.B) To report a serious leak in hisC) To enquire about solar panelD) To complain about the faulty just quickly, if you don􀆳t mind, could you tell me installation costs, like, say, four panels?factors, but as a rough estimate, it􀆳s around $2,000. [11]will make back that initial investment in about five years.the woman? 男士给女士打电话的目的是什么?callingA) 为了订购安装太阳能电池板。roof. B) 为了报告他的屋顶严重漏水。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋installations. C) 为了咨询有关太阳能电池板的安装问题。solar D) 为了投诉有故障的太阳能电池板。panels.解析:对话中男士说明了自己打电话的原因,即想要咨询一下太阳能电池板安装的相关信息。故答案选C)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：What is the man􀆳s purpose forA) To order a solar panel installation.B) To report a serious leak in hisC) To enquire about solar panelD) To complain about the faulty just quickly, if you don􀆳t mind, could you tell me installation costs, like, say, four panels?factors, but as a rough estimate, it􀆳s around $2,000. [11]will make back that initial investment in about five years.the woman? 男士给女士打电话的目的是什么?callingA) 为了订购安装太阳能电池板。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "",
+                "options": {
+                  "A": "He plans to install solar panels.",
+                  "B": ") He owns a four-bedroom house.",
+                  "C": "He saves $300 a year.",
+                  "D": "He has a large family."
+                },
+                "answer": "D",
+                "analysis": "What do we learn about the man􀆳s neighborthe conversation?A) He plans to install solar panels.B) He owns a four-bedroom house.C) He saves $300 a year.D) He has a large family.解析:对话中,男士提到他的邻居家有六口人。故答案选D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：What do we learn about the man􀆳s neighborthe conversation?A) He plans to install solar panels.B) He owns a four-bedroom house.C) He saves $300 a year.D) He has a large family.解析:对话中,男士提到他的邻居家有六口人。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "",
+                "options": {
+                  "A": "The service of the solar panel company.",
+                  "B": "The cost of a solar panel installation.",
+                  "C": "The maintenance of the solar panels.",
+                  "D": "The quality of the solar panels."
+                },
+                "answer": "B",
+                "analysis": "What is one of the man􀆳s chief concerns?A) The service of the solar panel company.B) The cost of a solar panel installation.C) The maintenance of the solar panels.D) The quality of the solar panels.from 从对话中我们能了解到男子邻居的什么情况?A) 他计划安装太阳能电池板。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋B) 他有一栋四居室的房子。C) 他每年节省300美元。D) 他有一个大家庭。男士主要关心的一个问题是什么?A) 太阳能电池板公司的服务。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 安装太阳能电池板的花费。C) 太阳能电池板的维护。D) 太阳能电池板的质量。解析:对话中男士提到的第一个问题是他的邻居因为安装了太阳能电池板每年节省了500美元,他想知道是否真能省出这些钱;结尾处他又再次询问一套常见的太阳能电池板装置大概要花多少钱。可知,男士对于太阳能电池板装置的费用以及每年能够节省的钱特别关心。故答案选B)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：What is one of the man􀆳s chief concerns?A) The service of the solar panel company.B) The cost of a solar panel installation.C) The maintenance of the solar panels.D) The quality of the solar panels.from 从对话中我们能了解到男子邻居的什么情况?A) 他计划安装太阳能电池板。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "",
+                "options": {
+                  "A": "One year and a half.",
+                  "B": "Less than four years.",
+                  "C": "Roughly six years.",
+                  "D": "About five years."
+                },
+                "answer": "D",
+                "analysis": "How long will it take a typical back the initial investment?A) One year and a half.B) Less than four years.C) Roughly six years.D) About five years.household to make 一个普通的家庭需要多长时间才能收回最初的投资?A) 一年半。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋B) 不到四年。C) 大约六年。D) 大约五年。解析:女士说,普通家庭差不多五年就能收回最初的投资。故答案选D)项。2020-12四级试题(第2套) · ·",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：How long will it take a typical back the initial investment?A) One year and a half.B) Less than four years.C) Roughly six years.D) About five years.household to make 一个普通的家庭需要多长时间才能收回最初的投资?A) 一年半。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              630.1,
+              806.7
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Good afternoon. Sorry to have",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Oh, no problem. I􀆳m could tell me what deals you",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Sure. Are you only looking for",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "When you say \"everything,\"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Well, a package holiday would places of interest and transport",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Yeah, that sounds pretty good. everything taken care of. So,",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "All sorts, really. How long do",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Two weeks around Christmas",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Okay, let me check that for you. Sydney and five nights in Melbourne, of trips to other places nearby. you could go for a drive down the could go on a tour of the places",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "That sounds great. It􀆳s good",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "",
+                "options": {
+                  "A": "At a travel agency.",
+                  "B": "At an Australian airport.",
+                  "C": "At an airline transfer service.",
+                  "D": "At a local transportation authority."
+                },
+                "answer": "A",
+                "analysis": "Where is the conversation taking a) At a travel agency.B) At an Australian airport.C) At an airline transfer service.D) At a local transportation kept you waiting. How can I help you?interested in booking a holiday to Australia and wonder if youhave.flights or a package holiday with everything included?what do you mean?include your flights, hotels, meals, day trips to different to and from the airport.[13]I􀆳m going with my family, so it would be nice to havewhat sort of deals do you have for package holidays then?you want to go for and what dates?time would be great.Here􀆳s one, 14 nights in south eastern Australia. Five nights inand then for the other four nights you can choose from a listYou could visit Canberra, for example, or the Blue Mountains, orGreat Ocean Road. Also, if you􀆳re interested in wine, youwhere they grow grapes and make wine.we can choose some activities ourselves.place? 对话发生在哪里?A) 在旅行社。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 在澳大利亚机场。C) 在航空公司转机服务处。D) 在当地的交通部门。authority.解析:对话开篇处女士说,她想要预订去澳大利亚旅行的度假服务,想知道男士这里有哪些合适的项目。可知,女士是前来咨询的顾客,而男士负责提供旅行服务。因此对话最有可能发生在旅行社。故答案选A)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：Where is the conversation taking a) At a travel agency.B) At an Australian airport.C) At an airline transfer service.D) At a local transportation kept you waiting. How can I help you?interested in booking a holiday to Australia and wonder if youhave.flights or a package holiday with everything included?what do you mean?include your flights, hotels, meals, day trips to different to and from the airport.[13]I􀆳m going with my family, so it would be nice to havewhat sort of deals do you have for package holidays then?you want to go for and what dates?time would be great.Here􀆳s one, 14 nights in south eastern Australia. Five nights inand then for the other four nights you can choose from a listYou could visit Canberra, for example, or the Blue Mountains, orGreat Ocean Road. Also, if you􀆳re interested in wine, youwhere they grow grapes and make wine.we can choose some activities ourselves.place? 对话发生在哪里?A) 在旅行社。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "",
+                "options": {
+                  "A": "She would be able to visit more scenic spots.",
+                  "B": "She wanted to save as much money as possible.",
+                  "C": "She would like to have everything taken care of.",
+                  "D": "She wanted to spend more time with her family."
+                },
+                "answer": "C",
+                "analysis": "Why is the woman interested A) She would be able to visitB) She wanted to save as muchC) She would like to haveD) She wanted to spend morein holidays? 女士为什么对度假套餐感兴趣?packagemore scenic A) 她将能够参观更多的景点。spots.as 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 她想尽可能多地省钱。money possible.taken care of. C) 她想让一切都安排妥当。everything time with her D) 她想花更多时间和家人在一起。family.解析:对话中当女士从男士那里了解到有度假套餐服务时,她非常高兴,因为她是和家人一起出行,希望有人能把一切都安排好。故答案选C)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：Why is the woman interested A) She would be able to visitB) She wanted to save as muchC) She would like to haveD) She wanted to spend morein holidays? 女士为什么对度假套餐感兴趣?packagemore scenic A) 她将能够参观更多的景点。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "",
+                "options": {
+                  "A": "Four days.",
+                  "B": "Five days.",
+                  "C": "One week.",
+                  "D": "Two weeks."
+                },
+                "answer": "D",
+                "analysis": "How long does the woman want toA) Four days. C) OneB) Five days. D) Twofor the holiday? 女士想去度假多久?goweek. 􀪋􀪋􀪋􀪋􀪋􀪋 A) 四天。 C) 一周。weeks. B) 五天。 D) 两周。解析:对话中女士清楚地告诉了男士她的旅行时间计划,即她希望能在圣诞节前后享受两个星· · 2020-12四级试题(第2套)期的度假时光。故答案选D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：How long does the woman want toA) Four days. C) OneB) Five days. D) Twofor the holiday? 女士想去度假多久?goweek. 􀪋􀪋􀪋􀪋􀪋􀪋 A) 四天。C) 一周。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "",
+                "options": {
+                  "A": "Choosing some activities herself.",
+                  "B": "Spending Christmas with Australians.",
+                  "C": "Driving along the Great Ocean Road.",
+                  "D": "Learning more about wine making."
+                },
+                "answer": "A",
+                "analysis": "What does the woman say she likes aboutpackage?A) Choosing some activities herself.B) Spending Christmas with Australians.C) Driving along the Great Ocean Road.D) Learning more about wine making.the 女士说她喜欢度假套餐中的什么?holidayA) 可以自己选择一些活动。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋B) 和澳大利亚人共度圣诞节。C) 沿着大洋路开车兜风。D) 了解更多关于酿酒的知识。解析:对话中,女士在了解到她有四天的时间可以自由安排行程的时候说,游客能够选择自己喜欢的活动,这点很棒。故答案选A)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：What does the woman say she likes aboutpackage?A) Choosing some activities herself.B) Spending Christmas with Australians.C) Driving along the Great Ocean Road.D) Learning more about wine making.the 女士说她喜欢度假套餐中的什么?holidayA) 可以自己选择一些活动。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passages and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              806.7,
+              1015.1
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Tourists taking a holiday in the person tax when they arrive on the holiday Bali Governor Wayan Koster has been working clean up the island􀆳s natural environment, and plastics. Recycling is not one of the offered many more plastic bags than one shopping malls. But, slowly, things are medium-sized city of Banjarmasin banned suit in 2018. A few months ago, Koster use plastic bags from supermarkets and the island. The regulation will come into full response from the Balinese people. Not only good responses from the central government, overseas.\" Koster told the Sydney Morning governor is a determined environmentalist and waterways, in particular, and to support the",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "",
+                "options": {
+                  "A": "Bring their own bags when shopping.",
+                  "B": "Use public transport when traveling.",
+                  "C": "Dispose of their trash properly.",
+                  "D": "Pay a green tax upon arrival."
+                },
+                "answer": "D",
+                "analysis": "What would tourists have to do whenIndonesia􀆳s Bali Island?A) Bring their own bags when shopping.B) Use public transport when traveling.C) Dispose of their trash properly.D) Pay a green tax upon arrival.Indonesian island of Bali are facing a new $14-per-island from next year. But this is a green tax, whichon for months, and which is designed to helpwith good reason, too. Indonesia is drowning incountry􀆳s strong points. It􀆳s not uncommon to becould ever need when visiting supermarkets and starting to change for the better. Back in 2016, thesingle-use plastic bags. The city of Bogor followed announced a plan that would not only ban single-convenience stores, but plastic bags and straws across effect next month. “We received a fast and quick positive responses from the Balinese, we received other local governments and even fromHerald this week during an interview. Thehe has more laws planned to protect the island􀆳sintroduction of electric vehicles too.visit 当游客到印尼巴厘岛旅游时,他们they必需要做什么?A) 购物时自带购物袋。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋B) 旅行时使用公共交通工具。C) 妥善处理他们的垃圾。D) 到达时支付一项环保税。解析:短文开篇提到,从明年开始,凡是去印尼巴厘岛旅游的游客,需要在抵达时每人缴纳14",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：What would tourists have to do whenIndonesia􀆳s Bali Island?A) Bring their own bags when shopping.B) Use public transport when traveling.C) Dispose of their trash properly.D) Pay a green tax upon arrival.Indonesian island of Bali are facing a new $14-per-island from next year. But this is a green tax, whichon for months, and which is designed to helpwith good reason, too. Indonesia is drowning incountry􀆳s strong points. It􀆳s not uncommon to becould ever need when visiting supermarkets and starting to change for the better. Back in 2016, thesingle-use plastic bags. The city of Bogor followed announced a plan that would not only ban single-convenience stores, but plastic bags and straws across effect next month. “We received a fast and quick positive responses from the Balinese, we received other local governments and even fromHerald this week during an interview. Thehe has more laws planned to protect the island􀆳sintroduction of electric vehicles too.visit 当游客到印尼巴厘岛旅游时,他们they必需要做什么?A) 购物时自带购物袋。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "",
+                "options": {
+                  "A": "It has not been doing a good job in recycling.",
+                  "B": "It has witnessed a rise in accidental drowning.",
+                  "C": "It has not attracted many tourists in recent years.",
+                  "D": "It has experienced an overall decline in air quality."
+                },
+                "answer": "A",
+                "analysis": "What does the passage say about a) It has not been doing a good美元的税。这一新税是一项绿色环保税。故答案选D)项。Indonesia? 关于印度尼西亚,这篇短文说了什么?􀪋􀪋􀪋􀪋 它在回收利用方面一直做得不好。job in recycling. A)2020-12四级试题(第2套) · ·B) It has witnessed a rise inC) It has not attracted manyD) It has experienced an overall accidental B) 它的意外溺水事件增多了。drowning.tourists in recent 􀪋􀪋􀪋􀪋􀪋􀪋 C) 近年来,它并没有吸引很多游客。years.decline in air D) 它的空气质量整体下降了。quality.解析:短文中提到,回收再利用不是印尼的强项。也就是说,印尼在这方面一直做得不好。故答案选A)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：What does the passage say about a) It has not been doing a good美元的税。这一新税是一项绿色环保税。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "",
+                "options": {
+                  "A": "To charge a small fee on plastic products in supermarkets.",
+                  "B": "To ban single-use plastic bags and straws on Bali Island.",
+                  "C": "To promote the use of paper bags for shopping.",
+                  "D": "To impose a penalty on anyone caught littering."
+                },
+                "answer": "B",
+                "analysis": "What is the new plan announced?A) To charge a small fee supermarkets.B) To ban single-use plastic Island.C) To promote the use ofD) To impose a penalty on Governor Koster recently Koster州长最近宣布的新计划是什么?on plastic products in A) 对超市里的塑料制品收取少量费用。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋bags and straws on Bali B) 禁止在巴厘岛使用一次性塑料袋和吸管。for C) 推广使用纸袋购物。paper bags shopping.D) 对乱扔垃圾的人处以罚款。anyone caught littering.解析:短文中提到,几个月前,州长Koster宣布将计划在该岛全面禁止一次性塑料袋和吸管的使用。故答案选B)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：What is the new plan announced?A) To charge a small fee supermarkets.B) To ban single-use plastic Island.C) To promote the use ofD) To impose a penalty on Governor Koster recently Koster州长最近宣布的新计划是什么?on plastic products in A) 对超市里的塑料制品收取少量费用。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1015.1,
+              1187.9
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "An endangered species of whale America. The North Atlantic right whale numbering only about 411. But the Center team spotted a mum with two babies in seen in nearby waters alone this year to has been falling, and no baby whales were spotted so far this year. The whale whaling activities in recent years. This is their skin. Over-hunting could lead causing major problems to the global food Coast of America in the winter and travel early spring. The Northeast Coast is a feed close to shore. This provides watchers of marine mammals.\" It􀆳s illegal to get research permit, so whale watchers are",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19,
+                  20
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "Atlantic right whale?",
+                "options": {
+                  "A": "It gives birth to several babies at a time.",
+                  "B": "It is the least protected mammal species.",
+                  "C": "Its breeding grounds are now better preserved.",
+                  "D": "Its population is now showing signs of increase."
+                },
+                "answer": "D",
+                "analysis": "What do we learn from the passageA) It gives birth to several babies at aB) It is the least protected mammalC) Its breeding grounds are now betterD) Its population is now showing signs of· ·is experiencing a small-baby boom off the coast ofis one of the rarest species of whale on the planet,for Coastal Studies said Friday that its aerial surveyCape Cod Bay a day earlier. That brings the number three. That􀆳s big news because the whale population seen last year. In all, seven baby whales have been population has become end angered due to commercial because they are sometimes hunted for their meat orto the disappearance of the whale population, possibly chain. [21]The whales give birth off the Southeast to feeding grounds off the Northeast Coast in the critically important source of food. The animals oftenon land with “unbeatable views of one of the rarestwithin 1,500 feet of the animals without a federal discouraged from attempting to get close to the whales.about the North 关于北大西洋露脊鲸,我们可以从短文中了解到什么?time. A) 它一次产下几个幼崽。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 它是最缺乏保护的哺乳动物。species.preserved. C) 它的繁殖地现在得到了更好的保护。increase. D) 它的数量现有增长的迹象。2020-12四级试题(第2套)解析:短文开篇处提到,在美国沿海地区,一种濒危的鲸鱼正在经历一场小婴儿潮;后面的内容",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：What do we learn from the passageA) It gives birth to several babies at aB) It is the least protected mammalC) Its breeding grounds are now betterD) Its population is now showing signs of· ·is experiencing a small-baby boom off the coast ofis one of the rarest species of whale on the planet,for Coastal Studies said Friday that its aerial surveyCape Cod Bay a day earlier. That brings the number three. That􀆳s big news because the whale population seen last year. In all, seven baby whales have been population has become end angered due to commercial because they are sometimes hunted for their meat orto the disappearance of the whale population, possibly chain. [21]The whales give birth off the Southeast to feeding grounds off the Northeast Coast in the critically important source of food. The animals oftenon land with “unbeatable views of one of the rarestwithin 1,500 feet of the animals without a federal discouraged from attempting to get close to the whales.about the North 关于北大西洋露脊鲸,我们可以从短文中了解到什么?time. A) 它一次产下几个幼崽。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "",
+                "options": {
+                  "A": "Global warming.",
+                  "B": "Polluted seawaters.",
+                  "C": "Commercial hunting.",
+                  "D": "Decreasing birthrates."
+                },
+                "answer": "C",
+                "analysis": "What has caused the decline ofrecent years?A) global warming.B) Polluted seawaters.C) Commercial hunting.D) Decreasing birthrates.具体说明了这一鲸鱼的种类是北大西洋露脊鲸(North Atlantic right whale)。说明,北大西洋露脊鲸的数量有增长的迹象。故答案选D)项。the whale population in 近年来鲸鱼数量减少的原因是什么?A) 全球变暖。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋B) 海水受污染。C) 商业性捕杀。D) 出生率下降。解析:短文中提到,鲸鱼数量濒危是因为近年来的商业捕杀活动,过度捕猎可能导致鲸鱼数量的减少。故答案选C)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：What has caused the decline ofrecent years?A) global warming.B) Polluted seawaters.C) Commercial hunting.D) Decreasing birthrates.具体说明了这一鲸鱼的种类是北大西洋露脊鲸(North Atlantic right whale)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "America in the early spring?",
+                "options": {
+                  "A": "To mate.",
+                  "B": "To look for food.",
+                  "C": "To escape hunters.",
+                  "D": "To seek breeding grounds."
+                },
+                "answer": "B",
+                "analysis": "Why do the whales travel to theA) To mate.B) To look for food.C) To escape hunters.D) To seek breeding grounds.Northeast Coast of 为什么鲸鱼早春时会游到美国的东北海岸?A) 交配。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋B) 觅食。C) 躲避猎人。D) 寻找繁殖地。解析:短文中提到,鲸鱼冬天在美国东南海岸生育幼崽,然后在早春时到美国东北海岸觅食。可知,它们早春时到美国东北海岸是为了觅食。故答案选B)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：Why do the whales travel to theA) To mate.B) To look for food.C) To escape hunters.D) To seek breeding grounds.Northeast Coast of 为什么鲸鱼早春时会游到美国的东北海岸?A) 交配。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1187.9,
+              1378.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "An average person consumes 144 pints of cereal. And 60% of those people are children. becoming unpopular. Americans drink 37% the UK, dairy consumption overall has fallen by increasingly being described in a negative light. drinking less milk because it is poisonous to many dairy products. It needs a series of complex proteins these proteins, the lactose is broken down by physical pain and produce gas in the stomach. formula feeding, most of us don􀆳t continue producing are necessary to break down the lactose. Despite many benefits. Milk is nutritious. It contains isn􀆳t full of calories. You can test yourself by your stomach within the next 24 hours, you are",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What does the passage say about Americans?",
+                "options": {
+                  "A": "They prefer to drink low-fat milk.",
+                  "B": "They think milk is good for health.",
+                  "C": "They consume less milk these days.",
+                  "D": "They buy more milk than the British."
+                },
+                "answer": "C",
+                "analysis": "A) They prefer to drink low-fat milk.B) They think milk is good for health.2020-12四级试题(第2套)milk a year, but 40% of that is poured ontoBut what was once advertised as nutritious isless milk than they did in the 1970s. And ina third in the past 20 years. [23]Milk isA recent blog suggested maybe people areof us. Lactose is the sugar found in milk andto break it down. [24]Without enough of bacteria in the human body. This can cause However, after we have finished breast orthe complex proteins in our body, whichthe problems in digesting milk, it does provide vitamins A and D, as well as protein and drinking a large glass of milk. If you get sick inlacking in the proteins to digest milk.关于美国人短文说了什么?􀪋􀪋􀪋􀪋􀪋􀪋 A) 他们喜欢喝低脂牛奶。B) 他们认为牛奶有益健康。· ·C) They consume less milk theseD) They buy more milk than theC) 现在他们喝的牛奶量减少了。days. 􀪋􀪋􀪋British. D) 他们买的牛奶比英国人多。解析:短文中提到,与20世纪70年代相比,美国人的牛奶饮用量减少了37%。故答案选C)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：A) They prefer to drink low-fat milk.B) They think milk is good for health.2020-12四级试题(第2套)milk a year, but 40% of that is poured ontoBut what was once advertised as nutritious isless milk than they did in the 1970s. And ina third in the past 20 years. [23]Milk isA recent blog suggested maybe people areof us. Lactose is the sugar found in milk andto break it down. [24]Without enough of bacteria in the human body. This can cause However, after we have finished breast orthe complex proteins in our body, whichthe problems in digesting milk, it does provide vitamins A and D, as well as protein and drinking a large glass of milk. If you get sick inlacking in the proteins to digest milk.关于美国人短文说了什么?􀪋􀪋􀪋􀪋􀪋􀪋 A) 他们喜欢喝低脂牛奶。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "",
+                "options": {
+                  "A": "It is not as healthy as once thought.",
+                  "B": "It is not easy to stay fresh for long.",
+                  "C": "It benefits the elderly more.",
+                  "D": "It tends to make people fat."
+                },
+                "answer": "A",
+                "analysis": "How do Americans and British nowadays?A) It is not as healthy as onceB) It is not easy to stay fresh forC) It benefits the elderly more.D) It tends to make people fat.people think of milk 如今美国人和英国人如何看待牛奶?A) 它不像以前人们认为的那样健康。thought. 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋B) 它不容易长时间保鲜。long.C) 它更有益于老年人。D) 它容易使人发胖。解析:短文中提到,不光是美国,英国的牛奶饮用量在过去20年间也减少了三分之一。提到牛奶时,负面评价越来越多。最近,还有人在博客上说,对许多人来说,牛奶是有毒的。可知,牛奶曾经的正面形象已经发生了变化,人们不再像以前那样认为饮用牛奶一定有益健康。故答案选A)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：How do Americans and British nowadays?A) It is not as healthy as onceB) It is not easy to stay fresh forC) It benefits the elderly more.D) It tends to make people fat.people think of milk 如今美国人和英国人如何看待牛奶?A) 它不像以前人们认为的那样健康。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "",
+                "options": {
+                  "A": "They drink too many pints every day.",
+                  "B": "They are sensitive to certain minerals.",
+                  "C": "They lack the necessary proteins to digest it.",
+                  "D": "They have eaten food incompatible with milk."
+                },
+                "answer": "C",
+                "analysis": "Why does drinking milk causeA) They drink too many pintsB) They are sensitive to certainC) They lack the necessaryD) They have eaten foodin some people? 为什么一些人喝牛奶后会感到疼痛?painA) 他们每天喝太多牛奶。every day.minerals. 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 他们对某些矿物质过敏。to it. C) 他们缺乏必要的蛋白质来消化它。proteins digest with milk. D) 他们吃了与牛奶相克的食物。incompatible解析:短文中提到,牛奶中所含的乳糖需要特殊的蛋白质来进行消化。如果体内此类蛋白质不足,乳糖就会被人体中的细菌分解,从而引起身体疼痛和胃胀气。故答案选C)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：Why does drinking milk causeA) They drink too many pintsB) They are sensitive to certainC) They lack the necessaryD) They have eaten foodin some people? 为什么一些人喝牛奶后会感到疼痛?painA) 他们每天喝太多牛奶。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "",
+                "options": {
+                  "A": "It is easier for sick people to digest.",
+                  "B": "It provides some necessary nutrients.",
+                  "C": "It is healthier than other animal products.",
+                  "D": "It supplies the body with enough calories."
+                },
+                "answer": "B",
+                "analysis": "What does the passage say isA) It is easier for sick peopleB) It provides some necessaryC) It is healthier than otherD) It supplies the body witha benefit of milk? 短文中说牛奶的好处是什么?to A) 病人更容易消化牛奶。digest.nutrients. 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 它提供了一些必要的营养。animal C) 它比其他动物产品更健康。products.calories. D) 它为身体提供足够的热量。enough解析:短文结尾处提到,牛奶是很有营养的,富含维生素A 和维生素D,还含有蛋白质,而且热量不高。故答案选B)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：What does the passage say isA) It is easier for sick peopleB) It provides some necessaryC) It is healthier than otherD) It supplies the body witha benefit of milk? 短文中说牛奶的好处是什么?to A) 病人更容易消化牛奶。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "When my son completes a task, I can't help but praise him. It's only natural to give praise where praise is due, right? But is there such a thing as too much praise?\n\nAccording to psychologist Katherine Phillip, children don't benefit from {{26}} praise as much as we'd like to think. \"Parents often praise, believing they are building their child's self-confidence. However, over-praising can have a {{27}} effect,\" says Phillip. \"When we use the same praise {{28}}, it may become empty and no longer valued by the child. It can also become an expectation that anything they do must be {{29}} with praise. This may lead to the child avoiding taking risks due to fear of {{30}} their parents.\"\n\nDoes this mean we should do away with all the praise? Phillip says no.\"The key to healthy praise is to focus on the process rather than the {{31}}. It is the recognition of a child's attempt, or the process in which they achieved something, that is essential,\"she says. \"Parents should encourage their child to take the risks needed to learn and grow.\"\n\nSo how do we break the {{32}} of praise we're all so accustomed to? Phillip says it's important to {{33}} between \"person praise\" and \"process praise\". \"Person praise is {{34}} saying how great someone is. Its a form of personal approval. Process praise is acknowledgement of the efforts the person has just {{35}}. Children who receive person praise are more likely to feel shame after losing,\" says Phillip.",
+      "passageZh": "当我儿子完成了一项任务时,我就会忍不住表扬他。在该表扬的地方表扬是很自然的,对吧? 但是否有过度表扬这样的情况呢?\n\n心理学家凯瑟琳·菲利普认为,孩子从不断的表扬中得到的好处并不像我们想象的那么多。“父母经常表扬孩子,认为这样可以培养孩子的自信心。然而,过度表扬会产生负面的影响,”菲利普说。“当我们反复使用同样的表扬时,它可能会变得空洞,不再被孩子重视。这也可能会成为一种期望,即他们所做的任何事情都必须得到表扬。这可能会导致孩子因· · 2020-12四级试题(第2套)为害怕让父母失望而避免冒险。”\n\n这是否意味着我们应该摒弃所有的表扬? 菲利普说,不是这样。“合理表扬的关键是关注过程而不是结果。认可孩子的努力或他们取得一些成就的过程才是至关重要的,”她说。“父母应该鼓励他们的孩子去承担学习和成长所需的风险。”\n\n那么,我们该如何打破我们都习以为常的表扬模式呢? 菲利普说,区分“对人的表扬”和“对过程的表扬”很重要。“对人的表扬仅仅是说一个人有多么优秀。这是个人认可的一种形式。对过程的表扬是对某人刚刚做出努力的肯定。得到对人的表扬的孩子在失败后更容易感到羞愧。”菲利普说。名词: B) constant 不变的事,常量 G)动词: A) choose 选择,选中形容词: B) constant 持续不断的E) exhausting 使人精疲力竭的F)G) negative 负面的,消极的副词: K) repeatedly 反复地,多次",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "choose",
+          "pos": "v.",
+          "meaning": "选择，决定；vi. 选择，挑选"
+        },
+        {
+          "letter": "B",
+          "word": "constant",
+          "pos": "adj.",
+          "meaning": "不变的；恒定的；经常的；n. [数] 常数；恒量"
+        },
+        {
+          "letter": "C",
+          "word": "disappointing",
+          "pos": "v.",
+          "meaning": "使失望"
+        },
+        {
+          "letter": "D",
+          "word": "distinguish",
+          "pos": "v.",
+          "meaning": "区分；辨别；使杰出，使表现突出；vi. 区别，区分；辨别"
+        },
+        {
+          "letter": "E",
+          "word": "exhausting",
+          "pos": "v.",
+          "meaning": "使精疲力尽；耗尽；彻底探讨；排出（气体）；n. 废气；排气管"
+        },
+        {
+          "letter": "F",
+          "word": "experienced",
+          "pos": "n.",
+          "meaning": "经验；经历；体验；vt. 经验；经历；体验"
+        },
+        {
+          "letter": "G",
+          "word": "negative",
+          "pos": "adj.",
+          "meaning": "[数] 负的；消极的；否定的；阴性的；n. 否定；负数；[摄] 底片；vt. 否定；拒绝"
+        },
+        {
+          "letter": "H",
+          "word": "outcome",
+          "pos": "n.",
+          "meaning": "结果，结局；成果"
+        },
+        {
+          "letter": "I",
+          "word": "pattern",
+          "pos": "",
+          "meaning": ""
+        },
+        {
+          "letter": "J",
+          "word": "plural",
+          "pos": "adj.",
+          "meaning": "（语法）复数（形式）的；多样的；n. （语法）复数（形式）；（讽）黑人"
+        },
+        {
+          "letter": "K",
+          "word": "repeatedly",
+          "pos": "adv.",
+          "meaning": "反复地；再三地；屡次地"
+        },
+        {
+          "letter": "L",
+          "word": "rewarded",
+          "pos": "n.",
+          "meaning": "[劳经] 报酬；报答；酬谢；vt. [劳经] 奖励；奖赏"
+        },
+        {
+          "letter": "M",
+          "word": "separately",
+          "pos": "adv.",
+          "meaning": "分别地；分离地；个别地"
+        },
+        {
+          "letter": "N",
+          "word": "simply",
+          "pos": "adv.",
+          "meaning": "简单地；仅仅；简直；朴素地；坦白地"
+        },
+        {
+          "letter": "O",
+          "word": "undertaken",
+          "pos": "v.",
+          "meaning": "拿，取；采用（take 的过去分词）"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "B",
+          "analysis": "有害的事情 H) outcome 结果,后果J) plural 复数(形式)C) disappointing 使失望 D) distinguish 区分,辨别G) negative 否定,否认 L) rewarded 奖赏;给予C) disappointing 令人失望的experienced 经验丰富的J) plural 复数的;多元的M) separately 分别地 N) simply 简直;仅仅空格前为介词from,空格后为名词praise,因此应填入形容词。空格所在句意为,孩子从表扬中得到的好处并不像我们想象的那么多。该段是用心理学家的话来说明的确是存在过度表扬的。因此,应填入含有“过多的,大量的”意思的形容词,故选B) constant“持续不断的”。",
+          "analysisStructured": {
+            "conclusion": "选 B (constant · adj. 不变的；恒定的；经常的；n. [数] 常数；恒量)：有害的事情 H) outcome 结果,后果J) plural 复数(形式)C) disappointing 使失望 D) distinguish 区分,辨别G) negative 否定,否认 L) rewarded 奖赏;给予C) disappointing 令人失望的experienced 经验丰富的J) plural 复数的;多元的M) separately 分别地 N) simply 简直;仅仅空格前为介词from,空格后为名词praise,因此应填入形容词。",
+            "locate": "第 26 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：介词 (from/by/in) + [动词-ing]（介词后面如果跟动词，必须变成 -ing 形式）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "G",
+          "analysis": "空格前为不定冠词a,空格后为名词effect,因此应填入形容词。空格前的However说明该句与前一句构成转折关系,上一句提到,父母认为表扬孩子可以培养孩子的自信心,因此本句是说过度表扬会有“害处”。故选G) negative“负面的,消极的”。",
+          "analysisStructured": {
+            "conclusion": "选 G (negative · adj. [数] 负的；消极的；否定的；阴性的；n. 否定；负数；[摄] 底片；vt. 否定；拒绝)：空格前为不定冠词a,空格后为名词effect,因此应填入形容词。空格前的However说明该句与前一句构成转折关系,上一句提到,父母认为表扬孩子可以培养孩子的自信心,因此本句是说过度表扬会有“害处”。",
+            "locate": "第 27 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：a / an + 形容词 + [单数名词]（缺中心名词作宾语）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "K",
+          "analysis": "空格所在从句基本成分完整,且空格处位于从句句尾,因此应填入副词。此处仍是心理学家的观点,因此应承接上一句的内容,说明过度表扬的害处。空格所在句意为,当我们使用同样的表扬时,它可能会变得空洞,不再被孩子重视,故选K) repeatedly“反复地,多次”。",
+          "analysisStructured": {
+            "conclusion": "选 K (repeatedly · adv. 反复地；再三地；屡次地)：空格所在从句基本成分完整,且空格处位于从句句尾,因此应填入副词。此处仍是心理学家的观点,因此应承接上一句的内容,说明过度表扬的害处。",
+            "locate": "第 28 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 repeatedly）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "L",
+          "analysis": "空格前为be,空格后为介词短语,因此应填入动词的分词形式或形容词。空格所在句意为,表扬也可能会成为一种期望,即他们所做的任何事情都必须表扬。因此,应填入含有“给予”意思的词。be rewarded with sth.表示“获得某事物的奖励”,符合语境。故选L)rewarded“奖赏,给予”。",
+          "analysisStructured": {
+            "conclusion": "选 L (rewarded · n. [劳经] 报酬；报答；酬谢；vt. [劳经] 奖励；奖赏)：空格前为be,空格后为介词短语,因此应填入动词的分词形式或形容词。空格所在句意为,表扬也可能会成为一种期望,即他们所做的任何事情都必须表扬。",
+            "locate": "第 29 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 rewarded）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "C",
+          "analysis": "空格前为介词of,空格后为名词词组their parents,因此应填入动词的-ing形式。由上文可知,孩子期待做什么事都能得到父母的表扬。如果他们失败了,父母可能会失望,他们可能得不到表扬。所以此处是指,孩子可能会因害怕让父母“失望”而避免冒险。故选C)disappointing“使失望”。2020-12四级试题(第2套)· ·",
+          "analysisStructured": {
+            "conclusion": "选 C (disappointing · v. 使失望)：空格前为介词of,空格后为名词词组their parents,因此应填入动词的-ing形式。由上文可知,孩子期待做什么事都能得到父母的表扬。",
+            "locate": "第 30 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：介词 (from/by/in) + [动词-ing]（介词后面如果跟动词，必须变成 -ing 形式）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "H",
+          "analysis": "空格前为冠词the,因此应填入名词。空格所在句意为,合理表扬的关键是关注过程而不是。应填入一个与process“过程”意思相反的词,故选H) outcome“结果,后果”。",
+          "analysisStructured": {
+            "conclusion": "选 H (outcome · n. 结果，结局；成果)：空格前为冠词the,因此应填入名词。空格所在句意为,合理表扬的关键是关注过程而不是。",
+            "locate": "第 31 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 outcome）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "I",
+          "analysis": "空格前为冠词the,空格后为介词of,因此应填入名词。该段列举了两种表扬方式,并说明“对过程的表扬”是合理的。此处是在用反问的语气引发读者思考,即应该如何打破惯有的表扬方式? 因此应填入含有“方式,模式”",
+          "analysisStructured": {
+            "conclusion": "选 I (pattern ·  )：空格前为冠词the,空格后为介词of,因此应填入名词。该段列举了两种表扬方式,并说明“对过程的表扬”是合理的。",
+            "locate": "第 32 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "D",
+          "analysis": "意思的名词,故选I) pattern“模式;图案”。空格前为不定式符号to,空格后为介词短语,因此应填入动词原形。根据后面提到的“对人的表扬”和“对过程的表扬”可知,此处是在说明这两种表扬方式的“不同”,故选D)distinguish“区别,辨别”。",
+          "analysisStructured": {
+            "conclusion": "选 D (distinguish · v. 区分；辨别；使杰出，使表现突出；vi. 区别，区分；辨别)：意思的名词,故选I) pattern“模式;图案”。空格前为不定式符号to,空格后为介词短语,因此应填入动词原形。",
+            "locate": "第 33 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：decide to + [动词原形]（看到不定式 to，后面直接填动词原形）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "N",
+          "analysis": "本句基本成分完整,空格位于is和saying之间,因此应填入副词。此处是对“对人的表扬”和“对过程的表扬”进行对比,而上一段提到,合理表扬的关键是关注过程而不是结果,说明作者更认可“对过程的表扬”,故选N) simply“仅仅”。",
+          "analysisStructured": {
+            "conclusion": "选 N (simply · adv. 简单地；仅仅；简直；朴素地；坦白地)：本句基本成分完整,空格位于is和saying之间,因此应填入副词。此处是对“对人的表扬”和“对过程的表扬”进行对比,而上一段提到,合理表扬的关键是关注过程而不是结果,说明作者更认可“对过程的表扬”,故选N) simply“仅仅”。",
+            "locate": "第 34 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 simply）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "O",
+          "analysis": "空格前为助动词has,因此应填入动词的-ed形式。空格所在句意为,对过程的表扬是对某人刚刚努力的肯定。而努力是人所“做出的”,故选O) undertaken“着手做,承担”。",
+          "analysisStructured": {
+            "conclusion": "选 O (undertaken · v. 拿，取；采用（take 的过去分词）)：空格前为助动词has,因此应填入动词的-ed形式。空格所在句意为,对过程的表扬是对某人刚刚努力的肯定。",
+            "locate": "第 35 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 undertaken）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by making the corresponding letter on Answer Sheet 2.",
+      "title": "Poverty Is a Story About Us, Not Them",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "Too often still, we think we know what poverty looks like. It's the way we've been taught, the images we've been force-fed for decades. The chronically homeless. The undocumented immigrant. The urban poor, usually personified as a woman of color, the\" welfare queen\" politicians still too often reference.",
+          "zh": "我们经常认为自己知道贫穷是什么样子的。贫穷是我们一直被告知的样子,是几十年来我们被强迫灌输的形象。长期无家可归的人。无证件的移民者。城市贫民,经常表现为有色人种女性,政治家经常提到的“福利女王”。"
+        },
+        {
+          "label": "B",
+          "en": "But as income inequality rises to record levels in the United States, even in the midst of a record economic expansion, those familiar images are outdated, hurtful, and counterproductive to focusing attention on solutions and building ladders of opportunity.",
+          "zh": "但随着美国的收入不平等上升到创纪录的水平,即使是在空前的经济扩张期间,那些熟悉的形象也变得不合时宜、充满伤害,而且与关注解决方案或搭建机会的阶梯背道而驰。"
+        },
+        {
+          "label": "C",
+          "en": "Today's faces of income inequality and lack of opportunity look like all of us. Its Anna Landre, a disabled Georgetown University student fighting to keep health benefits that allow her the freedom to live her life. It's Tiffanie Standard, a counselor for young women of color in Philadelphia who want to be tech entrepreneurs—but who must work multiple jobs to stay afloat. It's Ken Outlaw, a welder in rural North Carolina whose dream of going back to school at a local community college was dashed by Hurricane Florence—just one of the extreme weather events that have tipped the balance for struggling Americans across the nation.",
+          "zh": "如今收入不平等和机会的缺失是我们都面临的问题。安娜·兰德雷是乔治城大学的一名残障学生,为了赖以自由生存的健康福利而抗争。蒂芙尼·斯坦达德是费城那些想成为科技企业家的有色人种年轻女性的顾问———但她又不得不身兼数职才能维持生计。肯·奥特洛是北卡罗来纳州乡村的一名焊接工,他重返当地一所社区大学的梦想被佛罗伦萨飓风毁灭了———仅仅一次极端天气事件就打破了全国各地苦苦挣扎的美国人的平衡。"
+        },
+        {
+          "label": "D",
+          "en": "If these are the central characters of our story about poverty, what layers of perceptions, myths, and realities must we unearth to find meaningful solutions and support? In pursuit of revealing this complicated reality, Mothering Justice, led by women of color, went last year to the state capital in Lansing, Michigan, to lobby on issues that affect working mothers. One of the Mothering Justice organizers went to the office of a state representative to talk about the lack of affordable childcare—the vestiges(痕迹) of a system that expected mothers to stay home with their children while their husbands worked. A legislative staffer dismissed the activists concerns, telling her\"my husband took care of that—l stayed home.\"",
+          "zh": "如果这些人是我们关于贫穷故事的核心人物,那么我们必须要揭露哪些层面的认知、谬论和现实去寻找有意义的解决方案和支持? 为了揭露这一复杂的现实,由有色人种女性领导的“母性正义”行动去年在密歇根首都兰辛进行,就影响职场母亲的相关问题进行游说。“母性正义”的组织者之一来到州代表的办公室,谈论当地缺乏可负担得起的儿童保育服务的问题———这是希望母亲在家照顾孩子而父亲在外工作的体制的残留问题。一位立法工作人员驳斥了积极分子的担忧,告诉她“我的丈夫照料这些事情———我待在家里。”"
+        },
+        {
+          "label": "E",
+          "en": "That comment, says Mothering Justice director Danielle Atkinson,\"was meant to shame\" and relied on the familiar notion that a woman of color concerned about income inequality and programs that promote mobility must by definition be a single mom, probably with multiple kids. In this case, the Mothering Justice activist happened to be married. And in most cases in the America of 2019, the images that come to mind when we hear the words poverty or income inequality fail miserably in reflecting a complicated reality: poverty touches virtually all of us. The face of income inequality, for all but a very few of us, is the one we each see in the mirror.",
+          "zh": "“母性正义”的领导者丹尼尔·阿特金森说,这一言论“是可耻的”,它依赖于大家熟知的概念,即关注收入不平等问题和能够提高流动性计划的有色人种女性肯定是一位单亲妈妈,她可能抚养很多孩子。在这种情况下,“母性正义”的积极分子恰巧是已婚人士。2019年,美国的多数情况是,当我们听到贫穷或收入不平等这两个词时,脑海中浮现的画面完全不能反· · 2020-12四级试题(第2套)映一个复杂的现实:贫穷事实上影响了我们每一个人。除了极少数人之外,收入不平等就是我们每个人的真实写照。"
+        },
+        {
+          "label": "F",
+          "en": "How many of us are poor in the U.S.? It depends on who you ask. According to the Census Bureau, 38 million people in the U.S. are living below the official poverty thresholds. Taking into account economic need beyond that absolute measure, the Institute for Policy Studies found that140 million people are poor or low-income. That's almost half the U.S. population.",
+          "zh": "在美国,我们当中的多少人是贫穷的? 这取决于你问的是谁。据美国人口统计局调查,美国有3,800万人都生活在官方的贫困线之下。若将绝对标准以上的经济需求考虑进去,政策研究机构发现1.4亿美国人属于贫困或是低收入人群。这几乎占据美国人口的一半。"
+        },
+        {
+          "label": "G",
+          "en": "Whatever the measure, within that massive group, poverty is extremely diverse. We know that some people are more affected than others, like children, the elderly, people with disabilities, and people of color.",
+          "zh": "不管标准如何,在这个庞大的群体中,贫困情况是十分不同的。我们知道一些人比其他人更容易受到影响,比如孩子、老年人、残障人士和有色人种。"
+        },
+        {
+          "label": "H",
+          "en": "But the fact that 4 in 10 Americans can't come up with $400 in an emergency is a commonly cited statistic for good reason: economic instability stretches across race, gender, and geography. It even reaches into the middle classes, as real wages have stagnated (不增长)for all but the very wealthy and temporary spells of financial instability are not uncommon.",
+          "zh": "但事实上,每十个美国人中就有四人在紧急情况下无法拿出400美元,这成为一个经常被引用的数据,理由很充分:经济不稳定存在于不同种族、性别和地域之间。甚至已经波及中产阶级,因为除了非常富有的人以外,所有人的实际工资都已经停滞不前,短暂的经济不稳定并不少见。"
+        },
+        {
+          "label": "I",
+          "en": "Negative images remain of who is living in poverty as well as what is needed to move out of it. The big American myth is that you can pull yourself up by your own efforts and change a bad situation into a good one. The reality is that finding opportunity without help from families, friends, schools, and community is virtually impossible. And the playing field is nothing close to level.",
+          "zh": "关于谁处于贫困中以及如何摆脱贫困这种消极的意念依然存在。美国最大的谬论是,你能够凭借一己之力振作起来,将坏的形势扭转为好的形势。现实是,在没有家人、朋友、学校和社区帮助的情况下,找到机会的可能性几乎为零。而竞争环境也并不公平。"
+        },
+        {
+          "label": "J",
+          "en": "The FrameWorks Institute, a research group that focuses on public framing of issues, has studied what sustains stereotypes and narratives of poverty in the United Kingdom.\"People view economic success and wellbeing in life as a product of choice, willpower，and drive,\"says Nat Kendall-Taylor, CEO of FrameWorks. \"When we see people who are struggling,\" he says, those assumptions \"lead us to the perception that people in poverty are lazy, they don't care, and they haven't made the right decisions.\"",
+          "zh": "框架研究所是一个致力于公共框架问题的研究小组,研究了是什么保持了对英国贫困情况的固有观念和叙述。框架研究所的首席执行官耐特·肯德尔-泰勒说:“人们把经济上的成功和生活上的幸福看作是选择、意志力和努力的产物。”他说:“当我们看到了那些正在挣扎的人们,那些假设让我们认为,处于贫困中的人是懒惰的,他们并不在乎,也没有做出正确的决定。”"
+        },
+        {
+          "label": "K",
+          "en": "Does this sound familiar? Similar ideas surround poverty in the U.S. And these assumptions give a false picture of reality. \"When people enter into that pattfern of thinking,\"says Kendall-Taylor, \"it's cognitively comfortable to make sense of issues of poverty in that way. It creates a kind of cognitive blindness—all of the factors external to a person's drive and choices that they've made become invisible and fade from view.\"",
+          "zh": "这听起来熟悉吗? 有关贫困问题在美国也有类似的观念。这些假设是对现实的一种错误解读。“当人们进入那种思维模式时,”肯德尔-泰勒说,“如此解读贫困问题在认知上是令人舒适的。它制造了一种认知上的盲点———一个人所做的努力和选择之外的所有因素都变得看不见,并从视线中消失了。”"
+        },
+        {
+          "label": "L",
+          "en": "Those external factors include the difficulties accompanying low-wage work or structural discrimination based on race, gender, or ability. Assumptions get worse when people who are poor use government benefits to help them survive. There is a great tension between \"the poor\" and those who are receiving what has become a dirty word: \"welfare.\"",
+          "zh": "这些外在因素包括伴随低工资工作或基于种族、性别、能力的结构性歧视而来的困难。当穷人利用政府救济来帮助他们生存时,这些假设变得更加糟糕。“穷人”和得到“福利”的那些人之间产生了非常紧张的关系,“福利”已经变成了肮脏的词。"
+        },
+        {
+          "label": "M",
+          "en": "According to the General Social Survey,71 percent of respondents believe the country is spending too little on \"assistance to the poor\". On the other hand, 22 percent think we are spending too little on \"welfare\": 37 percent believe we are spending too much.",
+          "zh": "综合社会调查显示,71%的受访者认为国家“给予贫困人民的帮助”太少了。另一方面,22%的受访者认为我们在“福利”上的花费太少了,37%的受访者认为我们花费的太多了。"
+        },
+        {
+          "label": "N",
+          "en": "\"Poverty has been interchangeable with people of color—specifically black women and black mothers,\"says Atkinson of Mothering Justice. It's true that black mothers are more affected by poverty than many other groups, yet they are disproportionately the face of poverty. For example, Americans routinely overestimate the share of black recipients of public assistance programs.",
+          "zh": "参与“母性正义”计划的阿特金森说:“贫困和有色人种是可以相互转化的,尤其是黑人女性和黑人母亲。”的确,黑人母亲相比许多其他群体更容易受到贫困的影响,然而她们在贫困中的分布不成比例。例如,美国人经常高估公共救助计划中黑人接受者的比例。"
+        },
+        {
+          "label": "O",
+          "en": "In reality, most people will experience some form of financial hardship at some point in their lives. Indeed, people tend to dip in and out of poverty, perhaps due to unexpected obstacles like losing a job, or when hours of a low-wage job fluctuate.",
+          "zh": "事实上,大部分人在人生的某个阶段都会经历某种形式的经济困难。的确,人们总会在贫困的状态中进进出出,也许是由于一些意料之外的障碍,比如失业或是低薪工作的时长发生波动。一个人。"
+        },
+        {
+          "label": "P",
+          "en": "Something each of us can do is to treat each other with the dignity and sympathy that is deserved and to understand deeply that the issue of poverty touches all of us.",
+          "zh": ""
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "One legislative staffer assumed that a woman of color who advocated affordable childcare must be a single mother.",
+          "answer": "E",
+          "evidenceQuote": "That comment, says Mothering Justice director Danielle Atkinson,\"was meant to shame\" and relied on the familiar notion that a woman of color concerned about income inequality and programs that promote mobility must by definition be a single mom, probably with multiple kids.",
+          "analysis": "我们每个人都能做的是以应有的尊严和同情对待彼此,并且深刻理解到贫困问题影响我们每a woman 据一些住在圣何塞的人说,由于不平等现child care 􀪋􀪋􀪋􀪋􀪋􀪋 象的加剧,穷人想要出人头地变得更加困难了。解析:一位立法人员认为,一位有色人种女性如果提倡负担得起的儿童保育服务,她一定是一位单身母亲。由题干中的关键词a woman of color, affordable2020-12四级试题(第2套)child care和a single mother定位至E)段首句。该句提到,“母性正义”的领导者丹尼尔·阿特金森说,这一言论“是可耻的”,它依赖于大家熟知的概念,即关注收入不平等问题和能够提高流动性计划的有色人种女性肯定是一位单亲妈妈,她可能抚养很多孩子。可知,这位立法工作人员认为,倡导价格合理的儿童保育服务的女性有色人种肯定是单亲妈妈。故答案选E)。",
+          "analysisStructured": {
+            "conclusion": "选 E：我们每个人都能做的是以应有的尊严和同情对待彼此,并且深刻理解到贫困问题影响我们每a woman 据一些住在圣何塞的人说,由于不平等现child care 􀪋􀪋􀪋􀪋􀪋􀪋 象的加剧,穷人想要出人头地变得更加困难了。",
+            "locate": "文章 E) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "People from different races, genders and regions all suffer from a lack of financial security.",
+          "answer": "H",
+          "evidenceQuote": "It even reaches into the middle classes, as real wages have stagnated (不增长)for all but the very wealthy and temporary spells of financial instability are not uncommon.",
+          "analysis": "由题干中的关键词races genders and regions 来自不同种族、性别和地区的人都缺乏经security. 济保障。genders和regions定位至H)段首句。该句提到,每十个美国人中就有四人在紧急情况下无法拿出400美元,这成为一个经常被引用的数据,理由很充分:经济不稳定存在于不同种族、性别和地域之间。题干为此处内容的同义转述,故答案选H)。",
+          "analysisStructured": {
+            "conclusion": "选 H：由题干中的关键词races genders and regions 来自不同种族、性别和地区的人都缺乏经security. 济保障。genders和regions定位至H)段首句。",
+            "locate": "文章 H) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "According to a survey, while the majority believe too little assistance is given to the poor, more than a third believe too much is spent on welfare.,",
+          "answer": "M",
+          "evidenceQuote": "According to the General Social Survey,71 percent of respondents believe the country is spending too little on \"assistance to the poor\".",
+          "analysis": "由题干中的关键词survey,the majority 根据一项调查,虽然大多数人认为穷人得given to the 到的援助太少,但超过三分之一的人认为too much is 在福利上花费太多。assistance和a third定位至M)段。该段指出,综合社会调查显示,71%的受访者认为国家“给予贫困人民的帮助”太少了。另一方面,22%的受访者认为我们在“福利”上的花费太少了,37%的受访者认为我们花费的太多了。题干为该段内容的同义转述,故答案选M)。",
+          "analysisStructured": {
+            "conclusion": "选 M：由题干中的关键词survey,the majority 根据一项调查,虽然大多数人认为穷人得given to the 到的援助太少,但超过三分之一的人认为too much is 在福利上花费太多。assistance和a third定位至M)段。",
+            "locate": "文章 M) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "A research group has found that Americans who are struggling are thought to be lazy and to have made the wrong decisions.",
+          "answer": "J",
+          "evidenceQuote": "\"When we see people who are struggling,\" he says, those assumptions \"lead us to the perception that people in poverty are lazy, they don't care, and they haven't made the right decisions.\"",
+          "analysis": "由题干中的关键词A research Americans 一个研究小组发现,人们认为那些在困境be lazy and 􀪋􀪋􀪋􀪋􀪋􀪋 中挣扎的美国人是懒惰的,他们做出了错误的决定。group, lazy和the wrong decisions定位至J)段末句。该句提到,框架研究所的首席执行官指出,当我们看到了那些正在挣扎的人们,那些假设让我们认为,处于贫困中的人是懒惰的,他们并不在乎,也没有做出正确的决定。题干中的have made the wrong应,故答案选J)。",
+          "analysisStructured": {
+            "conclusion": "选 J：由题干中的关键词A research Americans 一个研究小组发现,人们认为那些在困境be lazy and 􀪋􀪋􀪋􀪋􀪋􀪋 中挣扎的美国人是懒惰的,他们做出了错误的决定。group, lazy和the wrong decisions定位至J)段末句。",
+            "locate": "文章 J) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "Under the old system in America, a mother was supposed to stay home and take care of her children.",
+          "answer": "D",
+          "evidenceQuote": "One of the Mothering Justice organizers went to the office of a state representative to talk about the lack of affordable childcare—the vestiges(痕迹) of a system that expected mothers to stay home with their children while their husbands worked.",
+          "analysis": "由题干中的关键词the old system,decisions与原文中的haven􀆳t made the right decisions相对mother 在美国的旧体制下,母亲应该待在家里照care of 􀪋􀪋􀪋􀪋􀪋􀪋 顾孩子。定位至D)段倒数第二句。该句提到,“母性正义”的组织者之一来到州代表的办公室,谈论当地缺乏可负担得起的儿童保育服务的问题———这是希望母亲在家照顾孩子而父亲在外工作的体制的残留问题。题干中的the system 相对应;a mother",
+          "analysisStructured": {
+            "conclusion": "选 D：由题干中的关键词the old system,decisions与原文中的haven􀆳t made the right decisions相对mother 在美国的旧体制下,母亲应该待在家里照care of 􀪋􀪋􀪋􀪋􀪋􀪋 顾孩子。定位至D)段倒数第二句。",
+            "locate": "文章 D) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "It was found that nearly 50% of Americans are poor or receive low pay.",
+          "answer": "F",
+          "evidenceQuote": "Taking into account economic need beyond that absolute measure, the Institute for Policy Studies found that140 million people are poor or low-income.",
+          "analysis": "old system 与原文中的the vestiges of atheir children相对应,故答案选D)。Americans are 调查发现,近50%的美国人处于贫困状态或收入很低。2020-12四级试题(第2套)解析:由题干中的关键词nearly 50% of Americans和poor or receive low pay定位至F)段最后两句。此处指出,若将绝对标准以上的经济需求考虑进去,政策研究机构发现1.4亿of Americans与原文中的half the poor or low-income相对应,故答案选F)。",
+          "analysisStructured": {
+            "conclusion": "选 F：old system 与原文中的the vestiges of atheir children相对应,故答案选D)。Americans are 调查发现,近50%的美国人处于贫困状态或收入很低。",
+            "locate": "文章 F) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "Americans usually overestimate the number of blacks receiving welfare benefits.",
+          "answer": "N",
+          "evidenceQuote": "For example, Americans routinely overestimate the share of black recipients of public assistance programs.",
+          "analysis": "由题干中的关键词overestimate,美国人属于贫困或是低收入人群。这几乎占据美国人口的一半。题干中的nearly 50%U.S. population相对应;poor or receive low pay与number of 美国人通常高估领取福利的黑人人数。blacks和receiving welfare benefits定位至N)段末句。该句提到,美国人经常高估公共救助计划中黑人接受者的比例。题干是对此处内容的同义转述,故答案选N)。",
+          "analysisStructured": {
+            "conclusion": "选 N：由题干中的关键词overestimate,美国人属于贫困或是低收入人群。这几乎占据美国人口的一半。",
+            "locate": "文章 N) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "It is impossible for Americans to lift themselves out of poverty entirely on their own.",
+          "answer": "I",
+          "evidenceQuote": "Negative images remain of who is living in poverty as well as what is needed to move out of it.",
+          "analysis": "由题干中的关键词impossible,themselves 美国人不可能完全靠自己摆脱贫困。lift themselves out of poverty和on their own定位至I)段。该段中提到,美国最大的谬论是,你能够凭借一己之力振作起来,将坏的形势扭转为好的形势。现实是,在没有家人、朋友、学校和社区帮助的情况下,找到机会的可能性几乎为零。题干中的lift应,故答案选I)。",
+          "analysisStructured": {
+            "conclusion": "选 I：由题干中的关键词impossible,themselves 美国人不可能完全靠自己摆脱贫困。lift themselves out of poverty和on their own定位至I)段。",
+            "locate": "文章 I) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "Nowadays, it seems none of us can get away from income inequality.",
+          "answer": "C",
+          "evidenceQuote": "Today's faces of income inequality and lack of opportunity look like all of us.",
+          "analysis": "由题干中的关键词none offrom 与原文中的look like",
+          "analysisStructured": {
+            "conclusion": "选 C：由题干中的关键词none offrom 与原文中的look like",
+            "locate": "文章 C) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "Assumptions about poor people become even more negative when they live on welfare.",
+          "answer": "L",
+          "evidenceQuote": "Assumptions get worse when people who are poor use government benefits to help them survive.",
+          "analysis": "由题干中的关键词Assumptions,themselves out of poverty与原文中的pull yourself up相对can get away 如今,似乎没有人能摆脱收入不平等。us和income inequality定位至C)段首句。该句提到,如今收入不平等和机会的缺失是我们都面临的问题。题干中的none of us can get awayall of us相对应,故答案选C)。become even 当穷人靠福利生活时,关于他们的假设就welfare. 会变得更消极。more negative 和live on welfare定位至L)段第二句。该句提到,当穷人利用政府救济来帮助他们生存时,这些假设变得更加糟糕。题干中的more negative 与原文中的worse 相对应;live benefits to help them survive相对应,故答案选L)。",
+          "analysisStructured": {
+            "conclusion": "选 L：由题干中的关键词Assumptions,themselves out of poverty与原文中的pull yourself up相对can get away 如今,似乎没有人能摆脱收入不平等。us和income inequality定位至C)段首句。",
+            "locate": "文章 L) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C)and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "Boredom has, paradoxically, become quite interesting to academics lately. In early May, London's Boring Conference celebrated seven years of delighting in dullness. At this event, people flocked to talks about weather, traffic jams and vending-machine sounds, among other sleep-inducing topics.",
+            "What, exactly, is everybody studying? One widely accepted psychological definition of boredom is\"the distasteful experience of wanting, but being unable, to engage in satisfying activity.\" But how can you quantify a person's boredom level and compare it with someone else's? In 1986, psychologists introduced the Boredom Proneness Scale, designed to measure an individual's overall tendency to feel bored. By contrast, the Multidimensional State Boredom Scale, developed in 2008, measures a person's feelings of boredom in a given situation.",
+            "Boredom has been linked to behavior issues including inattentive driving, mindless snacking, excessive drinking, and addictive gambling. In fact, many of us would choose pain over boredom. One team of psychologists discovered that two-thirds of men and a quarter of women would rather self-administer electric shocks than sit alone with their thoughts for 15 minutes. Researching this phenomenon, another team asked volunteers to watch boring, sad, or neutral films, during which they could self-administer electric shocks. The bored volunteers shocked themselves more and harder than the sad or neutral ones did.",
+            "But boredom isn't all bad. By encouraging self-reflection and daydreaming, it can spur creativity. An early study gave participants abundant time to complete problem-solving and word-association exercises. Once all the obvious answers were exhausted, participants gave more and more inventive answers to combat boredom.A British study took these findings one step further, asking subjects to complete a creative challenge (coming up with a list of alternative uses for a household item). One group of subjects did a boring activity first, while the others went straight to the creative task. Those whose boredom pumps had been primed were more productive.",
+            "In our always-connected world, boredom may be a hard-to-define state, but it is a fertile one. Watch paint dry or water boil, or at least put away your smartphone for a while, and you might unlock your next big idea."
+          ],
+          "paragraphsZh": [
+            "出人意料的事,学者们最近对无聊很感兴趣。五月初,伦敦的“无聊大会”庆祝了七年以来那些无聊中的快乐。在这次活动中,人们蜂拥地谈论天气、交通堵塞、自动售货机的声音以及其他引入入睡的话题。",
+            "大家究竟在研究什么? 一个被广泛接受的关于无聊的心理学定义是“渴望但又无法参加令人满意的活动而产生的令人不快的经历”。但是你如何量化一个人的无聊程度并将其与其他人的无聊程度进行比较呢? 1986年,心理学家推出了无聊倾向量表,旨在测量一个人感到无聊的总体2020-12四级试题(第2套) · ·倾向。相比之下,2008年开发的多维状态无聊量表则测量一个人在特定情境下的无聊感。",
+            "无聊与一些行为问题有关,包括分心驾驶、漫不经心地吃零食、过度饮酒和赌博成瘾。事实上,我们中的许多人宁愿选择痛苦而不是无聊。一个心理学家小组发现,三分之二的男性和四分之一的女性宁愿自我电击,也不愿独坐思考15分钟。另一个研究小组在研究这一现象时,让志愿者观看无聊、悲伤或平淡的电影,在此期间他们可以自我电击。无聊的志愿者比悲伤或平静的志愿者电击自己的次数更多,程度更狠。",
+            "但无聊并不都是坏事。通过鼓励自我反省和幻想,它可以激发创造力。一项早期的研究给参与者充裕的时间来完成问题解决和词汇联想练习。一旦所有显而易见的答案都用尽了,参与者就给出了越来越有创意的答案来战胜无聊。英国的一项研究进一步推进了这些发现,要求受试者完成一项创造性挑战(列出一份家庭用品的其他用途清单)。一组受试者先进行了一项无聊的活动,而其他人则直接进行创造性任务。那些事先体会过无聊活动的受试者们列出了更多用途。",
+            "在我们这个始终相连的世界里,无聊也许是一种难以定义的状态,但却是一种多产的状态。看着油漆变干或者水沸腾,或者至少把你的智能手机暂时收起来一会儿,你可能会解锁你的又一个了不起的创意。"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "When are people likely to experience boredom, according to an accepted psychological definition?",
+              "options": {
+                "A": "When they don't have the chance to do what they want.",
+                "B": "When they don't enjoy the materials they are studying.",
+                "C": "When they experience something unpleasant.",
+                "D": "When they engage in some routine activities."
+              },
+              "answer": "A",
+              "evidencePara": 2,
+              "analysis": "When are people likely to according to an accepted psychological A) When they don􀆳t have thethey want.B) When they don􀆳t enjoy the studying.C) When they experienceD) When they engage in some解析:根据题干关键词acceptedboredom, 根据一项公认的心理学定义,人们什么experience definition? 时候可能会感到无聊?chance to do what A) 当他们没有机会做自己想做的事时。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋materials are B) 当他们不喜欢正在学习的材料时。theyC) 当他们经历了不愉快的事情时。something unpleasant.routine activities. D) 当他们参加一些例行活动时。psychological definition定位至第二段第二句。该句提到,一个被广泛接受的关于无聊的心理学定义是“渴望但又无法参加令人满意的活动而产生的令人不快的经历”。故答案选A)项。其他三项均不符合心理学定义的内容,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：When are people likely to according to an accepted psychological A) When they don􀆳t have thethey want.B) When they don􀆳t enjoy the studying.C) When they experienceD) When they engage in some解析:根据题干关键词acceptedboredom, 根据一项公认的心理学定义,人们什么experience definition? 时候可能会感到无聊?chance to do what A) 当他们没有机会做自己想做的事时。",
+                "locate": "文章第 2 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What does the author say boredom can lead to?",
+              "options": {
+                "A": "Determination.",
+                "B": "Concentration.",
+                "C": "Mental deterioration.",
+                "D": "Harmful conduct."
+              },
+              "answer": "D",
+              "evidencePara": 3,
+              "analysis": "What does the author say boredom can leadA) Determination.B) Concentration.C) Mental deterioration.D) Harmful conduct.解析:题目就提问。根据题干关键词boredomto? 作者说无聊会导致什么?A) 决心。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 注意力集中。C) 精神颓废。D) 有害行为。can lead to定位至第三段首句。该句提到,无聊与一些行为问题有关,包括分心驾驶、漫不经心地吃零食、过度饮酒和赌博成瘾。这些行为都是不好的行为习惯,故答案选D)项。A)项在文中并未提及,故排除;B)项与定位句中提到的inattentive不符,故排除;过度饮酒和赌博成瘾或许可以概括为“精神颓废”,但分心驾驶和漫不经心地吃零食不属于“精神颓废”,因此C)项不能概括文中提到的所有行为,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：What does the author say boredom can leadA) Determination.B) Concentration.C) Mental deterioration.D) Harmful conduct.解析:题目就提问。",
+                "locate": "文章第 3 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What is the finding of one team of psychologists in their experiment?",
+              "options": {
+                "A": "Volunteers prefer watching a boring movie to sitting alone deliberating.",
+                "B": "Many volunteers choose to hurt themselves rather than endure boredom.",
+                "C": "Male volunteers are more immune to the effects of boredom than females.",
+                "D": "Many volunteers are unable to resist boredom longer than fifteen minutes."
+              },
+              "answer": "B",
+              "evidencePara": 3,
+              "analysis": "What is the finding of one team· ·of psychologists in 一组心理学家在他们的实验中发现了􀪋􀪋􀪋2020-12四级试题(第2套)their experiment?A) Volunteers prefer watchingsitting alone deliberating.B) Many volunteers choose torather than endure boredom.C) Male volunteers are more effects of boredom thanD) Many volunteers are unable longer than fifteen minutes.解析:根据题干关键词finding of什么?a movie to A) 比起独自坐在那里思考,志愿者更boring喜欢看无聊的电影。hurt themselves B) 许多志愿者宁愿自我伤害也不愿忍􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 受无聊。immune to the C) 与女性志愿者相比,男性志愿者更females. 不容易受到无聊的影响。to resist boredom D) 许多志愿者无法忍受超过15 分钟的无聊。One team of psychologists定位至第三段第三句。该句提到,一个心理学家小组发现,三分之二的男性和四分之一的女性宁愿自我电击,也不愿独坐思考15分钟。可知,“许多志愿者宁愿自我伤害也不愿忍受无聊”,故答案选B)项。A)项中的“watching a boring movie”是另一个研究小组的研究内容,故排除;该项研究发现,三分之二的男性和四分之一的女性宁愿自我电击,说明,男性更易受到无聊的影响,故排除C)项;D)项属曲解文意,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：What is the finding of one team· ·of psychologists in 一组心理学家在他们的实验中发现了􀪋􀪋􀪋2020-12四级试题(第2套)their experiment?A) Volunteers prefer watchingsitting alone deliberating.B) Many volunteers choose torather than endure boredom.C) Male volunteers are more effects of boredom thanD) Many volunteers are unable longer than fifteen minutes.解析:根据题干关键词finding of什么?a movie to A) 比起独自坐在那里思考,志愿者更boring喜欢看无聊的电影。",
+                "locate": "文章第 3 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 49,
+              "stem": "Why does the author say boredom isn't all bad?",
+              "options": {
+                "A": "It stimulates memorization.",
+                "B": "It allows time for relaxation.",
+                "C": "It may promote creative thinking.",
+                "D": "It may facilitate independent learning."
+              },
+              "answer": "C",
+              "evidencePara": 4,
+              "analysis": "Why does the author say boredom isn􀆳tA) It stimulates memorization.B) It allows time for relaxation.C) It may promote creative thinking.D) It may facilitate independent learning.解析:根据题干关键词boredom isn􀆳t allall bad? 为什么作者说无聊也不全是坏事?A) 它激发记忆力。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 它让人有放松的时间。C) 它可以促进创造性思维。D) 它可以促进独立学习。bad定位至第四段首句。该句提到,但无聊并不都是坏事。通过鼓励自我反省和幻想,它可以激发创造力。故答案选C)项。其他三项在文中均未提及,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：Why does the author say boredom isn􀆳tA) It stimulates memorization.B) It allows time for relaxation.C) It may promote creative thinking.D) It may facilitate independent learning.解析:根据题干关键词boredom isn􀆳t allall bad? 为什么作者说无聊也不全是坏事?A) 它激发记忆力。",
+                "locate": "文章第 4 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What does the author suggest one do when faced with a challenging problem?",
+              "options": {
+                "A": "Stop idling and think big.",
+                "B": "Unlock one's smartphone.",
+                "C": "Look around oneself for stimulation.",
+                "D": "Allow oneself some time to be bored."
+              },
+              "answer": "D",
+              "evidencePara": 5,
+              "analysis": "What does the author suggest with a problem?A) Stop idling and think big.B) Unlock one􀆳s smartphone.C) Look around oneself forD) Allow oneself some time解析:根据题干关键词author one do when faced 当一个人面对具有挑战性的问题时,作者建议做什么?A) 停止无所事事,大胆思考。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋B) 开启智能手机。stimulation. C) 环顾四周寻找灵感。to be bored. D) 给自己留一些无聊的时间。suggest定位至末段。该段第二句提到,看着油漆变干或者水沸腾,或者至少把你的智能手机暂时收起来一会儿,你可能会解锁你的又一个了不起的创意。说明,当你做一些无聊的事情时,让头脑放松,可能会想出了不起的创意;那么在面对具有挑战性的问题时,也可以这么做。故答案选D)项。A)项和C)项在文中均未提及,故排除;B)项与作者所提的建议相悖,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：What does the author suggest with a problem?A) Stop idling and think big.B) Unlock one􀆳s smartphone.C) Look around oneself forD) Allow oneself some time解析:根据题干关键词author one do when faced 当一个人面对具有挑战性的问题时,作者建议做什么?A) 停止无所事事,大胆思考。",
+                "locate": "文章第 5 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "Forests in countries like Brazil and the Congo get a lot of attention from environmentalists, and it is easy to see why. South America and sub-Saharan Africa are experiencing deforestation on an enormous scale: every year almost 5 million hectares are lost. But forests are also changing in rich Western countries. They are growing larger, both in the sense that they occupy more land and that the trees in them are bigger. What is going on?",
+            "Forests are spreading in almost all Western countries, with the fastest growth in places that historically had rather few trees. In 1990 28% of Spain was forested; now the proportion is 37%. In both Greece and Italy, the growth was from 26% to 32% over the same period. Forests are gradually taking more land in America and Australia. Perhaps most astonishing is the trend in Ireland. Roughly 1% of that country was forested when it became independent in 1922. Now forests cover 11% of the land, and the government wants to push the proportion to 18% by the 2040s.",
+            "Two things are fertilising this growth. The first is the abandonment of farmland, especially in high, dry places where nothing grows terribly well. When farmers give up trying to earn a living from farming or herding, trees simply move in. The second is government policy and subsidy. Throughout history, governments have protected and promoted forests for diverse reasons, ranging from the need for wooden warships to a desire to promote suburban house-building. Nowadays forests are increasingly welcome because they suck in carbon pollution from the air. The justifications change, the desire for more trees remains constant.",
+            "The greening of the West does not delight everyone. Farmers complain that land is being taken out of use by generously subsidised tree plantations. Parts of Spain and Portugal suffer from terrible forest fires. Others simply dislike the appearance of forests planted in neat rows. They will have to get used to the trees, however. The growth of Western forests seems almost as unstoppable as deforestation elsewhere."
+          ],
+          "paragraphsZh": [
+            "巴西和刚果等国的森林受到了环保主义者的广泛关注,原因很容易理解。南美洲和撒哈拉以南的非洲正经历着大规模的森林砍伐:每年有近500万公顷的森林被砍伐殆尽。但在富裕的西方国家,森林也在发生变化。它们的面积越来越大,不仅是因为占据了更多的土地,而且树木也越来越大。这是怎么回事呢?2020-12四级试题(第2套)",
+            "几乎所有的西方国家的森林都在扩张,在历史上树木稀少的地方增长得最快。1990年,西班牙28%的土地被森林所覆盖,现在这个比例是37%。希腊和意大利同期的增长率从26%上升到了32%。在美国和澳大利亚,森林正逐渐占据更多的土地。也许最令人吃惊的是爱尔兰的趋势。该国在1922年独立时,大约有1%的土地被森林覆盖。现在森林覆盖了11%的土地,政府希望到21世纪40年代将这一比例提高到18%。",
+            "有两个因素在促进这种增长。首先是放弃农田,尤其是在高海拔且干旱的地方,那里没有什么东西能长得很好。当农场主放弃了以务农或放牧为生的努力时,树木就会种进来。其次是政府政策和补贴。纵观历史,各国政府都出于各种原因保护和推广森林的发展,从需要木制战舰到希望推动郊区房屋建设。如今,森林越来越受欢迎,因为它们吸收空气中的碳污染。理由改变了,对更多树木的渴望依然不变。",
+            "西方的绿化并不能让每个人都喜欢。农场主们抱怨说,政府慷慨资助的植树造林使土地失去了用途。西班牙和葡萄牙部分地区遭受严重的森林火灾。其他人只是不喜欢森林整齐排列的样子。不过,他们将不得不习惯这些树。西方国家森林的增长似乎和其他地方的森林砍伐一样几乎势不可挡。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What is catching environmentalists' attention nowadays?",
+              "options": {
+                "A": "Rich countries are stripping poor ones of their resources.",
+                "B": "Forests are fast shrinking in many developing countries.",
+                "C": "Forests are eating away the fertile farmland worldwide.",
+                "D": "Rich countries are doing little to address deforestation."
+              },
+              "answer": "B",
+              "evidencePara": 3,
+              "analysis": "What is catching environmentalists'􀆳nowadays?A) Rich countries are strippingresources.B) Forests are fast shrinking in countries.C) Forests are eating away the world wide.D) Rich countries are doingdeforestation.解析:根据题干关键词environment a lists􀆳attention 现在什么引起了环保主义者们的注意?poor ones of their A) 富裕国家正在抢夺贫穷国家的资源。many developing B) 许多发展中国家的森林面积在迅速􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋减少。fertile farmland C) 森林正在侵蚀全世界肥沃的农田。little to address D) 富裕国家在解决森林砍伐问题上无所作为。attention定位至文章首句。该句提到,巴西和刚果等国的森林受到了环保主义者的广泛关注,原因很容易理解。随后进一步指出原因是南美洲和撒哈拉以南的非洲正经历着大规模的森林砍伐。可知,“许多发展中国家的森林面积在迅速减少”引起了环保主义者们的注意,故答案选B)项。A)项在文中并未提及,故排除;第三段中提到,在西方国家,由于某些地区放弃了种什么都长不好的农田,因此才会有树木种进来。说明,并非森林侵蚀了肥沃的农田,故排除C)项;第三段中提到,森林面积增加的第二个因素是政府出于各种原因保护和推广森林的发展。说明,西方富裕国家对于解决森林砍伐问题并非无作为,故排除D)项。",
+              "analysisStructured": {
+                "conclusion": "选 B：What is catching environmentalists'􀆳nowadays?A) Rich countries are strippingresources.B) Forests are fast shrinking in countries.C) Forests are eating away the world wide.D) Rich countries are doingdeforestation.解析:根据题干关键词environment a lists􀆳attention 现在什么引起了环保主义者们的注意?poor ones of their A) 富裕国家正在抢夺贫穷国家的资源。",
+                "locate": "文章第 3 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 52,
+              "stem": "Which countries have the fastest forest growth?",
+              "options": {
+                "A": "Those that have newly achieved independence.",
+                "B": "Those that have the greatest demand for timber.",
+                "C": "Those that used to have the lowest forest coverage.",
+                "D": "Those that provide enormous government subsidies."
+              },
+              "answer": "C",
+              "evidencePara": 2,
+              "analysis": "Which countries have the fastestA) Those that have newlyB) Those that have the greatestC) Those that used to have theD) Those that provide enormous解析:根据题干关键词fastest· ·forest growth? 哪些国家的森林生长得最快?achieved A) 那些刚取得独立的国家。independence.demand for timber. 􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 那些对木材需求量最大的国家。lowest forest C) 那些过去森林覆盖率最低的国家。coverage.subsidies. D) 那些提供巨大政府补贴的国家。government forest growth定位至第二段首句。该句提到,几乎所有的西方2020-12四级试题(第2套)国家的森林都在扩张,在历史上树木稀少的地方增长得最快。故答案选C)项。第二段中提到,爱尔兰在1922年独立,并不是指newly achieved independence,故排除A)项;B)项在文中并未提及,故排除;第三段中提到的government policy and subsidy指的是政府的政策和补贴促进了森林的扩张,但并未提及这个因素和森林增长快之间的关系,故排除D)项。",
+              "analysisStructured": {
+                "conclusion": "选 C：Which countries have the fastestA) Those that have newlyB) Those that have the greatestC) Those that used to have theD) Those that provide enormous解析:根据题干关键词fastest· ·forest growth? 哪些国家的森林生长得最快?achieved A) 那些刚取得独立的国家。",
+                "locate": "文章第 2 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What has encouraged forest growth historically?",
+              "options": {
+                "A": "The government's advocacy.",
+                "B": "The use of wood for fuel.",
+                "C": "The favourable climate.",
+                "D": "The green movement."
+              },
+              "answer": "A",
+              "evidencePara": 3,
+              "analysis": "What has encouraged forest growthA) the Government􀆳s advocacy.B) The use of wood for fuel.C) The favourable climate.D) The green movement.解析:根据题干关键词encouraged historically? 是什么促进了历史上森林的增加?A) 政府的倡导。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋 B) 用木头作燃料。C) 良好的气候。D) 绿色运动。forest growth定位至第三段首句。该句提到,有两个因素在促进这种增长。即放弃农田和政府的政策及补贴;第五句中还提到,纵观历史,各国政府都出于各种原因保护和推广森林的发展。可知,“政府的倡导”促进了历史上森林面积的增加,故答案选A)项。其他三项在文中均未提及,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：What has encouraged forest growthA) the Government􀆳s advocacy.B) The use of wood for fuel.C) The favourable climate.D) The green movement.解析:根据题干关键词encouraged historically? 是什么促进了历史上森林的增加?A) 政府的倡导。",
+                "locate": "文章第 3 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What accounts for our increasing desire for forests?",
+              "options": {
+                "A": "Their unique scenic beauty.",
+                "B": "Their use as fruit plantations.",
+                "C": "Their capability of improving air quality.",
+                "D": "Their stable supply of building materials."
+              },
+              "answer": "C",
+              "evidencePara": 3,
+              "analysis": "What accounts for our increasing forests?A) Their unique scenic beauty.B) Their use as fruit plantations.C) Their cap ability of improving airD) Their stable supply of building解析:根据题干关键词our increasing desire for 是什么导致了我们对森林的需求量的增加?A) 它们独特的景观美。􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋B) 它们可用于种植水果。C) 它们改善空气质量的能力。quality.materials. D) 它们对建筑材料的稳定供应。desire for forests定位至第三段倒数第二句。该句提到,森林越来越受欢迎,因为它们吸收空气中的碳污染。可知,森林可以改善空气质量,",
+              "analysisStructured": {
+                "conclusion": "选 C：What accounts for our increasing forests?A) Their unique scenic beauty.B) Their use as fruit plantations.C) Their cap ability of improving airD) Their stable supply of building解析:根据题干关键词our increasing desire for 是什么导致了我们对森林的需求量的增加?A) 它们独特的景观美。",
+                "locate": "文章第 3 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What does the author conclude about the prospects of forestation?",
+              "options": {
+                "A": "Deserts in sub-Saharan Africa will diminish gradually.",
+                "B": "It will play a more and more important role in people's lives.",
+                "C": "Forest destruction in the developing world will quickly slow down.",
+                "D": "Developed and developing countries are moving in opposite directions."
+              },
+              "answer": "D",
+              "evidencePara": 1,
+              "analysis": "What does the author conclude forest at i on?A) Deserts in sub-Saharangradually.B) It will play a more and people􀆳s lives.C) Forest destruction in the quickly slow down.D) Developed and developing opposite directions.解析:根据题干关键词conclude和prospects故答案选C)项。其他三项在文中均未提及,故排除。about the of 作者对植树造林的前景有何结论?prospects Africa will diminish A) 撒哈拉以南的非洲地区的沙漠将逐渐减少。more important role in B) 它会在人们的生活中扮演越来越重􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋􀪋要的角色。developing world will C) 发展中国家的森林破坏将迅速放缓。countries are moving in D) 发达国家和发展中国家正在朝相反的方向发展。of forestation定位至文章末句。该句提到,西方国家森林的增长似乎和其他地方的森林砍伐一样几乎势不可挡。该句呼应开头提到的西方富裕国家森林增多,有些发展中国家森林减少。说明,作者认为“发达国家和发展中国家正在朝相反的方向发展”,故答案选D)项。文章首段中提到的是撒哈拉以南的非洲地区的森林将会继续减少,而不是沙漠减少,故排除A)项;B)项在文中并未提及,2020-12四级试题(第2套) · ·故排除;C)项与文中所表述的内容相悖,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：What does the author conclude forest at i on?A) Deserts in sub-Saharangradually.B) It will play a more and people􀆳s lives.C) Forest destruction in the quickly slow down.D) Developed and developing opposite directions.解析:根据题干关键词conclude和prospects故答案选C)项。",
+                "locate": "文章第 1 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "春节前夕吃团圆饭是中国人的传统。团圆饭是一年中最重要的晚餐,也是家庭团聚的最佳时机,家人生活在不同地方的家庭尤其如此。团圆饭上的菜肴丰富多样,其中有些菜肴有特殊含义。例如,鱼是不可缺少的一道菜,因为汉语中的“鱼”字和“余”字听上去一样。在中国的许多地方,饺子也是一道重要的佳肴,因为饺子象征着财富和好运。",
+    "referenceEn": "It has been a tradition for the Chinese Festival. The reunion dinner is the most the family reunion, especially for families for the reunion dinner are richly varied, fish is always an indispensable to the reunion and \"surplus\" sound the same. In many dish, because they symbolize wealth and is especially true for families whose",
+    "keyPhrases": [
+      "春节 the Spring Festival",
+      "丰富多样 diverse/rich",
+      "例如 For example",
+      "春节前夕 on the eve of",
+      "最佳时机 the best/perfect time/moment",
+      "团圆饭上的菜肴 The dishes for",
+      "有特殊含义 have/",
+      "不可缺少的 indispensable/",
+      "佳肴 delicacy",
+      "象征 symbolize/"
+    ],
+    "analysis": "此次翻译所考内容与中国人吃团圆饭的传统有关。1. 第一句中的“做某事是某人的传统”可译为It“春节”可译为the Spring Festival或Chinese句“家人生活在不同地方的家庭尤其如此”译为This句处理为非限制性定语从句,即somethe reunion dinner;“丰富多样”也可译为diverse/rich4. 第四句中的“例如”可译为For example或For necessary/essential;“因为……”也可译为because/for account of+名词;“……和……听上去一样”可译为……sound(s)New Year,因此“春节前夕”可译为on the eve ofplaces;“最佳时机”可译为the best/perfect time/moment。第三句中的“其中有些菜肴”中的“其”指代前半句提到的“团圆饭上的菜肴”,翻译时可将后半of which…;“团圆饭上的菜肴”可译为The dishes forand varied;“有特殊含义”译为have/instance;“不可缺少的”可译为indispensable/第五句需要注意句中的因果逻辑关系。“佳肴”也可译为delicacy;“象征”可译为symbolize/2020-12四级试题(第2套)"
+  }
+}

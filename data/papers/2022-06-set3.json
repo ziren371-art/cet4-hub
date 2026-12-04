@@ -1,0 +1,1992 @@
+{
+  "id": "2022-06-set3",
+  "title": "2022年6月英语四级真题（第3套）",
+  "year": 2022,
+  "month": 6,
+  "set": 3,
+  "audioPath": "audio/2022-06-set1.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "Suppose you are going to write a proposal to your school clinic for improving its service. You are to write about its current problems and possible solutions to these problems. You will have 30 minutes to write the proposal. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": ": A Proposal on Improving School Clinic Service 'The school clinic has been playing a critical role in our campus life. However; with university lockdown, problems have emerged.\n\nTherefore, I, a junior from Law School, am writing to make a proposal.on improving its service. The' problems and suggestions are as follows. First of all, many kinds of vaccines, are only available at off-campus hospitals, which is quite inconvenient.. Since our school hospital has professional doctors, why not provide relevant vaccination services on campus? Secondly, it has been 'quite tiring and time-consuming to have a thorough physical check-up owing to the huge number of students. Hence, an appointment App or a similar 'system will be indispensable to improve efficiency.:In addition, it will be better if necessary emergency medical' aid training can be offered. The commitment. of our school clinic is appreciated by all adopted and our school clinic can provide better healthcare services.",
+    "sampleTranslation": "【1】肯定校医院在大学生活中的关键作用。 【2】 用 However 转折,指出校医院存在的一些问题。 【3】Therefore 提示上下句关系，引出写作目的。 【4】引起下文。 [56]】使用 First of all 和 Secondly 分别指出校内无法打疫苗、体检耗费时间和体力的问题。 【7】提出为学生们提供紧急医疗救助的培训。 【8】结尾段感谢校医院工作人员，并真诚希望上述建议能有助于校医院发展。",
+    "scoringPoints": [
+      "第1段引出话题：强调校医院的重要性，引出校医院的服务需要改善的话题。A Proposal on",
+      "Improving School 第2段具体论证：指出校医院在疫苗接种以及组织体检中存在问题，并针对性Clinic Service 地提出解决方案。",
+      "第3段结尾：表达对建议效果的期待。"
+    ],
+    "usefulExpressions": [
+      "high quality service 优质服务",
+      "be committed to 致力于",
+      "regular health checkups 常规体检",
+      "surgery 手术",
+      "vaccine 疫苗·",
+      "infection 感染",
+      "symptom 症状",
+      "healthcare 医疗保健",
+      "epidemic prevention and control 疫情防控",
+      "timely diagnosis and treatment 及时医治",
+      "optimize healthcare resources 优化医疗资源",
+      "booster shot 加强针",
+      "medical 医学的",
+      "epidemic 传染病"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end o f each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answerfrom thefour choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              178.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A new study finds that beverages containing added sugar might be harmful.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "In the study, researchers analyzed information from over 80,000 women and 37,000 men. Participants worked in the health profession. ( l ) They were followed for approximately three decades. They completed surveys about their diet every four years. They also answered questions about sleep and exercise and health every two years.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The more beverages containing added sugar that people drank, the greater their risk of death was during the study period.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "These beverages included soda? energy drinks and sports drinks. Beverages like pure fruit juice which are sweet but do not contain added sugar were not part of the study.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The findings held even after the researchers considered other factors that could affect people's health. These factors included lack of exercise and not eating enough vegetables. They also included consuming too much meat. Th© scientists say that their results support limiting beverages with added sugar. They argue we should replace them with other drinks, with water being the best choice. However, the researchers admit this is simply their recommendation. The study found only an association ： It did not prove that drinks with added sugar cause early death.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What do we learn about the new study from the news report?",
+                "options": {
+                  "A": "It studied the effects of exercise on sleep.",
+                  "B": "Its participants came from various walks of life.",
+                  "C": "Its findings confirmed those of previous studies.",
+                  "D": "It ran for as long as some thirty years."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。新闻开头提到，在一项新研究中,其研究对象被随访了大约三十年。由此可知，这项研究进行了大约三十年。因此,答案为D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。新闻开头提到，在一项新研究中,其研究对象被随访了大约三十年。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What is the scientists, recommendation?",
+                "options": {
+                  "A": "Eating more vegetables instead of meats.",
+                  "B": "Drinking water instead of beverages with added sugar.",
+                  "C": "Consuming more energy drinks and sports drinks.",
+                  "D": "Forming the habit of exercising regularly."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。新闻末尾提到，科学家的研究结果支持限制添加糖的饮料，他们认为人们应该用其他饮料代替添加糖的饮料，而水是最好的选择。因此,答案为B）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。新闻末尾提到，科学家的研究结果支持限制添加糖的饮料，他们认为人们应该用其他饮料代替添加糖的饮料，而水是最好的选择。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              178.3,
+              292.7
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "German police appealed Friday for information about the possible owners of two 17th-century oil paintings. Police said a 64=year-old man found the paintings in a garbage pile at a highway rest stop last month. He later handed them in to the Cologne police. An initial assessment by an art expert concluded the two framed paintings were originals, police said. One is a landscape painted by the Italian artist Pietro Bellotti dating to 1665. The other is a painting of a boy by the 17th-century Dutch artist Samuel van Hoogstraten, date unknown. Their combined worth is estimated to be around one million euros.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Authorities have not yet confirmed what will happen if the rightful owner is not found. Nevertheless, it is speculated that they could either be handed over to the National Art Museum of Cologne or sold to the public by the local government.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What did German police say about a 64-year-old man?",
+                "options": {
+                  "A": "He asked them about his lost paintings.",
+                  "B": "He knew the owner of two missing paintings.",
+                  "C": "He left his paintings at a highway rest stop.",
+                  "D": "He found two 17th-century oil paintings."
+                },
+                "answer": "D",
+                "analysis": "细节推断题。新闻开头提到，德国警方于周五发出呼吁，征求有关两幅17 世纪的油画可能的所有者的信息。一名64 岁的男子上个月在高速公路休息站的垃圾堆中发现了这两幅画作。由此推断，这位6 4 岁的男子发现了两幅1 7 世纪的油画。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻开头提到，德国警方于周五发出呼吁，征求有关两幅17 世纪的油画可能的所有者的信息。一名64 岁的男子上个月在高速公路休息站的垃圾堆中发现了这两幅画作。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What is the art expert's conclusion about the two framed paintings?",
+                "options": {
+                  "A": "They are imitations.",
+                  "B": "They are originals.",
+                  "C": "They were stolen by an Italian boy.",
+                  "D": "They came from the same artist."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。新闻中提到，警方称,一名艺术专家经初步评估得出结论，这两幅镶框画是原作。因此,答案为B）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。新闻中提到，警方称,一名艺术专家经初步评估得出结论，这两幅镶框画是原作。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              292.7,
+              449.1
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A four-year-old girl has walked eight kilometers through a snowy forest to seek help for her sick grandmother who later died of a heart attack. The young girl braved the threat of bears, wolves and temperatures far below freezing. She made the journey through a remote region in Siberia after waking up to find her grandmother motionless.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Named locally as Karla, she lives alone with her elderly grandmother and her blind grandfather. As a result, the girl's mother is facing a criminal case. She stands accused of leaving a minor in danger in the care of the elderly. She also faces investigation from childcare services, who will also be asking why Karla was left alone with her vulnerable relatives.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  6
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The journey took place in February when temperatures average negative 26 degrees Celsius. Russian reports on social media suggest the forest may have been as cold as negative 34 degrees Celsius. The journey was only recently confirmed by authorities. But though she was suffering from the effects of extreme cold, the child reportedly suffered no life-threatening effects. Last year, a three-year-old boy survived alone for three days in a remote forest in the same region.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What did the four-year-old girl attempt to do?",
+                "options": {
+                  "A": "Look after her grandfather.",
+                  "B": "Leave the remote cold region.",
+                  "C": "Save her sick grandmother.",
+                  "D": "Flee from the threat of bears."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。新闻开头提到，一个四岁的女孩步行八千米穿过一片白雪皑皑的森林，为她生病的祖母寻求帮助。由此可知，这位小女孩是想救她生病的祖母。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。新闻开头提到，一个四岁的女孩步行八千米穿过一片白雪皑皑的森林，为她生病的祖母寻求帮助。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What do we learn from the news report about the girFs mother?",
+                "options": {
+                  "A": "She has to face a criminal charge.",
+                  "B": "She was found lying motionless in the snow.",
+                  "C": "She searched for her daughter in freezing cold.",
+                  "D": "She works in childcare services."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。新闻中提到,那位女孩的母>亲将会面临刑事指控。她被指控把一名未成年人留给老人照顾，将其置于危险之中。因此，答案为A）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。新闻中提到,那位女孩的母>亲将会面临刑事指控。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What happened to the little girl according to the news report?",
+                "options": {
+                  "A": "She was found in a forest after three days.",
+                  "B": "She lay totally unconscious for three days.",
+                  "C": "She suffered from the effects of severe cold.",
+                  "D": "She was finally rescued by her relatives."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。新闻中提到,虽然女孩正遭受极寒所带来的影响，但据报道她没有生命危险。因此,答案为C）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。新闻中提到,虽然女孩正遭受极寒所带来的影响，但据报道她没有生命危险。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end o f each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answerfrom the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              449.1,
+              684.5
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Fve made a new friend recently. Her name is Susan and she's from South Africa.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "How did you meet her?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "We met over WeChat. She has very cool photos on her social media. The photos of her hometown look amazing.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "(8-l)What's her hometown called?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "It's called Cape Town. It's in the southwest of South Africa. She says it5s very green and windy. The city was built by European settlers. And there? s a big mountain that overlooks the c ity.⑼The mountain is called Table Mountain because it's flat at the top.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "That sounds interesting. What are the people there like?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well, Susan says South Africa is very mixed. There are black people and white people and Indian people. (lO)Susan is white. She says her ancestors were from Britain. Many languages are spoken in South Africa, but she only speaks English.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Didn't South Africa host the Football World Cup a few years ago? They must play football a lot then, right?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "I think they play football, but it's not as popular as rugby.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Rugby? What's rugby?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Rugby is a sport with two teams and the players carry the ball in their arms and throw it at each other. The ball is not round and the players push each other. I don't really understand the rules. I think it's very complicated.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "That sounds like a very strange sport indeed. Is it only South Africa that plays it?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "No, it, s also popular in Britain and in other former British colonies like Australia and New Zealand.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "What does the woman say about her new friend Susan? ，:",
+                "options": {
+                  "A": "She shows a real passion for taking photos.",
+                  "B": "She hasjust returned from her hometown.",
+                  "C": "She comes from the city of Cape Town.",
+                  "D": "She has a truly amazing appearance."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。对话开头，女士提到她在微信上交了个新朋友名叫苏珊，男士问苏珊的家乡是2022. 6 / 3 (第 1 套)哪里,女士回答是开普敦。因此,答案为C）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。对话开头，女士提到她在微信上交了个新朋友名叫苏珊，男士问苏珊的家乡是2022. 6 / 3 (第 1 套)哪里,女士回答是开普敦。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "What does the woman say about Table Mountain?",
+                "options": {
+                  "A": "It is as famous as Cape Town.",
+                  "B": "It has a flat surface at the top.",
+                  "C": "It is green and free from pollution.",
+                  "D": "It was named by European settlers."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。女士介绍开普敦时提到这座城市里有一座俯瞰城市的大山被称为桌山，因为它的顶部是平坦的。因此,答案为B）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。女士介绍开普敦时提到这座城市里有一座俯瞰城市的大山被称为桌山，因为它的顶部是平坦的。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "What do we learn from the conversation about the woman's friend Susan?",
+                "options": {
+                  "A": "She has British ancestors.",
+                  "B": "She is of mixed blood.",
+                  "C": "She grew up in India.",
+                  "D": "She speaks several languages."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。对话中女士提到苏珊是白人,她的祖先来自英国。因此,答案为A ）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。对话中女士提到苏珊是白人,她的祖先来自英国。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "What does the woman say about rugby in South Africa?",
+                "options": {
+                  "A": "It is an extremely violent sport.",
+                  "B": "It is becoming a national sport",
+                  "C": "It is originated in New Zealand.",
+                  "D": "It is more popular than football."
+                },
+                "answer": "D",
+                "analysis": "细节推断题。对话中男士和女士谈到足球运动，男士提到南非举办过足球世界杯，于是推测那里的人肯定经常踢足球。女士认为他们会踢足球，但足球不像橄榄球那么受欢迎。由此推断,橄榄球在南非比足球更受欢迎。因此,答案为D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：对话中男士和女士谈到足球运动，男士提到南非举办过足球世界杯，于是推测那里的人肯定经常踢足球。女士认为他们会踢足球，但足球不像橄榄球那么受欢迎。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              684.5,
+              904.9
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Hi, Jennifer. I'm really struggling with this semester's workload. Do you have any advice?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Have you considered making a study guide? It's a tool you can make yourself to take the stress out of studying. Fve been using one since the start of last semester, and it has really helped relieve a lot of study pressure.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Sounds like just what I need. My main problem is that my study folder is full of notes and worksheets, and is badly disorganized. I don't know where to start.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Okay. Well, the main thing is to have everything in the right place. Whatever you're reviewing, it's important that it's arranged for your particular needs of that subject? and in the most user-friendly way you can. What kind of learner are you?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Um, I'm not sure.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well, visual learners prefer using images, pictures, colors, and maps to organize information. Logical learners have a linear mind and would rather use logic, reasoning and systems. I'm an emotional learner, which means I need to connect to information emotionally to understand it.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Oh! I'm very much dependent on vision as a way of taking in information.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well, I suggest reorganizing your notes using color-coded sections in your study guides, or using idea mapping to lay out the infonnation and make it more quickly accessible.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "So you think I should arrange my notes using color and pictures in place of text.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Yes? you'll probably start to grasp information a lot quicker that way. As an emotional learner, I organize my notes into a story that I can connect to and recite to myself.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "That's amazing. I didn't know there were so many different ways to learn.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "What does the woman advise the man do? 同的学习者，有视觉学习者、逻辑学习者等，她是",
+                "options": {
+                  "A": "Prepare a study guide.",
+                  "B": "Consult his advisors.",
+                  "C": "Go over his notes regularly.",
+                  "D": "Take stress-relief sessions."
+                },
+                "answer": "A",
+                "analysis": "细节推断题。对话开头，男士抱怨这学期情感学习者,需要从情感上与信息互联来理解内的课业让他很痛苦并咨询女士的建议，女士反问容。因此,答案为B）。男士是否考虑过准备一份学习指南，这就是女士",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话开头，男士抱怨这学期情感学习者,需要从情感上与信息互联来理解内的课业让他很痛苦并咨询女士的建议，女士反问容。因此,答案为B）。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What is the biggest problem the man has with his studies? 视觉学习者后，建议他在学习指南中使用彩色编 © 【精析】事实细节题。对话中男士指出自己的主要 码来整理笔记，或者使用思维导图来展示信息,使 问题是学习文件夹里塞满了笔记和活页练习题， 其更易懂。接着男士再次转述了女士的意思，并 而且杂乱无章。因此,答案为C）。 得到了女士的肯定回答。由此可知，女士认为男",
+                "options": {
+                  "A": "His worksheets are terribly messy.",
+                  "B": "He finds the workload too heavy.",
+                  "C": "His study folder is badly disorganized.",
+                  "D": "He has difficulty taking notesquickly."
+                },
+                "answer": "C",
+                "analysis": "答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "正确答案为 C。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "What kind of learner does the woman say she is? 士可以用色彩和图画的形式做笔记。因此，答案",
+                "options": {
+                  "A": "A visual learner.",
+                  "B": "An emotional learner.",
+                  "C": "An organized learner.",
+                  "D": "A logical learner."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。对话中女士向男士介绍了不为A ）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。对话中女士向男士介绍了不为A ）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What does the woman think the man can do with 的建议，故答案为A ）。 his notes?",
+                "options": {
+                  "A": "Arrange them using color and pictures.",
+                  "B": "Restructure them in a logical way.",
+                  "C": "Commit them to memory after class.",
+                  "D": "Organize them into a well-connected story."
+                },
+                "answer": "A",
+                "analysis": "细节推断题。对话中，女士了解到男士是",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话中，女士了解到男士是",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages At the end o f each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answerfrom thefour choices markedA), B),",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              904.9,
+              1116.2
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "The golden rule is a moral principle which states that you should treat others the way you want to be treated yourself. For example, if you want people to treat you with respect, you should treat them with respect.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Different people tend to be exposed to different forms of the golden rule, based on factors such as the religion in their society.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "However, all forms of the golden rule revolve around the same concept. Namely, they help you treat others better, by using the way you yourself would want to be treated as a guide of how to behave. A notable criticism of the golden rule is that its application can lead to undesirable outcomes, when it conflicts with laws and ethical principles.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  17
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "For example, if someone breaks the law, the golden rule would suggest that we should let them go, because we would not want to be punished ourselves.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "However, this issue with the golden rule can be dealt with in a general manner, by viewing this principle as one of several principles that we use to guide our behavior as individuals and as a society. Specifically, in the example described above, most individuals and societies choose to place laws and ethical principles above the golden rule. This means that they strive to implement the golden rule whenever possible, as long as it doesn't clash with a more important concept.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What do we learn from the passage about the golden rule?",
+                "options": {
+                  "A": "It is mainly based on a society's religion.",
+                  "B": "It is interpreted differently in different times.",
+                  "C": "It is a code of conduct based on laws and ethics.",
+                  "D": "It is a moral principle to guide people's behavior."
+                },
+                "answer": "D",
+                "analysis": "细节推断题。短文开头指出，黄金法则是一种道德原则，它阐释了你应该以你希望自己被对待的方式对待他人。并举例说明要想得到别人的尊重，就必须尊重别人。由此推断，黄金法则是指导人们行为的道德原则。因此,答案为D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文开头指出，黄金法则是一种道德原则，它阐释了你应该以你希望自己被对待的方式对待他人。并举例说明要想得到别人的尊重，就必须尊重别人。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What is a notable criticism of the golden rule?",
+                "options": {
+                  "A": "It may lead to misunderstanding despite good intentions.",
+                  "B": "It assumes that human beings are all good-natured.",
+                  "C": "It may sometimes produce undesirable outcomes.",
+                  "D": "It fails to consider the complexity of human relationships."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。短文中提到,对黄金法则的一个值得注意的批评是，当它与法律和道德原则相冲突时，它的应用会导致不良的后果。因此，答案为C）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。短文中提到,对黄金法则的一个值得注意的批评是，当它与法律和道德原则相冲突时，它的应用会导致不良的后果。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What does the example of someone breaking the law serve to show?",
+                "options": {
+                  "A": "The golden rule is often in conflict with certain laws and ethical principles.",
+                  "B": "The golden rule must sometimes give way to more important principles.",
+                  "C": "Failure to follow the golden rule may lead to violation of laws and ethics.",
+                  "D": "Observing the golden rule is the first step to becoming a responsible citizen."
+                },
+                "answer": "B",
+                "analysis": "细节推断题。短文中提到，如果有人违法,按照黄金法则，我们会不计较，因为我们不想让自己受到惩罚。然而大多数人会选择将法律和道德准则置于黄金法则之上，这意味着他们会尽可能地执行黄金法则，只要它不与更重要的概念冲突。因此,答案为B）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文中提到，如果有人违法,按照黄金法则，我们会不计较，因为我们不想让自己受到惩罚。然而大多数人会选择将法律和道德准则置于黄金法则之上，这意味着他们会尽可能地执行黄金法则，只要它不与更重要的概念冲突。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1116.2,
+              1313.2
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Today, many large corporations stress the importance of diversity on their websites, but current statistics show that the typical manager in America still tends to be white and male. Obviously, the desire to bring about diversity has not translated into corporate reality.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Why useless? A team of researchers from the University of Basel published their new study about people's attitudes towards diversity at work. They found that people have a wide range of opinions concerning diversity. On the one hand, many see value in diversity, which can contribute a variety of perspectives, encourage new ideas, and generate innovative solutions. On the other hand, they assume that it might be difficult to work with someone who has completely different views, speaks a different language, or has a different style of work.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  20
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The actual value they attribute to diversity depends on the decision-making perspective. Doubts about the practicability of diversity have a greater weight if a person is directly affected. In other words, when a person's own work group is involved, they tend to prefer team members who are similar to themselves. But when people make decisions for others, they typically put together a more diverse team. These findings could help organizations become more diverse. Companies need to pay attention to who makes hiring and team decisions.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  21
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "These decisions should not only be made by those directly affected. People who are not directly involved in the group's daily work should also take part.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What do we learn from the current statistics about diversity in large corporations?",
+                "options": {
+                  "A": "Many of them find it rather difficult to manage.",
+                  "B": "They have not seen as much diversity as desired.",
+                  "C": "Many of them have an increasingly diversified staff.",
+                  "D": "They have not quite grasped the concept of diversity."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。短文开头提到，许多大公司在其网站上强调多元化的重要性，但目前的统计数据显示，美国的经理人仍然大都是白人和男性O显然,实现多元化的愿望并没有在企业中成为现实。因此,答案为B）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。短文开头提到，许多大公司在其网站上强调多元化的重要性，但目前的统计数据显示，美国的经理人仍然大都是白人和男性O显然,实现多元化的愿望并没有在企业中成为现实。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What is the newly published study focused on?",
+                "options": {
+                  "A": "Initiatives to achieve diversity in large corporations.",
+                  "B": "Advantages and disadvantages of a diversified team.",
+                  "C": "People's attitudes towards diversity at the workplace.",
+                  "D": "Innovative ideas and solutions resulting from diversity."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。短文中提到，巴塞尔大学的一组研究人员发表了一项新研究,该研究与人们对工作中的多元化的态度有关。因此,答案为C）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。短文中提到，巴塞尔大学的一组研究人员发表了一项新研究,该研究与人们对工作中的多元化的态度有关。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What do the findings of the new study show?",
+                "options": {
+                  "A": "People prefer to work with team members similar to themselves.",
+                  "B": "Employers attach great importance to their corporations' diversity.",
+                  "C": "Employers differ, from employees in their perspectives on diversity.",
+                  "D": "Doubts about the practicability of diversity are gradually disappearing."
+                },
+                "answer": "A",
+                "analysis": "细节推断题。短文中提到,当人们参与到自己的工作团队中时,他们往往更喜欢与自己相似的团队成员。因此,答案为A）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文中提到,当人们参与到自己的工作团队中时,他们往往更喜欢与自己相似的团队成员。因此,答案为A）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1313.2,
+              1538.9
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Communication can essentially be divided into two categories： the written and the spoken. How the balance is struck between these two forms of communication- - the point at which one needs to be exchanged for another-really depends on individual cultures. Understanding when it's appropriate to exchange one form for another can be a major key to success in international business.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Many cultures place a much greater value on the spoken word than the American working culture does. In parts of the Middle East, you'll find spoken word agreements are seen as seriously binding. A person's word is linked to their honor, so verbal agreements are seen as important, whereas written contracts are taken as memos of understanding. Western working culture tends to place a high value on the written word, and this reaches its highest level of intensity when it comes to contracts. In the US, France and Germany, written contracts tend to be seen as something that must be strictly carried out. By contrast, other cultures may not see written contracts as quite so binding. It can prove a challenge to Western businesses if your business partner wants to renegotiate terms that you thought were already agreed on. For example, a Japanese firm may have signed a contract, but they may not feel bound by every detail of it—particularly if circumstances later change.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  23,
+                  24,
+                  25
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Such differences in value that different working cultures place on the written word tend to cause many problems when it comes to business relationships.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What is a major key to success in international business according to the passage?",
+                "options": {
+                  "A": "Choosing the best time for signing a business contract.",
+                  "B": "Changing one's form of communication from time to time.",
+                  "C": "Laying equal stress on written and spoken communication.",
+                  "D": "Using different forms of communication appropriately."
+                },
+                "answer": "D",
+                "analysis": "细节推断题。短文开头提到，交流可分为书面交流和口头交流，人们什么时候需要书面或口头交流取决于他们的文化。知道适时将一种形式换成另一种形式是在国际业务中取得成功的关键。因此,答案为D ）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文开头提到，交流可分为书面交流和口头交流，人们什么时候需要书面或口头交流取决于他们的文化。知道适时将一种形式换成另一种形式是在国际业务中取得成功的关键。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What does the passage say about spoken word agreements in some Middle East countries?",
+                "options": {
+                  "A": "They are regarded as seriously binding.",
+                  "B": "They are seldom honored by business partners.",
+                  "C": "They are taken as memos of understanding.",
+                  "D": "They are to be confirmed in written form."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。短文中提到，在中东部分地区，口头协议被视为具有很强的约束力，一个人的言语与他们的信誉相关，而书面合同则被当作协议备忘录。因此,答案为A ）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。短文中提到，在中东部分地区，口头协议被视为具有很强的约束力，一个人的言语与他们的信誉相关，而书面合同则被当作协议备忘录。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "What do we learn about the Western working culture?",
+                "options": {
+                  "A": "It has reached the highest level of evolution.",
+                  "B": "It places a high value on written contracts.",
+                  "C": "It regards written contracts as unalterable.",
+                  "D": "It has seen a decline in verbal agreements."
+                },
+                "answer": "B",
+                "analysis": "细节推断题。短文中提到,西方的工作文化倾向于高度重视书面文字，这在合同方面更为明显。因此,答案为B）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文中提到,西方的工作文化倾向于高度重视书面文字，这在合同方面更为明显。因此,答案为B）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "How does a Japanese firm tend to view a written contract?",
+                "options": {
+                  "A": "Its details cannot be renegotiated.",
+                  "B": "It has to be carried out to the letter.",
+                  "C": "It strengthens business partnerships.",
+                  "D": "Its terms may not be strictly binding."
+                },
+                "answer": "D",
+                "analysis": "细节推断题。短文中提到，有些文化中，书面合同条款可能没有严格的约束力,并举例一家日本公司已经签订了一份合同，但他们可能不会被合同的每一个细节所约束，尤其是在后来情况发生变化的情况下。由此可见，日本公司认为合同条款可能没有严格的约束力。因此，答案为D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文中提到，有些文化中，书面合同条款可能没有严格的约束力,并举例一家日本公司已经签订了一份合同，但他们可能不会被合同的每一个细节所约束，尤其是在后来情况发生变化的情况下。由此可见，日本公司认为合同条款可能没有严格的约束力。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blankfrom a list o f choices given in a word bank following the passage. Read the passage through carefully before making your choices, Each choice in the bank is identified by a letter. Please mark the corresponding letterfor each item on Answer Sheet 2 with a single line through the centre. You may not use any o fthe words in the bank more than once.",
+      "passage": "You might think of your teeth as tools, like built-in knives and forks, but if they are mere tools, why do they feel pain and wouldn't it be better if they could just {{26}} under any condition? In spite of our {{27}} discomfort, it turns out there's a good reason our teeth are so sensitive. Tooth pain is a {{28}} mechanism that ensures when a tooth is being damaged we'll notice and do something about it.\n\nIf we eat something too hot or too cold, or if the tooth is worn down enough where the tissue {{29}} is exposed, all of those things cause pain, and then the pain causes the person not to use that tooth to try to protect it a little bit more. So it's really a protective mechanism more than anything else. If teeth didn't feel pain, we might {{30}} to use them in situations that damage them, and for humans, damaging {{31}} teeth is a problem because, unlike crocodiles, we can't {{32}} them.\n\nTeeth have three layers, only one of which-the innermost layer of the tooth-can hurt, as that layer of the tooth {{33}} both blood vessels and nerves. Pain is the only feeling to which the nerves in that layer respond. Whereas people with tooth sensitivity may complain, for example, of tooth pain {{34}} by heat or cold, the nerves in the inner layer don't sense temperature. Rather, they feel pain, which may be {{35}} with, say, drinking something very cold.",
+      "passageZh": "你可能会认为你的牙齿是工具，就像内置的刀叉一样。但如果它们只是工具，为什么它们会感到疼痛，如果它们在任何情况下都能咀嚼不是更好吗？尽管我们的牙齿不舒服,事实证明我们的牙齿如此敏感是有原因的。牙痛是一种防御机制，确保当牙齿受损时,我们会注意到并采取措施。\n\n如果我们吃了太热或太冷的东西，或者牙齿因为被磨损得太多而导致下面的组织暴露在外面，所有这些都会导致疼痛,然后疼痛使人们不再使用那颗牙齿，以此来多给它一些保护。所以这真的是一种保护机制,而非其他。如果牙齿感觉不到疼痛,我们可能会在损害牙齿的情况下继续使用它们,而对人类来说,损害成熟的牙齿是一个问题，因为我们不能像鳄鱼那样替换它们。\n\n牙齿包括三层，只有其中一层——牙齿最内层— 会感到疼痛，因为牙齿那一层包含血管和神经。疼痛是该层神经唯一能对它做出反应的感觉。牙齿敏感的人可能会抱怨诸如由热或冷引发的牙痛，而内层的神经感觉不到温度。相反，它们会感到疼痛，这可能与人们喝了非常凉的东西有关。",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "adult",
+          "pos": "/adj.",
+          "meaning": "成年人"
+        },
+        {
+          "letter": "B",
+          "word": "associated",
+          "pos": "/adj.",
+          "meaning": "联想,联系"
+        },
+        {
+          "letter": "C",
+          "word": "chew",
+          "pos": "v.",
+          "meaning": "咀嚼"
+        },
+        {
+          "letter": "D",
+          "word": "contains",
+          "pos": "v.",
+          "meaning": "含有"
+        },
+        {
+          "letter": "E",
+          "word": "continue",
+          "pos": "v.",
+          "meaning": "继续"
+        },
+        {
+          "letter": "F",
+          "word": "defense",
+          "pos": "",
+          "meaning": "防御"
+        },
+        {
+          "letter": "G",
+          "word": "dental",
+          "pos": "adj.",
+          "meaning": "牙齿的"
+        },
+        {
+          "letter": "H",
+          "word": "downward",
+          "pos": "adj.",
+          "meaning": "d"
+        },
+        {
+          "letter": "I",
+          "word": "emotional",
+          "pos": "adj.",
+          "meaning": "情绪的；易激动的；感动人的"
+        },
+        {
+          "letter": "J",
+          "word": "implies",
+          "pos": "v.",
+          "meaning": "暗指"
+        },
+        {
+          "letter": "K",
+          "word": "mammal",
+          "pos": "adj.",
+          "meaning": "哺乳动物"
+        },
+        {
+          "letter": "L",
+          "word": "replace",
+          "pos": "v.",
+          "meaning": "替换"
+        },
+        {
+          "letter": "M",
+          "word": "swallow",
+          "pos": "v.",
+          "meaning": "吞下,咽下"
+        },
+        {
+          "letter": "N",
+          "word": "triggered",
+          "pos": "n.",
+          "meaning": "引发，激发(尤指一系列"
+        },
+        {
+          "letter": "O",
+          "word": "underneath",
+          "pos": "adv.",
+          "meaning": "下部，"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "C",
+          "analysis": "【考点】动词辨析题。© 【语法判断】空格前有情态动词could,因此本空应填入动词原形。【语义判断】空格所在句的意思是:如果它们在任何情况下都能不是更好吗？根据上文可知，空格所在句的主语they指的是teeth。结合语境、常识以及备选的动词原形可知,本空应填入含有“咀嚼”意义的动词原形，由此确定 答案为C) chew0 备选的动词原形中，E) continue和L) replace不符合句意，而M) swallow\"吞下，咽下”不是牙齿的功能,因此均可排除。",
+          "analysisStructured": {
+            "conclusion": "选 C (chew · v. 咀嚼)：空格所在句的意思是:如果它们在任何情况下都能不是更好吗？根据上文可知，空格所在句的主语they指的是teeth。",
+            "locate": "空格前有情态动词could,因此本空应填入动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 chew）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "G",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前有形容词性物主代词。” ,后面是名词discomfort,因此本空应填入形容词或名词。【语义判断】空格所在句的意思是:尽管我们的不舒服，事实证明我们的牙齿如此敏感是有原因的。由our teeth are so sensitive可知，discomfort指的是“牙齿”不舒服，因此本空应填入含有“牙齿”意义的形容词或名词，由此确定答案为 G) dental □",
+          "analysisStructured": {
+            "conclusion": "选 G (dental · adj. 牙齿的)：空格所在句的意思是:尽管我们的不舒服，事实证明我们的牙齿如此敏感是有原因的。",
+            "locate": "空格前有形容词性物主代词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 dental）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "F",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前有不定冠词a ,空格后是名词mechanism 0 mechanism 后是th a t引导的定语从句，用来修饰先行词mechanism。因此，本空应填入形容词或名词来修饰mechanism o【语义判断】空格所在句的意思是:牙痛是一种机制,确保当牙齿受损时,我们会注意到并采取措施。由此可知，牙痛是一种“防御”机制，因此本空应填入含有“防御”意义的名词，由此确定 答案为F) defense。",
+          "analysisStructured": {
+            "conclusion": "选 F (defense ·  防御)：空格所在句的意思是:牙痛是一种机制,确保当牙齿受损时,我们会注意到并采取措施。由此可知，牙痛是一种“防御”机制，因此本空应填入含有“防御”意义的名词，由此确定 答案为F) defense。",
+            "locate": "空格前有不定冠词a ,空格后是名词mechanism 0 mechanism 后是th a t引导的定语从句，用来修饰先行词mechanism。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：a / an + 形容词 + [单数名词]（缺中心名词作宾语）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "O",
+          "analysis": "【考点】语义理解题。0 ) 【语法判断】空格前是名词tissue,空格后是谓语动词is exposed,因此本空应填入一个定语来修饰名词 tissue o【语义判断】空格所在句的意思是:牙齿因为被磨损得太多而导致组织暴露在外面。结合常识可知,牙齿被磨损得太多之后「下面的”组织就会暴露在外面,因此本空应填入含有“下面”意义的词,由此确定 答案为O) underneath0",
+          "analysisStructured": {
+            "conclusion": "选 O (underneath · adv. 下部，)：空格所在句的意思是:牙齿因为被磨损得太多而导致组织暴露在外面。结合常识可知,牙齿被磨损得太多之后「下面的”组织就会暴露在外面,因此本空应填入含有“下面”意义的词,由此确定 答案为O) underneath0",
+            "locate": "空格前是名词tissue,空格后是谓语动词is exposed,因此本空应填入一个定语来修饰名词 tissue o",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 underneath）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "E",
+          "analysis": "【考点】动词辨析题。【语法判断】空格前有情态动词might,因此本空应填入动词原形。【语义判断】空格所在句的意思是:如果牙齿感觉不到疼痛，我们可能会在损害牙齿的情况下使用它们。上一句已经说明牙痛是一种保护机制,在感到牙痛时我们就不再使用那颗牙齿了。本句是一个假设，即如果牙齿感受不到疼痛，那我们就会“继续”使用牙齿,这样会伤害牙齿。因此，本空应填入含有“继续”意义的动词原形,由此确定 答案为E) continue0",
+          "analysisStructured": {
+            "conclusion": "选 E (continue · v. 继续)：空格所在句的意思是:如果牙齿感觉不到疼痛，我们可能会在损害牙齿的情况下使用它们。上一句已经说明牙痛是一种保护机制,在感到牙痛时我们就不再使用那颗牙齿了。",
+            "locate": "空格前有情态动词might,因此本空应填入动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 continue）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "A",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前是动名词，空格后是名词teeth,因此空格处应填入形容词或名词来修饰teeth,和 teeth 一起作 damaging 的宾语。【语义判断】空格所在句的意思是:对人类来说，损害牙齿是一个问题。由常识可知，人的一生总共有乳牙和恒牙两副牙齿。乳牙会被恒牙替换，但是恒牙脱落后不能再生，因此恒牙受损就比较严重了。恒牙就是成熟的牙，因此，本空应填入表达“成熟的”意义的词，由此确定 答案为A)adult o",
+          "analysisStructured": {
+            "conclusion": "选 A (adult · /adj. 成年人)：空格所在句的意思是:对人类来说，损害牙齿是一个问题。由常识可知，人的一生总共有乳牙和恒牙两副牙齿。",
+            "locate": "空格前是动名词，空格后是名词teeth,因此空格处应填入形容词或名词来修饰teeth,和 teeth 一起作 damaging 的宾语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 /adj.（本题选 adult）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "L",
+          "analysis": "【考点】动词辨析题。【语法判断】空格前是情态动词can't,因此本空应填入动词原形。【语义判断】空格所在句的意思是:对人类来说，损害成熟的牙齿是一个问题,因为我们不能像鳄鱼那样_ _____它们。由常识可知,损坏成熟的牙齿是一个问题,因为人类无法自然“替换”成熟的牙齿,因此本空应填入含有“替换”意义的动词原形，由此确定 答案为L) replace。",
+          "analysisStructured": {
+            "conclusion": "选 L (replace · v. 替换)：空格所在句的意思是:对人类来说，损害成熟的牙齿是一个问题,因为我们不能像鳄鱼那样_ _____它们。由常识可知,损坏成熟的牙齿是一个问题,因为人类无法自然“替换”成熟的牙齿,因此本空应填入含有“替换”意义的动词原形，由此确定 答案为L) replace。",
+            "locate": "空格前是情态动词can't,因此本空应填入动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 replace）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "D",
+          "analysis": "【考点】动词辨析题。【语法判断】空格前是句子的主语that layer of the tooth,空格后是宾语 both blood vessels and(第1 套)nerves,因此空格处应填入动词的第三人称单数形式作谓语。【语义判断】空格所在句的意思是:牙齿包括三层，只有其中一层——牙齿最内层— 会感到疼痛，因为牙齿那一层________血管和神经。由常识可知，牙齿会感到疼痛是因为“含有”神经，因此本空应填入含有“包含，含有”意义的动词，由此确定答案为 D） contains o",
+          "analysisStructured": {
+            "conclusion": "选 D (contains · v. 含有)：空格所在句的意思是:牙齿包括三层，只有其中一层——牙齿最内层— 会感到疼痛，因为牙齿那一层________血管和神经。由常识可知，牙齿会感到疼痛是因为“含有”神经，因此本空应填入含有“包含，含有”意义的动词，由此确定答案为 D） contains o",
+            "locate": "空格前是句子的主语that layer of the tooth,空格后是宾语 both blood vessels and(第1 套)nerves,因此空格处应填入动词的第三人称单数形式作谓语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词原形/谓语]（从句缺真正能做谓语的动词，不能填 -ing）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "N",
+          "analysis": "【考点】动词辨析题。【语法判断】空格前是名词短语Tooth pain,空格后是介词短语 by heat or cold,而 tooth painby heat or cold 是 complain of 的宾语。由此可知，空格处应填入动词的-ed 形式作pain的后置定语。【语义判断】空格所在句的意思是:牙齿敏感的人可能会抱怨诸如由热或冷牙痛。由常识可知，对牙齿敏感的人来说,太热或太冷的东西容易“引起”牙痛，因此本空应填入含有“引起”意义的动词-ed形式，由此确定 答案为N） triggeredo备选的动词-ed形式中，B） associated不符合此处语境,而且通常与with连用，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 N (triggered · n. 引发，激发(尤指一系列)：空格所在句的意思是:牙齿敏感的人可能会抱怨诸如由热或冷牙痛。",
+            "locate": "空格前是名词短语Tooth pain,空格后是介词短语 by heat or cold,而 tooth painby heat or cold 是 complain of 的宾语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：名词 + [动词-ed 过去分词]（表被动“被挣得的钱”，与后面 adjusted 并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "B",
+          "analysis": "【考点】语义理解题。【语法判断】空格前是b e 动词，空格后是介词w ith,因此本空应填入一个词构成短语be____witho【语义判断】由前一句可知，牙齿内层的神经不会感受到温度，它们感受到的是“与异常温度有关的”疼痛。因此，空格处应填入含有“有关”意义的词，由此确定答案为 B） associate do be associated with… 意为\"与……有关的”。",
+          "analysisStructured": {
+            "conclusion": "选 B (associated · /adj. 联想,联系)：由前一句可知，牙齿内层的神经不会感受到温度，它们感受到的是“与异常温度有关的”疼痛。因此，空格处应填入含有“有关”意义的词，由此确定答案为 B） associate do be associated with… 意为\"与……有关的”。",
+            "locate": "空格前是b e 动词，空格后是介词w ith,因此本空应填入一个词构成短语be____witho",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 /adj.（本题选 associated）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one o f the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "How to determine if a company is a good fit for you",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "On paper, the job seemed perfect for me: The position was completely in line with my degree, the duties and responsibilities were compatible with my interests, and the office maintained a well-stocked kitchen that would satisfy my every snack desire.",
+          "zh": "理论上，这份工作对我来说似乎很完美:这个职位与我的学位完全相符，工作职责与我的兴趣相符,而且办公室有一个储备充足的厨房，可以满足我对零食的各种需求。"
+        },
+        {
+          "label": "B",
+          "en": "Sounds like my dream job, right? There was only one small problem: I simply didn't get along with the company culture. They favored a more rigid, closed-door, corporate atmosphere, while I would have preferred something more collaborative and open. They were complete clock watchers, while I would have liked a more flexible schedule. To put it plainly, we just weren't on the same page.",
+          "zh": "听起来像是我的理想工作,对吧？只有一个小问题:我就是不适应公司的文化。他们喜欢一种比较僵化、封闭的企业氛围,而我更喜欢更具协作性和开放性的氛围。他们完全就是看表等下班的人,而我希望时间安排更灵活。说白了，我们只是无法达成共识。O 说到找新工作，你已经知道面试过程的一个重要部分涉及公司评估你是否适合他们的空缺职位。但是，重要的是要记住，雇主并不是唯一需要确定合适人选的人——你也应该寻找同样的东西。公司文化会对你的工作感受产生很大的影响，所以你要确保你是跟真正感兴趣的公司签了聘用函。"
+        },
+        {
+          "label": "C",
+          "en": "When it comes to looking for a new job, you already know that a big part of the interview process involves the company evaluating whether or not you're a good fit for their open role. But, it's important to keep in mind that the employer isn't the only one who needs to identify a good match-you should be looking for that same exact thing. Company culture can have a big impact on how you feel about your work, so you want to make sure you sign an offer letter with an organization you're truly excited about.",
+          "zh": ""
+        },
+        {
+          "label": "D",
+          "en": "However, figuring out what a company is like before you actually work there can be a bit of a challenge. Luckily, there are a few things you can do to determine whether or not a company is a good fit for you-before you ever sign your name on that dotted line.",
+          "zh": "然而，在你实际去某个公司工作之前弄清楚该公司是什么样子可能是个挑战。幸运的是,在虚线上签名之前,你可以做一些事情来判断这家公司是否适合你。"
+        },
+        {
+          "label": "E",
+          "en": "First of all, know what you want. It's hard to make any decisions when you don't really know what you're looking for. So before you can determine whether you and a specific company would be compatible together, it's important to have a solid handle on what exactly you want from your employer. Many of us have an easier time identifying the things that we absolutely don't want. If those are the only things you can think of, don't worry! That's still a good place to start.",
+          "zh": "首先,知道自己想要什么。当你真的不知道自己在寻找什么时，很难做出任何决定。所以，在你确定自己和某家公司是否合拍之前，先明确你到底想从雇主那里得到什么，这一点很重要。我们很多人很容易确定我们绝对不想要的东西。如果你能想到的只有这些，别担心！这仍然是一个很好的起点0"
+        },
+        {
+          "label": "F",
+          "en": "Start by writing down the things you didn't like about previous employers, as well as the parts you really valued. There's no wrong answer here一 so from big things to small details, write them all down on your list. This will help you immediately identify what you're looking for in an organization, as well as the things you're trying to stay far, far away from.",
+          "zh": "首先写下你不喜欢前任雇主的地方，以及你真正看重的部分。这里没有错误的答案— 所以从大事到小细节，把它们都写在你的清单上。这将帮助你立即确定你在公司中寻找什么，以及你试图狠狠地远离的东西。"
+        },
+        {
+          "label": "G",
+          "en": "Make sure to do your research. Now comes the part when you put on your detective hat and do a little digging. The Internet will be your best friend when you're trying to familiarize yourself with a company's culture before ever walking through their office doors. And where exactly should you look for these culture clues? Start with the most obvious place first: the company's website. Read through their copy and blog. Do they use formal, direct language? Or is it casual, conversational, and maybe even a little humorous? This can be a big indicator of what sort of atmosphere the company is trying to cultivate.",
+          "zh": "一定要进行调查研究。现在轮到你戴上你的侦探帽进行一点调查了。当你试图在走进一家公司的办公室之前熟悉这家公司的文化时,互联网将是你最好的朋友。你到底应该去哪里寻找这些文化线索呢？首先从最明显的地方开始:公司的网站。浏览他们的信息和博客。他们使用正式的、直接的语言吗？或者是随意的、口语式的，甚至可能是有点幽默的？这可以很好地反映出该公司想要营造什么样的氛围。"
+        },
+        {
+          "label": "H",
+          "en": "Next, turn your attention toward their social media outlets. Are they sharing photos of their team's Thursday afternoon barbeque or Halloween costume contest? Or are their social media accounts strictly reserved for company-related announcements and product launches?",
+          "zh": "接下来，将你的注意力转向他们的社交媒体渠道。他们是在分享团队周四下午烧烤或万圣节服装比赛的照片吗？还是他们的社交媒体账号仅限于与公司相关的公告和产品发布？"
+        },
+        {
+          "label": "I",
+          "en": "An industry review website like Glassdoor is another spot to check in order to find some insider information about what you can expect about a company. However, remember to take the reviews you read with a grain of salt-many of them are written by scorned (被鄙视的)employees.",
+          "zh": "像Glassdoor这样的行业评论网站是另一个可以查看的地方，你可以从中找到一些关于某家公司的内幕信息。然而,记住要对你读到的评论持保留态度— 其中许多都是由被鄙视的员工写的。"
+        },
+        {
+          "label": "J",
+          "en": "Finally, you can never fail with personal connections. Send a quick message to a current or previous company employee on Linkedln or by email and ask if they would be willing to have a quick conversation with you about the organization in general. If you get a yes to your request for a chat, you'll be armed with some pretty powerful and helpful information heading into your interview!",
+          "zh": "最后，一定要动用个人人脉。通过Linkedln或电子邮件给该公司的在职员工或离职员工发一条简短的信息,询问他们是否愿意和你就该公司的总体情况进行简短的交谈。如果你的聊天请求得到了同意，你将会带着一些非常强大和有用的信息进入面试!"
+        },
+        {
+          "label": "K",
+          "en": "Learn more by asking questions. You know that part at the end of a job interview when the hiring manager asks if you have any questions, and you just stare across the table blankly with your mouth hanging open? That's the perfect opportunity to speak up and get your burning company culture questions answered! So yes, you can definitely ask your interviewer about what it's like to work for that particular organization. Simple questions like, \"What three words would you use to describe the culture here?\" or \"What's your favorite part about working for this company? can reveal a lot about what it's really like behind closed doors.",
+          "zh": "通过提问了解更多信息。(4D 你知道在面试结束时，招聘负责人问你有没有什么问题，你只是张着嘴茫然地盯着桌子对面吗？这是一个很好的机会，你可以大声说出自己的想法，让招聘负责人回答你迫切想了解的企业文化的问题!所以，是的，你当然可以问面试官，在那家公司工作是什么感觉。一些简单的问题，比如「你会用哪三个词来描述这里的文化?”或者“在这家公司工作,你最喜欢的部分是什么?”，可以揭示很多不公开的真实情况。D 把自己的价值观放在首位。我梦想中的公司文化是什么样的？嗯，只要我把工作做完，我可以来去自由。老板会认真听取并重视我的所有想法和建议。同事间都会友好相处，而不会陷入办公室流言蜚语的陷阱。厨房里有无数的比萨和饼干可供选择。哦，他们会给我两个月的带薪假期,薪水还很高。"
+        },
+        {
+          "label": "L",
+          "en": "Prioritize your values. What does my dream company culture look like? Well, I could come and go as I please, as long as I was getting the work done. My boss would genuinely listen to and value all of my ideas arid suggestions. My co-workers would all be friendly with one another, without ever falling into the office gossip trap. The kitchen would have endless options of pizza and cookies. Oh, and they'd give me two months of paid vacation with a very generous salary.",
+          "zh": ""
+        },
+        {
+          "label": "M",
+          "en": "What are my chances of finding all of those things with one employer? Slim to none—— believe me, I've looked. This is why it's so important to know which aspects of a company's culture you value most. Is it an open communication style or a flexible schedule? Focus on the top spots on your priority list, and ensure a potential employer at least checks those boxes. Unfortunately, this is reality, you can't have everything you want but a few are certainly achievable.",
+          "zh": "我在一个雇主那里找到所有这些东西的概率有多大？几乎没有一相信我，我已经找过了。这就是为什么知道你最看重公司文化的哪些方面是如此重要。是开放的沟通方式，还是灵活的时间安排？把注意力集中在优先事项清单上最重要的事项上，并确保你的潜在雇主至少勾选了这些选项。不幸的是，这就是现实，你不可能拥有你想要的一切，但有一些是可以实现的。"
+        },
+        {
+          "label": "N",
+          "en": "When you're hunting for a new job, you already know that the employer is trying to decide whether or not you're a good fit for the position. But you should also look at the process through a similar lens. You may not be the one conducting the actual interview, but you're still trying to determine whether or not the company is a good fit for you.",
+          "zh": "当你在找一份新工作的时候，你已经知道雇主要判断你是否适合这个职位。但你也应该通过类似的视角来看待这个过程。你也许不是主持面试的那个人，但你仍然在努力确定这家公司是否适合你。"
+        },
+        {
+          "label": "O",
+          "en": "Keep these tips in mind to figure out whether you and a potential employer are a perfect match or just a recipe (方案)for disaster. After all, it's a good thing to know before actually accepting an offer.",
+          "zh": "把这些建议记在心里，看看你和你的潜在雇主是绝配,还是只会带来灾难。毕竟，在真正接受一份工作之前弄清楚是件好事。"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "Clues about the culture of a company can be found on its website.",
+          "answer": "G",
+          "evidenceQuote": "The Internet will be your best friend when you're trying to familiarize yourself with a company's culture before ever walking through their office doors.",
+          "analysis": "【定位】由题干中的Clues about the culture of a company和website定位到文章G）段第四、五句。【精析】细节归纳题。定位句提到,你到底应该去哪里寻找这些文化线索呢？首先从最明显的地方开始：公司的网站。题干中的Clues about the culture of a company 和 its website 分别对应定位句中的 these culture clues 和 the company's website0 题干是对定位句的概括归纳，故 答案为G）。",
+          "analysisStructured": {
+            "conclusion": "选 G：定位句提到,你到底应该去哪里寻找这些文化线索呢？首先从最明显的地方开始：公司的网站。",
+            "locate": "由题干中的Clues about the culture of a company和website定位到文章G）段第四、五句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "It can be difficult to know the real situation in a company until you become part of it.",
+          "answer": "D",
+          "evidenceQuote": "However, figuring out what a company is like before you actually work there can be a bit of a challenge.",
+          "analysis": "【定位】由题干中的difficulty real situation和became part of it定位到文章D）段第一句。【精析】同义转述题。定位句指出,在你实际去某个公司工作之前弄清楚该公司是什么样子可能是个挑战。题干中的difficult对应定位句中的a bit of a challenge,题干中的 know the real situation in a company 对应定位句中的 figuring out what a company is like,题干中的 become part of it 对应定位句中的actually work there。题干是对定位句的同义转述，故 答案为D）。",
+          "analysisStructured": {
+            "conclusion": "选 D：定位句指出,在你实际去某个公司工作之前弄清楚该公司是什么样子可能是个挑战。",
+            "locate": "由题干中的difficulty real situation和became part of it定位到文章D）段第一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "a bit of a challenge",
+                "target": "difficult",
+                "note": "同义替换"
+              },
+              {
+                "source": "figuring out what a company is like",
+                "target": "know the real situation in a company",
+                "note": "同义替换"
+              },
+              {
+                "source": "actually work there",
+                "target": "become part of it",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "It is impossible for a job applicant to have every expectation met.",
+          "answer": "M",
+          "evidenceQuote": "Unfortunately, this is reality, you can't have everything you want but a few are certainly achievable.",
+          "analysis": "【定位】由题干中的impossible和have every expectation met定位到文章M）段第一、二句。【精析】同义转述题。定位句指出，“我”在一个雇主那里找到所有这些东西的概率有多大？几乎没有— 相信“我”，“我”已经找过了。题干中的impossible对应定位句中的Slim to none，题干中的 have every expectation met 是对定位句中finding all of those things with one employer 的同义转述,题干中的a job applicant对应定位句中的I。题干是对定位句的同义转述，故 答案为M）。",
+          "analysisStructured": {
+            "conclusion": "选 M：定位句指出，“我”在一个雇主那里找到所有这些东西的概率有多大？几乎没有— 相信“我”，“我”已经找过了。",
+            "locate": "由题干中的impossible和have every expectation met定位到文章M）段第一、二句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "Slim to none",
+                "target": "impossible",
+                "note": "同义替换"
+              },
+              {
+                "source": "finding all of those things with one employer",
+                "target": "have every expectation met",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "Simply by reading its description, the author found the job offered ideal.",
+          "answer": "A",
+          "evidenceQuote": "On paper, the job seemed perfect for me: The position was completely in line with my degree, the duties and responsibilities were compatible with my interests, and the office maintained a well-stocked kitchen that would satisfy my every sna",
+          "analysis": "【定位】由题干中的 reading its description the job offered和ideal定位到文章A）段。【精析】细节归纳题。定位段指出，理论上,这份工作对“我”来说似乎很完美。题干中的reading its description对应定位段中的On paper,题干中的the author found the job offered ideal 对应定位段中的 the job seemed perfect for me0 题干是对定位段的归纳总结，故 答案为A）。",
+          "analysisStructured": {
+            "conclusion": "选 A：定位段指出，理论上,这份工作对“我”来说似乎很完美。",
+            "locate": "由题干中的 reading its description the job offered和ideal定位到文章A）段。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "Job applicants are advised to make a written list of their likes and dislikes in their previous employment.",
+          "answer": "F",
+          "evidenceQuote": "Start by writing down the things you didn't like about previous employers, as well as the parts you really valued.",
+          "analysis": "【定位】由题干中的make a written list Jikes and dislikes 和 previous employment 定位到文章 F）段第一、二句。【精析】细节归纳题。定位句指出，首先写下你不喜欢前任雇主的地方，以及你真正看重的部分。这里没有错误的答案— 所以从大事到小细节，把它们都写在你的清单上。题干中的make a written list 对应定位句中的 write them all down on your list,题干中的 likes and dislikes 对应定位句中的 the parts you really valued 和 the things you didn't like,题干中的 previous employment 对应定位句中的previous employers。题干是对定位句的概括归纳，故 答案为F）。",
+          "analysisStructured": {
+            "conclusion": "选 F：定位句指出，首先写下你不喜欢前任雇主的地方，以及你真正看重的部分。这里没有错误的答案— 所以从大事到小细节，把它们都写在你的清单上。",
+            "locate": "由题干中的make a written list Jikes and dislikes 和 previous employment 定位到文章 F）段第一、二句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "write them all down on your list",
+                "target": "make a written list",
+                "note": "同义替换"
+              },
+              {
+                "source": "previous employers",
+                "target": "previous employment",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "At the end of an interview, a job applicant should seize the opportunity to get answers to their urgent questions.",
+          "answer": "K",
+          "evidenceQuote": "You know that part at the end of a job interview when the hiring manager asks if you have any questions, and you just stare across the table blankly with your mouth hanging open?",
+          "analysis": "【定位】由题干中的At the end of an interview the opportunity 和 urgent questions 定位观J 文章K）段第二、三句。【精析】细节归纳题。定位句指出,你知道在面试结束时，招聘负责人问你有没有什么问题，你只是张着嘴茫然地盯着桌子对面吗？这是一个很好的机会，你可以大声说出自己的想法,让招聘负责人回答你迫切想了解的企业文化的问题！题干中的At the end of an interview 对应定位句中的 at the end of a job interview,题干中的 the opportunity to get answers to their urgent questions 对应定位句中的 the perfect opportunity 和 get your burning company culture questions answered 0 题干是对定位句的概括归纳，故 答案为K）。",
+          "analysisStructured": {
+            "conclusion": "选 K：定位句指出,你知道在面试结束时，招聘负责人问你有没有什么问题，你只是张着嘴茫然地盯着桌子对面吗？这是一个很好的机会，你可以大声说出自己的想法,让招聘负责人回答你迫切想了解的企业文化的问题！",
+            "locate": "由题干中的At the end of an interview the opportunity 和 urgent questions 定位观J 文章K）段第二、三句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "at the end of a job interview",
+                "target": "At the end of an interview",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "To begin with, job applicants should be clear what they expect from their future employer.",
+          "answer": "E",
+          "evidenceQuote": "So before you can determine whether you and a specific company would be compatible together, it's important to have a solid handle on what exactly you want from your employer.",
+          "analysis": "【定位】由题干中的be clear和what they expect定位到文章E）段第三句。【精析】细节归纳题。定位句指出,在你确定自己和某家公司是否合拍之前,先明确你到底想从雇主那里得到什么，这一点很重要。题干中的be clear对应定位句中的have a solid handle,题干中的 what they expect from their future employer对应定位句中的 what exactly you want from your employero题干是对定位句的归纳总结，故 答案为E）。",
+          "analysisStructured": {
+            "conclusion": "选 E：定位句指出,在你确定自己和某家公司是否合拍之前,先明确你到底想从雇主那里得到什么，这一点很重要。",
+            "locate": "由题干中的be clear和what they expect定位到文章E）段第三句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "have a solid handle",
+                "target": "be clear",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "Job applicants should read with a critical eye what is written about a company on the website.",
+          "answer": "I",
+          "evidenceQuote": "An industry review website like Glassdoor is another spot to check in order to find some insider information about what you can expect about a company.",
+          "analysis": "【定位】由题干中的read with a critical eye定位到文章D段第二句。【精析】同义转述题。定位句指出,记住要对你读到的评论持保留态度——其中许多都是由被鄙视的员工写的。题干中的read with a critical eye what is written about a company.对应定位句中的take the reviews you read with a grain of salt,故 答案为D 。",
+          "analysisStructured": {
+            "conclusion": "选 I：定位句指出,记住要对你读到的评论持保留态度——其中许多都是由被鄙视的员工写的。",
+            "locate": "由题干中的read with a critical eye定位到文章D段第二句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "Job satisfaction has a lot to do with company culture.",
+          "answer": "C",
+          "evidenceQuote": "Company culture can have a big impact on how you feel about your work, so you want to make sure you sign an offer letter with an organization you're truly excited about.",
+          "analysis": "【定位】由题干中的Job satisfaction和company culture定位到文章C）段最后一句。【精析】细节辨认题。定位句指出,公司文化会对你的工作感受产生很大的影响，所以你要确保你是跟真正感兴趣的公司签了聘用函。题干中的Job satisfaction 对应定位句中的 how you feel about your work ,题干中的 has a lot to do with 对应定位句中的have a big impact OR，题干中的company culture在定位句中直接出现，故 答案为C）。",
+          "analysisStructured": {
+            "conclusion": "选 C：定位句指出,公司文化会对你的工作感受产生很大的影响，所以你要确保你是跟真正感兴趣的公司签了聘用函。",
+            "locate": "由题干中的Job satisfaction和company culture定位到文章C）段最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "how you feel about your work",
+                "target": "Job satisfaction",
+                "note": "同义替换"
+              },
+              {
+                "source": "have a big impact OR",
+                "target": "has a lot to do with",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "A chat with an insider of a company can give job applicants very useful information when they prepare for an interview.",
+          "answer": "J",
+          "evidenceQuote": "If you get a yes to your request for a chat, you'll be armed with some pretty powerful and helpful information heading into your interview!",
+          "analysis": "【定位】由题干中的 A chat、an insider of a company 和 useful information 定位到文章 J）段第二、三句。【精析】细节辨认题。定位句指出，通过Linkedln（第1 套）或电子邮件给该公司的在职员工或离职员工发一条简短的信息，询问他们是否愿意和你就该公司的总体情况进行简短的交谈。如果你的聊天请求得到了同意,你将会带着一些非常强大和有用的信息进入面试！题干中的A ch at在定位句中直接出现,题干中的an insider of a company对应定位句中的 a current or previous company employee,题干中的very useful information对应定位句中的 pretty powerful and helpful information o 题干是对定位句的总结，故 答案为J）。",
+          "analysisStructured": {
+            "conclusion": "选 J：定位句指出，通过Linkedln（第1 套）或电子邮件给该公司的在职员工或离职员工发一条简短的信息，询问他们是否愿意和你就该公司的总体情况进行简短的交谈。如果你的聊天请求得到了同意,你将会带着一些非常强大和有用的信息进入面试！",
+            "locate": "由题干中的 A chat、an insider of a company 和 useful information 定位到文章 J）段第二、三句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "a current or previous company employee",
+                "target": "an insider of a company",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage isfollowed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "Online classes began to be popularized just a few decades ago. They are advertised as a way for adults to finish their education and students to learn the material at their own pace ——it is far more compatible for people with busy schedules.",
+            "But after being enrolled in an online course last fall semester, I came to realize online classes were merely a means to fulfil course requirements.",
+            "First of all, students lack the desire to learn, and they simply complete their assignments to receive credit for a passing grade rather than genuinely engage with the course material.",
+            "As online courses tend to have more than 100 students, most of the assignments are short and simple. They are not designed for students to interact with the material in depth but designed to be graded easily to accommodate such a large number of students. Perhaps the biggest disadvantage of taking an online class is the absence of face-to-face interaction between the teacher and their students. Live sessions are infrequent and are often scheduled during the middle of the day when students have to attend other classes or work. The office hours of the professor may also be during inconvenient times for many students as well. Most interaction with the professor has to be through email which is often impersonal. It is nearly impossible for students to build a relationship with their professor.",
+            "There is also little interaction amongst students. It can be harder for students to create study groups and form relationships with their peers.",
+            "Online classes also require either a computer or laptop and a reliable internet connection. Not all students have access to these types of resources, whether it is for financial or other reasons, and some students can be put at a disadvantage.",
+            "Offering online classes certainly helps students who would otherwise not be able to attend classroom sessions. However, they fail to provide a genuine education with an emphasis on convenience rather than critical thinking. We need restructured online classes in which students can have a learning experience that will actually provide quality education."
+          ],
+          "paragraphsZh": [
+            "在线课程在几十年前才开始普及。它们被宣传为成年人完成学业和学生按照自己的节奏学习教材的一种方式— 它更适合日程繁忙的人。",
+            "但在去年秋季学期上了一门在线课程后,我开始意识到在线课程只是满足课程要求的一种手段。",
+            "首先,学生缺乏学习的欲望，他们只是简单地完成作业以获得及格的分数，而没有真正参与到课程学习中。",
+            ", 由于在线课程的学生人数往往超过100人,因此大多数作业都很简短。这些作业不是为了让学生深入研究学习内容而设计的，而是为了便于评分，从而容纳如此大量的学生。，)也许参与在线课程的最大缺点是教师和学生之间缺乏面对面的互动。直播课程很少，而且通常安排在正午，因为学生不得不参加其他课程或工作。很多学生可能也不方便在教授的办公时间上课。与教授的大多数互动都必须通过电子邮件进行,这往往缺少人情味。学生们几乎不可能与他们的教授建立师生情。",
+            "学生之间的互动也很少。学生很难创建学习小组并与同龄人建立关系。",
+            "在线课程还需要一台电脑或笔记本以及稳定的互联网连接。并非所有学生都能获得这些类型的资源,无论是出于经济原因还是其他原因，一些学生可能会处于不利地位。",
+            "提供在线课程当然可以帮助那些原本无法参加课堂课程的学生。然而,它们未能提供真正的教育,它们强调便利性而不是批判性思维。我们需要重新规划在线课程，提供优质教育,让学生能够获得真正的学习体验。"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What does the author say about students enrolled in online classes?",
+              "options": {
+                "A": "They can access course materials easily.",
+                "B": "They are unmotivated to learn.",
+                "C": "They can learn at their own pace.",
+                "D": "They rarely fulfil the course requirements."
+              },
+              "answer": "B",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的students enrolled in online classes定位到第二、三段。【精析】细节辨认题。第二段起到承上启下的作用。第三段指出,学生缺乏学习的欲望，他们只是简单地完成作业以获得及格的分数，而没有真正参与到课程学习中。故正确 答案为B）。【避错】A）是根据第三段最后提到的the course material设置的干扰，但是该句说的是“学生不能真正参与到课程学习中”，并没有提及学生是否可以轻松获得课程材料，故排除A）。C）是根据第一段第二句提到的 students to learn... at their own pace设置的干扰项,但这是人们宣传的在线课程的优点，而不是作者的观点，故排除C）。第二段提到,作者意识到在线课程只是满足课程要求的一种手段，并没有说学生很少达到课程要求，故排除D）。",
+              "analysisStructured": {
+                "conclusion": "选 B：第二段起到承上启下的作用。第三段指出,学生缺乏学习的欲望，他们只是简单地完成作业以获得及格的分数，而没有真正参与到课程学习中。",
+                "locate": "由题干中的students enrolled in online classes定位到第二、三段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "A）是根据第三段最后提到的the course material设置的干扰，但是该句说的是“学生不能真正参与到课程学习中”，并没有提及学生是否可以轻松获得课程材料，故排除A）"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "C）是根据第一段第二句提到的 students to learn... at their own pace设置的干扰项,但这是人们宣传的在线课程的优点，而不是作者的观点，故排除C）"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "片面/答非所问",
+                    "reason": "第二段提到,作者意识到在线课程只是满足课程要求的一种手段，并没有说学生很少达到课程要求，故排除D）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What does the author think of online course assignments?",
+              "options": {
+                "A": "They are made convenient to mark.",
+                "B": "They are meant to facilitate interaction.",
+                "C": "They are based on easily accessible material.",
+                "D": "They are given to accommodate students' needs."
+              },
+              "answer": "A",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的online course assignments定位到第四段。【精析】细节辨认题。第四段第二句提到,这些作业不是为了让学生深入研究学习内容而设计的,而是为了便于评分,从而容纳如此大量的学生。故正确 答案为A）。【避错】定位句提到这些作业不是为了让学生深入研究学习内容而设计的，并没有提到旨在促进互动,故排除B）。第四段第一句提到大多数作业都很简短，但并没有提到它们都基于易于获取的材料,故排除C ）。D ）根据第四段第二句中的accommodate设置干扰，文中指的是把课后作业设计得便于评分以容纳大量的学生,而不是为了满足学生的需求,故排除D）。",
+              "analysisStructured": {
+                "conclusion": "选 A：第四段第二句提到,这些作业不是为了让学生深入研究学习内容而设计的,而是为了便于评分,从而容纳如此大量的学生。故正确 答案为A）。",
+                "locate": "由题干中的online course assignments定位到第四段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "定位句提到这些作业不是为了让学生深入研究学习内容而设计的，并没有提到旨在促进互动,故排除B）"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "第四段第一句提到大多数作业都很简短，但并没有提到它们都基于易于获取的材料,故排除C ）"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "D ）根据第四段第二句中的accommodate设置干扰，文中指的是把课后作业设计得便于评分以容纳大量的学生,而不是为了满足学生的需求,故排除D）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What does the author say is one disadvantage of online classes?",
+              "options": {
+                "A": "They are frequently scheduled at irregular times.",
+                "B": "They make professors' offices much less accessible.",
+                "C": "They tend to increase professors' burden of responding to students' emails.",
+                "D": "They provide little chance for students to build relationships with each other."
+              },
+              "answer": "D",
+              "evidencePara": 5,
+              "analysis": "【定位】由题干中的one disadvantage of online classes定位到第五段第一句。【精析】细节辨认题。定位句提到,也许参与在线课程的最大缺点是教师和学生之间缺乏面对面的互动。第六段进一步指出，学生之间的互动也很少，学生很难创建学习小组并与同龄人建立关系。故正确 答案为D）。【避错】第五段第二、三句提到在线课程的时间问题:直播课程通常安排在正午，因为学生不得不参加其他课程或工作。很多学生可能也不方便在教授的办公时间上课。文章没有提到在线课程被安排在不定期的时间,也不能由此推出在线课程使教授的办公室更难进入,故排除A）和B）。第五段第四句提到，与教授的大多数互动都必须通过电子邮件进行,这往往缺少人情味，旨在表明学生和教师间的交流变少了，而不是说教授回复学生电子邮件的负担增加了，故排除C）。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句提到,也许参与在线课程的最大缺点是教师和学生之间缺乏面对面的互动。第六段进一步指出，学生之间的互动也很少，学生很难创建学习小组并与同龄人建立关系。",
+                "locate": "由题干中的one disadvantage of online classes定位到第五段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "第五段第二、三句提到在线课程的时间问题:直播课程通常安排在正午，因为学生不得不参加其他课程或工作。很多学生可能也不方便在教授的办公时间上课。文章没有提到在线课程被安排在不定期的时间,也不能由此推出在线课程使教授的办公室更难进入,故排除A）和B）"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "第五段第二、三句提到在线课程的时间问题:直播课程通常安排在正午，因为学生不得不参加其他课程或工作。很多学生可能也不方便在教授的办公时间上课。文章没有提到在线课程被安排在不定期的时间,也不能由此推出在线课程使教授的办公室更难进入,故排除A）和B）"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "第五段第四句提到，与教授的大多数互动都必须通过电子邮件进行,这往往缺少人情味，旨在表明学生和教师间的交流变少了，而不是说教授回复学生电子邮件的负担增加了，故排除C）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What problem may arise if classes go online?",
+              "options": {
+                "A": "More students may find it easy to be absent from them.",
+                "B": "Teachers will worry about poor internet connections.",
+                "C": "Some students may have difficulty attending them.",
+                "D": "Schools with limited resources will be at a disadvantage."
+              },
+              "answer": "C",
+              "evidencePara": 7,
+              "analysis": "【定位】由题干中的classes go online及题文同序2022.6/U （第 1 套）原则定位到第七、八段。【精析】推理判断题。第七段第二句指出,并非所有学生都能获得电脑、笔记本和稳定的网络连接,一些学生可能会因为一些原因无法参加线上课程。故正确 答案为C )。【避错】由定位段可知，由于缺少学习工具，有的学生无法参加线上课程，但不能由此推出更多的学生会发现逃课很容易，也不能推出资源有限的学校处于不利地位,故排除A )和D )。第七段第一句提到在线课程还需要一台电脑或笔记本以及稳定的互联网连接，并没有提到老师担心互联网连接不好的问题，故排除B )。",
+              "analysisStructured": {
+                "conclusion": "选 C：第七段第二句指出,并非所有学生都能获得电脑、笔记本和稳定的网络连接,一些学生可能会因为一些原因无法参加线上课程。故正确 答案为C )。",
+                "locate": "由题干中的classes go online及题文同序2022.6/U （第 1 套）原则定位到第七、八段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "由定位段可知，由于缺少学习工具，有的学生无法参加线上课程，但不能由此推出更多的学生会发现逃课很容易，也不能推出资源有限的学校处于不利地位,故排除A )和D )"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "第七段第一句提到在线课程还需要一台电脑或笔记本以及稳定的互联网连接，并没有提到老师担心互联网连接不好的问题，故排除B )"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What does the author think constitutes a key part of genuine education?",
+              "options": {
+                "A": "Acquisition of useful knowledge.",
+                "B": "Training of real-life skills on campus.",
+                "C": "Development of students' personalities.",
+                "D": "Cultivation of analytical thinking ability."
+              },
+              "answer": "D",
+              "evidencePara": 7,
+              "analysis": "【定位】由题干中的genuine education定位到最后一段第二句。【精析】推理判断题。定位句提到在线课程强调便利性而不是批判性思维，并不能提供真正的教育0由此可知,D )中提到的“思辨能力的培养”是真正教育的组成部分。故正确 答案为D )。【避错】最后一段最后一句提到我们需要重新规划在线课程，提供优质教育,让学生能够获得真正的学习体验，但并没有提到获得有用的知识或在校园内培训现实生活技能,故排除A )和B )。文中没有提到关于学生个性发展的问题,故排除C )o",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句提到在线课程强调便利性而不是批判性思维，并不能提供真正的教育0由此可知,D )中提到的“思辨能力的培养”是真正教育的组成部分。故正确 答案为D )。",
+                "locate": "由题干中的genuine education定位到最后一段第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "最后一段最后一句提到我们需要重新规划在线课程，提供优质教育,让学生能够获得真正的学习体验，但并没有提到获得有用的知识或在校园内培训现实生活技能,故排除A )和B )"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "文中没有提到关于学生个性发展的问题,故排除C )o"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "In the age of the internet, there's no such thing as a private debate. But is that bad for science? Some scientists have had concerns. When debates in any sector move beyond the halls of universities and government agencies, there's potential for information to be used incorrectly, leading to public confusion; yet, open debate can also promote communication between the scientific community and the public. Recent open debates on scientific research, health, and policy have aroused greater public attention and encouraged more diverse voices. If this trend spurs scientists to agree more quickly about the best solutions to our problems-and at the same time helps the public observe the process of scientific discourse more clearly-then this is good for everyone, including scientists.",
+            "A recent debate published in The New York Times discussed the question of how quickly medicine should be developed and produced. Issues such as safety of the product and perception of the public were examined and considered. But some experts worried that such public speculation might lead people to believe that disagreement about the details meant a lack of adequate scientific consensus over the safety and efficiency of modern-day medicine.",
+            "The anxiety seems misplaced. Gone are the days of going to a conference and debating scientific issues, and that's good because those gatherings were not diverse enough and excluded many important voices. These days, the public can access debates about science regardless of where they take place.",
+            "For many scientists, public debate is a new frontier and it may feel like a place with few restraints or rules? but rather than avoiding such conversations, let the debates be transparent and vigorous, wherever they are held. If the public is to understand that science is an honorably self-correcting process, the idea that science is a fixed set of facts in a textbook needs to be dismissed. With the validity of science coming under attack, there's a need for scientific debates to be perceived as open and true to life. Let everyone see the noisy, messy deliberations that advance science and lead to decisions that benefit us all."
+          ],
+          "paragraphsZh": [
+            "在互联网时代，没有私人辩论这•回事。但那对科学有害吗？一些科学家对此表示担忧。当任何领域的辩论走出了大学和政府机构的大厅时,信息就有可能被误用,导致公共混乱;然而,公开辩论也可以促进科学界和公众之间的交流。最近关于科学研究、健康和政策的公开辩论引起了公众更多的关注,并鼓励更多人发出不同的声音。如果这一趋势促使科学家更快地就我们问题的最佳解决方案达成一致——同时帮助公众更清楚地观察科学论述的过程— 那么这对每个人都有好处，包括科学家自己。",
+            "最近发表在《纽约时报》上的一场辩论讨论了药物应该以多快的速度开发和生产的问题。辩论调查和考虑了诸如产品安全性和公众的看法等问题。但一些专家担心,这种公开的猜测可能会导致人们认为，细节上的分歧意味着对现代医学的安全性和效率缺乏足够的科学共识。",
+            "这种焦虑似乎放错了地方。参加会议并讨论科学问题的日子一去不复返了,这是好事，因为那些会议不够多样化,并排除了许多重要的意见。如今，无论有关科学的辩论发生在哪里，公众都可以接触到。",
+            "对许多科学家来说，公开辩论是一个新的领域，它可能感觉像是一个没有什么限制或规则的地方，但与其避免这样的对话,不如让辩论变得透明和充满活力,无论辩论在哪里举行。如果公众要理解科学是一个正大光明的自我纠正的过程，那么，需要摒弃那种认为科学是教科书中一系列固定不变的事实的观点。随着科学的有效性受到攻击，有必要将科学辩论视为开放和真实的生活。让每个人都看到嘈杂、混乱的讨论，这些讨论推动了科学的发展，并促成了有益于我们所有人的决策。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What does the author think open debate can do?",
+              "options": {
+                "A": "Help the public to better understand science.",
+                "B": "Clear up confusion in the scientific community.",
+                "C": "Settle disputes between universities and government agencies.",
+                "D": "Prevent information from being used incorrectly by the public."
+              },
+              "answer": "A",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的open debate定位到第一段第四句。【精析】细节辨认题。定位句指出，当任何领域的辩论走出了大学和政府机构的大厅时，信息就有可能被误用，导致公共混乱。然而,公开辩论也可以促进科学界和公众之间的交流。由此可知，公开辩论可以帮助公众更好地理解科学，故 答案为A）。【避错】定位句提到，当辩论地点不局限于大学和政府机构的大厅时，信息就有可能被误用,导致公. 共混乱，而不是消除混乱,故排除B）。定位句只提到了辩论的地点不局限于大学和政府机构的大厅，没有提及解决大学与政府机构之间的纠纷，故排除C）。定位句提到，信息有可能被误用，并没有提及防止公众误用信息,D）属于过度推断,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句指出，当任何领域的辩论走出了大学和政府机构的大厅时，信息就有可能被误用，导致公共混乱。然而,公开辩论也可以促进科学界和公众之间的交流。",
+                "locate": "由题干中的open debate定位到第一段第四句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "定位句提到，当辩论地点不局限于大学和政府机构的大厅时，信息就有可能被误用,导致公. 共混乱，而不是消除混乱,故排除B）"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "定位句只提到了辩论的地点不局限于大学和政府机构的大厅，没有提及解决大学与政府机构之间的纠纷，故排除C）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 52,
+              "stem": "Why did a recent debate published in The New York Times arouse concerns among experts?",
+              "options": {
+                "A": "It might hinder the progress in medical research.",
+                "B": "It might breed public distrust in modem medicine.",
+                "C": "It might add to the difficulty of getting research funds.",
+                "D": "It might prevent medical scientists reaching consensus.、"
+              },
+              "answer": "B",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的The New York Times和arouse concerns 定位到第二段。【精析】推理判断题。第二段首句介绍这场辩论，第三句提到一些专家的担心:这种公开的猜测可能会导致人们认为,细节上的分歧意味着对现代医学的安全性和效率缺乏足够的科学共识。由此可以推断，这会引起公众对现代医学不信任，故 答案为B）o【避错】第二段前两句说明了这场辩论讨论的问题，并没有提及这场辩论会阻碍医学进展，故排除A）o 文中并未提及研究资金的问题,故排除C）。D）是根据第二段末句中a lack of adequate scientific consensus设置的干扰项,此处是表达细节上的分歧意味着对现代医学的安全性和效率缺乏足够的科学共识,并没有提到辩论会阻碍医学科学家达成共识，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：第二段首句介绍这场辩论，第三句提到一些专家的担心:这种公开的猜测可能会导致人们认为,细节上的分歧意味着对现代医学的安全性和效率缺乏足够的科学共识。由此可以推断，这会引起公众对现代医学不信任，故 答案为B）o",
+                "locate": "由题干中的The New York Times和arouse concerns 定位到第二段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "第二段前两句说明了这场辩论讨论的问题，并没有提及这场辩论会阻碍医学进展，故排除A）o 文中并未提及研究资金的问题,故排除C）"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "D）是根据第二段末句中a lack of adequate scientific consensus设置的干扰项,此处是表达细节上的分歧意味着对现代医学的安全性和效率缺乏足够的科学共识,并没有提到辩论会阻碍医学科学家达成共识，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 53,
+              "stem": "Why does the author say some experts' anxiety seems misplaced?",
+              "options": {
+                "A": "Debating scientific issues at a conference is now old-fashioned.",
+                "B": "Diverse topics can be debated by both scientists and the public.",
+                "C": "Debates about science are accessible to the public anyway.",
+                "D": "Scientists can voice their opinions whatever way they like."
+              },
+              "answer": "C",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的some experts' anxiety和misplaced定位到第三段。【精析】细节辨认题。第三段首句指出，这种焦虑似乎放错了地方。末句指出，如今，无论有关科学的辩论发生在哪里，公众都可以接触到，故 答案为C）。【避错】第三段第二句提到,参加会议并讨论科学问题的日子一去不复返了，这并不是指那样的日子已经过时了，而且这也不是作者认为专家的焦虑放错地方的原因，故排除A）。第三段第二句提至U,那些会议不够多样化，并没有提及科学家和公众可以讨论各种各样的话题，故排除B）。文中没有提到科学家应该如何发表观点的问题，而且whatever way they like 过于绝对,故排除 D）。",
+              "analysisStructured": {
+                "conclusion": "选 C：第三段首句指出，这种焦虑似乎放错了地方。末句指出，如今，无论有关科学的辩论发生在哪里，公众都可以接触到，故 答案为C）。",
+                "locate": "由题干中的some experts' anxiety和misplaced定位到第三段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "第三段第二句提到,参加会议并讨论科学问题的日子一去不复返了，这并不是指那样的日子已经过时了，而且这也不是作者认为专家的焦虑放错地方的原因，故排除A）"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "第三段第二句提至U,那些会议不够多样化，并没有提及科学家和公众可以讨论各种各样的话题，故排除B）"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "文中没有提到科学家应该如何发表观点的问题，而且whatever way they like 过于绝对,故排除 D）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What does the author suggest scientists do about public debate?",
+              "options": {
+                "A": "Have more discussions about it.",
+                "B": "Embrace it with open arms.",
+                "C": "Formulate new rules for it.",
+                "D": "Restrain it to a rational degree."
+              },
+              "answer": "B",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的scientists public debate和题文同序原则定位到第四段首句。【精析】推理判断题。定位句提到,对许多科学家来说，公开辩论是一个新的领域，它可能感觉像是一个没有什么限制或规则的地方,但与其避免这样的对话,不如让辩论变得透明和充满活力，无论辩论在哪里举行。由此可以推断，作者支持公开辩论，故 答案为B）。【避错】文中没有提及建议科学家对公开辩论进行更多讨论,故排除A）。定位句提到,公开辩论感觉像是一个没有什么限制或规则的地方，但这并不是让科学家制订新的规则或将其限制到合理的程度,故排除C）和D）。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句提到,对许多科学家来说，公开辩论是一个新的领域，它可能感觉像是一个没有什么限制或规则的地方,但与其避免这样的对话,不如让辩论变得透明和充满活力，无论辩论在哪里举行。由此可以推断，作者支持公开辩论，故 答案为B）。",
+                "locate": "由题干中的scientists public debate和题文同序原则定位到第四段首句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "文中没有提及建议科学家对公开辩论进行更多讨论,故排除A）"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "定位句提到,公开辩论感觉像是一个没有什么限制或规则的地方，但这并不是让科学家制订新的规则或将其限制到合理的程度,故排除C）和D）"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "定位句提到,公开辩论感觉像是一个没有什么限制或规则的地方，但这并不是让科学家制订新的规则或将其限制到合理的程度,故排除C）和D）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What does the author say about science in the last paragraph?",
+              "options": {
+                "A": "It is transmitted through textbooks.",
+                "B": "It is what proves valid and true to life.",
+                "C": "It is a dynamic and self-improving process.",
+                "D": "It is a collection of facts and established rules."
+              },
+              "answer": "C",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的the last paragraph定位到最后~^段。【精析】推理判断题。最后一段第二句提到，如果公众要理解科学是一个正大光明的自我纠正的过程，那么，需要摒弃那种认为科学是教科书中一系列固定不变的事实的观点。由此可以推断，科学是一个自我完善的过程，故 答案为C）。【避错】A）和D）是根据最后一段第二句中a fixed set of facts in a textbook设置的干扰项，此处是表达需要摒弃那种认为科学是教科书中一系列固定不变的事实的观点,不是表达科学通过教材传播或者科学是事实和既定规则的集合,故排除A）和D）。最后一段第三句指出，科学的有效性受到攻击,B）与文章意思相反，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：最后一段第二句提到，如果公众要理解科学是一个正大光明的自我纠正的过程，那么，需要摒弃那种认为科学是教科书中一系列固定不变的事实的观点。由此可以推断，科学是一个自我完善的过程，故 答案为C）。",
+                "locate": "由题干中的the last paragraph定位到最后~^段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "A）和D）是根据最后一段第二句中a fixed set of facts in a textbook设置的干扰项，此处是表达需要摒弃那种认为科学是教科书中一系列固定不变的事实的观点,不是表达科学通过教材传播或者科学是事实和既定规则的集合,故排除A）和D）"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "A）和D）是根据最后一段第二句中a fixed set of facts in a textbook设置的干扰项，此处是表达需要摒弃那种认为科学是教科书中一系列固定不变的事实的观点,不是表达科学通过教材传播或者科学是事实和既定规则的集合,故排除A）和D）"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "从前，有个农夫正在地里耕作，突然看见一只兔子飞奔而过，撞在一棵大树上死了。农夫毫不费力就吃到了兔肉，心里非常高兴。他想，“如果总是这样该多好啊厂'于是，他不再耕作,每天守候在那棵树旁，等待着能再捡到撞死在树上的兔子。他等呀等，等了一天又一天，田地也荒芜了，却再也没有等到第二只兔子。人们因而都嘲笑他把偶然当成了必然。",
+    "referenceEn": "There was once a peasant who was ploughing in the field. Suddenly he saw that a hare darting past bumped against a large tree and died. He enjoyed a meal of hare meat without any effort and was so pleased that he thought, \"How wonderful it would be to have this all the time!\" So he stopped plowing and waited by that tree every day for.picking up another hare that bumped into the tree. He waited and waited day after day, only to have the field waste rather than a second hare. Therefore, people all laughed at him for taking the accidental for the inevitable.",
+    "keyPhrases": [
+      "树桩 stump",
+      "脖子折断 broken neck",
+      "整天 all day long",
+      "意想不到的 unexpected",
+      "愚鑫 foolishness",
+      "灵活变通 flexible"
+    ],
+    "analysis": "1．第一句较长,可以拆分为两句话翻译。先选用There was once.·.结构翻译第一分句,注意这里要用 who 或 that 引导定语从句,不能省略关系代词。后两个分句翻译为一句话,增加主语 he,谓语动词 saw后接宾语从句。此处将“飞奔”处理为现在分词作后置定语，“撞”与“死”处理为并列的两个动词。2.第二句中，“毫不费力除了用介词短语翻译之外,还可以用 have no difficulty或 take no trouble 来翻译,即“He had no difficulty/took no trouble eating the hare meat.”。“心里非常高兴\"中的“心里\"省略不译,以免显得啰唆。另3．第三句句子较短,可以与上句合并翻译。“如果总是这样该多好啊！”是形式用 what 引导的感叹句进行翻译,即“What a wonderful thing it would be to have this all the time!\".义重复,可省译为 wait for,即 waited by that tree every day for。“撞死在树上的兔子”可以用定语从句翻译为 another hare that bumped into the tree 或者 another hare that knocked itself dead against the tree。5.第五句中，“等呀等\"可以翻译为 waited and waited;“田地也荒芜了,却再也没有等到第二只兔子”是最后的结果,可以用 only to do.·.结构来翻译,即only to have the field waste rather than a second hare.6.第六句中，“把偶然当成了必然”可以翻译为 taking the accidental for the inevitable 或者 taking the chance for granted。"
+  }
+}

@@ -1,0 +1,1852 @@
+{
+  "id": "2023-12-set2",
+  "title": "2023年12月英语四级真题（第2套）",
+  "year": 2023,
+  "month": 12,
+  "set": 2,
+  "audioPath": "audio/2023-12-set2.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "Suppose the university newspaper is inviting submissions from the students for its coming edition on the recent development in their hometown. You are now to write an essay for submission. You will have 30 minutes to write the essay. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "have witnessed its incredible transformation.2 家乡。 sustainability. For another,3 the strides in infrastructure development are nothing short of spectacular. The Daxing International Airport is hailed as one of the New Seven Wonders of the world and its construction epitomizes Beijing's infrastructural achievements. Additionally,3 the implementation of dedicated Bus Rapid Transit (BRT) lanes have further streamlined transportation, making commuting more",
+    "sampleTranslation": "我深爱的家乡北京位于中国的心脏地带。这些年来，我见证了它不可思议的转变。\n\n一方面，北京在环境治理方面取得了巨大的成功，带来了更加湛蓝的天空。空气质量的改善不仅使居民受益，也证明了北京对环境可持续发展的承诺。另一方面，基础设施建设的进展令人瞩目。大兴国际机场被誉为世界新七大奇迹之一，其建成代表了北京在基础设施方面的成就。此外，专用的快速公交（BRT）车道的实施进一步简化了交通，使通勤更加高效和环保。最值得注意的是，北京已成为世界上首个既举办过夏季奥运会又举办过冬季奥运会的城市，展示了其作为国际大都市的魅力。\n\n总之，北京的最新发展反映了其对进步的不懈追求。这些进步不仅提高了其居民的生活品质，还将北京定位为一座未来之城。",
+    "scoringPoints": [
+      "作文假设校报正在为其新一期以家乡近来发展为主题的内容向学生们征稿",
+      "考生需要写一篇字数符合要求的短文进行投稿，内容须紧扣征稿主题，描绘出家乡的近来变化",
+      "写作过程中还要注意引用的例子要生动，使用的句式丰富，让文章内容立体、饱满"
+    ],
+    "usefulExpressions": [
+      "transformation 转变",
+      "blessing 好事；有益之事",
+      "testament 证明",
+      "stride 发展；进步",
+      "spectacular 壮观的；令人惊叹的 BusRapidTransit(BRT)快速公交",
+      "be hailedas 被誉为 notably明显地；特别是；尤其",
+      "wonder 奇迹 relentless坚持不解的",
+      "epitomize 成为….·的典范"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              209.6
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A police officer in the U.S. stopped a large SUV car that was going very slowly and drifting across lanes on a highway. He expected to find a driver who was either very drunk or having a medical emergency. Instead, the officer discovered a five-year-old boy sat on the edge of the driver's seat. His feet could barely reach the brake, and his head was only just high enough to see out of the windows. The child had taken the keys to the family car while his teenage sister was napping. He then drove three kilometers across town before getting on the highway. The boy later told confused officers that he was planning to travel to California and buy a Lamborghini sports car. Although he only had three dollars in his wallet, at least he was driving in the right direction.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "WhydidthepoliceofficerstoptheSUVcar?",
+                "options": {
+                  "A": "He noticed the driver was too young to drive.",
+                  "B": "He found there was no one sitting at the wheel.",
+                  "C": "He thought something must be wrong with the driver.",
+                  "D": "He saw the driver changing lanes much too frequently."
+                },
+                "answer": "C",
+                "analysis": "新闻开头提到，警官拦下了一辆大型SUV，这辆汽车行驶速度非常慢，而且在公路上横穿车道。他本以为会发现司机要么喝得酪大醉，要么需要急救，故C项为正确答案。其余三个选项在新闻中均未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻开头提到，警官拦下了一辆大型SUV，这辆汽车行驶速度非常慢，而且在公路上横穿车道。他本以为会发现司机要么喝得酪大醉，要么需要急救，故C项为正确答案。",
+                  "locate": "听力原文开头",
+                  "stemZh": "警察为什么拦下了那辆SUV？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What did the boy tell the police officers he was planning to do?",
+                "options": {
+                  "A": "Buy a sports car.",
+                  "B": "Drive across town.",
+                  "C": "Leave California.",
+                  "D": "Visit his sister."
+                },
+                "answer": "A",
+                "analysis": "新闻末尾提到，男孩告诉困惑的警官，他打算去加利福尼亚买一辆兰博基尼跑车，故A项为正确答案。新闻提及小男孩开车穿行小镇三公里后上了公路，但开车穿过小镇不是他的目的，故【避错】排除B；C项与新闻内容正好相反，男孩私自开车是要去加利福尼亚，而非离开加利福尼亚，故排除C；新闻提及他趁十几岁的姐姐打瞌睡时拿走了车钥匙，他并非要去看望姐姐，故排除D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻末尾提到，男孩告诉困惑的警官，他打算去加利福尼亚买一辆兰博基尼跑车，故A项为正确答案。新闻提及小男孩开车穿行小镇三公里后上了公路，但开车穿过小镇不是他的目的，故",
+                  "locate": "听力原文结尾",
+                  "stemZh": "那个男孩告诉警察们他打算做什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "排除B"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "与原文相反",
+                      "reason": "C项与新闻内容正好相反，男孩私自开车是要去加利福尼亚，而非离开加利福尼亚，故排除C"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "与原文相反",
+                      "reason": "新闻提及他趁十几岁的姐姐打瞌睡时拿走了车钥匙，他并非要去看望姐姐，故排除D"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              209.6,
+              327.4
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Mobile phones have changed the way we live, how we read, work, communicate, and shop. But we already know this. What we have not yet understood is the way the tiny machines in front of us are changing our skeletons possibly altering not just the way we behave but even the very shape of our bodies. New scientific research at the University of the Sunshine Coast in Queensland, Australia, suggests that young people are developing extra pieces of bone at the backs of their heads. These pieces of bone are caused by the way people bend their heads when they use the phone. This shifts weight onto the muscles at the back of the head and causes the bone to grow in a way that is not normal. This process can be compared to the way the skin hardens in response to constant rubbing or pressure. The result is a piece of bone like a horn that sticks out from the head by the neck.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3,
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What does the report say we have not yet understood about mobile phones?",
+                "options": {
+                  "A": "How they change the way we shop.",
+                  "B": "How they alter human skeletons.",
+                  "C": "How they cause increased headaches.",
+                  "D": "How they affect our communication."
+                },
+                "answer": "B",
+                "analysis": "新闻开头提到，手机改变了人类的很多方面，但是我们尚不了解的是，眼前的这些小机器是如何改变我们的骨骼的，故B项为正确答案。新闻中提到，手机改变了我们阅读、工作、交流和购物的方式，这些都是我们已知的，故A、D两项错误。【避错】C项在新闻中未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻开头提到，手机改变了人类的很多方面，但是我们尚不了解的是，眼前的这些小机器是如何改变我们的骨骼的，故B项为正确答案。新闻中提到，手机改变了我们阅读、工作、交流和购物的方式，这些都是我们已知的，故A、D两项错误。",
+                  "locate": "听力原文开头",
+                  "stemZh": "报道称，我们还不了解关于手机的什么事情？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "C项在新闻中未提及，可排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What happens to the skin when rub bed or pressed constantly?",
+                "options": {
+                  "A": "It loosens.",
+                  "B": "It brightens.",
+                  "C": "It hardens.",
+                  "D": "It softens."
+                },
+                "answer": "C",
+                "analysis": "新闻末尾提到，人们长期使用手机时低头的方式会导致后脑勺长出额外的骨头块儿，这一过程可以比作皮肤在持续摩擦或压力下变硬的过程。由此可知，皮肤在持续摩擦或压力下会变硬，故C项为正确答案。【避错】其余三项新闻中均未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻末尾提到，人们长期使用手机时低头的方式会导致后脑勺长出额外的骨头块儿，这一过程可以比作皮肤在持续摩擦或压力下变硬的过程。由此可知，皮肤在持续摩擦或压力下会变硬，故C项为正确答案。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "皮肤在经过持续摩擦或压力下会发生什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              327.4,
+              474.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A village is going to throw a birthday party for an orange cat named Wilbur, who has become famous for making a regular appearance at local shops.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Wilbur has his own Internet pages as he approaches his 1Oth birthday on July, 7. Wilbur is both bold and friendly. He spends most of his time in shops and businesses around the village. He'll just take himself into any shop, anywhere. There was one time when the doctor's receptionist came back and he was sitting on her chair. Among his favorite haunts are a local hairdresser, two pubs, and the Nottingham Primary School. Lesley Harper, who runs' one of the pubs, said the cat has been a big hit with their customers. \"He's been a regular visitor for most of this year,\" she told the Press Association. \"He's a very relaxed cat, happy for customers and villagers young and old to come in and say hello.\" She also said he is a cat of expensive tastes who likes his high priced cat food. Sarah Godfrey, who is organizing Wilbur's party, told the local newspaper, Wilbur is part of our lives, as he is for everyone who lives in the village.\"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  6,
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What does the report say the village is going to do for the cat Wilbur?",
+                "options": {
+                  "A": "Create Internet pages for him.",
+                  "B": "Ask a local pet shop to adopt him.",
+                  "C": "Name an orange tree after him.",
+                  "D": "Hold a birthday party for him."
+                },
+                "answer": "D",
+                "analysis": "新闻开头提到，一个村庄要为一只名叫威尔伯的橘猫举办生日派对，故D项为正确答案。新闻中只提到这只猫有了自己的网页，但并未说这是整个村庄为他做的，故【避错】排除A项；其余两项在新闻中均未提及，可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻开头提到，一个村庄要为一只名叫威尔伯的橘猫举办生日派对，故D项为正确答案。新闻中只提到这只猫有了自己的网页，但并未说这是整个村庄为他做的，故",
+                  "locate": "听力原文开头",
+                  "stemZh": "报道中说，村里要为名叫威尔伯的猫做什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "排除A项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What do we learn from the report about the cat?",
+                "options": {
+                  "A": "He is a bold and aggressive pet.",
+                  "B": "He pays regular visits to village shops.",
+                  "C": "He once bit a doctor's receptionist.",
+                  "D": "He likes to sit on the hairdresser's chair."
+                },
+                "answer": "B",
+                "analysis": "新闻中提到，这只猫大部分时间都待在村周边的商店和企业里。他自己会去任何一个商店，任何地方，故B项为正确答案。新闻中提到，这只猫既大胆又友好，而非好斗，A项错误；新闻中提到，有一次医生的接待员回来时发现这只猫坐在了她的椅子上，而并未提及这只猫是否咬过该接待员，也未提及他是否喜欢坐在理发师的椅子上，故【避错】排除C、D两项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻中提到，这只猫大部分时间都待在村周边的商店和企业里。他自己会去任何一个商店，任何地方，故B项为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "关于这只猫，我们从报道中可以了解什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "C",
+                      "tag": "干扰项",
+                      "reason": "排除C、D两项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "排除C、D两项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "Whatdoesthepubowner, LesleyHarper, say about the cat?",
+                "options": {
+                  "A": "He is fond of luxury cat food.",
+                  "B": "He likes to stay in villagers' houses.",
+                  "C": "He knows everybody in the village.",
+                  "D": "He often seeks food around her pub."
+                },
+                "answer": "A",
+                "analysis": "新闻结尾部分提到，一家酒吧的老板莱斯利·哈珀说这只猫口味奢侈，喜欢高价猫粮，故A项为正确答案。新闻并未提及他喜欢住在村民家中，也未提及他认识村子里的每个人，没有提到他经常在莱斯利·哈珀的酒店周围觅食，可排除其他选项。Section(B",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻结尾部分提到，一家酒吧的老板莱斯利·哈珀说这只猫口味奢侈，喜欢高价猫粮，故A项为正确答案。新闻并未提及他喜欢住在村民家中，也未提及他认识村子里的每个人，没有提到他经常在莱斯利·哈珀的酒店周围觅食，可排除其他选项。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "关于这只猫，酒吧老板莱斯利·哈珀说了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversations and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              474.5,
+              680.1
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "So, where do you want to go for lunch?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "I don't know. Do you have anything in mind?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "What about the Sandwich Place on Camden Street?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Hmm... No, sorry. I don't feel like sandwiches today. It's a great place, but I think we go there too often.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "That's true. Remember that's where we saw Brigette Clark, the famous movie star.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Of course. How could I ever forget? There were crowds of people around her asking for a photo with her.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "What about hamburgers, then? There's that American style diner on the way to the mall.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "I like that place. Their chips are great, but their service takes a long time. And I need to get back by 2:30 for a conference call. How about trying something new? We could try Mario's, the new Italian restaurant on the corner. It looks all right. Have you been there?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "No, I haven't, but I've noticed that it has great reviews on the Internet. It's supposed to be one of the best Italian's in town. I think Jeremy has been there and said it was amazing. I'm up for that.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Cool. Have you asked Jeremy if he would like to come with us?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I already have. He says he can't. He has brought his own lunch today, so he will stay in. I think his wife made him soup.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Poor Jeremy. His wife is a terrible cook. He should throw that soup in the bin and join us.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "What are the speakers talking about in this conversation?",
+                "options": {
+                  "A": "Who to order the food.",
+                  "B": "Whether to have sandwiches.",
+                  "C": "When to go for their meal.",
+                  "D": "Where to have their lunch."
+                },
+                "answer": "D",
+                "analysis": "在对话开头，男士询问女士想去哪儿吃午饭，然后对话围绕着他们中午吃什么以及去哪家餐馆吃饭展开，所以答案是D项。B项是对话的部分内容，故排除；A、C两项在对话中找不到相关信息，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：在对话开头，男士询问女士想去哪儿吃午饭，然后对话围绕着他们中午吃什么以及去哪家餐馆吃饭展开，所以答案是D项。B项是对话的部分内容，故排除；A、C两项在对话中找不到相关信息，故均排除。",
+                  "locate": "听力原文开头",
+                  "stemZh": "在对话中，谈话者在谈论什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "Where did the speakers see Brigette Clark, the famous movie star?",
+                "options": {
+                  "A": "In the shopping center nearby.",
+                  "B": "In the expensive Italian style diner.",
+                  "C": "At the Sandwich Place on Camden Street.",
+                  "D": "At the American restaurant they frequent."
+                },
+                "answer": "C",
+                "analysis": "在对话中，男士询问女士要不要去卡姆登街的三明治店，女士回答说不想吃三明治，然后男士提到他们在那里看到了著名影星布里奇特·克拉克，所以 答案为C项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：在对话中，男士询问女士要不要去卡姆登街的三明治店，女士回答说不想吃三明治，然后男士提到他们在那里看到了著名影星布里奇特·克拉克，所以 答案为C项。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "谈话者在哪里看到了著名影星布里奇特·克拉克？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "",
+                "options": {
+                  "A": "There is to be a conference call.",
+                  "B": "She has to meet with her boss then.",
+                  "C": "There will be crowds of people waiting for her.",
+                  "D": "She will have a photo taken with Brigette Clark."
+                },
+                "answer": "A",
+                "analysis": "在对话中，女士评价一家美式餐厅时提到，那里的薯片很好吃，但是上菜时间太久了，她得在2:30之前回来参加一个电话会议，所以 答案为A项。其他选项在对话中都没有相关信息，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：在对话中，女士评价一家美式餐厅时提到，那里的薯片很好吃，但是上菜时间太久了，她得在2:30之前回来参加一个电话会议，所以 答案为A项。其他选项在对话中都没有相关信息，故均排除。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "Whydoesthewomansaysheneedstogetbackby2:30？为什么女士说她需要在2:30之前回来？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "Why does the woman say Jeremy should throw his soup in the bin?",
+                "options": {
+                  "A": "She doesn't deem homemade soup tasty.",
+                  "B": "She doesn't think his wife cooks well.",
+                  "C": "She feels Jeremy would rather dine out.",
+                  "D": "She has found the soup smells terrible."
+                },
+                "answer": "B",
+                "analysis": "在对话结尾部分，男士提到杰里米的妻子给杰里米煮了汤，女士接着说道，杰里米的妻子的厨艺太糟糕了，他应该把汤扔进垃圾桶，也就是说，她认为杰里米的妻子做饭不好吃，所以 答案为B项。A项的“家里煮的汤（homemade soup）”是相对于外面餐厅的汤而言的，并不是特指杰里米的妻子做的汤，所以A项错误，故排除。C、D两项在对话中找不到相关信息，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：在对话结尾部分，男士提到杰里米的妻子给杰里米煮了汤，女士接着说道，杰里米的妻子的厨艺太糟糕了，他应该把汤扔进垃圾桶，也就是说，她认为杰里米的妻子做饭不好吃，所以 答案为B项。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "为什么女士说杰里米应该把他的汤扔进垃圾桶？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              680.1,
+              868.6
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Hi, there. How are you today? Do you have a reservation with us already?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Good afternoon. Yes, we reserved our rooms yesterday morning on your website for three nights. The name's Patterson.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Okay. Let me have a look. Yes, we have it here. You brought the whole family with you, I see.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Yes, the two kids, my wife and I, and her parents too.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Great. So we have a family room for you and your wife and the kids, and another double room for your parents-in-law. They are right next to each other on the ground floor, since you mentioned in your message that they have trouble with stairs.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "That's wonderful. My father-in-law has had terrible problems getting up and down stairs since his knee operation last April.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "I'm sorry to hear that. And if you need any help to find transportation for the whole family, we can definitely recommend someone for you.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "We were thinking of renting a car, but we will explore all the options available for sure. So, yes, that would be very helpful in comparing prices. We're also wondering what tours and day trips are available.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "We have bunches of brochures here. I would recommend getting out on a boat trip. The kids will love it and there are so many islands nearby to explore. There's also a great night market further into town that has all kinds of food and cool little shops selling souvenirs and local jewelry and clothing made by hand.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "That all sounds marvelous.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Now, all I need is to photocopy your passports and then I can get you all checked in and show you to your rooms.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "Who is the man talking to in the conversation?",
+                "options": {
+                  "A": "A landlady.",
+                  "B": "A waitress.",
+                  "C": "A receptionist.",
+                  "D": "A saleswoman."
+                },
+                "answer": "C",
+                "analysis": "在对话开头，女士向男士打过招呼后，询问他是否已经预订，男士回答说他们前一天早上在网站上预订了三晚的房间，由此可以推测，女士是酒店的前台接待员，所以 答案为C项。对话结尾处女士提出需要复印男士及其家人的护照并为他们办理入住，这一信息也可佐证女士是酒店前台接待员。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：在对话开头，女士向男士打过招呼后，询问他是否已经预订，男士回答说他们前一天早上在网站上预订了三晚的房间，由此可以推测，女士是酒店的前台接待员，所以 答案为C项。对话结尾处女士提出需要复印男士及其家人的护照并为他们办理入住，这一信息也可佐证女士是酒店前台接待员。",
+                  "locate": "听力原文开头",
+                  "stemZh": "?对话中的男士在和谁说话？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What do we learn about the man's father-in-law from the conversation?",
+                "options": {
+                  "A": "He was involved in a terrible car accident last April.",
+                  "B": "He has much difficulty getting up and down stairs.",
+                  "C": "He is expected to undergo a knee operation.",
+                  "D": "He prefers to stay next door to the children."
+                },
+                "answer": "B",
+                "analysis": "在对话中，男士提到自己的岳父在去年四月做了膝关节手术后，上下楼梯就成了大问题，所以答案是B项。据此信息，可以直接【避错】排除C项；对话中并未提及男士的岳父去年四月是否遭遇严重车祸，故排除A项；对话中，女士根据男士留言提到的岳父母爬楼梯不方便的情况，为男士及其家人安排了一楼相邻的两个房间，所以并非男士的岳父喜欢住在孩子们的隔壁，故排除D项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：在对话中，男士提到自己的岳父在去年四月做了膝关节手术后，上下楼梯就成了大问题，所以答案是B项。据此信息，可以直接",
+                  "locate": "听力原文细节处",
+                  "stemZh": "从对话中，我们了解到男士的岳父的什么信息？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "对话中并未提及男士的岳父去年四月是否遭遇严重车祸，故排除A项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "干扰项",
+                      "reason": "排除C项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "与原文相反",
+                      "reason": "对话中，女士根据男士留言提到的岳父母爬楼梯不方便的情况，为男士及其家人安排了一楼相邻的两个房间，所以并非男士的岳父喜欢住在孩子们的隔壁，故排除D项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "Why does the man say they will explore all the options available?",
+                "options": {
+                  "A": "To please his parents-in-law.",
+                  "B": "To find the best trip for his kids.",
+                  "C": "To satisfy his curiosity.",
+                  "D": "To compare prices."
+                },
+                "answer": "D",
+                "analysis": "在对话中，女士提到如果男士需要他们帮忙安排交通出行，她可以推荐，对此男士说他们本来一直考虑租车，但是肯定愿意探索所有的可选方案，因为这样有助于比价，所以答案是D项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：在对话中，女士提到如果男士需要他们帮忙安排交通出行，她可以推荐，对此男士说他们本来一直考虑租车，但是肯定愿意探索所有的可选方案，因为这样有助于比价，所以答案是D项。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "为什么男士说他们会探索所有的可选方案？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What does the woman suggest the man and his family do close to the end of the conversation?",
+                "options": {
+                  "A": "Visit a local art gallery.",
+                  "B": "Go on a boat trip.",
+                  "C": "Take some photos of the islands.",
+                  "D": "Try her hand-made clothing."
+                },
+                "answer": "B",
+                "analysis": "在对话中，男士向女士咨询有哪些旅行项目和一日游项目，女士建议男士一家人乘船出游，然后解释说孩子们会喜欢乘船游览，而且男士一家还可以去探索岛屿，逛夜市，所以 答案为B项。女士介绍乘船出游时，提到男士一家可以探索附近的很多岛屿，C选项的“拍照片”与此信息不一致，故排除；女士还提到男士一家可以逛一个夜市，那里有出售纪念品、当地手工制作的珠宝和服装的小店，D选项“试穿她手工制作的服装”与此信息不一致，故排除；A选项在对话中没有相关信息，故也排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：在对话中，男士向女士咨询有哪些旅行项目和一日游项目，女士建议男士一家人乘船出游，然后解释说孩子们会喜欢乘船游览，而且男士一家还可以去探索岛屿，逛夜市，所以 答案为B项。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "在对话即将结束时，女士建议男士及其家人做什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passages and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              868.6,
+              1080.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Artificial intelligence agents play ever more influential roles in our lives. They do everything from suggesting new friends to recommending purchases. They're even beginning to drive our cars. Another role that they are expected to take over is negotiating on our behalf in commercial transactions or legal disputes. So, it's important to know study, participants were told to imagine that they were negotiating for something important to them, like a house. Next, they were told either that they would negotiate for themselves, or they would program an artificial intelligence agent to negotiate for them. Participants then completed a survey indicating how tough, deceptive and pleasant or otherwise by making an opening demand far greater than what they'd be willing to accept. They could also choose to express sympathy with their opponent to appear pleasant. But they could also indicate that they-or their agent-would strategically express anger toward the opponent to gain advantage, or they could opt to convey dissatisfaction with the encounter so that the other party would think they were losing interest. These are both examples of deceptive strategies. Participants were more willing to employ deceptive strategies when assigned an agent to negotiate on their behalf.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What does the passage say about artificial intelligence agents?",
+                "options": {
+                  "A": "They are more intelligent than many of us.",
+                  "B": "They have already become our new friends.",
+                  "C": "They have begun to affect our social behavior.",
+                  "D": "They play increasingly more important roles."
+                },
+                "answer": "D",
+                "analysis": "文章开头提到，人工智能代理在我们的生活中扮演着比以往任何时候都更有影响力的角色。由此可知，人工智能代理发挥着越来越重要的作用。选项D与文章内容一致，因此为正确答案。文章中提到，人工智能代理会为我们推荐新朋友，并不是说人工智能代理已经成为我们的新朋友了，故【避错】排除选项B。选项A和C文章中均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：文章开头提到，人工智能代理在我们的生活中扮演着比以往任何时候都更有影响力的角色。由此可知，人工智能代理发挥着越来越重要的作用。",
+                  "locate": "听力原文开头",
+                  "stemZh": "关于人工智能代理，这篇文章说了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What does the new study want to find out about using an artificial intelligence agent?",
+                "options": {
+                  "A": "Whether it might have any effect on the way we negotiate.",
+                  "B": "Whether it might actually outperform human negotiators.",
+                  "C": "Whether it can facilitate business transactions.",
+                  "D": "Whether it can speed up legal procedures."
+                },
+                "answer": "A",
+                "analysis": "文章中提到，了解使用人工智能代理是否会影响我们的谈判方式是很重要的。接下来详细介绍了这项新研究的发现。选项A与文章内容一致，因此为正确答案。选项B、C和D文章中均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：文章中提到，了解使用人工智能代理是否会影响我们的谈判方式是很重要的。接下来详细介绍了这项新研究的发现。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "关于使用人工智能代理，这项新研究想要发现什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What did participants tend to do when assigned an AI agent to negotiate on their behalf?",
+                "options": {
+                  "A": "Choose to be tough.",
+                  "B": "Sympathize with their opponent.",
+                  "C": "Use deceptive strategies.",
+                  "D": "Appear to be pleasant."
+                },
+                "answer": "C",
+                "analysis": "文章最后提到，当被指派代理人代表他们进行谈判时，参与者更愿意采用迷惑性策略。选项C与文章内容析一致，因此为正确答案。选项A、B和D均为根据文章内容设置的干扰项，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：文章最后提到，当被指派代理人代表他们进行谈判时，参与者更愿意采用迷惑性策略。选项C与文章内容析一致，因此为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "当参与者被指派一名人工智能代理代表他们进行谈判时，他们倾向于做什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1080.5,
+              1268.2
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "New research has studied the effects of a seven-week healthy cooking course. Academics measured the program's effect on cooking confidence and self-perceived mental health. Researchers also measured participants' overall satisfaction around cooking and diet-related behaviors.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "What were the findings? Course participants saw significant improvements in general health. They also reported improved mental health and subjective vitality immediately after the program. These benefits remained six months after the completion of the course.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "What caused these improvements? Researchers have previously found a link between eating more fruits and vegetables, and improved longer term mental health. This would imply that the participants in the current study may have felt better due to improved diet.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "However, the study showed participants' mental health improved even if their reported diet did not change after completing the program. Also, the mental health benefits were equal among participants who were overweight or obese, and those in a healthy weight range. This suggests a link between cooking confidence and satisfaction around cooking, and mental health benefits. Who benefits most from learning to cook? Gender plays a part. At the start of the program, 77 per cent of female participants were confident about cooking, but just 23 per cent of males were confident. At the end of the gender balance in home cooking. This in turn could reduce consumption of unhealthy, high-calorie processed meals.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  20,
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What do we learn about the benefits the participants gained from the healthy cooking course?",
+                "options": {
+                  "A": "They were perceived differently by some academics.",
+                  "B": "They still existed six months after the course ended.",
+                  "C": "They varied greatly among the course participants.",
+                  "D": "They were only measurable within seven weeks."
+                },
+                "answer": "B",
+                "analysis": "文章中提到，这些好处在课程结束后六个月仍然存在。选项B与文章内容一致，因此为正确答案。文章中未提及【避错】其余三项，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：文章中提到，这些好处在课程结束后六个月仍然存在。选项B与文章内容一致，因此为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "关于参与者从健康烹饪课程中获得的好处，我们了解到什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What do the new research findings suggest about mental health benefits?",
+                "options": {
+                  "A": "They can be easily seen among participants in a healthy weight range.",
+                  "B": "They should be attributed to participants' change in diet behaviors.",
+                  "C": "They are linked to cooking confidence and cooking satisfaction.",
+                  "D": "They actually result from eating more fruits and vegetables."
+                },
+                "answer": "C",
+                "analysis": "文章中提到，在超重或肥胖的参与者和健康体重范围内的参与者中，心理健康方面的益处是相同的，这表明烹饪自信、烹饪满意度和心理健康益处之间存在联系。选项C与文章内容一致，因此为正确答案。即使参与者报告的饮食在完成该课程后没有改变，但是他们的心理健康状况也有所改善，故【避错】排除选项B。研究人员此前发现，多吃水果和蔬菜与改善长期心理健康之间存在联系，不过这是此前的研究发现，故排除选项D。选项A文章中未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：文章中提到，在超重或肥胖的参与者和健康体重范围内的参与者中，心理健康方面的益处是相同的，这表明烹饪自信、烹饪满意度和心理健康益处之间存在联系。选项C与文章内容一致，因此为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "关于心理健康的益处，新的研究结果表明了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What plays a role in determining who benefits most from learning to cook?",
+                "options": {
+                  "A": "Gender.",
+                  "B": "Confidence.",
+                  "C": "Health.",
+                  "D": "Practice."
+                },
+                "answer": "A",
+                "analysis": "文章中提到，谁从学习烹饪中获益最多呢？性别起了一定的作用。选项A与文章内容一致，因此为正确答案。选项B和C是根据文章中出现的cooking confidence和mental health设置的干扰项，D项文章中未提及，故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：文章中提到，谁从学习烹饪中获益最多呢？性别起了一定的作用。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "什么因素决定了谁从学习烹饪中获益最多？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1268.2,
+              1492.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "What is personal space? We often think of it as an invisible bubble of space surrounding us that others can't enter, without causing discomfort. Research shows, however, that we actually have bubbles of different sizes. Each of these bubbles applies to a different set of people.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The smallest zone, called \"intimate space\", extends outward from our bodies 18 inches in every direction. Only family, pets and one's closest friends may enter it. A mere acquaintance entering our intimate space makes us uncomfortable. Next is the bubble called \"personal space\", extending from 1.5 feet to 4 feet away. Friends and acquaintances can comfortably occupy this zone, especially during informal conversations, but strangers are forbidden. Extending from 4 to 12 feet away from us is \"social space\". Here people feel comfortable conducting routine social interactions with new acquaintances or total strangers.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  23,
+                  24
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Those are the average sizes of American's personal bubbles, anyway. It is important to keep in mind that personal space varies depending on culture and context. Furthermore, there are significant individual differences. As we all know, cultural or individual differences in personal bubble diameters are all too often the cause of discomfort. How did these personal bubbles arise? According to research, we begin to develop our individual sense of personal space around age 3 or 4. The sizes of our bubbles are fixed by our teens. These bubbles are constructed and monitored by the brain region involved in fear.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What does research show about our personal space?",
+                "options": {
+                  "A": "It keeps others away.",
+                  "B": "It causes discomfort.",
+                  "C": "It remains visible.",
+                  "D": "It varies in size."
+                },
+                "answer": "D",
+                "analysis": "文章开头提到，我们通常认为个人空间是我们周围的一个无形的空间泡泡，其他人无法进入，也不会引起不适，然而，研究表明，我们实际上有不同大小的泡泡。选项D与文章内容一致，因此为正确答案。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：文章开头提到，我们通常认为个人空间是我们周围的一个无形的空间泡泡，其他人无法进入，也不会引起不适，然而，研究表明，我们实际上有不同大小的泡泡。选项D与文章内容一致，因此为正确答案。",
+                  "locate": "听力原文开头",
+                  "stemZh": "关于我们的个人空间，研究表明了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What happens if a mere acquaintance enters our intimate space?",
+                "options": {
+                  "A": "It makes us feel uncomfortable.",
+                  "B": "It renders the acquaintance a stranger.",
+                  "C": "It brings the acquaintance closer to us.",
+                  "D": "It causes the bubble around us to vanish."
+                },
+                "answer": "A",
+                "analysis": "文章中提到，最小的区域，被称为“亲密空间”，从我们的身体向外各个方向延伸18英寸。只有家人、宠物和最亲密的朋友才能进入。仅仅是相识之人进入我们的亲密空间会让我们感到不舒服。选项A与文章内容一致，因此为正确答案。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：文章中提到，最小的区域，被称为“亲密空间”，从我们的身体向外各个方向延伸18英寸。只有家人、宠物和最亲密的朋友才能进入。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "如果仅仅是相识之人进入我们的亲密空间，会发生什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "Where do people feel comfortable interacting with new acquaintances or strangers?",
+                "options": {
+                  "A": "In personal space.",
+                  "B": "In social space.",
+                  "C": "Within a distance of 18 inches.",
+                  "D": "Over 2 feet away from one another."
+                },
+                "answer": "B",
+                "analysis": "文章中提到，4到12英尺的距离是“社交空间”，在这里，人们与新认识的人或完全陌生的人进行日常社交活动，会感到自在。选项B与文章内容一致，因此为正确答案。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：文章中提到，4到12英尺的距离是“社交空间”，在这里，人们与新认识的人或完全陌生的人进行日常社交活动，会感到自在。选项B与文章内容一致，因此为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "人们在哪里与新认识的人或陌生人互动会感到舒适？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "When are the sizes of our bubbles fixed?",
+                "options": {
+                  "A": "When we begin to feel fear.",
+                  "B": "When we develop a sense of space.",
+                  "C": "When we are 3 or 4 years old.",
+                  "D": "When we enter our teens."
+                },
+                "answer": "D",
+                "analysis": "，文章最后提到，我们泡泡的大小是在青少年时期固定的。选项D与文章内容一致，因此为正确答案。根据研究，我们在3岁或4岁左右开始发展个人空间意识，因此【避错】排除选项B和C。选项A文章中未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：，文章最后提到，我们泡泡的大小是在青少年时期固定的。选项D与文章内容一致，因此为正确答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "我们泡泡的大小是在什么时候固定下来的？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "A number of studies have looked at how family life can affect productivity and satisfaction in the workplace. However, there has been {{26}} little research on the influence of leisure activities. So Ciara Kelly and colleagues recruited 129 hobbyists to look at how the time spent on their hobbies {{27}} their work life.\n\nThe researchers found that when participants spent longer than {{28}} on their leisure activity, their belief in their ability to perform their job was strengthened. But this was only the {{29}} when they had a serious hobby that was dissimilar to their job, or when their hobby was similar to their work but they only did it {{30}} When their hobby was both serious and similar to their job, then spending more time on it actually decreased their work {{31}} \n\nWhy might that be? To maintain a serious hobby, people need to invest significant psychological resources, say the authors—so if the activity has the same kinds of demands as their work, they may be left {{32}} and unable to perform well at their job. But if their hobby is quite different from their career, it may not {{33}} in the same way but instead help them develop other knowledge and skills that can {{34}} their confidence at work. \"Consider a scientist who is a keen rock climber,\" says Kelly. \"Since climbing is so far {{35}} from their day-to-day work activities, they can still recover from the demands of their job with plenty of resources.\"",
+      "passageZh": "许多研究着眼于家庭生活如何影响工作场所的生产力和满意度。然而，令人惊的是，关于休闲活动影响的研究却很少。因此，西娅拉·凯利及其同事招募了129名有某项业余爱好的人，研究他们花在业余爱好上的时间如何影响他们的工作生活。\n\n研究人员发现，当参与者在休闲活动上花的时间比平常多时，他们便更加相信自己有能力完成工作。但只有当他们有一个与工作不同的认真对待的爱好，或者当他们的爱好与工作相似，但只是随便做做时，才会出现这种情况。如果他们既认真对待自己的爱好，这个爱好又与工作相似，那么花更多的时间在爱好上面实际上会降低他们的工作效率。\n\n为什么会这样？作者说，为了保持一个认真对待的爱好，人们需要投入大量的心理资源，所以如果这项活动与他们的工作有同样的要求，那么他们可能会筋疲力尽，无法很好地完成工作。但是，如果他们的爱好与职业完全不同，那么这一爱好可能不会以同样的方式干扰他们，反而会帮助他们拓展其他知识和技能，从而增强他们在工作中的信心。“想想一位热衷于攀岩的科学家，”凯利说。“因为攀岩与他们的日常工作活动迥然不同，所以他们仍然可以用大量的（心理）资源从工作需求中恢复过来。",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "boost",
+          "pos": "v.",
+          "meaning": "增强；促进；使增长"
+        },
+        {
+          "letter": "B",
+          "word": "case",
+          "pos": "n.",
+          "meaning": "情况；状况"
+        },
+        {
+          "letter": "C",
+          "word": "casually",
+          "pos": "adv.",
+          "meaning": "随便地；随意地"
+        },
+        {
+          "letter": "D",
+          "word": "efficiency",
+          "pos": "n.",
+          "meaning": "效率；效能"
+        },
+        {
+          "letter": "E",
+          "word": "estate",
+          "pos": "n.",
+          "meaning": "遗产；庄园"
+        },
+        {
+          "letter": "F",
+          "word": "exhausted",
+          "pos": "adj.",
+          "meaning": "筋疲力尽的，疲惫不堪的"
+        },
+        {
+          "letter": "G",
+          "word": "faculty",
+          "pos": "n.",
+          "meaning": "院，系；才能，能力"
+        },
+        {
+          "letter": "H",
+          "word": "interfere",
+          "pos": "v.",
+          "meaning": "干涉；干扰"
+        },
+        {
+          "letter": "I",
+          "word": "normal",
+          "pos": "adj.",
+          "meaning": "常态；一般水平adj.平常的；正常的"
+        },
+        {
+          "letter": "J",
+          "word": "prevalent",
+          "pos": "adj.",
+          "meaning": "普遍的；盛行的"
+        },
+        {
+          "letter": "K",
+          "word": "relative",
+          "pos": "adj.",
+          "meaning": "相对的；比较的n.亲戚，亲属"
+        },
+        {
+          "letter": "L",
+          "word": "removed",
+          "pos": "v.",
+          "meaning": "去除；移走；使消失"
+        },
+        {
+          "letter": "M",
+          "word": "scratch",
+          "pos": "n.",
+          "meaning": "划痕v挠；抓伤"
+        },
+        {
+          "letter": "N",
+          "word": "shaped",
+          "pos": "v.",
+          "meaning": "影响；塑造"
+        },
+        {
+          "letter": "O",
+          "word": "surprisingly",
+          "pos": "adv.",
+          "meaning": "令人惊诉地；惊人地；出乎意料地"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "O",
+          "analysis": "【语法判断】空格所在句子结构完整，故空格处应填副词。28四级2023.12第二套）【语义判断】首句提到“许多研究着眼于家庭生活如何影响工作场所的生产力和满意度”，空格所在句意为“然而，关于休闲活动影响的研究却很少”。前后句语义转折，代人选项可知，surprisingly符合此处句意。",
+          "analysisStructured": {
+            "conclusion": "选 O (surprisingly · adv. 令人惊诉地；惊人地；出乎意料地)：首句提到“许多研究着眼于家庭生活如何影响工作场所的生产力和满意度”，空格所在句意为“然而，关于休闲活动影响的研究却很少”。前后句语义转折，代人选项可知，surprisingly符合此处句意。",
+            "locate": "空格所在句子结构完整，故空格处应填副词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 surprisingly）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "N",
+          "analysis": "【语法判断】空格所在句为宾语从句，从句中缺少谓语，其主语为the time，句子时态为一般过去时，故空格处应填动词过去式。【语义判断】该句句意为“因此，西娅拉·凯利及其同事招募了129名有某项业余爱好的人，研究他们花在业余爱好上的时间如何他们的工作生活”。代人选项可知，shaped符合此处句意。",
+          "analysisStructured": {
+            "conclusion": "选 N (shaped · v. 影响；塑造)：该句句意为“因此，西娅拉·凯利及其同事招募了129名有某项业余爱好的人，研究他们花在业余爱好上的时间如何他们的工作生活”。代人选项可知，shaped符合此处句意。",
+            "locate": "空格所在句为宾语从句，从句中缺少谓语，其主语为the time，句子时态为一般过去时，故空格处应填动词过去式。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词过去式]（从句缺谓语动词，且上下文讲过去的事，用过去式）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "I",
+          "analysis": "【语法判断】】 空格位于spend sth.on sth.结构中，前面为介词than，后面为on their leisure activity，故空格处应填名词。【语义判断】该句句意为“研究人员发现，当参与者在休闲活动上花的时间比多时，他们便更加相信自己有能力完成工作”。代人选项可知，normal符合此处句意。可以将longer than normal视为固定搭配，意为“比正常时间更长”。",
+          "analysisStructured": {
+            "conclusion": "选 I (normal · adj. 常态；一般水平adj.平常的；正常的)：该句句意为“研究人员发现，当参与者在休闲活动上花的时间比多时，他们便更加相信自己有能力完成工作”。代人选项可知，normal符合此处句意。",
+            "locate": "】 空格位于spend sth.on sth.结构中，前面为介词than，后面为on their leisure activity，故空格处应填名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 normal）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "B",
+          "analysis": "【语法判断】空空格前面为定冠词the，后面为when引导的状语从句，故空格处应填名词。【语义判断】该句句意为“但只有当他们有一个与工作不同的认真对待的爱好，或者当他们的爱好与工作相似，但只是做做时，才会出现这种”。代人选项可知，case符合此处句意。",
+          "analysisStructured": {
+            "conclusion": "选 B (case · n. 情况；状况)：该句句意为“但只有当他们有一个与工作不同的认真对待的爱好，或者当他们的爱好与工作相似，但只是做做时，才会出现这种”。代人选项可知，case符合此处句意。",
+            "locate": "空空格前面为定冠词the，后面为when引导的状语从句，故空格处应填名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：the + [名词] + and + 名词（冠词 the 后面一定跟名词，并与后面并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "C",
+          "analysis": "【语法判断】空格所在句子结构完整，故空格处应填副词。【语义判断】该句句意为“但只有当他们有一个与工作不同的认真对待的爱好，或者当他们的爱好与工作相似，但只是做做时，才会出现这种情况”。前面说是认真对待的爱好，后面应该说的是不太认真对待的、随便做做的，故casually符合此处句意。",
+          "analysisStructured": {
+            "conclusion": "选 C (casually · adv. 随便地；随意地)：该句句意为“但只有当他们有一个与工作不同的认真对待的爱好，或者当他们的爱好与工作相似，但只是做做时，才会出现这种情况”。前面说是认真对待的爱好，后面应该说的是不太认真对待的、随便做做的，故casually符合此处句意。",
+            "locate": "空格所在句子结构完整，故空格处应填副词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 casually）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "D",
+          "analysis": "【语法判断】空格位于句末，前面为their work，故空格处应填名词。【语义判断】该句句意为“如果他们既认真对待自己的爱好，这个爱好又与工作相似，那么花更多的时间在爱好上面实际上会降低他们的工作。work efficiency意为“工作效率”，符合此处句意，故答案为efficiency。",
+          "analysisStructured": {
+            "conclusion": "选 D (efficiency · n. 效率；效能)：该句句意为“如果他们既认真对待自己的爱好，这个爱好又与工作相似，那么花更多的时间在爱好上面实际上会降低他们的工作。work efficiency意为“工作效率”，符合此处句意，故答案为efficiency。",
+            "locate": "空格位于句末，前面为their work，故空格处应填名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 efficiency）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "F",
+          "analysis": "【语法判断】空格前面为they may be left，后面为and unable to，“leave sb.+形容词”表示“使某人处于什么状态”，故空格处应填形容词或分词。【语义判断】此段解释上一段提出的研究结果。该句句意为“作者说，为了保持一个认真对待的爱好，人们需要投入大量的心理资源，所以如果这项活动与他们的工作有同样的要求，那么他们可能会，无法很好地完成工作”。代人选项可知，exhausted符合此处句意。",
+          "analysisStructured": {
+            "conclusion": "选 F (exhausted · adj. 筋疲力尽的，疲惫不堪的)：此段解释上一段提出的研究结果。该句句意为“作者说，为了保持一个认真对待的爱好，人们需要投入大量的心理资源，所以如果这项活动与他们的工作有同样的要求，那么他们可能会，无法很好地完成工作”。",
+            "locate": "空格前面为they may be left，后面为and unable to，“leave sb.+形容词”表示“使某人处于什么状态”，故空格处应填形容词或分词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 exhausted）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "H",
+          "analysis": "【语法判断】空格前面是it may not，后面为in the same way，故空格处应填动词原形。【语义判断】该句句意为“但是，如果他们的爱好与职业完全不同，那么这可能不会以同样的方式 _，反而帮助他们拓展其他知识和技能”。代人选项可知，interfere符合此处句意。",
+          "analysisStructured": {
+            "conclusion": "选 H (interfere · v. 干涉；干扰)：该句句意为“但是，如果他们的爱好与职业完全不同，那么这可能不会以同样的方式 _，反而帮助他们拓展其他知识和技能”。代人选项可知，interfere符合此处句意。",
+            "locate": "空格前面是it may not，后面为in the same way，故空格处应填动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 interfere）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "A",
+          "analysis": "【语法判断】空格前面为that can，后面为their confidence，故空格处应填动词原形。【语义判断】该句句意为“但是，如果他们的爱好与职业完全不同，那么这一爱好可能不会以同样的方式干扰他们，反而会帮助他们拓展其他知识和技能，从而他们在工作中的信心”。代人选项可知，boost符合此处句意。",
+          "analysisStructured": {
+            "conclusion": "选 A (boost · v. 增强；促进；使增长)：该句句意为“但是，如果他们的爱好与职业完全不同，那么这一爱好可能不会以同样的方式干扰他们，反而会帮助他们拓展其他知识和技能，从而他们在工作中的信心”。代人选项可知，boost符合此处句意。",
+            "locate": "空格前面为that can，后面为their confidence，故空格处应填动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 boost）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "L",
+          "analysis": "【语法判断】空空格前面为is so far，后面为from their day-to-day work activities，故空格处应填形容词或分词。【语义判断】该句句意为“由于攀岩远远他们的日常工作活动，所以他们仍然可以用大量的（心理）资源从工作需求中恢复过来”。be far removed from sth.意为“与某事物迥然不同”，符合此处句意，故答案为removed。干扰项注释E）estate（n.遗产；庄园）G）faculty（n.院，系；才能，能力）J）prevalent（adj.普遍的；盛行的）K）relative（adj.相对的；比较的n.亲戚，亲属）M)scratch（n.划痕v挠；抓伤）",
+          "analysisStructured": {
+            "conclusion": "选 L (removed · v. 去除；移走；使消失)：该句句意为“由于攀岩远远他们的日常工作活动，所以他们仍然可以用大量的（心理）资源从工作需求中恢复过来”。be far removed from sth.意为“与某事物迥然不同”，符合此处句意，故答案为removed。",
+            "locate": "空空格前面为is so far，后面为from their day-to-day work activities，故空格处应填形容词或分词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 removed）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by making the corresponding letter on Answer Sheet 2.",
+      "title": "More fathers are taking paternity leave, but mothers are still doing all the work",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "Attitudes towards paternity leave (陪产假) have drastically changed in America in the last five years as more fathers feel comfortable taking extended time off, but gender bias persists when it comes to career prospects and the home, according to a new study of working parents.",
+          "zh": "一项针对在职父母的新研究显示，在美国的过去五年以来，人们对陪产假的态度发生了极大的变化，因为越来越多的父亲对延长陪产假感到很自在，但是在涉及职业前景和家庭问题上，性别偏见依然存在。"
+        },
+        {
+          "label": "B",
+          "en": "Research by the Boston College Center for Work & Family, which surveyed new parents at four large US companies who were qualified for taking at least six weeks paid parental leave, found that 81% of the 1,240employees surveyed said the notion of fathers taking leave has become more acceptable.",
+          "zh": "波士顿学院工作与家庭中心对美国四家大型公司中有资格休至少六周带薪育儿假的新手父母进行了调查，结果发现，在接受调查的1,240名员工中，有81%的人表示，父亲休陪产假的观念已经变得更容易接C在接受调查的人当中，62%的父亲休满了陪产假，而母亲的这一比例为93%，而且大约四分之三的员工表示，他们的雇主对母亲和父亲休育儿假持同样的支持态度，超过一半的人表示，休育儿假的政策使得职场文化得到了改善"
+        },
+        {
+          "label": "C",
+          "en": "Of those surveyed, 62% of fathers took the maximum amount of time off compared to 93% of mothers, and around three-quarters of workers said their employer was equally supportive of mothers and fathers taking parental leave and over half said leave policies had made workplace culture better.",
+          "zh": ""
+        },
+        {
+          "label": "D",
+          "en": "The US is one of only three countries in the world not to offer statutory (法定的) paid leave, but increasingly states and companies are starting to take up the issue. So far, eight states and the District of Columbia have their own paid family leave laws.",
+          "zh": "美国是世界上仅有的三个不提供法定带薪休假的国家之一，但越来越多的州和公司正在开始关注这一问题。到目前为止，八个州和哥伦比亚特区都有自己的带薪家庭休假法。"
+        },
+        {
+          "label": "E",
+          "en": "Brad Harrington, executive director of the center and lead author of the study, estimates only 20% to 30%of companies in the US offer paid parental leave. He feels the research findings reflect an obvious change in corporate attitudes to new fathers taking time off.",
+          "zh": "该中心的执行主任、该研究的主要作者布拉德·哈林顿估计，在美国只有20%到30%的公司提供带薪育儿假。他认为研究结果反映出企业对新手爸爸休假的态度发生了显著的变化。"
+        },
+        {
+          "label": "F",
+          "en": "\"We did a study on paternity leave five years ago. Compared with those findings, these numbers were shocking to me. I did not expect 80% of people to say the organisation finds dads taking this leave acceptable and three-quarters to say it's equally supportive of women and men taking leave,\" Harrington said.",
+          "zh": "“我们五年前做了一项关于陪产假的研究。与那些研究结果相比，这些数字令我感到震惊。我没想到80%的人会说公司认为父亲休陪产假是可以接受的，四分之三的人认为公司对男女休假持同样的支持态度。”哈林顿说道。"
+        },
+        {
+          "label": "G",
+          "en": "The previous study found that nearly three-quarters of fathers saw two to four weeks as an appropriate duration for paternity leave and 76% said they would prefer not to take all their time off at once.",
+          "zh": "先前的研究发现，近四分之三的父亲认为两周到四周的陪产假是合适的，76%的父亲表示他们更倾向于不要一次性休完所有的假。"
+        },
+        {
+          "label": "H",
+          "en": "Since then, there have been a number of legal cases against companies involving paternity leave—including cases against JPMorgan Chase and Estée Lauder—which have helped put pressure on companies to make their parental leave policies gender neutral.",
+          "zh": "从那以后，出现了多起针对涉及陪产假的公司的法律案件——包括针对摩根大通和雅诗兰黛的案件——这有助于对公司施加压力，要求它们制定性别中立的陪产假政策。然而，这项研究也显示了传统的性别角色在工作和家庭中是如何持续存在的，在工作中，相比男性，更多的女性报告称她们感知到的职业潜力发生了变化，这一点甚至在那些声称强烈渴望平等的员工中也是）绝大多数男性%）表示，休假的主要原因之一是与伴侣分担照顾孩子。但当他们被问及如何分配照顾孩子和家务时，他们的回答却描绘了一幅不同的画面。尽管75%的员工表示，男性和女性都应该给予（孩子）同样的看护，但大多数男性和近一半的女性承认，在现实生活中，女性实际上做了大部分的看护工作。一小部分（2%）的男性表示，他们承担了更多的育儿工作。"
+        },
+        {
+          "label": "I",
+          "en": "However, the study also shows how traditional gender roles endure both at work, where more women than men reported changes in their perceived career potential, and at home—even among workers who claim to have a strong desire for equality.",
+          "zh": ""
+        },
+        {
+          "label": "J",
+          "en": "The vast majority of men, 97%, said one of the top reasons to take leave was to share caregiving with their partner. But when they were asked about how caregiving and household tasks were divided, their answers painted a different picture. While about 75% of employees said both genders should give the same amount of care, the majority of men and nearly half of women admitted that in reality the female actually did most of it. A tiny fraction, 2%, of men said they did more of the childcare.",
+          "zh": ""
+        },
+        {
+          "label": "K",
+          "en": "Men and women's experiences of the return to work following parental leave were also considerably different. Of the women surveyed, 32% reported a downturn in their job satisfaction, while 14% said it increased. In comparison, 17% of men said their job satisfaction went down and 20% said it went up. Meanwhile, more women reported an increase in their responsibilities and manager expectations after childbirth. Half of the women said they used flexible work arrangements after becoming a parent, while just 27% of men did. Similar percentages of men and women said they enjoyed their careers and that it gave them a sense of achievement, while around half of women and 44% of men said it was a key part of their identity.",
+          "zh": "男性和女性在育儿假后重返工作岗位的经历也有很大不同。在接受调查的女性中，32%的人报告称她们的工作满意度下降了，14%的人表示上升了。相比之下，17%的男性说他们的工作满意度下降了，20%的人表示上升了。与此同时，更多的女性表示，生育之后，她们的职责以及上司对她们的期望增加了。一半的女性表示她们在成为母亲之后采用了灵活的工作安排，而只有27%的男性这样做。相似比例的男性和女性表示，他们喜欢自己的职业，并认为工作给他们带来成就感，而大约一半的女性和44%的男性表示，工作是他们身份的关键部分。30四级2023.12第二套）"
+        },
+        {
+          "label": "L",
+          "en": "On the subject of career advancement, 59% of women and 49% of men said leave could be limiting and both genders said they feared it would have an impact on their progress long-term. But on opportunity for promotion, more than double the number of women, 30% compared with 15% of men, believed their chances to be lower after becoming a parent. Despite progress, the struggle for women to reach the highest positions of power is demonstrated in this year's Fortune 500 list, which featured a record 33 female CEOs, but this still represents a tiny fraction of the total.",
+          "zh": "在职业发展这个问题上，59%的女性和49%的男性表示休假可能会限制（他们的发展），而且男性和女性都表示他们担心这会对他们的长期发展产生影响。但是在晋升机会这方面，超过30%的女性（比例是男性的两倍多）和15%的男性认为，成为父母后他们晋升的机会减少了。尽管取得了进步，但在今年的《财富》500强榜单上，女性争取获得最高权力职位的努力才得以彰显，该榜单创下了33位女性首席执行官的纪录，但这仍然只占名单总人数的一小部分。"
+        },
+        {
+          "label": "M",
+          "en": "Harrington said culture change depends on companies putting more focus on men and their responsibilities. \"By that I mean companies need to give men paternity leave and encourage men to take time off to be with their kids early on in the kids' life. They also need to recognise that men have to make significant adjustments when they become parents. Companies cannot do all these things to enhance women's advancement and then turn around and say, 'Oh, but we don't expect the men to take over for the women at home.\"",
+          "zh": "哈林顿表示，企业文化的改变取决于企业更加关注男性及其职责。“我这样说的意思是，公司需要给男性陪产假并鼓励男性在孩子成长的早期抽出时间陪伴孩子。公司还需要认识到，男性在成为父亲之后必须做出重大调整。公司不可能做所有这些事情来促进女性的发展，然后转身说：“哦，但我们不希望男性在家里取代女性。，”"
+        },
+        {
+          "label": "N",
+          "en": "In May, the American Civil Liberties Union (ACLU) and Outten & Golden LLP announced a historic class-action $5m settlement with JPMorgan Chase on behalf of male employees who claim they were illegally denied access to paid parental leave. Derek Rotondo, 35, filed the discrimination charge against his company after he was allegedly told by his HR department that mothers were considered primary caregivers. Thus, they were allowed to take 16 weeks of paid parental leave. Fathers, however, could take just two weeks.",
+          "zh": "在五月份，美国公民自由联盟和欧登律师事务所宣布与摩根大通达成了一项具有历史意义的集体诉讼，代表那些声称自己被非法剥夺了带薪陪产假的男性雇员，双方达成了500万美元的和解。35岁的德里克·罗通多对其所在的公司提出了歧视指控，据称此前人力资源部告诉他，母亲被认为是（孩子的）主要看护人。因此，允许母亲休16周的带薪育儿假。然而，父亲可能只能休两周。说，自从和解以来，他目睹了公司间的“多米诺效应”，但在改变对陪产假的态度方面仍需取得实质性的"
+        },
+        {
+          "label": "O",
+          "en": "The father of two from Columbus, Ohio, who still works at the company as an associate and investigator, said he has witnessed a \"domino effect (多米诺效应)\" across companies since the settlement, but that there is still substantial progress to be made towards changing attitudes towards paternity leave.",
+          "zh": ""
+        },
+        {
+          "label": "P",
+          "en": "\"I do think there's still some way to go...there's still going to be sort of the unstated expectation for new dads to essentially come right back to work, but I think the research is showing that's starting to change.\" He said equal parental leave is an essential component to creating gender equality in the workplace. \"The old standard of women staying home, having babies and cooking doesn't apply and hasn't applied for a long time.\"",
+          "zh": "“我确实认为还有一段路要走对于新手爸爸们来说，多少仍然会有未明说的期望，那就是他们能马上回来工作，但我认为该研究表明，这种情况正在开始改变。”他说，平等的育儿假是创造职场性别平等的必要组成部分。“女性待在家里、生孩子和做饭的旧标准不适用了，而且已经很长时间都不适用了。”"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "In the absence of Federal legislation, some states in the US have passed laws concerning paid family leave.",
+          "answer": "D",
+          "evidenceQuote": "So far, eight states and the District of Columbia have their own paid family leave laws.",
+          "analysis": "【解析】D。由题干关键信息the absence of Federal legislation、some states in the US和laws concerning paid family leave定位到D段。该段提到，美国是世界上仅有的三个不提供法定带薪休假的国家之一，但越来越多的州和公司正在开始关注这一问题，到目前为止，八个州和哥伦比亚特区都有自己的带薪家庭休假法。即在没有联邦立法的情况下，美国的一些州已经通过了有关带薪家庭休假的法律。由此可见，题干是对该段的同义转述，其中In the absence of Federal legislation对应原文中的The US is one of only three countries in the world not to offer statutory paid leave, some states in the US对应原文中的eight states and the District of Columbia, 而 have passed laws concerning paid family leave对应原文中的have their own paid family leave laws。",
+          "analysisStructured": {
+            "conclusion": "选 D：D。由题干关键信息the absence of Federal legislation、some states in the US和laws concerning paid family leave定位到D段。",
+            "locate": "文章 D) 段",
+            "stemZh": "在没有联邦立法的情况下，美国的一些州已经通过了有关带薪家庭休假的法律。",
+            "paraphrases": [
+              {
+                "source": "eight states and the District of Columbia",
+                "target": "some states in the US",
+                "note": "同义替换"
+              },
+              {
+                "source": "have their own paid family leave laws",
+                "target": "have passed laws concerning paid family leave",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "Most fathers admitted that even during their paternity leave they actually did much less childcare than the mother.",
+          "answer": "J",
+          "evidenceQuote": "While about 75% of employees said both genders should give the same amount of care, the majority of men and nearly half of women admitted that in reality the female actually did most of it.",
+          "analysis": "【解析】J。由题干关键信息Most fathers、during their paternity leave和did much less childcare than the mother定位到J段。该段倒数第二句提到，尽管75%的员工表示，男性和女性都应该给予（孩子）同样的看护，但大多数男性和近一半的女性承认，在现实生活中，女性实际上做了大部分的看护工作。由此可知，题干是对该句内容的同义转述。其中Most fathers对应原文中的the majority of men，而admitted that even during their paternity leave they actually did much less child care than the mother对应原文中的 admitted that in reality the female actually did most of it。",
+          "analysisStructured": {
+            "conclusion": "选 J：J。由题干关键信息Most fathers、during their paternity leave和did much less childcare than the mother定位到J段。",
+            "locate": "文章 J) 段",
+            "stemZh": "大多数父亲承认，即使在陪产假期间，他们实际上照顾孩子的时间也比母亲少得多。",
+            "paraphrases": [
+              {
+                "source": "the majority of men",
+                "target": "Most fathers",
+                "note": "同义替换"
+              },
+              {
+                "source": "admitted that in reality the female actually did most of it",
+                "target": "actually did much less child care than the mother",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "According to one father, equal parental leave is indispensable to achieving gender equality in the workplace.",
+          "answer": "P",
+          "evidenceQuote": "\"I do think there's still some way to go...there's still going to be sort of the unstated expectation for new dads to essentially come right back to work, but I think the research is showing that's starting to change.\" He said equal parental leave is an essential component to creating gender equality in the workplace.",
+          "analysis": "【定位】到P段。该段进一步论述了D段中那位父亲的观点，第二句提到：他说，平等的育儿假是创造职场性别平等的必要组成部分。由此可知，题干是对该句内容的同义转述。题干中的one father对应原文中的He（即前文中提到的Derek Rotondo），而equal parental leave is indispensable to achieving gender equality in the workplace 对应原文中的 equal parental leave is an essential component to creating gender equality in the work place。",
+          "analysisStructured": {
+            "conclusion": "正确答案为 P。",
+            "locate": "到P段。",
+            "stemZh": "根据一位父亲的说法，平等的育儿假对于实现职场中的性别平等是必不可少的。答案解 P。",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "One survey indicated there is now less objection to paternity leave.",
+          "answer": "B",
+          "evidenceQuote": "Research by the Boston College Center for Work & Family, which surveyed new parents at four large US companies who were qualified for taking at least six weeks paid parental leave, found that 81% of the 1,240employees surveyed said the noti",
+          "analysis": "【解析】同B。由题干关键信息One survey和less objection to paternity leave定位到B段。该段提到，波士顿学院工作与家庭中心对美国四家大公司中有资格休至少六周带薪育儿假的新手父母进行了调查，结果发现，在接受调查的1,240名员工中，有81%的人表示，父亲休陪产假的观念已经变得更容易接受了。换言之，现在反对陪产假的人变少了。由此可见，题干是对该句的同义转述，其中One survey indicated对应原文中的Research...found, 而 there is now less objection to paternity leave对应原文中的 the notion of fathers taking leave has become more acceptable。",
+          "analysisStructured": {
+            "conclusion": "选 B：同B。由题干关键信息One survey和less objection to paternity leave定位到B段。",
+            "locate": "文章 B) 段",
+            "stemZh": "是题干译文】 一项调查显示，现在反对陪产假的人变少了。",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "Compared to five years ago, according to one researcher, many more people said their organisation gave the same support to men and women taking parental leave.",
+          "answer": "F",
+          "evidenceQuote": "I did not expect 80% of people to say the organisation finds dads taking this leave acceptable and three-quarters to say it's equally supportive of women and men taking leave,\" Harrington said.",
+          "analysis": "【解析】F。由题关键信息five years ago、one researcher和their organ is at i on gave the same support to men and women taking parental leave定位到F段。该段引用哈林顿的话：“我们五年前做了一项关于陪产假的研究。与那些研究结果相比，这些数字令我感到震惊。我没想到80%的人会说公司认为父亲休陪产假是可以接受的，四分之三的人认为公司对男女休假持同样的支持态度。”由此可知，题干是对原文内容的概括总结。题干中的compared to对应原文中的Compared with，five years ago属于原词重现，one researcher对应原文中的Harrington, many more people对应原文中的80% of people，而 their organ is at i on gave the same support tomen and women taking parental leave是对原文the organ is at i on finds dads taking this leave acceptable and three quarters to say it's equally supportive of women and men taking leave的概括总结。",
+          "analysisStructured": {
+            "conclusion": "选 F：F。由题关键信息five years ago、one researcher和their organ is at i on gave the same support to men and women taking parental leave定位到F段。",
+            "locate": "文章 F) 段",
+            "stemZh": "一位研究人员表示，和五年前相比，更多的人称他们公司对休育儿假的男性和女性给予了同样的支持。",
+            "paraphrases": [
+              {
+                "source": "Compared with",
+                "target": "compared to",
+                "note": "同义替换"
+              },
+              {
+                "source": "Harrington",
+                "target": "one researcher",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "One study finds that even workers who claim to desire gender equality stick to traditional gender roles both at work and at home.",
+          "answer": "I",
+          "evidenceQuote": "However, the study also shows how traditional gender roles endure both at work, where more women than men reported changes in their perceived career potential, and at home—even among workers who claim to have a strong desire for equality.",
+          "analysis": "【解析】I。由题干关键信息One study、workers who claim to desire gender equality和traditional gender roles both at work and at home定位到I段。该段承接上文提到，然而，这项研究也显示了传统的性别角色在工作和家庭中是如何持续存在的，这一点甚至在那些声称强烈渴望平等的员工中也是如此。由此可知，题干是对原文内容的同义转述。题干中的One study finds对应原文中的the study also shows，workers who claim to desire gender equality对应原文中的workers who claim to have a strong desire for equality， stick to对应原文中的endure，而 traditional gender roles both at work and at home属于原词重现。",
+          "analysisStructured": {
+            "conclusion": "选 I：I。由题干关键信息One study、workers who claim to desire gender equality和traditional gender roles both at work and at home定位到I段。",
+            "locate": "文章 I) 段",
+            "stemZh": "一项研究发现，即使是那些声称渴望性别平等的员工，也还是坚持传统的性别角色，不管是在工作中还是家庭中。",
+            "paraphrases": [
+              {
+                "source": "the study also shows",
+                "target": "One study finds",
+                "note": "同义替换"
+              },
+              {
+                "source": "workers who claim to have a strong desire for equality",
+                "target": "workers who claim to desire gender equality",
+                "note": "同义替换"
+              },
+              {
+                "source": "endure",
+                "target": "stick to",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "The majority of workers surveyed said parental leave policies had improved workplace culture.",
+          "answer": "C",
+          "evidenceQuote": "Of those surveyed, 62% of fathers took the maximum amount of time off compared to 93% of mothers, and around three-quarters of workers said their employer was equally supportive of mothers and fathers taking parental leave and over half sai",
+          "analysis": "【解析】C。由题干关键信息The majority of workers、parental leave policies和workplace culture定位到C段。该段提到，在接受调查的人当中………超过一半的人表示，休育儿假的政策使得职场文化得到了改善。由此可知，题干是对该段内容的同义转述。其中The majority of workers surveyed said对应原文中的Of those surveyed...over half said，而 parental leave policies had improved workplace culture对应原文中的leave policies had made workplace culture better。",
+          "analysisStructured": {
+            "conclusion": "选 C：C。由题干关键信息The majority of workers、parental leave policies和workplace culture定位到C段。",
+            "locate": "文章 C) 段",
+            "stemZh": "大多数接受调查的员工表示，育儿假政策改善了职场文化。",
+            "paraphrases": [
+              {
+                "source": "leave policies had made workplace culture better",
+                "target": "tal leave policies had improved workplace culture",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "In spite of progress, the number of women in top positions of big companies remains extremely small.",
+          "answer": "L",
+          "evidenceQuote": "Despite progress, the struggle for women to reach the highest positions of power is demonstrated in this year's Fortune 500 list, which featured a record 33 female CEOs, but this still represents a tiny fraction of the total.",
+          "analysis": "【解析】L。由题干关键信息In spite of progress、women in top positions of big companies和remains extremely small定位到L段。该段最后一句提到，尽管取得了进步，但在今年的《财富》500强榜单上，女性争取获得最高权力职位的努力才得以彰显，该榜单创下了33位女性首席执行官的纪录，但这仍然只占名单总人数的一小部分。由此可知，题干是对原文内容的概括总结。题干中的In spite of progress对应原文中的Despite progress， women对应原文中的female， top positions of big companies对应原文中的the highest positions of power，而remains extremely small对应原文中的 still represents a tiny fraction of the total。",
+          "analysisStructured": {
+            "conclusion": "选 L：L。由题干关键信息In spite of progress、women in top positions of big companies和remains extremely small定位到L段。",
+            "locate": "文章 L) 段",
+            "stemZh": "尽管取得了进步，但是在大公司担任高层职位的女性数量仍然非常少。",
+            "paraphrases": [
+              {
+                "source": "Despite progress",
+                "target": "In spite of progress",
+                "note": "同义替换"
+              },
+              {
+                "source": "female",
+                "target": "women",
+                "note": "同义替换"
+              },
+              {
+                "source": "the highest positions of power",
+                "target": "top positions of big companies",
+                "note": "同义替换"
+              },
+              {
+                "source": "still represents a tiny fraction of the total",
+                "target": "remains extremely small",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "According to one estimate, less than one third of companies in the US provide paid parental leave.",
+          "answer": "E",
+          "evidenceQuote": "Brad Harrington, executive director of the center and lead author of the study, estimates only 20% to 30%of companies in the US offer paid parental leave.",
+          "analysis": "【解析】E。由题干关键信息one estimate、less than one third of companies in the US和paid parental leave定位到E段。该段首句提到，该中心的执行主任、该研究的主要作者布拉德·哈林顿估计，在美国只有20%到30%的公司提供带薪育儿假。换言之，美国只有不到三分之一的公司提供带薪育儿假。由此可知，题干是对原文内容的同义转述。其中estimate对应原文中的estimates，而less than one third of companies in the US provide paid parental leave对应原文中的 only 20% to 30% of companies in the US offer paid parental leave。32四级2023.12第二套）",
+          "analysisStructured": {
+            "conclusion": "选 E：E。由题干关键信息one estimate、less than one third of companies in the US和paid parental leave定位到E段。",
+            "locate": "文章 E) 段",
+            "stemZh": "据估计，美国只有不到三分之一的公司提供带薪育儿假。",
+            "paraphrases": [
+              {
+                "source": "estimates",
+                "target": "estimate",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "A number of lawsuits have pressured companies to formulate gender neutral policies on parental leave.",
+          "answer": "H",
+          "evidenceQuote": "Since then, there have been a number of legal cases against companies involving paternity leave—including cases against JPMorgan Chase and Estée Lauder—which have helped put pressure on companies to make their parental leave policies gender",
+          "analysis": "【定位】到H段。该段提到，从那以后，出现了多起针对涉及陪产假的公司的法律案件——包括针对摩根大通和雅诗兰黛的案件——这有助于对公司施加压力，要求它们制定性别中立的陪产假政策。由此可知，题干是对原文内容的同义转述，其中A number of lawsuits对应原文中的a number of legal cases，而have pressured companies to formulate gender neutral policies on parental leave对应原文中的have helped put pressure on companies to make their parental leave policies gender neutral。",
+          "analysisStructured": {
+            "conclusion": "正确答案为 H。",
+            "locate": "到H段。",
+            "stemZh": "一些诉讼已经迫使公司制定性别中立的育儿假政策。答案解H。",
+            "paraphrases": [
+              {
+                "source": "a number of legal cases",
+                "target": "A number of lawsuits",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C)and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "Having a rival can keep you committed to achieving your goals and enhance your overall performance. But before you go out and find an entrepreneur to outcompete, it's important to understand and avoid the traps that often come with rivalry. After all, competitive rivalry can also hinder effective decision-making and increase your willingness to take risks, behaviors that can ultimately hurt your venture's success.",
+            "Finding someone you're committed to outcompeting can be a great way to stay focused on your goals and push your venture to the next level. But when you're intently focused on outperforming your rivals, you may begin to develop a \"win-at-all-costs\" mentality that causes you to ignore how you achieve success. One group of researchers, for example, examined the link between rivalry and unethical behavior. They found that when people compete against their rivals, they are more willing to behave unethically to win. But such behavior may stain your reputation and strain relationships important to your success. One way to avoid this trap is to stop and reflect on what's important. While outperforming your rivals may provide short-term benefits, the loss of your integrity will have long-term consequences.",
+            "One reason having a rival can enhance your venture's performance is that it creates a level of excitement that drives you to work harder. But this eagerness to win may also hurt your venture's success, particularly when it causes you to make impulsive, insensible decisions. But it's possible to avoid such costly mistakes by making a habit of engaging in critical thinking, such as considering opposing viewpoints and conducting cost-benefit analyses, especially for those decisions that are complex and can determine the future of your venture.",
+            "The sense of eagerness that comes with having a rival can not only cause you to make poorer decisions, but it can also lead you to take greater risks that put your venture in peril. One way you can overcome the risk-inducing effects of rivalry that stand to endanger your venture's success is to remain attentive to your emotional state and actively monitor how such feelings are affecting your decision-making."
+          ],
+          "paragraphsZh": [
+            "拥有一个竞争对手可以让你致力于实现自己的目标并提升你的整体表现。但是，在你走出去并找到一名想要超越的企业家之前，了解并且避开竞争中经常出现的陷阱是很重要的。毕竟，竞争性的较量也会妨碍做出有效的决策，增加你承担风险的意愿，这些行为最终会有损于企业的成功。",
+            "找到一个你致力于超越的竞争对手可能是你专注于自己的目标并将你的企业推向一个新高度的好方法。但是，当你非常专注于超越竞争对手时，你可能会开始形成一种“不惜一切代价也要获胜”的心态，这将导致你忽视了如何取得成功。例如，一组研究人员研究了竞争与不道德行为之间的联系。他们发现，当与竞争对手竞争时，人们更愿意为了赢得胜利而做出不道德的行为。但是这种行为可能会污你的声誉，并且会让对成功至关重要的人际关系变得紧张。避免掉进这个陷阱的一个方法是停下来，反思一下什么才是重要的。虽然超越竞争对手可能会带来短期的利益，但失去正直将导致长期的后果。",
+            "拥有竞争对手可以提升你的企业业绩的一个原因是，它创造了一定程度的兴奋感，驱使你更加努力地工作。但这种对胜利的渴望也可能有损于你的企业的成功，特别是当它导致你做出了冲动、不明智的决策时。但是，通过养成进行批判性思考的习惯，是有可能避免这种代价高昂的错误的，例如，考虑与你对立的观点并进行成本效益分析，特别是那些复杂又能决定企业未来的决策更要如此。",
+            "拥有竞争对手带来的渴望感不仅会导致你做出更加糟糕的决定，而且还可能导致你冒更大的风险，从而置企业于危险中。竞争有风险诱发效应，这会危及企业的成功，能克服这种效应的一种方法是密切关注你的情绪状态，并积极地监控这样的情绪是如何影响你的决策的。·(be)committedto致力于；献身于"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "How can competitive rivalry benefit entrepreneurs according to the passage?",
+              "options": {
+                "A": "By enabling them to outcompete other entrepreneurs.",
+                "B": "By enabling them to make their venture a success.",
+                "C": "By helping them to reach long-term goals.",
+                "D": "By helping them to stay goal-oriented."
+              },
+              "answer": "D",
+              "evidencePara": 1,
+              "analysis": "定根据题干关键词competitive rivalry benefit entrepreneurs可以将答案定位到第一段第一句。第一段第一句指出，拥有一个竞争对手可以让你致力于实现自己的目标并提升你的整体表现。由此可知，通过帮助企业家保持以目标为导向并提升表现，竞争性的较量可以让企业家受益，故本题选D。【避错】其他三项的内容都与原文不符，均排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：定根据题干关键词competitive rivalry benefit entrepreneurs可以将答案定位到第一段第一句。第一段第一句指出，拥有一个竞争对手可以让你致力于实现自己的目标并提升你的整体表现。",
+                "locate": "文章第 1 段",
+                "stemZh": "根据这篇文章，竞争性的较量如何使企业家受益？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What is one of the traps entrepreneurs may often fall into when competing with rivals?",
+              "options": {
+                "A": "They may adopt strategies that are bound to ruin their venture.",
+                "B": "They may resort to unethical means to outperform their rivals.",
+                "C": "They may be too eager to succeed while ignoring the huge labor cost.",
+                "D": "They may be intently focused on winning at the current market level."
+              },
+              "answer": "B",
+              "evidencePara": 2,
+              "analysis": "根据题干关键词traps entrepreneurs may often fall into可以将答案定位到第二段。第六句说到避免掉进这个陷阱的方法，而题目问的是陷阱是什么，需要从上文去寻找。第二段第四句指出，当与竞争对手竞争时，人们更愿意为了赢得胜利而做出不道德的行为。第五句指出这种做法的弊端，然后第六句给出了避免掉进这个陷阱的方法。由此可知，陷阱就是第四句提到的，人们为了超越竞争对手而做出一些不道德的行为，故本题选B。选项A过于绝对，原文只是说他们可能会做出不道德的行为，站污企业的声誉，并没有说这必然会毁掉整个企业，故排除。选项C和D的内容原文均没有提及，可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：根据题干关键词traps entrepreneurs may often fall into可以将答案定位到第二段。第六句说到避免掉进这个陷阱的方法，而题目问的是陷阱是什么，需要从上文去寻找。",
+                "locate": "文章第 2 段",
+                "stemZh": "企业家在与竞争对手竞争时可能经常掉进什么陷阱当中？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What are entrepreneurs advised to do to avoid traps that often accompany rivalry?",
+              "options": {
+                "A": "Deliberate on what really matters.",
+                "B": "Prioritize reaping immediate benefits.",
+                "C": "Estimate the long-term consequences.",
+                "D": "Reflect on what successes are achievable."
+              },
+              "answer": "A",
+              "evidencePara": 2,
+              "analysis": "根据题干关键词avoid traps以及上一题的定位分析可以将答案定位到第二段倒数第二句。定位第二段倒数第二句指出，避免掉进这个陷阱的一个方法是停下来，反思一下什么才是重要的。由此可知，作者建议企业家慎重考虑什么才是真正重要的，故本题选A。选项中的deliberate意为“慎重考虑，仔细思考”，与原文中的reflect on属于同义替换。其余三个选项虽然使用了原文词汇，但是表达的意思与原文均不一致，可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：根据题干关键词avoid traps以及上一题的定位分析可以将答案定位到第二段倒数第二句。定位第二段倒数第二句指出，避免掉进这个陷阱的一个方法是停下来，反思一下什么才是重要的。",
+                "locate": "文章第 2 段",
+                "stemZh": "作者建议企业家做什么来避免那些往往伴随竞争而来的陷阱？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 49,
+              "stem": "How can entrepreneurs avoid making impulsive and insensible decisions?",
+              "options": {
+                "A": "By engaging themselves in critical reasoning.",
+                "B": "By developing a habit of keeping their integrity.",
+                "C": "By criticizing themselves for previous poor performances.",
+                "D": "By refraining from being too excited about their successes."
+              },
+              "answer": "A",
+              "evidencePara": 3,
+              "analysis": "根据题干关键词avoid making impulsive and insensible decisions可以将答案定位到第三段第二句、第三句。解析第三段第二句指出，这种对胜利的渴望也可能有损于你的企业的成功，特别是当它导致你做出了冲动、不明智的决策时。接着第三句给出了避免这种错误的方法——养成进行批判性思考的习惯，并举例说明。由此可知，企业家通过进行批判性论证，可以避免做出冲动和不明智的决定，故本题选A。选项中的critical reasoning与原文中的critical thinking属于同义替换。其余三个选项原文均没有提及，可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：根据题干关键词avoid making impulsive and insensible decisions可以将答案定位到第三段第二句、第三句。解析第三段第二句指出，这种对胜利的渴望也可能有损于你的企业的成功，特别是当它导致你做出了冲动、不明智的决策时。",
+                "locate": "文章第 3 段",
+                "stemZh": "企业家如何才能避免做出冲动和不明智的决定？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 50,
+              "stem": "How can entrepreneurs overcome the risk-inducing effects of rivalry?",
+              "options": {
+                "A": "By paying close attention to their current performance.",
+                "B": "By taking steps that stand to endanger their rivals' success.",
+                "C": "By monitoring how their decision-making impacts their mentality.",
+                "D": "By keeping their emotions in check to avoid making poor decisions."
+              },
+              "answer": "D",
+              "evidencePara": 4,
+              "analysis": "根据题干关键词risk-inducing effects of rivalry可以将答案定位到最后一段最后一句。最后一段最后一句指出，竞争有风险诱发效应，这会危及企业的成功，能克服这种效应的一种方法是密切关注你的情绪状态，并积极地监控这样的情绪是如何影响你的决策的。换句话说，想要克服竞争带来的风险，就要约束自己的情绪，不要让情绪影响你做出错误的决策，故本题选D。选项中的keep...in check意34四级2023.12第二套为“约束；控制”与原文中的remain attentive to...and actively monitor（密切关注并积极监控）属于同义替换。【避错】选项A错在密切关注的对象不正确，原文说的是密切关注自己的情绪，而不是表现，可以排除。选项B原文未提及，而且明显属于不道德的行为，比较容易排除。原文是说监控情绪如何影响决策，而不是监控决策如何影响心态，故也排除选项C。",
+              "analysisStructured": {
+                "conclusion": "选 D：根据题干关键词risk-inducing effects of rivalry可以将答案定位到最后一段最后一句。",
+                "locate": "文章第 4 段",
+                "stemZh": "企业家如何克服竞争的风险诱发效应？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "A multitasker is one who can perform two or more tasks effectively at the same time, which—apart from the obvious differences—is similar to what a computer does. The concept does indeed come from the realms of technology, where it is used to refer to an operating system that can execute multiple tasks at the same time. However, the question is: can a person really be a multitasker?",
+            "For most scientists, the answer is no. So much so that, according to experts in neuroscience (神经系统科学), our brains do not handle multitasking situations well. As soon as two tasks require our attention, productivity suffers. What we call multitasking, therefore, is in reality the ability to move more or less quickly from one task to another. This requires two essential conditions: that one of the tasks needs to be automatic, like walking or eating, and that they both need different mental processes. Answering the phone and writing at the same time, for example.",
+            "However, on the other side of the coin there are people who maintain that it is possible to be, or at least seem to be, multitasking. A recent study concluded that regardless of whether people are actually handling several tasks or not, the mere fact that they perceive this activity as multitasking has a positive effect on their performance.",
+            "The business perspective offers a different view: multitasking is understood as the ability to adapt to all types of environment within a company and effectively undertake different activities within a set time frame. Indeed, many companies look for people who are skilled in multitasking to improve their productivity. From this different perspective, you can not only be multitasking but this ability can also be taught: something that is easier in fluid organisations, which favour flexibility in their working practices.",
+            "The benefits of multitasking are clear. Being quicker and more efficient increases our performance and the number of tasks completed. But having to pay attention to several things at once means that the powers of concentration are reduced and that can lead to more mistakes."
+          ],
+          "paragraphsZh": [
+            "多重任务处理者是指能够同时有效地处理两项或多项任务的人，除了明显的（人机）区别之外，这与计算机的工作相似。这个概念确实源自技术领域，它用来指代可以同时执行多项任务的操作系统。然而，问题是：一个人真的可以成为多重任务处理者吗？",
+            "对大多数科学家来说，答案是否定的。甚至，根据神经系统科学专家的说法，我们的大脑无法很好地处理多重任务的情况。一旦有两项任务需要我们的关注，生产力就会受到影响。因此，我们所说的多重任务处理，实际上是一种或多或少地从一项任务转向另一项任务的能力。这需要两个基本条件：一，其中的一项任务需要是无意识的，像走路或吃饭；二，两项任务都需要不同的心理过程。",
+            "例如，在接听电话的然而，另一方面，有些人坚持认为多重任务处理是有可能的，至少看起来是可能的。最近的一项研究得出结论，无论人们是否真的在同时处理几项任务，只要他们认为这项活动是多重任务处理，就会对他们的表现起到积极的作用，从商业角度来看，我们能得到一个不同的视角：多重任务处理被认为是适应公司的所有环境类型，并在设定的时间范围内有效地开展不同活动的能力。",
+            "事实上，许多公司都在寻找擅长多重任务处理的人来提高其生产力。从这个不同的角度来看，你不仅可以同时处理多项任务，而且这种能力也可以被教授：多重任务处理在流动性强的组织中更加容易实现，因为它们鼓励工作实践中的灵活性。",
+            "多重任务处理的好处显而易见。更快、更高效可以提升我们的表现，我们完成的任务数量也会增加。但是，不得不同时关注几件事意味着注意力会减弱，从而可能会导致更多的错误。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What does a \"multitasker\" originally refer to?",
+              "options": {
+                "A": "An operating system capable of doing several tasks at once.",
+                "B": "A skilled worker executing more than one task at the same time.",
+                "C": "A sophisticated technology doing several tasks effectively at once.",
+                "D": "An efficient person able to perform multiple tasks at the same time."
+              },
+              "answer": "A",
+              "evidencePara": 1,
+              "analysis": "【定位】根据题干关键词“multitasker”originally refer to可以将答案定位到第一段前两句。题干中的originally refer to与原文中的come from属于同义替换。第一段第一句指出，多重任务处理者是可以同时有效地处理两项或多项任务的人。但是这并没有说这个概念最初指什么，我们继续往下看，可以发现，第二句给出了答案：这个概念确实源自技术领域，它用来指代可以同时执行多项任务的操作系统。由此可知，选项A正确。【避错】其他三项的内容都与原文不符，均可以排除。",
+              "analysisStructured": {
+                "conclusion": "正确答案为 A。",
+                "locate": "根据题干关键词“multitasker”originally refer to可以将答案定位到第一段前两句。",
+                "stemZh": "．“多重任务处理者”最初指的是什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 52,
+              "stem": "Why can't people really be multitaskers according to neuroscientists?",
+              "options": {
+                "A": "They are not sufficiently exposed to multitasking situations.",
+                "B": "They are not comparable to mechanical operating systems.",
+                "C": "Their brains do not allow them to multitask.",
+                "D": "Their attention span cannot be expanded."
+              },
+              "answer": "C",
+              "evidencePara": 2,
+              "analysis": "根据题干关键词neuroscientists可以将答案定位到第二段第二句。第二段第二句指出，根据神经系统科学专家的说法，我们的大脑无法很好地处理多重任务的情况。由此可知，人们不能真正地进行多重任务处理是因为大脑不允许，故选项C正确。【避错】其他三项的内容原文均没有提及，可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：根据题干关键词neuroscientists可以将答案定位到第二段第二句。第二段第二句指出，根据神经系统科学专家的说法，我们的大脑无法很好地处理多重任务的情况。",
+                "locate": "文章第 2 段",
+                "stemZh": "根据神经科学家的说法，人们为什么不能成为真正的多重任务处理者？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What do we learn from the conclusion of a recent study on multitasking?",
+              "options": {
+                "A": "People make greater achievements by maintaining whatever they are doing is multitasking.",
+                "B": "People's performance benefits from the perception of what they are doing as multitasking.",
+                "C": "People's active mental processes exert a positive effect on their multitasking.",
+                "D": "People can improve their capabilities by handling multitasking situations."
+              },
+              "answer": "B",
+              "evidencePara": 3,
+              "analysis": "根据题干关键词the conclusion of a recent study可以将答案定位到第三段第二句。第三段第二句指出，最近的一项研究得出结论，无论人们是否真的在同时处理几项任务，只要他们认为这项活动是多重任务处理，就会对他们的表现起到积极的作用。由此可知，只要人们认为自己在处理多重任务，他们就能从这种想法中受益，故选项B正确。选项中的perception与原文中的perceive属于同义替换。【避错】其他三项的内容均与原文不符，可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：根据题干关键词the conclusion of a recent study可以将答案定位到第三段第二句。第三段第二句指出，最近的一项研究得出结论，无论人们是否真的在同时处理几项任务，只要他们认为这项活动是多重任务处理，就会对他们的表现起到积极的作用。",
+                "locate": "文章第 3 段",
+                "stemZh": "从最近一项关于多重任务处理的研究结论中，我们能了解到什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 54,
+              "stem": "How does the business world view multitasking?",
+              "options": {
+                "A": "It is a rare skill often found in fluid organisations.",
+                "B": "It is an adaptable capability required of all workers.",
+                "C": "It is an essential quality many employees lack.",
+                "D": "It is a desirable ability that can be developed."
+              },
+              "answer": "D",
+              "evidencePara": 2,
+              "analysis": "根据题干关键词business world view multitasking可以将答案定位到倒数第二段。倒数第二段开头指出，从商业角度来看，多重任务处理被认为是适应公司的所有环境类型，并在设定的时间范围内有效地开展不同活动的能力。事实上，许多公司都在寻找擅长多重任务处理的人来提高其生产力。由此可知，多重任务处理是一种值得拥有的理想能力。本段第三句话指出，你不仅可以同时处理多项任务，而且这种能力也可以被教授。既然它是能被教授的，那么就说明，这种能力是能通过学习而培养的，故选项D正确。【避错】选项A错在原文并没有说这是一种罕见的技能。选项B错在原文没有说所有员工都需要拥有这种能力。选项C原文并未提及，可排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：根据题干关键词business world view multitasking可以将答案定位到倒数第二段。倒数第二段开头指出，从商业角度来看，多重任务处理被认为是适应公司的所有环境类型，并在设定的时间范围内有效地开展不同活动的能力。",
+                "locate": "文章第 2 段",
+                "stemZh": "商界如何看待多重任务处理？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What does the author imply we should do if we have to focus on some task and do it well?",
+              "options": {
+                "A": "Work in a flexible way.",
+                "B": "Learn from mistakes.",
+                "C": "Avoid multitasking.",
+                "D": "Increase efficiency."
+              },
+              "answer": "C",
+              "evidencePara": 5,
+              "analysis": "定根据题干关键词have to focus on some task可以将答案定位到最后一段最后一句。最后一段开头先指出多重任务处理的好处，最后一句以but转折指出多重任务处理的弊端，即不得不同时关注几件事就意味着注意力会减弱，从而可能会导致更多的错误。从这句话可以分析得知，作者在暗示我们，如果我们想专注于一项任务，并且把它做好，我们最好不要采用多重任务处理的方式，故选项C正确。【避错】其他三项的内容均与原文不符，可以排除。36四级2023.12第二套",
+              "analysisStructured": {
+                "conclusion": "选 C：定根据题干关键词have to focus on some task可以将答案定位到最后一段最后一句。最后一段开头先指出多重任务处理的好处，最后一句以but转折指出多重任务处理的弊端，即不得不同时关注几件事就意味着注意力会减弱，从而可能会导致更多的错误。",
+                "locate": "文章第 5 段",
+                "stemZh": "如果我们必须专注于某项任务并把它做好，作者暗示我们应该怎么做？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "改革开放以来,中国人的饮食(diet)发生了显著变化。过去由于经济落后，食品种类有限、数量不足，人们仅仅满足于吃得饱。如今中国经济快速发展，食品不仅更加丰富多样，质量也大幅提高。随着生活水平不断提升,人们对饮食的要求越来越高，更加注重吃得营养健康。因此,目前市场上推出的低脂、低糖、有机食品受到人们的普遍欢迎。",
+    "referenceEn": "Since the reform and opening up, the diet of the Chinese people has undergone significant changes. In the past, due to economic backwardness, the variety and quantity of food were limited, and people were only satisfied with having enough to eat. Nowadays, with the rapid development of China's economy, food is not only more diverse but also of much higher quality. With the continuous improvement of living standards, people have higher requirements for diet and pay more attention to eating nutritiously and healthily. Therefore, the low-fat, low-sugar, and organic foods currently launched in the market are widely welcomed by people",
+    "keyPhrases": [
+      "仅仅满足于吃得饱 were only satisfied with having",
+      "如今中国经济快速发展 Nowadays",
+      "不断 continuous"
+    ],
+    "analysis": "1.第一句：“发生了显著变化”翻译为has undergone significant changes。2.第二句：“由于经济落后”翻译为介词短语due to economic backwardness；“食品种类有限、数量不足”翻译为the variety and quantity of food were limited；“仅仅满足于吃得饱”翻译为were only satisfied with having enough to eat.3.第三句：“如今中国经济快速发展”翻译为Nowadays，with the rapid development of China's economy；句子主体“食品不仅更加丰富多样，质量也大幅提高”翻译为food is not only more diverse but also of much higher quality。4.第四句：“随着……的提升”需使用介词短语with the improvement of来表达，“不断”翻译为continuous，“生活水平”翻译为living standards；“要求越来越高”和“更加注重吃得营养”为并列关系的谓语部分，可用and连接，即have higher requirements for diet and pay more attention to nutritiono语，即currently launched in the market；“低脂、低糖、有机食品”翻译为the low-fat low-sugar and organic"
+  }
+}

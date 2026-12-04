@@ -1,0 +1,1935 @@
+{
+  "id": "2022-12-set2",
+  "title": "2022年12月英语四级真题（第2套）",
+  "year": 2022,
+  "month": 12,
+  "set": 2,
+  "audioPath": "audio/2022-12-set2.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "In this task, you are to write an essay on the importance of developing a healthy lifestyle among college students. You will have 30 minutes for the task. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "The Importance of Developing a Healthy Lifestyle A sedentary lifestyle in front of the computer or zombie-like one with a smart-phone in hand has posed great potential health risks to college students. Therefore, it is of utmost importance to develop a healthy lifestyle.\n\nThere are many reasons for this calling. On the one hand, unhealthy lifestyle will bring serious adverse effects to the physical health and mental health of college students with insufficient life experience and poor self-discipline. On the other hand, embracing a healthy lifestyle, such as going to bed early and getting up early, taking regular exercise explore things important to us and improve their overall health and mental outlook. Then what can the college students do? The most important tip is to resist temptations, from either digital products or junk food or even smoking, etc. With the tip in mind and put it into practice, they will surely enjoy a bright future and a good life.",
+    "sampleTranslation": "【1】引出现代社会生活方式的通病。 【2】用Therefore引入健康生活重要性。 【3】总述本段内容。 【4】5]】使用On the one hand和 Onthe other hand正反论证大学生养成健康生活方式的重要意义。 【6】总述本段内容,就大学生所采取的行动进行设问。 【7】提出建议。 【8】为结尾句,对大学生未来的生活进行展望。",
+    "scoringPoints": [
+      "第1段引入话题：通过陈述目前的社会现状，提出健康生活的重要性。",
+      "第2段具体论证：从正反两方面分别论述不良生活方式的消极影响以及健康生活方式对于身心的益处。",
+      "第3段结尾：为大学生培养健康的生活方式提出建议。"
+    ],
+    "usefulExpressions": [
+      "be physically active 身体保持活动状态",
+      "balanced nutrition in take 营养摄人均衡",
+      "have a direct bearing on 对....有直接影响",
+      "aprerequisite of 是.....·的前提",
+      "idleness 懒散",
+      "lowefficiency 效率低下",
+      "unhealthy eating binges 暴饮暴食",
+      "be hazardous to 对....有害"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              148.7
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "The World Pipe Band Championships will take place in Glasgow on Saturday: Over 120 of the world's best pipe bands will compete at the championships. Over 4,000 pipers and drummers are expected to descend on the city for the annual event.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "It will take place at the St. James Playing Fields in Glasgow on Saturday, 18 May from 10: 00 am until 7:00 pm. The event is free. Also, a free shuttle bus will run between the event car parks and the competition site. Shuttle buses will run every 15 minutes from 8:00 am until 8:00 pm. Glasgow City Council says it is estimated to bring f 300,000 to the local economy. The first World Pipe Band Championships were held in Edinburgh in 1947. The event first took place in Glasgow in 1948. It has been held regularly in Glasgow since 1986.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What event will take place in Glasgow?",
+                "options": {
+                  "A": "A free car show.",
+                  "B": "A yearly concert.",
+                  "C": "A sports competition.",
+                  "D": "A pipe band contest."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。新闻开头指出，世界风笛乐队锦标赛将于周六在格拉斯哥举行。因此,答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。新闻开头指出，世界风笛乐队锦标赛将于周六在格拉斯哥举行。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What does Glasgow City Council say the event will do?",
+                "options": {
+                  "A": "Improve the image of Glasgow city.",
+                  "B": "Enrich the local culture of Glasgow.",
+                  "C": "Contribute a lot to the local economy.",
+                  "D": "Entertain people in local communities."
+                },
+                "answer": "C",
+                "analysis": "细节推断题。新闻中提到,格拉斯哥市议会表示，预计此次世界风笛乐队锦标赛将为当地经济带来30万英镑的收入。由此推测，本次活动将会对当地经济有很大贡献。因此,答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻中提到,格拉斯哥市议会表示，预计此次世界风笛乐队锦标赛将为当地经济带来30万英镑的收入。由此推测，本次活动将会对当地经济有很大贡献。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              148.7,
+              277.1
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Summer doesn't begin for two more days, but scientists are already sounding the alarm about dangerous ice melts going on right now in Greenland.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The vast island usually locks away enough fresh water in its ice sheet, which if melted can raise global sea levels by six meters. And research shows that in recent years its ice has melted faster than ever before. This month, as temperatures in northwestern Greenland approach all-time highs, researchers are encountering unusual, surprising levels of melting ice in the region.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The most significant concern here is how early this is all happening. Greenland experiences annual ice melt and growth cycles. But this year, the melting season began in early May: That's a month earlier than normal and something that's happened only once before in the historical record in 2016. That means that not only is the ice melting very fast, it has more time to melt this summer than it would in a normal climate system. Longer melt seasons like this one seem to lead 'to much greater contributions to sea-level rise than in previous decades.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What is scientists' warning in the news report?",
+                "options": {
+                  "A": "Surprising rise in global sea levels.",
+                  "B": "Dangerous ice melts in Greenland.",
+                  "C": "Changing weather patterns in summer.",
+                  "D": "Record growth of Greenland's ice sheets."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。新闻开头指出,还有两天才到夏天，但科学家们已经对格陵兰岛正在发生的危险的冰盖融化发出了警告。因此,答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。新闻开头指出,还有两天才到夏天，但科学家们已经对格陵兰岛正在发生的危险的冰盖融化发出了警告。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What do we learn about this year's ice melting season in Greenland?",
+                "options": {
+                  "A": "It began in late May.",
+                  "B": "It lasted three months.",
+                  "C": "It started a month earlier than usual.",
+                  "D": "It ended a month earlier than before."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。新闻中提到,格陵兰岛每年都会经历冰盖融化和生长周期，但是今年的融冰季节开始于五月初，比正常情况早了一个月，这样的事情之前只在2016年发生过一次。因此,答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。新闻中提到,格陵兰岛每年都会经历冰盖融化和生长周期，但是今年的融冰季节开始于五月初，比正常情况早了一个月，这样的事情之前只在2016年发生过一次。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              277.1,
+              423.6
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Bundles containing thousands of pounds in cash keep turning up on the streets of Blackhall Colliery in northern England, according to police. Residents of the village have been coming across bundles of f 20 notesusually worth f 2,000--in the former mining village in County Durham.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The latest discovery was on Monday, meaning four of these cash bundles have been handed in this year and 22年12月四级第2套详解第2页，共14页 13 since 2014.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The bundles are usually left in plain sight and have been scattered across the small coastal village. The owner has two weeks to collect the cash, which is then returned to the finder if not claimed, according to Peterlee Police.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  6
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "A Durham Police spokesperson said the money has been returned to the lucky finders in all cases except yesterday.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Policeman John Forster said in a statement: \"The circumstances remain a mystery so we would welcome any information that will help us get to the bottom of these random incidents.\" He told The Northern Echo: \"It isn't an affluent part of the world, so for them to find cash of that amount and instantly think about taking it to the police stations shows the community spirit there is.\"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What happened on the streets of Blackhall Colliery?",
+                "options": {
+                  "A": "Bundles of ￡20 notes kept turning up.",
+                  "B": "A villager was searching for his lost cash.",
+                  "C": "Local policemen came across bundles of ￡20 notes.",
+                  "D": "A bundle containing thousands of pounds got stolen."
+                },
+                "answer": "A",
+                "analysis": "细节推断题。新闻开头提到,英格兰北部布莱克霍尔煤矿村的街道上不断出现成捆的数千英镑现金。该地村民经常偶然发现成捆的面值20英镑的现金，通常价值2,000英镑。因此，答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻开头提到,英格兰北部布莱克霍尔煤矿村的街道上不断出现成捆的数千英镑现金。该地村民经常偶然发现成捆的面值20英镑的现金，通常价值2,000英镑。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What do the local police do with the money if not claimed in two weeks?",
+                "options": {
+                  "A": "They give it to charity.",
+                  "B": "They return it to the finder.",
+                  "C": "They hand it over to the local government.",
+                  "D": "They place a notice in The Northern Echo."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。新闻中提到，根据彼得利警方的说法，失主有两周的时间来领取现金，如果没人领取,这些现金就会退还给发现者。因此,答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。新闻中提到，根据彼得利警方的说法，失主有两周的时间来领取现金，如果没人领取,这些现金就会退还给发现者。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What did the policeman John Forster say about the villagers?",
+                "options": {
+                  "A": "They cooperated well with the police.",
+                  "B": "They enjoyed a fairly affluent life.",
+                  "C": "They were puzzled by the mystery.",
+                  "D": "They had a strong community spirit."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。新闻末尾提到,警察约翰·福斯特告诉《北方回声报》这里不是世界上富裕的地区，所以对于这里的居民来说，捡到如此大额的现金并立即将其交到警察局足以体现这里有社区精神。因此,答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。新闻末尾提到,警察约翰·福斯特告诉《北方回声报》这里不是世界上富裕的地区，所以对于这里的居民来说，捡到如此大额的现金并立即将其交到警察局足以体现这里有社区精神。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              423.6,
+              639.3
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "It's your birthday next week. What have you got planned?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I'm not sure. I often feel strange on my birthday. It's like my brain decides to have a crisis.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "It's not entirely unusual to feel anxious or sad around your birthday. Birthdays can tap into a lot of things people worry about, including their achievements in life in the past decade, or their accomplishments of the past year. Many begin to search for the meaning of their existence, leading to behaviors such as ending or starting a relationship, or plans, like starting a vigorous diet or fitness program.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "I have wonderful friends and I love celebrating their birthdays. But I don't like being the center of attention, receiving gifts and having a fuss made. It seems to trigger a type of social anxiety. I think social media too can intensify things as birthdays now play out more publicly. Birthday reminders can be helpful, but I kind of worry I won't be able to drum up my own day and show it to look as exciting as it is supposed to be. birthday with people you trust. That would help you learn self-acceptance, or that it's okay to be the focus.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Perhaps. Or I could perceive my birthday as an opportunity to do something for others like asking people to make a donation instead of buying a gift.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Exactly. Or even simply see your birthday as an opportunity to bring people together for them to have fun.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "How does the man often feel on his birthday?",
+                "options": {
+                  "A": "Excited.",
+                  "B": "Delighted.",
+                  "C": "Indifferent.",
+                  "D": "Strange."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。对话开头，女士提到下周是男士的生日，并询问他有什么计划，男士说自己经常在生日那天感到奇怪，就像大脑出现了危机。因此,答案为D)。22年12月四级第2套详解第3页，共14页",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。对话开头，女士提到下周是男士的生日，并询问他有什么计划，男士说自己经常在生日那天感到奇怪，就像大脑出现了危机。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "What does the woman say many people tend to do on their birthday?",
+                "options": {
+                  "A": "Search for the meaning of their life.",
+                  "B": "Look back on their years at school.",
+                  "C": "Call on their relatives and friends.",
+                  "D": "Talk about future plans with friends."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。谈到人们过生日时的心情，女士说生日会让人们想起很多担忧的事情，比如过去十年或过去一年的成就，许多人开始寻找自己存在的意义，从而导致诸如结束或开始一段关系等行为，或者制订诸如开始积极饮食或健身等的计划。因此,答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。谈到人们过生日时的心情，女士说生日会让人们想起很多担忧的事情，比如过去十年或过去一年的成就，许多人开始寻找自己存在的意义，从而导致诸如结束或开始一段关系等行为，或者制订诸如开始积极饮食或健身等的计划。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "What does the man say about birthday celebrations?",
+                "options": {
+                  "A": "He prefers to have them shown on social media.",
+                  "B": "He loves them but does not want to make a fuss.",
+                  "C": "He enjoys celebrating others' birthdays rather than his own.",
+                  "D": "He looks forward to receiving presents from his close friends."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。在谈到庆祝生日时，男士说自己喜欢为朋友庆祝生日，但不喜欢成为被关注的焦点，不喜欢接受礼物，不喜欢大惊小怪。因此，答案为 C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。在谈到庆祝生日时，男士说自己喜欢为朋友庆祝生日，但不喜欢成为被关注的焦点，不喜欢接受礼物，不喜欢大惊小怪。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "What does the woman suggest the man do about his birthday celebration at the end of the conversation?",
+                "options": {
+                  "A": "Hold it on a modest scale to remove birthday anxieties.",
+                  "B": "View it as a chance for people to socialize and have fun.",
+                  "C": "Extend invitation to those he trusts most.",
+                  "D": "Make it an occasion to collect donations."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。对话末尾，女士建议男士甚至可以简单地把自己的生日看作是一个让人们聚在一起玩的机会。因此,答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。对话末尾，女士建议男士甚至可以简单地把自己的生日看作是一个让人们聚在一起玩的机会。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              639.3,
+              824.8
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "The metro was absolutely terrible this morning.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Oh, was there a delay?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "No, but the train was so packed that I could barely move, and it was difficult to breathe too. At every station, more people squeezed in and I got pushed further and further inside. When I got to my station, I could hardly get out. Once I did get out, I was totally exhausted.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "That sounds like a nightmare. Why didn't you take the bus?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "The bus takes twice as long and it's just as crowded.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Well, what's the alternative? Haven't you got a car?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "I've got a driver's license, but that's all. I'm saving up to buy something reasonably small and cute, but it's still a bit expensive for me, and it'll take a while before I have enough money.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Have you thought about getting an electric motorbike?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "I consider that for maybe a minute. But honestly, I've just seen too many horrible accidents involving those dangerous monsters.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "What about those popular shared bikes? You could register to use one.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Yeah, that's a possibility. There are always several of those bikes out in front of our apartment complex.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Or you could just walk to work.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well, it's five kilometers from home to the office. But you've given me a thought. I could take a change of clothes and jog to work. But at this time of year, the air pollution is a real problem.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Oh, yeah. I didn't think of that. You take a taxi if you really have to.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well, that's an expensive way to get to work.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Not if you use a ride sharing app.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Good idea. I'll download one immediately. Thank you.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "What does the woman say about her subway ride?",
+                "options": {
+                  "A": "It was absolutely exhausting.",
+                  "B": "There was a terrible smell.",
+                  "C": "There was too long a delay.",
+                  "D": "She got off at the wrong station."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。对话开头，女士抱怨今天早上的地铁非常糟糕，地铁太拥挤了，她几乎动弹不得，呼吸也很困难，每到一站会有更多的人挤进来，当她到站时，她几乎无法下车，一出了地铁，就感到筋疲力尽。因此,答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。对话开头，女士抱怨今天早上的地铁非常糟糕，地铁太拥挤了，她几乎动弹不得，呼吸也很困难，每到一站会有更多的人挤进来，当她到站时，她几乎无法下车，一出了地铁，就感到筋疲力尽。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "Why hasn't the woman got her own car?",
+                "options": {
+                  "A": "She hasn't saved enough money.",
+                  "B": "She is worried about traffic jams.",
+                  "C": "She hasn't passed the driving test yet.",
+                  "D": "She is used to taking public transport."
+                },
+                "answer": "A",
+                "analysis": "细节推断题。对话中，男士得知女士乘坐的公共交通工具非常拥挤后，询问女士是否有车。女士说自己虽有驾照，但自己的钱只够买一些小的东西,对她来说汽车还是有点贵，需要一段时间才能赞够钱买。由此可知，女士现在没有足够的钱买车。因此，答案为A）。22年12月四级第2套详解第4页，共14页",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话中，男士得知女士乘坐的公共交通工具非常拥挤后，询问女士是否有车。女士说自己虽有驾照，但自己的钱只够买一些小的东西,对她来说汽车还是有点贵，需要一段时间才能赞够钱买。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "What does the woman say about electric motorbikes?",
+                "options": {
+                  "A": "They are popular.",
+                  "B": "They are dangerous.",
+                  "C": "They are a bit expensive for her.",
+                  "D": "They are environmentally friendly."
+                },
+                "answer": "B",
+                "analysis": "细节推断题。男士询问女士是否想过买一辆电动摩托车，女士说虽然想过，但看到了太多有关那些危险怪物的可怕事故。这里的危险怪物指代电动摩托车，由此可知，女士认为电动摩托车很危险。因此，答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：男士询问女士是否想过买一辆电动摩托车，女士说虽然想过，但看到了太多有关那些危险怪物的可怕事故。这里的危险怪物指代电动摩托车，由此可知，女士认为电动摩托车很危险。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "How was the woman going to get to work?",
+                "options": {
+                  "A": "By bus.",
+                  "B": "By jogging.",
+                  "C": "By renting a bike.",
+                  "D": "By sharing a ride."
+                },
+                "answer": "D",
+                "analysis": "细节推断题。对话中,女士认为打车上班昂贵，男士建议她使用拼车程序，那就能解决费用昂贵的问题，女士表示赞同。由此可知，女士会选择拼车上班。因此，答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：对话中,女士认为打车上班昂贵，男士建议她使用拼车程序，那就能解决费用昂贵的问题，女士表示赞同。由此可知，女士会选择拼车上班。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              824.8,
+              1014.0
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Steve Miller began his career in IT back in the late 1980s. Being a deaf person in tech required a huge amount of effort in organization. Because there was no email or text message service, everything had to be done face to face, or by telephone. Communicating in meetings was very difficult. He needed a sign language interpreter for every meeting, but it was a huge effort to coordinate.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "These days, although challenges still remain, it's a good time to be a deaf person in tech, says Miller. Big advances in speech recognition technology have enabled communication tools to turn live speech into text in real time on your smartphone or laptop, and sign language into text as well. New Tech coupled with improvements in hearing aid technology and medical advances means that Miller is able to focus far more on his work. He has benefited to a great extent from a tiny hearing device in his ear. It gives him a degree of hearing, and he can use a variety of communication methods depending on the situation. He can employ lip-reading and have meetings via video instead of on the phone. These things have made a huge difference. He no longer has to worry about whether or not he can understand. He can just concentrate on how interesting the meeting might be and what he needs to get out of it in order to progress.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  17,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What do we learn about Steve Miller?",
+                "options": {
+                  "A": "He is a sign language interpreter.",
+                  "B": "He is a deaf person working in IT.",
+                  "C": "He doesn't like speaking at meetings.",
+                  "D": "He doesn't use email or text messages."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。短文开头提到，史蒂夫·米勒的IT职业生涯始于20世纪80年代末，作为一个技术领域的聋人，需要在工作中付出巨大的努力。由此可知,史蒂夫·米勒是一位从事IT工作的聋人。因此,答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。短文开头提到，史蒂夫·米勒的IT职业生涯始于20世纪80年代末，作为一个技术领域的聋人，需要在工作中付出巨大的努力。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What does Miller say is making things better for people like him?",
+                "options": {
+                  "A": "Improved communication skills.",
+                  "B": "Speech recognition technology.",
+                  "C": "Big advances in sign language.",
+                  "D": "Transformation in the IT industry."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。短文中提到,尽管米勒在工作中的交流仍然存在挑战，但新科技给他带来了解决方案，语音识别技术的巨大进步使通信工具能够在智能手机或笔记本电脑上将实时语音转换为文本或将手语转换为文本。由此可知，语音识别技术让米勒这样的聋人在工作中变得更好。因此,答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。短文中提到,尽管米勒在工作中的交流仍然存在挑战，但新科技给他带来了解决方案，语音识别技术的巨大进步使通信工具能够在智能手机或笔记本电脑上将实时语音转换为文本或将手语转换为文本。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "In what way can Miller benefit from attending meetings via video?",
+                "options": {
+                  "A": "He can avoid being mistaken.",
+                  "B": "He can take notes on the spot.",
+                  "C": "He can understand with ease.",
+                  "D": "He can see the speakers' images."
+                },
+                "answer": "C",
+                "analysis": "细节推断题。短文末尾提到,米勒可以通过视频进行会议，再也不用担心自己是否能理解会议内容。因此,答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文末尾提到,米勒可以通过视频进行会议，再也不用担心自己是否能理解会议内容。因此,答案为C)。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1014.0,
+              1175.4
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Colour is now spreading through our homes, up staircases, across wood frames and ceilings, filling in neutral spaces. According to one interior designer, when people return home, they want to see colours that cheer them up and give them a hug. Pure white walls simply don't do that. They don't look after you. Another interior designer commented that certain combinations can key into something on a deeper level, transporting you to a different moment in time. That's the power of colour.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "If you are thinking to try colour on some of your neutral walls, the advice is refreshingly simple: Choose a colour you actually like. Don't go for a colour because it's in fashion, or you've seen it in a magazine. If you're weary of full colour, test your tolerance with smaller spaces, such as the inside of a cupboard or a bright window frame. If it gives you joy every time you open the cupboard, you can start to take it further. One can also paint the wooden frameworks the same colour as the walls, helping the rcoms look bigger. In the kitchen, painting the overhead cupboards and the walls in the same colour can make it feel more spacious.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  20,
+                  21
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "While painting the kitchen counters, a bold colour can make everything feel more open and lighter. Additionally, a painted ceiling is a magical thing without being too obvious and can affect how the space feels as well. 22年12月四级第2套详解第5页，共14页",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What do people want upon returning home according to the passage?",
+                "options": {
+                  "A": "To find pure white walls shining.",
+                  "B": "To enter a house well looked after.",
+                  "C": "To get a hug from family members.",
+                  "D": "To see cheerful colours all around."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。短文中提到，当人们回到家中时，希望看到让他们高兴起来并给他们一个拥抱的颜色，纯白色的墙壁根本无法做到这一点。因此,答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。短文中提到，当人们回到家中时，希望看到让他们高兴起来并给他们一个拥抱的颜色，纯白色的墙壁根本无法做到这一点。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What does the passage say people should avoid doing in home decoration?",
+                "options": {
+                  "A": "Choosing a colour because it is fashionable.",
+                  "B": "Painting the interior of their cupboards.",
+                  "C": "Doing the painting job all by themselves.",
+                  "D": "Designing all window frames the same way."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。短文中提到，如果想在一些素净的墙壁上尝试填充颜色，建议选择你真正喜欢的颜色,不要因为某个颜色很流行，或者在杂志上见过它就选择它。因此，答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。短文中提到，如果想在一些素净的墙壁上尝试填充颜色，建议选择你真正喜欢的颜色,不要因为某个颜色很流行，或者在杂志上见过它就选择它。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What can one do to make a room look bigger?",
+                "options": {
+                  "A": "Fit most of the cupboards into walls.",
+                  "B": "Hang landscape paintings all around.",
+                  "C": "Match the room's ceiling with all the furniture in colour.",
+                  "D": "Paint the wooden frameworks and walls the same colour."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。短文中建议,可以把木框架漆成与墙壁相同的颜色，这样可以让房间看起来更大。因此,答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。短文中建议,可以把木框架漆成与墙壁相同的颜色，这样可以让房间看起来更大。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1175.4,
+              1363.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Parents often hear that reading to their children is critical for supporting development, and the message is getting through to them. In fact, in the United States, a little over half of children between the ages of three and five were read to every day in 2007, and 83% of children in that age group in the same country were read to three or more times per week in 2012.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "This is good news, because reading to young children helps their language and brain development. In fact, recent research has found that both the quality and quantity of shared book reading in infancy predicted later childhood vocabulary and reading skills. In other words, the more time parents spend reading, the greater the developmental benefits in their four-year-old children.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  23
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "This is an important finding. But does it matter what books parents read? A new study has investigated this question. It followed infants across the second six months of life and found that when parents showed babies books that had faces or objects with specific labels, they learned more. This is in contrast to books that did not name images, or books that had the same label under each image. Books that named different characters also promoted greater learning. So what does this mean for parents? Not all books are created equal, so parents need to choose the books they share with their children with great care.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  24,
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What does the passage say parents increasingly understand?",
+                "options": {
+                  "A": "Children must read at least 3 times a week.",
+                  "B": "Reading is a habit every child can develop.",
+                  "C": "Reading to their children is important.",
+                  "D": "Children should start reading at age 3."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。短文开头提到,父母经常听说，给孩子读书听对孩子的发展至关重要,这一信息越来越得到他们的认同。因此,答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。短文开头提到,父母经常听说，给孩子读书听对孩子的发展至关重要,这一信息越来越得到他们的认同。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What can predict children's reading skills according to recent research?",
+                "options": {
+                  "A": "The number of books they have read by age four.",
+                  "B": "The speed of their brain development in infancy.",
+                  "C": "The number and quality of books parents read to them in infancy.",
+                  "D": "The quality and quantity of time parents spend playing with them."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。短文中提到,最近的研究发现，婴儿时期阅读书籍的质量和数量都可以预测儿童后期的词汇和阅读技能。因此，答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。短文中提到,最近的研究发现，婴儿时期阅读书籍的质量和数量都可以预测儿童后期的词汇和阅读技能。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "What kind of books are said to help babies learn more?",
+                "options": {
+                  "A": "Books with specifically labeled images.",
+                  "B": "Books with pictures of dolls and toys.",
+                  "C": "Books describing the lives of animals.",
+                  "D": "Books telling very interesting stories."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。短文中提到，一项新的研究发现，当父母给婴儿看带有特定标签的脸或物体的书时,他们学到的更多。因此,答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。短文中提到，一项新的研究发现，当父母给婴儿看带有特定标签的脸或物体的书时,他们学到的更多。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What are parents advised to do at the end of the passage?",
+                "options": {
+                  "A": "Read as many books as possible to their children.",
+                  "B": "Choose carefully what to read to their children.",
+                  "C": "Share experience with other parents.",
+                  "D": "Create picture books for their children."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。短文最后提到，并非所有的读书都是等效的，所以父母需要非常谨慎地选择与孩子分享的书籍。因此,答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。短文最后提到，并非所有的读书都是等效的，所以父母需要非常谨慎地选择与孩子分享的书籍。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "Parenting brings fathers more joy than it does mothers, according to a new study. The research examined three studies {{26}} more than 18,000 participants. Across all three, parenthood was {{27}} with more positive wellbeing outcomes for dads than for mums.\n\nSo why are fathers happier than mothers? \"Fathers may fare better than mothers in part due to how they spend time with their children,\" said lead author Katherine Nelson-Coffey. In one study, the authors {{28}} that dads were more likely to take \"playing\" as an {{29}} activity both when caring for their kids and spending time with their kids. \"Playing with their children likely offers parents opportunities to experience positive feelings and {{30}} closeness with their children,\" they say.\n\nFathers also did better than men without kids, reporting greater happiness, life satisfaction, and fewer {{31}} symptoms. They also reported greater connectedness and autonomy (自主). For mums, {{32}}, compared to women without children, the results weren't quite as positive. Mums reported greater autonomy, but also \"greater trouble\" and fewer positive {{33}} \n\nMums reported happier moods while interacting with their kids, compared to other experiences, but not while engaging {{34}} in childcare. \"This difference suggests that how mothers and fathers spend time with their children might have important {{35}} for their wellbeing,\" the authors write. They suspect that mums may be less happy than dads because they're more likely to have higher expectations about parenthood. As such, they're more likely to be \"let down\" by the experience.",
+      "passageZh": "一项新研究表明，养育孩子给父亲带来的快乐比给母亲带来的快乐更多。这项研究调查了3项涉及1.8万多名参与者的研究。在这3项研究中，相较于母亲，对父亲来说，养育孩子会带来更多积极的幸福效果。\n\n那么，为什么父亲比母亲更幸福呢？“父亲可能比母亲过得更好，部分原因是他们与孩子相处的方式。”主要作者凯瑟琳·尼尔森一科菲说。在一项研究中，作者们指出，父亲在照顾孩子和陪伴孩子时，更有可能把“玩要”作为一项额外的活动。他们说：“和孩子一起玩可能会给父母提供体验积极情感的机会，并培养与孩子的亲密关系。”\n\n父亲也比没有孩子的男性更好，他们更幸福，生活满意度更高，抑郁症状更少。他们还说，他们与他人的联系和自主性更强。然而，对于母亲来说，与没有孩子的女性相比，结果就不那么乐观了。妈妈们说她们拥有更大的自主权，但也有“更多的麻烦”和更少的积极情绪。\n\n与其他经历相比，妈妈们在与孩子互动时的情绪更快乐，但在直接照顾孩子时则不然。“这种差异表明，父母如何花时间陪伴孩子可能对父母的幸福有重要影响。”作者们写道。他们怀疑，妈妈们可能没有爸爸们快乐，因为她们对为人父母有更高的期望。因此，她们更有可能对这种经历感到“失望”。",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "additional",
+          "pos": "adj.",
+          "meaning": "额外的"
+        },
+        {
+          "letter": "B",
+          "word": "associated",
+          "pos": "v./adj.",
+          "meaning": "与.…有关"
+        },
+        {
+          "letter": "C",
+          "word": "composing",
+          "pos": "v.",
+          "meaning": "组成"
+        },
+        {
+          "letter": "D",
+          "word": "cultivate",
+          "pos": "v.",
+          "meaning": "培养"
+        },
+        {
+          "letter": "E",
+          "word": "depressive",
+          "pos": "adj.",
+          "meaning": "抑郁的"
+        },
+        {
+          "letter": "F",
+          "word": "directly",
+          "pos": "adv.",
+          "meaning": "直接地"
+        },
+        {
+          "letter": "G",
+          "word": "emotions",
+          "pos": "n.",
+          "meaning": "强烈的情感"
+        },
+        {
+          "letter": "H",
+          "word": "however",
+          "pos": "adv.",
+          "meaning": "然而，但是"
+        },
+        {
+          "letter": "I",
+          "word": "implications",
+          "pos": "n.",
+          "meaning": "影响"
+        },
+        {
+          "letter": "J",
+          "word": "interfered",
+          "pos": "v.",
+          "meaning": "干涉"
+        },
+        {
+          "letter": "K",
+          "word": "involving",
+          "pos": "v.",
+          "meaning": "涉及"
+        },
+        {
+          "letter": "L",
+          "word": "note",
+          "pos": "n./v.",
+          "meaning": "笔记"
+        },
+        {
+          "letter": "M",
+          "word": "precisely",
+          "pos": "adv.",
+          "meaning": "准确地"
+        },
+        {
+          "letter": "N",
+          "word": "superficial",
+          "pos": "adj.",
+          "meaning": "表面的"
+        },
+        {
+          "letter": "O",
+          "word": "therefore",
+          "pos": "adv.",
+          "meaning": "因此"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "K",
+          "analysis": "【考点】动词辨析题。【语法判断】空格前的The research examined three studies 是一个完整的主谓宾结构,空格后是一个名词短语，因此本空应填入动词的-ing形式，与其后的名词短语more than 18 000 participants共同修饰空格前的studies。【语义判断】空格所在句的意思是，这项研究调查了3项 1.8万多名参与者。由句意可知，这3项研究共有1.8万多名参与者，因此本空应填入含有“包括，涉及”意义的动词，由此确定 答案为K）involving。备选的动词-ing形式中,C)composing一般与of连用构成短语be composed of\"组成”，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 K (involving · v. 涉及)：空格所在句的意思是，这项研究调查了3项 1.8万多名参与者。由句意可知，这3项研究共有1.8万多名参与者，因此本空应填入含有“包括，涉及”意义的动词，由此确定 答案为K）involving。",
+            "locate": "空格前的The research examined three studies 是一个完整的主谓宾结构,空格后是一个名词短语，因此本空应填入动词的-ing形式，与其后的名词短语more than 18 000 participants共同修饰空格前的studies。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 involving）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "B",
+          "analysis": "【考点】固定搭配题。【语法判断】分析句子结构可知，本句缺少谓语动词。空格前有 be 动词的过去式 was,空格后是介词with，因此本空应填入动词的过去分词形式。【语义判断】空格所在句的意思是，在这3项研究中,相较于母亲,对父亲来说,养育孩子与更多积极的幸福效果。将备选项中的associated代人句中,构成 be associated with“与....有关”,符合句意,因此 答案为B）associated。备选的其他词不能与 with 构成搭配,因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 B (associated · v./adj. 与.…有关)：空格所在句的意思是，在这3项研究中,相较于母亲,对父亲来说,养育孩子与更多积极的幸福效果。将备选项中的associated代人句中,构成 be associated with“与....有关”,符合句意,因此 答案为B）associated。",
+            "locate": "分析句子结构可知，本句缺少谓语动词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v./adj.（本题选 associated）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "L",
+          "analysis": "【考点】动词辨析题。【语法判断】空格前是名词复数形式，空格后是that引导的宾语从句,本句缺少谓语，因此本空应填入动词。【语义判断】空格所在句的意思是，在一项研究中，22年12月四级第2套详解第7页，共14页作者们 ,父亲在照顾孩子和陪伴孩子时，更有可能把“玩要”作为一项活动。由句子结构可知,本句主语为复数，谓语应为动词原形，将备选动词原形分别代入句中，只有L）note符合句意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 L (note · n./v. 笔记)：空格所在句的意思是，在一项研究中，22年12月四级第2套详解第7页，共14页作者们 ,父亲在照顾孩子和陪伴孩子时，更有可能把“玩要”作为一项活动。由句子结构可知,本句主语为复数，谓语应为动词原形，将备选动词原形分别代入句中，只有L）note符合句意，故为答案。",
+            "locate": "空格前是名词复数形式，空格后是that引导的宾语从句,本句缺少谓语，因此本空应填入动词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n./v.（本题选 note）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "A",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前有不定冠词an,空格后有名词activity，因此本空应填入以元音音素开头的形容词。【语义判断】空格所在句的意思是，父亲在照顾孩子和陪伴孩子时，更有可能把“玩要”作为一项活动。在备选项中，只有additional“额外的符合句意，由此确定 答案为A）additional。在备选项中，B)associated\"有关联的”也是以元音音素开头的形容词，但是不符合句意，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 A (additional · adj. 额外的)：空格所在句的意思是，父亲在照顾孩子和陪伴孩子时，更有可能把“玩要”作为一项活动。在备选项中，只有additional“额外的符合句意，由此确定 答案为A）additional。",
+            "locate": "空格前有不定冠词an,空格后有名词activity，因此本空应填入以元音音素开头的形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：a / an + 形容词 + [单数名词]（缺中心名词作宾语）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "D",
+          "analysis": "【考点】动词辩析题。【语法判断】分析句子结构可知,空格所在短语与experience positive feelings构成并列结构，因此本空应填入动词原形,与 experience对应。【语义判断】空格所在句的意思是,和孩子一起玩可能会给父母提供体验积极情感的机会，并与孩子的亲密关系。备选项中只有cultivate“培养符合句意，由此 答案为D）cultivate。备选项中其他的动词原形只有L）note，不符合句意,因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 D (cultivate · v. 培养)：空格所在句的意思是,和孩子一起玩可能会给父母提供体验积极情感的机会，并与孩子的亲密关系。备选项中只有cultivate“培养符合句意，由此 答案为D）cultivate。",
+            "locate": "分析句子结构可知,空格所在短语与experience positive feelings构成并列结构，因此本空应填入动词原形,与 experience对应。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 cultivate）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "E",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前有限定词fewer,空格后是名词symptoms,因此本空应填入形容词修饰其后的名词。【语义判断】空格所在句的意思是，父亲也比没有孩子的男性更好，他们更幸福，生活满意度更高，症状更少。结合句意，本空应填入表达负面、消极情绪的形容词，由此确定 答案为E）depressive。备选的其他形容词均没有此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 E (depressive · adj. 抑郁的)：空格所在句的意思是，父亲也比没有孩子的男性更好，他们更幸福，生活满意度更高，症状更少。结合句意，本空应填入表达负面、消极情绪的形容词，由此确定 答案为E）depressive。",
+            "locate": "空格前有限定词fewer,空格后是名词symptoms,因此本空应填入形容词修饰其后的名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 depressive）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "H",
+          "analysis": "【考点】副词辨析题。【语法判断】空格所在句句子成分完整，因此本空应填入副词。【语义判断】空格所在句的意思是， ,对于母亲来说，与没有孩子的女性相比，结果就不那么乐观了。由上一句可知，父亲比没有孩子的男性感到更幸福。本句对比了母亲与没有孩子的女性的情绪体验，结果并不如父亲那样乐观。本句与上一句构成转折关系，因此本空应填入表达转折意义的副词，由此确定 答案为H）however。备选的其他副词均没有此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 H (however · adv. 然而，但是)：空格所在句的意思是， ,对于母亲来说，与没有孩子的女性相比，结果就不那么乐观了。由上一句可知，父亲比没有孩子的男性感到更幸福。",
+            "locate": "空格所在句句子成分完整，因此本空应填入副词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 however）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "G",
+          "analysis": "【考点】名词辨析题。【语法判断】分析句子结构可知，and连接两个并列成分 greater trouble 和 fewer positive，因此本空应填入名词，与trouble对应，而且空格前还有限定词fewer，因此应填入可数名词复数。【语义判断】空格所在句的意思是，妈妈们说她们拥有更大的自主权，但也有“更多的麻烦”和更少的积极。备选项中只有emotions“情绪，感情”符合句意，由此 答案为G）emotions。",
+          "analysisStructured": {
+            "conclusion": "选 G (emotions · n. 强烈的情感)：空格所在句的意思是，妈妈们说她们拥有更大的自主权，但也有“更多的麻烦”和更少的积极。备选项中只有emotions“情绪，感情”符合句意，由此 答案为G）emotions。",
+            "locate": "分析句子结构可知，and连接两个并列成分 greater trouble 和 fewer positive，因此本空应填入名词，与trouble对应，而且空格前还有限定词fewer，因此应填入可数名词复数。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 emotions）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "F",
+          "analysis": "【考点】副词辨析题。【语法判断】空格所在句句子成分完整，因此本空应填入副词。考生需要注意的是，空格把动词短语engaging in分隔开了。【语义判断】空格所在句的意思是，与其他经历相比，妈妈们在与孩子互动时的情绪更快乐，但在照顾孩子时则不然。备选项中只有directly“直接地”符合句意，由此确定 答案为F)directly。",
+          "analysisStructured": {
+            "conclusion": "选 F (directly · adv. 直接地)：空格所在句的意思是，与其他经历相比，妈妈们在与孩子互动时的情绪更快乐，但在照顾孩子时则不然。备选项中只有directly“直接地”符合句意，由此确定 答案为F)directly。",
+            "locate": "空格所在句句子成分完整，因此本空应填入副词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 directly）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "I",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前有谓语动词have和形容词important，空格后是介词for，因此本空应填入名词。【语义判断】空格所在句的意思是，这种差异表明，父母如何花时间陪伴孩子可能对父母的幸福有重—。备选项中只有implications“影响”符合句意，由此 答案为I）implications。",
+          "analysisStructured": {
+            "conclusion": "选 I (implications · n. 影响)：空格所在句的意思是，这种差异表明，父母如何花时间陪伴孩子可能对父母的幸福有重—。备选项中只有implications“影响”符合句意，由此 答案为I）implications。",
+            "locate": "空格前有谓语动词have和形容词important，空格后是介词for，因此本空应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：形容词 + [名词]（形容词后面缺被修饰的名词）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by making the corresponding letter on Answer Sheet 2.",
+      "title": "Learning to say no",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "Not doing something will always be faster than doing it. This philosophy applies in many areas of life. For example, there is no meeting that goes faster than not having a meeting at all. This is not to say you should never attend another meeting, but the truth is that we say \"yes\" to too many things we don't actually want to do.",
+          "zh": "不做事总是比做事快。这一人生哲学适用于生活的许多方面。例如，没有比根本不开会更快的会议了。这并不是说你永远不应该参加另一个会议，但事实是，我们对于太多实际上不想做的事情说“是”了。"
+        },
+        {
+          "label": "B",
+          "en": "How often do people ask you to do something and you just reply, \"Sure.\" Three days later, you're overwhelmed by how much is on your to-do list. We become frustrated by our obligations even though we were the ones who said \"yes\" to them in the first place. Even worse, people will occasionally fight to do things that waste time. You don't have to do something just because it exists. It's worth asking if things are necessary. Many of them are not, and a simple \"no\" will be more productive than whatever work the most efficient person can cope with. But if the benefits of saying \"no\" are so obvious, then why do we say \"yes\" so often?",
+          "zh": "有多少次有人请求你做某件事时，你只是回答：“好的。”3天后，你又被待办事项清单上的诸多事情弄得不知所措。尽管是我们自己最先答应他们的，但要尽的一些义务也使我们感到十分噢恼。更糟糕的是，人们偶尔会做一些浪费时间的事情。你不必因为某件事存在就去做。问一问是否有必要。许多事都是不必要的，简单地说“不”，比那些最有效率的人所能处理的任何工作，都更有效率。但如果说“不”的好处如此明显，那么为什么我们经常说“是”呢？"
+        },
+        {
+          "label": "C",
+          "en": "We say \"yes\" to many requests not because we want to do them, but because we don't want to be seen as rude or unhelpful. Often, we have to consider saying \"no\" to someone we will interact with again in the future-our co-worker, our spouse, our family and friends. Saying \"no\" to our superiors at work can be particularly difficult. In these situations, I like the approach recommended in Essentialism by Greg McKeown. He writes, \"Remind your superiors what you would be neglecting if you said 'yes' and force them to deal with the trade-off. For example, if your manager comes to you and asks you to do X, you can respond with 'Yes, I'm happy to make this the priority. Which of these other projects should I deprioritize to pay attention to this new project?'\"",
+          "zh": "( 我们答应的许多请求并不是因为我们想去做，而是我们不想被别人觉得自己没礼貌，或者不想帮助他人。通常，我们必须要考虑对有些人说“不”，他们将来可能会再次与我们打交道，比如我们的同事、配偶、家人和朋友。在工作中对上司说“不”可能尤其困难。在这些情况下，我喜欢格雷戈·麦吉沃恩在《精要主义》中推荐的方法。他写道：“提醒你的上司，如果你回答了‘是’，你会忽略什么，并强迫他们权衡一下。例如，如果你的经理来找你，要求你做X，你可以回答“好的，我很高兴优先处理这件事。但是，我应该把哪些项目推后做，来关注这个新项目呢？”"
+        },
+        {
+          "label": "D",
+          "en": "Collaborating with others is an important element of life. The thought of straining the relationship outweighs the commitment of our time and energy. For this reason, it can be helpful to be gracious in your response. Do whatever favors you can, and be warm-hearted and direct when you have to say no. But even after we have accounted for these social considerations, many of us still seem to do a poor job of managing the trade-off between yes and no. We find ourselves over-committed to things that don't meaningfully improve or support those around us, and certainly don't improve our own lives.",
+          "zh": "与他人合作是生活的重要组成部分。尽力去维持人际关系比投入时间和精力更重要。出于这个原因，在你的回应中表现得礼貌一些是有帮助的。尽你所能的去帮助别人，当你不得不说“不”时，要表现得热情、直接。但即使我们考虑了这些社会因素，我们中的许多人似乎仍然在“是”和“不”之间的权衡方面做得很糟糕。我们发现自己过于关注一些事情，这些事情并不能有效地改善或支持我们周围的人，当然也不能改善我们自己的生活。"
+        },
+        {
+          "label": "E",
+          "en": "Perhaps one issue is how we think about the meaning of yes and no. The words \"yes\" and \"no\" get so often used in comparison with each other that it feels like they carry equal weight in conversation. In reality, they're not just opposite in meaning, but of entirely different magnitudes in commitment. When you say \"no\", you're only saying \"no\" to one option. When you say \"yes\", you're saying \"no\" to every other option. I like how economist Tim Harford put it, \"Every time we say 'yes' to a request, we're also saying 'no' to anything else we might accomplish with the time.\" Once you're committed to something, you've already decided how that future block of time will be spent. In other words, saying \"no\" saves you time in the future. Saying \"yes\" costs you time in the future. \"No\" is a form of time credit. You retain the ability to spend your future time however you want. \"Yes\" is a form of time debt. You have to pay back your commitment at some point.",
+          "zh": "也许其中一个问题是我们如何看待“是”和“不”的含义。“是”和“不”这两个词经常被用来相互比较，以至于“不”时，你只对一个选项说“不”。当你说“是”时，你就是在对所有其他选项说“不”。我喜欢经济学家情说‘不’。”一旦你想做某件事，你就已经决定了未来这段时间将如何度过。换言之，说“不”可以节省你将来的时间。说“是”会让你在未来浪费时间。“不”是时间存款的一种形式。你仍然可以随心所欲地度过未来的时光。“是”是时间债务的一种形式。你必须在某个时候偿还自己的承诺。"
+        },
+        {
+          "label": "F",
+          "en": "\"No\" is a decision. \"Yes\" is a responsibility. Saying \"no\" is sometimes seen as a luxury that only those in power can afford. And it's true: turning down opportunities is easier when you can fall back on the safety net provided by power, money, and authority. But it's also true that saying \"no\" is not merely a privilege reserved for the successful. It's also a strategy that can help you become successful. Saying \"no\" is an important skill to develop at any stage of your career because it retains the most important asset in life: your time. As investor Pedro Sorrentino put it, \"If you don't guard your time, people will steal it from you.\" You need to say \"no\" to whatever isn't leading you toward your goals.",
+          "zh": "“不”是一个决定，“是”是一种责任。说“不”有时被视为只有当权者才能负担得起的奢侈品。有一点是真的：当你可以依靠权力、金钱和权威所提供的安全网时，拒绝起来就会更容易。但事实上，说“不”也并不仅仅是成功人士的特权。这也是一种可以帮助你成功的策略。在职业生涯的任何阶段，说“不”都是一项重要的技能，因为它保留了生命中最重要的资产：你的时间。正如投资人佩德罗·索伦蒂诺所言：“如果你不珍惜自己的时间，人们会抢走你的时间。”你需要对任何不能带着你实现目标的事情说“不”。"
+        },
+        {
+          "label": "G",
+          "en": "Nobody embodied this idea better than Steve Jobs, who said, \"People think focus means saying 'yes' to the thing you've got to focus on. But that's not what it means at all. It means saying 'no' to the hundred other good ideas that there are. You have to pick carefully.\" Jobs had another great quote about saying \"no\": \"I'm actually as proud of the things we haven't done as the things I have done. Innovation is saying 'no' to 1,000 things.\"",
+          "zh": "没有人比史蒂夫·乔布斯更能体现这一理念，他说：“人们认为，专注意味着对你必须专注的事情说“是’。但这根本不是专注的含义。它的意思是对其他一百个好主意说“不”。你必须谨慎选择。”乔布22年12月四级第2套详解第10页，14页斯在说“不”时又引用了一句很好的话：“事实上，我为我们没有做过的事情和我做过的事一样感到骄傲。创新就是对1,000件事说不。”"
+        },
+        {
+          "label": "H",
+          "en": "Over time, as you continue to improve and succeed, your strategy needs to change. The opportunity cost of your time increases as you become more successful. At first, you just eliminate the obvious distractions and explore the rest. As your skills improve and you learn to separate what works from what doesn't, you have to continually increase your threshold for saying \"yes\". You still need to say \"no\" to distractions, but you also need to learn to say \"no\" to opportunities that were previously good uses of time, so you can make space for better uses of time. It's a good problem to have, but it can be a tough skill to master.",
+          "zh": "随着时间的推移，你不断进步并取得成功，你的战略也需要随之改变。你越成功，你的时间机会成本也会更多。起初，你只需要消除明显的干扰，然后探索其余的部分。随着你技能的提高，你学会区分有用和无用的事情，你必须不断提高你说“是”的门槛。你仍然需要对分心的事情说“不”，但你也需要学会对以前曾认为是很好地利用时间的那些机会说“不”，这样你就可以腾出空间更好地利用时间。这是一个很好的问题，但它可能是一项很难掌握的技能。健康的真谛同样适用于生产力：一分预防胜过十分治疗。做无关紧要的事情比低效率做事情更浪费精力。如果是这样的话，消除是比优化更有用的技能。我想起了彼得·德鲁克著名的名言：“没有什么比高效地做根本不应该做的事情更无用了。”"
+        },
+        {
+          "label": "I",
+          "en": "What is true about health is also true about productivity: an ounce of prevention is worth a pound of cure. More effort is wasted doing things that don't matter than is wasted doing things inefficiently. And if that is the case, elimination is a more useful skill than optimization. I'm reminded of the famous Peter Drucker quote, \"There is nothing so useless as doing efficiently that which should not be done at all.\"",
+          "zh": ""
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "People often grant a request just because they want to appear polite and helpful.",
+          "answer": "C",
+          "evidenceQuote": "We say \"yes\" to many requests not because we want to do them, but because we don't want to be seen as rude or unhelpful.",
+          "analysis": "【定位】由题干中的request、polite和helpful定位到文章 C)段第一句。【精析】同义转述题。定位句提出，我们答应的许多请求并不是因为我们想去做，而是我们不想被别人觉得自己没礼貌，或者不想帮助他人。题干中的grant a request对应定位句中的 say“yes”to many requests,题干中的 polite and helpful 对应原文中的don't...rude or unhelpful，故 答案为C)。",
+          "analysisStructured": {
+            "conclusion": "选 C：定位句提出，我们答应的许多请求并不是因为我们想去做，而是我们不想被别人觉得自己没礼貌，或者不想帮助他人。",
+            "locate": "由题干中的request、polite和helpful定位到文章 C)段第一句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "It's no easy job learning to say \"no\" to opportunities that were once considered worth grasping.",
+          "answer": "H",
+          "evidenceQuote": "You still need to say \"no\" to distractions, but you also need to learn to say \"no\" to opportunities that were previously good uses of time, so you can make space for better uses of time.",
+          "analysis": "【定位】由题干中的no easy job和once considered worth grasping定位到H)段最后两句。【精析】细节归纳题。定位段最后两句提到，你仍然需要对分心的事情说“不”，但你也需要学会对以前曾认为是很好地利用时间的那些机会说“不”,这样你就可以腾出空间更好地利用时间。这是一个很好的问题,但它可能是一项很难掌握的技能。题干中的 say“no” to opportunities that were once considered worth grasping 对应原文中的 say“no”to opportunities that were previously good uses of time,题干中的 no easy job对应定位段最后一句中的tough,题干内容为定位段最后两句的总结归纳,故 答案为H)。",
+          "analysisStructured": {
+            "conclusion": "选 H：定位段最后两句提到，你仍然需要对分心的事情说“不”，但你也需要学会对以前曾认为是很好地利用时间的那些机会说“不”,这样你就可以腾出空间更好地利用时间。这是一个很好的问题,但它可能是一项很难掌握的技能。",
+            "locate": "由题干中的no easy job和once considered worth grasping定位到H)段最后两句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "When you decline a request, you are saving your future time.",
+          "answer": "E",
+          "evidenceQuote": "I like how economist Tim Harford put it, \"Every time we say 'yes' to a request, we're also saying 'no' to anything else we might accomplish with the time.\" Once you're committed to something, you've already decided how that future block of time will be spent.",
+          "analysis": "【定位】由题干中的 decline a request 和 saving your future time定位到E)段第八句。【精析】同义转述题。定位句提到，说“不”可以节省你将来的时间。题干中的 saving your future time对应文中的 saves you time in the future,题干中的decline a request对应定位句中的 saying“no\",故 答案为E)。",
+          "analysisStructured": {
+            "conclusion": "选 E：定位句提到，说“不”可以节省你将来的时间。",
+            "locate": "由题干中的 decline a request 和 saving your future time定位到E)段第八句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "People sometimes struggle to do things that are simply a waste of time.",
+          "answer": "B",
+          "evidenceQuote": "Even worse, people will occasionally fight to do things that waste time.",
+          "analysis": "【定位】由题干中的 struggle、to do things 和 a waste of time定位到B)段第四句。【精析】同义转述题。定位句提到，更糟糕的是人22年12月四级第2套详解第9页，共14页们偶尔会做一些浪费时间的事情。题干中的struggle对应定位句中的fight，题干中的a waste of time对应原文中的waste time。题干是对定位句的同义转述,故 答案为B)。",
+          "analysisStructured": {
+            "conclusion": "选 B：定位句提到，更糟糕的是人22年12月四级第2套详解第9页，共14页们偶尔会做一些浪费时间的事情。题干中的struggle对应定位句中的fight，题干中的a waste of time对应原文中的waste time。",
+            "locate": "由题干中的 struggle、to do things 和 a waste of time定位到B)段第四句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "fight",
+                "target": "struggle",
+                "note": "同义替换"
+              },
+              {
+                "source": "waste time",
+                "target": "a waste of time",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "Doing efficiently what is not worth doing is the most useless effort.",
+          "answer": "I",
+          "evidenceQuote": "More effort is wasted doing things that don't matter than is wasted doing things inefficiently.",
+          "analysis": "【定位】由题干中的 not worth doing 和 the most useless effort定位到 I)段最后一句。【精析】同义转述题。定位句提到彼得·德鲁克的名言：“没有什么比高效地做根本不应该做的事情更无用了。”题干中的 not worth doing对应文中的doing...that which should not be done at all,题干中的 the most useless effort 对应文中的 There is nothing so useless，故 答案为I)。",
+          "analysisStructured": {
+            "conclusion": "选 I：定位句提到彼得·德鲁克的名言：“没有什么比高效地做根本不应该做的事情更无用了。",
+            "locate": "由题干中的 not worth doing 和 the most useless effort定位到 I)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "It is especially difficult for people to decline to do what their superiors ask them to do.",
+          "answer": "C",
+          "evidenceQuote": "Saying \"no\" to our superiors at work can be particularly difficult.",
+          "analysis": "【定位】由题干中的 especially difficult、decline和superiors定位到C)段第三句。【精析】同义转述题。定位句提到,在工作中对上司说“不”可能尤其困难。题干中的especially difficult对应原文中的particularly difficult，题干中的 decline to do what their superiors ask them to do 对应原文中的 Saying“no” to our superiors,故 答案为C)。",
+          "analysisStructured": {
+            "conclusion": "选 C：定位句提到,在工作中对上司说“不”可能尤其困难。",
+            "locate": "由题干中的 especially difficult、decline和superiors定位到C)段第三句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "particularly difficult",
+                "target": "especially difficult",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "People agree to do too many things they are in fact unwilling to do.",
+          "answer": "A",
+          "evidenceQuote": "This is not to say you should never attend another meeting, but the truth is that we say \"yes\" to too many things we don't actually want to do.",
+          "analysis": "【定位】由题干中的agree、In fact和unwilling定位到 A)段最后一句。【精析】细节归纳题。定位句指出，事实是，我们对于太多实际上不想做的事情说“是”了。题干中的agree对应定位句中say“yes”，题干中的in fact unwilling to do对应原文中的 don't actually want to do,题干为原文内容的归纳概括,故 答案为A)。",
+          "analysisStructured": {
+            "conclusion": "选 A：定位句指出，事实是，我们对于太多实际上不想做的事情说“是”了。",
+            "locate": "由题干中的agree、In fact和unwilling定位到 A)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "don't actually want to do",
+                "target": "in fact unwilling to do",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "According to one famous entrepreneur, innovation means refusal to do an enormous number of things.",
+          "answer": "G",
+          "evidenceQuote": "Innovation is saying 'no' to 1,000 things.\"",
+          "analysis": "【定位】由题干中的innovation、refusal 和enormous 定位到 G)段最后一句。【精析】同义转述题。定位句指出，创新就是对1o0o件事说“不”。题干中的innovation means refusal to do an enormous number of things 是对原文中“Innovation is saying‘no’ to 1 000 things.\"的同义转述,故 答案为G)。",
+          "analysisStructured": {
+            "conclusion": "选 G：定位句指出，创新就是对1o0o件事说“不”。",
+            "locate": "由题干中的innovation、refusal 和enormous 定位到 G)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "It is an essential aspect of life to cooperate with other people.",
+          "answer": "D",
+          "evidenceQuote": "Collaborating with others is an important element of life.",
+          "analysis": "【定位】由题干中的essential aspect和cooperate定位到D)段第一句。【精析】同义转述题。定位句指出，与他人合作是生活的重要组成部分。题干中的essential aspect对应定位句中的important element，题干中的cooperate对应原文中的Collaborating，故 答案为D)。",
+          "analysisStructured": {
+            "conclusion": "选 D：定位句指出，与他人合作是生活的重要组成部分。题干中的essential aspect对应定位句中的important element，题干中的cooperate对应原文中的Collaborating，故 答案为D)。",
+            "locate": "由题干中的essential aspect和cooperate定位到D)段第一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "important element",
+                "target": "essential aspect",
+                "note": "同义替换"
+              },
+              {
+                "source": "Collaborating",
+                "target": "cooperate",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "Refusing a request is sometimes seen as a privilege not enjoyed by ordinary people.",
+          "answer": "F",
+          "evidenceQuote": "Saying \"no\" is sometimes seen as a luxury that only those in power can afford.",
+          "analysis": "【定位】由题干中的Refusing a request 和privilege定位到F)段第二句。【精析】同义转述题。定位句指出，说“不”有时被视为只有当权者才能负担得起的奢侈品。题干中的privilege是对原文中luxury的同义转述，题干中not enjoyed by ordinary people是对原文中only those in power can afford的同义转述，故 答案为F)。",
+          "analysisStructured": {
+            "conclusion": "选 F：定位句指出，说“不”有时被视为只有当权者才能负担得起的奢侈品。",
+            "locate": "由题干中的Refusing a request 和privilege定位到F)段第二句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "luxury",
+                "target": "privilege",
+                "note": "同义替换"
+              },
+              {
+                "source": "only those in power can afford",
+                "target": "not enjoyed by ordinary people",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C)and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "We're eating more fish than ever these days. At around 20 kilograms per person global fish consumption is now more than twice what it was in the 1960s. What's really remarkable, though, is where that fish comes from.",
+            "For the first time in human history, most of our aquatic (水产的) food now comes from farming rather than fishing.",
+            "People ate around 73 million tonnes of farmed fish-just more than half of the volume of fish that humans consumed--in 2014. That's out of a total fish supply of 167 million tonnes; the remaining 20million or so tonnes go into things like animal feed and medical products.",
+            "To keep eating fish at the current rate, we're definitely going to need to keep aquaculture (水产养殖) developing. That's because the volume of fish caught in the wild has leveled off since the 1990s.",
+            "Back in 1974, only 10% of marine fish stocks had been overfished. Now, more than three-tenths are. Only a tenth of our oceans' fish stocks could sustain heavier fishing than current levels.",
+            "But while catchings at sea have suffered, fish-farming has been growing at a fast rate. A lot of that is coming from China, which produces 60% of the world's farmed fish. In fact, some 35 countries, including China, now produce more farmed than wild-caught fish.",
+            "This shift toward aquaculture isn't just good for ensuring salmon (三文鱼) on your plate; it's also crucial to ensuring food security and sustainability. By 2050, the world will need to feed an estimated 9.7billion people. They'll have to get their protein somewhere. However, raising cattle, pigs, and other land-based animals requires vast sums of grain and water. For example, pound for pound, beef requires 15 times more feed to raise than carp, a freshwater fish farmed all over Asia. That grain-and the water needed to grow it-could be consumed by people instead.",
+            "However, aquaculture is no silver bullet. In some southeast Asian countries, shrimp farming does disastrous damage to marine ecosystems. Despite these problems, however, shrimp continues to be among the most popular seafoods worldwide."
+          ],
+          "paragraphsZh": [
+            "我们现如今吃的鱼比从前的任何时候都要多。目前全球鱼类的人均摄人量约为20公斤，是20世纪60年代的两倍多。然而，真正值得注意的是这些鱼的来源。",
+            "这是人类历史上第一次，我们大部分的水产食物来自养殖而非捕捞。",
+            "2014年，人们食用了大约7,300万吨的人工养殖鱼——大约是人类消耗鱼肉总量的一半多。这是1.67亿吨鱼肉供给总量中的一部分；剩余的大约2,000万吨用于动物饲料和医疗产品。",
+            "为了保证鱼肉摄入量一直处于现如今的水平，我们肯定需要让水产养殖业不断发展。这是因为自20世纪90年代以来，野生鱼的数量已经趋于稳定。",
+            "早在1974年，只有10%的海洋鱼类被过度捕捞。如今，已经超过了十分之三。只有十分之一的海洋鱼类资源能够维持比目前水平更高的捕捞量。",
+            "但是，在海上捕捞陷入危机的同时，养鱼业正在快速发展。其中很大一部分来自中国，中国的养殖鱼产量占全球的60%。事实上，包括中国在内的约35个国家，现如今的养殖鱼产量超过了野生捕捞量。",
+            "这种向水产养殖的转变不仅有利于确保你的盘子里有三文鱼；同时对于确保食品安全性和可持续性也至关重要。到2050年，全球将需要养活大约97亿人。他们需要从某些地方获取蛋白质。然而，养殖牛、猪以及其他陆地动物需要大量的谷物和水。例如，在同等重量的情况下，牛需要比鲤鱼（遍布亚洲的养殖淡水鱼)多出15倍的饲料。这些谷物——以及种植它们所需的水——可以被人类消耗。",
+            "然而,水产养殖并不是万能良方。在一些东南亚国家，虾类养殖对海洋生态造成了灾难性的破坏。但是,尽管存在这些问题,虾类仍然是全球最受欢迎的海鲜之一。"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What does the author say is remarkable about the fish we eat?",
+              "options": {
+                "A": "They reproduce quickly.",
+                "B": "They are mostly farmed.",
+                "C": "They have become as important as grain.",
+                "D": "They have a longer history than humans."
+              },
+              "answer": "B",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的remarkable about the fish we eat定位到第一段最后一句和第二段。【精析】细节辨认题。第一段最后一句提到,真正值得注意的是这些鱼的来源。第二段接着指出，我们大部分的水产食物来自养殖而非捕捞。由此可知，我们吃的大部分的鱼是养殖的,故 答案为B)。【避错】文中没有提到鱼的繁殖速度、鱼的重要性和鱼的历史，故排除A)、C)和D)。",
+              "analysisStructured": {
+                "conclusion": "选 B：第一段最后一句提到,真正值得注意的是这些鱼的来源。第二段接着指出，我们大部分的水产食物来自养殖而非捕捞。",
+                "locate": "由题干中的remarkable about the fish we eat定位到第一段最后一句和第二段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "文中没有提到鱼的繁殖速度、鱼的重要性和鱼的历史，故排除A)、C)和D)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "文中没有提到鱼的繁殖速度、鱼的重要性和鱼的历史，故排除A)、C)和D)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "文中没有提到鱼的繁殖速度、鱼的重要性和鱼的历史，故排除A)、C)和D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What do we need to do if we keep consuming fish at the current rate?",
+              "options": {
+                "A": "Increase the fishing volume considerably.",
+                "B": "Develop more advanced fishing technology.",
+                "C": "Enlarge the marine fish stocks effectively.",
+                "D": "Expand the scale of fish-farming continuously."
+              },
+              "answer": "D",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的keep consuming fish at the current rate定位到第四段第一句。【精析】推理判断题。定位句提到，为了保证鱼肉摄入量一直处于现如今的水平，我们肯定需要让水产养殖业不断发展。通过推断可知，让水产养殖业不断发展的举措肯定包括扩大养殖规模，故 答案为D)。【避错】A)和B)都是与捕捞相关的措施,与文章意思不符，均可排除。文中并未提及要扩大海洋鱼22年12月四级第2套详解第11页，共14页类数量,故排除C)。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句提到，为了保证鱼肉摄入量一直处于现如今的水平，我们肯定需要让水产养殖业不断发展。通过推断可知，让水产养殖业不断发展的举措肯定包括扩大养殖规模，故 答案为D)。",
+                "locate": "由题干中的keep consuming fish at the current rate定位到第四段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "A)和B)都是与捕捞相关的措施,与文章意思不符，均可排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "A)和B)都是与捕捞相关的措施,与文章意思不符，均可排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "文中并未提及要扩大海洋鱼22年12月四级第2套详解第11页，共14页类数量,故排除C)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What does the author say about China in terms of aquatic food?",
+              "options": {
+                "A": "It places increasing emphasis on fishing now.",
+                "B": "It boasts of the world's largest fishing stocks.",
+                "C": "It raises more fish than caught from the wild.",
+                "D": "It supplies 60% of the world's fish products."
+              },
+              "answer": "C",
+              "evidencePara": 6,
+              "analysis": "【定位】由题干中的China和aquatic food定位到第六段最后一句。【精析】细节辨认题。定位句指出，事实上，包括中国在内的约35个国家，现如今的养殖鱼产量超过了野生捕捞量。C)选项中的 raises more...than caught from the wild 对应定位句中的 produce more farmed than wild-caught,故答案为 C)。【避错】本文主要介绍养殖渔业的必要性，A)与全文大意不符，故排除。文中并未提及中国自称拥有世界最多的渔业资源，故排除B）。第六段第二句提到，中国的养殖鱼产量占全球的60%。这并不代表中国提供了世界上60%的鱼肉产品，二者意思不同,不能混为一谈,故排除D)。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句指出，事实上，包括中国在内的约35个国家，现如今的养殖鱼产量超过了野生捕捞量。",
+                "locate": "由题干中的China和aquatic food定位到第六段最后一句。",
+                "stemZh": "",
+                "paraphrases": [
+                  {
+                    "source": "produce more farmed than wild-caught",
+                    "target": "than caught from the wild",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "文中并未提及中国自称拥有世界最多的渔业资源，故排除B）"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "第六段第二句提到，中国的养殖鱼产量占全球的60%。这并不代表中国提供了世界上60%的鱼肉产品，二者意思不同,不能混为一谈,故排除D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 49,
+              "stem": "Why does the author say aquaculture is so important these days?",
+              "options": {
+                "A": "It is a must for feeding the world's fast-growing population.",
+                "B": "It proves a reliable source of protein for humans and animals.",
+                "C": "It is essential to maintaining both mental and physical health.",
+                "D": "It ensures a balanced healthy diet for people the world over."
+              },
+              "answer": "A",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的 aquaculture is so important定位到倒数第二段。【精析】推理判断题。定位段提到，这种向水产养殖的转变对于确保食品安全性和可持续性至关重要。到2050年，全球将需要养活大约97亿人。他们需要从某些地方获取蛋白质。随后用牛和鲤鱼的例子来说明，养鱼比养牛更划算。结合段落大意可以推断出，发展水产养殖对于养活迅速增长的人口更有利，故 答案为A)。【避错】倒数第二段中只提及了人类生存需要蛋白质，并没有提到动物，故排除B）。文中没有提到水产养殖对于保持身心健康的影响，故排除C)。文中也没有提及水产养殖确保了人类饮食的平衡健康，故排除D)。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位段提到，这种向水产养殖的转变对于确保食品安全性和可持续性至关重要。到2050年，全球将需要养活大约97亿人。",
+                "locate": "由题干中的 aquaculture is so important定位到倒数第二段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "倒数第二段中只提及了人类生存需要蛋白质，并没有提到动物，故排除B）"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "文中没有提到水产养殖对于保持身心健康的影响，故排除C)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "文中也没有提及水产养殖确保了人类饮食的平衡健康，故排除D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What does the author imply by saying aquaculture is no silver bullet?",
+              "options": {
+                "A": "Shrimp-farming is a risky business.",
+                "B": "Fish-farming will not be sustainable.",
+                "C": "Fish-farming may cause serious problems too.",
+                "D": "Shrimp-farming can become quite expensive."
+              },
+              "answer": "C",
+              "evidencePara": 8,
+              "analysis": "【定位】由题干中的 aquaculture is no silver bullet定位到最后一段。【精析】细节辨认题。最后一段第二句指出,在一些东南亚国家,虾类养殖对海洋生态造成了灾难性的破坏。由此可知，水产养殖也有负面影响，故 答案为C)。【避错】最后一段提到了养虾会对海洋生态造成破坏，但并不代表养虾有风险或养虾会变贵，故排除A)和D)。最后一段没有提到水产养殖业的可持续问题，故排除B)。",
+              "analysisStructured": {
+                "conclusion": "选 C：最后一段第二句指出,在一些东南亚国家,虾类养殖对海洋生态造成了灾难性的破坏。由此可知，水产养殖也有负面影响，故 答案为C)。",
+                "locate": "由题干中的 aquaculture is no silver bullet定位到最后一段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "最后一段提到了养虾会对海洋生态造成破坏，但并不代表养虾有风险或养虾会变贵，故排除A)和D)"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "最后一段没有提到水产养殖业的可持续问题，故排除B)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "最后一段提到了养虾会对海洋生态造成破坏，但并不代表养虾有风险或养虾会变贵，故排除A)和D)"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "In 2020, the Nobel Peace Prize was awarded to the World Food Programme (WFP).",
+            "Why a Nobel Prize for the WFP, and why now? In 2019, the WFP assisted nearly 100 million people in 88 countries. It is the safety net for those who fall off the edge of existence. It is a response to solving the problem of food instability. Its Nobel Prize reminds us all of the moral hazard in imagining that the poor and vulnerable are somebody else's problem.",
+            "The WFP has been around since 1961 and has been the global coordinator of nationally based efforts to avoid disasters with food aid. Despite decades of effort to eliminate hunger, the latest estimate is that about 11% of people on the planet (about 820 million people) are suffering daily undernourishment. Progress at reducing undernourishment has stopped despite gains through the 1990s and 2000s.",
+            "Developed countries sometimes offer food and aid to developing ones, but at a price. One American philosopher stated that addressing the needs of the poor and vulnerable is about more than money-it is mostly about creating conditions under which prosperity and opportunity can thrive. When aid is offered with heavy conditions, attached, like loan repayment or food for resources, it often widens the gap between rich and poor and sustains the old world order. This is why the work of the WFP is so vital.",
+            "The scientific community, however, can provide a helping hand to the WFP. By sharing knowledge of agriculture and climate with peers in countries most vulnerable to poverty and hunger, scientists can help reduce these problems. By making its voice heard, science can lead by example. The ability to overcome food shortages that must be built into some of the poorest countries will not come from loans from wealthy countries, which may have food problems of their own, or world economic institutions. This ability will be built upon self-confident people using open and shared scientific knowledge to pull themselves out of their misery."
+          ],
+          "paragraphsZh": [
+            "2020年，诺贝尔和平奖被授予世界粮食计划署（WFP）。",
+            "为什么诺贝尔奖颁给了世界粮食计划署？为什么现在颁给它？2019年，世界粮食计划署援助了88个国家的近1亿人。它是那些从生存边缘跌落的人的安全网。它是解决粮食不稳定问题的对策。它的诺贝尔奖提醒我们所有人，把穷人和弱势群体当成别人的问题是一种道德危机。22年12月四级第2套详解第13页，14页",
+            "世界粮食计划署自1961年成立以来，一直是各国通过粮食援助避免灾难的全球协调机构。尽管为消除饥饿付出了几十年的努力，但据最新估计，地球上约有11%的人（约8.2亿人)每天营养不良。尽管在20世纪90年代和21世纪初取得了一些进展，但在减少营养不良方面的进展已经停止。",
+            "发达国家有时会向发展中国家提供食物和援助，但这是有代价的。一位美国哲学家曾说过，解决穷人和弱势群体的需求不仅仅是靠金钱，更重要的是创造条件，使经济和机遇能够繁荣并蓬勃发展。如果援助附带沉重的条件，如偿还贷款或以粮食换资源，这往往会扩大贫富差距，维持旧的世界秩序。这就是为什么世界粮食计划署的工作如此重要。",
+            "然而，科学界可以向世界粮食计划署伸出援助之手。通过与最容易遭受贫困和饥饿的国家的同行分享农业和气候知识，科学家可以帮助减少这些问题。科学可以以身作则，让人们听到它的声音。一些最贫穷的国家必须具备克服粮食短缺的能力，但这种能力既不会来自富裕国家的贷款，因为这些国家本身也可能存在粮食问题，也不会来自世界经济机构的贷款。这种能力将建立在自信的人们利用开放和共享的科学知识使自己摆脱痛苦的基础上。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What does the WFP's winning of the Nobel Peace Prize make us realize?",
+              "options": {
+                "A": "More and more people in the world are suffering from starvation.",
+                "B": "All of us can be affected by food instability one way or another.",
+                "C": "It is hazardous to leave millions of people poor and vulnerable.",
+                "D": "It is morally wrong to think helping the poor is not our business."
+              },
+              "answer": "D",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的the WFP's winning of the Nobel Peace Prize定位到第二段最后一句。【精析】细节辨认题。定位句指出，它的诺贝尔奖提醒我们所有人，把穷人和弱势群体当成别人的问题是一种道德危机。“它”指的是前文提到的世界粮食计划署,D)选项中的morally wrong对应定位句中的moral hazard。由此可知，答案为D）。【避错】第三段第二句提到，据最新估计，地球上约有11%的人（约8.2亿人）每天营养不良。并未提及是否有越来越多的人遭受饥饿之苦，故排除A；第二段第四句提到，世界粮食计划署是解决粮食不稳定问题的对策。并未提及粮食不稳定对所有人的影响，故排除B)；第二段最后一句指出，把穷人和弱势群体当成别人的问题是一种道德危机。并没有提及让数百万人处于贫困和弱势是危险的,故排除C)。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句指出，它的诺贝尔奖提醒我们所有人，把穷人和弱势群体当成别人的问题是一种道德危机。“它”指的是前文提到的世界粮食计划署,D)选项中的morally wrong对应定位句中的moral hazard。",
+                "locate": "由题干中的the WFP's winning of the Nobel Peace Prize定位到第二段最后一句。",
+                "stemZh": "",
+                "paraphrases": [
+                  {
+                    "source": "moral hazard",
+                    "target": "morally wrong",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "第三段第二句提到，据最新估计，地球上约有11%的人（约8.2亿人）每天营养不良。并未提及是否有越来越多的人遭受饥饿之苦，故排除A"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "第二段第四句提到，世界粮食计划署是解决粮食不稳定问题的对策。并未提及粮食不稳定对所有人的影响，故排除B)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "第二段最后一句指出，把穷人和弱势群体当成别人的问题是一种道德危机。并没有提及让数百万人处于贫困和弱势是危险的,故排除C)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What do we learn about the WFP's effort to eliminate hunger?",
+              "options": {
+                "A": "It has ensured a sufficient food supply to millions.",
+                "B": "It is still far from its goal despite the progress made.",
+                "C": "It has done a good job in combating natural disasters.",
+                "D": "It is preventing starvation occurring on a global scale."
+              },
+              "answer": "B",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的the WFP's effort to eliminate hunger定位到第三段。【精析】推理判断题。定位段提到，世界粮食计划署自1961年成立以来，一直是各国通过粮食援助避免灾难的全球协调机构。尽管为消除饥饿付出了几十年的努力，但据最新估计，地球上约有11%的人（约8.2亿人）每天营养不良。尽管在20世纪90年代和21世纪初取得了一些进展，但在减少营养不良方面的进展已经停止。由此推断可知，世界粮食计划署在消除饥饿上取得了一些进展，但距离目标还很远，故 答案为B）。【避错】文章第二段第二句提到，2019年，世界粮食计划署援助了88个国家的近1亿人。并未提及是否提供了充足的食物，A)的表述太绝对，故排除；第三段第一句提到，世界粮食计划署自1961年成立以来，一直是各国通过粮食援助避免灾难的全球协调机构。并未提及抗击自然灾害，也未提及阻止全球范围内饥荒的发生，故排除C)和D)。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位段提到，世界粮食计划署自1961年成立以来，一直是各国通过粮食援助避免灾难的全球协调机构。尽管为消除饥饿付出了几十年的努力，但据最新估计，地球上约有11%的人（约8.2亿人）每天营养不良。",
+                "locate": "由题干中的the WFP's effort to eliminate hunger定位到第三段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "第三段第一句提到，世界粮食计划署自1961年成立以来，一直是各国通过粮食援助避免灾难的全球协调机构。并未提及抗击自然灾害，也未提及阻止全球范围内饥荒的发生，故排除C)和D)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "第三段第一句提到，世界粮食计划署自1961年成立以来，一直是各国通过粮食援助避免灾难的全球协调机构。并未提及抗击自然灾害，也未提及阻止全球范围内饥荒的发生，故排除C)和D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What will happen when food aid is offered at a price?",
+              "options": {
+                "A": "The rich will become richer and the poor poorer.",
+                "B": "More people will be willing to join in the effort.",
+                "C": "More food will be made available to the needy.",
+                "D": "The relief effort will be rendered less sustainable."
+              },
+              "answer": "A",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的food aid is offered at a price定位到第四段倒数第二句。【精析】细节辨认题。定位句指出，如果援助附带沉重的条件，如偿还贷款或以粮食换资源，这往往会扩大贫富差距，维持旧的世界秩序。由此可知，如果以一定代价提供粮食援助，会扩大贫富差距，即可能会导致富人变得更富，穷人变得更穷，故答案为 A)。【避错】B)“会有更多的人愿意一起努力”、C)“会有更多的食物提供给有需要的人”和D)“救济工作将变得难以为继”三项在文中均未提及，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句指出，如果援助附带沉重的条件，如偿还贷款或以粮食换资源，这往往会扩大贫富差距，维持旧的世界秩序。由此可知，如果以一定代价提供粮食援助，会扩大贫富差距，即可能会导致富人变得更富，穷人变得更穷，故答案为 A)。",
+                "locate": "由题干中的food aid is offered at a price定位到第四段倒数第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "B)“会有更多的人愿意一起努力”、C)“会有更多的食物提供给有需要的人”和D)“救济工作将变得难以为继”三项在文中均未提及，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 54,
+              "stem": "How can scientists help cope with poverty and hunger?",
+              "options": {
+                "A": "By collaborating closely with world economic institutions.",
+                "B": "By sharing expertise with peers in poverty-stricken nations.",
+                "C": "By setting up more food research programs in developing countries.",
+                "D": "By building self-respect in people suffering from undernutrition."
+              },
+              "answer": "B",
+              "evidencePara": 5,
+              "analysis": "【定位】由题干中的scientists help cope with poverty and hunger定位到第五段第二句。【精析】推理判断题。定位句提到，通过与最容易遭受贫困和饥饿的国家的同行分享农业和气候知识，科学家可以帮助减少这些问题。B)选项中的expertise是对定位句中knowledge of agriculture and climate的总结，由此可推断，科学家可以通过与贫困国家的同行分享专业知识来帮助解决贫困和饥饿问题，故 答案为B)。【避错】第五段第四句提到，一些最贫穷的国家必须具备克服粮食短缺的能力，但这种能力不会来自世界经济机构的贷款。而且此处提到与世界经济机构合作的对象是贫穷的国家，并不是科学家，故排除A)；文中未提及要在发展中国家建立更多的食品研究项目，故排除C)；文中没有提到要在营养不良的人身上建立自尊，故排除D)。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句提到，通过与最容易遭受贫困和饥饿的国家的同行分享农业和气候知识，科学家可以帮助减少这些问题。",
+                "locate": "由题干中的scientists help cope with poverty and hunger定位到第五段第二句。",
+                "stemZh": "",
+                "paraphrases": [
+                  {
+                    "source": "knowledge of agriculture and climate",
+                    "target": "expertise",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "第五段第四句提到，一些最贫穷的国家必须具备克服粮食短缺的能力，但这种能力不会来自世界经济机构的贷款。而且此处提到与世界经济机构合作的对象是贫穷的国家，并不是科学家，故排除A)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "文中未提及要在发展中国家建立更多的食品研究项目，故排除C)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "文中没有提到要在营养不良的人身上建立自尊，故排除D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What message does the author try to convey at the end of the passage?",
+              "options": {
+                "A": "Wealthy nations should solve their own food problems first.",
+                "B": "Rich countries should be more generous in providing food aid.",
+                "C": "Poor nations should enhance their own ability to solve their food shortages.",
+                "D": "World economic institutions should play a bigger role in fighting hunger."
+              },
+              "answer": "C",
+              "evidencePara": 5,
+              "analysis": "【定位】由题干中的at the end of the passage定位到最后一段最后一句。【精析】推理判断题。定位句指出，这种能力将建立在自信的人们利用开放和共享的科学知识使自己摆脱痛苦的基础上。结合前文可知，“这种能力”指的是最贫穷的国家必须具备克服粮食短缺的能力。由此推断可知，作者认为贫穷国家应该提高自己解决粮食短缺的能力，故 答案为C）。【避错】文章第五段倒数第二句提到，富裕国家也可能存在粮食问题。但作者没有给出解决建议，故排除A)；第四段第一句提到，发达国家有时会向发展中国家提供有偿的食物和援助。并未提及富裕国家应该更慷慨，故排除B)；文中并未提及世界经济机构应在对抗饥饿方面发挥作用，故排除D）。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句指出，这种能力将建立在自信的人们利用开放和共享的科学知识使自己摆脱痛苦的基础上。结合前文可知，“这种能力”指的是最贫穷的国家必须具备克服粮食短缺的能力。",
+                "locate": "由题干中的at the end of the passage定位到最后一段最后一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "文章第五段倒数第二句提到，富裕国家也可能存在粮食问题。但作者没有给出解决建议，故排除A)"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "第四段第一句提到，发达国家有时会向发展中国家提供有偿的食物和援助。并未提及富裕国家应该更慷慨，故排除B)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "文中并未提及世界经济机构应在对抗饥饿方面发挥作用，故排除D）"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "立春(Start of Spring)在中国农历中表示春天的开始。立春之后,白天变得更长,天气也愈发温暖,万物开始复苏,大地充满生机。人们常说“一年之计在于春”,农民在这个时节开始播种,为全年的丰收打下基础。中国人早在三千年前就已开始在立春这一天举行庆祝活动。数百年来,迎春一直是民间的重要习俗。在春暖花开的日子里，人们常常外出游玩，欣赏春天的美景。",
+    "referenceEn": "Start of Spring represents the beginning of spring in the Chinese lunar calendar. After Start of Spring, the days become longer, the weather gets warmer, everything begins to recover, and the earth is full of vitality. It is often said that \"The whole year's work depends on a good start in spring\" and farmers start planting seeds at this time to lay the foundation for a good harvest throughout the whole year. As early as 3,000 years ago, Chinese people have been holding celebrations on this day. Welcoming spring has been an important folk custom for hundreds of years. In the warm spring days with flowers blossoming, people often go for an outing and enjoy the beautiful scenery of spring.",
+    "keyPhrases": [
+      "预示，表明 indicate",
+      "播种，种植 sow",
+      "坚实的，牢固的 solid",
+      "追溯到 trace back",
+      "以.....为基础 on the basis of",
+      "在于,存在于 consist in",
+      "精力，元气 vigor"
+    ],
+    "analysis": "1.第一、二句介绍立春的意义以及立春后大自然的变化。第二句中，“立春之后”描述时间，可以用介词after来引导。“白天变得更长，：天气也愈发温暖，万物开始复苏，大地充满生机”中各句均含有主谓结构，可译为并列的多个小短句。2.第三句在翻译时，可结合被动语态，将“人们常说‘一年之计在于春”译为形式主语结构，其中it为形式主语，that引导主语从句；将“农民在这个时节开始播种”翻译为后半句的主句，“为全年的丰收打下基础”译作目的状语。3.第四句中，“早在三千年前”描述时间，可以用As early as 3，000years ago来表示，也可译为Since3,000years ago。根据本句的时态标志词“已”以及文段的现在时语境，可确定译文应使用现在完成进行时。4.第五句的时态标志词“数百年来”以及文段的现在时语境暗示译文应使用现在完成时。5.第六句句首的“在春暖花开的日子里”为时间状语，可译为In the warm spring days with flowers blossoming 或 In a bloomy spring days。“人们常常外出游玩，欣赏春天的美景”可处理为以“人们”为主语的，包含两个并列谓语动词的句子结构，用连词and连接。"
+  }
+}

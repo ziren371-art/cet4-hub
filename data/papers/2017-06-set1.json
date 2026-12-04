@@ -1,0 +1,1727 @@
+{
+  "id": "2017-06-set1",
+  "title": "2017年6月英语四级真题（第1套）",
+  "year": 2017,
+  "month": 6,
+  "set": 1,
+  "audioPath": "audio/2017-06-set1.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to write an advertisement on your campus website Directions: For this part, you are allowed 30 minutes to write an advertisement on your campus website to sell a computer you used at college. Your advertisement may include its brand, specifications/features, to sell a bicycle you used at college. Your advertisement may include its brand, features, condition and condition and price, and your contact information. You should write at least 120 words but no more than price, and your contact information. You should write at least 120 words but no more than 180 words. 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "A Second-hand Bicycle for Sale D This is a classic Forever mountain bicycle which accompanied me through my last year of college life and has to be sold as my graduation is approaching. ② Specially designed for people loving sports, the bicycle owns many wonderful features, such as strong frames and flexible brakes, ③ which makes it possible for its owner to ride fast and safely. Moreover, it can be folded, which means you can bring it into your dorm, not afraid of your bike being stolen. ④ In terms of its condition, despite a second-hand one, it is quite new and fully functioning because I bought it last year and cherished it very much. ③ The bike only asks for 400 yuan, almost half price of those sold on Taobao website, making it a real bargain. @ If you have interest about the bike, please contact me on 1888888.",
+    "sampleTranslation": "二手自行车待售",
+    "scoringPoints": [
+      "这是一篇应用文写作，广告题材有些出乎考生意料，但是无论怎么考，四级作文考试万变不离其宗，主要还",
+      "是考查考生的英语水平和语言组织运用能力。题目中明确告知了考生写作内容为“销售二手自行车”，因此，只",
+      "需要将题干规定的要点有序地组织起来就可以了。",
+      "写作提纲",
+      "rl.特征：专为运动爱好者设计（speciallydesigned forpeopleloving sports），",
+      "结实的车身和灵活的刹车器（strong frames and flexible brakes），可折叠"
+    ],
+    "usefulExpressions": [
+      "despite 表让步，使内容丰富真实。",
+      "accompany 陪伴",
+      "approach 接近,靠近",
+      "brake 刹车,车闸",
+      "in terms of 就.....来说;关于.....",
+      "bargain 便宜货",
+      "environmental friendly 环保型",
+      "folding bicycle 折叠式自行车",
+      "supplier 供货商",
+      "bicycle sharing system 公共自行车系统"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and questions will be spoken only once. After you hear questions, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              162.2
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "One of Google's self-driving cars crashed into a bus in California last month. There were no injuries. It is not the first time one of Google's famed self-driving cars has been involved in a crash, but it may be the first time it has caused one. On February 14th the self-driving car, traveling at 2 mph, pulled out in front of a public bus going 15 mph. The man in the Google vehicle reported that he assumed the bus would slow down to let the car out, and so he did not switch to the manual mode. In a statement, Google said, \"We clearly bear some responsibility, because if our car hadn't moved, there wouldn't have been a crash. That said, our test driver believed the bus was going to slow or stop to allow us to merge into the traffic, and that there would be sufficient space to do that. \" The company's self-driving cars have done well over a million miles across various states in the US, and until now have only reported minor accidents.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "According to Google, what was the cause of the accident?",
+                "options": {
+                  "A": "The self-driving system was faulty.",
+                  "B": "The car was moving at a fast speed.",
+                  "C": "The man in the car was absent-minded.",
+                  "D": "The test driver made a wrong judgment."
+                },
+                "answer": "D",
+                "analysis": "新闻中提到,谷歌表示，自动驾驶汽车在并道时,随车测试人员认为公交车会减速或停下,以便让自动驾驶汽车并入车流，因此测试人员并没有转换到人工驾驶模式。由此可知，测试人员判断失误是导致事故发生的原因,答案为D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻中提到,谷歌表示，自动驾驶汽车在并道时,随车测试人员认为公交车会减速或停下,以便让自动驾驶汽车并入车流，因此测试人员并没有转换到人工驾驶模式。由此可知，测试人员判断失误是导致事故发生的原因,答案为D）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "How have Google's self-driving cars performed so far?",
+                "options": {
+                  "A": "They have generally done quite well.",
+                  "B": "They have caused several severe crashes.",
+                  "C": "They have posed a threat to other drivers.",
+                  "D": "They have done better than conventional cars."
+                },
+                "answer": "A",
+                "analysis": "新闻末尾提到，自动驾驶汽车在美国各州超过100万英里的行驶里程中运行良好，目前也只是出现过小事故。由此可知，总体来说，自动驾驶汽车运行得比较好，答案为A）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻末尾提到，自动驾驶汽车在美国各州超过100万英里的行驶里程中运行良好，目前也只是出现过小事故。由此可知，总体来说，自动驾驶汽车运行得比较好，答案为A）。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              162.2,
+              286.6
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Thousands of bees left a town after landing on the back of a car when their queen got stuck in its boot. Tom Moses, who works at a nearby national park, noticed a \" brown patch\" on the back of the car after the owner parked it to do some shopping. When he looked closer, he realized it was a huge group of bees. Moses said, \"I've never seen that many bees in one spot. It was very unusual. They were very close together and there was a lot of noise and movement. It was interesting to see such a strange sight, but there that someone might do something stupid. \" Moses called two local bee specialists who helped remove the bees by attracting them into a box. Moses spent three hours looking after the bees and was stung five times. He bees are valuable and they should be looked after. \"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3,
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What do we learn about Tom Moses?",
+                "options": {
+                  "A": "He is a queen been specialist.",
+                  "B": "He works at a national park.",
+                  "C": "He removed the beyond from the boot.",
+                  "D": "He drove the bees away from his car."
+                },
+                "answer": "B",
+                "analysis": ")新闻中提到,Tom Moses 在附近的一个国家公园工作,故 答案为B）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：)新闻中提到,Tom Moses 在附近的一个国家公园工作,故 答案为B）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What do we know about the bees on the back of the car?",
+                "options": {
+                  "A": "They were making a lot of noise",
+                  "B": "They were looking after the queen",
+                  "C": "They were dancing in a unique way",
+                  "D": "They were looking for a new box to live in"
+                },
+                "answer": "A",
+                "analysis": "新闻中,Tom Moses 说他第一次看到这么多蜜蜂聚集在一个地方,它们挨得非常近，飞来飞去发出很多噪音。因此 答案为A）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻中,Tom Moses 说他第一次看到这么多蜜蜂聚集在一个地方,它们挨得非常近，飞来飞去发出很多噪音。因此 答案为A）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              286.6,
+              417.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A new species of snake has been discovered on a remote island in the Bahamas. Scientists identified 20 of the one-meter-long snakes during two trips to the Caribbean islands. The second trip was made in October last year. One of the creatures made a dramatic appearance by moving onto the head of the team leader as he slept. The snake has been named Silver Boa because it is metal-colored and the first specimen found was climbing a silver palm tree. The team was led by Dr. Graham Reynolds from Harvard University. The scientist confirmed the snake was a previously unknown species after conducting a genetic analysis of tissue samples. Commenting on the find, snake expert Robert Henderson, from the Milwaukee Museum of Natural History, said: \" wWorldwide, new species of frogs are being discovered and described quite regularly. New species of snakes, however, are much rarer. \"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What is the news report mainly about?",
+                "options": {
+                  "A": "The latest test on a rare animal species",
+                  "B": "The finding of two new species of frog",
+                  "C": "The second trip to a small remote island",
+                  "D": "The discovery of a new species of snake"
+                },
+                "answer": "D",
+                "analysis": "新闻开头提到,科学家在巴哈马群岛的一个偏远小岛上发现了蛇类新物种,之后报道了科学家对这一新物种的发现过程及研究。由此可知,新闻的主要内容是关于蛇类新物种的发现,答案为D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻开头提到,科学家在巴哈马群岛的一个偏远小岛上发现了蛇类新物种,之后报道了科学家对这一新物种的发现过程及研究。由此可知,新闻的主要内容是关于蛇类新物种的发现,答案为D）。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What do we learn about the scientific team leader?",
+                "options": {
+                  "A": "He fell from a tall palm tree by accident",
+                  "B": "A snake crawled onto his head in his sleep",
+                  "C": "He discovered a rare fog on a deserted",
+                  "D": "A poisonous snake attacked him on his field trip"
+                },
+                "answer": "B",
+                "analysis": "新闻中提到,科学家在两次加勒比群岛之旅中发现了20条新物种蛇,在他们的第二次旅途中，一条蛇戏剧性地出现了，它在队长睡觉时爬到了他的头上。因此 答案为B）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻中提到,科学家在两次加勒比群岛之旅中发现了20条新物种蛇,在他们的第二次旅途中，一条蛇戏剧性地出现了，它在队长睡觉时爬到了他的头上。因此 答案为B）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "How did the newly discovered creature get its name?",
+                "options": {
+                  "A": "From its origin",
+                  "B": "From its length",
+                  "C": "From its colour",
+                  "D": "From its genes"
+                },
+                "answer": "C",
+                "analysis": "新闻中提到,科学家把新物种的蛇命名为银蟒,主要是因为它的颜色类似金属,而且科学家发现第一条银蟒时，它正在一棵银色的棕榈树上往上爬。由此可知,科学家主要是根据颜色给这一新物种蛇命名的,答案为C）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻中提到,科学家把新物种的蛇命名为银蟒,主要是因为它的颜色类似金属,而且科学家发现第一条银蟒时，它正在一棵银色的棕榈树上往上爬。由此可知,科学家主要是根据颜色给这一新物种蛇命名的,答案为C）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              417.5,
+              627.2
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Did you enjoy your stay with us, Mr. Brown?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Yes, very much. I had a wonderful time here. Now I'm going to the airport. My flight leaves in less than two hours, so could you tell me what's the quickest way to get there?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Well, we can call a taxi for you. We also have a free airport shuttle service.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "That sounds great. But will the shuttle get me to the airport in time?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Yes, it should. The next shuttle leaves in 15 minutes, and it takes some 25 minutes to get to the airport.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Fantastic! I'll just wait in the lobby. Will you please let me know when it's leaving?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Of course, sir.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Now I would like to settle my mini-bar bill. How much is that?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Let's see. It comes to $37. 50. How would you like to pay for it?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I'll pay with my credit card. Thanks. But I'll need a receipt so I can charge it to my company.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9,
+                  10
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Absolutely! Here you are, sir. If you like, you can leave your bags with the porter and he can load them onto the shuttle for you when it arrives.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "That would be great. Thank you.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Would you like to leave a comment on our webpage when you have time?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Sure. I had a really good stay here and I'd like to recommend your hotel to my friends and colleagues.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "That's very kind of you. Thank you again for staying at Sheraton Hotel.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "Why does the man ask about the quickest way to the airport?",
+                "options": {
+                  "A": "The airport is a long way from the hotel",
+                  "B": "His flight is leaving in less than 2 hours",
+                  "C": "He has to check a lot of luggage",
+                  "D": "The security check takes time"
+                },
+                "answer": "B",
+                "analysis": "对话开头部分,男士说自己要去机场,因航班离起飞时间不足两小时,故而询问女士去机场的最快方法。因此 答案为B）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：对话开头部分,男士说自己要去机场,因航班离起飞时间不足两小时,故而询问女士去机场的最快方法。因此 答案为B）。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "How is the man going to pay his bill?",
+                "options": {
+                  "A": "In cash",
+                  "B": "By credit card",
+                  "C": "With his smart phone",
+                  "D": "With a traveler's check"
+                },
+                "answer": "B",
+                "analysis": "对话中女士询问男士如何支付酒吧账单,男士说用信用卡。因此 答案为B）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：对话中女士询问男士如何支付酒吧账单,男士说用信用卡。因此 答案为B）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "What did the man ask the woman to do?",
+                "options": {
+                  "A": "Look after his luggage",
+                  "B": "Find a porter for him",
+                  "C": "Give him a receipt",
+                  "D": "Confirm his flight"
+                },
+                "answer": "C",
+                "analysis": "男士说自己需要收据才能到公司报销。由此可知,男士需要女士出具收据,答案为C）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：男士说自己需要收据才能到公司报销。由此可知,男士需要女士出具收据,答案为C）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "What favor does the woman ask of the man?",
+                "options": {
+                  "A": "Posting a comment on the hotel's webpage",
+                  "B": "Staying in the same hotel next time he comes",
+                  "C": "Signing up for membership of Sheraton Hotel",
+                  "D": "Loading her luggage onto the airport shuttle"
+                },
+                "answer": "A",
+                "analysis": "对话结尾,女士给男士收据后,请男士方便时在酒店的网站上留言评论,这就是女士请男士帮的忙,因此 答案为A）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话结尾,女士给男士收据后,请男士方便时在酒店的网站上留言评论,这就是女士请男士帮的忙,因此 答案为A）。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              627.2,
+              817.9
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "You know, Ben's given up making those terrible faces he used to make. The other day, he came home from school almost in tears. His teacher said if he went on like that, his face would get stuck when the winds changed.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "And he believed her?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Yeah, he is only a little boy. Don't you remember all those things we used to believe when we were little? I remember my aunt Mary used to say if you swallow a cherry stone, a tree will grow out of your mouth. And I'm still terrified today, sort of subconsciously, you know, if I swallow one by mistake.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Yeah, I suppose you're right. The one that used to get me was that swans could break your leg with a blow of the wing.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "They can, can't they? I always thought they could.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "No, they are not that strong. But there is another one even more terrifying. That is if you put a postage stamp on upside down, you'll go to prison.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "No, never heard of that, but my grandmother was a terror for that kind of thing. For example, she would say you'll get a spot on your tongue if you tell a lie. If you eat stale bread, your hair will curl. And here is one more. We went on a camping trip once in Italy and my wife spent the whole time worrying about bats getting into her hair. She said her grandmother reckoned you had to shave your head to get it out. My wife was really terrified.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Silly, isn't it? But that's how some parents try to keep their kids from doing the wrong thing or getting into trouble.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "What does the man say about Ben?",
+                "options": {
+                  "A": "He becomes tearful in wind",
+                  "B": "He is the only boy in his family",
+                  "C": "He is his teacher's favorite student",
+                  "D": "He has stopped making terrible faces"
+                },
+                "answer": "D",
+                "analysis": "对话开头,男士说Ben一改过去的做法,不再做吓人的鬼脸了。因此 答案为D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：对话开头,男士说Ben一改过去的做法,不再做吓人的鬼脸了。因此 答案为D）。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What did aunt Mary use to do when the man was a child?",
+                "options": {
+                  "A": "Warn him of danger by making up a story",
+                  "B": "Give him some cherry stones to play with",
+                  "C": "Do something funny to amuse him",
+                  "D": "Tell him to play in her backyard"
+                },
+                "answer": "A",
+                "analysis": "对话中男士说,Mary阿姨过去常说如果误吞了樱桃核,樱桃树就会从嘴里长出来。结合Ben的经历可知,Mary阿姨说此话的目的是警告男士吃樱桃核会有危险,答案为A）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话中男士说,Mary阿姨过去常说如果误吞了樱桃核,樱桃树就会从嘴里长出来。结合Ben的经历可知,Mary阿姨说此话的目的是警告男士吃樱桃核会有危险,答案为A）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "what does the woman believe swans could do?",
+                "options": {
+                  "A": "They could knock pp unconscious",
+                  "B": "They could fly against a strong wind",
+                  "C": "They could sometimes terrify adults",
+                  "D": "They could break people's legs"
+                },
+                "answer": "D",
+                "analysis": "对话中女士提到了自己被大人吓住的经历,第一个就是天鹅挥动翅膀的时候会把人的腿打断。因此 答案为D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：对话中女士提到了自己被大人吓住的经历,第一个就是天鹅挥动翅膀的时候会把人的腿打断。因此 答案为D）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What did the grandmother of the man's wife say?",
+                "options": {
+                  "A": "One would have curly hair if they ate too much stale bread",
+                  "B": "One would go to prison if they put a stamp on upside down",
+                  "C": "One would have to shave their head to remove a bat in their hair",
+                  "D": "One would get a spot on their tongues if they told a lie deliberately"
+                },
+                "answer": "C",
+                "analysis": "对话末尾,男士说他妻子的祖母说如果蝙蝠钻进头发里，就只能剃光头把它弄出来,这令妻子很害怕。因此 答案为C）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话末尾,男士说他妻子的祖母说如果蝙蝠钻进头发里，就只能剃光头把它弄出来,这令妻子很害怕。因此 答案为C）。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              817.9,
+              1020.7
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "If I could go back in history and live when I liked, I wouldn't go back very far. In fact, I'd like to relive a period I've already livedthe 1960s. I was in my twenties and everything was being renewed. People were coming out of a formal and almost Victorian attitude, and you really felt anything was possible. Meeting people was the thing, and you went to coffee bars where you met friends and spent the evening. The cinema, the theater...all that was very exciting with new things coming out. In fact, we seemed to be out all the time. I don't really remember working-of course I was a student-or sitting around at home very out to eat. We were beginning to be adventurous about food, but we were more interested in meeting people than in eating or drinking. And dress, yes, that was the revolution. I mean girls went around in really short skirts and wore flowers in their hair. And men were in jeans, and could wear their hair long too. It was a wonderful period. It was like living in an age you could never have imagined, and that never has come back. like doing.",
+                "zh": "已未听先知预览三道题各选项，第16题选项均为描述过去的句子，考查人们过去的经历；第17题各选项均为动名词短语,强调动作,考查人们的行为；第18题描述了He的兴趣、能力、身份等信息，考查某男士的相关细节。",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "Why does the speaker say he would like to relive the 1960s?",
+                "options": {
+                  "A": "Everything seemed to be changing.",
+                  "B": "People were formal and disciplined.",
+                  "C": "People were excited to go travelling overseas.",
+                  "D": "Things from the Victorian era came back alive."
+                },
+                "answer": "A",
+                "analysis": "讲话者说如果能回到从前他喜欢的时间,他想重温20世纪60年代,那时候他20来岁，一切都在复兴，复兴表明充满了变化，因此 答案为A）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：讲话者说如果能回到从前他喜欢的时间,他想重温20世纪60年代,那时候他20来岁，一切都在复兴，复兴表明充满了变化，因此 答案为A）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What does the speaker say was the most popular thing to do at that time?",
+                "options": {
+                  "A": "Watching TV at home.",
+                  "B": "Meeting people.",
+                  "C": "Drinking coffee.",
+                  "D": "Trying new foods."
+                },
+                "answer": "B",
+                "analysis": "）讲话者提到晚上去咖啡厅和朋友见面是最流行的事。短文中的“was the thing”是口语表达，意思是“很火,很流行”,因此 答案为B）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：）讲话者提到晚上去咖啡厅和朋友见面是最流行的事。短文中的“was the thing”是口语表达，意思是“很火,很流行”,因此 答案为B）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What do we learn about the speaker?",
+                "options": {
+                  "A": "He was interested in stylish dresses.",
+                  "B": "He was able to take a lot of money.",
+                  "C": "He was a young student in the 1960s.",
+                  "D": "He was a man full of imagination."
+                },
+                "answer": "C",
+                "analysis": "为 C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：为 C)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1020.7,
+              1199.2
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Dogs, man's best friends, have a clear strategy for dealing with angry owners-they look away. an attempt to calm humans down. This behavior may have evolved as dogs gradually learned they could benefit from avoiding conflicts with humans. To conduct the tests, the University of Helsinki researchers trained 31 dogs to rest in front of a video screen. Facial photos of dogs and humans were displayed on the screen for 1. 5 seconds. They showed threatening, pleasant and neutral expressions. Nearby cameras tracked the dogs' eye movements. Dogs in the study looked most at the eyes of humans and other dogs to sense their emotions. When dogs looked at the expressions of angry dogs, their eyes rested more on the mouth, perhaps to interpret the threatening expressions. And when looking at angry humans, they tended to turn peace, according to researcher Sanni Somppi. Avoiding conflicts may have helped dogs develop better bonds with humans. The researchers also note that dogs scan faces as a whole to sense how people are feeling, instead of focusing on a given feature. They suggest this indicates that dogs aren't sensing emotions from a single feature, but piecing together information from all facial features just as humans do.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19,
+                  20,
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "",
+                "options": {
+                  "A": "They avoid looking at them.",
+                  "B": "They run away immediately.",
+                  "C": "They show anger on their faces.",
+                  "D": "They make threatening sounds."
+                },
+                "answer": "",
+                "analysis": "",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "正确答案为 。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What does a dog do when it sees the expressions of angry dogs?",
+                "options": {
+                  "A": "It turns to its owner for help.",
+                  "B": "It turns away to avoid conflict.",
+                  "C": "It looks away and gets angry too.",
+                  "D": "It focuses its eyes on their mouths."
+                },
+                "answer": "D",
+                "analysis": "赫尔辛基大学的研究者们训练了31只狗用于实验,观察它们见到威胁、高兴或中性表情时的反应。实验表明,看到狗生气的表情时，它们的目光会更多地落在对方的嘴巴上。因此 答案为D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：赫尔辛基大学的研究者们训练了31只狗用于实验,观察它们见到威胁、高兴或中性表情时的反应。实验表明,看到狗生气的表情时，它们的目光会更多地落在对方的嘴巴上。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "How does a dog sense people's feelings?",
+                "options": {
+                  "A": "By observing their facial features carefully.",
+                  "B": "By focusing on a particular body movement.",
+                  "C": "By taking in their facial expressions as a whole.",
+                  "D": "By interpreting different emotions in different ways."
+                },
+                "answer": "C",
+                "analysis": "短文末尾提到,研究者们说,狗通过整体地看人脸的表情来判断人的情绪,而不是只聚焦在人类所表现出来的某一表情特征。这表明狗不是通过某一个表情特征而是像人类一样收集多种面部表情特征来判断人们的情绪的。因此 答案为C）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文末尾提到,研究者们说,狗通过整体地看人脸的表情来判断人的情绪,而不是只聚焦在人类所表现出来的某一表情特征。这表明狗不是通过某一个表情特征而是像人类一样收集多种面部表情特征来判断人们的情绪的。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1199.2,
+              1397.0
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Winter in many places is very cold. There is lots of snow around and the ground freezes, which can make life difficult for animals. People in cold places live in warm houses and have learned to adapt. What do animals do? There are three main ways that animals survive the cold in winter: sleep, adapt or migrate. Some animals such as bears, frogs and snakes, sleep all winter. They sleep very deeply, and need little or no food. While sleeping, their body temperature drops and their heart beat slows down. To prepare for this before winter, these animals eat extra food to become fat which gives them the energy they need while they sleep.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Other animals adapt, for example by staying active in winter. It is often hard for them to find food, so some animals such as mice collect extra food before winter and hide it. When winter comes, they return to the hiding places to eat the food. Some animals grow thicker fur, or live in tree holes or underground to stay warm.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  24
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Some birds migrate by flying to a warmer place for the winter, where they can find more food. Some fly very long distances, including one kind of bird that flies from the remote north of the world all the way to the distant south. Some birds fly in groups for safety, while others fly alone.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What does the speaker say about animals in winter?",
+                "options": {
+                  "A": "They have to look for food and shelter underground.",
+                  "B": "They take little notice of the changes in temperature.",
+                  "C": "They resort to different means to survive the bitter cold.",
+                  "D": "They have difficulty adapting to the changed environment."
+                },
+                "answer": "C",
+                "analysis": "短文中提到动物有三种方式度过寒冷的冬天,分别是冬眠、适应环境和迁徙。这说明动物在冬季会寻求不同的方法来应对寒冷，答案为C）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文中提到动物有三种方式度过寒冷的冬天,分别是冬眠、适应环境和迁徙。这说明动物在冬季会寻求不同的方法来应对寒冷，答案为C）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What do we learn about animals that sleep through winter?",
+                "options": {
+                  "A": "They have their weight reduced to minimum.",
+                  "B": "They consume energy stored before the long sleep.",
+                  "C": "They can maintain their heart beat at the normal rate.",
+                  "D": "They can keep their body temperature warm and stable."
+                },
+                "answer": "B",
+                "analysis": "短文中提到,在冬天来临之前,选择冬眠的动物会多吃食物以变胖,这样可以提供它们在冬眠的时候所需要的能量。由此可知，冬眠的动物在冬眠时消耗的是冬眠前储存的能量，答案为B）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文中提到,在冬天来临之前,选择冬眠的动物会多吃食物以变胖,这样可以提供它们在冬眠的时候所需要的能量。由此可知，冬眠的动物在冬眠时消耗的是冬眠前储存的能量，答案为B）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "How do animals like mice adapt to the severe winter?",
+                "options": {
+                  "A": "By staying in hiding places and eating very little.",
+                  "B": "By seeking food and shelter in people's houses.",
+                  "C": "By growing thicker hair to stay warm.",
+                  "D": "By storing enough food beforehand."
+                },
+                "answer": "D",
+                "analysis": "短文中提到,像老鼠这样适应环境的动物在冬天到来之前会收集更多的食物并把食物储藏起来；冬天到来后，它们再去藏匿地点吃这些食物。即老鼠通过提前储备足够的食物来过冬,答案为D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文中提到,像老鼠这样适应环境的动物在冬天到来之前会收集更多的食物并把食物储藏起来；冬天到来后，它们再去藏匿地点吃这些食物。即老鼠通过提前储备足够的食物来过冬,答案为D）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "Why do some birds fly in groups for migrating according to the speaker?",
+                "options": {
+                  "A": "To stay safe.",
+                  "B": "To save energy.",
+                  "C": "To keep company.",
+                  "D": "To protect the young."
+                },
+                "answer": "A",
+                "analysis": "）短文结尾处提到,有些鸟考虑到安全因素会成群结队地迁徙。因此 答案为A）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：）短文结尾处提到,有些鸟考虑到安全因素会成群结队地迁徙。因此 答案为A）。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices, Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "The method for making beer has changed over time. Hops (啤酒花)，for example, which give many a modem beer its bitter flavor, are a {{26}} recent addition to the beverage. This was first mentioned in reference to brewing in the ninth century. Now, researchers have found a {{27}} ingredient in residue (残留物） from 5,000-year-old beer brewing equipment. While digging two pits at a site in the central plains of China, scientists discovered fragments from pots and vessels. The different shapes of the containers {{28}} they were used to brew, filter, and store beer. They may be ancient \"beer-making tools,\" and the earliest ( {{29}} evidence of beer brewing in China, the researchers reported in the Proceedings of the National Academy of Sciences. To {{30}} that theory, the team examined the yellowish, dried {{31}} inside the vessels. The majority of the grains, about 80%, were from cereal crops like barley (大麦), and about 10% were bits of roots, {{32}} lily, which would have made the beer sweeter, the scientists say. Barley was an unexpected find: the crop was domesticated in Western Eurasia and didn't become a {{33}} food in central China until about 2,000 years ago, according to the researchers. Based on that timing, they indicate barley may have {{34}} in the region not as food, but as {{35}} material for beer brewing.",
+      "passageZh": "制造啤酒的方法随时间的流逝而改变。例如啤酒花，这种给许多现代啤酒增添了一丝苦味的东西，其实是在相当近的时间才加到这种饮品中去的。九世纪关于酿造的参考材料中首次提到这一点。今天，研究人员在有着5000年历史的啤酒酿造设备的残留物中发现了一种惊人的成分。在挖掘位于中国中原地带的两处遗址坑时，科学家们发现了一些罐子和其他容器的碎片。这些容器的不同形状表明它们是用来酿造、过滤和储存啤酒的。它们或许是古代的“制酒工具”，是中国啤酒酿制的最早的直接证据，研究者们在《美其中约80%的谷物来自谷类作物例如大麦，另有约10%为小块的根茎，包括百合的根茎，科学家们说，这会让啤酒带有甜味。大麦是个出乎意料的发现：据研究人员所述，这种作物在西欧亚大陆被培育出来，大约2000年前才成为中国中部地区的主要粮食。据时间估算，他们认为大麦在最初抵达该地区时并非当作食物，而是用作啤酒酿制的原材料。名‧词：J）remains 残留物,遗址；K）resources 资源动词：A）arrived 到达；B）consuming 消费,消耗；E）including 包括；F）inform 通知,告知；H）reached 达\n\n到；M）suggest 表明,暗示；O）test 证实,测试形容词：C）direct 直接的；G）raw 生的,未经加工的；L）staple 主要的,基本的；N）surprising 令人惊呀的副词：D）exclusively 专门地，排外地；I）relatively相对地，相当地",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "arrived",
+          "pos": "v.",
+          "meaning": "到达；成功；达成；出生"
+        },
+        {
+          "letter": "B",
+          "word": "consuming",
+          "pos": "v.",
+          "meaning": "消耗，消费；使…着迷；挥霍；vi. 耗尽，毁灭；耗尽生命"
+        },
+        {
+          "letter": "C",
+          "word": "direct",
+          "pos": "adj.",
+          "meaning": "直接的；直系的；亲身的；恰好的；vt. 管理；指挥；导演；指向；vi. 指导；指挥；adv. 直接地；正好；按直系关系"
+        },
+        {
+          "letter": "D",
+          "word": "exclusively",
+          "pos": "adv.",
+          "meaning": "唯一地，专有地，排外地；作为唯一的（消息）来源"
+        },
+        {
+          "letter": "E",
+          "word": "including",
+          "pos": "v.",
+          "meaning": "包含，包括"
+        },
+        {
+          "letter": "F",
+          "word": "inform",
+          "pos": "v.",
+          "meaning": "通知；告诉；报告；vi. 告发；告密"
+        },
+        {
+          "letter": "G",
+          "word": "raw",
+          "pos": "adj.",
+          "meaning": "生的；未加工的；阴冷的；刺痛的；擦掉皮的；无经验的；（在艺术等方面）不成熟的；n. 擦伤处；vt. 擦伤"
+        },
+        {
+          "letter": "H",
+          "word": "reached",
+          "pos": "v.",
+          "meaning": "达到；延伸；伸出手；传开；vt. 达到；影响；抵达；伸出；n. 范围；延伸；河段；横风行驶"
+        },
+        {
+          "letter": "I",
+          "word": "relatively",
+          "pos": "adv.",
+          "meaning": "相当地；相对地，比较地"
+        },
+        {
+          "letter": "J",
+          "word": "remains",
+          "pos": "n.",
+          "meaning": "残余物，剩饭菜；古迹，遗迹；遗骸；v. 保持（remain 的第三人称单数）"
+        },
+        {
+          "letter": "K",
+          "word": "resources",
+          "pos": "n.",
+          "meaning": "资源，财力；办法；智谋；vi. 向...提供资金"
+        },
+        {
+          "letter": "L",
+          "word": "staple",
+          "pos": "",
+          "meaning": ""
+        },
+        {
+          "letter": "M",
+          "word": "suggest",
+          "pos": "v.",
+          "meaning": "提议，建议；启发；使人想起；显示；暗示"
+        },
+        {
+          "letter": "N",
+          "word": "surprising",
+          "pos": "adj.",
+          "meaning": "令人惊讶的；意外的；v. 使惊奇；意外发现（surprise的ing形式）"
+        },
+        {
+          "letter": "O",
+          "word": "test",
+          "pos": "n.",
+          "meaning": "测验，考查；测试；检验；化验；v. 测验；化验，检查；试验，测试；考验"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "I",
+          "analysis": "I) relatively。详解）副词辨析题。空格前面是不定冠词a,后面为形容词 recent,因此空格处需要填入副词，以修饰其后的形容词。前一句中提到啤酒花给现代啤酒增添了一丝苦味，后面说这一点在九世纪关于酿造的参考材料中被首次提到，由此推出啤酒花的出现年代并不久远，而是相当近的，因此I）relatively“相对地，相当地”符合句意。在备选副词中，exclusively“专门地，排外地”与此处要表达的“相当地”意思不符合,可以排除。",
+          "analysisStructured": {
+            "conclusion": "选 I (relatively · adv. 相当地；相对地，比较地)：I) relatively。详解）副词辨析题。",
+            "locate": "第 26 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 relatively）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "N",
+          "analysis": "N) surprising。详解）形容词辨析题。空格前面有不定冠词a,后面是名词ingredient成分”,因此空格处需填入形容词来修饰后面的名词。句中提到，研究人员在5000年前的啤酒酿造设备的残留物中发现了这一成分,说明该成分还是很令人吃惊的，因此N）surprising符合句意。在备选形容词中，direct和raw不能与ingredient 搭配使用,而 staple与句意不符,故均排除。",
+          "analysisStructured": {
+            "conclusion": "选 N (surprising · adj. 令人惊讶的；意外的；v. 使惊奇；意外发现（surprise的ing形式）)：N) surprising。详解）形容词辨析题。",
+            "locate": "第 27 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：a / an + 形容词 + [单数名词]（缺中心名词作宾语）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "M",
+          "analysis": "M）suggest。详解）动词辨析题。空格前面是名词短语different shapes of the containers“容器的不同形状”,空格后面是一个完整的从句they were used to...，由此推出空格处应填入动词作整个句子的谓语。空格前面提到“容器的不同形状”,后面提到“它们是被用来酿造、过滤和储存啤酒的”，由此推出 M）suggest“表明,暗示”符合句意，即“不同的形状表明它们有各自的用途”。在备选动词中,consuming 和including为动名词形式，均不能作谓语，可以排除；其他动词arrived、inform、reached、test均与句意不符，可以排除。",
+          "analysisStructured": {
+            "conclusion": "选 M (suggest · v. 提议，建议；启发；使人想起；显示；暗示)：M）suggest。详解）动词辨析题。",
+            "locate": "第 28 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词原形/谓语]（从句缺真正能做谓语的动词，不能填 -ing）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "C",
+          "analysis": "C）direct。详解形容词辨析题。空格前为形容词最高级,空格后为名词,由此推断仍需填入形容词，与前面的the earliest一起修饰evidence。空格所在句意为“这些容器可能就是古代的酿酒工具，这也成为中国古代酿酒最早的证据”。根据句意可知,容器也是非常直接的证据，故C）direct“直接的”为答案。备选项中其他的形容词 raw，surprising 和 staple 无法与 evidence 搭配,均排除。",
+          "analysisStructured": {
+            "conclusion": "选 C (direct · adj. 直接的；直系的；亲身的；恰好的；vt. 管理；指挥；导演；指向；vi. 指导；指挥；adv. 直接地；正好；按直系关系)：C）direct。详解形容词辨析题。",
+            "locate": "第 29 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：the most + [形容词] + 名词（最高级用来修饰后面的名词）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "O",
+          "analysis": "0) test。 ○详解）动词辨析题。空格前面有不定式符号 to,后面是名词短语 that theory,由此可知空格处应填入动词原形。上文中提到了考古研究人员的一些发现，下文中提到团队又对某些物质进行了检验，由此推出研究人员应该是想通过检验来证实这些理论，故O）test“证实，测试”符合句意。在备选动词中，inform也是动词原形，但用在此处与句意不符,故排除。",
+          "analysisStructured": {
+            "conclusion": "选 O (test · n. 测验，考查；测试；检验；化验；v. 测验；化验，检查；试验，测试；考验)：0) test。○详解）动词辨析题。",
+            "locate": "第 30 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：decide to + [动词原形]（看到不定式 to，后面直接填动词原形）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "J",
+          "analysis": "J) remains。详解）名词辨析题。空格前有形容词 yellowish 和 dried,其后是介词短语 inside the vessels，由此推出空格处应填入名词作宾语。该句提到这是容器中一种黄色、干燥的物质，再结合备选项可知,J）remains“残留物，遗址”符合句意。而K）resources“资源”与句意不符，可以排除。",
+          "analysisStructured": {
+            "conclusion": "选 J (remains · n. 残余物，剩饭菜；古迹，遗迹；遗骸；v. 保持（remain 的第三人称单数）)：J) remains。详解）名词辨析题。",
+            "locate": "第 31 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：形容词 + [名词]（形容词后面缺被修饰的名词）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "E",
+          "analysis": "E) including。（详解)动词辨析题。空格所在句位于由 and 连接的并列句中,且其前为名词 roots,其后为名词lily，故此处只能填入动词的现在分词或过去分词形式表示从属关系。句子表达的意思是“约80%为谷物,约10%为植物的根茎”。而“百合”恰好属于根茎类植物，由此推出E）including“包含”符合句意。备选项中的arrived、consuming 和reached均与句意不符,可以排除。",
+          "analysisStructured": {
+            "conclusion": "选 E (including · v. 包含，包括)：E) including。（详解)动词辨析题。",
+            "locate": "第 32 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 including）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "L",
+          "analysis": "L）staple。详解）形容词辨析题。空格前面有不定冠词 a,后面为名词 food,因此空格处应填入形容词,用于修饰其后的名词food。空格前提到这种农作物是在西欧亚大陆被培育出来的，由此推出并非是当时中国中原地区的主要食物来源,故L）staple“主要的,基本的”符合句意。备选项中的形容词raw虽可与food搭配,但与句意不符,可以排除。",
+          "analysisStructured": {
+            "conclusion": "选 L (staple ·  )：L）staple。详解）形容词辨析题。",
+            "locate": "第 33 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：a / an + 形容词 + [单数名词]（缺中心名词作宾语）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "A",
+          "analysis": "A) arrived。详解）动词辨析题。空格处于indicate 后的宾语从句中,其前面为助动词have,其后为介词短语in the region，由此推出应填入动词的过去分词作从句的谓语。备选项中动词的过去分词只有arrived 和reached,而reached不能与后面的介词in搭配,因此A）arrived为答案。",
+          "analysisStructured": {
+            "conclusion": "选 A (arrived · v. 到达；成功；达成；出生)：A) arrived。详解）动词辨析题。",
+            "locate": "第 34 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 arrived）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "G",
+          "analysis": "G) raw。( 详解)形容词辨析题。空格前面有介词 as,后面有不可数名词 material,由此推出应填入形容词修饰后面的名词material。句中提到大麦最初传入这一地区并不是作为食物，而是作为酿酒的材料,raw material为固定搭配,意为“原材料”，故G）raw“生的，未经加工的”为答案。",
+          "analysisStructured": {
+            "conclusion": "选 G (raw · adj. 生的；未加工的；阴冷的；刺痛的；擦掉皮的；无经验的；（在艺术等方面）不成熟的；n. 擦伤处；vt. 擦伤)：G) raw。( 详解)形容词辨析题。",
+            "locate": "第 35 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 raw）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "The Blessing and Curse of the People Who Never Forget A handful of people can recall almost every day of their lives in enormous detail—and after years of research, neuroscientists (神经科学专家) are finally beginning to understand how they do it.",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "For most of us, memory is a mess of blurred and faded pictures of our lives. As much as we would like to cling on to our past, even the saddest moments can be washed away with time.",
+          "zh": "对于大多数人而言,记忆就像一本逐渐模糊、褪色的人生画册。无论我们多想要抓住过去，即使最痛苦的时刻也会随着时间消逝。"
+        },
+        {
+          "label": "B",
+          "en": "Ask Nima Veiseh what he was doing for any day in the past 15 years, however, and he will give you the details of the weather, what he was wearing, or even what side of the train he was sitting on his journey to work. \"My memory is like a library of video tapes, walk-throughs of every day of my life from waking to sleeping,\" he explains.",
+          "zh": "但是，如果你问妮玛·维瑟过去15年中任意一天在做什么，他会告诉你从当时的天气状况到他的衣着，眼醒来到入睡的每一天，”他解释道。"
+        },
+        {
+          "label": "C",
+          "en": "Veiseh can even put a date on when those tapes started recording: 15 December 2000, when he met his first girlfriend at his best friend's 16th birthday party. He had always had a good memory, but the thrill of young love seems to have shifted a gear in his mind: from now on, he would start recording his whole life in detail. \"I could tell you everything about every day after that.\"",
+          "zh": "维瑟甚至能说出这些“录像带”开始录像的时间:2000年12月15日。那天他在最好朋友的16岁关。从那以后,他开始能记录一生中的每个细节。“我能告诉你从那以后每天发生的所有事。”"
+        },
+        {
+          "label": "D",
+          "en": "Needless to say, people like Veiseh are of great interest to neuroscientists hoping to understand the way the brain records our lives. A couple of recent papers have finally opened a window on these people's extraordinary minds. And such research might even suggest ways for us all to relive our past with greater clarity.",
+          "zh": "册庸多言，神经科学专家对维瑟这样的人抱有极大的兴趣，因为他们想了解大脑是如何记录人类生活的。最近一些学术论文终于揭开了这些人非凡记忆力的冰山一角。这些研究甚至可能指引我们找到更加清晰地重现我们过去生活的方法。"
+        },
+        {
+          "label": "E",
+          "en": "\"Highly superior autobiographical memory\" （or HSAM for short) first came to light in the early 2000s, with a young woman named Jill Price. Emailing the neuroscientist and memory researcher Jim McGaugh one day, she claimed that she could recall every day of her life since the age of 12. Could he help explain her experiences?",
+          "zh": "这种“超级自传体记忆”（简称HSAM）首次进入公众视野是在21世纪初。一天，一位名叫吉尔·普莱斯的年轻女士给神经科学专家兼记忆研究员吉姆·麦克高夫发邮件，声称她能记起12岁以来每一天的生活。麦克高夫能否帮助解释她的经历呢？"
+        },
+        {
+          "label": "F",
+          "en": "McGaugh invited her to his lab, and began to test her: he would give her a date and ask her to tell him about the world events on that day. True to her word, she was correct almost every time.",
+          "zh": "麦克高夫邀请她来他的实验室，并开始对她进行测试：他给出一个日期，让她说出那天发生的世界大事。结果不悖其言,她几乎每次都能回答正确。"
+        },
+        {
+          "label": "G",
+          "en": "It didn't take long for magazines and documentary film-makers to come to understand her \"total recall\"， and thank to the subsequent media interest, a few dozen other subjects (including Veiseh) have since come forward and contacted the team at the University of California, Irvine.",
+          "zh": "没过多久，杂志和纪录片导演便来了解她的“全面回忆”。得益于这些媒体后续的兴趣，几十个其他的受试者（包括维瑟）自告奋勇与加利福尼亚大学欧文分校的研究团队取得了联系。"
+        },
+        {
+          "label": "H",
+          "en": "Interestingly, their memories are highly self-centred: although they can remember \"autobiographical\" life events in extraordinary detail, they seem to be no better than average at recalling impersonal information, such as random (任意选取的）lists of words. Nor are they necessarily better at remembering a round of drinks, say. And although their memories are vast, they are still likely to suffer from \"false memories\". Clearly, there is no such thing as a \"perfect\" memory—their extraordinary minds are still using the same flawed tools that the rest of us rely on. The question is, how?",
+          "zh": "有趣的是，他们的记忆是高度自我中心化的：尽管他们能够非常详细地记住“自传式”生活事件，但料的顺序。尽管这些人的记忆力非常强大，他们仍然很可能会承受“虚假记忆”之苦。很明显，世界上不存在什么“完美无瑕”的记忆——他们产生非凡记忆力的工具和我们普通人所依赖的是一样有瑕疵的。问题在于，怎么会这样？"
+        },
+        {
+          "label": "I",
+          "en": "Lawrence Patihis at the University of Southern Mississippi recently studied around 20 people with HSAM and found that they scored particularly high on two measures: fantasy proneness (倾向)and absorption. Fantasy proneness could be considered a tendency to imagine and daydream, whereas absorption is the tendency to allow your mind to become fully absorbed in an activity to pay complete attention to the sensations (感受)and the experiences. \"I'm extremely sensitive to sounds, smells and visual detail,\" explains Nicole Donohue, who has taken part in many of these studies. \"I definitely feel things more strongly than the average person.\"",
+          "zh": "南密西西比大学的劳伦斯·帕特西斯近来研究了约20位拥有HSAM者,发现他们在幻想倾向和专注力两方面得分特别高。幻想倾向可以理解为想象和做白日梦的倾向,而专注力则是使自己的思维全神贯注于某种活动（对感受和经历投入全部的关注）的倾向。“我对声音、气味和视觉信息非常敏感，”尼古拉·唐纳休解释道，他参加了不少这样的研究，“我对事物的感知的确比常人更强烈。”"
+        },
+        {
+          "label": "J",
+          "en": "The absorption helps them to establish strong foundations for recollection, says Patihis, and the fantasy proneness means that they revisit those memories again and again in the coming weeks and months. Each time this initial memory trace is \"replayed\", it becomes even stronger. In some ways, you probably go through that process after a big event like your wedding day, but the difference is that thanks to their other psychological tendencies, the HSAM subjects are doing it day in, day out, for the whole of their lives.",
+          "zh": "专注力帮助他们筑建起记忆的牢固基础，帕特西斯说，幻想倾向则意味着他们在接下来的几周或几个月反复重现这些记忆。初次记忆轨迹每被“重播”一次，记忆就变得越来越强大。某种程度上，在某件大事，比如你的婚礼过后，你也可能会经历这种“重播”过程——但不同的是，拥有HSAM者会在一生中的每一天都进行“重播”，这是他们的其他心理倾向造成的。"
+        },
+        {
+          "label": "K",
+          "en": "Not everyone with a tendency to fantasise will develop HSAM, though, so Patihis suggests that something must have caused them to think so much about their past. \"Maybe some experience in their childhood meant that they became obsessed (着迷）with calendars and what happened to them,\" says Patihis.",
+          "zh": "但是,不是每一个有幻想倾向的人都能发展出“超级自传体记忆”,所以帕特西斯认为一定存在某些东西触发他们不停回忆过去。“也许他们童年时代的某种经历使得他们着迷于日历和发生过的事情，”帕特西斯说。"
+        },
+        {
+          "label": "L",
+          "en": "The people with HSAM I've interviewed would certainly agree that it can be a mixed blessing. On the plus side, it allows you to relive the most transformative and enriching experiences. Veiseh, for instance, travelled a lot in his youth. In his spare time, he visited the local art galleries, and the paintings are now lodged deep in his autobiographical memories.",
+          "zh": "我所采访的拥有HSAM者肯定都会赞同这种能力福祸相依。好的方面是它可以使人重温最改变人生、最丰富的经历。比如维瑟,他年轻的时候去过很多地方。他一有空就去参观当地美术馆，而那些画作现在深深扎根于他自传式记忆中。"
+        },
+        {
+          "label": "M",
+          "en": "\"Imagine being able to remember every painting, on every wall, in every gallery space, between nearly 40 countries，\" he says. \"That's a big education in art by itself.\" With this comprehensive knowledge of the history of art, he has since become a professional painter.",
+          "zh": "“想象一下能够记起近40个国家的每一个美术馆中每一面墙上的每一幅画，”他说。“这本身就是宏大的艺术教育。”凭借着对艺术史的渊博学识,他成为一名专业画家。"
+        },
+        {
+          "label": "N",
+          "en": "Donohue, now a history teacher, agrees that it helped during certain parts of her education. \"I can definitely remember what I learned on certain days at school. I could imagine what the teacher was saying or what it looked like in the book.\"",
+          "zh": "唐纳休现在是一名历史教师,她同意HSAM对她教育的特定方面有帮助：“我能清楚记得某天在学校学到的东西。我能想象老师在说什么，以及书本上看起来是什么样。"
+        },
+        {
+          "label": "O",
+          "en": "Not everyone with HSAM has experienced these benefits, however. Viewing the past in high definition can make it very difficult to get over pain and regret. \"It can be very hard to forget embarrassing moments,\" says Donohue. \"You feel the same emotions—it is just as raw, just as fresh... You can't turn off that stream of memories, no matter how hard you try.\" Veiseh agrees. \"It is like having these open wounds—they are just a part of you,\" he says.",
+          "zh": "但不是每一个拥有HSAM的人都能体会这些好处。对过去记得太清楚则很难从痛苦和遗憾中解脱出来。“很难忘记那些尴尬的瞬间，”唐纳休说，“你会体会那些一样鲜活的情绪····无论多么努力去尝试，你"
+        },
+        {
+          "label": "P",
+          "en": "This means they often have to make a special effort to lay the past to rest. Bill, for instance, often gets painful \"flashbacks\"，in which unwanted memories intrude into his consciousness, but overall he has chosen to see it as the best way of avoiding repeating the same mistakes. \"Some people are absorbed in the past but not open to new memories, but that's not the case for me. I look forward to each day and experiencing something new.\"",
+          "zh": "这意味着他们常常不得不付出额外的努力来放下过去。例如：比尔就常常遭遇痛苦的“闪回”，不想要的回忆入侵他的意识，不过总体上他选择视其为避免犯同样错误的最佳方法。“有些人沉浸于过去而不愿意开启新的记忆，但我不会这样，我期盼每一天，期盼体验新鲜事物。”目详解详析"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "People with HSAM have the same memory as ordinary people when it comes to impersonal information.",
+          "answer": "H",
+          "evidenceQuote": "Interestingly, their memories are highly self-centred: although they can remember \"autobiographical\" life events in extraordinary detail, they seem to be no better than average at recalling impersonal information, such as random (任意选取的）lists of words.",
+          "analysis": "译文涉及非个人信息时，拥有HSAM 者和普通人记忆水平相同。定位由题干中的 memory 和impersonal information定位到原文画线处。H) Interestingly their memories are highly self-centred: although recalling impersonal information，such as random （任意选取详解）定位句说明了拥有HSAM者的记忆特征是高度自我中心化的：尽管他们能够非常详细地记住“自传式”生活事件,但是在记忆非个人信息方面,比如随机排列的单词,他们似乎不比普通人强。题干中的 have the same memory as ordinary people 是对定位句中 seem to be no better than average 的同义转述,故答案为 H）。",
+          "analysisStructured": {
+            "conclusion": "选 H：译文涉及非个人信息时，拥有HSAM 者和普通人记忆水平相同。定位由题干中的 memory 和impersonal information定位到原文画线处。",
+            "locate": "文章 H) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "seem to be no better than average",
+                "target": "have the same memory as ordinary people",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "Fantasy proneness will not necessarily cause people to develop HSAM.",
+          "answer": "K",
+          "evidenceQuote": "Not everyone with a tendency to fantasise will develop HSAM, though, so Patihis suggests that something must have caused them to think so much about their past.",
+          "analysis": "译文幻想倾向不一定能使人具有“超级自传式记忆”的能力。定位由题干中的Fantasy和develop HSAM定位到原文画线处。K) Not everyone with a tendency to fantasies will develop they became obsessed （着迷） with calendars and what详解定位句提到,不是每一个有幻想倾向的人都能具有“超级自传体记忆”的能力。题干中的 fantasy proneness 对应定位句中 a tendency to fantasise；not necessarily 对应定位句中的 Not everyone,故答案",
+          "analysisStructured": {
+            "conclusion": "选 K：译文幻想倾向不一定能使人具有“超级自传式记忆”的能力。定位由题干中的Fantasy和develop HSAM定位到原文画线处。",
+            "locate": "文章 K) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "Not everyone",
+                "target": "not necessarily",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "Veiseh began to remember the details of his everyday experiences after he met his first young love.",
+          "answer": "C",
+          "evidenceQuote": "Veiseh can even put a date on when those tapes started recording: 15 December 2000, when he met his first girlfriend at his best friend's 16th birthday party.",
+          "analysis": "C) Veiseh can even put a date on when those tapes started译文自从遇到他少年时的初恋,维瑟开始能记住自己每天的生活细节。定位由题干中的 Veiseh 和 first young love定位到原文画线处。详解）定位段主要介绍了维瑟的超强记忆启动的经历:在最好朋友的生日晚会上遇到自己的初恋后,维瑟",
+          "analysisStructured": {
+            "conclusion": "选 C：C) Veiseh can even put a date on when those tapes started译文自从遇到他少年时的初恋,维瑟开始能记住自己每天的生活细节。定位由题干中的 Veiseh 和 first young love定位到原文画线处。",
+            "locate": "文章 C) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "Many more people with HSAM started to contact researchers due to the mass media.",
+          "answer": "G",
+          "evidenceQuote": "It didn't take long for magazines and documentary film-makers to come to understand her \"total recall\"， and thank to the subsequent media interest, a few dozen other subjects (including Veiseh) have since come forward and contacted the team",
+          "analysis": "译文）大众传媒促使更多拥有HSAM者开始和研究者取得联系。定位由题干中的 contact，due to 和media定位到原文画线处。G) It didn't take long for magazines and documentary详解）由定位段可知,得益于这些媒体后续的兴趣，几十个其他的受试者（包括维瑟）自告奋勇与加利福尼亚大学欧文分校的研究团队取得了联系。题干中的 due to the mass media 是对定位句中 thanks to the subsequent media interest 的同义转述；researchers 对应定位句中的 the team,故 答案为G）。",
+          "analysisStructured": {
+            "conclusion": "选 G：译文）大众传媒促使更多拥有HSAM者开始和研究者取得联系。定位由题干中的 contact，due to 和media定位到原文画线处。",
+            "locate": "文章 G) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "thanks to the subsequent media interest",
+                "target": "due to the mass media",
+                "note": "同义替换"
+              },
+              {
+                "source": "the team",
+                "target": "researchers",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "People with HSAM often have to make efforts to avoid focusing on the past.",
+          "answer": "P",
+          "evidenceQuote": "This means they often have to make a special effort to lay the past to rest.",
+          "analysis": "广译文拥有HSAM者常常必须努力避免专注于过去。定位由题干中的 have to make efforts和the past定位到原文画线处。P) This means they often have to make a special effort to详解）定位句提到,这意味着他们常常不得不付出额外的努力来放下过去。根据上下文可知，they指的就是题干中的 people with HSAM。题干中的 avoid focusing on the past 是对定位句中 lay the past to rest 的同义转述,为故答案为P）。",
+          "analysisStructured": {
+            "conclusion": "选 P：广译文拥有HSAM者常常必须努力避免专注于过去。定位由题干中的 have to make efforts和the past定位到原文画线处。",
+            "locate": "文章 P) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "lay the past to rest",
+                "target": "avoid focusing on the past",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "Most people do not have clear memories of past events.",
+          "answer": "A",
+          "evidenceQuote": "For most of us, memory is a mess of blurred and faded pictures of our lives.",
+          "analysis": "译文大部分人对过去发生的事件没有清晰的记忆。定位由题干中的 Most people，memories 和 past定位到原文画线处。A) For most of us memory is a mess of详解）定位段指出,对于大多数人而言,记忆就像一本逐渐模糊、褪色的人生画册。无论我们多想要抓住过去，即使最痛苦的时刻也会随着时间消逝。也就是说，大部分人对过去发生的事件没有清晰的记忆。题干是对定位段的概括,故 答案为A）。",
+          "analysisStructured": {
+            "conclusion": "选 A：译文大部分人对过去发生的事件没有清晰的记忆。定位由题干中的 Most people，memories 和 past定位到原文画线处。",
+            "locate": "文章 A) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "HSAM can be both a curse and a blessing.",
+          "answer": "L",
+          "evidenceQuote": "The people with HSAM I've interviewed would certainly agree that it can be a mixed blessing.",
+          "analysis": "广译文 HSAM 是福也是祸。）由题干中的HSAM 和blessing定位到原文画线处。详解）定位句提出了文章主题:拥有 HSAM 的人福祸相依。下文分别举例解释福和祸的具体内容。题干中的 both a curse and a blessing 是对定位句中 a mixed blessing 的同义转述,故答案为 L）。",
+          "analysisStructured": {
+            "conclusion": "选 L：广译文 HSAM 是福也是祸。）由题干中的HSAM 和blessing定位到原文画线处。",
+            "locate": "文章 L) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "a mixed blessing",
+                "target": "both a curse and a blessing",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "A young woman sought explanation from a brain scientist when she noticed her unusual memory.",
+          "answer": "E",
+          "evidenceQuote": "\"Highly superior autobiographical memory\" （or HSAM for short) first came to light in the early 2000s, with a young woman named Jill Price.",
+          "analysis": "译文当一位年轻的女士注意到自己非凡的记忆力时,她曾向一位大脑科学家寻求解释。定位由题干中的‧A‧young woman,explanation和brain scientist定位到原文画线处。详解）定位段提到，一位名叫吉尔·普莱斯的年轻女士给神经科学专家兼记忆研究员吉姆·麦克高夫发邮件,声称她可以回忆起 12 岁以来每一天的生活。麦克高夫能否帮助解释她的经历呢？题干中的 her unusual memory 是对定位段中 she could recall every day of her life since the age of 12 的概括。整个题干是对定位段的概括归纳,故 答案为E）。",
+          "analysisStructured": {
+            "conclusion": "选 E：译文当一位年轻的女士注意到自己非凡的记忆力时,她曾向一位大脑科学家寻求解释。定位由题干中的‧A‧young woman,explanation和brain scientist定位到原文画线处。",
+            "locate": "文章 E) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "Some people with HSAM find it very hard to get rid of unpleasant memories.",
+          "answer": "O",
+          "evidenceQuote": "Not everyone with HSAM has experienced these benefits, however.",
+          "analysis": "译文一些拥有 HSAM 的人发现很难忘记不开心的记忆。定位由题干中的 HSAM和 find it very hard定位到原文画线处。O) Not everyone with HSAM has experienced these benefits,详解）定位句提到,不是每一个拥有HSAM 的人都能体会这些好处。对过去记得太清楚就会很难从痛苦和是对定位句的同义转述,故答案为）。",
+          "analysisStructured": {
+            "conclusion": "选 O：译文一些拥有 HSAM 的人发现很难忘记不开心的记忆。定位由题干中的 HSAM和 find it very hard定位到原文画线处。",
+            "locate": "文章 O) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "A recent study of people with HSAM reveals that they are liable to fantasy and full absorption in an activity.",
+          "answer": "I",
+          "evidenceQuote": "Lawrence Patihis at the University of Southern Mississippi recently studied around 20 people with HSAM and found that they scored particularly high on two measures: fantasy proneness (倾向)and absorption.",
+          "analysis": "译文）近期一项对拥有 HSAM者的研究表明，他们易于幻想，在活动中易于全神贯注。定位由题干中的 fantasy,absorption 和 in an activity 定位到原文画线处。proneness （倾向） and absorption. Fantasy proneness could sensations （感受） and the experiences.“I'm extremely详解）定位句指出,南密西西比大学的劳伦斯·帕特西斯近来研究了约 20 位拥有HSAM 者,发现他们在幻想倾向和专注力两方面得分特别高。幻想倾向可以理解为想象和做白日梦的倾向，而专注力则是使自己的思维全神贯注于某种活动（对感受和经历投入全部的关注）的倾向。题干是对定位句的同义转述,故 答案为I）。",
+          "analysisStructured": {
+            "conclusion": "选 I：译文）近期一项对拥有 HSAM者的研究表明，他们易于幻想，在活动中易于全神贯注。定位由题干中的 fantasy,absorption 和 in an activity 定位到原文画线处。",
+            "locate": "文章 I) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "The phrase almost completes itself: midlife crisis. It's the stage in the middle of the journey when people feel youth vanishing, their prospects narrowing and death approaching.",
+            "There's only one problem with the cliche (套话). It isn't true.",
+            "\"In fact, there is almost no hard evidence for midlife crisis other than a few small pilot studies conducted decades ago,\" Barbara Hagerty writes in her new book, Life Reimagined. The vast bulk of the research shows that there may be a pause, or a shifting of gears in the 40s or 50s, but this shift \"can be exciting, rather than terrifying\".",
+            "Barbara Hagerty looks at some of the features of people who turn midlife into a rebirth. They break routines, because \"autopilot is death\". They choose purpose over happiness 一having a clear sense of purpose even reduces the risk of Alzheimer's disease. They give priority to relationships, as careers often recede(逐渐淡化).",
+            "Life Reimagined paints a picture of middle age that is far from gloomy. Midlife seems like the second big phase of decision-making. Your identity has been formed; you've built up your resources; and now you have the chance to take the big risks precisely because your foundation is already secure.",
+            "Karl Barth described midlife precisely this way. At middle age, he wrote, \"the sowing is behind; now is the time to reap. The run has been taken; now is the time to leap. Preparation has been made; now is the time for the venture of the work itself.\"",
+            "The middle-aged person, Barth continued, can see death in the distance, but moves with a \"measured haste\" to get big new things done while there is still time.",
+            "What Barth wrote decades ago is even truer today. People are healthy and energetic longer. We have presidential candidates running for their first term in office at age 68, 69 and 74. A longer lifespan is changing the narrative structure of life itself. What could have been considered the beginning of a descent is now a potential turning point—the turning point you are most equipped to take full advantage of."
+          ],
+          "paragraphsZh": [
+            "“中年危机”这个短语几近完美地诠释了它自身。它是旅途的中间阶段，人们感到青春正在消逝，未来的前景越来越暗淡,死亡即将来临。",
+            "这个老生常谈的说法只有一个问题,那就是它并不是真实的。",
+            "芭芭拉·哈格蒂在她的新书《重新构想生活》中写道：“事实上，除了几十年前进行的几个小的实验性研究外，几乎没有确凿的证据证明中年危机的存在”。大部分实验表明人在四五十岁时可能会有一个暂停，或者换挡,但是这种转换将“会让人感到兴奋而并非恐惧”。",
+            "芭芭拉·哈格蒂对人们在中年重获新生的一些特征进行了研究。他们打破常规，因为“机械性地走下去就是死亡了”。与幸福相比,他们更愿意选择目标——有清晰的目标甚至可以降低患阿尔茨海默病的风险。他们认为到了这个年纪，事业逐渐淡化，他们更看重与他人的关系。",
+            "《重新构想生活》描绘的中年并不令人沮丧。中年就像是生命中第二个决定的阶段。你的个性已经形成；你已经积累了足够的资源；并且现在有机会承担更大的风险，因为你已经为此打下了牢固的根基。",
+            "卡尔·巴特曾精准地描述了中年生活。人到中年，他写道，“种子已经播好,现在是收获的季节。助跑已经完成,现在是起跳的时刻。万事俱备,现在是将事业做得风生水起的时候。”",
+            "中年人，巴特继续写道，可以遥望远处的死亡，但是他们趁还有大好时光，以“慎重而缓慢的节奏”去完成那些远大而新生的事业。",
+            "几十年前巴特所写的内容在今天看来更为真实。人们更健康也更精力充沛。我们的总统候选人在参加他们的第一轮竞选时分别是68,69和74岁。更长的寿命正在改变生命本身的叙事模式。曾被认为是下坡路开始的时刻现在则是充满潜力的转折点——一个你全副武装要好好去利用的转折点。"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What does the author think of the phrase \"midlife crisis\"？",
+              "options": {
+                "A": "It has led to a lot of debate.",
+                "B": "It is widely acknowledged.",
+                "C": "It is no longer fashionable.",
+                "D": "It misrepresents real life."
+              },
+              "answer": "D",
+              "evidencePara": 2,
+              "analysis": "D)。midlife crisis. It's the stage in the middle of the journey when people feel youth vanishing, their prospects narrowing and death approaching. 和第二段: There's only one problem with the cliché （套话). It isn't true.详解推理判断题。第一段指出“中年危机”这个短语几近完美地诠释了它自身。在旅途中段，人们感到青春消逝，未来暗淡。第二段讲述了这个老生常谈的话题只有一个问题,那就是它不是真实的。由此推出作者认为它错误地阐述了真实的人生，故 答案为D）。点晴A）“它引起了大量的讨论”,文中并没有提到,故排除;B）“它已被大众认可”，本文主要针对“中年危机”这一概念做出了讨论,并未提及这一术语本身是否被认可,故排除;C）“它已不再流行”，文中提到人们对这一时期的感受，说明这一概念并未过时,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：D)。",
+                "locate": "文章第 2 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 47,
+              "stem": "How does Barbara Hagerty view midlife?",
+              "options": {
+                "A": "It may be the beginning of a crisis.",
+                "B": "It can be a new phase of one's life.",
+                "C": "It can be terrifying for the unprepared.",
+                "D": "It may see old-age diseases approaching."
+              },
+              "answer": "B",
+              "evidencePara": 1,
+              "analysis": "B)。定位）由题干中的 view midlife 定位到第四段第一句:Barbara Hagerty looks at some of the features of people who turn midlife into a rebirth.详解）事实细节题。定位句表达的意思是芭芭拉·哈格蒂对那些在中年时期重获新生的人们所共有的一些特征进行了研究。由此可知,在她看来,中年生活是重新开始人生的好时机,故 答案为B）。点睛A）“它或许是危机的开始”,文中并没有提到,故排除；C）“对于没有准备好的人来说它是很2017. 6/ 21 （第1 套)可怕的”,第三段最后一句提到,她认为这种转变将是非常令人激动的，而非可怕的，故排除;D）“中年预示着那些满身病痛的老年时代即将来临”，作者在文章首段中确实提到了这一点，但是紧随其后作者就表达了自己的观点——“这并不是真的”故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：B)。",
+                "locate": "文章第 1 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 48,
+              "stem": "How is midlife pictured in the book Life Reimagined?",
+              "options": {
+                "A": "It can be quite rosy.",
+                "B": "It can be burdensome.",
+                "C": "It undergoes radical transformation.",
+                "D": "It makes for the best part of one's life."
+              },
+              "answer": "C",
+              "evidencePara": 5,
+              "analysis": "C）。定位由题干中的 midlife pictured 和 Life Reimagined 定位到第五段：Life Reimagined paints a picture of middle age that is far from gloomy...is already secure.详解推理判断题。定位段主要写了《重新构想生活》一书中描述的中年生活并不令人沮丧。中年似乎成了人生中的第二个决策阶段。此时你的个性已然形成；你已经积累了足够的资源；因为根基牢固你可以承担更天的风险。此外，第三段最后一句：天量研究表明，四五十岁时，可能会出现停滞或转变,但这种转变是振奋人心的，而不是令人恐慌的,故选C）“它经历了巨大的改变”。点晴)文中只是提到中年生活将是一个重生,是一个设定更清晰目标的阶段,至于中年生活是否非常美好并未提及，可以排除A)和D）;B）“它充满了负担”，文中并没有提到,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：C）。",
+                "locate": "文章第 5 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 49,
+              "stem": "According to Karl Barth, midlife is the time_______.",
+              "options": {
+                "A": "to relax",
+                "B": "to mature",
+                "C": "to harvest",
+                "D": "to reflect"
+              },
+              "answer": "B",
+              "evidencePara": 7,
+              "analysis": "B)。定位）由题干中的Karl Barth 和midlife is the time 定位到文章第七段。详解推理判断题。定位段提到,巴特认为人处中年,可以遥望到远处的死亡,但是他仍会在大好时光里以“慎重而缓慢的节奏”去完成那些远大而新鲜的事业。由此推出，在卡尔·巴特眼中，中年时代是更“成熟的”面对生活,故 答案为B）。点睛）A）“放松”和D）“反思”均未在文中提及,故排除;C）“收获”只是在第六段中卡尔·巴特描写中年生活的一个表象,并非重点表达的主题,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：B)。定位）由题干中的Karl Barth 和midlife is the time 定位到文章第七段。",
+                "locate": "文章第 7 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What does the author say about midlife today?",
+              "options": {
+                "A": "It is more meaningful than other stages of life.",
+                "B": "It is likely to change the narrative of one's life,",
+                "C": "It is more important to those with a longer lifespan.",
+                "D": "It is likely to be a critical turning point in one's life."
+              },
+              "answer": "D",
+              "evidencePara": 8,
+              "analysis": "D)。( 定位）由题干中的midlife today定位到第八段第一句：What Barth wrote decades ago is even truer today. 和最后一句: What could have been considered the beginning of a descent is now a potential turning point...详解)推理判断题。在这两句中作者提到,芭芭拉几十年前所写的内容在今天看来更加符合现实。曾被认为是下坡路开始的时刻现在则是充满潜力的转折点。由此可知,如今的中年生活是生命当中一个关键的转折点，故 答案为D）。点睛）A)“它比生命中的其他阶段更有意义”，文中没有对生命中的各个阶段进行比较,故排除；B）“它会改变生活的叙述模式”，根据定位段第三句可知，改变这一模式的并非中年时期，而是人们更长的寿命，故排除；C）“对于寿命更长的人来说中年时期更为重要”与文意不符,故排除。?高频词汇及短语crisis［'kraISIs」n.危机vanish［'vaeni』］.消失prospect ［'prpspekt］n.前景other than 除......以外routine［rur'tin」n．常规，日常事务identity［al'dentati」n.身份in the distance 在远方lifespan［'laifspaen」n．寿命turning point 转折点take advantage of 利用",
+              "analysisStructured": {
+                "conclusion": "选 D：D)。",
+                "locate": "文章第 8 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "In spring, chickens start laying again, bringing a welcome source of protein at winter's end. So it's no surprise that cultures around the world celebrate spring by honoring the egg.",
+            "Some traditions are simple, like the red eggs that get baked into Greek Easter breads. Others elevate the egg into a fancy art, like the heavily jewel-covered \"eggs\" that were favored by the Russians starting in the 19th century.",
+            "One ancient form of egg art comes to us from Ukraine. For centuries, Ukrainians have been drawing complicated patterns on eggs. Contemporary artists have followed this tradition to create eggs that speak to the anxieties of our age: Life is precious, and delicate. Eggs are, too.",
+            "\"There's something about their delicate nature that appeals to me,\" says New Yorker cartoonist Roz Chast. Several years ago, she became interested in eggs and learned the traditional Ukrainian technique to draw her very modem characters. \"I've broken eggs at every stage of the process—from the very beginning to the very, very end.\"",
+            "But there's an appeal in that vulnerability. \"There's part of this sickening horror of knowing you're walking on the edge with this, that I kind of like, knowing that it could all fall apart at any second.\" Chast's designs, such as a worried man alone in a tiny rowboat, reflect that delicateness.",
+            "Traditional Ukrainian decorated eggs also spoke to those fears. The elaborate patterns were believed to offer protection against evil.",
+            "\"There's an ancient legend that as long as these eggs are made, evil will not prevail in the world,\" says Joan Brander, a Canadian egg-painter who has been painting eggs for over 60 years, having learned the art from her Ukrainian relatives.",
+            "The tradition, dating back to 300 B.C., was later incorporated into the Christian church. The old symbols, however, still endure. A decorated egg with a bird on it, given to a young married couple, is a wish for children. A decorated egg thrown into the field would be a wish for a good harvest."
+          ],
+          "paragraphsZh": [
+            "春天来了,母鸡们又开始下蛋了,这些鸡蛋在冬天结束时为我们提供源源不断的蛋白质。毫无疑问，在全世界文化中，人们都愿意通过赞扬鸡蛋来欢庆春天的到来。",
+            "有些传统很简单，例如把红皮鸡蛋拿来烤希腊复活节面包。在其他习俗中，人们把鸡蛋上升到华丽的艺术层面。",
+            "例如,19世纪起,俄罗斯人喜欢用珠宝来装饰鸡蛋。有一种古老的鸡蛋艺术形式来自乌克兰。几个世纪以来，乌克兰人一直在鸡蛋上描绘出复杂的图案。当代的艺术家们纷纷追随这一传统，通过彩蛋艺术向我们诉说着这个时代的焦虑：生命珍贵且脆弱，鸡蛋“正是它们脆弱的本性吸引了我”，《纽约客》动漫画家罗兹·查斯特说。",
+            "数年前,她开始对绘制鸡蛋感兴趣，并且学会了用传统的乌克兰技法来画现代人物形象。",
+            "“从开始制作到最终完成，这个过程的每个阶段我都会打然而,在这种脆弱中存在着一种吸引力。“知道你随时处在危险的边缘,知道鸡蛋可能随时碎掉,从某种程度上说我甚至喜欢这种令人厌恶的恐慌。",
+            "在查斯特的设计中，有一位面色忧虑的人独自坐在一艘小船上，就恰好反映了这种脆弱。",
+            "“有一个古老的传说：只要一直制作彩蛋，恶魔将不会在世上横行作乱，”加拿大的彩蛋绘制师琼·布兰德说道。从乌克兰亲戚那儿学到这门艺术起，她已经画了60多年了。",
+            "这一传统可以追溯到公元前300年，后来被融入基督教文化中。然而，这些古老的象征仍然在日常生活中存在着。送给新婚夫妇的彩蛋上画上了小鸟，寓意早生贵子;把彩蛋扔到田地里则是祈愿会有一个好收成。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "Why do people in many cultures prize the egg?",
+              "options": {
+                "A": "It is a welcome sign of the coming of spring.",
+                "B": "It is their major source of protein in winter.",
+                "C": "It can easily be made into a work of art.",
+                "D": "It can bring wealth and honor to them."
+              },
+              "answer": "A",
+              "evidencePara": 1,
+              "analysis": "A)。定位）由题干中的 prize the egg 定位到第一段:In spring，chickens start laying again，bringing a welcome source of protein at winter's end. So it's no surprise that cultures a round the world celebrate spring by honoring the egg.们门都愿意通过赞扬鸡蛋的方式来庆祝春天的到来，故 答案为A）。点睛）B）“鸡蛋是人们冬季获取蛋白质的主要来源”,文中提到的是在冬季即将结束时鸡蛋才成为带来财富和荣誉”,文中并未提到,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：A)。",
+                "locate": "文章第 1 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What do we learn about the decorated \"eggs\" in Russia?",
+              "options": {
+                "A": "They are shaped like jewel cases.",
+                "B": "They are cherished by the rich.",
+                "C": "They are heavily painted in red.",
+                "D": "They are favored as a form of art."
+              },
+              "answer": "D",
+              "evidencePara": 2,
+              "analysis": "D）。定位）由题干中的 the decorated“eggs”in Russia 定位到第二段第二句:Others elevate the egg into a fancy art like the heavily jewel-covered “eggs\" that were favored by the Russians starting in the 19th century.详解）推理判断题。定位句指出,其他的文化将鸡蛋上升到华丽的艺术层面,例如俄罗斯人喜欢用珠宝来装饰鸡蛋，故 答案为D）。点睛A)“鸡蛋被制成首饰盒的形状”、B）“它们被富人珍藏起来”和C）“它们被重重地涂成红色”,这三点内容文中都没有提及,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：D）。",
+                "locate": "文章第 2 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 53,
+              "stem": "Why have contemporary artists continued the egg art tradition?",
+              "options": {
+                "A": "Eggs serve as an enduring symbol of new life.",
+                "B": "Eggs have an oval shape appealing to artists.",
+                "C": "Eggs reflect the anxieties of people today.",
+                "D": "Eggs provide a unique surface to paint on."
+              },
+              "answer": "C",
+              "evidencePara": 3,
+              "analysis": "C)。定位）由题干中的 Contemporary artists 和 continued the egg art tradition 定位到第三段第三句。详解推理判断题。第三段第一句中提到,装饰彩蛋这种艺术形式源于乌克兰。接下来定位句中指出,现代艺术家们追随这一传统创造出各种各样的鸡蛋就是为了表达当代生活中的焦虑,故答案为）。点睛A)“鸡蛋是新生命的长久象征”、B）“椭圆形的鸡蛋吸引了艺术家”和D）“鸡蛋提供的独特表面可以用来绘画”原文中都没有提及,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：C)。定位）由题干中的 Contemporary artists 和 continued the egg art tradition 定位到第三段第三句。",
+                "locate": "文章第 3 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 54,
+              "stem": "Why does Chast enjoy the process of decorating eggs?",
+              "options": {
+                "A": "She never knows if the egg will break before the design is completed.",
+                "B": "She can add multiple details to the design to communicate her idea.",
+                "C": "She always derives great pleasure from designing something new.",
+                "D": "She is never sure what the final design will look like until the end."
+              },
+              "answer": "A",
+              "evidencePara": 5,
+              "analysis": "A)。定位）由题干中的 Chast 和 process of decorating eggs 定位到第五段前两句:But there's an appeal in that vulnerability. “There's part of this sickening horror.that I kind of like, ...\"详解)事实细节题。本题问的是为什么查斯特喜欢装饰鸡蛋的过程,定位句中提到正是这种脆弱让它（装饰鸡蛋）具有吸弓引力，这种让人害怕的恐惧也正是她所喜欢的，故 答案为A）。点睛晴）B）“她可以在设计时增添许多细节来表达自己的观点”和C）“她总是从设计新作品中得到很天的乐趣”，文中并没有提到，故均排除；D）“不到最后她也无从知道最的设计是什么样子”，文中提到在设计的过程中鸡蛋可能随时会碎掉，所以她无法确定每个鸡蛋最后是否都能成为艺术品，这是她不能确定的东西，该选项与文意不符，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：A)。",
+                "locate": "文章第 5 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What do we learn from the passage about egg-painting?",
+              "options": {
+                "A": "It originated in the eastern part of Europe.",
+                "B": "It has a history of over two thousand years.",
+                "C": "It is the most time-honored form of fancy art.",
+                "D": "It is especially favored as a church decoration."
+              },
+              "answer": "B",
+              "evidencePara": 8,
+              "analysis": "B)。定位）由题干及各选项可定位至最后一段第一句。详解事实细节题。定位句提到,这一传统可以追溯到公元前300 年,那么计算一下,距今恰好有两干多年的历史了，故 答案为B）。点睛）A）“它起源于欧洲东部”，乌克兰虽位于欧洲东部，但这并不等同于乌克兰就是绘制彩蛋这门艺术的起源地，故排除；C）“这是一种最受大家夸赞的精美艺术形式”，文中并没有把鸡蛋装饰这种艺术与别的艺术形式进行比较，故排除；D）“这一形式尤其被教堂装饰所青睐”，文中提到彩蛋装饰这一传统后来被融入基督教文化中，但并没有提到教堂喜欢用它来进行装饰，故排除。?高频词汇及短语no surprise 无疑elevate［'eliveit」v.提升,升高contemporary[kan'temparari］ adij.当前的,当代的speak to 表达vulnerabilityValnara'biliti」n.脆弱fall apart 倒塌,破碎reflect［ri'flekt」.反映elaborate［i'laebarat］」adij复杂的，精致的prevail［pri'veil]v.盛行endurein'djua」.存在,忍受",
+              "analysisStructured": {
+                "conclusion": "选 B：B)。定位）由题干及各选项可定位至最后一段第一句。",
+                "locate": "文章第 8 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "黄河是亚洲第三、世界第六长的河流。“黄”这个字描述的是其河水浑浊的颜色。黄河发源于青海，流经九个省份，最后注入渤海。黄河是中国赖以生存的几条河流之一。黄河流域(river basin)是中国古代文明的诞生地，也是中国早期历史上最繁荣的地区。然而，由于极具破坏力的洪水频发，黄河曾造成多次灾害。在过去几十年里，政府采取了各种措施防止灾害发生。",
+    "referenceEn": "The Yellow River is the third-longest in Asia and the sixth-longest in the world. \" Yellow\" describes the color of the muddy river. The river originates in Qinghai, runs through nine provinces before it empties into the Bohai Sea. The Yellow River is one of the several rivers that sustain life and livelihood in China. The river China. However, the Yellow River had triggered many disasters due to frequent catastrophic floods. As such, over the past several decades, the Chinese government has taken a host of steps to prevent such disasters.",
+    "keyPhrases": [
+      "发源于 finds its source in",
+      "流经 winds its way",
+      "极具破坏力的 destructive",
+      "造成 caused"
+    ],
+    "analysis": "目难点注释1.翻译第一句时，可以省略“河流”的翻译。2．翻译第二句时，“描述的是”还可用depicts 和captures来表达。3.翻译第三句时要注意“最后”一词,这里实际指的是“流经九个省份”之后注渤海，因此用before连接前后的信息,使逻辑上更加清晰。“发源于”还可译为 finds its source in...。“流经”还可译为 winds its way4．翻译第四句时，“中国赖以生存的几条河流之一”不是说“中国依赖黄河”，而是指“黄河支撑着中国人的生活“.……诞生地讲述的是客观现实，前半句用一般现在时；“早期历史上”指的是过去,后半句要用过去时。6.翻译第六句时，“洪水频发”译成 frequent floods,这符合中文多用动词、英文多用静态语言的表述习惯。中文中的“冲突频发、极端天气频发”等,往往都是用frequent加相关名词，“频发”这一概念基本不会用动词来表示。“极具破坏力的”还可译为destructive或者devastating。“造成”还可译为caused，也可以用be responsible for或 be blamed for结构来表达。7.翻译最后一句时，“防止灾害发生”并不是说prevent the happening of disasters，“发生”一词属于中文里的虚词,因此在翻译过程中要果断删掉这个词。另外，注意时态的判断：“在过去的多少年里”是典型的完成时提示符，千万不要处理为过去时。“防止灾害发生”还可以用keep disasters at bay来表达。"
+  }
+}

@@ -1,0 +1,1733 @@
+{
+  "id": "2019-12-set2",
+  "title": "2019年12月英语四级真题（第2套）",
+  "year": 2019,
+  "month": 12,
+  "set": 2,
+  "audioPath": "audio/2019-12-set2.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to write a letter to a foreign friend who wants to learn Chinese. Please recommend a place to him. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "A Letter to a Foreign Friend Who Wants to Learn Chinese suggestions here Confucius Institute boasts diverse and practical language learning programs, 之地。 qualified teaching staff.[7]For another, you can enjoy various cultural 【6】【7】使用 For one thing only boost your Chinese learning but also provide an insight into traditional Chinese uture. pronunciation 发音 Chinese character 汉字 be beneficial/conducive to...对⋯⋯·有益 play an increasingly important role in...在⋯⋯方面",
+    "sampleTranslation": "【1】书信称呼语。 [2]I am delighted to learn that Chinese has a fascination for you and 【2】【3】引出话题∶听说对方 stimulates your enthusiasm for learning. Now that you have asked for my 对汉语很感兴趣，将要 advice about where to learn Chinese,[3]I will try to put forward some useful 给对方提出一些建议。 suggestions here [4]From my perspective,the Confucius Institute is an ideal place for you to 【4】开门见山，推荐孔子学 learn Chinese.[5]Two reasons account for this.[6]For one thing,the 院作为学习汉语的理想 Confucius Institute boasts diverse and practical language learning programs, 之地。 with plentiful standard modern Chinese teaching materials and highly【5】引出两点原因。 qualified teaching staff.[7]For another,you can enjoy various cultural 【6】【7】使用 For one thing activities there. The Confucius Institute,more often than not,offers a good 和 For another 分别说 many displays and performances concerning aspects of Chinese culture, 明推荐去孔子学院学习 including Chinese festivals,movies,cooking,art and music,which can not 汉语的理由。 only boost your Chinese learning but also provide an insight into traditional Chinese uture. [8]I hope you will find my advice helpful and wish you all the best. 【8】表达愿望，结束信件。 [9]Sincerely yours, 【9】书信落款。 L Huna",
+    "scoringPoints": [
+      "第1段点明写信原因，引出建议。",
+      "第2段具体阐述推荐去孔子学院学习汉语的理由∶孔子学院拥有丰富而且实用的语言学习课程;孔子学院会举办有关中国文化的活动，这不仅能促进汉语学习，而且能增进对中国文化的了解。",
+      "第3段表达愿望∶希望对方采纳建议并祝一切顺利。"
+    ],
+    "usefulExpressions": [
+      "pronunciation 发音",
+      "interaction 互动",
+      "Chinese character 汉字",
+      "cultural difference 文化差异",
+      "emotions 交流思想/情感",
+      "integrate theory with practice 理论和实践相结合"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              229.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "The British government has called for more men to consider a career in nursing. Figures show the number of male nurses has fallen in thelast three years. Now, the number of men working in the nursing sector has reached a seven-year low. Numbers of male nurses increased between2011 and 2014, and reached a peak of 7,168. This figure has dropped to only 6,924 in 2017. The UK Health Secretary said,\"This is clearly a cultural problem, and probably one that exists in many parts of the world. But we can make efforts to change that now. We want to persuade males to think about career options of going into nursing. There is absolutely no reason why men can't go into this profession.\"The Health Secretary said that the government already has plans to attract a more varied workforce into nursing. She stated,\"We are leading the way on workforce planning. We will become the first nation in Europe to publish a national health and care workforce plan. \"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What problem is Britain facing?",
+                "options": {
+                  "A": "The number of nurses has dropped to a record low.",
+                  "B": "There is a growing shortage of medical personnel.",
+                  "C": "There is discrimination against male nurses.",
+                  "D": "The number of male nurses has gone down."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。新闻开头提到，英国政府呼吁更多男性考虑从事护理工作。数据显示，男护士的数量在过去的三年间有所下降。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻开头提到，英国政府呼吁更多男性考虑从事护理工作。数据显示，男护士的数量在过去的三年间有所下降。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What is the cause of the problem according to the UK Health Secretary?",
+                "options": {
+                  "A": "Cultural bias.",
+                  "B": "Inadequate pay.",
+                  "C": "Educational system.",
+                  "D": "Working conditions."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。新闻中提到，英国卫生大臣指出这（男护士人数下降）显然是一个文化问题，而且可能是世界上很多地区都存在的一个问题。完全没有理由说男性不能从事这个职业。由此可知，英国卫生大臣认为是文化偏见导致了这一问题。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻中提到，英国卫生大臣指出这（男护士人数下降）显然是一个文化问题，而且可能是世界上很多地区都存在的一个问题。完全没有理由说男性不能从事这个职业。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              229.5,
+              339.6
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Aman from Libya was enjoving a walk along the sands at Southport Beach. When he was about half a mile out from the dock, he felt a bit tired. So he lay down and fell asleep. But the tide swept in quickly at the beach. And the man was shocked to wake up and find the tide had come in and completely surrounded him, cutting him off from the shore. Fortunately for him, the beach lifeguards were quickly on the scene to stop him from drowning. They acted professionally to ensure the man was comfortable until an ambulance arrived. He was then taken to hospital. He is now in a stable condition. When interviewed, Keith Porter of the Southport Beach said,\"Our beach is so flat that it's very common for the tide to come around the back of people and cut them off from the beach. Thankfully the emergency services have again worked well together to ensure a positive outcome. And we wish the gentleman a speedy recovery.\"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3,
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What does the news report say about the Libyan man?",
+                "options": {
+                  "A": "He fell out of a lifeboat.",
+                  "B": "He lost his way on a beach.",
+                  "C": "He was almost drowned.",
+                  "D": "He enjoyed swimming in the sea."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。新闻开头提到，一位来自利比亚的男士正在南港海滩上散步，在离码头大约半英里远的地方，他感觉有点累，所以就躺下来睡着了。但潮水很快袭来并完全包围了他，将他与岸边隔离。幸运的是，海滩救生员发现了他，在他溺水空蓉囊模前救了他。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻开头提到，一位来自利比亚的男士正在南港海滩上散步，在离码头大约半英里远的地方，他感觉有点累，所以就躺下来睡着了。但潮水很快袭来并完全包围了他，将他与岸边隔离。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What did Keith Porter say at an interview?",
+                "options": {
+                  "A": "The beach is a popular tourist resort.",
+                  "B": "The emergency services are efficient.",
+                  "C": "The beach is a good place to watch the tide.",
+                  "D": "The lifeboats patrol the area round the clock."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。新闻中提到，南港海滩的吉斯·波特在采访时说，这片海滩很平坦，所以经常会有潮水从人们背后涌来，将他们与海滩隔开。万幸的是，急救服务人员再次通力合作，取得了好的结果。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻中提到，南港海滩的吉斯·波特在采访时说，这片海滩很平坦，所以经常会有潮水从人们背后涌来，将他们与海滩隔开。万幸的是，急救服务人员再次通力合作，取得了好的结果。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              339.6,
+              495.4
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A raccoon, a small cat-like animal, climbed to the top of a25-storey skyscraper early on Wednesday. It was captured after becoming an online star across the world. At a little before 3 a.m., the animal made it to the roof of the building after it took a long break on a 17th floor window edge. At the top of the building, animal control officers put cat food in traps and captured the raccoon.A private wildlife management company will release the animal into the wild. The raccoon's upward journey began on Monday. The brown animal was spotted stuck on a narrow window edge of the office tower. On Tuesday, the raccoon slowly climbed the building. It reached the 23rd floor, and its legend continued to grow on social media with every floor it climbed. As it went up, people gathered on the sidewalk below to take photos and cheer for its safety. Online office workers posted photos and videos of the raccoon resting on window edges and climbing up the building's concrete exterior. One online post said that the raccoon has succeeded in uniting the country the way no politician could. 点媒张费酵钢素范源外据整",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What does the news report say about the raccoon, a small cat-like animal?",
+                "options": {
+                  "A": "It became an online star.",
+                  "B": "It broke into an office room.",
+                  "C": "It escaped from a local zoo.",
+                  "D": "It climbed 25 storeys at one go."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。新闻开头提到，一只浣熊（像小猫一样的动物）在星期三早晨爬上了一座 25 层高的摩天大楼，成了全球网络明星，随后就被抓住了。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻开头提到，一只浣熊（像小猫一样的动物）在星期三早晨爬上了一座 25 层高的摩天大楼，成了全球网络明星，随后就被抓住了。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What will the wildlife management company do with the captured raccoon?",
+                "options": {
+                  "A": "Send it back to the zoo.",
+                  "B": "Release it into the wild.",
+                  "C": "Return it to its owner.",
+                  "D": "Give it a physical checkup."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。新闻中提到，一个私人野生动物管理公司将会把这只动物（浣熊）放归野外。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻中提到，一个私人野生动物管理公司将会把这只动物（浣熊）放归野外。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What did one online post say?",
+                "options": {
+                  "A": "A raccoon can perform acts no human can.",
+                  "B": "A raccoon can climb much higher than a cat.",
+                  "C": "The raccoon became as famous as some politicians.",
+                  "D": "The raccoon did something no politician could."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。新闻最后提到，网上有一篇帖子说，这只浣熊成功地实现了国家的团结，这是任何政治家都做不到的。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻最后提到，网上有一篇帖子说，这只浣熊成功地实现了国家的团结，这是任何政治家都做不到的。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              495.4,
+              714.0
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "I have really amazing news.I just got a text message from my bank, saying my salary has been deposited in my account.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Getting paid is good. But I don't understand why you're so excited. It happens every month.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well, I've been working for a few years. In fact, I worked all through university, but Ionly had part-time jobs then. So this is the first time I've ever been paid for a month of full-time work.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Wow, then you must feel great.I mean, it's been two decades, but I can still remember when Igot my first real salary. I was happy for days.I felt like it was a small fortune, even though it wasn't.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Yeah, I've never earned so much money before. And there're so many things I'd like to do with it. What did you do with your first pay?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I bought a new suit for work and took my parents to a nice restaurant to celebrate. Maybe you could do the same.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "I have enough professional clothes. And my parents are across the country. So seeing them is impossible. But some people from the office are members of a gym I want to join. And my university classmates are arranging a trip to visit our old campus, and I'd love to go with them. But I can't afford both.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "If Iwere you, I'd join the gym, because it's a good way to stay healthy, and it might help you build a stronger relationship with your colleagues. And good relationships are key to a successful career.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Hmm. You're right. Thanks for the advice. I'm taking it. 察概线程科标",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "Why did the woman feel excited?",
+                "options": {
+                  "A": "She got a well-paying job in a bank.",
+                  "B": "She received a bonus unexpectedly.",
+                  "C": "She received her first monthly salary.",
+                  "D": "She got a pay raise for her performance."
+                },
+                "answer": "C",
+                "analysis": "目的原因题。对话开头，女士说她有一个着实令人惊喜的消息，她刚刚收到了银行的短信，说她的工资已入账。男士对此感到不解，说工资每月到账很正常，不知道女士为什么如此激动。女士说她一直在做兼职工作，这是她的第一份全职月薪。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：目的原因题。对话开头，女士说她有一个着实令人惊喜的消息，她刚刚收到了银行的短信，说她的工资已入账。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "When did the man get his first full-time job?",
+                "options": {
+                  "A": "Several years ago.",
+                  "B": "Two decades ago.",
+                  "C": "Right after graduation.",
+                  "D": "Just last month."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。男士在了解了女士为何如此激动之后提到，虽然已经 20 年了，但他仍然记得自己第一次领到真正意义上的工资时的情形。此处，对话中的 real salary 即问题中的\"全职工作\"的工资。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：男士在了解了女士为何如此激动之后提到，虽然已经 20 年了，但他仍然记得自己第一次领到真正意义上的工资时的情形。此处，对话中的 real salary 即问题中的\"全职工作\"的工资。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "What did the man do when he got his first pay?",
+                "options": {
+                  "A": "He sent a small check to his parents.",
+                  "B": "He took a few of his friends to a gym.",
+                  "C": "He immediately deposited it in a bank.",
+                  "D": "He treated his parents to a nice meal."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。女士问男士用第一个月的工资做了什么，男士回答说，他买了一套上班穿的新衣服，并且带父母去了一家不错的餐馆庆祝。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：女士问男士用第一个月的工资做了什么，男士回答说，他买了一套上班穿的新衣服，并且带父母去了一家不错的餐馆庆祝。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "What does the woman say she is going to do?",
+                "options": {
+                  "A": "Buy some professional clothes.",
+                  "B": "Budget her salary carefully.",
+                  "C": "Join her colleagues for gym exercise.",
+                  "D": "Visit her former university campus."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。对话中男士建议女士加入健身俱乐部，因为这是保持健康的一个好方法，而且可能会让女士和同事的关系更好，而良好的职场关系是事业成功的关键，女士对男士的说法表示赞同。由此可知，女士会与同事一起去健身房锻炼。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话中男士建议女士加入健身俱乐部，因为这是保持健康的一个好方法，而且可能会让女士和同事的关系更好，而良好的职场关系是事业成功的关键，女士对男士的说法表示赞同。由此可知，女士会与同事一起去健身房锻炼。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              714.0,
+              902.7
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "What's going on with you lately? You seem so distracted, like you aren't really listening to anything I say.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I know.I'm sorry.I can't seem to focus on anything, because I still haven't decided if I should accept the offer for that PhD program in London, or if I should take the job offer in New York.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Look, it's a tough decision. But you're running out of time, aren't you? I thought you said the company expected an answer by the end of the month.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Actually, it's the beginning of next month for the job, but the university needs a decision by the end of the week. So I have to act quickly.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "You definitely need advice for an important decision like this. So who have you talked to about it? What does your family think? And your advisor for your master's program?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "I've asked their advice and that'spart of the problem. My parents want me to get the degree, but my advisor thinks it's time for me to get more work experience.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "What do you mean by part of the problem? Oh, wait. It's your girlfriend, isn't it? You've been dating since your first year of university, so that's six years now. She must have an opinion about all this. I mean, isn't it time for you to think about getting married?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Well, I do want to get married, but she thinks we need to wait until we've launched our careers. Plus, she's not sure what she'llbe doing next year. She's considering ajob in England and one in Australia. And her parents are pushing for the latter.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "Why does the man seem to be distracted?",
+                "options": {
+                  "A": "He has a difficult decision to make.",
+                  "B": "He has been overworked recently.",
+                  "C": "He has just quarreled with his girlfriend.",
+                  "D": "He has just too many things to attend to."
+                },
+                "answer": "A",
+                "analysis": "目的原因题。女士问男士最近怎么了，因为男士看起来心不在焉，没有在听她说话。男士探数塔好数整类素紫露线道歉后解释说，他无法集中精力是因为他仍然无法在\"去伦敦攻读博士\"还是\"接受纽约的一份工作\"之间做出决定。由此可知，男士是因为一个艰难的决定而心不在焉。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：目的原因题。女士问男士最近怎么了，因为男士看起来心不在焉，没有在听她说话。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What does the woman say the man should do?",
+                "options": {
+                  "A": "Give priority to things more urgent.",
+                  "B": "Turn to his girlfriend for assistance.",
+                  "C": "Think twice before making the decision.",
+                  "D": "Seek advice from his family and advisor."
+                },
+                "answer": "D",
+                "analysis": "推理判断题。女士在了解了男士需要尽快做出决定后说，对于如此重要的决定，他确实需要一些建议，并且询问男士都跟谁讨论过这个问题，他的家人和硕士课程的导师对此有何建议。也就是说，女士认为男士应该向家人和导师寻求建议。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：女士在了解了男士需要尽快做出决定后说，对于如此重要的决定，他确实需要一些建议，并且询问男士都跟谁讨论过这个问题，他的家人和硕士课程的导师对此有何建议。也就是说，女士认为男士应该向家人和导师寻求建议。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "What does the man say is part of his problem?",
+                "options": {
+                  "A": "His parents and advisor have different opinions.",
+                  "B": "He is not particularly keen on the job offered.",
+                  "C": "He lacks the money for his doctoral program.",
+                  "D": "His girlfriend does not support his decision."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。女士问男士有没有咨询过家人和导师的意见，男士回答说他已经问过了，而且这就是部分问题的所在。父母希望他去获取学位，而导师则认为他是时候去积累更多的工作经验了。由此可知，他的部分问题来自于父母和导师对这件事的想法不同。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：女士问男士有没有咨询过家人和导师的意见，男士回答说他已经问过了，而且这就是部分问题的所在。父母希望他去获取学位，而导师则认为他是时候去积累更多的工作经验了。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "Why doesn't the man's girlfriend agree to get married right now?",
+                "options": {
+                  "A": "They need time to make preparations.",
+                  "B": "They need to save enough money for it.",
+                  "C": "They haven't started their careers yet.",
+                  "D": "They haven't won their parents' approval."
+                },
+                "answer": "C",
+                "analysis": "目的原因题。女士问男士是否应该考虑结婚的问题了，男士回答说他很想结婚，但他的女朋友认为他们需要等到事业起步之后再结婚。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：目的原因题。女士问男士是否应该考虑结婚的问题了，男士回答说他很想结婚，但他的女朋友认为他们需要等到事业起步之后再结婚。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              902.7,
+              1133.4
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Analytical skills are our ability to understand and solve problems using information we have available. These skills are extremely important for our professional, social, and intellectual lives. What are the best ways to improve them? One way is to expand your world view. Unfortunately, this takes time. Ultimately, it will help you better evaluate information and analyze different ideas and outcomes. Traveling is a great way to expand your world view, although it can be expensive. An entertaining way of enhancing your analytical skills is to engage them by playing brain games. These are games that challenge you to think deeply and to develop your analytical skills. These games will get you used to thinking in a certain way. As a result, they will help improve your ability to think. However, opinions vary on whether video games are effective. The general consensus is that the best ones avoid mindless violence, and instead focus on strategy and challenge us to solve problems and achieve broad goals. Joining a debate or reading club or group is also a good idea. This provides people with the opportunity to come together and discuss ideas, literature and problems. Groups like these will help you refine your analytical skills and enable you to express yourself better. Any social group that encourages free exchange of ideas and pursuit of knowledge is beneficial. It helps you to actively develop your analytical skills.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What kind of ability do analytical skills refer to in the passage?",
+                "options": {
+                  "A": "Acquiring information and professional knowledge.",
+                  "B": "Using information to understand and solve problems.",
+                  "C": "Enriching social and intellectual lives.",
+                  "D": "Expressing ideas and opinions freely."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。短文开头提到，分析能力是我们使用现有信息来理解并解决问题的能力。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文开头提到，分析能力是我们使用现有信息来理解并解决问题的能力。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What does the passage say is an entertaining way of enhancing one's analytical skills?",
+                "options": {
+                  "A": "Improving mind-reading strategies.",
+                  "B": "Reading classic scientific literature.",
+                  "C": "Playing games that challenge one's mind.",
+                  "D": "Traveling to different places in the world."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。短文中提到，一个有趣味性到转管建磁落A经的方法可以提高你的分析能力，那就是玩智力游戏。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文中提到，一个有趣味性到转管建磁落A经的方法可以提高你的分析能力，那就是玩智力游戏。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What else does the speaker advise people to do to improve their analytical skills?",
+                "options": {
+                  "A": "Give others freedom to express themselves.",
+                  "B": "Expose themselves to different cultures.",
+                  "C": "Discard personal biases and prejudices.",
+                  "D": "Participate in debates or discussions."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。短文中提到，参加辩论、加入读书俱乐部或组织也是提高分析能力的好方法。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文中提到，参加辩论、加入读书俱乐部或组织也是提高分析能力的好方法。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1133.4,
+              1299.9
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "There's an endless amount of scientific data proving that dogs can develop strong bonds with their owners. People aren't kidding when they say they\"love\"their dog, or their dog\"loves\"them. But we're rather ignorant about the nature of the relationships that form between dogs. In an effort to understand the matter further, I spoke with Dr. Marc Bekoff, a researcher and former professor of animal behavior. The doctor's response to the question of whether or not dogs can fall in love like humans do was a straight \"Of course.\"He went on to say that if love is defined as a long-term commitment— meaning dogs seek one another out when they're apart, they're happy when they're reunited, they protect one another, they feed one another, they raise their children together—then of course dogs love each other. Now our furry friends don't really experience\"romantic\"love like in the movies, but they can form deep and lasting bonds with their fellow dogs as well as humans. In fact, evidence shows that most dogs stay with one partner their whole lives. In actuality, love between dogs can be even more intimate than human relationships. When they interact, they aren't afraid to smell each other and will express themselves clearly and honestly. Once again, it eems we have a lot to learn from dogs.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19,
+                  20,
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What does the passage say we don't know much about?",
+                "options": {
+                  "A": "The nature of relationships between dogs.",
+                  "B": "The reason a great many people love dogs.",
+                  "C": "Why dogs can be faithful friends of humans.",
+                  "D": "How dogs feel about their bonds with humans."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。短文中提到，人们在说他们\"爱\"狗或者狗\"爱\"他们的时候并不是在开玩笑，但人们对狗与狗之间关系的本质却一无所知。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文中提到，人们在说他们\"爱\"狗或者狗\"爱\"他们的时候并不是在开玩笑，但人们对狗与狗之间关系的本质却一无所知。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What does Dr. Marc Bekoff say about dogs?",
+                "options": {
+                  "A": "They have an unusual sense of responsibility.",
+                  "B": "They can respond to humans' questions.",
+                  "C": "They can fall in love just like humans.",
+                  "D": "They behave like other animals in many ways."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。短文中提到，为了进一步了解狗与狗之间的关系，讲话者与马克·柏柯夫博士进行了一场对话。当被问及狗是否会像人类一样陷入爱情时，马克·柏柯夫博士给出了肯定回答。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文中提到，为了进一步了解狗与狗之间的关系，讲话者与马克·柏柯夫博士进行了一场对话。当被问及狗是否会像人类一样陷入爱情时，马克·柏柯夫博士给出了肯定回答。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What does the speaker say about most dogs?",
+                "options": {
+                  "A": "They have their own joys and sorrows.",
+                  "B": "They experience true romantic love.",
+                  "C": "They help humans m various ways.",
+                  "D": "They stay with one partner for life."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。讲话者在短文最后提到，实际上有证据表明，大多数狗一生只有一个伴侣。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：讲话者在短文最后提到，实际上有证据表明，大多数狗一生只有一个伴侣。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1299.9,
+              1500.2
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A piece of history has been found thanks to a boy tripping on a rare,1.2-million-year-old animal fossil. In November 2016, Jude Sparks, now10, was on an outing with his family near their New Mexico home when he tripped over what he thought was a cow bone. Now, researchers at New Mexico State University are preserving this discovery, which was identified as an ancient elephant-like animal. Kyle Sparks, father of Jude, said he let his son decide what to do with the fossil. So Jude reached out to Peter Houde, a professor at New Mexico State University, who had experience with the same type of fossil in the past. The next day, Houde came out to see the fossil for himself. Houde told ABC News that he was quite excited about the find.\"It was fortunate that the family didn't try to dig up the fossil because that could destroy the specimen. They did the right thing by calling someone who would know what to do. It's great for the community because now everybody can appreciate it,\"he added.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23,
+                  24
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Houde and his fellow faculty members dug up the fossil in late May. They hope to return to the site with geologists for an additional search as there could be more fossils near the site. Jude and his family had been invited by the researchers to see the fossil being preserved at the university.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What did the boy Jude Sparks think he had discovered?",
+                "options": {
+                  "A": "A cow bone.",
+                  "B": "A rare animal.",
+                  "C": "A historical site.",
+                  "D": "A precious stone."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。短文开头部分提到，2016 年11月，裘德·斯帕克斯和家人一起在他们位于新墨西哥州的家附近游玩时，他被一块他认为是牛骨头的东西绊倒了。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文开头部分提到，2016 年11月，裘德·斯帕克斯和家人一起在他们位于新墨西哥州的家附近游玩时，他被一块他认为是牛骨头的东西绊倒了。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What are the researchers at New Mexico State University doing with the boy's discovery?",
+                "options": {
+                  "A": "Measuring it.",
+                  "B": "Preserving it.",
+                  "C": "Dating it.",
+                  "D": "Identifying it."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。短文中提到，现在新墨西哥州立大学的研究人员保存着这一发现，它被确认是一种类似大象的古老动物的化石。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文中提到，现在新墨西哥州立大学的研究人员保存着这一发现，它被确认是一种类似大象的古老动物的化石。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "What did Professor Peter Houde say when interviewed by ABC News?",
+                "options": {
+                  "A": "The site should have been protected.",
+                  "B": "The boy's family had acted correctly.",
+                  "C": "The boy should have called an expert.",
+                  "D": "The channel needs to interview the boy."
+                },
+                "answer": "B",
+                "analysis": "推理判断题。讲座中提到，皮特·乌德教授告诉美国广播公司新闻频道说，他对这一发现相当激动，幸运的是这家人没有试图将这个化石挖出来，因为那样会毁掉这个标本。他们给知道该怎么做的人打了电话，这种做法是正确的。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：讲座中提到，皮特·乌德教授告诉美国广播公司新闻频道说，他对这一发现相当激动，幸运的是这家人没有试图将这个化石挖出来，因为那样会毁掉这个标本。他们给知道该怎么做的人打了电话，这种做法是正确的。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What do the researchers plan to do?",
+                "options": {
+                  "A": "Search for similar fossils elsewhere.",
+                  "B": "Ask the university to reward Jude.",
+                  "C": "Conduct a more detailed search.",
+                  "D": "Seek additional funds for the search."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。短文最后提到，乌德教授和他的同事们在 5 月底进行了这一化石的挖掘工作，他们希望带着地质学家回到这个位置进一步搜寻，因为在这个位置附近可能还会有更多化石。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文最后提到，乌德教授和他的同事们在 5 月底进行了这一化石的挖掘工作，他们希望带着地质学家回到这个位置进一步搜寻，因为在这个位置附近可能还会有更多化石。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "Finally, some good news about airplane travel. If you are on a plane with a sick passenger, you are unlikely to get sick. That is the {{26}} of a new study that looked at how respiratory (呼吸道）viruses {{27}} on airplanes. Researchers found that only people who were seated in the same row as a passenger with the flu, for example—or one row in front of or behind that individual—had a high risk of catching the illness. All other passengers had only a very {{28}} chance of getting sick, according to the findings. Media reports have not necessarily presented {{29}} information about the risk of getting infected on an airplane in the past. Therefore, these new findings should help airplane passengers to feel less {{30}} to catching respiratory infections while traveling by air.\n\nPrior to the new study, little was known about the risks of getting {{31}} infected by common respiratory viruses, such as the flu or common cold, on an airplane, the researchers said. So, to {{32}} the risks of infection, the study team flew on 10 different {{33}} in the U.S. during the flu season. The researchers found that passengers sitting within two seats on {{34}} side of a person infected with the flu, as well as those sitting one row in front of or behind this individual, had about an 80 percent chance of getting sick. But other passengers were {{35}} safe from infection. They had a less than 3 percent chance of catching the flu.",
+      "passageZh": "终于有了一些关于飞机旅行的好消息。即使你和生病的旅客乘坐同一航班，你也不太可能会患病。这是一项新研究的结论，该研究关注的是呼吸道病毒如何在飞机上传播。研究人员发现，比如，只有和得了流感的乘客坐在同一排，或者坐在该乘客前一排或后一排的人被传染的风险较高。研究结果表明，所有其他乘客患病的概率都很小。在过去，媒体的报道未必能提供关于在飞机上被传染的风险的准确信息。因此，这些新发现应该可以帮助飞机乘客减轻对飞机旅行时容易感染呼吸道疾病的忧虑。\n\n研究人员说，在这项新研究之前，人们对在飞机上直接感染流感或普通感冒等普通呼吸道病毒的风险知之甚少。因此，为了评估感染的风险，研究团队在流感季期间在美国乘坐了10 个不同的航班。研究人员发现，坐在流感病人任何一侧两个座位之内的乘客，以及坐在此人前一排或后一排的乘客，患病的概率约为 80??但是其他乘客很大程度上不会被传染。他们患流感的概率不到 3??早餐真的是一",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "accurate",
+          "pos": "adj.",
+          "meaning": "准确的"
+        },
+        {
+          "letter": "B",
+          "word": "conclusion",
+          "pos": "n.",
+          "meaning": "结论"
+        },
+        {
+          "letter": "C",
+          "word": "directly",
+          "pos": "adv.",
+          "meaning": "直接地"
+        },
+        {
+          "letter": "D",
+          "word": "either",
+          "pos": "adj.",
+          "meaning": "也（不）"
+        },
+        {
+          "letter": "E",
+          "word": "evaluate",
+          "pos": "v.",
+          "meaning": "评价，评估"
+        },
+        {
+          "letter": "F",
+          "word": "explorations",
+          "pos": "",
+          "meaning": "探索"
+        },
+        {
+          "letter": "G",
+          "word": "flights",
+          "pos": "n.",
+          "meaning": "航班，班机"
+        },
+        {
+          "letter": "H",
+          "word": "largely",
+          "pos": "adv.",
+          "meaning": "在很大程度上，主要地"
+        },
+        {
+          "letter": "I",
+          "word": "nearby",
+          "pos": "adj.",
+          "meaning": "附近的"
+        },
+        {
+          "letter": "J",
+          "word": "respond",
+          "pos": "v.",
+          "meaning": "回应，作出反应"
+        },
+        {
+          "letter": "K",
+          "word": "slim",
+          "pos": "/adj.",
+          "meaning": "减肥"
+        },
+        {
+          "letter": "L",
+          "word": "spread",
+          "pos": "v.",
+          "meaning": "传播，蔓"
+        },
+        {
+          "letter": "M",
+          "word": "summit",
+          "pos": "n.",
+          "meaning": "顶点"
+        },
+        {
+          "letter": "N",
+          "word": "vividly",
+          "pos": "adv.",
+          "meaning": "生动地"
+        },
+        {
+          "letter": "O",
+          "word": "vulnerable",
+          "pos": "adj.",
+          "meaning": "易受伤的，感情"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "B",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前是定冠词 the，空格后是 of a new study 作后置定语，因此本空应填入名词。【语义判断】That 指代前一句的内容∶即使你和生病的旅客乘坐同一航班，你也不太可能会患病。空格后的句子提到，研究人员发现，比如，只有和得了流感的乘客坐在同一排，或者坐在该乘客前一排或后一排的人被传染的风险较高。由此可知，That 指的是一项新研究的结果，因此本空应填入含有\"结果，结论\"含义的名词，故本题 答案为B) conclusion。",
+          "analysisStructured": {
+            "conclusion": "选 B (conclusion · n. 结论)：That 指代前一句的内容∶即使你和生病的旅客乘坐同一航班，你也不太可能会患病。空格后的句子提到，研究人员发现，比如，只有和得了流感的乘客坐在同一排，或者坐在该乘客前一排或后一排的人被传染的风险较高。",
+            "locate": "空格前是定冠词 the，空格后是 of a new study 作后置定语，因此本空应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：名词 + [动词-ed 过去分词]（表被动“被挣得的钱”，与后面 adjusted 并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "L",
+          "analysis": "【考点】动词辨析题。【语法判断】空格位于 how引导的宾语从句中，作looked at 的宾语，该从句中缺少谓语动词，因此本空应填入动词。【语义判断】通读全文可知，本文介绍的新研究关注的是人们在飞机上感染呼吸道病毒的概率，涉及呼吸道病毒如何在飞机上传播，因此本空应填入含有\"传播，扩散\"含义的动词，故本题 答案为L) spread。",
+          "analysisStructured": {
+            "conclusion": "选 L (spread · v. 传播，蔓)：通读全文可知，本文介绍的新研究关注的是人们在飞机上感染呼吸道病毒的概率，涉及呼吸道病毒如何在飞机上传播，因此本空应填入含有\"传播，扩散\"含义的动词，故本题 答案为L) spread。",
+            "locate": "空格位于 how引导的宾语从句中，作looked at 的宾语，该从句中缺少谓语动词，因此本空应填入动词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 spread）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "K",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前是冠词 a和副词 very，空格后是名词 chance，因此本空应填入形容词。【语义判断】前一句提到，只有和得了流感的乘客坐在同一排，或者坐在该乘客前一排或后一排的人被传染的风险较高。由此可以推断，其他乘客被传染的风险较低，因此本空应填入含有\"低，小\"意义的形容词，故本题答案为 K）slim。",
+          "analysisStructured": {
+            "conclusion": "选 K (slim · /adj. 减肥)：前一句提到，只有和得了流感的乘客坐在同一排，或者坐在该乘客前一排或后一排的人被传染的风险较高。由此可以推断，其他乘客被传染的风险较低，因此本空应填入含有\"低，小\"意义的形容词，故本题答案为 K）slim。",
+            "locate": "空格前是冠词 a和副词 very，空格后是名词 chance，因此本空应填入形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 /adj.（本题选 slim）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "A",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格所在句基本成分齐全，空格后是名词 information，因此本空应填入形容词作定语。【语义判断】本句指出，在过去，媒体的报道未必能提供关于在飞机上被传染的风险的的信息。前面几句都在讲新研究的发现，指出生病乘客附近的人被传染的风险较高，所有其他乘客患病的概率都很小。本句说明过去的媒体报道，与新研究形成对比，因此本空应填入含有\"准确的\"含义的形容词，故本题答案为 A）accurate。",
+          "analysisStructured": {
+            "conclusion": "选 A (accurate · adj. 准确的)：本句指出，在过去，媒体的报道未必能提供关于在飞机上被传染的风险的的信息。前面几句都在讲新研究的发现，指出生病乘客附近的人被传染的风险较高，所有其他乘客患病的概率都很小。",
+            "locate": "空格所在句基本成分齐全，空格后是名词 information，因此本空应填入形容词作定语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 accurate）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "O",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前为系动词 feel和比较级标志词less，因此本空应填入形容词，且能与 to doing相搭配。【语义判断】所给形容词中，能与 to doing 搭配的只有 vulnerable，将 vulnerable带入句中，句意为∶因此，这些新发现应该可以帮助飞机乘客减轻对飞机旅行时容易感染呼吸道疾病的忧虑。因此，本题答案为 O）vulnerable。",
+          "analysisStructured": {
+            "conclusion": "选 O (vulnerable · adj. 易受伤的，感情)：所给形容词中，能与 to doing 搭配的只有 vulnerable，将 vulnerable带入句中，句意为∶因此，这些新发现应该可以帮助飞机乘客减轻对飞机旅行时容易感染呼吸道疾病的忧虑。因此，本题答案为 O）vulnerable。",
+            "locate": "空格前为系动词 feel和比较级标志词less，因此本空应填入形容词，且能与 to doing相搭配。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：to be + [形容词]（系动词 be 后接形容词；to be exact = 确切地说）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "C",
+          "analysis": "【考点】副词辨析题。【语法判断】空格所在句成分完整，空格位于 of 短语中，空格前是系动词 getting，空格后是过去分词infected，因此空格处应填入副词。【语义判断】通读全文可知，这项新研究关注的是人们在飞机上感染呼吸道病毒的概率。在飞机上跟患病乘客接触而感染的话，应该是直接感染，因此空格处应填入含有\"直接地\"意义的副词，故本题答案为 C）directly。",
+          "analysisStructured": {
+            "conclusion": "选 C (directly · adv. 直接地)：通读全文可知，这项新研究关注的是人们在飞机上感染呼吸道病毒的概率。在飞机上跟患病乘客接触而感染的话，应该是直接感染，因此空格处应填入含有\"直接地\"意义的副词，故本题答案为 C）directly。",
+            "locate": "空格所在句成分完整，空格位于 of 短语中，空格前是系动词 getting，空格后是过去分词infected，因此空格处应填入副词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 directly）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "E",
+          "analysis": "【考点】动词辨析题。【语法判断】空格所在部分是目的状语，to 是动词不定式的标志，因此空格处应填入动词原形。【语义判断】前一句提到，人们对在飞机上被普通呼吸道病毒感染的风险知之甚少。由此可知，研究团队是为了研究感染风险，因此应填入含有\"研究，评估\"意义的动词，故本题答案为 E）evaluate。",
+          "analysisStructured": {
+            "conclusion": "选 E (evaluate · v. 评价，评估)：前一句提到，人们对在飞机上被普通呼吸道病毒感染的风险知之甚少。由此可知，研究团队是为了研究感染风险，因此应填入含有\"研究，评估\"意义的动词，故本题答案为 E）evaluate。",
+            "locate": "空格所在部分是目的状语，to 是动词不定式的标志，因此空格处应填入动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：decide to + [动词原形]（看到不定式 to，后面直接填动词原形）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "G",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前为 10 different，因此本空应填入名词的复数形式。【语义判断】空格前有动词 flew，而且本文新研究的内容是呼吸道病毒在飞机上的传播。由此可知，为粪灌路研究团队会乘坐飞机，空格处应填入含有\"航班，飞机\"意义的名词，故本题答案为 G）flights。",
+          "analysisStructured": {
+            "conclusion": "选 G (flights · n. 航班，班机)：空格前有动词 flew，而且本文新研究的内容是呼吸道病毒在飞机上的传播。由此可知，为粪灌路研究团队会乘坐飞机，空格处应填入含有\"航班，飞机\"意义的名词，故本题答案为 G）flights。",
+            "locate": "空格前为 10 different，因此本空应填入名词的复数形式。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 flights）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "D",
+          "analysis": "【考点】语义推断题。【语法判断】空格前是介词 on，空格后是名词side，因此空格处可填入一个修饰 side 的词。【语义判断】本句指出，研究人员发现，坐在流感病人_____i _两个座位之内的乘客，以及坐在此人前一排或后一排的乘客，患病的概率约为 80??根据常识可知，飞机上的座位有左右两侧，而 side此处是单数，结合所给名词、形容词和限定词可判断本题 答案为D）either。either side 表示\"任何一侧\"。",
+          "analysisStructured": {
+            "conclusion": "选 D (either · adj. 也（不）)：本句指出，研究人员发现，坐在流感病人_____i _两个座位之内的乘客，以及坐在此人前一排或后一排的乘客，患病的概率约为 80??根据常识可知，飞机上的座位有左右两侧，而 side此处是单数，结合所给名词、形容词和限定词可判断本题 答案为D）either。",
+            "locate": "空格前是介词 on，空格后是名词side，因此空格处可填入一个修饰 side 的词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 either）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "H",
+          "analysis": "【考点】副词辨析题。【语法判断】空格所在句成分完整，空格前面是系动词 were，后面是形容词 safe，因此空格处应填入副词。【语义判断】上一句提到，在飞机上坐得离流感病人比较近的话，患病的概率约为 80??本句指出，但是其他乘客__ _不会被传染。紧接着下一句说明他们患流感的概率不到 3??由此可知，其他乘客很大可能不会被传染，因此本空应填入表达\"可能性较大\"的副词，故本题答案为 H）largely。",
+          "analysisStructured": {
+            "conclusion": "选 H (largely · adv. 在很大程度上，主要地)：上一句提到，在飞机上坐得离流感病人比较近的话，患病的概率约为 80??本句指出，但是其他乘客__ _不会被传染。",
+            "locate": "空格所在句成分完整，空格前面是系动词 were，后面是形容词 safe，因此空格处应填入副词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：to be + [形容词]（系动词 be 后接形容词；to be exact = 确切地说）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "Is Breakfast Really the Most Important Meal of the Day?",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "Along with old classics like \"carrots give you night vision\" and \"Santa doesn't bring toys to misbehaving children\", one of the most well-worn phrases of tired parents everywhere is that breakfast is the most important meal of the day. Many of us grow up believing that skipping breakfast is a serious mistake, even if only two thirds of adults in the UK eat breakfast regularly, according to the British Dietetic Association, and around three-quarters of Americans.",
+          "zh": "除了\"胡萝卜让你拥有夜视的能力\"和\"圣诞老人不会给表现不好的孩子带玩具\"等经典老话外，各地疲惫不堪的父母最常说的一句话就是早餐是一天中最重要的一餐。根据英国饮食协会的数据，即使只有三分之二的英国成年人有规律地吃早餐，我们中的很多人在成长过程中都认为不吃早餐是一个严重的错误。在美国，大约四分之三的成年人会有规律地吃早餐。"
+        },
+        {
+          "label": "B",
+          "en": "\"The body uses a lot of energy stores for growth and repair through the night,\" explains diet specialist Sarah Elder. \"Eating a balanced breakfast helps to up our energy, as well as make up for protein and calcium used throughout the night.\" But there's widespread disagreement over whether breakfast should keep its top spot in the hierarchy (等级）of meals. There have been concerns around the sugar content of cereal and the food industry's involvement in pro-breakfast research—and even one claim from an academic that breakfast is \"dangerous\".",
+          "zh": "\"人体需要消耗大量的能量储备来维持夜间的生长和修复，\"饮食专家莎拉·埃尔德解释说。\"吃一顿营养均衡的早餐有助于增加我们的能量，也有助于补充整夜消耗掉的蛋白质和钙。\"但是对于早餐是否应该在膳食等级结构中占据首位，存在普遍的分歧。人们对谷类早餐食品的含糖量和食品行业参与支持早餐的研究感到担忧———甚至有一位学者声称早餐是\"危险的\"。"
+        },
+        {
+          "label": "C",
+          "en": "What's the reality? Is breakfast a necessary start to the day or a marketing tactic by cereal companies? The most researched aspect of breakfast (and breakfast-skipping) has been its links to obesity. Scientists have different theories as to why there's a relationship between the two. In one US study that analysed the health data of 50,000 people over seven years, researchers found that those who made breakfast the largest meal of the day were more likely to have a lower body mass index (BMI) than those who ate a large lunch or dinner. The researchers argued that breakfast helps reduce daily calorie intake and improve the quality of our diet—since breakfast foods are often higher in fibre and nutrients.",
+          "zh": "现实是什么呢?早餐是一天必不可少的开始，还是谷类早餐食品公司的营销策略?关于早餐（和不吃早餐）研究最多的方面是它与肥胖的关系。对于两者之间为什么有关系，科学家们有不同的理论。美国的一项研究分析了5 万人七年来的健康数据。研究人员发现，将早餐作为一天中最丰盛的一餐的人，其身体质量指数（BMI）更有可能比午餐或晚餐吃得多的人低。研究人员认为，早餐有助于减少每日热量的摄入量，并改善我们的饮食质量，因为早餐食品通常含有较高的纤维和营养成分。"
+        },
+        {
+          "label": "D",
+          "en": "But as with any study of this kind, it was unclear if that was the cause—or if breakfast-skippers were just more likely to be overweight to begin with. To find out, researchers designed a study in which 52 obese women took part in a 12-weck weight loss programme. All had the same number of calories over the day, but half had breakfast, while the other half did not. What they found was that it wasn't breakfast itself that caused the participants to lose weight: it was changing their normal routine.",
+          "zh": "但与任何此类研究一样，还不清楚这是不是原因——也不清楚不吃早餐的人是否一开始就更容易超重。为了找出答案，研究人员设计了一项研究，52 名肥胖女性参加了为期12周的减肥项目。所有人一天摄入的热量都是一样的，但一半人吃早餐，另一半则不吃。研究人员发现，并不是早餐本身导致了参与者的体重下降，而是他们日常生活方式的改变。"
+        },
+        {
+          "label": "E",
+          "en": "If breakfast alone isn't a guarantee of weight loss, why is there a link between obesity and breakfastskipping? Alexandra Johnstone, professor of appetite research at the University of Aberdeen, argues that it may simply be because breakfast-skippers have been found to be less knowledgeable about nutrition and health. \"There are a lot of studies on the relationship between breakfast eating and possible health outcomes, but this may be because those who eat breakfast choose to habitually have health-enhancing behaviours such as regular exercise and not smoking,\" she says.",
+          "zh": "如果单靠早餐不能保证体重下降，为什么肥胖和不吃早餐有联系?阿伯丁大学食欲研究教授亚历山德拉·约翰斯通认为，这可能只是因为已有研究发现不吃早餐的人对营养和健康的了解较少。她说∶\"有很多关于吃早餐与可能的健康结果之间关系的研究，但这可能是因为那些吃早餐的人习惯性地选择有助于健康的行为，如经常锻炼和不吸烟。\""
+        },
+        {
+          "label": "F",
+          "en": "A 2016 review of 10 studies looking into the relationship between breakfast and weight management concluded there is \"limited evidence\" supporting or refuting (反驳）the argument that breakfast influences weight or food intake, and more evidence is required before breakfast recommendations can be used to help prevent obesity.",
+          "zh": "2016 年对 10 项关于早餐与体重管理之间关系的研究进行的综述得出结论∶支持或反驳\"早餐影响体重或食物摄入量\"这一论点的证据有限，还需要更多的证据才可使用早餐推荐来帮助预防肥胖。"
+        },
+        {
+          "label": "G",
+          "en": "Researchers from the University of Surrey and University of Aberdeen are halfway through research looking into the mechanisms behind how the time we eat influences body weight. Early findings suggest that a bigger breakfast is beneficial to weight control. Breakfast has been found to affect more than just weight. Skipping breakfast has been associated with a 27% increased risk of heart disease, a 21% higher risk of type 2 diabetes in men, and a 20% higher risk of type 2 diabetes in women. One reason may be breakfast's nutritional value partly because cereal is fortified (增加营养价值）with vitamins. In one study on the breakfast habits of 1,600 young people in the UK, researchers found that the fibre and micronutrient intake was better in those who had breakfast regularly. There have been similar findings in Australia, Brazil, Canada and the US.",
+          "zh": "萨里大学和阿伯丁大学关于吃饭时间对体重的影响机制的研究已经进行了一半。早期的研究结果表明，多吃早餐有助于控制体重。研究发现早餐不仅仅影响体重。不吃早餐会使患心脏病的风险增加27??男性患 2型糖尿病的风险增加 21??女性患 2 型糖尿病的风险增加20??其中一个原因可能是早餐的营养价值——部分原因是谷类食品中添加了维生素。在一项对英国1，600 名年轻人早餐习惯的研究中，研究人员发现，那些有规律地吃早餐的人的纤维和微量营养成分的摄入情况更好。澳大利亚、巴西、加拿大和美国也有类似的研究发现。"
+        },
+        {
+          "label": "H",
+          "en": "Breakfast is also associated with improved brain function, including concentration and language use. A review of 54 studies found that eating breakfast can improve memory, though the effects on other brain functions were inconclusive. However, one of the review's researchers, Mary Beth Spitznagel, says there is \"reasonable\" evidence breakfast does improve concentration—there just needs to be more research. \"Looking at studies that tested concentration the number of studies showing a benefit was exactly the same as the number that found no benefit,\" she says. \"And no studies found that eating breakfast was bad for concentration.\"",
+          "zh": "早餐也与改善大脑功能有关，包括专注力和语言使用。一篇对 54 项研究的综述发现，吃早餐可以改善记忆，不过对其他大脑功能的影响还没有定论。然而，这篇综述的研究人员之一玛丽·贝丝·斯皮兹纳格尔说，有\"合理的\"证据表明早餐确实能提高专注力——只是需要更多的研究。\"看看那些测试专注力的研究，显示有益处的研究数量与未发现益处的研究数量正好相同，\"她说。\"没有研究发现吃早餐不利于注意力的集中。\"有人认为，最重要的是我们早餐吃什么。澳大利亚联邦科学与工业研究组织的研究发现，高蛋白早餐能特别有效地降低人们当天晚些时候的食欲和消耗量。虽然谷类早餐食品仍然是英美早餐消费者坚定的最爱，但最近对\"成年人\"早餐谷类食品含糖量的调查发现，一些谷类早餐食品单份的含糖量超过了每日游离糖建议摄入量的四分之三，糖是谷类早餐食品中含量第二或第三高的成分。但是一些研究表明，如果我们要吃含糖的食物，最好早点儿吃。一项研究招募了 200 名肥胖成年人参加为期 16 周的节食，其中一半人在早餐中添加甜点，另一半则不添加。那些添加甜点的人平均多减重 40 磅——然而，这项研究无法显示长期效果。一篇对 54 项研究的综述发现，对于什么样的早餐更健康还没有达成共识，这篇综述得出结论，早餐的种类不如吃点儿早餐来得重要。"
+        },
+        {
+          "label": "I",
+          "en": "What's most important, some argue, is what we eat for breakfast. High-protein breakfasts have been found particularly effective in reducing the Ionging for food and consumption later in the day, according to research by the Australian Commonwealth Scientific and Industrial Research Organisation. While cereal remains a firm favourite among breakfast consumers in the UK and US, a recent investigation into the sugar content of 'adult' breakfast cereals found that some cereals contain more than three-quarters of the recommended daily amount of free sugars in each portion, and sugar was the second or third highest ingredient in cereals.\"",
+          "zh": ""
+        },
+        {
+          "label": "J",
+          "en": "But some research suggests if we're going to eat sugary foods, it's best to do it early. One study recruited 200 obese adults to take part in a 16-week-long diet, where half added dessert to their breakfast, and half didn't. Those who added dessert lost an average of 40 pounds more—however, the study was unable to show the long-term effects. A review of 54 studies found that there is no consensus yet on what type of breakfast is healthier, and conclude that the type of breakfast doesn't matter as much as simply eating something.",
+          "zh": ""
+        },
+        {
+          "label": "K",
+          "en": "While there's no conclusive evidence on exactly what we should be eating and when, the consensus is that we should listen to our own bodies and eat when we're hungry. \"Breakfast is most important for people who are hungry when they wake up,\" Johnstone says. \"Each body starts the day differently—and those individual differences need to be researched more closely,\" Spitznagel says. \"A balanced breakfast is really helpful, but getting regular meals throughout the day is more important to leave blood sugar stable through the day, which helps control weight and hunger levels,\" says Elder. \"Breakfast isn't the only meal we should be getting right.\"",
+          "zh": "虽然没有确凿的证据表明我们到底应该吃什么和什么时候吃，但人们的共识是，我们应该倾听自己的身体，在感觉饿的时候吃东西。约翰斯通说;\"早餐对那些醒来时就觉得饿的人来说是最重要的。\"斯皮兹纳格尔说∶\"每个人一天的开始都不一样，这些个体差异需要更仔细的研究。\"\"均衡的早餐确实很有帮助，但一天中有规律的饮食对保持血糖稳定更为重要，这有助于控制体重和饥饿程度，\"埃尔德说，\"早餐并不是我们应该吃好的唯——餐。\""
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "According to one professor, obesity is related to a lack of basic awareness of nutrition and health.",
+          "answer": "E",
+          "evidenceQuote": "Alexandra Johnstone, professor of appetite research at the University of Aberdeen, argues that it may simply be because breakfast-skippers have been found to be less knowledgeable about nutrition and health.",
+          "analysis": "【定位】由题干中的 professor、obesity、nutrition and health 定位到文章 E）段前两句。【精析】细节归纳题。定位句指出，阿伯丁大学食欲研究教授亚历山德拉·约翰斯通认为，肥胖和不吃早餐之所以有联系，可能只是因为已有研究发现不吃早餐的人对营养和健康的了解较少。题干中的 is related to 对应定位句中的 a link between...and...，题干中的 a lack of basic awareness of nutrition and health 对应定位句中的 be less knowledgeable about nutrition and health。题干是对定位句的归纳概括，故答案为 E）。",
+          "analysisStructured": {
+            "conclusion": "选 E：定位句指出，阿伯丁大学食欲研究教授亚历山德拉·约翰斯通认为，肥胖和不吃早餐之所以有联系，可能只是因为已有研究发现不吃早餐的人对营养和健康的了解较少。",
+            "locate": "由题干中的 professor、obesity、nutrition and health 定位到文章 E）段前两句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "be less knowledgeable about nutrition and health",
+                "target": "a lack of basic awareness of nutrition and health",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "Some scientists claim that people should consume the right kind of food at breakfast.",
+          "answer": "I",
+          "evidenceQuote": "While cereal remains a firm favourite among breakfast consumers in the UK and US, a recent investigation into the sugar content of 'adult' breakfast cereals found that some cereals contain more than three-quarters of the recommended daily amount of free sugars in each portion, and sugar was the second or third highest ingredient in cereals.\"",
+          "analysis": "【定位】由题干中的 scientists 和 consume the right kind of food定位到文章 D）段前两句。【精析】细节归纳题。定位段第一句指出，有人认为，最重要的是我们早餐吃什么。第二句接着用澳大利亚联邦科学与工业研究组织的研究发现来证明这一观点——高蛋白早餐能特别有效地降低人们当天晚些时候的食欲和消耗量。题干中的consume the right kind of food at breakfast 对应定位句中的 What's most important...is what we eat for breakfast，故答案为 I）。",
+          "analysisStructured": {
+            "conclusion": "选 I：定位段第一句指出，有人认为，最重要的是我们早餐吃什么。第二句接着用澳大利亚联邦科学与工业研究组织的研究发现来证明这一观点——高蛋白早餐能特别有效地降低人们当天晚些时候的食欲和消耗量。",
+            "locate": "由题干中的 scientists 和 consume the right kind of food定位到文章 D）段前两句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "Opinions differ as to whether breakfast is the most important meal of the day.",
+          "answer": "B",
+          "evidenceQuote": "\"Eating a balanced breakfast helps to up our energy, as well as make up for protein and calcium used throughout the night.\" But there's widespread disagreement over whether breakfast should keep its top spot in the hierarchy (等级）of meals.",
+          "analysis": "【定位】由题干中的 Opinions differ、breakfast 和the Most Important Meal定位到文章 B）段倒数第二句。【精析】同义转述题。定位句提到，对于早餐是否应该在膳食等级结构中占据首位，存在普遍的分歧。题干中的 Opinions differ 对应定位句中的widespread disagreement，题干中的 breakfast is the most important meal of the day 对应定位句中的 breakfast should keep its top spot in the hierarchy of meals，故答案为 B）。",
+          "analysisStructured": {
+            "conclusion": "选 B：定位句提到，对于早餐是否应该在膳食等级结构中占据首位，存在普遍的分歧。",
+            "locate": "由题干中的 Opinions differ、breakfast 和the Most Important Meal定位到文章 B）段倒数第二句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "widespread disagreement",
+                "target": "Opinions differ",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "It has been found that not eating breakfast is related to the incidence of certain diseases in some countries.",
+          "answer": "G",
+          "evidenceQuote": "Breakfast has been found to affect more than just weight.",
+          "analysis": "【定位】由题干中的 not eating breakfast、diseases定位到文章 G）段第四句。【精析】细节归纳题。定位句提到，不吃早餐会使患心脏病的风险增加 27??男性患 2 型糖尿病的风险增加 21??女性患 2 型糖尿病的风险增加20??题干中的 not eating breakfast 对应定位句中的 skipping breakfast，题干中的 is related to 对应定位句中的 has been associated with。另外，题干中的 the incidence of certain diseases是对定位句中 a 27?creased risk of heart disease，a21higher risk of type 2 diabetes in men,and a20higher risk of type 2 diabetes in women的归纳概括，故答案为 G）。",
+          "analysisStructured": {
+            "conclusion": "选 G：定位句提到，不吃早餐会使患心脏病的风险增加 27??男性患 2 型糖尿病的风险增加 21??女性患 2 型糖尿病的风险增加20??题干中的 not eating breakfast 对应定位句中的 skipping breakfast，题干中的 is related to 对应定位句中的 has been associated with。",
+            "locate": "由题干中的 not eating breakfast、diseases定位到文章 G）段第四句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "skipping breakfast",
+                "target": "not eating breakfast",
+                "note": "同义替换"
+              },
+              {
+                "source": "has been associated with",
+                "target": "is related to",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "Researchers found it was a change in eating habits rather than breakfast itself that induced weight loss.",
+          "answer": "D",
+          "evidenceQuote": "What they found was that it wasn't breakfast itself that caused the participants to lose weight: it was changing their normal routine.",
+          "analysis": "【定位】由题干中的 a change in eating habits 和weight loss 定位到文章 D）段最后一句。【精析】同义转述题。定位句提到，研究人员发现，并不是早餐本身导致了参与者的体重下降，而是他们日常生活方式的改变。题干中的 a change in eating habits 对应定位句中的 changing their normal routine，题干中的 induced weight loss 对应定位句中的 caused the participants to lose weight，故答案为 D）。",
+          "analysisStructured": {
+            "conclusion": "选 D：定位句提到，研究人员发现，并不是早餐本身导致了参与者的体重下降，而是他们日常生活方式的改变。",
+            "locate": "由题干中的 a change in eating habits 和weight loss 定位到文章 D）段最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "changing their normal routine",
+                "target": "a change in eating habits",
+                "note": "同义替换"
+              },
+              {
+                "source": "caused the participants to lose weight",
+                "target": "induced weight loss",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "To keep oneself healthy, eating breakfast is more important than choosing what to eat.",
+          "answer": "J",
+          "evidenceQuote": "A review of 54 studies found that there is no consensus yet on what type of breakfast is healthier, and conclude that the type of breakfast doesn't matter as much as simply eating something.",
+          "analysis": "【定位】由题干中的 healthy 和 choosing what to eat 定位到文章 J）段最后一句。【精析】同义转述题。定位句提到，一篇综述发现，对于什么样的早餐更健康还没有达成共识，但这篇综述得出结论，早餐的种类不如吃点儿早餐来得重要。题干中的 eating breakfast is more important than choosing what to eat 对应定位句中的 the type of breakfast doesn't matter as much as simply eating something，故答案为 J）。",
+          "analysisStructured": {
+            "conclusion": "选 J：定位句提到，一篇综述发现，对于什么样的早餐更健康还没有达成共识，但这篇综述得出结论，早餐的种类不如吃点儿早餐来得重要。",
+            "locate": "由题干中的 healthy 和 choosing what to eat 定位到文章 J）段最后一句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "It is widely considered wrong not to eat breakfast.",
+          "answer": "A",
+          "evidenceQuote": "Along with old classics like \"carrots give you night vision\" and \"Santa doesn't bring toys to misbehaving children\", one of the most well-worn phrases of tired parents everywhere is that breakfast is the most important meal of the day.",
+          "analysis": "【定位】由题干中的 widely、wrong 和 not to eat breakfast 定位到文章 A）段最后一句。【精析】同义转述题。定位句提到，根据一项调查数据，即使只有三分之二的英国成年人有规律地吃早餐，我们中的很多人在成长过程中都认为不吃早餐是一个严重的错误。题干中的 not to eat breakfast 对应定位句中的 skipping breakfast，题干中的 widely considered wrong 对应定位句中的a serious mistake，故答案为 A）。",
+          "analysisStructured": {
+            "conclusion": "选 A：定位句提到，根据一项调查数据，即使只有三分之二的英国成年人有规律地吃早餐，我们中的很多人在成长过程中都认为不吃早餐是一个严重的错误。",
+            "locate": "由题干中的 widely、wrong 和 not to eat breakfast 定位到文章 A）段最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "skipping breakfast",
+                "target": "not to eat breakfast",
+                "note": "同义替换"
+              },
+              {
+                "source": "a serious mistake",
+                "target": "widely considered wrong",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "More research is needed to prove that breakfast is related to weight loss or food intake.",
+          "answer": "F",
+          "evidenceQuote": "A 2016 review of 10 studies looking into the relationship between breakfast and weight management concluded there is \"limited evidence\" supporting or refuting (反驳）the argument that breakfast influences weight or food intake, and more eviden",
+          "analysis": "【定位】由题干中的 more research、weight loss 和food intake 定位到文章 F）段。【精析】细节归纳题。定位段提到，2016 年的一篇综述得出结论;支持或反驳\"早餐影响体重或食物摄入量\"这一论点的证据有限，还需要更多的证据才可使用早餐推荐来帮助预防肥胖。题干中的More research is needed 对应定位段中的 more evidence is required，题干是对定位段的归纳概括，故答案为 F）。",
+          "analysisStructured": {
+            "conclusion": "选 F：定位段提到，2016 年的一篇综述得出结论;支持或反驳\"早餐影响体重或食物摄入量\"这一论点的证据有限，还需要更多的证据才可使用早餐推荐来帮助预防肥胖。",
+            "locate": "由题干中的 more research、weight loss 和food intake 定位到文章 F）段。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "People who prioritise breakfasts tend to have lower calorie but higher nutritional intake.",
+          "answer": "C",
+          "evidenceQuote": "The researchers argued that breakfast helps reduce daily calorie intake and improve the quality of our diet—since breakfast foods are often higher in fibre and nutrients.",
+          "analysis": "【定位】由题干中的 lower calorie 和 higher nutritional intake 定位到文章 C）段最后两句。【精析】细节归纳题。定位句提到，美国的一项研究发现，将早餐作为一天中最丰盛的一餐的人，其身体质量指数更有可能比午餐或晚餐吃得多的人低。研究人员认为，早餐有助于减少每日热量的摄入量，并改善我们的饮食质量，因为早餐食品通常含有较高的纤维和营养成分。题干中的 People who prioritise breakfasts 对应定位句中的 those who made breakfast the largest meal of the day,题干中的 have lower calorie 和 higher nutritional intake 分别对应定位句中的 reduce daily calorie intake 和 higher in fibre and nutrients，故答案为 C）。",
+          "analysisStructured": {
+            "conclusion": "选 C：定位句提到，美国的一项研究发现，将早餐作为一天中最丰盛的一餐的人，其身体质量指数更有可能比午餐或晚餐吃得多的人低。研究人员认为，早餐有助于减少每日热量的摄入量，并改善我们的饮食质量，因为早餐食品通常含有较高的纤维和营养成分。",
+            "locate": "由题干中的 lower calorie 和 higher nutritional intake 定位到文章 C）段最后两句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "those who made breakfast the largest meal of the day",
+                "target": "People who prioritise breakfasts",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "Many studies reveal that eating breakfast helps people memorise and concentrate.",
+          "answer": "H",
+          "evidenceQuote": "A review of 54 studies found that eating breakfast can improve memory, though the effects on other brain functions were inconclusive.",
+          "analysis": "【定位】由题干中的 eating breakfast、memorise 和concentrate 定位到文章 H）段前三句。【精析】细节归纳题。定位段第一句提到，早餐也与改善大脑功能有关，包括专注力和语言使用。第二、三句接着指出，一篇综述发现，吃早餐可以改善记忆，也能够提高专注力。题干中的 helps people memorise and concentrate 对应定位句中的 improve memory 和 improve concentration，题干是对定位句的归纳概括，故答案为 H）。",
+          "analysisStructured": {
+            "conclusion": "选 H：定位段第一句提到，早餐也与改善大脑功能有关，包括专注力和语言使用。第二、三句接着指出，一篇综述发现，吃早餐可以改善记忆，也能够提高专注力。",
+            "locate": "由题干中的 eating breakfast、memorise 和concentrate 定位到文章 H）段前三句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "Textbooks represent an 11 billion dollar industry, up from $8 billion in 2014. Textbook publisher Pearson is the largest publisher—of any kind—in the world.",
+            "It costs about $1 million to create a new textbook. A freshman textbook will have dozens of contributors, from subject-matter experts through graphic and layout artists to expert reviewers and classroom testers. Textbook publishers connect professors, instructors and students in ways that alternatives, such as open e-textbooks and open educational resources, simply do not. This connection happens not only by means of collaborative development, review and testing, but also at conferences where faculty regularly decide on their textbooks and curricula for the coming year.",
+            "It is true that textbook publishers have recently reported losses, largely due to students renting or buying used print textbooks. But this can be chalked up to the excessively high cost of their books—which has increased over 1,000 percent since 1977. A restructuring of the textbook industry may well be in order. But this does not mean the end of the textbook itself.",
+            "While they may not be as dynamic as an iPad, textbooks are not passive or lifeless. For example, over the centuries, they have simulated (模拟）dialogues in a number of ways. From 1800 to the resent day, textbooks have done this by posing questions for students to answer inductively (归纳性地）. That means students are asked to use their individual experience to come up with answers to general questions. Today's psychology texts, for example, ask: \"How much of your personality do you think you inherited?\" while ones in physics say: \"How can you predict where the ball you tossed will land?\"",
+            "Experts observe that \"textbooks come in layers, something like an onion\". For an active learner, engaging with a textbook can be an interactive experience: Readers proceed at their own pace. They \"customize\" their books by engaging with different layers and linkages. Highlighting, Post-It notes, dog-ears and other techniques allow for further customization that students value in print books over digital forms of books."
+          ],
+          "paragraphsZh": [
+            "教科书代表着一个价值110 亿美元的产业，2014 年其产业价值为 80亿美元。教科书出版商皮尔森是世界各类出版商中最大的一个。",
+            "制作一本新教科书的成本约为 100 万美元。大一新生的教科书将会有几十位贡献者，从主题专家到插图和版面设计师，再到专业评审员和课堂测试员。教科书出版商们把教授、讲师和学生联系在一起，而教科书的替代品，诸如开放的电子教科书和开放的教育资源根本就做不到。这种联系不仅是通过协作式开发、评审和测试得以实现，还会在教职人员定期决定来年教科书和课程的会议上体现出来。",
+            "确实，教科书出版商最近报告了亏损，这些亏损很大程度上是因为学生们租用或购买二手纸质教科书。但这可以归咎于他们图书的成本过高——自1977年以来已经增长了1，000??对于教科书产业的调整已经势在必行。但这并不意味着教科书本身的终结。",
+            "尽管它们可能并不像 iPad 那样不断变化，但是教科书并不是被动的或无生命的。例如;几个世纪以来，它们用很多种方式模拟了对话。从1800年到现在，教科书通过向学生提出问题，让他们作出归纳",
+            "性回答来实现这一点。那就意味着学生们被要求利用自身经历来回答那些一般性问题。例如∶今天的心理学课本会问∶\"你认为你的性格中有多少是遗传得来的?\"而物理学课本则会问∶\"你怎样预测你扔出去的球会落在哪里?\"专家观察到，\"教科书就像洋葱一样，是一层一层的\"。对主动的学习者来说，专注于教科书的学习可以是一种互动体验。读者可以根据自己的步调进行学习。他们使用不同的层面和联系来\"定制\"自己的课本。学生们可以通过划重点、贴备注、折书角以及其他方法进一步定制自己的课本，这正是学生们重视纸质书多过数字图书的地方。"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What does the passage say about open educational resources?",
+              "options": {
+                "A": "They contribute to teaching as much as to learning.",
+                "B": "They don't profit as much as traditional textbooks do.",
+                "C": "They can't connect professors and students as textbooks do.",
+                "D": "They compete fiercely for customers with textbook producers."
+              },
+              "answer": "C",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的 open educational resources 定 【避错】文中并未提及 A）\"它们对教学的贡献和对位到第二段第三句。学习的贡献一样多\"，故排除。首段第一句提到，【精析】细节辨认题。定位句指出，教科书出版商教科书代表着一个价值 110 亿美元的产业，2014们把教授、讲师和学生联系在一起，而教科书的替年其产业价值为 80 亿美元。由此可见，传统教科代品，诸如开放的电子教科书和开放的教育资源根书蕴含着巨大的商机，但是并未与开放的教育资本就做不到。由此可见，开放的教育资源无法像传源在这方面进行比较，故排除 B）。第三段第一句统教科书那样将教授和学生联系起来，故答案为 C）。提到，教科书出版商最近报告了亏损，这些亏损很大程度上是因为学生们租用或购买二手纸质教科书，由此可见与出版商竞争客户的是二手教科书等，并未提到开放的教育资源，故排除 D）。",
+              "analysisStructured": {
+                "conclusion": "正确答案为 C。",
+                "locate": "由题干中的 open educational resources 定",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "首段第一句提到，【精析】细节辨认题。定位句指出，教科书出版商教科书代表着一个价值 110 亿美元的产业，2014们把教授、讲师和学生联系在一起，而教科书的替年其产业价值为 80 亿美元。由此可见，传统教科代品，诸如开放的电子教科书和开放的教育资源根书蕴含着巨大的商机，但是并未与开放的教育资本就做不到。由此可见，开放的教育资源无法像传源在这方面进行比较，故排除 B）"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "第三段第一句统教科书那样将教授和学生联系起来，故答案为 C）。提到，教科书出版商最近报告了亏损，这些亏损很大程度上是因为学生们租用或购买二手纸质教科书，由此可见与出版商竞争客户的是二手教科书等，并未提到开放的教育资源，故排除 D）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What is the main cause of the publishers' losses?",
+              "options": {
+                "A": "Failure to meet student need.",
+                "B": "Industry restructuring.",
+                "C": "Emergence of e-books.",
+                "D": "Falling sales."
+              },
+              "answer": "D",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的 main cause of the publishers' losses 定位到第三段第一句。【精析】推理判断题。定位句提到，教科书出版商最近报告了亏损，这些亏损很大程度上是因为学生们租用或购买二手纸质教科书。由此可知，造成出版商亏损的主要原因是一些学生不购买新的教科书，而去买一些二手书，从而导致了销售量的下降，故答案为 D）。【避错】第四段第一句提到，尽管它们可能并不像iPad那样不断变化，但是教科书并不是被动的或无生命的。由此可见，教科书是可以满足学生们的需求的，A）的表述错误，故排除。第三段倒数第二句提到，要想摆脱这种销售困境，需要重新调整产业结构，B）属于应对策略，而非亏损的原因，故排除。第三段第一句提到，出版商的这些亏损很大程度上是因为学生们租用或购买二手纸质教科书。由此可见，并不是电子书的出现导致了出版商的亏损，故排除 C）。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句提到，教科书出版商最近报告了亏损，这些亏损很大程度上是因为学生们租用或购买二手纸质教科书。由此可知，造成出版商亏损的主要原因是一些学生不购买新的教科书，而去买一些二手书，从而导致了销售量的下降，故答案为 D）。",
+                "locate": "由题干中的 main cause of the publishers' losses 定位到第三段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "第三段第一句提到，出版商的这些亏损很大程度上是因为学生们租用或购买二手纸质教科书。由此可见，并不是电子书的出现导致了出版商的亏损，故排除 C）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What does the textbook industry need to do?",
+              "options": {
+                "A": "Reform its structures.",
+                "B": "Cut its retail prices.",
+                "C": "Find replacements for printed textbooks.",
+                "D": "Change its business strategy periodically."
+              },
+              "answer": "A",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的 the textbook industry 定位到第三段第二、三句。【精析】细节辨认题。定位句指出，教科书成本过高，自 1977 年以来已经增长了 1，000??对于教科书产业的调整已经势在必行。由此可见，要想摆脱销售困境，教科书产业最需要做的就是调整产业结构，故答案为 A）。【避错】第三段第二句指出，教科书的成本过高，但并未提及要降低零售价格，故排除 B）。第二段第三句指出，教科书出版商们把教授、讲师和学生联系在一起，而教科书的替代品根本就做不到。由此可见，寻找纸质教科书的替代品并不是教科书产业的可取方法，故排除 C）。文中并未提及 D）\"定期改变经营策略\"，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句指出，教科书成本过高，自 1977 年以来已经增长了 1，000??对于教科书产业的调整已经势在必行。由此可见，要想摆脱销售困境，教科书产业最需要做的就是调整产业结构，故答案为 A）。",
+                "locate": "由题干中的 the textbook industry 定位到第三段第二、三句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "第三段第二句指出，教科书的成本过高，但并未提及要降低零售价格，故排除 B）"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "第二段第三句指出，教科书出版商们把教授、讲师和学生联系在一起，而教科书的替代品根本就做不到。由此可见，寻找纸质教科书的替代品并不是教科书产业的可取方法，故排除 C）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What are students expected to do in the learning process?",
+              "options": {
+                "A": "Think carefully before answering each question.",
+                "B": "Ask questions based on their own understanding.",
+                "C": "Answer questions using their personal experience.",
+                "D": "Give answers showing their respective personality."
+              },
+              "answer": "C",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的 students 和 the learning process 定位到第四段第三、四句。【精析】细节辨认题。定位句提到，从 1800 年到现在，教科书通过向学生提出问题，让他们作出归纳性回答来实现这一点。那就意味着学生们被要求利用自身经历来回答那些一般性问题。由此可见，学生们在学习教科书时需要用自己的经验回答问题，故答案为 C）。【避错】第四段第四句提到，学生们需要利用自身经历来回答那些一般性问题。文中并没有提到学生在回答每个问题前仔细思考，故排除A）。文中并未提及学生是基于什么提出问题，故排除 B）。第四段第四句提到，学生们需要利用自身经历来回答一般性问题，而非给出体现各自个性的答案，D）不符合文义，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句提到，从 1800 年到现在，教科书通过向学生提出问题，让他们作出归纳性回答来实现这一点。那就意味着学生们被要求利用自身经历来回答那些一般性问题。",
+                "locate": "由题干中的 students 和 the learning process 定位到第四段第三、四句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "第四段第四句提到，学生们需要利用自身经历来回答那些一般性问题。文中并没有提到学生在回答每个问题前仔细思考，故排除A）"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "文中并未提及学生是基于什么提出问题，故排除 B）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What do experts say about students using textbooks?",
+              "options": {
+                "A": "They can digitalize the prints easily.",
+                "B": "They can learn in an interactive way.",
+                "C": "They can purchase customized versions.",
+                "D": "They can adapt the material themselves."
+              },
+              "answer": "B",
+              "evidencePara": 5,
+              "analysis": "【定位】由题干中的 experts 和 students using textbooks 定位到最后一段前两句。【精析】推理判断题。定位句指出，专家观察到，\"教科书就像洋葱一样，是一层一层的\"。对主动的学习者来说，专注于教科书的学习可以是一种互动体验。由此可见，专家认为，学生在使用教科书时，能够以互动的方式来学习，故答案为 B）。【避错】最后一段第四句提到，学生们可以\"定制\"自己的课本，但是并没有提及将印刷品数字化，故排除 A）。最后一段第五句提到，学生们可以通过划重点、贴备注、折书角以及其他方法进一步定制自己的课本，并未提及是否购买定制版本，定制也不等同于改编，C）、D）与文义不符，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句指出，专家观察到，\"教科书就像洋葱一样，是一层一层的\"。对主动的学习者来说，专注于教科书的学习可以是一种互动体验。",
+                "locate": "由题干中的 experts 和 students using textbooks 定位到最后一段前两句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "最后一段第四句提到，学生们可以\"定制\"自己的课本，但是并没有提及将印刷品数字化，故排除 A）"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "When we think of animals and plants, we have a pretty good way of dividing them into two distinct groups: one converts sunlight into energy and the other has to eat food to make its energy. Well, those dividing lines come crashing down with the discovery of a sea slug(海姑蛹）that's truly half animal and half plant. It's pretty incredible how it has managed to hijack the genes of the algae (藻类）on which it feeds.",
+            "The slugs can manufacture chlorophyll, the green pigment (色素）in plants that captures energy from sunlight, and hold these genes within their body. The term kleptoplasty is used to describe the practice of using hijacked genes to create nutrients from sunlight. And so far, this green sea slug is the only known animal that can be truly considered solar-powered, although some animals do exhibit some plant-like behaviors. Many scientists have studied the green sea slugs to confirm that they are actually able to create energy from sunlight.",
+            "In fact, the slugs use the genetic material so well that they pass it on to their future generations. Their babies retain the ability to produce their own chlorophyll, though they can't generate energy from sunlight until they've eaten enough algae to steal the necessary genes, which they can't yet produce on their own.",
+            "\"There's no way on earth that genes from an alga should work inside an animal cell,\" says Sidney Pierce from the University of South Florida. \"And yet here, they do. They allow the animal to rely on sunshine for its nutrition. So if something happens to their food source, they have a way of not starving to death until they find more algae to eat.\"",
+            "The sea slugs are so good at gathering energy from the sun that they can live up to nine months without having to eat any food. They get all their nutritional needs met by the genes that they've hijacked from the algae."
+          ],
+          "paragraphsZh": [
+            "当我们想到动物和植物时，我们有一个很好的方法将它们分成不同的两组∶一组将阳光转化为能量，另一组必须摄入食物来制造能量。那么，这些分界线随着一种真正半动物半植物的海蛄输的发现而崩塌。相当令人难以置信的是，它是如何成功劫持了它的食物即藻类的基因的。",
+            "海蛄蟾能够制造叶绿素——植物体内的这种绿色色素从阳光中获取能量——并且把这些基因保存在体内。\"盗食质体\"这个术语用来描述利用劫持来的基因从阳光中制造营养物质的行为。尽管一些动物确实展现出一些类似植物的行为，但这种绿色的海蜓喻是迄今为止唯——种已知的可以真正意义上做到以太阳能为动力的动物。很多科学家已经对这种绿色海蜓蟾进行了研究以证实它们确实能够从阳光中制造能量。",
+            "事实上，海蜓蟾很好地利用了这种基因物质，并将其传给它们的后代。幼小的海蜓愉保留了这种可以自己制造叶绿素的能力，尽管它们只有吃掉足够多的藻类、窃取这种必要的基因才能利用阳光产生能量，它们无法自己制造这种基因。",
+            "南佛罗里达大学的西德尼·皮尔斯说∶\"藻类基因根本不可能在动物细胞内奏效。但是在海蜓输身上，它们却做到了。它们使得动物可以依靠阳光获取营养。所以，如果它们的食物源受到某种影响，在找到更多的藻类进食之前，它们有一种方法不至于饿死。\"",
+            "海蜓蟾很擅长从太阳中吸取能量，因此它们可以在不吃任何食物的情况下生存 9 个月。它们从藻类身上劫持的基因可以满足它们所有的营养需求。你了解中国"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What is the distinctive feature of a sea slug?",
+              "options": {
+                "A": "It looks like both a plant and animal.",
+                "B": "It lives half on animals and half on plants.",
+                "C": "It converts some sea animals into plants.",
+                "D": "It gets energy from both food and sunlight."
+              },
+              "answer": "D",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的 the distinctive feature of a sea slug 和题文同序原则定位到第一段。【精析】推理判断题。定位段指出，有一个很好的方法将动物和植物分为两组∶一组将阳光转化为能量，另一组必须摄入食物来制造能量，而半动物半植物的海蜓输打破了这些分界线。由此可见，海蜓喻既可以通过食物也可以通过阳光来获取能量，故 答案为D）。【避错】第一段第二句提到，这些分界线在海蟠输这种生物面前轰然崩塌，因为它是真正的半动物半植物生物，但这不代表它的外形看上去既像植物又像动物，A）选项与原文不符，故排除。文中并未提及 B）\"它把一些海洋动物转化为植物\"，故排除。第二段第一句提到，海蜓蟾能够制造叶绿素———植物体内的这种绿色色素从阳光中获取能量——并且把这些基因保存在体内。由此可见，海恬输并不是既吃动物又吃植物，而是通过食物和阳光来获取能量，故排除 C）。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位段指出，有一个很好的方法将动物和植物分为两组∶一组将阳光转化为能量，另一组必须摄入食物来制造能量，而半动物半植物的海蜓输打破了这些分界线。由此可见，海蜓喻既可以通过食物也可以通过阳光来获取能量，故 答案为D）。",
+                "locate": "由题干中的 the distinctive feature of a sea slug 和题文同序原则定位到第一段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "第二段第一句提到，海蜓蟾能够制造叶绿素———植物体内的这种绿色色素从阳光中获取能量——并且把这些基因保存在体内。由此可见，海恬输并不是既吃动物又吃植物，而是通过食物和阳光来获取能量，故排除 C）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What enables the sea slug to live like a plant?",
+              "options": {
+                "A": "The genes it captures from the sea plant algae.",
+                "B": "The nutrients it hijacks from other species.",
+                "C": "The mechanism by which it conserves energy.",
+                "D": "The green pigment it inherits from its ancestors."
+              },
+              "answer": "A",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的 the sea slug、live like a plant和题文同序原则定位到第二段。【精析】推理判断题。定位段提到，海恬输能够制造叶绿素——植物体内的这种绿色色素从阳光中获取能量——并且把这些基因保存在体内。\"盗食质体\"这个术语用来描述利用劫持来的基因从阳光中制造营养物质的行为。由此可知，海蛄蟾之所以能够像植物一样活着，是因为它从藻类身上获取了可以制造叶绿素的基因，故答案为 A）。【避错】B）\"它储存能量的机制\"在文中没有提到，故排除。文章第一段最后一句提到，它成功地劫持了它的食物即藻类的基因。由此可见，海蜓蛤是从其他物种中劫取可以获得营养物质的基因，而不是直接劫取营养物质，C）\"它从其他物种中劫持的营养物质\"表述错误，故排除。第三段第二句提到，海蜓蛤需要吃掉足够多的藻类来窃取这种必要的基因，它们无法自己制造这种基因。由此可见，它们的叶绿素并不是从先辈那里遗传而来的，故排除 D）\"它从先辈那里遗传来的绿色色素\"。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位段提到，海恬输能够制造叶绿素——植物体内的这种绿色色素从阳光中获取能量——并且把这些基因保存在体内。\"盗食质体\"这个术语用来描述利用劫持来的基因从阳光中制造营养物质的行为。",
+                "locate": "由题干中的 the sea slug、live like a plant和题文同序原则定位到第二段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "B）\"它储存能量的机制\"在文中没有提到，故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "第三段第二句提到，海蜓蛤需要吃掉足够多的藻类来窃取这种必要的基因，它们无法自己制造这种基因。由此可见，它们的叶绿素并不是从先辈那里遗传而来的，故排除 D）\"它从先辈那里遗传来的绿色色素\""
+                  }
+                ]
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What does the author say about baby sea slugs?",
+              "options": {
+                "A": "They can live without sunlight for a long time.",
+                "B": "They can absorb sunlight right after their birth.",
+                "C": "They can survive without algae for quite some time.",
+                "D": "They can produce chlorophyll on their own."
+              },
+              "answer": "D",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的 baby sea slugs 定位到第三段第二句。【精析】细节辨认题。定位句指出，幼小的海蜓蛤保留了这种可以自己制造叶绿素的能力，它们需要吃掉足够多的藻类来窃取这种必要的基因，因为它们无法自己制造这种基因，只有这样，它们才能够从阳光中获取能量。由此可见，当幼小的海蛄翰吃掉足够多的藻类并获得藻类基因时，它们就可以自己制造叶绿素了，故答案为 D）。【避错】文中未提及 A）\"它们可以在没有阳光的情况下存活很久\"和 C）\"它们能在没有藻类的情况下存活很长时间\"，故排除。由定位句可知，它们并不是一出生就能吸收阳光，B）与文义不符，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句指出，幼小的海蜓蛤保留了这种可以自己制造叶绿素的能力，它们需要吃掉足够多的藻类来窃取这种必要的基因，因为它们无法自己制造这种基因，只有这样，它们才能够从阳光中获取能量。",
+                "locate": "由题干中的 baby sea slugs 定位到第三段第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What does Sidney Pierce say about genes from an alga?",
+              "options": {
+                "A": "They are stolen from animals like the sea slug.",
+                "B": "They can't function unless exposed to sunlight.",
+                "C": "They don't usually function inside animal cells.",
+                "D": "They can readily be converted to sea slug genes."
+              },
+              "answer": "C",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的 Sidney Pierce 和 genes from an alga 定位到第四段第一句。【精析】推理判断题。定位句提到了西德尼·皮尔斯的话∶藻类基因根本不可能在动物细胞内奏效。但是在海恬蛤身上，它们却做到了。由此可见，根据西德尼·皮尔斯的观点，通常情况下，藻类基因是不能在动物细胞内起作用的，故答案为 C）。【避错】文章未提及 A）\"它们是从海恬输等动物身上偷来的\"，故排除。定位句提到，藻类基因不可能在动物细胞内奏效，由此可见这与有无阳光无关，故排除 B）。文章第三段第二句指出，海蟠输需要吃掉足够多的藻类来窃取这种必要的基因，D）不符合文义，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句提到了西德尼·皮尔斯的话∶藻类基因根本不可能在动物细胞内奏效。但是在海恬蛤身上，它们却做到了。",
+                "locate": "由题干中的 Sidney Pierce 和 genes from an alga 定位到第四段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "定位句提到，藻类基因不可能在动物细胞内奏效，由此可见这与有无阳光无关，故排除 B）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What do we learn about sea slugs from the passage?",
+              "options": {
+                "A": "They behave the way most plant species do.",
+                "B": "They can survive for months without eating.",
+                "C": "They will turn into plants when they mature.",
+                "D": "They will starve to death without sunlight."
+              },
+              "answer": "B",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的 sea slugs 和题文同序原则定位到最后一段。【精析】细节辨认题。定位段指出，海恬输很擅长从太阳中吸取能量，因此它们可以在不吃任何食物的情况下生存 9 个月。由此可见，海蜓输在有阳光的情况下，即使不进食也可以存活数月，故答案为 B）。【避错】第二段第三句指出，尽管一些动物确实展现出一些类似植物的行为，但这种绿色的海蜓输是迄今为止唯——种已知的可以真正意义上做到以太阳能为动力的动物。但这并不代表它的行为方式和大多数植物类似，故排除 A）。文中并未提及 C）\"当它们发育成熟后将变成植物\"，故排除。海蜓喻作为一种动物，即使没有阳光，也可以通过食物来获取能量，并不会饿死，故排除 D）。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位段指出，海恬输很擅长从太阳中吸取能量，因此它们可以在不吃任何食物的情况下生存 9 个月。由此可见，海蜓输在有阳光的情况下，即使不进食也可以存活数月，故答案为 B）。",
+                "locate": "由题干中的 sea slugs 和题文同序原则定位到最后一段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "第二段第三句指出，尽管一些动物确实展现出一些类似植物的行为，但这种绿色的海蜓输是迄今为止唯——种已知的可以真正意义上做到以太阳能为动力的动物。但这并不代表它的行为方式和大多数植物类似，故排除 A）"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "海蜓喻作为一种动物，即使没有阳光，也可以通过食物来获取能量，并不会饿死，故排除 D）"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "中国的家庭观念与其文化传统有关。和睦的大家庭曾非常令人羡慕。过去四代同堂并不少见。由于这个传统许多年轻人婚后继续与父母同住。今天，这个传统正在改变。随着住房条件的改善，越来越多年轻夫妇选择与父母分开住。但他们之间的联系仍然很密切。许多老年人仍然帮清照看孙辈。年轻夫妇也抽时间探望父母，特别是在春节和中秋节等重要节日。",
+    "referenceEn": "Chinese concepts of family are related to Chinese cultural traditions. A harmonious extended family used to be very enviable. In the past, it was not uncommon for four generations to live together. Because of this tradition, many young people continued to live with their parents after getting married. Today, this tradition is changing. As housing conditions improve, more and more young couples choose to live apart from their parents. However, they till have a close relationship. Many of the elderly still help look after their grandchildren. Young couples also take time to visit their parents, such as the Spring Festival and the Mid-Autumn Festival.",
+    "keyPhrases": [
+      "孝道 the filial piety",
+      "和谐的关系 harmonious relationship",
+      "尊老爱幼 respect the old and cherish the young",
+      "传统价值观 traditional value"
+    ],
+    "analysis": "1.第一句的主干是\"观念与文化传统有关\"，可用\"A is related to B\"或\"Arelates to B\"来翻译，即本句可译为\"Chinese concepts of family are related to Chinese cultural traditions.\"。本句中的\"其\"译成英文时，为避免歧义，应明确译成 Chinese。2.第二句中的\"曾\"暗示本句要用一般过去时。\"令人羡慕\"可用英语中的惯用搭配 be an object of envy来翻译。\"非常令人羡慕\"也可简单译为be very enviable。3.第三句可译为it is not uncommon/unusual for sb.to do sth.句型，用it作形式主语，将真正的主语to do sth.置于句末，并用for 引出不定式的逻辑主语。\"四代同堂\"即四代入住在一起，因此本句可译为\"in the past，it was not uncommon/unusual for four generations to live together.\"。4.第四句说的是过去的情况，应用一般过去时。\"由于\"后接的是名词短语\"这个传统\"，故可译为 Due to 或 Because of。\"婚后\"可译为 after marriage/getting married或 after they got married。\"继续做某事\"的常见表达为 continue doing/to do sth.或 keep（on）doing sth.。5.第五句中的\"今天\"和\"正在\"暗示本句用现在进行时。\"正在改变\"可译为 is changing（change为动词）或is undergoing changes（change为可数名词）。6.第六句具体谈现在的变化，时态用一般现在时。\"随着⋯⋯\"可译为伴随状语，也可译为\"介词 +名词短语\"，即 With the improvement/betterment of housing conditions。\"选择做某事\"常译为 choose to dosth.。\"与父母分开住\"的主语为\"年轻夫妇\"，故可译为 live apart from their parents。7. 第七句中的\"他们之间的联系仍然很密切\"可译为 they still have a close relationship 或 their relationship remains/stays close。8.第八句中的\"许多老年人\"可译为 Many of the elderly/aged。\"帮着做especially during important festivals 某事\"常译为help（to）do sth.或 assist（sb.）in doing sth.。\"孙辈\"即老年人的孙子/孙女，译为 their grandchildren。9.第九句中的\"抽时间做某事\"可译为 take time to do sth.。\"在⋯⋯等重basic concept 基本观念nuclear family 核心家庭immediate family 直系亲属a family of three 三口之家connection between A and BA和B之间的联系要节日\"可译为 during important festivals such as/like...。"
+  }
+}

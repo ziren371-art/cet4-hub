@@ -1,0 +1,2378 @@
+{
+  "id": "2026-06-set2",
+  "title": "2026年6月英语四级真题（第2套）",
+  "year": 2026,
+  "month": 6,
+  "set": 2,
+  "audioPath": "audio/2026-06-set2.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "Suppose your university newspaper is inviting submissions from the students for its coming edition on future applications of robots on campus. You are now to write an essay for submission. You will have 30 minutes to write the essay. You should write at least 120 words but not more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "With the rapid development of technology, robots have gradually been applied in various industries and fields.\n\nConsequently, robots, for my part, will also be introduced into campus life in the future, reshaping students' daily experiences. ②To begin with, robots will become powerful assistants in learning and research. In laboratories, robots are able to finish repetitive operations and record experimental data accurately, which improves the overall efficiency of experiments. In addition, robots can handle various campus affairs. For instance, intelligent delivery robots can transport packages or meals to dormitories, while robotic cleaners keep the campus tidy. Last but not least, robots can create a safer environment. Security robots can patrol at night, detect smoke or abnormal sounds, and then send alerts to the control center immediately.\n\nTo sum up, robots will bring great convenience and efficiency to future campuses. ③There is no doubt that they will make our campus life more colorful.",
+    "sampleTranslation": "①随着科技的飞速发展，机器人已逐渐应用于各个行业和领域。因此，在我看来，未来机器人也将融入校园生活，重塑学生的日②首先，机器人将成为学习和科研的得力助手。在实验室中，机器人能够完成重复性操作并准确记录实验数据，从而提高实验的整体效率。此外，机器人还能处理各种校园事务。例如，智能配送机器人可把快递包裹或餐食送到宿舍，而清洁机器人则能让校园保持整洁。最后但同样重要的是，机器人可以创造一个更安全的环境。安保机器人可以在夜间巡逻，探测烟雾或异常声响，并立即向控制中心发出警报。总之，机器人将为未来的校园生活带来极大的便利与效率。③毫无疑问，它们会让我们的校园生活更加丰富多彩。",
+    "scoringPoints": [
+      "作文要求以“机器人在未来校园中的应用”为话题展开论述。首段点明科技发展背景，引出“机器人将融入",
+      "校园生活，重塑日常体验”的核心观点。主体段围绕机器人在校园中的应用场景进行分层论述。一是强调机器人",
+      "在学习与科研场景的辅助作用，有助于提升学术效率；二是阐述机器人在校园日常事务中的应用，如物资配送、校",
+      "园卫生等，为师生提供便利；三是说明机器人在校园安全管理中的功能，如夜间巡逻、隐患预警等，筑牢校园安全",
+      "防线。最后一段总结全文，重申机器人对校园的积极影响。",
+      "·范文&译文·"
+    ],
+    "usefulExpressions": [
+      "powerful assistants 得力助手",
+      "repetitive operations 重复性操作",
+      "campusaffairs 校园事务",
+      "abnormal sounds 异常声响"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter On Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              154.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A 104-year-old woman is selling the house she has lived in since she was two years old. [1JNancy Gifford was born months after the end of the First World War and spent 102 years living in her three-bedroom house in the Somerset Village of Street. She is now putting it on the market, having lived in it through the Second World War and the invention of television. Her family bought the house for 200 pounds in 1921. And it is now priced at some 170,000 pounds. According to the Bank of England's inflation calculator, 200 pounds in 1921 would be worth 7,750 pounds today. According to the estate agent, the house was built in 1882 and originally featured a well for the entire road. Except for some changes in the toilet and wash area, much of the house remains the same. Mrs Gifford is selling the house and moving to a nursing home in nearby Glastonbury because of her health.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What does the news report sayaboutNancyGifford?",
+                "options": {
+                  "A": "She was born months after the end of World War I.",
+                  "B": "She has been living in her house throughout her life.",
+                  "C": "She suffered a great deal during the Second World War.",
+                  "D": "She is a 102-year-old woman living in Somerset Village"
+                },
+                "answer": "A",
+                "analysis": "答案为A)。句[1]提到,南希·吉福德出生于第一次世界大战结束数月之后。A项对应录音内容，故为答案。其中was born months after the end of为录音原词复现，World War I对应录音中的the First World War。【干扰项排除】录音开头提到南希·吉福德正在出售她从两岁起就一直居住的房子，而非一生都住在这栋房子里，故排除B）项；录音只提到南希·吉福德在这栋房子里经历了第二次世界大战（having lived in it through the Second World War），但并未提及她在第二次世界大战期间遭受了很多苦难，C)项属于无中生有，故排除；D)项中的102年是南希·吉福德在房子里居住的时长，且录音开头点明她是104岁（A 104-year-old woman）,D）项与录音内容不符，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：句[1]提到,南希·吉福德出生于第一次世界大战结束数月之后。A项对应录音内容，故为答案。",
+                  "locate": "听力原文关键句（Q1 对应处）",
+                  "stemZh": "关于南希·吉福德，新闻报道中提到了什么？",
+                  "paraphrases": [
+                    {
+                      "source": "the First World War",
+                      "target": "World War I",
+                      "note": "同义替换"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "与原文相反",
+                      "reason": "录音开头提到南希·吉福德正在出售她从两岁起就一直居住的房子，而非一生都住在这栋房子里，故排除B）项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "录音只提到南希·吉福德在这栋房子里经历了第二次世界大战（having lived in it through the Second World War），但并未提及她在第二次世界大战期间遭受了很多苦难，C)项属于无中生有，故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "与原文相反",
+                      "reason": "D)项中的102年是南希·吉福德在房子里居住的时长，且录音开头点明她是104岁（A 104-year-old woman）,D）项与录音内容不符，故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "WhyisMrsGifford selling the house?",
+                "options": {
+                  "A": "She has been persuaded by the estate agent.",
+                  "B": "She needs the money badly for her health.",
+                  "C": "She is leaving Glastonbury Village",
+                  "D": "She is moving to a nursing home."
+                },
+                "answer": "D",
+                "analysis": "答案为D)。句[2]提到，吉福德夫人打算卖掉房子，搬到附近格拉斯顿伯里的一家养老院，原因是她的身体状况不佳。D)项是对录音中moving to a nursing home的原词复现,故为答案。【干扰项排除】录音未提及房产经纪人劝她卖房，故排除A)项；录音只提到健康问题是她搬家的原因，但未提及她因为健康问题而急需用钱，B)项属于过度解读，故排除；格拉斯顿伯里是养老院所在地，她是搬去这里，而非离开，C)项与录音内容相，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：句[2]提到，吉福德夫人打算卖掉房子，搬到附近格拉斯顿伯里的一家养老院，原因是她的身体状况不佳。D)项是对录音中moving to a nursing home的原词复现,故为答案。",
+                  "locate": "听力原文关键句（Q2 对应处）",
+                  "stemZh": "吉福德夫人为何要出售这栋房子？",
+                  "paraphrases": [
+                    {
+                      "source": "moving to a nursing home",
+                      "target": "选项 D",
+                      "note": "原词复现"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "录音未提及房产经纪人劝她卖房，故排除A)项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "录音只提到健康问题是她搬家的原因，但未提及她因为健康问题而急需用钱，B)项属于过度解读，故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "与原文相反",
+                      "reason": "格拉斯顿伯里是养老院所在地，她是搬去这里，而非离开，C)项与录音内容相，故排除"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              154.8,
+              265.0
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "The navy rescued a man who survived 24 days floating in the sea on a boat by eating tomato sauce and vegetable powder. The man, 47, wrote the word HELP in English on the boat, which was key to his rescue. The man told authorities that his experience began in December when currents swept the sailboat out to sea while he was making repairs. To survive, the man collected rainwater with a cloth. He had to constantly remove water from the boat to prevent it from sinking. He also tried to light a fire to send a distress signal without success. Finally, a plane passed by and he signaled with a mirror. He said the navy told him that he was spotted when the plane passed again. The sailboat was abandoned at sea when the man was picked up by a nearby merchant ship. He was found in good health but had lost weight.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3,
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What does the news report say was key to the man's rescue?",
+                "options": {
+                  "A": "The navy's timely arrival.",
+                  "B": "His rich sailing experience",
+                  "C": "The word HELP written on the boat.",
+                  "D": "His use of a mirror to send a signal."
+                },
+                "answer": "C",
+                "analysis": "答案为C)。句[3]提到，这名47岁男子在船上写下了英文单词“HELP”,这成为他获救的关键。C)项是对录音中wrote the word HELP in English on the boat的同义转述，故为答案。【干扰项排除】海军是最终实施救援的一方，但录音并未说海军及时抵达是男子获救的关键，故排除A)项；录音未提及男子有丰富的航海经验，故排除B）项；利用镜子发出信号是男子中途尝试的求救手段，但这只是辅助行为，不是他获救的关键，故排除D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：句[3]提到，这名47岁男子在船上写下了英文单词“HELP”,这成为他获救的关键。C)项是对录音中wrote the word HELP in English on the boat的同义转述，故为答案。",
+                  "locate": "听力原文关键句（Q3 对应处）",
+                  "stemZh": "新闻报道称，什么对该男子的获救起到了关键作用？",
+                  "paraphrases": [
+                    {
+                      "source": "wrote the word HELP in English on the boat",
+                      "target": "选项 C",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "海军是最终实施救援的一方，但录音并未说海军及时抵达是男子获救的关键，故排除A)项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "录音未提及男子有丰富的航海经验，故排除B）项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "片面/答非所问",
+                      "reason": "利用镜子发出信号是男子中途尝试的求救手段，但这只是辅助行为，不是他获救的关键，故排除D)项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What do we learn about the man when he was rescued?",
+                "options": {
+                  "A": "He lost all consciousness.",
+                  "B": "He was in good condition.",
+                  "C": "He was too distressed to pick himself up.",
+                  "D": "He entirely abandoned himself to despair."
+                },
+                "answer": "B",
+                "analysis": "答案为B)。句[4]提到,他被发现时健康状况良好,但体重减轻了。B)项是对录音中was found in good health的同义转述，故为答案。【干扰项排除】录音未提及他失去意识以及悲痛消沉,A)项和C)项属于无中生有，故均排除；录音提到男子尝试多种求救方法：在船上写下英文单词HELP（wrote the word“HELP”in English on the boat）、用布收集雨水（collected rainwater with a cloth）、生火发出求救信号（light a fire to send a distress signal）以及用镜子发出信号（signaled with a mirror）,这一系列自救行为表明他并非陷人绝望，故排除D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：句[4]提到,他被发现时健康状况良好,但体重减轻了。B)项是对录音中was found in good health的同义转述，故为答案。",
+                  "locate": "听力原文关键句（Q4 对应处）",
+                  "stemZh": "我们可以了解到这名男子获救时的什么信息？",
+                  "paraphrases": [
+                    {
+                      "source": "was found in good health",
+                      "target": "选项 B",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "录音未提及他失去意识以及悲痛消沉,A)项和C)项属于无中生有，故均排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "录音未提及他失去意识以及悲痛消沉,A)项和C)项属于无中生有，故均排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "与原文相反",
+                      "reason": "录音提到男子尝试多种求救方法：在船上写下英文单词HELP（wrote the word“HELP”in English on the boat）、用布收集雨水（collected rainwater with a cloth）、生火发出求救信号（light a fire to send a distress signal）以及用镜子发出信号（signaled with a mirror）,这一系列自救行为表明他并非陷人绝望，故排除D)项"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              265.0,
+              415.1
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "The board of Denver public schools is set to close several elementary and middle schools to make up for a decreased budget caused by declining enrollment. The specific schools will be announced in the coming days, a district spokesperson said. The school board approved criteria to close schools with fewer than 215 students, as well as schools with fewer than 275 students and a projected decline in enrollment. In the next three years, the district expects to enroll 3,000 fewer elementary and middle school students, it said. 3,000 students may not seem like that many students, but to a budget where you're receiving per-pupil funding, that's about 36 million dollars, district spokesperson Scott Bribble said. \" We know that there are impacts and it's heartbreaking and difficult work, [7jbut in order for the district to stay out of debt, it's a step that needs to be taken,\" he said. The district said the decreased budget means it cannot provide the same mental health supports, social and emotional services or specialized programming to schools with lower enrollments.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  6
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What do we learn about the elementary and middle schools to be closed in Denver?",
+                "options": {
+                  "A": "Their efforts to provide social services have been ignored.",
+                  "B": "They have been criticized by the Denver school board.",
+                  "C": "They have taken various steps to get more funding.",
+                  "D": "Their enrollment has been on a noticeable decline."
+                },
+                "answer": "D",
+                "analysis": "答案为D)。句[5]提到,丹佛公立学校董事会计划关闭几所小学和中学,以弥补因入学人数下降而导致的预算减少。由此可知,丹佛将要关闭的小学和中学的人学人数已出现下降趋势。D)项是对录音中declining enrollment的同义转述，故为答案。【干扰项排除】录音提到的是预算减少意味着无法再提供同样的心理健康支持、社交和情感服务（the decreased budget means it cannot provide the same mental health supports, social and emotional services）,并非学校为提供社会服务所做的努力被忽视了,故排除A)项;B)项和C)项在录音中均未提及,故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：句[5]提到,丹佛公立学校董事会计划关闭几所小学和中学,以弥补因入学人数下降而导致的预算减少。由此可知,丹佛将要关闭的小学和中学的人学人数已出现下降趋势。",
+                  "locate": "听力原文关键句（Q5 对应处）",
+                  "stemZh": "关于在丹佛将要关闭的小学和中学，我们了解到了什么？",
+                  "paraphrases": [
+                    {
+                      "source": "declining enrollment",
+                      "target": "选项 D",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "与原文相反",
+                      "reason": "录音提到的是预算减少意味着无法再提供同样的心理健康支持、社交和情感服务（the decreased budget means it cannot provide the same mental health supports, social and emotional services）,并非学校为提供社会服务所做的努力被忽视了,故排除A)项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "B)项和C)项在录音中均未提及,故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "B)项和C)项在录音中均未提及,故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What does the Denver district expect to do in the next three years?",
+                "options": {
+                  "A": "Approve criteria for closing schools with decreased funding.",
+                  "B": "Enroll 3,000 fewer elementary and middle school students.",
+                  "C": "Decide which elementary and middle schools to close.",
+                  "D": "Alter its per-pupil funding policy on a rational basis."
+                },
+                "answer": "B",
+                "analysis": "答案为B)。句[6]提到,该校区表示,在未来三年内,预计小学和中学的入学人数将减少3000人。B）项是对录音中enroll 3 000 fewer elementary and middle school students的原词复现，故为答案。【干扰项排除】录音中提到学校董事会通过了关闭学校的标准（The school board approved criteria to close schools）,这是已经发生了的事情，而非未来三年内会发生，A)项时间范围错误，故排除；录音中明确提到具体关停学校名单会在未来几天公布（The specific schools will be announced in the coming days），而不是未来三年才决",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：句[6]提到,该校区表示,在未来三年内,预计小学和中学的入学人数将减少3000人。B）项是对录音中enroll 3 000 fewer elementary and middle school students的原词复现，故为答案。",
+                  "locate": "听力原文关键句（Q6 对应处）",
+                  "stemZh": "丹佛校区预计在未来三年内会怎样?",
+                  "paraphrases": [
+                    {
+                      "source": "enroll 3 000 fewer elementary and middle school students",
+                      "target": "选项 B",
+                      "note": "原词复现"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "与原文相反",
+                      "reason": "录音中提到学校董事会通过了关闭学校的标准（The school board approved criteria to close schools）,这是已经发生了的事情，而非未来三年内会发生，A)项时间范围错误，故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "Why are some schools in Denver to be closed according to the district spokesperson?",
+                "options": {
+                  "A": "To enable the district to remain competitive.",
+                  "B": "To avoid a negative impact on its economy.",
+                  "C": "To keep the district free of debt",
+                  "D": "To obtain the expected funding"
+                },
+                "answer": "C",
+                "analysis": "答案为C)。录音开头提到了丹佛校区计划关闭一些小学和中学,其后丹佛校区发言人在句[7]明确提到,为了让校区不陷入债务,这是必须采取的一步。必须采取的一步（a step that needs to be taken）即关闭一些学校。由此可知,C)项是对录音中in order for the district to stay out of debt的同义转述，故为答案。【干扰项排除】“让校区保持竞争力”和“当地经济”在录音中均未提及，故排除A)项和B)项；录音表明生源减少会导致拔款变少，“获取预期的经费”与录音逻辑相反，故排除D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：录音开头提到了丹佛校区计划关闭一些小学和中学,其后丹佛校区发言人在句[7]明确提到,为了让校区不陷入债务,这是必须采取的一步。必须采取的一步（a step that needs to be taken）即关闭一些学校。",
+                  "locate": "听力原文开头",
+                  "stemZh": "根据校区发言人的说法，丹佛的一些学校为什么要关闭？",
+                  "paraphrases": [
+                    {
+                      "source": "in order for the district to stay out of debt",
+                      "target": "选项 C",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "“让校区保持竞争力”和“当地经济”在录音中均未提及，故排除A)项和B)项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "“让校区保持竞争力”和“当地经济”在录音中均未提及，故排除A)项和B)项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "与原文相反",
+                      "reason": "录音表明生源减少会导致拔款变少，“获取预期的经费”与录音逻辑相反，故排除D)项"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter On Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              415.1,
+              621.1
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Good afternoon, Theater Bookings International. My name's Philip. How may I help you today?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Oh, good afternoon. My name is Helen. [ 8jI've been trying to book tickets for the musical Cats in London on the evening of May the 28th. But I can't get the computer to accept my card payment. I've tried three times, but it just doesn't want to take it.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "That's okay, madam. I can book it and take the payment over the phone if that's not a problem for you.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "That would be wonderful. I'm not very good with computers. [9jMy husband usually does all of these things, but he is in Italy on a business trip until next Thursday. And I know how quickly these things can sell out.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "They do indeed, madam. Firstly, can you confirm that it's the performance of Cats on May the 28th at the Lion Theatre in London at 7:30 p.m?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Yes, that's the one and I will need two tickets, please, not too close to the front.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Actually, all the tickets at the front are already sold out anyway, but I can offer you two upstairs near the middle. I assume that you don't want to be too high up.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Oh, my goodness, no. [11jI'm scared of heights, and you can never see anything if you are too high up anyway.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "No problem, madam. I'll reserve those for you now. And all we need after that is the details of your card number and your forename, and then we are done.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "Why does the woman call the man?",
+                "options": {
+                  "A": "To book tickets for a musical.",
+                  "B": "To enquire about the price of cats.",
+                  "C": "To pay for her afternoon flight to London.",
+                  "D": "To have her personal computer repaired."
+                },
+                "answer": "A",
+                "analysis": "答案为A)。女士在句[8]中提到,她一直在试着预订伦敦音乐剧《猫》在5月28日晚上的门票，但电脑就是不接受她的银行卡付款。她已经试了三次了，但就是不能扣款。由此可知，女士订票失败，给男士打电话是为了预定一场音乐剧的门票。A)项是对录音中to book tickets for the musical Cats的同义转述,故为答案。【干扰项排除】 Cats是音乐剧的名称,不是动物猫咪,B)项曲解了单词在录音中的含义,故排除；录音未提及女士飞往伦敦的航班，故排除C)项；女士的电脑只是支付失败，录音中未提及找人修理她的个人电脑，故排除D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：女士在句[8]中提到,她一直在试着预订伦敦音乐剧《猫》在5月28日晚上的门票，但电脑就是不接受她的银行卡付款。她已经试了三次了，但就是不能扣款。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "?女士为什么给男士打电话？",
+                  "paraphrases": [
+                    {
+                      "source": "to book tickets for the musical Cats",
+                      "target": "选项 A",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "C",
+                      "tag": "干扰项",
+                      "reason": "Cats是音乐剧的名称,不是动物猫咪,B)项曲解了单词在录音中的含义,故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "女士的电脑只是支付失败，录音中未提及找人修理她的个人电脑，故排除D)项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "What do we learn about the woman'shusband?",
+                "options": {
+                  "A": "He frequents the Lion Theatre.",
+                  "B": "He knows how to sell things well.",
+                  "C": "He is a computer science expert.",
+                  "D": "He is away on a business trip."
+                },
+                "answer": "D",
+                "analysis": "答案为D)。女士在句[9]提到,这些事情通常都是她丈夫做的,但他现在在意大利出差，下周四才回来。D)项是对录音中he is in Italy on a business trip的同义转述,故为答案。【干扰项排除】A)项和C)项在录音中均未提及,故排除;B)项是根据录音中女士提到的And I know how东西,故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：女士在句[9]提到,这些事情通常都是她丈夫做的,但他现在在意大利出差，下周四才回来。D)项是对录音中he is in Italy on a business trip的同义转述,故为答案。",
+                  "locate": "听力原文关键句（Q9 对应处）",
+                  "stemZh": "关于女士的丈夫，我们可以了解到什么？",
+                  "paraphrases": [
+                    {
+                      "source": "he is in Italy on a business trip",
+                      "target": "选项 D",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "A)项和C)项在录音中均未提及,故排除"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "B)项是根据录音中女士提到的And I know how东西,故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "A)项和C)项在录音中均未提及,故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "What does the man say about the tickets at the front?",
+                "options": {
+                  "A": "They are sold at a discount.",
+                  "B": "They are in low demand",
+                  "C": "They are no longer available.",
+                  "D": "They are not too expensive."
+                },
+                "answer": "C",
+                "analysis": "答案为C)。句[10]明确提到,前排的所有票都已经卖完了。C)项是对录音内容的同义转述,故为答案。其中no longer available对应录音中的sold out。【干扰项排除】录音未提及前排的票是否打折以及价格高低，故排除A)项和D)项；前排的票全部卖完，说明需求很高,B)项表述与录音相反,故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：句[10]明确提到,前排的所有票都已经卖完了。C)项是对录音内容的同义转述,故为答案。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "关于前排的票,男士提到了什么？",
+                  "paraphrases": [
+                    {
+                      "source": "sold out",
+                      "target": "no longer available",
+                      "note": "同义替换"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "录音未提及前排的票是否打折以及价格高低，故排除A)项和D)项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "与原文相反",
+                      "reason": "前排的票全部卖完，说明需求很高,B)项表述与录音相反,故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "录音未提及前排的票是否打折以及价格高低，故排除A)项和D)项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "What does the woman say she is scared of?",
+                "options": {
+                  "A": "Heights.",
+                  "B": "Circus.",
+                  "C": "Wild animals.",
+                  "D": "Dark nights."
+                },
+                "answer": "A",
+                "analysis": "各 答案为A)。女士在句[11]中明确提到她害怕高处。A)项是录音中heights的原词复现,故为答案。【干扰项排除】录音未提及马戏团、野生动物以及漆黑的夜晚，故排除B)项、C)项和D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：各 答案为A)。女士在句[11]中明确提到她害怕高处。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "女士说她害怕什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "录音未提及马戏团、野生动物以及漆黑的夜晚，故排除B)项、C)项和D)项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "录音未提及马戏团、野生动物以及漆黑的夜晚，故排除B)项、C)项和D)项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "录音未提及马戏团、野生动物以及漆黑的夜晚，故排除B)项、C)项和D)项"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              621.1,
+              801.9
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Hi, John. Why haven't you answered my text messages lately?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Oh, I didn't know you had sent any. I turned off my phone almost a week ago and haven't turned it back on since then.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Why would you do something like that when our phones make our lives so much more convenient?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "[ 13J Well, I downloaded an app that recorded how much time I spent on my phone, and I was shocked to realize I was using my phone an average of eight hours a day. And on my worst day, I used it for twelve hours.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Were you addicted to mobile phone games? I had a friend who was, and he sometimes played them all day and into the night.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "No, my problem was I was spending too much time on social media, messaging friends, and commenting on other people's posts.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "I do all of that too, as well as shopping online, and paying for everything with my phone. That is really why I don't see how anyone could live without a mobile phone. How do you buy things or communicate with your friends?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Since I've stopped using my phone, I go to physical stores and pay in cash. I've actually met friends for meals at cafes and restaurants.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "[15JThat's great for you. But my friends and family don't live in this city, so we can't see each other often. And I don't have any choice but to chat with them online.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "Why hasn't the man answered the woman's text messages lately?",
+                "options": {
+                  "A": "He finds it bothersome to reply.",
+                  "B": "He has switched off his phone.",
+                  "C": "He hasn't got the time to text back.",
+                  "D": "He doesn't know how to respond."
+                },
+                "answer": "B",
+                "analysis": "答案为B)。句[12-1]中,女士问男士最近为什么一直不回她的短信。男士在句[12-2]中回答道：“我差不多一周前就把手机关机了，从那以后就一直没再开机。”由此可知，B）项是对录音内容的同义转述，其中switched off对应录音中的turned off,故为答案。【干扰项排除】A)项和C)项在录音中均未提及,故排除；男士是没看到短信，而不是不知道如何回复，故排除D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：句[12-1]中,女士问男士最近为什么一直不回她的短信。男士在句[12-2]中回答道：“我差不多一周前就把手机关机了，从那以后就一直没再开机。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "这位男士最近为什么没有回复这位女士的短信？",
+                  "paraphrases": [
+                    {
+                      "source": "turned off",
+                      "target": "switched off",
+                      "note": "同义替换"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "A)项和C)项在录音中均未提及,故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "A)项和C)项在录音中均未提及,故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "与原文相反",
+                      "reason": "男士是没看到短信，而不是不知道如何回复，故排除D)项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What was the man shocked to realize after he downloaded the app?",
+                "options": {
+                  "A": "His lack of sufficient sleep at night.",
+                  "B": "His addiction to mobile phone games.",
+                  "C": "His excessive use of the mobile phone",
+                  "D": "His high frequency of surfing the net."
+                },
+                "answer": "C",
+                "analysis": "答案为C)。男士在句[13]中提到,他下载了一个应用,能记录他在手机上花了多少时间,然后他震惊地意识到，他平均每天使用手机长达八个小时。最糟糕的一天是他使用了十二个小时。由此可知，男士震惊地意识到他过度使用手机。C)项是对录音内容的正确推断,故为答案。【干扰项排除】录音未提及男士的夜间睡眠情况，故排除A)项；录音中，男士明确否定自己沉迷于手机游戏，B)项与录音内容相悸，故排除；让男士震惊的是他使用手机的时长，而非上网频率，故排除D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：男士在句[13]中提到,他下载了一个应用,能记录他在手机上花了多少时间,然后他震惊地意识到，他平均每天使用手机长达八个小时。最糟糕的一天是他使用了十二个小时。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "这位男士下载了应用之后，震惊地意识到了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "录音未提及男士的夜间睡眠情况，故排除A)项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "录音中，男士明确否定自己沉迷于手机游戏，B)项与录音内容相悸，故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "与原文相反",
+                      "reason": "让男士震惊的是他使用手机的时长，而非上网频率，故排除D)项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "Whatdidthemanspendmuchtimedoingwithhisphone?",
+                "options": {
+                  "A": "Shopping online and paying for his purchases",
+                  "B": "Communicating with friends on social media.",
+                  "C": "Exploring whatever content to his liking.",
+                  "D": "Sharing and posting pictures and videos."
+                },
+                "answer": "B",
+                "analysis": "答案为B)。句[14]提到,男士花了太多时间在社交媒体上,给朋友发消息，以及评论别人的帖子。B）项是对录音内容的同义转述，故为答案。其中Communicating with friends对应录音中的messaging friends on social media为原词复现。【干扰项排除】网上购物和线上付款是女士的行为，与男士无关，A)项混淆主体，故排除；C)项和D)项在录音中均未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：句[14]提到,男士花了太多时间在社交媒体上,给朋友发消息，以及评论别人的帖子。B）项是对录音内容的同义转述，故为答案。",
+                  "locate": "听力原文关键句（Q14 对应处）",
+                  "stemZh": "男士在手机上花费很多时间做什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "偷换概念",
+                      "reason": "网上购物和线上付款是女士的行为，与男士无关，A)项混淆主体，故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "C)项和D)项在录音中均未提及，故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "C)项和D)项在录音中均未提及，故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "Why does the woman say she has to use her mobile phone?",
+                "options": {
+                  "A": "She prefers chatting with others online to meeting them.",
+                  "B": "There are few physical stores near where she lives.",
+                  "C": "Ordering meals online is a great convenience to her.",
+                  "D": "She needs to talk with her friends and family far away."
+                },
+                "answer": "D",
+                "analysis": "答案为D)。女士在句[15]中说道：“那对你来说挺好的。但我的朋友和家人都不住在这个城市，所以我们没法经常见面。我别无选择，只能和他们在线聊天。”由此可知，女士需要使用手机与朋友和家人聊天。D）项是对录音内容的概述，故为答案。【干扰项排除】女士并未提到自己更喜欢线下见面还是在线上聊天，故排除A)项；“实体店”和“线上点餐”在录音中均未提及,故排除B)项和C)项",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：女士在句[15]中说道：“那对你来说挺好的。但我的朋友和家人都不住在这个城市，所以我们没法经常见面。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "女士为什么说她不得不使用手机？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "女士并未提到自己更喜欢线下见面还是在线上聊天，故排除A)项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "“实体店”和“线上点餐”在录音中均未提及,故排除B)项和C)项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "“实体店”和“线上点餐”在录音中均未提及,故排除B)项和C)项"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              801.9,
+              1018.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "If US workers want to switch jobs, they'd better do it now. Last year, job switchers earned far higher wage increases than those staying in their jobs, but the gap is now closing.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "A three-month moving average of annual wage increases from the Atlanta Federal Reserve Bank's wage tracker shows that US job switchers got the highest wage increase last July, when the measure touched 8.5 percent. Since then, it has gone up and down, and has been going steadily down since November. The gap in wage gains between people who switched jobs and those who stayed in their jobs is now closing. On average, people who changed jobs have almost always gotten better pay raises than those who stayed, but in the past the difference was usually around one percentage point. In July, though, the gap widened to 2.6 percentage points. But now wage growth is slowing down for everyone, and job switchers are getting smaller wage bumps in their new jobs. At the moment, those who change jobs get an average 7.3% raise every year, while those who stay get a 5.4% raise. That suggests the demand for workers has reached or is at least nearing its peak. The labor market is likely cooling, because even a shortage of workers isn't overcoming the historic imbalance between employers and employees in the US: the volume of income that workers take home as a proportion of what the US economy produces is still falling.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What does the passage say about the gap in wage gains between job switchers and those who stay in their jobs?",
+                "options": {
+                  "A": "It is now narrowing.",
+                  "B": "It keeps increasing.",
+                  "C": "It has remained huge.",
+                  "D": "It will soon disappear."
+                },
+                "answer": "A",
+                "analysis": "答案为A)。句[16]提到,跳槽者与留职者之间的薪资增长差距正在收窄。A)项是对录音中the gap...is now closing的同义转述，故为答案。【干扰项排除】录音明确提到薪资增长差距正在收窄,并非持续增大或一直很大,B)项和C)项与录音内容相，故均排除；录音中未提到该差距会很快消失，故排除D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：句[16]提到,跳槽者与留职者之间的薪资增长差距正在收窄。A)项是对录音中the gap...is now closing的同义转述，故为答案。",
+                  "locate": "听力原文关键句（Q16 对应处）",
+                  "stemZh": "关于跳槽者和留职者之间的薪资增长差距，篇章表述了什么？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "与原文相反",
+                      "reason": "录音明确提到薪资增长差距正在收窄,并非持续增大或一直很大,B)项和C)项与录音内容相，故均排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "与原文相反",
+                      "reason": "录音明确提到薪资增长差距正在收窄,并非持续增大或一直很大,B)项和C)项与录音内容相，故均排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "录音中未提到该差距会很快消失，故排除D)项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What do we learn about wage growth now?",
+                "options": {
+                  "A": "It is fluctuating between 5-7%.",
+                  "B": "It is slowing down for everyone",
+                  "C": "It is faster for those who stay in their jobs.",
+                  "D": "It is inadequate for dealing with inflation."
+                },
+                "answer": "B",
+                "analysis": "答案为B)。句[17]提到7月，这一差距扩大至2.6个百分点，但现如今所有人的薪资增长都在放缓，跳槽者在新岗位上能拿到的加薪幅度也缩水了。B)项是对录音中wage growth is slowing down for everyone的原词复现，故为答案。【干扰项排除】录音中提到的5.4%、7.3%分别是留职者和跳槽者的年均加薪比例，并非薪资增长在5%-7%之间波动，故排除A)项；录音提到跳槽者年均加薪7.3%，而留职者仅5.4%。因此，留职者薪资增速更慢，C)项与录音内容相悖，故排除;D)项在录音中未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：句[17]提到7月，这一差距扩大至2.6个百分点，但现如今所有人的薪资增长都在放缓，跳槽者在新岗位上能拿到的加薪幅度也缩水了。B)项是对录音中wage growth is slowing down for everyone的原词复现，故为答案。",
+                  "locate": "听力原文关键句（Q17 对应处）",
+                  "stemZh": "我们现在对薪资增长有什么了解？",
+                  "paraphrases": [
+                    {
+                      "source": "wage growth is slowing down for everyone",
+                      "target": "选项 B",
+                      "note": "原词复现"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "与原文相反",
+                      "reason": "录音中提到的5.4%、7.3%分别是留职者和跳槽者的年均加薪比例，并非薪资增长在5%-7%之间波动，故排除A)项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "与原文相反",
+                      "reason": "录音提到跳槽者年均加薪7.3%，而留职者仅5.4%。因此，留职者薪资增速更慢，C)项与录音内容相悖，故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "D)项在录音中未提及，故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "Whatisthelabormarketlikelydoingaccordingtothepassage?",
+                "options": {
+                  "A": "Booming.",
+                  "B": "Stabilizing.",
+                  "C": "Struggling.",
+                  "D": "Cooling."
+                },
+                "answer": "D",
+                "analysis": "答案为D)。句[18]提到,劳动力市场可能正在降温。D)项是对录音中cooling的原词复现,故为答案。【干扰项排除】A)项、B)项和C)项在录音中均未提及,故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：句[18]提到,劳动力市场可能正在降温。D)项是对录音中cooling的原词复现,故为答案。",
+                  "locate": "听力原文关键句（Q18 对应处）",
+                  "stemZh": "根据篇章内容，劳动力市场可能有什么变化？",
+                  "paraphrases": [
+                    {
+                      "source": "cooling",
+                      "target": "选项 D",
+                      "note": "原词复现"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "A)项、B)项和C)项在录音中均未提及,故排除"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "A)项、B)项和C)项在录音中均未提及,故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "A)项、B)项和C)项在录音中均未提及,故排除"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1018.3,
+              1191.6
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Highly processed foods-the kinds made with lots of sugar, fat and saltmake up as much as sixty percent of the average American diet, but a new study shows that their low price and convenience come at a cost to health. The study found that when people ate a highly processed diet, they consumed about five hundred more calories per day than they did when they ate a less processed diet. They also gained two pounds over two weeks even though both weren't healthy. Other research has linked them to a higher risk of cancer and obesity. What was unexpected was that sugar, fat and salt didn't seem to be what caused people to overeat. This is the first trial that demonstrates that there is something about highly processed foods independent of those nutrients that causes people to overeat. The study also found that when eating a highly processed diet, people ate faster. This could be one reason why they gained more weight. Highly processed food tends to be softer, which makes it easier to chew and swallow. One theory is that if you're eating more quickly, you're not giving your gut enough time to signal to your brain that you've had enough calories and that you're full. By the time the brain gets that signal, you've already overeaten.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19,
+                  20,
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What does anewstudy show about highly processed foods?",
+                "options": {
+                  "A": "They have smaller amounts of nutrients than unprocessed diets.",
+                  "B": "Their contribution to calorie consumption is hard to determine.",
+                  "C": "They account for nearly half of the average American diet.",
+                  "D": "Their low price and convenience negatively impact health."
+                },
+                "answer": "D",
+                "analysis": "答案为D)。句[19]提到,但一项新研究表示,这些食品（即深加工食品)低廉的价格和便捷性却是以健康为代价。D)项是对录音中their low price and convenience come at a cost to health的同义转述,故为答案。【干扰项排除】录音未对比深加工食品与未加工食品的营养含量，故排除A)项；录音提到，人们食用深加工食品时，每日摄入的热量会多出约500卡路里，因此，热量摄人可以量化判定,B）项中hard to determine（难以判定）与录音内容不符，故排除；录音提到，深加工食品占普通美国人日常饮食的60%（sixty percent），而非“占普通美国人日常饮食的一半”,故排除C)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：句[19]提到,但一项新研究表示,这些食品（即深加工食品)低廉的价格和便捷性却是以健康为代价。D)项是对录音中their low price and convenience come at a cost to health的同义转述,故为答案。",
+                  "locate": "听力原文关键句（Q19 对应处）",
+                  "stemZh": "一项新研究对深加工食品有何发现?",
+                  "paraphrases": [
+                    {
+                      "source": "their low price and convenience come at a cost to health",
+                      "target": "选项 D",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "录音未对比深加工食品与未加工食品的营养含量，故排除A)项"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "与原文相反",
+                      "reason": "录音提到，人们食用深加工食品时，每日摄入的热量会多出约500卡路里，因此，热量摄人可以量化判定,B）项中hard to determine（难以判定）与录音内容不符，故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "与原文相反",
+                      "reason": "录音提到，深加工食品占普通美国人日常饮食的60%（sixty percent），而非“占普通美国人日常饮食的一半”,故排除C)项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What are highly processed foods linked to according to other research?",
+                "options": {
+                  "A": "A strong desire to overeat.",
+                  "B": "A lack of nutrients like fiber.",
+                  "C": "A higher risk of cancer and obesity.",
+                  "D": "A greater intake of sugar and salt."
+                },
+                "answer": "C",
+                "analysis": "答案为C)。句[20]提到,其他研究已将其与更高的癌症和肥胖风险联系起来。C)项是录音中a higher risk of cancer and obesity的原词复现，故为答案。【干扰项排除】A)项、B)项和D)项所表述的内容均不属于题干中其他研究的结论,故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：句[20]提到,其他研究已将其与更高的癌症和肥胖风险联系起来。C)项是录音中a higher risk of cancer and obesity的原词复现，故为答案。",
+                  "locate": "听力原文关键句（Q20 对应处）",
+                  "stemZh": "其他研究将深加工食品与什么联系在一起？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "A)项、B)项和D)项所表述的内容均不属于题干中其他研究的结论,故排除"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "A)项、B)项和D)项所表述的内容均不属于题干中其他研究的结论,故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "A)项、B)项和D)项所表述的内容均不属于题干中其他研究的结论,故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What do people tend to do when eating highly processed foods?",
+                "options": {
+                  "A": "Eat more quickly.",
+                  "B": "Feel full sooner.",
+                  "C": "Chew thoroughly.",
+                  "D": "Swallow bit by bit."
+                },
+                "answer": "A",
+                "analysis": "答案为A)。句[21]提到,研究还发现，食用深加工食品时，人们的进食速度更快。A项是对录音中people ate faster的同义转述，故为答案。【干扰项排除】录音提到，如果你吃得太快，肠道就没有足够的时间向大脑传递已经摄入足够热量、感到饱腹的信号。由此可知，人们在食用深加工食品时，大脑接收饱腹信号滞后，不会更早地感到饱，B）项与录音信息相悸，故排除；录音提到，深加工食品通常质地较软，更容易咀嚼和吞咽，因此人们不会“仔细咀嚼”或“小口慢咽”，故排除C)项和D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：句[21]提到,研究还发现，食用深加工食品时，人们的进食速度更快。A项是对录音中people ate faster的同义转述，故为答案。",
+                  "locate": "听力原文关键句（Q21 对应处）",
+                  "stemZh": "人们在食用深加工食品时倾向于做什么？",
+                  "paraphrases": [
+                    {
+                      "source": "people ate faster",
+                      "target": "选项 A",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "录音提到，如果你吃得太快，肠道就没有足够的时间向大脑传递已经摄入足够热量、感到饱腹的信号。由此可知，人们在食用深加工食品时，大脑接收饱腹信号滞后，不会更早地感到饱，B）项与录音信息相悸，故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "干扰项",
+                      "reason": "录音提到，深加工食品通常质地较软，更容易咀嚼和吞咽，因此人们不会“仔细咀嚼”或“小口慢咽”，故排除C)项和D)项"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "录音提到，深加工食品通常质地较软，更容易咀嚼和吞咽，因此人们不会“仔细咀嚼”或“小口慢咽”，故排除C)项和D)项"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1191.6,
+              1402.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "[ 22j Women continue to spend more time than men taking care of children and doing chores around the house. This is generally attributed to backward thinking and conservative values, but new research shows that such differences could be linked to differences in the preferences of males and females. The new study looked at how men and women were dividing work at home and why they divided it that way. In general, both men and women took more responsibility for tasks they liked. For example, men liked yard care and home maintenance more than women. They leaned toward wanting primary responsibility for such tasks. The researchers stated that differences in enjoyment of household and childcare tasks matched how men and women chose to split tasks. The researchers added that there was not a single childcare task that men liked more than women. Keep in mind, however, that as with any research on group differences, there were large within-group differences. The study's authors concluded that differences in men's and women's time spent on childcare and household tasks do not mean dissatisfaction. The authors noted that previous research revealed gender differences in attitudes towards family and career. These differences appear as early as six years old: girls that age already show more interest in helping and caring for others than boys do, and they already exhibit a greater orientation toward family versus career.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  23,
+                  24,
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "How do people generally account for differences between men and women in the amount of time spent on",
+                "options": {
+                  "A": "By attributing them to current cultural influences.",
+                  "B": "By attributing them to conservative thinking.",
+                  "C": "In terms of new genetic findings.",
+                  "D": "In terms of personal preferences."
+                },
+                "answer": "B",
+                "analysis": "答案为B)。句[22]提到,女性在照顾孩子和做家务方面所花的时间仍比男性多。这通常被归因于落后的观念与保守的价值观。B）项是对录音中attributed to...conservative values的同义转述，故为答案。【干扰项排除】A)项和C)项在录音中未提及,故均排除；个人喜好是这项新研究得出的结论,并非人们以往普遍持有的看法,故排除D)项。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：句[22]提到,女性在照顾孩子和做家务方面所花的时间仍比男性多。这通常被归因于落后的观念与保守的价值观。",
+                  "locate": "听力原文关键句（Q22 对应处）",
+                  "stemZh": "人们通常如何解释男女在做家务时间上的差异？",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "A)项和C)项在录音中未提及,故均排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "A)项和C)项在录音中未提及,故均排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "与原文相反",
+                      "reason": "个人喜好是这项新研究得出的结论,并非人们以往普遍持有的看法,故排除D)项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "Whatdidmenleantowarddoing according to the new study?",
+                "options": {
+                  "A": "Sharing with women the chores they see necessary.",
+                  "B": "Dividing housework that is demanding for women.",
+                  "C": "Performing household tasks that they enjoy.",
+                  "D": "Doing tasks that are physically challenging"
+                },
+                "answer": "C",
+                "analysis": "答案为C)。句[23]提到,总体而言,男性和女性都会主动多承担自己喜欢做的家务。举例来说,相比女性，男性更喜欢打理庭院和维护房屋，并倾向于希望对这些家务承担主要责任。C)项是对录音中took more responsibility for tasks they liked的同义转述，故为答案。【干扰项排除】A)项在录音中未提及，故排除；录音中只是举例男性偏爱庭院打理、房屋维护,不能等同于男性倾向于分担繁重的家务或是偏爱体力上具有挑战性的家务,B)项和D)项属于主观断,故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：句[23]提到,总体而言,男性和女性都会主动多承担自己喜欢做的家务。举例来说,相比女性，男性更喜欢打理庭院和维护房屋，并倾向于希望对这些家务承担主要责任。",
+                  "locate": "听力原文关键句（Q23 对应处）",
+                  "stemZh": "根据这项新研究，男性倾向于做什么？",
+                  "paraphrases": [
+                    {
+                      "source": "took more responsibility for tasks they liked",
+                      "target": "选项 C",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "A)项在录音中未提及，故排除"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "片面/答非所问",
+                      "reason": "录音中只是举例男性偏爱庭院打理、房屋维护,不能等同于男性倾向于分担繁重的家务或是偏爱体力上具有挑战性的家务,B)项和D)项属于主观断,故排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "片面/答非所问",
+                      "reason": "录音中只是举例男性偏爱庭院打理、房屋维护,不能等同于男性倾向于分担繁重的家务或是偏爱体力上具有挑战性的家务,B)项和D)项属于主观断,故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "What should we keep in mind as regards any research on group differences?",
+                "options": {
+                  "A": "The large within-group differences.",
+                  "B": "The great similarities across groups.",
+                  "C": "The researchers' subjective biases.",
+                  "D": "The noticeable overgeneralizations"
+                },
+                "answer": "A",
+                "analysis": "答案为A)。句[24]提到，不过我们需要记住，如同任何关于群体差异的研究一样，各群体内部存在较大差异。A）项是对录音中large within-group differences的原词复现，故为答案。【干扰项排除】录音中明确提到，群体内部存在较大差异，而非群体之间高度相似,B)项与录音内容相，故排除;C)项和D)项在录音中未提及,故均排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：句[24]提到，不过我们需要记住，如同任何关于群体差异的研究一样，各群体内部存在较大差异。A）项是对录音中large within-group differences的原词复现，故为答案。",
+                  "locate": "听力原文关键句（Q24 对应处）",
+                  "stemZh": "针对任何有关群体差异的研究，我们应记住什么？",
+                  "paraphrases": [
+                    {
+                      "source": "large within-group differences",
+                      "target": "选项 A",
+                      "note": "原词复现"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "与原文相反",
+                      "reason": "录音中明确提到，群体内部存在较大差异，而非群体之间高度相似,B)项与录音内容相，故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "C)项和D)项在录音中未提及,故均排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "C)项和D)项在录音中未提及,故均排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What did previous research reveal about gender differences in attitudes toward family and career?",
+                "options": {
+                  "A": "They seem to be universal.",
+                  "B": "They impact people's whole life.",
+                  "C": "They shape one's role in society.",
+                  "D": "They appear at an early age."
+                },
+                "answer": "D",
+                "analysis": "答案为D)。句[25]提到，作者指出以往的研究揭示了对待家庭和事业的态度存在性别差异。这种差异早在六岁时就出现了。D)项是对录音中appear as early as six years old的同义转述,故为答案。【干扰项排除】A)项和C)项在录音中未提及,故均排除；录音中只提到这种差异在六岁时就出现了,并未提及这种差异会影响人们的一生，B项属于过度延伸，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：句[25]提到，作者指出以往的研究揭示了对待家庭和事业的态度存在性别差异。这种差异早在六岁时就出现了。",
+                  "locate": "听力原文关键句（Q25 对应处）",
+                  "stemZh": "以往的研究揭示了对待家庭和事业的态度存在怎样的性别差异？",
+                  "paraphrases": [
+                    {
+                      "source": "appear as early as six years old",
+                      "target": "选项 D",
+                      "note": "同义转述"
+                    }
+                  ],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "A)项和C)项在录音中未提及,故均排除"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "录音中只提到这种差异在六岁时就出现了,并未提及这种差异会影响人们的一生，B项属于过度延伸，故排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "A)项和C)项在录音中未提及,故均排除"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter: Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "It may sound surprising, but people who are supersensitive to coffee's bitter taste actually drink more of it, a new study finds.\n\nThis sensitivity isn't. {{26}} a matter of taste, either, but rather is influenced by a person's genetic makeup, the researchers said in the study.\n\n\"You'd expect that people who are particularly sensitive to the bitter taste of caffeine would drink less coffee,' said study senior researcher Marilyn Cornelis.\"The {{27}} results of our study suggest coffee consumers acquire a taste for or an ability to detect the bitterness of caffeine due to the learned positive {{28}} brought out by caffeine.\"\n\nPut another way, people who have a {{29}} ability to taste the bitterness of coffee learn to associate\"good things with it,\" Cornelis said. This finding is surprising, given that bitterness often serves as a warning mechanism to {{30}} people to spit out harmful substances, the scientists said.\n\nResearchers conducted the study to understand how genetics influences people's {{31}} of tea, coffee and alcohol which tend to taste bitter, said lead researcher Jue Sheng Ong.\n\n\"While all bitter flavors may seem the same, we {{32}} the bitterness of Brussels sprouts (抱子甘蓝), quinine (奎宁) and caffeine {{33}},\" Ong told Live Science.\"The degree to which we find these flavors bitter is, in part, determined by your genes.\"\n\nPeople with the genes to taste the bitterness of green vegetables are more likely to prefer tea to coffee. In {{34}}, people who were more sensitive to quinine's bitter flavors and those found in green vegetables tended to {{35}} coffee",
+      "passageZh": "听起来可能令人惊呀，但一项新研究发现，对咖啡苦味特别敏感的人实际上喝咖啡喝得更多。\n\n研究人员表示，这种敏感性并不仅仅与个人口味有关，而是受到个体基因构成的影响。\n\n“人们通常会认为，对咖啡因苦味特别敏感的人会少喝咖啡，”该研究的资深研究员玛丽莲·科内利斯表示，“但我们研究的结果恰恰相反，它表明咖啡饮用者通过咖啡带来的积极强化作用,逐渐适应或有能力分辨咖啡因的苦味。”\n\n换句话说，那些对咖啡苦味感知强烈的人，会将“美好的体验与它”联系起来，科内利斯解释道。科学家指出，这一发现令人意外，因为苦味通常是一种警示机制，劝使人们吐出有害物质。\n\n据该研究的主要研究员翁祖胜介绍，研究人员开展这项研究是为了了解基因如何影响人们对茶、咖啡和酒精等通常带有苦味饮品的饮用。\n\n“虽然所有苦味尝起来似乎都一样，但我们能感知到抱子甘蓝、奎宁和咖啡因的苦味有分别，”翁告诉《生活科学》杂志，“我们对这些苦味感知的程度，一部分是由基因决定的。”\n\n拥有能感知绿叶蔬菜苦味基因的人，更倾向于喜欢茶而非咖啡。此列外，对奎宁苦味更敏感以及对绿叶蔬",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "addition",
+          "pos": "n.",
+          "meaning": "增加；增加物"
+        },
+        {
+          "letter": "B",
+          "word": "approximately",
+          "pos": "adv.",
+          "meaning": "大约，大概"
+        },
+        {
+          "letter": "C",
+          "word": "avoid",
+          "pos": "v.",
+          "meaning": "避开,回避"
+        },
+        {
+          "letter": "D",
+          "word": "consumption",
+          "pos": "n.",
+          "meaning": "饮用，食用"
+        },
+        {
+          "letter": "E",
+          "word": "converted",
+          "pos": "v.",
+          "meaning": "使转变；转换…；使…改变信仰；vi. 转变，变换；皈依；改变信仰；n. 皈依者；改变宗教信仰者"
+        },
+        {
+          "letter": "F",
+          "word": "convince",
+          "pos": "v.",
+          "meaning": "说服，劝说；使信服"
+        },
+        {
+          "letter": "G",
+          "word": "heightened",
+          "pos": "v.",
+          "meaning": "增强的,提高的"
+        },
+        {
+          "letter": "H",
+          "word": "omission",
+          "pos": "n.",
+          "meaning": "省略，遗漏云印"
+        },
+        {
+          "letter": "I",
+          "word": "opposite",
+          "pos": "n./adj.",
+          "meaning": "对立的人（或物）"
+        },
+        {
+          "letter": "J",
+          "word": "perceive",
+          "pos": "adj.",
+          "meaning": "感知到，察觉到"
+        },
+        {
+          "letter": "K",
+          "word": "prospect",
+          "pos": "n.",
+          "meaning": "前景；预期,展望"
+        },
+        {
+          "letter": "L",
+          "word": "reinforcement",
+          "pos": "n.",
+          "meaning": "加强，巩固"
+        },
+        {
+          "letter": "M",
+          "word": "separately",
+          "pos": "adv.",
+          "meaning": "分别地，单独地"
+        },
+        {
+          "letter": "N",
+          "word": "simply",
+          "pos": "adv.",
+          "meaning": "仅仅，只"
+        },
+        {
+          "letter": "O",
+          "word": "targeted",
+          "pos": "v.",
+          "meaning": "面向，把...对准（某群体）"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "N",
+          "analysis": "答案为N）simply（adv.仅仅，只）【语法分析】空格前为be动词isn't,空格后为名词短语a matter of taste，句子主干结构完整，因此本空应填入副词作状语。【语义判断】空格所在句指出，研究人员表示，这种敏感性并不与个人口味有关，而是受到个体基因构成的影响。结合句意可知，此处想表达这种敏感性不只是和口味有关，因此本空应填入具有“仅仅，只”含义的副词,N）simply（仅仅，只）符合文意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 N (simply · adv. 仅仅，只)：空格所在句指出，研究人员表示，这种敏感性并不与个人口味有关，而是受到个体基因构成的影响。结合句意可知，此处想表达这种敏感性不只是和口味有关，因此本空应填入具有“仅仅，只”含义的副词,N）simply（仅仅，只）符合文意，故为答案。",
+            "locate": "空格前为be动词isn't,空格后为名词短语a matter of taste，句子主干结构完整，因此本空应填入副词作状语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 simply）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "I",
+          "analysis": "答案为I）opposite（adj.相反的）【语法分析】空格前为定冠词The，空格后为名词results，因此本空应填入形容词作定语，修饰名词。【语义判断】空格所在句指出，但我们研究的结果恰，它表明咖啡饮用者通过咖啡带来的积极，逐渐适应或有能力分辨咖啡因的苦味。前文提到人们普遍认为对咖啡因苦味敏感的人会少喝咖啡，本句用转折引出研究得出的不同结论，因此本空应填入具有“相反的”含义的形容词,I）opposite（相反的）符合文意,故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 I (opposite · n./adj. 对立的人（或物）)：空格所在句指出，但我们研究的结果恰，它表明咖啡饮用者通过咖啡带来的积极，逐渐适应或有能力分辨咖啡因的苦味。",
+            "locate": "空格前为定冠词The，空格后为名词results，因此本空应填入形容词作定语，修饰名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n./adj.（本题选 opposite）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "L",
+          "analysis": "答案为L）reinforcement（n.加强，巩固）【语法分析】空格前为due to the learned positive，空格后为过去分词短语brought out by caffeine，因此本空应填入名词作介词短语的中心词。【语义判断】空格所在句指出，但我们研究的结果恰恰相反，表明咖啡饮用者通过咖啡带来的积极，逐渐适应或有能力分辨咖啡因的苦味。结合语境可知，此处指咖啡带来的积极作用不断加深人们对苦味的接受度，因此本空应填入具有“加强，巩固”含义的名词，L）reinforcement（加强，巩固)符合文意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 L (reinforcement · n. 加强，巩固)：空格所在句指出，但我们研究的结果恰恰相反，表明咖啡饮用者通过咖啡带来的积极，逐渐适应或有能力分辨咖啡因的苦味。",
+            "locate": "空格前为due to the learned positive，空格后为过去分词短语brought out by caffeine，因此本空应填入名词作介词短语的中心词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 reinforcement）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "G",
+          "analysis": "答案为G）heightened（adj.增强的,提高的）【语法分析】 「空格前为不定冠词a,空格后为名词ability，因此本空应填入形容词作定语，修饰名词。【语义判断】空格所在句指出，换句话说，那些对咖啡苦味感知人，会将“美好的体验与它”联系起来。结合句意可知，此处形容人们感知苦味的能力有所提升，因此本空应填入具有“增强的，提高的”含义的形容词,G）heightened（增强的，提高的)符合文意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 G (heightened · v. 增强的,提高的)：空格所在句指出，换句话说，那些对咖啡苦味感知人，会将“美好的体验与它”联系起来。结合句意可知，此处形容人们感知苦味的能力有所提升，因此本空应填入具有“增强的，提高的”含义的形容词,G）heightened（增强的，提高的)符合文意，故为答案。",
+            "locate": "「空格前为不定冠词a,空格后为名词ability，因此本空应填入形容词作定语，修饰名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：a / an + 形容词 + [单数名词]（缺中心名词作宾语）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "F",
+          "analysis": "答案为F）convince（v.说服，劝说；使信服）【语法分析】空格前为不定式符号to，空格后为名词people,因此本空应填入动词原形。【语义判断】空格所在句指出，科学家指出，这一发现令人意外，因为苦味通常是一种警示机制，人们吐出有害物质。结合常识与句意可知，苦味会让人产生警觉、劝使人们吐出有害物质，因此本空应填入具有“说服，劝说”含义的动词原形,F）convince（说服，劝说；使信服)符合文意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 F (convince · v. 说服，劝说；使信服)：空格所在句指出，科学家指出，这一发现令人意外，因为苦味通常是一种警示机制，人们吐出有害物质。",
+            "locate": "空格前为不定式符号to，空格后为名词people,因此本空应填入动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：decide to + [动词原形]（看到不定式 to，后面直接填动词原形）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "D",
+          "analysis": "答案为D）consumption（n.饮用，食用）【语法分析】空格前为名词所有格people's,空格后为介词of,因此本空应填入名词。【语义判断】空格所在句指出，据该研究的主要研究员翁祖胜介绍，研究人员开展这项研究是为了了解基因如何影响人们对茶、咖啡和酒精等通常带有苦味饮品的。结合后文提及的喝咖啡、饮酒等行为可知，此处指饮品的饮用，因此本空应填入具有“饮用”含义的名词，D）consumption（饮用，食用)符合文意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 D (consumption · n. 饮用，食用)：空格所在句指出，据该研究的主要研究员翁祖胜介绍，研究人员开展这项研究是为了了解基因如何影响人们对茶、咖啡和酒精等通常带有苦味饮品的。",
+            "locate": "空格前为名词所有格people's,空格后为介词of,因此本空应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 consumption）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "J",
+          "analysis": "答案为J）perceive（v.感知到,察觉到)【语法分析】空格前为句子的主语we,空格后为宾语the bitterness，句子缺少谓语动词，因此本空应填入动词原形。【语义判断】空格所在句指出，虽然所有苦味尝起来似乎都一样，但我们能抱子甘蓝、奎宁和咖啡因的苦味。结合句意可知，此处表达人体分辨、感受不同苦味的含义，因此本空应填入具有“感知到,察觉到”含义的动词，J）perceive（感知到，察觉到）符合文意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 J (perceive · adj. 感知到，察觉到)：空格所在句指出，虽然所有苦味尝起来似乎都一样，但我们能抱子甘蓝、奎宁和咖啡因的苦味。结合句意可知，此处表达人体分辨、感受不同苦味的含义，因此本空应填入具有“感知到,察觉到”含义的动词，J）perceive（感知到，察觉到）符合文意，故为答案。",
+            "locate": "空格前为句子的主语we,空格后为宾语the bitterness，句子缺少谓语动词，因此本空应填入动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 perceive）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "M",
+          "analysis": "答案为M）separately（adv.分别地，单独地）【语法分析】空格所在句成分完整，空格位于句末，因此本空应填入副词作状语。【语义判断】空格所在句指出，虽然所有苦味尝起来似乎都一样，但我们能感知到抱子甘蓝、奎宁和咖啡因的苦味。结合句意可知，人们可以区分开不同物质的苦味，因此本空应填入具有“分别地”含义的副词,M）separately（分别地，单独地）符合文意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 M (separately · adv. 分别地，单独地)：空格所在句指出，虽然所有苦味尝起来似乎都一样，但我们能感知到抱子甘蓝、奎宁和咖啡因的苦味。结合句意可知，人们可以区分开不同物质的苦味，因此本空应填入具有“分别地”含义的副词,M）separately（分别地，单独地）符合文意，故为答案。",
+            "locate": "空格所在句成分完整，空格位于句末，因此本空应填入副词作状语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 separately）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "A",
+          "analysis": "答案为A）addition（n.增加;增加物）【语法分析】 「空格前为介词In，空格后为逗号，因此本空应填入名词构成固定短语，作状语。【语义判断】空格所在句指出， ,对奎宁苦味更敏感以及对绿叶蔬菜苦味更敏感的人往往会咖啡。前文介绍了一类人群的喜好，本句补充另一类人群的特点，In addition为固定短语，意为“此外，另外”，A）addition（增加；增加物）符合文意,故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 A (addition · n. 增加；增加物)：空格所在句指出， ,对奎宁苦味更敏感以及对绿叶蔬菜苦味更敏感的人往往会咖啡。前文介绍了一类人群的喜好，本句补充另一类人群的特点，In addition为固定短语，意为“此外，另外”，A）addition（增加；增加物）符合文意,故为答案。",
+            "locate": "「空格前为介词In，空格后为逗号，因此本空应填入名词构成固定短语，作状语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 addition）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "C",
+          "analysis": "答案为C）avoid（v.避开,回避）【语法分析】空格前为不定式的标志词to空格后为名词coffee，因此本空应填入动词原形，tendtodosth.为固定搭配，意为“倾向于做某事，往往做某事”。【语义判断】空格所在句指出，此外，对奎宁苦味更敏感以及对绿叶蔬菜苦味更敏感的人往往会咖啡。结合前文研究结论可知，这类对特定苦味敏感的人会不喜欢咖啡、刻意避开咖啡，因此本空应填入具有“避开”含义的动词原形，C）avoid（避开，回避）符合文意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 C (avoid · v. 避开,回避)：空格所在句指出，此外，对奎宁苦味更敏感以及对绿叶蔬菜苦味更敏感的人往往会咖啡。结合前文研究结论可知，这类对特定苦味敏感的人会不喜欢咖啡、刻意避开咖啡，因此本空应填入具有“避开”含义的动词原形，C）avoid（避开，回避）符合文意，故为答案。",
+            "locate": "空格前为不定式的标志词to空格后为名词coffee，因此本空应填入动词原形，tendtodosth.为固定搭配，意为“倾向于做某事，往往做某事”。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：decide to + [动词原形]（看到不定式 to，后面直接填动词原形）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "ExerciseandDementia",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "If this doesn't encourage you to squeeze in a workout today, nothing will: a new study from Sweden shows that women who were highly fit in mid-life were nearly 90% less likely to get dementia (失智) decades later.",
+          "zh": ""
+        },
+        {
+          "label": "B",
+          "en": "After initial exercise tests in middle age, researchers followed the women for 44 years. Both groups lived just as long, but those who could ride an exercise bike at a fast rate for 6 minutes in the initial test had a much lower risk of dementia later on than those who couldn't complete the workout.",
+          "zh": "研究人员在女性中年时进行初步运动测试后，对她们进行了为期44年的追踪研究。两组女性的寿命一样长，但在初始测试中能以较快速度骑满6分钟健身单车的女性，后来患失智的风险远低于那些未能完成该运动量的女性。失智风险降低之间存在关联，这早已为人所知——但结果确实相当惊人。研究发现，峰值负荷最高（即在6分钟内踩单车力量最足）的女性中，约5%患上了失智，相比之下，中等体能的女性患病概率为25%，而体能差到无法完成测试的女性则高达45%。总体而言，体能极佳的女性与体能中等的女性相比，患失智的风险降低了88%。少数体能极佳却仍患上失智的女性，平均在90岁时才出现该症状，比体能中等的女性晚了11年。"
+        },
+        {
+          "label": "C",
+          "en": "The study, published Wednesday in the journal Neurology, couldn't prove that exercise prevented dementia, and the findings aren't a surpriseit's long been known there's a correlation between exercise and decreased dementia risk--but the results were particularly dramatic. About 5% of the women with the highest peak workload-those who were able to bike the hardest over those 6 minutes-developed dementia, compared to 25% of those with medium fitness and 45% who weren't fit enough to finish the test, the study found. Overall, women who were highly fit compared to those who were moderately fit decreased their risk of dementia by 88%. The few highly fit women who did develop dementia became symptomatic at age 90 on average, 11 years later than the moderately fit.",
+          "zh": ""
+        },
+        {
+          "label": "D",
+          "en": "\"I'm very surprised that the finding was so strong,\" said Ingmar Skoog, the paper's senior author and a psychiatry (精神病学) professor at The University of Gothenburg in Sweden. \"It really shows the importance of exercise.\"",
+          "zh": "“我很惊，研究结果如此显著，”该论文资深作者、瑞典哥德堡大学精神病学教授英马尔·斯科格说。“这确实说明了运动的重要性。”"
+        },
+        {
+          "label": "E",
+          "en": "Dementia, as defined in medical dictionaries, is a broad term that describes a loss of thinking ability, memory, attention, logical reasoning, and other mental abilities. These changes are severe enough to interfere with social or occupational functioning. Dementia isn't a disease. Instead, it's a group of symptoms caused by other conditions. It happens when the parts of your brain used for learning, memory, decision making, and language are damaged or diseased. About 5%-8% of adults over age 65 have some form of dementia. This percentage doubles every 5 years after 65. As many as half of people in their 80s have some form of dementia.",
+          "zh": "根据医学词典的定义，失智是一个宽泛的术语，用来描述思维能力、记忆力、注意力、逻辑推理能力及其他心智能力的丧失。这些变化严重到足以影响社交或职业功能。失智不是一种疾病。相反，它是由其他病症引起的一组症状。它发生在大脑中用于学习、记忆、决策和语言的部位受损或患病时。65岁以上成年人中约5%一8%患有某种形式的失智。这一比例在65岁之后每5年翻一番。80多岁的人中有多达一半患有某种失智。"
+        },
+        {
+          "label": "F",
+          "en": "Dementia is not temporary confusion or forgetfulness that might result from an infection that heals without treatment. It can also come from an underlying (潜在的) illness or side effects of medications. Dementia typically gets worse over time. People with dementia have problems with thinking and remembering that affect their ability to manage their daily life.",
+          "zh": "失智并非因感染引起的、无须治疗即可痊愈的那种暂时性意识混乱或健忘状态。它也可能由某种潜在疾病或是药物副作用引发。失智的病情通常会随时间不断加重。失智患者会出现思考与记忆方面的障碍，这CS扫描全能王类障碍会影响他们管理日常生活的能力。"
+        },
+        {
+          "label": "G",
+          "en": "Dementia is typically associated with declines in cognitive function. Yet researchers have found an association between dementia and declines in hearing and other basic sensory functions.",
+          "zh": "失智一般与认知功能衰退相关。但研究人员发现，失智还和听力及其他基础感官功能的衰退存在关联。"
+        },
+        {
+          "label": "H",
+          "en": "Though the study mentioned above was fairly small (only 191 women took the initial fitness test, which means it's hard to maintain statistical significance while breaking the group down into sub-categories of more or less fit), it does give us hope that dementia can be prevented or delayed through exercise in one's middle age.",
+          "zh": "尽管上述研究规模相当小（仅191名女性参加了初始体能测试，这意味着将群体细分为体能高低不同的子类别时，统计显著性很难保持），但它确实给了我们希望：通过中年时期的锻炼，失智是可以预防或延缓的。险是有道理的，斯科格说。他补充道，单靠运动不太可能预防阿尔茨海默症，但这项研究表明，面对这种老年阶段最令人恐惧、治疗费用最高且最常见的疾病之一，人们并非束手无策。他还说，［45］有助于预防阿尔茨海默症的那些活动——包括不吸烟、保证充足的运动和睡眠、健康饮食——同样可以预防心脏病，这让做这些事情更加值得。“你可以自己做些事情来降低患病几率，”斯科格说。"
+        },
+        {
+          "label": "I",
+          "en": "Alzheimer's (阿尔茨海默症)and other dementias are believed to begin 15-20 years before symptoms even appear, so it makes sense that exercising in mid-life would affect the risk, Skoog said. Exercise alone is not likely to prevent Alzheimer's, but the study shows people are not helpless in the face of one of the most feared, costliest and common diseases of old age, he added. And the same activities that help prevent Alzheimer's--including avoiding smoking, getting adequate exercise and sleep and eating a healthy diet-also prevent heart disease, he said, making them even more worthwhile. \"You can do something yourself to decrease your odds,\" Skoog said.",
+          "zh": ""
+        },
+        {
+          "label": "J",
+          "en": "Maintaining a healthy lifestyle in mid-life, decades before disease sets in, makes sense, said David Knopman, a fellow of the American Academy of Neurology, who was not involved in the study. \"I suspect it's a dose,' said Knopman, also associate director of the Alzheimer's Disease Research Center at Mayo Clinic in Rochester, Minnesota. \"Starting in late life is better than not starting at all, but starting in mid-life seems to offer a larger benefit.\"",
+          "zh": "在疾病来前的儿十年，也就是中年时期，保持健康的生活方式是明智的，美国神经病学学会会员、并未参加该研究的戴维·诺普曼说道。“我怀疑这是个剂量问题，”诺普曼说，他同时也是梅奥诊所阿尔茨海默病研究中心的副主任，该诊所位于明尼苏达州罗切斯特市。“年纪大了才开始运动比完全不运动要好，而从中年开始似乎能带来更大益处。”"
+        },
+        {
+          "label": "K",
+          "en": "Although it is not entirely clear why exercise helps put off or prevent Alzheimer's, Knopman said it's likely that exercise maintains good blood flow to the brain. \"When the brain is healthier from a vascular (血管的) point of view, it can absorb more Alzheimer's pathogen (病原体) before people become symptomatic,\" he said.",
+          "zh": "虽然运动为何有助于延缓或预防阿尔茨海默症的机理尚不完全清楚，但诺普曼表示，很可能是运动维持了大脑良好的血液供应。“从血管功能的角度看，大脑越健康，就越能在人们出现阿尔茨海默症症状之前消除病原体，”他说。"
+        },
+        {
+          "label": "L",
+          "en": "The message isn't that everyone needs to run marathons in middle age, Knopman said, but a healthy lifestyle pays off.",
+          "zh": "诺普曼说,要传递的信息并非人人都得在中年跑马拉松,而是一种健康的生活方式会有回报。M这类研究无法确切说明哪种运动最好或需要多少运动量——只有那种设有安慰剂对照组并对人们进行追踪的研究才能得出结论，非营利组织阿尔茨海默病协会的科研项目与公众科普主管基思·法戈如是说。“文献目前还没有确定关键的运动量或运动类型，但大多数文献已经表明，有氧运动是你需要去做的，”他说。这并不意味着你得去跑马拉松竞赛，但“遛狗10分钟以上”的运动量是个好主意，法戈说。"
+        },
+        {
+          "label": "M",
+          "en": "This type of study can't say exactly what kind of exercise is best, or how much is needed-only a study that has a placebo (安慰剂) group and tracks people going forward can do that, said Keith Fargo, director of scientific programs and outreach at the non-profit Alzheimer's Association. \"The literature has not yet settled on an amount or type of exercise that is going to be key, although the bulk of literature has suggested that aerobic (有氧的) exercise is what you need to be doing,\" he said. That doesn't mean you have to compete in marathons but \"more than a 10-min dog walk\" would be a good idea, Fargo said.",
+          "zh": ""
+        },
+        {
+          "label": "N",
+          "en": "Several lifestyle studies are getting underway soon, including one backed by the Alzheimer's Association called the US POINTER study, which will offer at-risk adults, ages 60-79, a series of lifestyle interventions () to see if they impact Alzheimer's risk. That and other Alzheimer's-related studies are always looking for volunteers to participate, he said.",
+          "zh": "儿项关于生活方式的研究即将启动，其中包括一项由阿尔茨海默病协会支持的名为“美国POINTER”的研究，它将为60至79岁的高风险成年人提供一系列生活方式干预措施，以观察这是否会影响患阿尔茨海默症的风险。他说，这项研究和其他阿尔茨海默症相关研究始终在招募志愿者参与。"
+        },
+        {
+          "label": "O",
+          "en": "In the next three to five years, these studies should allow researchers to provide clearer recommendations for exercise and other lifestyle modifications that might reduce Alzheimer's risk, such as sleep, diet and social activities, Fargo said. But it's already quite clear that exercising at any point in life is better for your brain than not exercising at all, Fargo added.",
+          "zh": "法戈说,在未来三到五年内,这些研究应该能让研究者就运动及其他可能降低阿尔茨海默症风险的生活方式调整（如睡眠、饮食和社交活动）给出更明确的建议。但法戈又补充说，有一点已经相当清楚：在生命中任何阶段开始做运动，对大脑来说，都比完全不运动要好。"
+        },
+        {
+          "label": "P",
+          "en": "\"If you don't want to have dementia when you're 80, the time to start getting fit is now,\" he said.\"It may not necessarily give you a longer life, but there's a compelling body of work that it will give you more good years.\"",
+          "zh": "“如果你不想在80岁时患失智，那现在就该开始锻炼身体，”他说。“它未必能给你更长的寿命，但已有大量令人信服的研究表明，它会给你更多高质量的岁月。”"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "It is typical for dementia to worsen with the passage of time.",
+          "answer": "F",
+          "evidenceQuote": "Dementia typically gets worse over time.",
+          "analysis": "【定位】根据题干中的关键词typical、worsen和the passage of time可定位到F)段第3句。【解析】答案为F)。该段第3句提到,失智的病情通常会随时间不断加重。由此可知，题干是对该句信息的同义转述，题干中的typical对应原文中的typically;worsen with the passage of time 对应 gets worse over time。",
+          "analysisStructured": {
+            "conclusion": "选 F：该段第3句提到,失智的病情通常会随时间不断加重。由此可知，题干是对该句信息的同义转述，题干中的typical对应原文中的typically;worsen with the passage of time 对应 gets worse over time。",
+            "locate": "根据题干中的关键词typical、worsen和the passage of time可定位到F)段第3句。",
+            "stemZh": "失智通常会随时间推移而恶化。",
+            "paraphrases": [
+              {
+                "source": "typically",
+                "target": "typical",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "According to Knopman, the study gives the message that a healthy lifestyle is beneficial, but not that all the middle-aged need heavy exercise.",
+          "answer": "L",
+          "evidenceQuote": "The message isn't that everyone needs to run marathons in middle age, Knopman said, but a healthy lifestyle pays off.",
+          "analysis": "【定位】根据题干中的关键词Knopman、The message和a healthy lifestyle可定位到L）段。【解析】答案为L)。该段提到,诺普曼说,要传递的信息并非人人都得在中年跑马拉松，而是一种健康的生活方式会有回报。由此可知，题干是对该段信息的概括总结，题干中的knopman和The message是原词复现；a healthy lifestyle is beneficial对应原文中的a healthy lifestyle pays off;the middle-aged对应in middle age;heavy exercise在此语境中对应run marathons。",
+          "analysisStructured": {
+            "conclusion": "选 L：该段提到,诺普曼说,要传递的信息并非人人都得在中年跑马拉松，而是一种健康的生活方式会有回报。",
+            "locate": "根据题干中的关键词Knopman、The message和a healthy lifestyle可定位到L）段。",
+            "stemZh": "根据诺普曼的说法，该研究传递的信息是健康的生活方式有益，而非所有中年人都需要高强度运动。",
+            "paraphrases": [
+              {
+                "source": "a healthy lifestyle pays off",
+                "target": "a healthy lifestyle is beneficial",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "The results of a new study will encourage middle-aged women to find time exercising however busy they are.",
+          "answer": "A",
+          "evidenceQuote": "If this doesn't encourage you to squeeze in a workout today, nothing will: a new study from Sweden shows that women who were highly fit in mid-life were nearly 90% less likely to get dementia (失智) decades later.",
+          "analysis": "【定位】根据题干中的关键词new study、encourage middle-aged women和 exercising however busy可定位到A)段。【解析】答案为A）。该段提到,如果这还不能鼓励你今天挤出时间锻炼，那恐怕没什么能这么做了：瑞典一项新研究显示，中年时期体能极佳的女性，数十年后患失智的概率降低近90%。也就是说，新研究鼓励中年女性抽时间锻炼。由此可知，题干是对该段信息的同义转述，题干中的new study和encourage是原词复现；middle-aged women对应原文中的women...in mid-life;find time exercising however busy they are 对应 squeeze in a workout。",
+          "analysisStructured": {
+            "conclusion": "选 A：该段提到,如果这还不能鼓励你今天挤出时间锻炼，那恐怕没什么能这么做了：瑞典一项新研究显示，中年时期体能极佳的女性，数十年后患失智的概率降低近90%。也就是说，新研究鼓励中年女性抽时间锻炼。",
+            "locate": "根据题干中的关键词new study、encourage middle-aged women和 exercising however busy可定位到A)段。",
+            "stemZh": "一项新研究的结果将鼓励中年女性无论多忙都要抽时间锻炼。",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "Hopefully, one can postpone or prevent dementia by exercising in their mid-life.",
+          "answer": "H",
+          "evidenceQuote": "Though the study mentioned above was fairly small (only 191 women took the initial fitness test, which means it's hard to maintain statistical significance while breaking the group down into sub-categories of more or less fit), it does give",
+          "analysis": "【定位】根据题干中的关键词Hopefully、postpone or prevent dementia和mid-life可定位到H)段。【解析】答案为H)。该段提到，…….但它确实给了我们希望：通过中年时期的锻炼，失智是可以预防或延缓的。由此可知,题干是对该句信息的同义转述,题干中的Hopefully对应原文中的give us hope;postpone or prevent dementia 对应 dementia can be prevented or delayed；by exercising 对应 through exercise;in their mid-life 对应 in one's middle age。",
+          "analysisStructured": {
+            "conclusion": "选 H：该段提到，…….但它确实给了我们希望：通过中年时期的锻炼，失智是可以预防或延缓的。",
+            "locate": "根据题干中的关键词Hopefully、postpone or prevent dementia和mid-life可定位到H)段。",
+            "stemZh": "有希望的是，人们可以通过在中年时期锻炼来延缓或预防失智。",
+            "paraphrases": [
+              {
+                "source": "give us hope",
+                "target": "Hopefully",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "In a few years, researchers should be able to offer clearer advice on exercise and other lifestyle changes for reducing the incidence of Alzheimer's.",
+          "answer": "O",
+          "evidenceQuote": "In the next three to five years, these studies should allow researchers to provide clearer recommendations for exercise and other lifestyle modifications that might reduce Alzheimer's risk, such as sleep, diet and social activities, Fargo said.",
+          "analysis": "【定位】根据题干中的关键词In a few years、offer clearer advice,other life style changes 和 reducing the incidence可定位到O)段第1句。【解析】答案为O)。该段第1句提到,在未来三到五年内，这些研究应该能让研究者就运动及其他可能降低阿尔茨海默症风险的生活方式调整（如睡眠、饮食和社交活动）给出更明确的建议。由此可知，题干是对该句信息的同义转述，题干中的In a few years对应原文中的In the next three to five years； offer clearer advice 对应 provide clearer recommendations；other lifestyle changes对应other lifestyle modifications; reducing the incidence of Alzheimer's 对应 reduce Alzheimer's risk。",
+          "analysisStructured": {
+            "conclusion": "选 O：该段第1句提到,在未来三到五年内，这些研究应该能让研究者就运动及其他可能降低阿尔茨海默症风险的生活方式调整（如睡眠、饮食和社交活动）给出更明确的建议。",
+            "locate": "根据题干中的关键词In a few years、offer clearer advice,other life style changes 和 reducing the incidence可定位到O)段第1句。",
+            "stemZh": "几年之后，研究者应该能够就运动及其他生活方式的改变给出更明确的建议，以降低阿尔茨海默症的发病率。",
+            "paraphrases": [
+              {
+                "source": "In the next three to five years",
+                "target": "In a few years",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "Dementia refers to a loss of multiple mental abilities such as memory and logical reasoning.",
+          "answer": "E",
+          "evidenceQuote": "Dementia, as defined in medical dictionaries, is a broad term that describes a loss of thinking ability, memory, attention, logical reasoning, and other mental abilities.",
+          "analysis": "【定位】根据题干中的关键词loss、mental abilities、memory和logical reasoning可定位到E）段第1句。【解析】答案为E)。该段第1句提到，根据医学词典的定义,失智是一个宽泛的术语,用来描述思维能力、记忆力、注意力、逻辑推理能力及其他心智能力的丧失。由此可知，题干是对该句信息的同义转述，题干中的Dementia refers对应原文中的Dementia as defined in medical dictionaries;loss of,mental abilities、memory和logical reasoning均是原词复现。",
+          "analysisStructured": {
+            "conclusion": "选 E：该段第1句提到，根据医学词典的定义,失智是一个宽泛的术语,用来描述思维能力、记忆力、注意力、逻辑推理能力及其他心智能力的丧失。",
+            "locate": "根据题干中的关键词loss、mental abilities、memory和logical reasoning可定位到E）段第1句。",
+            "stemZh": "失智是指多种心智能力的丧失，如记忆和逻辑推理。",
+            "paraphrases": [
+              {
+                "source": "Dementia as defined in medical dictionaries",
+                "target": "Dementia refers",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "One researcher believes that exercise may keep the brain well supplied with blood.",
+          "answer": "K",
+          "evidenceQuote": "Although it is not entirely clear why exercise helps put off or prevent Alzheimer's, Knopman said it's likely that exercise maintains good blood flow to the brain.",
+          "analysis": "【定位】根据题干中的关键词the brain和supplied with blood可定位到K)段第1句。【解析】答案为K)。该段第1句提到，……但诺普曼表示，很可能是运动维持了大脑良好的血液供应。由此可知，题干是对该句信息的同义转述，题干中的keep the brain well supplied with blood对应原文中的maintains good blood flow to the brain。",
+          "analysisStructured": {
+            "conclusion": "选 K：该段第1句提到，……但诺普曼表示，很可能是运动维持了大脑良好的血液供应。",
+            "locate": "根据题干中的关键词the brain和supplied with blood可定位到K)段第1句。",
+            "stemZh": "一位研究者认为运动可以保持大脑良好的血液供应。",
+            "paraphrases": [
+              {
+                "source": "maintains good blood flow to the brain",
+                "target": "keep the brain well supplied with blood",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "Medical literature has not concluded as to what exercise or how much exercise is crucial, although it generally agrees that people should do aerobic exercise.",
+          "answer": "M",
+          "evidenceQuote": "\"The literature has not yet settled on an amount or type of exercise that is going to be key, although the bulk of literature has suggested that aerobic (有氧的) exercise is what you need to be doing,\" he said.",
+          "analysis": "【定位】根据题干中的关键词literature、not concluded、how much exercise 和 aerobic exercise 可定位到M)段第2句。【解析】答案为M)。该段第2句提到，“文献目前还没有确定关键的运动量或运动类型，但大多数文献已经表明，有氧运动是你需要去做的”。由此可知，题干是对该句信息的同义转述，题干中的literature和aerobic exercise是原词复现；not concluded对应原文中的not yet settled on；what exercise or how much exercise is crucial 对应 an amount or type of exercise that is going to be key。",
+          "analysisStructured": {
+            "conclusion": "选 M：该段第2句提到，“文献目前还没有确定关键的运动量或运动类型，但大多数文献已经表明，有氧运动是你需要去做的”。",
+            "locate": "根据题干中的关键词literature、not concluded、how much exercise 和 aerobic exercise 可定位到M)段第2句。",
+            "stemZh": "医学文献尚未就哪种运动或多少运动量最重要得出结论，但它普遍认为人们应该进行有氧运动。",
+            "paraphrases": [
+              {
+                "source": "not yet settled on",
+                "target": "not concluded",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "It has long been common knowledge that exercise correlates with reduced risk of dementia.",
+          "answer": "C",
+          "evidenceQuote": "The study, published Wednesday in the journal Neurology, couldn't prove that exercise prevented dementia, and the findings aren't a surpriseit's long been known there's a correlation between exercise and decreased dementia risk--but the results were particularly dramatic.",
+          "analysis": "【定位】根据题干中的关键词common knowledge、correlates和reduced risk可定位到C)段。【解析】答案为C)。该段第1句提到，………运动与失智风险降低之间存在关联，这早已为人所知。由此可知,题干是对该句信息的同义转述，题干中的It has long been common knowledge对应原文中的it's long been known; correlates with 对应correlation;reduced risk of dementia 对应 decreased dementia risk。",
+          "analysisStructured": {
+            "conclusion": "选 C：该段第1句提到，………运动与失智风险降低之间存在关联，这早已为人所知。",
+            "locate": "根据题干中的关键词common knowledge、correlates和reduced risk可定位到C)段。",
+            "stemZh": "运动与患失智风险降低之间存在关联，这早已是常识。",
+            "paraphrases": [
+              {
+                "source": "it's long been known",
+                "target": "It has long been common knowledge",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "Activities helpful in the prevention of Alzheimer's also prevent heart disease.",
+          "answer": "I",
+          "evidenceQuote": "And the same activities that help prevent Alzheimer's--including avoiding smoking, getting adequate exercise and sleep and eating a healthy diet-also prevent heart disease, he said, making them even more worthwhile.",
+          "analysis": "【定位】根据题干中的关键词Activities helpful、prevention of Alzheimer's 和heart disease可定位到I)段倒数第2句。【解析】答案为I)。该段倒数第2句提到,有助于预防阿尔茨海默症的那些活动·同样可以预防心脏病。由此可知，题干是对该句信息的同义转述，题干中的prevent heart disease是原词复现；Activities helpful对应原文中的 activities that help;prevention of Alzheimer's 对应 prevent Alzheimer's。",
+          "analysisStructured": {
+            "conclusion": "选 I：该段倒数第2句提到,有助于预防阿尔茨海默症的那些活动·同样可以预防心脏病。",
+            "locate": "根据题干中的关键词Activities helpful、prevention of Alzheimer's 和heart disease可定位到I)段倒数第2句。",
+            "stemZh": "那些有助于预防阿尔茨海默症的活动也能预防心脏病。",
+            "paraphrases": [
+              {
+                "source": "activities that help",
+                "target": "Activities helpful",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "People who systematically underestimate themselves and their own performance suffer from the so-called Impostor Phenomenon. They think that any success is due to external circumstances or just luck and chance. Those people live in constant fear that their \"deception\" will be exposed.",
+            "It is common for people to question their abilities now and again. A healthy amount of reflection and self-doubt can protect a person from acting impulsively. However, there are people who are permanently plagued by a massive amount of self-doubt despite delivering a good performance. They think that all of their successes are not a product of their skill or hard work, instead they attribute their own successes to external circumstances, for example, to luck and chance, or believe that their performance is massively overestimated by others. Failures, on the other hand, are always internalised as the result of their own shortcomings.",
+            "Psychologists from Martin Luther University Halle-Wittenberg examined the topic for the first time under real-life conditions. Seventy-six participants completed a range of intelligence tests and received positive feedback on them, regardless of their actual performance. They were then asked why they think they did so well.",
+            "The study showed two things: First, the self-reported degree of Impostor Phenomenon is not related to actual measured intelligence or performance. Secondly, the test supported the assumption that people with a tendency to exhibit the Impostor Phenomenon devalue their objectively measured performance and attribute positive results to external causes such as luck and chance, but not to their own abilities. These results are also completely unrelated to age and gender.",
+            "A permanent underestimation of one's own abilities is often accompanied by the fear that this supposed intellectual deception will be exposed sooner or later and that they will pay the price for this. The Impostor Phenomenon was first described in 1978 by US psychologists Pauline Clance and Suzanne Imes. They observed that there is a particularly high number of successful women who do not think they are very intelligent. The Impostor Phenomenon is not defined as a mental illness. However, people who suffer from it show a higher vulnerability to depression."
+          ],
+          "paragraphsZh": [
+            "那些系统性低估自己和自身表现的人，患上了所谓的冒名顶替综合征。他们认为任何成功都归因于外界因素，或仅仅是运气和偶然。这类人终日惶恐，担心自己的“骗局”会被揭穿。",
+            "人们偶尔质疑自身能力是很正常的。［47适度的自我反思与自我怀疑能让人避免冲动行事。然而，有一部分人即便表现优异，却始终深陷强烈的自我怀疑之中。他们不认为成功源自自身本领或勤奋，反而将成就归结于外部因素，比如运气和偶然；或是觉得别人严重高估了自己的表现。而失败时，他们又总会将问题归咎于自身的不足。",
+            "哈雷-维滕贝格马丁·路德大学的心理学家首次在真实生活条件下研究了这一现象。研究共有76名受试者参与，他们完成了一系列智力测试，且无论实际表现如何，所有人都收到了积极的反馈。随后研究人员询问他们，认为自己取得不错成绩的原因是什么。",
+            "该研究得出两点结论：首先，受试者自述的冒名顶替综合征程度，与实际测量的智力水平或表现并无关联。其次，研究支持了这样一种假设，即有这类心理倾向的人，会贬低他们经过客观测评过的表现，把好成绩归功于运气和偶然等外部因素，而非自身能力。这些结果也和他们的年龄和性别毫无关系。",
+            "长期低估自己能力的人，往往还会心存顾虑：害怕这种所谓的智力欺诈迟早会被戳穿,并为此付出代价。冒名顶替综合征由美国心理学家宝琳·克兰斯与苏珊娜·艾姆斯于1978年首次提出。两位学者发现，有特别多的事业有成的女性都认为自己算不上聪慧。冒名顶替综合征不被定义为一种精神疾病。然而，患有此征的人表现出更高的抑郁易感性。"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What do we learn from the passage about people who suffer from the so-called Impostor Phenomenon?",
+              "options": {
+                "A": "They systematically underestimate their chances of success.",
+                "B": "They tend to attribute their achievements to good fortune.",
+                "C": "They seem to live in constant fear of being deceived.",
+                "D": "They generally rely on luck and chance for success."
+              },
+              "answer": "B",
+              "evidencePara": 1,
+              "analysis": "【定位】根据题干中的关键词people who suffer和Impostor Phenomenon可定位到第1段第2句。【解析】答案为B。第1段第2句提到，他们认为任何成功都归因于外界因素，或仅仅是运气和偶然。B)项是对该句的同义转述，其中attribute their achievements to good fortune对应原文中的any success is due to external circumstances or just luck and chance。【干扰项排除】A）项是根据原文中systematically underestimate themselves and their own performance设置的干中their“deception”will be exposed设置的干扰，但原文指的是害怕自己伪装的一面被揭穿，而不是害怕被他人欺骗，故排除；D）项是根据原文中due to external circumstances or just luck and chance设置的干扰，但原文指的是他们主观上将成功归功于运气和偶然，而不是他们依靠运气和偶然获取成功，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：第1段第2句提到，他们认为任何成功都归因于外界因素，或仅仅是运气和偶然。",
+                "locate": "根据题干中的关键词people who suffer和Impostor Phenomenon可定位到第1段第2句。",
+                "stemZh": "关于患有所谓“冒名顶替综合征”的人，我们从文章中可以了解到什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "A）项是根据原文中systematically underestimate themselves and their own performance设置的干中their“deception”will be exposed设置的干扰，但原文指的是害怕自己伪装的一面被揭穿，而不是害怕被他人欺骗，故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "D）项是根据原文中due to external circumstances or just luck and chance设置的干扰，但原文指的是他们主观上将成功归功于运气和偶然，而不是他们依靠运气和偶然获取成功，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What do people with a healthy amount of reflection and self-doubt tend to do?",
+              "options": {
+                "A": "Credit all their successes to hard work.",
+                "B": "Strive hard to perfect their skills.",
+                "C": "Refrain from acting on impulse.",
+                "D": "Deliver a better performance."
+              },
+              "answer": "C",
+              "evidencePara": 2,
+              "analysis": "【定位】根据题干中的关键词A healthy amount of reflection and self-doubt可定位到第2段第2句。【解析】答案为C)。第2段第2句提到,适度的自我反思与自我怀疑能让人避免冲动行事。C)项是对该句的同义转述，其中Refrain from acting on impulse对应原文中的protect a person from acting impulsively。【干扰项排除】A)项和B)项在原文中未提及，故均排除;D)项是根据原文中delivering a good performance设置的干扰，但原文指的是有些人即便表现出色，也依旧深陷自我怀疑之中而不是适度反思的人会表现得更出色，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：第2段第2句提到,适度的自我反思与自我怀疑能让人避免冲动行事。C)项是对该句的同义转述，其中Refrain from acting on impulse对应原文中的protect a person from acting impulsively。",
+                "locate": "根据题干中的关键词A healthy amount of reflection and self-doubt可定位到第2段第2句。",
+                "stemZh": "有适度自我反思和自我怀疑意识的人倾向怎么做？",
+                "paraphrases": [
+                  {
+                    "source": "protect a person from acting impulsively",
+                    "target": "Refrain from acting on impulse",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "A)项和B)项在原文中未提及，故均排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "A)项和B)项在原文中未提及，故均排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "D)项是根据原文中delivering a good performance设置的干扰，但原文指的是有些人即便表现出色，也依旧深陷自我怀疑之中而不是适度反思的人会表现得更出色，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What do Impostor Phenomenon sufferers often do according to psychologists from Martin Luther University Halle-Wittenberg?",
+              "options": {
+                "A": "Attribute their accomplishments to others",
+                "B": "Deny their actual measured intelligence.",
+                "C": "Claim to have confidence in their own abilities.",
+                "D": "Mark down their objectively rated performance."
+              },
+              "answer": "D",
+              "evidencePara": 4,
+              "analysis": "【定位】根据题干中的关键词Martin Luther University Halle-Wittenberg可定位到第4段第2句。经过客观测评过的表现，把好成绩归功于运气和偶然等外部因素，而非自身能力。D)项是对该句的同义转述，其中 Mark down their objectively rated performance 对应原文中的 devalue their objectively measured performance。【干扰项排除】A）项是根据原文中attribute positive results to external causes设置的干扰，但原文指的是将好成绩归功于运气等外界因素，而不是将成就归功于别人，故排除；B）项是根据原文中actual measured intelligence设置的干扰，但原文表明该症状程度与实际测量的智力水平无关，而不是患者否认这一智力水平，故排除；C)项与原文表达的患者对自己能力缺乏自信的核心内容相，故排除。",
+              "analysisStructured": {
+                "conclusion": "正确答案为 D。",
+                "locate": "根据题干中的关键词Martin Luther University Halle-Wittenberg可定位到第4段第2句。",
+                "stemZh": "根据哈雷-维滕贝格马丁·路德大学心理学家的研究，冒名顶替综合征患者通常会怎么做？",
+                "paraphrases": [
+                  {
+                    "source": "devalue their objectively measured performance",
+                    "target": "Mark down their objectively rated performance",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "A）项是根据原文中attribute positive results to external causes设置的干扰，但原文指的是将好成绩归功于运气等外界因素，而不是将成就归功于别人，故排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "B）项是根据原文中actual measured intelligence设置的干扰，但原文表明该症状程度与实际测量的智力水平无关，而不是患者否认这一智力水平，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "C)项与原文表达的患者对自己能力缺乏自信的核心内容相，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What happens when a person permanently underestimates their own abilities?",
+              "options": {
+                "A": "They will focus their attention on external factors.",
+                "B": "They will be fearful of potential consequences.",
+                "C": "They will count on good fortune for success.",
+                "D": "They will keep improving their own skills."
+              },
+              "answer": "B",
+              "evidencePara": 5,
+              "analysis": "【定位】根据题干中的关键词permanently underestimates their own abilities可定位到最后一段第1句。【解析】答案为B）。最后一段第1句提到，长期低估自己能力的人，往往还会心存顾虑：害怕这种所谓的智力欺诈迟早会被戳穿，并为此付出代价。B）项是对该句的同义转述，其中fearful of potential consequences对应原文中的 fear that... they will pay the price for this。【干扰项排除】A）项是根据原文中attribute their own successes to external circumstances设置的干扰，但原文指的是把成功归功于外部因素，而不是将注意力集中在外部因素上，故排除；C)项是根据原文中due to external circumstances or just luck and chance设置的干扰，但原文指的是对成功的归因，而不是依靠运气获得成功，故排除；D)项在原文中未提及,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：最后一段第1句提到，长期低估自己能力的人，往往还会心存顾虑：害怕这种所谓的智力欺诈迟早会被戳穿，并为此付出代价。",
+                "locate": "根据题干中的关键词permanently underestimates their own abilities可定位到最后一段第1句。",
+                "stemZh": "当一个人长期低估自己的能力，会出现什么情况？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "A）项是根据原文中attribute their own successes to external circumstances设置的干扰，但原文指的是把成功归功于外部因素，而不是将注意力集中在外部因素上，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "C)项是根据原文中due to external circumstances or just luck and chance设置的干扰，但原文指的是对成功的归因，而不是依靠运气获得成功，故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "D)项在原文中未提及,故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What did US psychologists Pauline Clance and Suzanne Imes say about Impostor Phenomenon sufferers?",
+              "options": {
+                "A": "They are more liable to have depression.",
+                "B": "They seldom realise their potential fully.",
+                "C": "They will develop mental illnesses.",
+                "D": "They will pay higher prices one day"
+              },
+              "answer": "A",
+              "evidencePara": 5,
+              "analysis": "【定位】根据题干中的关键词Pauline Clance and Suzanne Imes可定位到最后一段第2句。【解析】并在最后一句提到了他们对患有冒名顶替综合征的人的看法，即他们表现出更高的抑郁易感性。由此可知，患者更容易患上抑郁症。A）项是对该句的同义转述，其中more liable to have depression对应原文中的show a higher vulnerability to depression。【干扰项排除】B)项在原文中未提及，故排除；C)项是根据原文中higher vulnerability to depression设置的干扰，但原文仅指更容易患上抑郁症，而不是会患上精神疾病，表述夸大,故排除;D)项是根据原文中they will pay the price for this设置的干扰，但原文指的是患者自己以为伪装被揭穿会付出代价，而非这两位心理学家的观点，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：并在最后一句提到了他们对患有冒名顶替综合征的人的看法，即他们表现出更高的抑郁易感性。由此可知，患者更容易患上抑郁症。",
+                "locate": "根据题干中的关键词Pauline Clance and Suzanne Imes可定位到最后一段第2句。",
+                "stemZh": "美国心理学家宝琳·克兰斯与苏珊娜·艾姆斯针对冒名顶替综合征患者提出了怎样的观点？",
+                "paraphrases": [
+                  {
+                    "source": "show a higher vulnerability to depression",
+                    "target": "more liable to have depression",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "B)项在原文中未提及，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "C)项是根据原文中higher vulnerability to depression设置的干扰，但原文仅指更容易患上抑郁症，而不是会患上精神疾病，表述夸大,故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "D)项是根据原文中they will pay the price for this设置的干扰，但原文指的是患者自己以为伪装被揭穿会付出代价，而非这两位心理学家的观点，故排除"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "Music is a universal language. In every culture and country, you will find music. It is vitally important across the globe and has the potential to bring people together in peace and harmony. One of my favorite experiences in music is seeing musicians from different cultures come together and perform as a group. When each culture brings its own unique qualities to the group, an entirely new sound is achieved. This can create extraordinary results. People can communicate with each other using music as the common language.",
+            "One common musical thread between cultures is known as the pentatonic scale. It is astonishing how many cultures share this tool in approaching music. The pentatonic scale consists of five notes; penta-\" meaning 5, and \"tonic\" meaning tone or note. This scale can be found in music everywhere including that of Native Americans, Africans, and Asians. It is also found in popular music, blues, jazz, and rock. Using this five-note scale, musicians from around the globe have a medium through which they can relate, communicate, perform, and ultimately understand each other.",
+            "Music is tied to specific perceptual (感知的), mental, and emotional faculties, including language (all societies put words to their songs), motor control (people in all societies dance), sound analysis (all musical systems have a distinct pitch and quality), and aesthetics (美感) (their tunes and rhythms are balanced between repetitiveness and chaos).",
+            "There is no known society that existed without music. Although each culture has their own specific style and approach to music, you will find that the purposes behind music are yery similar across the board. Music essentially serves to express or change emotions. It can cheer you up, sadden you, anger you or excite you. Music is often ceremonial: used in religion, ceremony, and celebration. Music can simply be recreational: entertaining, joyful and fun. Any way you have used music, it is almost certain that every other culture has used music in the very same way. And that is something that bonds all of us. We all share a deep love for music and it has the power to unite us."
+          ],
+          "paragraphsZh": [
+            "音乐是一种通用语言。在每一种文化、每一个国家，你都能发现音乐的身影。它在全球范围内都有着至关重要的作用,并且有能力让人们在平和融洽中凝聚在一起。在音乐相关的种种体验里，我最喜爱的一种，就是看到来自不同文化的音乐人组成团队同台演绎。当每种文化都为这个团队带来自身独有的特色时，一种全新的声音便由此产生。这能创造出非同凡响的效果。人们可以借助这门通用语言彼此进行交流。",
+            "不同文化之间存在一个共通的音乐纽带，那就是五声音阶。令人惊呀的是，诸多文化在音乐创作中都会使用这一体系。五声音阶由五个音构成，“penta-”意为数字五，“tonic”则指音调、乐音。这种音阶在各地的音乐中都能见到，包括美洲原住民、非洲人以及亚洲人的音乐。在流行乐、蓝调、爵士乐和摇滚乐里也能找到它的踪迹。借助这种五音音阶，全球的音乐人拥有了交流的媒介，他们可以借此建立联结、沟通、表演，最终彼此理解。",
+            "音乐与人类特定的感知、思维和情感能力息息相关，包含语言能力（所有社会都会为歌曲配上歌词）、动作控制能力（所有地区的人们都会随音乐起舞）、声音辨析能力（所有音乐体系都拥有独特的音高与音色）以及审美能力（它们的曲调与节奏在重复与错落无序之间达到平衡）。",
+            "目前已知的社会，无一不存在音乐。虽然每种文化都拥有独具特色的风格与表现形式，但你会发现，世界各地音乐存在的目的却高度相似。音乐本质上用于抒发或改变情绪：它能让人心情愉悦、心生伤感、怒火中烧或是情绪亢奋。音乐常常用于各类仪式，出现在宗教活动、典礼与庆典之中。音乐也可以单纯用作消遣：带来愉悦、欢乐与趣味。无论你以何种方式使用音乐,几乎可以肯定,其他所有文化也都以同样的方式运用音乐。正是这一点将我们所有人紧密相连。我们都由衷热爱音乐，而音乐也拥有团结所有人的力量。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "In what way is music important?",
+              "options": {
+                "A": "It is able to create novel and extraordinary emotions.",
+                "B": "It has the power to unite people throughout the world.",
+                "C": "It allows different cultural groups to sing in harmony.",
+                "D": "It is the only language favored by all peoples of the world."
+              },
+              "answer": "B",
+              "evidencePara": 1,
+              "analysis": "【定位】根据题干中的关键词music important和题文同序原则可定位到第1段第3句。【解析】答案为B)。第1段第3句提到,它在全球范围内都有着至关重要的作用,并且有能力让人们在平和融洽中凝聚在一起。B)项是对该句的同义转述。其中the power to unite people对应原文中的the potential to bring people together; throughout the world 对应原文中的 across the globe。【干扰项排除】A)项是根据原文中express or change emotions设置的干扰，但原文说的是音乐本质上用于“抒发或改变情绪”，而不是音乐能够“创造新奇独特的情绪”，故排除；C）项是根据原文中musicians from different language设置的干扰，但原文指的是音乐是“通用语言”，而不是说它是全世界人民“唯一喜爱的语言”，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：第1段第3句提到,它在全球范围内都有着至关重要的作用,并且有能力让人们在平和融洽中凝聚在一起。B)项是对该句的同义转述。",
+                "locate": "根据题干中的关键词music important和题文同序原则可定位到第1段第3句。",
+                "stemZh": "音乐在哪些方面有着重要意义？",
+                "paraphrases": [
+                  {
+                    "source": "the potential to bring people together",
+                    "target": "the power to unite people",
+                    "note": "同义替换"
+                  },
+                  {
+                    "source": "across the globe",
+                    "target": "throughout the world",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "A)项是根据原文中express or change emotions设置的干扰，但原文说的是音乐本质上用于“抒发或改变情绪”，而不是音乐能够“创造新奇独特的情绪”，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "C）项是根据原文中musicians from different language设置的干扰，但原文指的是音乐是“通用语言”，而不是说它是全世界人民“唯一喜爱的语言”，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 52,
+              "stem": "Why does the author like to see musicians from different cultures perform together?",
+              "options": {
+                "A": "Their musical experience can be compared.",
+                "B": "A novel language can be created.",
+                "C": "Their unique skills can be displayed.",
+                "D": "Fantastic results can be achieved."
+              },
+              "answer": "D",
+              "evidencePara": 1,
+              "analysis": "【定位】根据题干中的关键词musicians from different cultures perform together可定位到第1段第4句。【解析】答案为D)。第1段第4句提到,作者喜欢看到来自不同文化的音乐人同台演绎，接着在第5、6句中提到，………一种全新的声音便由此产生,这能创造出非同凡响的效果。D)项是对该句的同义转述。其中Fantastic results对应原文中的extraordinary results;be achieved对应原文中的create。【干扰项排除】A项是根据原文中experiences in music设置的干扰，但此处指的是与音乐相关的种种体验，而不是“对比”他们的音乐阅历，故排除；B）项是根据原文中the common language设置的干扰，但原文指的是音乐本身就是通用语言，而不是创造出一种新奇的语言，故排除；C)项是根据原文中its own unique qualities设置的干扰，但原文指的是每种文化都能为团队带来独有的特色，而不是展现他们独有的技艺，故排除，",
+              "analysisStructured": {
+                "conclusion": "选 D：第1段第4句提到,作者喜欢看到来自不同文化的音乐人同台演绎，接着在第5、6句中提到，………一种全新的声音便由此产生,这能创造出非同凡响的效果。D)项是对该句的同义转述。",
+                "locate": "根据题干中的关键词musicians from different cultures perform together可定位到第1段第4句。",
+                "stemZh": "作者为何乐于看到来自不同文化的音乐人同台表演？",
+                "paraphrases": [
+                  {
+                    "source": "extraordinary results",
+                    "target": "Fantastic results",
+                    "note": "同义替换"
+                  },
+                  {
+                    "source": "create",
+                    "target": "be achieved",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "A项是根据原文中experiences in music设置的干扰，但此处指的是与音乐相关的种种体验，而不是“对比”他们的音乐阅历，故排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "B）项是根据原文中the common language设置的干扰，但原文指的是音乐本身就是通用语言，而不是创造出一种新奇的语言，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "C)项是根据原文中its own unique qualities设置的干扰，但原文指的是每种文化都能为团队带来独有的特色，而不是展现他们独有的技艺，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What does the passage say about the pentatonic scale?",
+              "options": {
+                "A": "It is present in music all around the world.",
+                "B": "It is helpful to understanding music.",
+                "C": "It is the basis for musicians' creation.",
+                "D": "It is a medium for ordinary people to relate."
+              },
+              "answer": "A",
+              "evidencePara": 2,
+              "analysis": "【定位】根据题干中的关键词the pentatonic scale可定位到第2段第4句。C）它是音乐人创作的基础。D）它是普通民众建立联结的媒介。【解析】答案为A)。第2段第4句,这种音阶在各地的音乐中都能见到。A)项是对该句的同义转述。其中It is present 对应原文中的be found;in music all around the world对应原文中的in music everywhere。【干扰项排除】B）项是根据原文中understand each other设置的干扰，但原文说的是音乐人最终实现彼此理解，而不是理解音乐，故排除；原文仅提到诸多文化在音乐创作中都会使用该音阶，并未将其定义为音乐人创作的基础,C)项属于过度解读，故排除;D)项是根据原文中a medium through which they can relate设置的干扰，但原文指的是这是音乐人建立联结的媒介，而不是普通民众建立联结的媒介，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：第2段第4句,这种音阶在各地的音乐中都能见到。A)项是对该句的同义转述。",
+                "locate": "根据题干中的关键词the pentatonic scale可定位到第2段第4句。",
+                "stemZh": "关于五声音阶，文章讲述了哪些内容？",
+                "paraphrases": [
+                  {
+                    "source": "be found",
+                    "target": "It is present",
+                    "note": "同义替换"
+                  },
+                  {
+                    "source": "in music everywhere",
+                    "target": "in music all around the world",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "B）项是根据原文中understand each other设置的干扰，但原文说的是音乐人最终实现彼此理解，而不是理解音乐，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "偷换概念",
+                    "reason": "原文仅提到诸多文化在音乐创作中都会使用该音阶，并未将其定义为音乐人创作的基础,C)项属于过度解读，故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "D)项是根据原文中a medium through which they can relate设置的干扰，但原文指的是这是音乐人建立联结的媒介，而不是普通民众建立联结的媒介，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What is the fundamental role of music in people's life?",
+              "options": {
+                "A": "To bring them together.",
+                "B": "To show their identity",
+                "C": "To express their emotions.",
+                "D": "To keep them entertained."
+              },
+              "answer": "C",
+              "evidencePara": 4,
+              "analysis": "【定位】根据题干中的关键词fundamental role of music可定位到最后一段第3句。【解析】答案为C)。最后一段第3句提到,音乐本质上用于抒发或改变情绪。C)项是对该句的同义转述。其中express和emotions为原文信息再现。【干扰项排除】A)项是根据原文中bring people together设置的干扰，但原文中的“音乐也拥有团结所有人的力量只是音乐的附加作用，并非音乐的根本作用，故排除；B)项在原文中无对应内容，文中并未提及音乐用来展现身份，故排除;D)项是根据原文中It can cheer you up设置的干扰，但原文中提到的“音乐让人心情愉悦只是音乐所能带来的情绪变化之一，表述片面，并非根本作用，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：最后一段第3句提到,音乐本质上用于抒发或改变情绪。C)项是对该句的同义转述。",
+                "locate": "根据题干中的关键词fundamental role of music可定位到最后一段第3句。",
+                "stemZh": "音乐在人们生活中最根本的作用是什么？",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "A)项是根据原文中bring people together设置的干扰，但原文中的“音乐也拥有团结所有人的力量只是音乐的附加作用，并非音乐的根本作用，故排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "B)项在原文中无对应内容，文中并未提及音乐用来展现身份，故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "D)项是根据原文中It can cheer you up设置的干扰，但原文中提到的“音乐让人心情愉悦只是音乐所能带来的情绪变化之一，表述片面，并非根本作用，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 55,
+              "stem": "In what aspect is music similar throughout the world?",
+              "options": {
+                "A": "The way people respond to it.",
+                "B": "The role it plays in society.",
+                "C": "The joy it brings to people.",
+                "D": "The way it is made use of."
+              },
+              "answer": "D",
+              "evidencePara": 4,
+              "analysis": "【定位】根据题干中的关键词music similar throughout the world和题文同序原则可定位到最后一段第7句。【解析】答案为D)。最后一段第7句提到,无论你以何种方式使用音乐,几乎可以肯定,其他所有文化也都以同样的方式运用音乐。D)项是对该句的同义转述。其中The way it is made use of对应原文中的used music in the very same way。【干扰项排除】A）项是根据原文中It can cheer you up，sadden you，anger you or excite you设置的干扰，但原文仅说明音乐能引发多种情绪，而非人们回应音乐的方式具有共性，故排除；B）项是根据原文中used in religion，ceremony，and celebration设置的干扰，但原文指的是音乐的使用途径，而非统一的社会角色定位，故排除；C)项是根据原文中entertaining，joyful and fun设置的干扰，但原文说明音乐同时能带来悲伤、愤怒等情绪，欢乐只是其中一种效果，无法概括全球音乐的共性，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：最后一段第7句提到,无论你以何种方式使用音乐,几乎可以肯定,其他所有文化也都以同样的方式运用音乐。D)项是对该句的同义转述。",
+                "locate": "根据题干中的关键词music similar throughout the world和题文同序原则可定位到最后一段第7句。",
+                "stemZh": "在哪一方面音乐在全世界范围内是相似的？",
+                "paraphrases": [
+                  {
+                    "source": "used music in the very same way",
+                    "target": "The way it is made use of",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "A）项是根据原文中It can cheer you up，sadden you，anger you or excite you设置的干扰，但原文仅说明音乐能引发多种情绪，而非人们回应音乐的方式具有共性，故排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "B）项是根据原文中used in religion，ceremony，and celebration设置的干扰，但原文指的是音乐的使用途径，而非统一的社会角色定位，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "片面/答非所问",
+                    "reason": "C)项是根据原文中entertaining，joyful and fun设置的干扰，但原文说明音乐同时能带来悲伤、愤怒等情绪，欢乐只是其中一种效果，无法概括全球音乐的共性，故排除"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should writeyouransweron AnswerSheet 2.",
+    "sourceZh": "餐桌礼仪（diningetiquette）是中华传统文化的重要组成部分，蕴含着热情有礼的待客之道。为了招待客人，主人会根据客人的口味和喜好准备丰富精致的菜肴。就餐座位的安排非常讲究，主人坐在正对大门的位置，在主人身边就座的是最重要的客人。进餐时，主人会不时地为客人添酒加菜。这种独特的餐桌礼仪已延续了数千年，对促进和谐的人际交往起到了重要的作用，",
+    "referenceEn": "Dining etiquette is an important part of traditional Chinese culture, embodying a warm and polite way of hospitality. To entertain guests, hosts prepare abundant and exquisite dishes based on the guests\" tastes and preferences. In addition, the seating arrangement at a meal is very particular: the host takes the seat directly facing the door, and the most important guests sit next to the host. During the meal, the host will refill the guests' glasses and add food to their plates from time to time. This unique dining etiquette has lasted for thousands of years and has played a significant role in promoting harmonious interpersonal communication. Dining etiquette is an important part of traditional Chinese culture, which shows a warm and polite way of treating guests. To treat guests, the host will prepare rich and fine dishes according to the guests' needs. Besides, people think the seats are important. The host sits in front of the door, and the most important guests sit beside him. During the meal, the host often adds drinks and food for the guests. This unique dining etiquette has been for thousands of years and has played an important role in good relationships between people.",
+    "keyPhrases": [
+      "中华传统文化 traditional Chinese culture",
+      "蕴含 embody",
+      "热情有礼的 warm and polite",
+      "待客之道 wayof hospitality",
+      "招待客人 entertain/host/treatguests",
+      "主人 host",
+      "客人的口味和喜好 theguests' tastes and preferences",
+      "菜肴 dishes",
+      "就餐座位 seating arrangement at a meal",
+      "讲究 particular"
+    ],
+    "analysis": "1.餐桌礼仪（Dining etiquette）是中华传统文化的重要组成部分，蕴含着热情有礼的待客之道。句意分析本句是对餐桌礼仪的客观描述，译文使用一般现在时即可。“是”“蕴含着”表明译文使用主动语可处理为现在分词短语作伴随状语，对主句进行补充说明。关键词推敲“中华传统文化”可译为traditional Chinese culture；“…..的重要组成部分”可译为an important part of.；“蕴含”可译为embody；“热情有礼的\"可译为warm and polite；“待客之道”可译为way of hospitality，或者直接译为hospitality，hospitality这个词本身指的就是“待客的好意、行为、方式”。2.为了招待客人，主人会根据客人的口味和喜好准备丰富精致的菜肴。句意分析本句陈述的是一般性的文化习俗，英文通常使用一般现在时。主语“主人”是动作“准备”的发出者，因此译文使用主动语态。本句结构清晰，“为了招待客人”表示目的，处理为不定式短语作目的状语；“主人”为主语；“准备”为谓语；“丰富精致的菜肴”为宾语；“根据客人的口味和喜好”可以处理为过去分词短语(based on...)作后置定语，修饰“菜肴”，解释说明菜肴是按照什么标准准备的，也可以处理为介词短语（According to...）作状语，置于句尾。关键词推敲“招待客人”可译为entertain/host/treat guests；“主人”译为host即可；“根据”可译为（be）based on...或According to..；“客人的口味和喜好”可译为the guests tastes and preferences；“丰富精致的”可译为abundant and exquisite或rich and fine；“菜肴”可译为dishes。3.就餐座位的安排非常讲究，主人坐在正对大门的位置，在主人身边就座的是最重要的客人。句意分析本句描述的是中国餐桌文化中普遍存在的礼仪规则，属于常态性的描述，因此译文使用一般现在时。全句无被动含义，因此使用主动语态。本句由三个分句组成，分句一总述就餐座位安排的特点，分句二和分句三具体说明就餐座位是如何安排的。因此分句一后用冒号引出分句二和分句三的内容，分句二和分句三用并列连词and连接即可。此外，为了使句子间的衔接更加紧密，可以在本句开头添加表示递进关系的逻辑关系词In addition、Moreover或Furthermore等，在第2句描述完主人如何备菜招待客人后，自然衔接到本句的客人如何落座。关键词推敲“就餐座位”可译为seating arrangement at a meal或dining seating arrangement；“安排”译为arrangement即可；“讲究”可译为particular；“坐在正对大门的位置”即“坐在正对大门的座位”，可译为takes the或 sit beside sb.04.进餐时，主人会不时地为客人添酒加菜。句意分析本句描述中国餐桌礼仪中的习惯性的行为，翻译时可用一般现在时，也可用will表示习惯性的行为，体现“在这种场合下通常会这样做”的含义。主语“主人”是动作“添”“加”的发出者，因此译文使用主动语态。“进餐时”处理为介词短语作时间状语，置于句首；“主人”为主语；“不时地”作频率状语，表示动作发生的频率；“添”“加”为谓语；“酒”“菜”为宾语。关键词推敲“进餐时”可译为During the meal；“不时地”可译为from time to time或occasionally；“为客人添酒加菜”可理解为：往客人杯中加酒，使其由不满变为满，往客人盘中添加菜肴。因此可译为refill the guests'\"glasses and add food to their plates，体现出“添”（续杯/倒满）和“加”（往盘中加）的具体含义。5.这种独特的餐桌礼仪已延续了数千年，对促进和谐的人际交往起到了重要作用。句意分析本句由两个分句组成，可处理成and连接的并列句,共享同一个主语“这种独特的餐桌礼仪”。在分句一中，由“已”可知，动作从过去开始持续到现在，且可能继续延续；在分句二中“起到了重要作用”表示从过去到现在一直在起作用，且对当下仍有意义，因此两个分句的译文均使用现在完成时。主语“餐桌礼仪”执行“延续”和“起到作用”两个动作，均使用主动语态。两个分句句子结构较为简单，均顺译即可。关键词推敲“独特的”可译为unique或distinctive；“延续了数千年”可译为last for thousands of years；“对……….起到了重要作用”可译为play a significant role in或play an important role in；“促进”可译为promote或foster；“和谐的”可译为harmonious；“人际交往”可译为interpersonal communication。"
+  }
+}

@@ -1,0 +1,1682 @@
+{
+  "id": "2019-12-set3",
+  "title": "2019年12月英语四级真题（第3套）",
+  "year": 2019,
+  "month": 12,
+  "set": 3,
+  "audioPath": "audio/2019-12-set1.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to write a letter to a foreign friend who wants to study in China. Please recommend a university to him. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "Dear Tom, I have just received your letter and I am so excited to hear that you are planning to study in a Chinese university.\n\nNow I am writing to recommend a university to you. That is Peking University. There are several reasons for my recommendation. To begin with, as a renowned comprehensive university in the capital city of China, it boasts a wide range of academic disciplines, with a great atmosphere of study. What's more, Beijing, where the university is located, enjoys a good climate with four distinct seasons, similar to your hometown, which means you can adapt to it quite well. Finally, I am now studying on this campus. If you come, we can study and eat delicious food together. And I can't wait to teach you to speak Chinese.\n\nI hope you will find these proposals useful and I am looking forward to meeting you on our campus. Sincerely yours, Li Hua",
+    "sampleTranslation": "【1】称呼语。 【2】【3】引出话题：一位外国朋友要来中国上大学，回信推荐一所学校。 【4】言简意地点明推荐北京大学。 【5】为过渡句,引出下文推荐北京大学的三点理由。 【6】【7】【8】分别使用To begin with,What's more 和 Finally 从三个方面说明推荐北京大学的原因。 【9】用并列句总结全文,表明自己的希望和期盼。 【10】落款。",
+    "scoringPoints": [
+      "第1段点明收到对方来信并指出回信目的：给对方推荐合适的大学。",
+      "第2段说明推荐北京大学的理由：北京大学是一所综合性大学，负有盛名，学科齐全，学习氛围好；学校所在城市的气候与外国朋友的家乡相似；自己也在这个学校，能和对方一起学习，品尝美食，并且方便教对方中文。",
+      "第3段总结全文并表达自己的希望和期盼。"
+    ],
+    "usefulExpressions": [
+      "curriculum 课程",
+      "scholarship 奖学金",
+      "accommodation 住宿",
+      "lecture 讲座",
+      "seminar 研讨班",
+      "teaching staff 教职员工",
+      "academic competence 学术能力",
+      "extracurricular activity 课外活动",
+      "convenient 方便的",
+      "native 当地人",
+      "facility 设施，设备",
+      "shopping mall 大型购物中心",
+      "job opportunity 就业机会",
+      "public transportation 公共交通"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              160.4
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "New York City police captured a cow on the loose in Prospect Park on Tuesday after the animal became an attraction for tourists while walking along the streets and enjoying the park facilities. The confused creature and camera-holding humans stared at each other through a fence for several minutes. At other times the cow wandered around the526-acre park and the artificial grass field normally used for human sporting events. Officers used soccer goals to fence the animal in. However, the cow then moved through one of the nets, knocking down a police officer in the process. Police eventually trapped the cow between two vehicles parked on either side of a baseball field's bench area. An officer then shot an arrow to put it to sleep. Then officers waited for the drug to take effect. After it fell asleep, they loaded the cow into a horse trailer. It was not clear where the cow came from or how it got lost. Police turned it over to the animal control department after they caught it.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What happened in New York's Prospect Park on Tuesday?",
+                "options": {
+                  "A": "Many facilities were destroyed by a wandering cow.",
+                  "B": "A wandering cow knocked down one of its fences.",
+                  "C": "Some tourists were injured by a wandering cow.",
+                  "D": "A wandering cow was captured by the police."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。新闻开头提到，纽约警察周二在展望公园抓住了一头在逃的牛。这头牛曾在这个 526英亩的公园里到处游荡，由此可知，纽约警察抓住了这头到处游荡的牛。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻开头提到，纽约警察周二在展望公园抓住了一头在逃的牛。这头牛曾在这个 526英亩的公园里到处游荡，由此可知，纽约警察抓住了这头到处游荡的牛。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What do we learn about the cow from the end of the news report?",
+                "options": {
+                  "A": "It was shot to death by a police officer.",
+                  "B": "It found its way back to the park's zoo.",
+                  "C": "It became a great attraction for tourists.",
+                  "D": "It was sent to the animal control department."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。新闻最后提到，警察等待药物生效并且牛睡着后，把它装进了一辆运送马匹的拖车。当时并不清楚这头牛来自哪里，也不清楚它是如何走失的。警察抓住它后，把它交给了动物管理部门。turn sth.over to sb.意为\"把某物交给某人\"。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻最后提到，警察等待药物生效并且牛睡着后，把它装进了一辆运送马匹的拖车。当时并不清楚这头牛来自哪里，也不清楚它是如何走失的。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              160.4,
+              293.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Starting April 28th of this year, the National Museum of Natural History will begin renovating its fossil hall. The fossil hall, which displays some of the world's oldest and largest fossil specimens, receives more than 2 million visitors each year. It's one of the museum's most famous attractions. As a result, the museum plans to expand the hall as well as add to its ancient birds collection. Bird lovers, both young and old, have already responded with excitement at the news. The museum's social media account has been flooded with messages of support. In the meantime, the current collection will be closed. However, visitors will be compensated during the closure. Museum's special exhibition area will now be free of charge. This week the resident exhibition is a display of ancient wall paintings on loan from Australia. They celebrate the cultural heritage of the country and will be available to view until Sunday. Next week the exhibition will be taken over by the Wildlife Photographer of the Year Competition. The winner of this year's competition will be awarded a preview of the new fossil hall as well as a cash prize.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3,
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What does the news report say about the fossil hall of the National Museum of Natural History?",
+                "options": {
+                  "A": "It is the largest of its kind.",
+                  "B": "It is going to be expanded.",
+                  "C": "It is displaying more fossil specimens.",
+                  "D": "It is starting an online exhibition."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。新闻开头提到，国家自然历史博物馆将翻新其化石展厅。接下来提到，化石展厅是博物馆最著名的景点之一，因此，博物馆计划扩建该展厅。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻开头提到，国家自然历史博物馆将翻新其化石展厅。接下来提到，化石展厅是博物馆最著名的景点之一，因此，博物馆计划扩建该展厅。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What is on display this week in the museum's resident exhibition hall?",
+                "options": {
+                  "A": "A collection of bird fossils from Australia.",
+                  "B": "Photographs of certain rare fossil exhibits.",
+                  "C": "Some ancient wall paintings from Australia.",
+                  "D": "Pictures by winners of a wildlife photo contest"
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。新闻中提到，本周博物馆的驻留项目展厅将展出从澳大利亚租借来的古代壁画。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻中提到，本周博物馆的驻留项目展厅将展出从澳大利亚租借来的古代壁画。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              293.8,
+              441.1
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Six birds have just been trained to pick up rubbish at a French historical theme park. According to the park's manager, Mr. Villiers, the goal is not just to clear up the park. He says visitors are already good at keeping things clean. Instead, he wants to show that nature itself can teach us to take care of theenvironment. He says that rooks, the chosen birds, are considered to be particularly intelligent. In the right circumstances, they even like to communicate with humans and establish a relationship through play. The birds will be encouraged to clean the park through the use of a small box that delivers a small amount of bird food each time the rook deposits a cigarette end or a small piece of rubbish. So far, visitors to the theme park have been excited to see the birds in action. However, some parents are concerned that it encourages their children to drop litter so they can watch the birds pick it up. Villiers is not concerned about this criticism. He maintains most of the feedback he has received has been overwhelmingly positive. He hopes now to train more birds.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What have six birds been trained to do at a French historical theme park?",
+                "options": {
+                  "A": "Pick up trash.",
+                  "B": "Amuse visitors.",
+                  "C": "Deliver messages.",
+                  "D": "Play with children."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。新闻开头提到，在法国的一家历史主题公园里，人们刚训练了 6 只鸟去捡垃圾。选项中的 trash 与原文中的 rubbish 属于同义替换，均表示\"垃圾\"。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻开头提到，在法国的一家历史主题公园里，人们刚训练了 6 只鸟去捡垃圾。选项中的 trash 与原文中的 rubbish 属于同义替换，均表示\"垃圾\"。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "Why were rooks chosen by the park manager?",
+                "options": {
+                  "A": "They are especially intelligent.",
+                  "B": "They are children's favorite.",
+                  "C": "They are quite easy to tame.",
+                  "D": "They are clean and pretty."
+                },
+                "answer": "A",
+                "analysis": "目的原因题。新闻中提到，被选中的鸟类——白嘴鸦尤为聪明。在合适的环境里，它们甚至愿意与人类交流，并且在玩耍中和人类建立关系。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：目的原因题。新闻中提到，被选中的鸟类——白嘴鸦尤为聪明。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What is the concern of some parents?",
+                "options": {
+                  "A": "Children may be harmed by the rooks.",
+                  "B": "Children may be tempted to drop litter.",
+                  "C": "Children may contract bird diseases.",
+                  "D": "Children may overfeed the rooks."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。新闻最后提到，有些家长担心这样做会诱使孩子们为了看鸟捡垃圾而故意丢垃圾。选项中的 tempted 和原文中的 encourages属于同义替换。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻最后提到，有些家长担心这样做会诱使孩子们为了看鸟捡垃圾而故意丢垃圾。选项中的 tempted 和原文中的 encourages属于同义替换。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              441.1,
+              671.8
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "The name of the TV show we wish to produce is Science Nation.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Please tell us more. What would Science Nation be about?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "It will be about science, all sorts of science. Each episode will focus on a different area of science, and tell us what we know, how we know it, and what we still don't know. The show will have one host only, and this will be Professor Susan Paul from Harvard University. She is a great public speaker.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "So, just be clear. Will the show's format be like that of a documentary?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Kind of. It will be like a documentary in the sense that it will be non-fiction and fact-based. However, our idea is for it to be also fun andentertaining, something which traditional documentaries aren't so much. Please keep in mind this will be a new TV show like nothing ever done before.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Okay, so it will be both educational and entertaining, andyour audience will be anyone interested in science, right?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "That's correct. Yes.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Right, thank you. SoI think we're more or less clear what the show will be like. Could you please tell us now what exactly you want from us?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Yes, of course. Basically what we need from you is financial support. In order to go ahead with this idea, we need two million dollars. This would cover the cost of making all 12 shows in the first season for the first year. If the show is a success, we can then look at making a second season for the following year.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "What do we learn about the TV show Science Nation?",
+                "options": {
+                  "A": "It will be produced at Harvard University.",
+                  "B": "It will be hosted by famous professors.",
+                  "C": "It will cover different areas of science.",
+                  "D": "It will focus on recent scientific discoveries."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。对话中，女士介绍说这个节目是有关科学的，每一集都聚焦于一个不同的科学领域。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话中，女士介绍说这个节目是有关科学的，每一集都聚焦于一个不同的科学领域。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "In what way will the TV show Science Nation differ from traditional documentaries?",
+                "options": {
+                  "A": "It will be more futuristic.",
+                  "B": "It will be more systematic.",
+                  "C": "It will be more entertaining.",
+                  "D": "It will be easier to understand."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。男士问女士这个节目是否和纪录片的形式差不多，女士回答说有相同的地方，但是他们会把节目做得更有趣，更具有娱乐性。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：男士问女士这个节目是否和纪录片的形式差不多，女士回答说有相同的地方，但是他们会把节目做得更有趣，更具有娱乐性。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "Who will be the intended audience of the TV show Science Nation?",
+                "options": {
+                  "A": "People interested m science.",
+                  "B": "Youngsters eager to explore.",
+                  "C": "Children in their early teens.",
+                  "D": "Students majoring science."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。对话中男士问女士这个节目的目标观众是不是任何对科学感兴趣的人，女士给出了肯定回答。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话中男士问女士这个节目的目标观众是不是任何对科学感兴趣的人，女士给出了肯定回答。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "What does the woman want the man to do for the TV show?",
+                "options": {
+                  "A": "Offer professional advice.",
+                  "B": "Provide financial support.",
+                  "C": "Help promote it on the Internet.",
+                  "D": "Make episodes for its first season."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。对话最后，男士问女士究竟想让他们做什么，女士回答说主要是想获得对方的财务支持，并明确表示需要 200 万美元。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：对话最后，男士问女士究竟想让他们做什么，女士回答说主要是想获得对方的财务支持，并明确表示需要 200 万美元。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              671.8,
+              873.8
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "What's up with you? You don't look very happy.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I feel like I'm a failure. Ican't seem to do anything very well.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "I wouldn't say that. You do very well in a lot of things. That presentation you gave last week was excellent.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Yes, but I have this urge to strive for perfection.I really want to push harder and progress further.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well, that's very admirable. But be careful. Over-concern with being perfect can damage our confidence if we never achieve it.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Yes, I know.I feel awful whenever I make a mistake in whatever I'm trying to do.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well, think about it. You can't make progress without making mistakes and learning from them. Thomas Edison, the famous inventor, once said,\"I've not failed. I've just found 10,000 ways that won't work.\"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "You may well be right.I guess I should recognize my mistakes and learn the lesson they teach me and move forward.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Also, remember a successful ending is not the only thing worthy of a celebration. You need to recognize each step of progress you take towards achieving your goals, and no matter how tiny it is, it'still good news.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I always feel down when I see others accomplishing things, and I feel miserable about my own achievements. I'm always trying to be as good as others. But I never seem to get there.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Listen, if you always compare yourself with others, you'll never feel good enough. You're the only person you should be comparing yourself with. When you compare your current status with the starting point, youll find you've made progress, right? That's good enough.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "That's great advice. Thank you. I'm feeling better already.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "How does the man feel about himself?",
+                "options": {
+                  "A": "Unsure.",
+                  "B": "Helpless.",
+                  "C": "Concerned.",
+                  "D": "Dissatisfied."
+                },
+                "answer": "D",
+                "analysis": "推理判断题。对话开头男士说他感觉自己很失败，好像什么事都做不好，可见他对自己不满意。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：对话开头男士说他感觉自己很失败，好像什么事都做不好，可见他对自己不满意。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What does the woman think is the man's problem?",
+                "options": {
+                  "A": "He is too concerned with being perfect.",
+                  "B": "He loses heart when faced with setbacks.",
+                  "C": "He is too ambitious in achieving goals.",
+                  "D": "He takes on projects beyond his ability."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。对话中女士提到，过于追求完美可能会因为不能实现目标而打击我们的信心，可见女士认为男士的问题是过于想要做到完美。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话中女士提到，过于追求完美可能会因为不能实现目标而打击我们的信心，可见女士认为男士的问题是过于想要做到完美。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "How does the man feel when he sees others accomplishing things?",
+                "options": {
+                  "A": "Embarrassed.",
+                  "B": "Unconcerned.",
+                  "C": "Miserable.",
+                  "D": "Resentful."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。对话中男士提到，当看到其他人取得成就时，他总会感觉很失落，会因为自己的成绩而感觉很痛苦。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话中男士提到，当看到其他人取得成就时，他总会感觉很失落，会因为自己的成绩而感觉很痛苦。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What does the woman suggest the man do?",
+                "options": {
+                  "A": "Try to be optimistic whatever happens.",
+                  "B": "Compare his present with his past only.",
+                  "C": "Always learn from others' achievements.",
+                  "D": "Treat others the way he would be treated."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。对话最后女士建议男士只需要跟自己比较。当你比较自己的现状和起点时，会发现自己已经进步了。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：对话最后女士建议男士只需要跟自己比较。当你比较自己的现状和起点时，会发现自己已经进步了。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              873.8,
+              1085.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Single-sex education can have enormous benefits for female students. Numerous studies have shown that women who attend single-sex schools tend to have stronger self-confidence, better study habits and more ambitious career goals than women who attend coeducational schools. Girls who graduate from single-sex schools are three times more likely to become engineers than those who attend coeducational schools. The reason is that all-girls schools encourage women to enter fields traditionally dominated by men, such as science, technology and engineering. In coeducational schools, girls are often expected to succeed only in humanities or the arts. Research has also shown that in coeducational settings, teachers are more likely to praise and give in-depth responses to a boy's comments in class. In contrast, they might only respond to a girl's comments with a nod. They are also more likely toencourage boys to work through problems on their own, while they tend to step in and help girls who struggle with a problem. In an all-girls setting, girls are more likely to speak up frequently and make significant contributions to class than in a coeducational setting. Girls studying in a single-sex setting also earn higher scores on their College Board and Advanced Placement exams than girls who study in coeducational settings. All-girls schools tend to be smaller than coeducational schools, which means teachers will be able to tailor the materials to girl students' personal learning styles and interest.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What advantage does the speaker say girls from single-sex schools have over those from coeducational schools?",
+                "options": {
+                  "A": "They have a stronger sense of social responsibility.",
+                  "B": "They are more likely to succeed in the humanities.",
+                  "C": "They are more likely to become engineers.",
+                  "D": "They have greater potential to be leaders."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。短文开头提到，毕业于单性别学校（女子学校）的女生成为工程师的概率是毕业于男女同校的学校的女生的三倍，即女子学校的女生更有可能成为工程师。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文开头提到，毕业于单性别学校（女子学校）的女生成为工程师的概率是毕业于男女同校的学校的女生的三倍，即女子学校的女生更有可能成为工程师。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What do teachers tend to do in coeducational settings",
+                "options": {
+                  "A": "Praise girls who like to speak up frequently.",
+                  "B": "Encourage girls to solve problems on their own.",
+                  "C": "Insist that boys and girls work together more.",
+                  "D": "Respond more positively to boys comments."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。短文提到，在男女同校的教总大学环境中，教师更可能表扬男生，并深度回应男生的意见。而对于女生的意见，教师可能仅仅是点头回应。教师更有可能鼓励男生独立解决问题，却插手帮助女生解决问题。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文提到，在男女同校的教总大学环境中，教师更可能表扬男生，并深度回应男生的意见。而对于女生的意见，教师可能仅仅是点头回应。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What are teachers more likely to do in an all-girls school?",
+                "options": {
+                  "A": "Offer personalized teaching materials.",
+                  "B": "Provide a variety of optional courses.",
+                  "C": "Place great emphasis on test scores.",
+                  "D": "Pay extra attention to top students."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。短文最后提到，女子学校一般比男女同校的学校规模更小，这就意味着教师可以根据女学生的个人学习风格和兴趣来定制教学材料。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文最后提到，女子学校一般比男女同校的学校规模更小，这就意味着教师可以根据女学生的个人学习风格和兴趣来定制教学材料。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1085.5,
+              1259.1
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Today I found out that Seattle doesn't really get that much rain compared with most US cities. In fact, Seattle ranks 44th among major US cities in average annual rainfall. Cities that get more rainfall than Seattle include Houston, Memphis, Nashville, and pretty much every major city on the eastern coast, such as New York, Boston and Miami. So why does everyone think of Seattle as a rainy city? The primary root of this misconception lies in that Seattle has a relatively large number of days per year with rainfall compared with New York and Boston, which get an average of about 16? re rain per year than Seattle, but also average between them about 36 fewer days a year of rainfall. So it rains a lot less in Seattle, and the rain is spread out over more days than those cities. This is why few locals in Seattle carry an umbrella generally. When it does rain, it tends to be a very light rain. That isn't troublesome. It almost never really rains as most people think. On top of that, it never really storms in Seattle, either. Seattle gets an average of a mere seven days a year with thunder. So in short, if you like sunny but not too hot summers, mild winters but with lots of cloudy days, Seattle's the place to be. Anyway, if you visit Seattle, don't bring an umbrella. People will look at you, thinking you're funny.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19,
+                  20,
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What does the speaker find out about Seattle?",
+                "options": {
+                  "A": "It often rains cats and dogs.",
+                  "B": "It seldom rains in summer time.",
+                  "C": "It does not rain as much as people think.",
+                  "D": "It is one of the most rainy cities in the US."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。短文开头讲话者指出，跟美国其他城市相比，西雅图的降雨量没有那么多，西雅图的年平均降雨量在美国的主要城市中排名是第 44 位。接下来讲话者提出疑问\"为什么人们都认为西雅图是个多雨的城市呢?\"，言外之意，讲话者发现，西雅图并没有人们认为的那么多雨。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文开头讲话者指出，跟美国其他城市相比，西雅图的降雨量没有那么多，西雅图的年平均降雨量在美国的主要城市中排名是第 44 位。接下来讲话者提出疑问\"为什么人们都认为西雅图是个多雨的城市呢?\"，言外之意，讲话者发现，西雅图并没有人们认为的那么多雨。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "Why do local people in Seattle seldom carry an umbrella?",
+                "options": {
+                  "A": "They drive most of the time.",
+                  "B": "The rain is usually very light.",
+                  "C": "They have got used to the rain.",
+                  "D": "The rain comes mostly at night."
+                },
+                "answer": "B",
+                "analysis": "目的原因题。讲话者提到，跟其他雨量多的城市相比，西雅图降雨量要少很多，而且降雨期比较分散，这就是当地人通常很少带伞的原因。即使下雨，也往往是小雨。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：目的原因题。讲话者提到，跟其他雨量多的城市相比，西雅图降雨量要少很多，而且降雨期比较分散，这就是当地人通常很少带伞的原因。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "Why does the speaker say Seattle is a good place to be?",
+                "options": {
+                  "A": "It has a lot of places for entertainment.",
+                  "B": "It has never seen thunder and lightning.",
+                  "C": "It has fewer cloudy days than any other coastal city.",
+                  "D": "It has mild weather both in summer and in winter."
+                },
+                "answer": "D",
+                "analysis": "目的原因题。讲话者提到，西雅图从没有暴风雨。平均一年只有7 天打雷。如果你喜欢晴朗但又不是很热的夏天，温和但有很多阴天的冬天，西雅图就是这样的地方。因此讲话者认为西雅图夏天和冬天的气候都比较温和。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：目的原因题。讲话者提到，西雅图从没有暴风雨。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1259.1,
+              1451.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "After a tough workout or a day full of physical activity, it's common to find your muscles aching. But where do these pains come from? According to a German professor, the soreness comes from straining your muscles in an uncommon way, for example, jumping on a bicycle for a ride, because you haven't ridden in a long time. Soreness occurs since your leg muscles aren't used to that movement. When muscles perform an activity they aren't regularly exposed to, the tiny fibres that are inside them are being torn apart. As muscle soreness develops, the body has to work to repair the muscle tears. But this doesn't happen immediately. First, the body must realise the muscles are damaged. When the body realises the muscles are hurt, the response is to increase blood flow to the area and increase body heat. Damaged cells are then cleaned up and the body sends cells specially designed to break down the large muscle fibre fragments. Healing can take place after this. It takes about a day until these cells make it to your aching muscles. That's why there is most often a delay associated with muscle soreness. Repair of damaged cells takes about two days, and afterwards the soreness disappears. Unfortunately, there islittle that can be done to relieve muscle soreness. Pain-relieving creams don't work, but a hot shower or warm bath can provide some relief.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23,
+                  24,
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What does the German professor say about muscle soreness?",
+                "options": {
+                  "A": "It occurs when people are doing a repetitive activity.",
+                  "B": "It results from exerting one's muscles continuously.",
+                  "C": "It happens when people engage in an uncommon activity.",
+                  "D": "It comes from straining one's muscles in an unusual way."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。短文中提到，一位德国教授认为，以一种不常见的方式拉伤肌肉会引起肌肉酸痛。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文中提到，一位德国教授认为，以一种不常见的方式拉伤肌肉会引起肌肉酸痛。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What happens when muscles are damaged according to the passage?",
+                "options": {
+                  "A": "Blood flow and body heat increase in the affected area.",
+                  "B": "Body movements in the affected area become difficult.",
+                  "C": "They begin to make repairs immediately.",
+                  "D": "They gradually become fragmented."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。短文中提到，当身体意识到肌肉受损，身体的反应是加快受损区域的血液流位际施汽蒂蓉期撑鹑物素动，提高身体热度。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文中提到，当身体意识到肌肉受损，身体的反应是加快受损区域的血液流位际施汽蒂蓉期撑鹑物素动，提高身体热度。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "How long does it take for damaged cells to heal?",
+                "options": {
+                  "A": "About one week.",
+                  "B": "About two days.",
+                  "C": "About ten days.",
+                  "D": "About four weeks."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。短文中提到，修复受损细胞大约需要两天，之后酸痛就会消失。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文中提到，修复受损细胞大约需要两天，之后酸痛就会消失。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What does the speaker suggest one do to relieve muscle soreness?",
+                "options": {
+                  "A": "Apply muscle creams.",
+                  "B": "Drink plenty of water.",
+                  "C": "Have a hot shower.",
+                  "D": "Take pain-killers."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。讲话者在最后提到，止痛药膏不管用，但洗个热水澡或泡个温水澡能够有所缓解。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：讲话者在最后提到，止痛药膏不管用，但洗个热水澡或泡个温水澡能够有所缓解。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "Millions of people travel by plane every single day. If you're planning on being one of them soon, you might not be looking forward to the {{26}} feeling air travel often leaves you with.\n\nBesides the airport crowds and stress, travelling at a high altitude has real effects on the body. Although the pressure of the cabin is {{27}} to prevent altitude sickness, you could still {{28}} sleepiness or a headache. The lower oxygen pressure found in an aircraft cabin is {{29}} to that at 6,000-8,000 feet of altitude. A drop in oxygen pressure can cause headaches in certain {{30}} To help prevent headaches, drink plenty of water, and avoid alcohol and coffee.\n\nAirplane food might not really be as tasteless as you {{31}} thought. The air you breathe in a plane dries out your mouth and nose, which can affect your sense of taste. Perception of sweet and salty foods dropped by almost 30 percent in a simulation of air travel. However, you can make your taste buds active again by drinking water. A dry mouth may {{32}} taste sensitivity, but taste is restored by drinking fluids.\n\nAlthough in-flight infections {{33}} in dry environments like airplanes, your risk of getting sick from an airplane is actually low because of the air {{34}} used. Unless you're sitting next to someone who is coughing or sneezing, you shouldn't worry too much about getting sick. However, bacteria have been shown to live on cabin surfaces, so wash your hands {{35}}",
+      "passageZh": "每天都有数百万人乘飞机旅行。如果你打算很快成为他们中的一员，你可能不会期待航空旅行通常给你留下的那种不愉快的感觉。\n\n除了机场拥挤的人群和紧张的气氛，在高海拔飞行对你的身体有实际的影响。尽管机舱的气压已经做出了调整以预防高海拔不适，你仍然会感到昏昏欲睡或头疼。飞机机舱的氧气压较低，等同于海拔6,000至8,000英尺的气压。氧气压的下降可以导致某些人头疼。为了帮助预防头疼，要大量饮水，并且要避免酒精和咖啡。\n\n飞机上的食物可能不像你原来想象的那么难吃。你在飞机上呼吸的空气令你的嘴巴和鼻子变得干燥，这会影响你的味觉。在一次模拟飞行中，人们对甜味和咸味食物的感知下降了大约30%。但是，你可以通过饮水使味蕾重新活跃起来。干燥的嘴巴可能会降低味觉敏感度，但是饮水可以恢复味觉。\n\n为使用了空气过滤器。除非你坐在咳嗽或打喷嚏的人旁边，否则你不用太担心生病的问题。但是，细菌被\n\n证明能在机舱表面生存，所以要勤洗手。",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "adjusted",
+          "pos": "v.",
+          "meaning": "适应,习惯"
+        },
+        {
+          "letter": "B",
+          "word": "channels",
+          "pos": "n./v.",
+          "meaning": "途径"
+        },
+        {
+          "letter": "C",
+          "word": "equivalent",
+          "pos": "n./adj.",
+          "meaning": "等同物，等价物"
+        },
+        {
+          "letter": "D",
+          "word": "experience",
+          "pos": "n./v.",
+          "meaning": "经验"
+        },
+        {
+          "letter": "E",
+          "word": "filters",
+          "pos": "n./v.",
+          "meaning": "过滤器"
+        },
+        {
+          "letter": "F",
+          "word": "frequently",
+          "pos": "adv.",
+          "meaning": "频繁地，经常地"
+        },
+        {
+          "letter": "G",
+          "word": "individuals",
+          "pos": "n.",
+          "meaning": "个人，个体"
+        },
+        {
+          "letter": "H",
+          "word": "originally",
+          "pos": "adv.",
+          "meaning": "原先，最初"
+        },
+        {
+          "letter": "I",
+          "word": "particular",
+          "pos": "n./adj.",
+          "meaning": "细节，详情"
+        },
+        {
+          "letter": "J",
+          "word": "primarily",
+          "pos": "adv.",
+          "meaning": "主要地"
+        },
+        {
+          "letter": "K",
+          "word": "reduce",
+          "pos": "v.",
+          "meaning": "减少,降低"
+        },
+        {
+          "letter": "L",
+          "word": "renovated",
+          "pos": "v.",
+          "meaning": "修复，翻新"
+        },
+        {
+          "letter": "M",
+          "word": "smooth",
+          "pos": "v./adj.",
+          "meaning": "抚平"
+        },
+        {
+          "letter": "N",
+          "word": "thrive",
+          "pos": "v.",
+          "meaning": "兴旺，欣欣向荣"
+        },
+        {
+          "letter": "O",
+          "word": "unpleasant",
+          "pos": "adj.",
+          "meaning": "t"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "O",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前是定冠词 the,后面是名词feeling,因此应填入形容词。【语义判断】空格所在句指出，如果你打算很快成为他们中的一员，你可能不会期待航空旅行通常给你留下的那种的感觉。由此可知，你不会期待乘飞机带来的感受,而且下文也提到,乘飞机可能会导致昏昏欲睡、头疼等问题，因此空格处应填入含有贬义的形容词。在备选形容词中，只有 unpleasant 是贬义的,意为“使人不愉快的”，故本题答案为 unpleasant。",
+          "analysisStructured": {
+            "conclusion": "选 O (unpleasant · adj. t)：空格所在句指出，如果你打算很快成为他们中的一员，你可能不会期待航空旅行通常给你留下的那种的感觉。由此可知，你不会期待乘飞机带来的感受,而且下文也提到,乘飞机可能会导致昏昏欲睡、头疼等问题，因此空格处应填入含有贬义的形容词。",
+            "locate": "空格前是定冠词 the,后面是名词feeling,因此应填入形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：the + [名词] + and + 名词（冠词 the 后面一定跟名词，并与后面并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "A",
+          "analysis": "【考点】语义推断题。【语法判断】空格前是系动词 is,后面是不定式符号to，因此空格处应填入形容词或者动词的分词形式。【语义判断】空格所在部分指出，机舱的气压预防高海拔不适。为了乘客的舒适，飞机在飞行时,机舱内的气压不能与外部气压相同，是需要调整的，因此空格处应填入含有“调整”意义的词,故答案为 adjusted。",
+          "analysisStructured": {
+            "conclusion": "选 A (adjusted · v. 适应,习惯)：空格所在部分指出，机舱的气压预防高海拔不适。为了乘客的舒适，飞机在飞行时,机舱内的气压不能与外部气压相同，是需要调整的，因此空格处应填入含有“调整”意义的词,故答案为 adjusted。",
+            "locate": "空格前是系动词 is,后面是不定式符号to，因此空格处应填入形容词或者动词的分词形式。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：decide to + [动词原形]（看到不定式 to，后面直接填动词原形）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "D",
+          "analysis": "【考点】动词辨析题。【语法判断】空格前有情态动词 could,因此推断空格处应填入动词原形。【语义判断】 sleepiness 和 headache 都是人的感受，因此空格处应填入含有“感受”意义的动词原形，故答案为 experience。填入空格处，表示你仍然会感到昏昏欲睡或头疼。",
+          "analysisStructured": {
+            "conclusion": "选 D (experience · n./v. 经验)：sleepiness 和 headache 都是人的感受，因此空格处应填入含有“感受”意义的动词原形，故答案为 experience。填入空格处，表示你仍然会感到昏昏欲睡或头疼。",
+            "locate": "空格前有情态动词 could,因此推断空格处应填入动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n./v.（本题选 experience）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "C",
+          "analysis": "【考点】语义推断题。【语法判断】空格前是系动词is，后面是介词to，因此应填入形容词或者动词的分词形式。【语义判断】空格前一句提到，机舱的气压已经被调整了。空格所在句是对比飞机机舱内的氧气压和海拔6，000至8，000英尺的氧气压，二者都较低。因此，空格处应填入含有“等同于”意义的词，故答案为 equivalent。",
+          "analysisStructured": {
+            "conclusion": "选 C (equivalent · n./adj. 等同物，等价物)：空格前一句提到，机舱的气压已经被调整了。空格所在句是对比飞机机舱内的氧气压和海拔6，000至8，000英尺的氧气压，二者都较低。",
+            "locate": "空格前是系动词is，后面是介词to，因此应填入形容词或者动词的分词形式。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：to be + [形容词]（系动词 be 后接形容词；to be exact = 确切地说）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "G",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前是形容词certain，因此应填入名词。【语义判断】空格所在句指出，氧气压的下降会导头疼。由常识可知，肯定是飞机上的乘客感到头疼,因此空格处应填入含有“人，乘客”意义的名词，故本题答案为individuals。",
+          "analysisStructured": {
+            "conclusion": "选 G (individuals · n. 个人，个体)：空格所在句指出，氧气压的下降会导头疼。由常识可知，肯定是飞机上的乘客感到头疼,因此空格处应填入含有“人，乘客”意义的名词，故本题答案为individuals。",
+            "locate": "空格前是形容词certain，因此应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：形容词 + [名词]（形容词后面缺被修饰的名词）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "H",
+          "analysis": "【考点】副词辨析题。【语法判断】空格所在句成分完整，因此应填入副词修饰动词thought。【语义判断】由下文可知，你在飞机上呼吸的空气会令你的嘴巴和鼻子变得干燥，这会影响味觉。在一次模拟飞行中，人们对甜味和咸味食物的感知下降了大约30%。由此推断，飞机餐不一定像你想的那样真的毫无味道。因此，空格处应填入含有“原来，原本”意义的副词，故答案为originally",
+          "analysisStructured": {
+            "conclusion": "选 H (originally · adv. 原先，最初)：由下文可知，你在飞机上呼吸的空气会令你的嘴巴和鼻子变得干燥，这会影响味觉。在一次模拟飞行中，人们对甜味和咸味食物的感知下降了大约30%。",
+            "locate": "空格所在句成分完整，因此应填入副词修饰动词thought。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：动词 + [副词]（修饰动词动作怎么发生，填 -ly 副词）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "K",
+          "analysis": "【考点】动词辨析题。【语法判断】空格前有情态动词may，因此空格处应填入动词原形。【语义判断】本句指出，干燥的嘴巴可能会味觉敏感度。本段第二句提到，你在飞机上呼吸的空气令你的嘴巴和鼻子变得干燥，这会影响味觉。第三句提到了一次模拟飞行，人们对甜味和咸味食物的感知下降了大约30%。因此，空格处应填入含有“降低，减少”意义的动词原形，故答案为 reduce。",
+          "analysisStructured": {
+            "conclusion": "选 K (reduce · v. 减少,降低)：本句指出，干燥的嘴巴可能会味觉敏感度。本段第二句提到，你在飞机上呼吸的空气令你的嘴巴和鼻子变得干燥，这会影响味觉。",
+            "locate": "空格前有情态动词may，因此空格处应填入动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 reduce）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "N",
+          "analysis": "【考点】动词辨析题。【语法判断】空格位于Although 引导的让步状语从句中，从句的主语是infections，文章时态是现在时，因此空格处应填入动词的原形。【语义判断】本句指出，虽然飞行中的感染会在像飞机这样的干燥环境中，但是你从飞机上得病的风险实际上很低。两个分句之间是转折关系，由此可推断，在飞机上会滋生感染或者感染传播得很快，故本题答案为thrive。",
+          "analysisStructured": {
+            "conclusion": "选 N (thrive · v. 兴旺，欣欣向荣)：本句指出，虽然飞行中的感染会在像飞机这样的干燥环境中，但是你从飞机上得病的风险实际上很低。两个分句之间是转折关系，由此可推断，在飞机上会滋生感染或者感染传播得很快，故本题答案为thrive。",
+            "locate": "空格位于Although 引导的让步状语从句中，从句的主语是infections，文章时态是现在时，因此空格处应填入动词的原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 thrive）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "E",
+          "analysis": "【考点】名词辨析题。E)[ 【语法判断】空格前有The air，空格处只能作名词的修饰语，因此空格处应填入名词。【语义判断】传染病一般通过空气传播，飞机上要使用和空气有关的某个东西才能保证乘客不被传染。备选名词中，只有filters符合句意，air filters意为空气过滤器”，故本题答案为filters。",
+          "analysisStructured": {
+            "conclusion": "选 E (filters · n./v. 过滤器)：传染病一般通过空气传播，飞机上要使用和空气有关的某个东西才能保证乘客不被传染。备选名词中，只有filters符合句意，air filters意为空气过滤器”，故本题答案为filters。",
+            "locate": "空格前有The air，空格处只能作名词的修饰语，因此空格处应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n./v.（本题选 filters）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "F",
+          "analysis": "【考点】副词辨析题。【语法判断】空格所在句是一个祈使句，具备谓语动词和宾语，因此应填入副词。【语义判断】本句指出，细菌被证明能在机舱表面生存，所以要洗手。既然机舱表面有很多细菌，那么就要勤洗手，因此空格处应填入frequently.",
+          "analysisStructured": {
+            "conclusion": "选 F (frequently · adv. 频繁地，经常地)：本句指出，细菌被证明能在机舱表面生存，所以要洗手。既然机舱表面有很多细菌，那么就要勤洗手，因此空格处应填入frequently.",
+            "locate": "空格所在句是一个祈使句，具备谓语动词和宾语，因此应填入副词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 frequently）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "A South Korean city designed for the future takes on a life of its own",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "Getting around a city is one thing—and then there's the matter of getting from one city to another. One vision of the perfect city of the future is a place that offers easy access to air travel. In 2011, a University of North Carolina business professor named John Kasarda published a book called Aerotropolis: The Way We'll Live Next. Kasarda says future cities should be built intentionally around or near airports. The idea, as he has put it, is to offer businesses \"rapid, long-distance connectivity on a massive scale.\"",
+          "zh": "游览一个城市是一回事——然后就是从一个城市到另一个城市的问题。未来完美城市的愿景之一是提供便捷的空中旅行。2011年,北卡罗莱纳大学的商学教授约翰·卡萨达出版了一本名为《航空大都市：我们未来的生活方式》的书。卡萨达说，未来的城市应该有意地建在机场周围或附近。正如他所说，这是为了给商业提供“大规模的快速、远程连接”。"
+        },
+        {
+          "label": "B",
+          "en": "\"The 18th century really was a waterborne(水运的)century, the 19th century a rail century, the 20th century a highway, car, truck century—and the 21st century will increasingly be an aviation century, as the globe becomes increasingly connected by air,\" Kasarda says. Songdo, a city built from scratch in South Korea, is one of Kasarda's prime examples. It has existed for just a few years. \"From the outset, it was designed on the basis of connectivity and competitiveness,\" says Kasarda. \"The government built the bridge directly from the airport to the Songdo International Business District. And the surface infrastructure was built at the same time as the new airport.",
+          "zh": "卡萨达说：“18世纪是水运的世纪，19世纪是铁路运输的世纪，20世纪是高速公路、汽车和卡车的世纪，而随着世界逐步变得被空运连通，21世纪将日益成为一个航空世纪。”松岛是韩国的一个从：零开始的城市，是卡萨达最典型的例子之一。它只存在了几年。卡萨达说：“从一开始，它就基于连通性和竞争性而设计。政府在机场和松岛国际商业区之间直接建立起一座桥梁。地面基础设施和新机场同时建成。”"
+        },
+        {
+          "label": "C",
+          "en": "Songdo is a stone's throw from South Korea's Incheon Airport, its main international hub (枢纽）. But it takes a lot more than a nearby airport to be a city of the future. Just building a place as an \"international business district\" doesn't mean it will become one. Park Yeon Soo conceived (构想）this city of the future back in 1986. He considers Songdo his baby. Park sees himself as a visionary. Thirty years after he imagined the city, Park's baby is close to 70 percent built, with 36,000 people living in the business district and 90,000 residents in greater Songdo. It's about an hour outside Seoul, built on former tidal flats along the Yellow Sea. There's a Coast Guard building and a tall trade tower, as well as a park, golf course and university.",
+          "zh": "松岛距离韩国的主要国际枢纽仁川机场只有一箭之遥。但是想要成为未来之城仅有一个距离近的机场还远远不够。仅仅把一个地方建成“国际商业区”并不意味着它会成为这样一个区域。Park Yeon Soo早在 1986年就开始构想未来之城。他将松岛视为自己的孩子。Park 认为自己是一个有远见的人。在他构想这一城市的30年后，他的“宝贝”已经建成了近70%，36，000入住在商业区，还有90，000入住在大松岛。这距离首尔约1小时路程，建于黄海沿线的旧沙滩上。这里有一座海岸警卫队大楼和一座高箕的贸易塔,还有一座公园、一个高尔夫球场和一所大学。"
+        },
+        {
+          "label": "D",
+          "en": "Chances are you've actually seen this place. Songdo appears in the most famous music video ever to come out of South Korea. \"Gangnam Style\" refers to the fashionable Gangnam district in Seoul. But some of the video was filmed in Songdo. \"I don't know if you remember, there was a scene in a subway station. That was not Gangnam. That was actually Songdo,\" says Jung Won Son, a professor of urban development at London's Bartlett School of Planning. \"Part of the reason to shoot there is that it's new and nice.\"",
+          "zh": "你可能真的见过这个地方。松岛在韩国有史以来最著名的音乐视频中出现过。“江南style”指的是首尔时尚的江南区，但其中一些视频是在松岛拍摄的。伦敦巴特莱特建筑学院城市发展教授Jung Won Son 说：“不知道你们是否记得,有一个在地铁站的场景,那不是江南区,那里实际上是松岛。在那里拍摄的部分原因是它很新而且漂亮。”"
+        },
+        {
+          "label": "E",
+          "en": "The city was supposed to be a hub for global companies, with employees from all over the world. But that's not how it has turned out. Songdo's reputation is as a futuristic ghost town. But the reality is more complicated. A bridge with big, light-blue loops leads into the business district. In the center of the main road, there's a long line of flags of the world. On the comer, there's a Starbucks and a 7-Eleven—all of the international brands that you see all over the world nowadays.",
+          "zh": "这个城市理应是全球公司的枢纽，员工来自世界各地。但事实并非如此。松岛素有未来鬼城之称，但现实要复杂得多。一座带有淡蓝色大环的桥梁直通商业区。在主路中心，有一长排世界各国的国旗。在街角，有一家星巴克和一家7-11——所有你现在在世界各地看到的国际品牌。这个城市并不是空城。有推着婴儿车的妈妈，带着拐杖的老妇人——甚至在中午，外面（华氏)90度的时候。ByunYoung-Jin是松岛房地产协会的主席,2005年城市第一期工程启动时，他开始在这里出售房产。他说在过去的几年内需求迅速增长。他的大部分客户都是韩国人。该开发商说，事实上99%的房产都卖给韩国人。年轻的家庭搬到这里是因为这里的学校很好。那就是问题所在：松岛已经成为一个受欢迎的韩国城市——作为一个住宅区比商业区更受欢迎。它还不是设计者想象中的未来国际商业枢纽。该市开发商盖尔国际公司副总裁斯科特·萨默斯说：“这是一个居住的好地方，而且正在成为一个非常适合工作的地方。”从他办公室的落地窗能够俯瞰松岛中央公园，运河里满是小船和钓鱼的人。闪烁的玻璃大厦在运河边缘排成一排。"
+        },
+        {
+          "label": "F",
+          "en": "The city is not empty. There are mothers pushing baby carriages, old women with walkers—even in the middle of the day, when it's 90 degrees out. Byun Young-Jin chairs the Songdo real estate association and started selling property here when the first phase of the city opened in 2005. He says demand has boomed in the past couple of years. Most of his clients are Korean. In fact, the developer says, 99 percent of the homes here are sold to Koreans. Young families move here because the schools are great. And that's the problem: Songdo has become a popular Korean city more popular as a residential area than a business one. It's not yet the futuristic international business hub that planners imagined. \"It's a great place to live. And it's becoming a great place to work,\" says Scott Summers, vice president of Gale International, the developer of the city. The floor-to-ceiling windows of his company's offices overlook Songdo Central Park, with a canal full of small boats and people fishing. Shimmering (闪烁的）glass towers line the canal's edge.",
+          "zh": ""
+        },
+        {
+          "label": "G",
+          "en": "\"What's happened is that our focus on creating that quality of life first has enabled the residents to live here,\" Summers says. But there needs to be strong economic incentives for companies to locate here. The city is still unfinished, and it feels a bit like a theme park. It doesn't feel all that futuristic. There's a high-tech underground trash disposal system. Buildings are environmentally friendly. Everybody's television set is connected to a system that streams personalized language or exercise classes.",
+          "zh": "萨摩斯说：“现在的情况是，我们专注于首先打造高质量的生活，这使得居民能够在这里生活。”但是需要有强大的经济激励措施吸引公司驻扎在这里。这个城市还未完工，感觉有点儿像一个主题公园，并不是完全未来化的。有一个高科技的地下垃圾处理系统。建筑物是环保的。每个人的电视机都连接到一个传输个性化语言或健身课程的系统。"
+        },
+        {
+          "label": "H",
+          "en": "But this is not Star Trek. And to some of the residents, Songdo feels hollow. \"I'm, like, in prison for weekdays. That's what we call it in the workplace,\" says a woman in her 20s. She doesn't want to use her name for fear of being fired from her job. She goes back to Seoul every weekend. \"I say I'm prison-breaking on Friday nights.\" But she has to make the prison break in her own car. There's no high-speed train connecting Songdo to Seoul, just over 20 miles away.",
+          "zh": "1 但这不是《星际迷航》。对于一些居民而言，松岛感觉很空。一个20多岁的女性说：“我每个工每个周末回到首尔。“我说我星期五晚上越狱。”但是她不得不开着自己的私家车越狱。从松岛到首尔只有20多英里远，没有高铁。第一个构想松岛的人ParkYeonSoo也感到很沮丧。他说他为韩国打造了一辆豪华车，“就像奔驰或宝马，现在它是一辆好车，但是我们在等一个好的司机来加速。”但是有很多其他的好车。世界上到处都是未来派的高科技城市，试图吸引最大的国际公司。"
+        },
+        {
+          "label": "I",
+          "en": "Park Y eon Soo, the man who first imagined Songdo, feels frustrated, too. He says he built South Korea a luxury vehicle, \"like Mercedes or BMW. It's a good car now. But we're waiting for a good driver to accelerate.\" But there are lots of other good cars out there, too. The world is dotted with futuristic, high-tech cities trying to attract the biggest international companies.",
+          "zh": ""
+        },
+        {
+          "label": "J",
+          "en": "Songdo's backers contend that it's still early, and business space is filling up—about 70 percent of finished offices are now occupied. Brent Ryan, who teaches urban design at MIT, says Songdo proves a universal principle. \"There have been a lot of utopian (乌托邦的）cities in history. And the reason we don't know about a lot of them is that they have vanished entirely.\" In other words, when it comes to cities—or anything else—it is hard to predict the future.",
+          "zh": "驻。在麻省理工学院教授城市设计的布伦特·瑞安说，松岛证实了一个普遍规律。“历史上有很多乌托邦的城市。我们不了解它们的原因是它们已经完全消失了。”换句话说，当涉及城市或其他事情时,很难预测未来。"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "Songdo's popularity lies more in its quality of life than its business attraction. 36. Songdo's popularity lies more in it.s quality of life than it.s business attraction.",
+          "answer": "F",
+          "evidenceQuote": "And that's the problem: Songdo has become a popular Korean city more popular as a residential area than a business one.",
+          "analysis": "【定位】由题干中的 quality of life 和. business attraction定位到文章 F)段第八句。【精析】同义转述题。定位句提到,松岛作为一个住宅区比商业区更受欢迎。定位句和题干中都提到了松岛受欢迎的原因,题干中的 quality of life和 business attraction 分别对应定位句中的 a residential area 和 a business one,故答案为 F)。",
+          "analysisStructured": {
+            "conclusion": "选 F：定位句提到,松岛作为一个住宅区比商业区更受欢迎。",
+            "locate": "由题干中的 quality of life 和. business attraction定位到文章 F)段第八句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "The man who conceived Songdo feels disappointed because it has fallen short of his expectations. 37. The man who conceived Songdo feels disappointed because it has fallen short of his expectations.",
+          "answer": "I",
+          "evidenceQuote": "Park Y eon Soo, the man who first imagined Songdo, feels frustrated, too.",
+          "analysis": "【定位】 由题干中的 The man who conceived Songdo和 disappointed 定位到文章 I)段前四句。【精析】细节推断题。定位句指出,第一个构想松岛的人感到很沮丧。他认为他为韩国打造了一辆豪华车,就像奔驰或宝马，现在它是一辆好车，但是我们在等一个好的司机来加速。即第一个构想松岛的人认为松岛没有达到预想的效果,题干中的 The man who conceived Songdo 即定位句中提到的 Park Y eon Soo the man who first imagined Songdo,题干中的 fallen short of his expectations是对定位段前四句内容的推断概括,故 答案为I）。",
+          "analysisStructured": {
+            "conclusion": "选 I：定位句指出,第一个构想松岛的人感到很沮丧。他认为他为韩国打造了一辆豪华车,就像奔驰或宝马，现在它是一辆好车，但是我们在等一个好的司机来加速。",
+            "locate": "由题干中的 The man who conceived Songdo和 disappointed 定位到文章 I)段前四句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "A scene in a popular South Korean music video was shot in Songdo. 38. A scene in a popular South Korean music video was shot in Songdo.",
+          "answer": "D",
+          "evidenceQuote": "Songdo appears in the most famous music video ever to come out of South Korea.",
+          "analysis": "【定位】 由题干中的 a scene、South Korean music video 和 shot 定位到文章 D)段。D)[ 【精析】细节归纳题。定位段指出，松岛在韩国一个音乐视频“江南 style”中出现过,其中一个在地铁站的场景是在松岛拍摄的。题干是对定位段的归纳总结,故 答案为D)。",
+          "analysisStructured": {
+            "conclusion": "选 D：定位段指出，松岛在韩国一个音乐视频“江南 style”中出现过,其中一个在地铁站的场景是在松岛拍摄的。题干是对定位段的归纳总结,故 答案为D)。",
+            "locate": "由题干中的 a scene、South Korean music video 和 shot 定位到文章 D)段。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "Songdo still lacks the financial stimulus for businesses to set up shop there. 39. Songdo still lacks the financial stimulus for businesses to set up shop there.",
+          "answer": "G",
+          "evidenceQuote": "But there needs to be strong economic incentives for companies to locate here.",
+          "analysis": "【定位】由题干中的 financial stimulus 和 set up shop定位到文章 G)段第二句。G)[ 【精析】同义转述题。定位句指出，松岛需要有强大的经济激励措施吸引公司驻扎在这里。题干中的 financial stimulus 和 businesses to set up shop 是对定位句中的 economic incentives 和 companies to locate here 的同义转述,故答案为 G)。",
+          "analysisStructured": {
+            "conclusion": "选 G：定位句指出，松岛需要有强大的经济激励措施吸引公司驻扎在这里。",
+            "locate": "由题干中的 financial stimulus 和 set up shop定位到文章 G)段第二句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "Airplanes will increasingly become the chief means of transportation, according to a professor. 40. Airplanes will increasingly become the chief means of transportation, according to a professor.",
+          "answer": "B",
+          "evidenceQuote": "\"The 18th century really was a waterborne(水运的)century, the 19th century a rail century, the 20th century a highway, car, truck century—and the 21st century will increasingly be an aviation century, as the globe becomes increasingly connected by air,\" Kasarda says.",
+          "analysis": "【定位】由题干中的 Airplanes 和 the chief means of transportation 定位到文章 B)段第一句。【精析】细节推断题。定位句指出卡萨达的观点，那就是，18世纪是水运的世纪，19世纪是铁路运输的世纪,20世纪是高速公路、汽车和卡车的世纪，而随着世界逐步变得被空运连通，21世纪将日益成为一个航空世纪。也就是说，飞机将会逐渐成为主要的交通工具，故 答案为B）。",
+          "analysisStructured": {
+            "conclusion": "选 B：定位句指出卡萨达的观点，那就是，18世纪是水运的世纪，19世纪是铁路运输的世纪,20世纪是高速公路、汽车和卡车的世纪，而随着世界逐步变得被空运连通，21世纪将日益成为一个航空世纪。也就是说，飞机将会逐渐成为主要的交通工具，故 答案为B）。",
+            "locate": "由题干中的 Airplanes 和 the chief means of transportation 定位到文章 B)段第一句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "Songdo has ended up different from the city it was supposed to be. 41. Songdo has ended up different from the city it was supposed to be.",
+          "answer": "E",
+          "evidenceQuote": "The city was supposed to be a hub for global companies, with employees from all over the world.",
+          "analysis": "【定位】由题干中的 ended up different from the city和 supposed to be定位到文章E)段前两句。【精析】细节推断题。定位句指出，松岛理应是全球公司的枢纽，员工来自世界各地，但事实并非如此。也就是说，松岛的现实情况和预想不符，故 答案为E)。",
+          "analysisStructured": {
+            "conclusion": "选 E：定位句指出，松岛理应是全球公司的枢纽，员工来自世界各地，但事实并非如此。也就是说，松岛的现实情况和预想不符，故 答案为E)。",
+            "locate": "由题干中的 ended up different from the city和 supposed to be定位到文章E)段前两句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "Some of the people who work in Songdo complain about boredom in the workplace. 42. Some of the people who work in Songdo complain about boredom in the workplace.",
+          "answer": "H",
+          "evidenceQuote": "And to some of the residents, Songdo feels hollow.",
+          "analysis": "【定位】由题干中的 who work in Songdo 和boredom in the workplace 定位到文章 H)段第三、四句。【精析】细节归纳题。定位句指出，一个20多岁的女性认为每个工作日都像是在监狱里，这就是她们对工作场所的感觉。该句中提到的女性可以代表一部分在松岛工作的人，她将工作场所描述为监狱，可见该女性认为工作场所很无聊。题干是对定位段的归纳总结，故 答案为H)。",
+          "analysisStructured": {
+            "conclusion": "选 H：定位句指出，一个20多岁的女性认为每个工作日都像是在监狱里，这就是她们对工作场所的感觉。该句中提到的女性可以代表一部分在松岛工作的人，她将工作场所描述为监狱，可见该女性认为工作场所很无聊。",
+            "locate": "由题干中的 who work in Songdo 和boredom in the workplace 定位到文章 H)段第三、四句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "A business professor says that a future city should have easy access to international transportation. 43. A business professor says that a future city should have easy access to international transportation.",
+          "answer": "A",
+          "evidenceQuote": "One vision of the perfect city of the future is a place that offers easy access to air travel.",
+          "analysis": "【定位】由题干中的easy access 和 international transportation 定位到文章 A)段第二句。【精析】同义转述题。定位句指出，未来完美城市的愿景之一是提供便捷的空中旅行。题干中的have easy access to international transportation是对定位句中offers easy access to air travel 的同义转述，故 答案为A)。",
+          "analysisStructured": {
+            "conclusion": "选 A：定位句指出，未来完美城市的愿景之一是提供便捷的空中旅行。",
+            "locate": "由题干中的easy access 和 international transportation 定位到文章 A)段第二句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "offers easy access to air travel",
+                "target": "have easy access to international transportation",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "According to an urban design professor, it is difficult for city designers to foresee what will happen 44. According to an urban design professor, it is difficult for city designers to foresee what will happen in the future. in the future.",
+          "answer": "J",
+          "evidenceQuote": "Brent Ryan, who teaches urban design at MIT, says Songdo proves a universal principle.",
+          "analysis": "【定位】由题干中的 an urban design professor 和foresee what will happen in the future 定位到文章J)段第二句和最后一句。【精析】同义转述题。定位句指出，教授城市设计的布伦特·瑞安认为，当涉及城市或其他事情时，很难预测未来。题干中的 an urban design professor指的就是定位句中的 Brent Ryan，题干中的 difficult... to foresee what will happen in the future 是对定位句中 hard to predict the future的同义转述，故 答案为J）。",
+          "analysisStructured": {
+            "conclusion": "选 J：定位句指出，教授城市设计的布伦特·瑞安认为，当涉及城市或其他事情时，很难预测未来。",
+            "locate": "由题干中的 an urban design professor 和foresee what will happen in the future 定位到文章J)段第二句和最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "hard to predict the future",
+                "target": "to foresee what will happen in the future",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "Park Yeon Soo, who envisioned Songdo, feels a parental connection with the city. 45. Park Yeon Soo, who envisioned Songdo, feels a parental connection with the city.",
+          "answer": "C",
+          "evidenceQuote": "Park Yeon Soo conceived (构想）this city of the future back in 1986.",
+          "analysis": "【定位】由题干中的 a parental connection 定位到文章C)段第四、五句。C)[ 【精析】细节推断题。定位句指出，Park Yeon Soo早在1986年就开始构想未来之城，他将松岛视为自己的孩子。题干中的 a parental connection 和定位句中的He considers Songdo his baby表达的意思一致,故 答案为C)。",
+          "analysisStructured": {
+            "conclusion": "选 C：定位句指出，Park Yeon Soo早在1986年就开始构想未来之城，他将松岛视为自己的孩子。题干中的 a parental connection 和定位句中的He considers Songdo his baby表达的意思一致,故 答案为C)。",
+            "locate": "由题干中的 a parental connection 定位到文章C)段第四、五句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "The fifth largest city in the US passed a significant soda tax proposal that will levy (征税) 1.5 cents per liquid ounce on distributors.",
+            "Philadelphia's new measure was approved by a 13 to 4 city council vote. It sets a new bar for similar initiatives across the country. It is proof that taxes on sugary drinks can win substantial support outside super­liberal areas. Until now, the only city to successfully pass and implement a soda tax was Berkeley, California, in 2014.",
+            "The tax will apply to regular and diet sodas, as well as other drinks with added sugar, such as Gatorade and iced teas. It's expected to raise $410 million over the next five years, most of which will go toward funding a universal prekindergarten program for the city.",
+            "While the city council vote was met with applause inside the council room, opponents to the measure, including soda lobbyists, made sharp criticisms and a promise to challenge the tax in court.",
+            "\"The tax passed today unfairly singles out beverages—including low-and no-calorie choices,\" said Lauren Kane, spokeswoman for the American Beverage Association. \"But most importantly, it is against the law. So we will side with the majority of the people of Philadelphia who oppose this tax and take legal action to stop it.\"",
+            "An industry-backed anti-tax campaign has spent at least $4 million on advertisements. The ads criticized the measure, characterizing it as a \"grocery tax.\"",
+            "Public health groups applauded the approved tax as a step toward fixing certain lasting health issues that plague Americans. \"The move to recapture a small part of the profits from an industry that pushes a product that contributes to diabetes, obesity and heart disease in poorer communities in order to reinvest in those communities will sure be inspirational to many other places,\" said Jim Krieger, executive director of Healthy Food America. \"Indeed, we are already hearing from some of them. It's not 'just Berkeley' anymore.\"",
+            "Similar measures in California's Albany, Oakland, San Francisco and Colorado's Boulder are becoming hotbutton issues. Health advocacy groups have hinted that even more might be coming."
+          ],
+          "paragraphsZh": [
+            "美国第五大城市通过了一项重要的碳酸饮料税收提案，对经销商征收每盎司1.5美分的税收。",
+            "费城的新举措在市议会投票选举中以13：4的比例获得通过。它为全国范围内的类似举措设定了新的标准。这足以证明对含糖饮料征税能够在超级自由主义地区之外获得大力支持。迄今为止，唯——个在2014年成功通过并执行碳酸饮料征税的城市是加利福尼亚州的伯克利。",
+            "该税收将适用于普通或无糖碳酸饮料，以及其他加糖的饮料，比如佳得乐或冰红茶。在未来五年中预计会征收4.1亿美元，其中大部分税收会为该城市的一项幼儿园学龄前的项目提供资金支持。",
+            "尽管市议会的投票在议会会议室获得了掌声，但包括碳酸饮料说客在内的该举措的反对者在法庭上提出了尖锐的批评来挑战这一税收政策。",
+            "美国饮料协会的发言人劳伦·凯恩说：“今天通过的税收政策很不公平地排除了一些饮料——包括低卡和无卡的饮料。但最重要的是，这是违法的。因此我们将支持费城中占绝大多数的反对此项税收的人,并采取法律措施来阻止这项税收。”",
+            "一项由业界支持的反税收运动已经在广告上花费了至少400万美元。这些广告批判了这一举措,将其描述为“食品杂货类税收”。",
+            "公共卫生组织赞成这项获批的税收,将其称为解决某些长期困扰美国人的健康问题的重要一步。美国健康食品的执行董事吉米·克里格说：“这个举措是为了重新获得一小部分利润，这些利润来自一个行业，该行业将一种导致糖尿病、肥胖症和心脏病的产品推向贫困社区，以便在这些社区进行再投资，而这一举措对于其他很多地方而言无疑是鼓舞人心的。事实上，我们已经收到了来自他们当中的一些消息。伯克利将不会是唯一的城市。”",
+            "类似的举措在加利福尼亚州的奥尔巴尼、奥克兰、旧金山和科罗拉多州的博尔德正在成为热点问题。健康的拥护者暗示说可能会迎来更多的举措。"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What does the passage say about the newly-approved soda tax in Philadelphia?",
+              "options": {
+                "A": "It will change the lifestyle of many consumers.",
+                "B": "It may encourage other US cities to follow suit.",
+                "C": "It will cut soda consumption among low-income communities.",
+                "D": "It may influence the marketing strategies of the soda business."
+              },
+              "answer": "B",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的 the newly-approved soda tax in Philadelphia定位到第二段第一、二句。【精析】推理判断题。定位句指出，费城的新举措在市议会投票选举中以13：4的比例获得通过。它为全国范围内的类似举措设定了新的标准。由此可见，该举措不仅受到了市议会的批准，而且也鼓励其在全国范围内展开，使其他城市陆续效仿，故 答案为B)。【避错】文章通篇都在讲述该政策支持者和反对者的意见，并未提及任何生活方式的改变或者低收入群体消费者的情况，故排除A)“它将会改变很多消费者的生活方式”和C)“它将会削减低收入群体对于碳酸饮料的消费”。文章第七段第二句提到，从那些生产引发糖尿病、肥胖症和心脏病的行业那里获取一小部分利润来投资这些贫困社区，这并非营销策略的改变，故排除D)。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句指出，费城的新举措在市议会投票选举中以13：4的比例获得通过。它为全国范围内的类似举措设定了新的标准。",
+                "locate": "由题干中的 the newly-approved soda tax in Philadelphia定位到第二段第一、二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "文章通篇都在讲述该政策支持者和反对者的意见，并未提及任何生活方式的改变或者低收入群体消费者的情况，故排除A)“它将会改变很多消费者的生活方式”和C)“它将会削减低收入群体对于碳酸饮料的消费”。文章第七段第二句提到，从那些生产引发糖尿病、肥胖症和心脏病的行业那里获取一小部分利润来投资这些贫困社区，这并非营销策略的改变，故排除D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What will the opponents probably do to respond to the soda tax proposal?",
+              "options": {
+                "A": "Bargain with the city council.",
+                "B": "Refuse to pay additional tax.",
+                "C": "Take legal action against it.",
+                "D": "Try to win public support."
+              },
+              "answer": "C",
+              "evidencePara": 5,
+              "analysis": "【定位】由题干中的 opponents 和 respond to the soda tax proposal定位到第五段最后一句。【精析】细节辨认题。第五段提到美国饮料协会的发言人劳伦·凯恩的观点：今天通过的税收政策很不公平地挑出了一些饮料——包括低卡和无卡的饮料。但最重要的是，这是违法的。因此我们将支持费城中占绝大多数的反对此项税收的人，并采取法律措施来阻止这项税收。由此可知反对者会采取法律措施，故 答案为C)。【避错】文章第四段提到，该举措的反对者，包括碳酸饮料的说客，在法庭上提出了尖锐的批评来挑战这一税收政策，文中未提及和市政府谈判，故排除A)“和市政府谈判”。文中并没有提到B)“拒绝支付额外税收”，故排除。第五段最后一句提到，反对者会支持费城中占绝大多数的反对此项税收的人，并采取法律措施来阻止这项税收。这是寻求法律支持而非公众支持，故排除D）“试图获得公众支持”。",
+              "analysisStructured": {
+                "conclusion": "选 C：第五段提到美国饮料协会的发言人劳伦·凯恩的观点：今天通过的税收政策很不公平地挑出了一些饮料——包括低卡和无卡的饮料。但最重要的是，这是违法的。",
+                "locate": "由题干中的 opponents 和 respond to the soda tax proposal定位到第五段最后一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "文章第四段提到，该举措的反对者，包括碳酸饮料的说客，在法庭上提出了尖锐的批评来挑战这一税收政策，文中未提及和市政府谈判，故排除A)“和市政府谈判”。文中并没有提到B)“拒绝支付额外税收”，故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "第五段最后一句提到，反对者会支持费城中占绝大多数的反对此项税收的人，并采取法律措施来阻止这项税收。这是寻求法律支持而非公众支持，故排除D）“试图获得公众支持”"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What did the industry-backed anti-tax campaign do about the soda tax proposal?",
+              "options": {
+                "A": "It tried to arouse hostile feelings among consumers.",
+                "B": "It tried to win grocers' support against the measure.",
+                "C": "It kept sending letters of protest to the media.",
+                "D": "It criticized the measure through advertising."
+              },
+              "answer": "D",
+              "evidencePara": 6,
+              "analysis": "【定位】由题干中的industry-backed anti-tax campaign定位到第六段。【精析】细节辨认题。定位段指出，一项由业界支持的反税收运动已经在广告上花费了至少400万美元。这些广告批判了这一举措，将其描述为“食品杂货类税收”。由此可知 答案为D）“通过广告来批判这一举措”。【避错】原文中未提及A】“它试图引发消费者的敌意”、B)“它试图赢得食品商的支持来对抗这一举措”和C)“它持续给媒体发送抗议信”，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位段指出，一项由业界支持的反税收运动已经在广告上花费了至少400万美元。这些广告批判了这一举措，将其描述为“食品杂货类税收”。",
+                "locate": "由题干中的industry-backed anti-tax campaign定位到第六段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What did public health groups think the soda tax would do?",
+              "options": {
+                "A": "Alert people to the risk of sugar induced diseases.",
+                "B": "Help people to fix certain long-time health issues.",
+                "C": "Add to the fund for their research on diseases.",
+                "D": "Benefit low-income people across the country."
+              },
+              "answer": "B",
+              "evidencePara": 7,
+              "analysis": "【定位】由题干中的 Public health groups 定位到第七段第一句。【精析】细节辨认题。定位句指出，公共卫生组织赞成这项获批的税收，将其称为解决某些长期困扰美国人的健康问题的重要一步。由此可知，这项税收会帮助解决健康问题，故 答案为B）。【避错】文中未提及A】“警示人们糖类引发的疾病的风险”，故排除。文章第七段第二句指出，美国健康食品的执行董事吉米·克里格说，从那些生产引发糖尿病、肥胖症和心脏病的产业那里获取一小部分利润来投资这些贫困社区，对于其他很多地方而言是鼓舞人心的。本句虽提到了投资，但是针对的是贫困社区，而非有关疾病的研究或是全国的低收入群体，故排除C)“给他们对于疾病的研究增加投资”和D）“使全国的低收入人群受益”。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句指出，公共卫生组织赞成这项获批的税收，将其称为解决某些长期困扰美国人的健康问题的重要一步。由此可知，这项税收会帮助解决健康问题，故 答案为B）。",
+                "locate": "由题干中的 Public health groups 定位到第七段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "文章第七段第二句指出，美国健康食品的执行董事吉米·克里格说，从那些生产引发糖尿病、肥胖症和心脏病的产业那里获取一小部分利润来投资这些贫困社区，对于其他很多地方而言是鼓舞人心的。本句虽提到了投资，但是针对的是贫困社区，而非有关疾病的研究或是全国的低收入群体，故排除C)“给他们对于疾病的研究增加投资”和D）“使全国的低收入人群受益”"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What do we learn about similar measures concerning the soda tax in some other cities?",
+              "options": {
+                "A": "They are becoming rather sensitive issues.",
+                "B": "They are spreading panic in the soda industry.",
+                "C": "They are reducing the incidence of sugar-induced diseases.",
+                "D": "They are taking away a lot of profit from the soda industry."
+              },
+              "answer": "A",
+              "evidencePara": 8,
+              "analysis": "【定位】由题干中的 Similar measures 和 in some other cities 定位到最后一段第一句。【精析】细节辨认题。定位句指出,类似的举措在加利福尼亚州的奥尔巴尼、奥克兰、旧金山和科罗拉多州的博尔德正在成为热点问题。定位句中的hotbutton issues 和选项 A）中的 sensitive issues含义一致,故 答案为A)。【避错】文中最后一段指出，健康的拥护者暗示说更多的举措将会来临，并未准确提及B）“它们在碳酸饮料行业引发了恐慌”、C)“它们降低了由糖引起的疾病的发病率”和D）“它们使得碳酸饮料行业利润大减”，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句指出,类似的举措在加利福尼亚州的奥尔巴尼、奥克兰、旧金山和科罗拉多州的博尔德正在成为热点问题。定位句中的hotbutton issues 和选项 A）中的 sensitive issues含义一致,故 答案为A)。",
+                "locate": "由题干中的 Similar measures 和 in some other cities 定位到最后一段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "Popping food into the microwave for a couple of minutes may seem utterly harmless, but Europe's stock of these quick-cooking ovens emit as much carbon as nearly 7 million cars, a new study has found. And the problem is growing. With costs falling and kitchen appliances becoming \"status\" items, owners are throwing away microwaves after an average of eight years. This is pushing sales of new microwaves which are expected to reach 135 million annually in the EU by the end of the decade.",
+            "A study by the University of Manchester calculated the emissions of CO2—the main greenhouse gas responsible for climate change—at every stage of microwaves, from manufacture to waste disposal. \"It is electricity consumption by microwaves that has the biggest impact on the environment,\" say the authors. The authors also calculate that the emissions from using 19 microwaves over a year are the same as those from using a car. According to the same study, efforts to reduce consumption should focus on improving consumer awareness and behaviour. For example, consumers could use appliances in a more efficient way by adjusting the time of cooking to the type of food.",
+            "However, David Reay, professor of carbon management, argues that, although microwaves use a great deal of energy, their emissions are minor compared to those from cars. In the UK alone, there are around 30 million cars. These cars emit more than all the microwaves in the EU. Backing this up, recent data show that passenger cars in the UK emitted 69 million tons of CO2 in 2015. This is 10 times the amount this new microwave oven study estimates for annual emissions for all the microwave ovens in the EU. Further, the energy used by microwaves is lower than any other form of cooking. Among common kitchen appliances used for cooking, microwaves are the most energy efficient, followed by a stove and finally a standard oven. Thus, rising microwave sales could be seen as a positive thing."
+          ],
+          "paragraphsZh": [
+            "把食物放进微波炉加热几分钟可能看上去完全无害，但是一项新研究发现，欧洲的这些快速烹饪炉具释放的碳相当于近700万辆小轿车的碳排放量。而且这一问题还在加剧。随着成本的降低和厨房用具变成体现“社会地位”的物品，在平均使用8年后，使用者们会扔掉微波炉。这增加了新型微波炉的销量，预计到本年代末20年）,欧盟每年新型微波炉的销量能达到1.35亿。",
+            "曼彻斯特大学的一项研究计算了二氧化碳的排放量 ——导致气候变化的主要温室气体——在微波炉使用的每个阶段，从生产制造到废物处理。发起者们说：“是微波炉的用电量对环境造成了最大的影响。”发起者们也计算出了一年当中使用19个微波炉的排放量相当于一辆汽车的排放量。同一研究表明，降低消耗的努力应聚焦在改进消费者的意识和行为上。比如，消费者们可以根据食物种类调整烹饪时间,用一种更有效的方式来使用这些器具。",
+            "然而,碳管理方面的教授大卫·雷伊认为，尽管微波炉能耗很大，但它们的排放量和汽车相比微乎其微。仅在英国，就有大约3,000万辆汽车。这些汽车的排放量要比欧盟所有微波炉的排放量还要多。支持此观点的最新数据表明，英国的客车在2015年排放了6，900万吨二氧化碳。这是新型微波炉研究估算的欧盟所有微波炉的年排放量的十倍。此外，微波炉能耗比其他任何烹饪方式都要低。在所有常见的厨房烹饪用具中，微波炉是最节能的，其次是炉子，最后是标准的烤箱。因此，微波炉销量的增长可以看作一件好事。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What is the finding of the new study?",
+              "options": {
+                "A": "Quick-cooking microwave ovens have become more popular.",
+                "B": "The frequent use of microwaves may do harm to our health.",
+                "C": "CO2 emissions constitute a major threat to the environment.",
+                "D": "The use of microwaves emits more CO2 than people think."
+              },
+              "answer": "D",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的the new study定位到首段第一句。【精析】推理判断题。定位句指出，把食物放进微波炉加热几分钟可能看上去完全无害，但是一项新研究发现，欧洲的这些快速烹饪炉具释放的碳相当于近700万辆小轿车的碳排放量。该句中的转折连词but体现出前后分句的关系，前半句是对微波炉的积极评价，后半句则为消极评价，通过对比可以看出微波炉的碳排放量是高于人们想象的，故 答案为D）“微波炉的使用释放出比人们想象中更多的二氧化碳”。【避错】首段中虽然提到微波炉的销量在增长，但并非新研究的发现，不符合题干信息，故排除A）“快速烹饪微波炉变得越发受欢迎”。文中未提及微波炉的使用对健康造成的伤害，故排除B）“频繁使用微波炉可能会对我们的健康造成伤害”。虽然文中多次提及二氧化碳的排放问题，但并未指出这是对环境的最大威胁，故排除C)“二氧化碳排放构成了对环境的最大威胁”。「52.【定位】由题干中的the sales of microwaves 和expected to rise定位到首段末句。【精析】细节辨认题。定位句指出，这推动了新型微波炉的销量，预计到本年代未（2020年），欧盟每年的新型微波炉的销售量能达到1.35亿。而上一句指出了推动销量的主要原因：成本的降低和厨房用具变成体现“社会地位”的物品，在平均使用8年后，使用者们会扔掉微波炉。由此可知，其中一个原因是成本的降低，即微波炉价格的降低，故 答案为A)“它们变得更容易让人们负担得起”。【避错】文中第一段提及了使用者们会在平均8年的使用时间后扔掉微波炉，但并未和其他器具的使用时间进行比较，故可排除B）“它们比其他用具有着更短的生命周期”。原文中未提及C)“它们更容易操作”和D）“它们比其他用具花费更少的时间去烹饪”,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句指出，把食物放进微波炉加热几分钟可能看上去完全无害，但是一项新研究发现，欧洲的这些快速烹饪炉具释放的碳相当于近700万辆小轿车的碳排放量。",
+                "locate": "由题干中的the new study定位到首段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "首段中虽然提到微波炉的销量在增长，但并非新研究的发现，不符合题干信息，故排除A）“快速烹饪微波炉变得越发受欢迎”。文中未提及微波炉的使用对健康造成的伤害，故排除B）“频繁使用微波炉可能会对我们的健康造成伤害”。虽然文中多次提及二氧化碳的排放问题，但并未指出这是对环境的最大威胁，故排除C)“二氧化碳排放构成了对环境的最大威胁”。「52.【定位】由题干中的the sales of microwaves 和expected to rise定位到首段末句。【精析】细节辨认题。定位句指出，这推动了新型微波炉的销量，预计到本年代未（2020年），欧盟每年的新型微波炉的销售量能达到1.35亿。而上一句指出了推动销量的主要原因：成本的降低和厨房用具变成体现“社会地位”的物品，在平均使用8年后，使用者们会扔掉微波炉。由此可知，其中一个原因是成本的降低，即微波炉价格的降低，故 答案为A)“它们变得更容易让人们负担得起”。【避错】文中第一段提及了使用者们会在平均8年的使用时间后扔掉微波炉，但并未和其他器具的使用时间进行比较，故可排除B）“它们比其他用具有着更短的生命周期”。原文中未提及C)“它们更容易操作”和D）“它们比其他用具花费更少的时间去烹饪”,故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 52,
+              "stem": "Why are the sales of microwaves expected to rise?",
+              "options": {
+                "A": "They are becoming more affordable.",
+                "B": "They have a shorter life cycle than other appliances.",
+                "C": "They are getting much easier to operate.",
+                "D": "They take less time to cook than other appliances."
+              },
+              "answer": "D",
+              "evidencePara": null,
+              "analysis": "",
+              "analysisStructured": {
+                "conclusion": "正确答案为 D。",
+                "locate": "原文定位段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What recommendation does the study by the University of Manchester make?",
+              "options": {
+                "A": "Cooking food of different varieties.",
+                "B": "Improving microwave users' habits.",
+                "C": "Eating less to cut energy consumption.",
+                "D": "Using microwave ovens less frequently."
+              },
+              "answer": "B",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的 the study by the University of Manchester定位到第二段最后两句。【精析】细节辨认题。定位句指出，降低消耗的努力应聚焦在改进消费者的意识和行为上。比如，消费者们可以根据食物种类调整烹饪时间，用一种更有效的方式来使用这些器具。由此可推断 答案为B)“改进微波炉使用者的习惯”。【避错】第二段最后一句举例说明如何改变消费者的习惯，其中提到了调整烹饪时间，但未提及改变使用频率或是烹饪的食物种类，更未提及让消费者吃得更少等建议，故可排除A“烹饪不同种类的食物”、C)“少吃来减少能量消耗”和D)“减少微波炉的使用频率”。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句指出，降低消耗的努力应聚焦在改进消费者的意识和行为上。比如，消费者们可以根据食物种类调整烹饪时间，用一种更有效的方式来使用这些器具。",
+                "locate": "由题干中的 the study by the University of Manchester定位到第二段最后两句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "第二段最后一句举例说明如何改变消费者的习惯，其中提到了调整烹饪时间，但未提及改变使用频率或是烹饪的食物种类，更未提及让消费者吃得更少等建议，故可排除A“烹饪不同种类的食物”、C)“少吃来减少能量消耗”和D)“减少微波炉的使用频率”"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What does Professor David Reay try to argue?",
+              "options": {
+                "A": "There are far more emissions from cars than from microwaves.",
+                "B": "People should be persuaded into using passenger cars less often.",
+                "C": "The UK produces less CO2 than many other countries in the EU.",
+                "D": "More data are needed to show whether microwaves are harmful."
+              },
+              "answer": "A",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的Professor David Reay 和argue定位到第三段第一句。【精析】细节辨认题。定位句提到，碳管理方面的教授大卫·雷伊认为，尽管微波炉使用大量能量，它们的排放量和汽车相比微乎其微。也就是说汽车的碳排放量要远大于微波炉，故答案为 A)。【避错】文章第三段第三句虽然提到英国的客车在2015年排放了6，900万吨二氧化碳，但并未建议人们少使用小客车，故排除B）“应该劝说人们更少地使用小客车”。文章并未提及C)“英国比欧盟的其他很多国家产生更少的二氧化碳”和D)“需要更多的数据来证明微波炉是否有害”，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句提到，碳管理方面的教授大卫·雷伊认为，尽管微波炉使用大量能量，它们的排放量和汽车相比微乎其微。也就是说汽车的碳排放量要远大于微波炉，故答案为 A)。",
+                "locate": "由题干中的Professor David Reay 和argue定位到第三段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "文章第三段第三句虽然提到英国的客车在2015年排放了6，900万吨二氧化碳，但并未建议人们少使用小客车，故排除B）“应该劝说人们更少地使用小客车”。文章并未提及C)“英国比欧盟的其他很多国家产生更少的二氧化碳”和D)“需要更多的数据来证明微波炉是否有害”，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What does Professor David Reay think of the use of microwaves?",
+              "options": {
+                "A": "It will become less popular in the coming decades.",
+                "B": "It makes everyday cooking much more convenient.",
+                "C": "It plays a positive role in environmental protection.",
+                "D": "It consumes more power than conventional cooking."
+              },
+              "answer": "C",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的Professor David Reay和The use of microwaves定位到最后一段最后两句。【精析】推理判断题。定位句指出,在所有常见的厨房烹饪用具中，微波炉是最节能的，其次是炉子，最后是标准的烤箱。这样一来，提高微波炉的销量可以被视为一种积极的举措。由定位句可知，微波炉是最节能的，也就是碳排放量最小，对环境危害最小，故 答案为C)“它在环保方面起到一个积极的作用”。【避错】文中没有提及A)“在未来的几十年中它将变得不再受欢迎”和B)“它让每天的烹饪变得更容易”，故排除。由定位句可知，微波炉是最节能的，其次是炉子，最后是标准的烤箱,D)“它比传统的烹饪消耗更多的能量”和文义不符，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句指出,在所有常见的厨房烹饪用具中，微波炉是最节能的，其次是炉子，最后是标准的烤箱。这样一来，提高微波炉的销量可以被视为一种积极的举措。",
+                "locate": "由题干中的Professor David Reay和The use of microwaves定位到最后一段最后两句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "中国汉族人的全名由姓和名组成。中文姓名的特点是，姓总是在前，名跟在其后。千百年来，父姓一 i:p ¡&¢)dl9½« mtt\"1«ffl.•o i:rxtt« ff9£.¤¦' !t't-¥¦t£1fir' « Bit£1tlff O -=fa\u0005*' Jttt-直世代相传。然而，如今，孩子跟母亲姓并不罕见。一般来说，名有一个或两个汉字，通常承载父母对孩子 1ittt1tffl § o ¨mi, tn1-, a-=r Im-BJ:*tt* \u0001\u0002 Jh!, o -1&,IHJi, « 1=f -1'-Y.Jc;w.i 1'-& *,ii# *©Jt-BJ: xt • r的愿望。从孩子的名字可以推断出父母希望孩子成为什么样的人，或者期望他们过什么样的生活。父母 A9Smo0MrA9«*1W*2lliJt-BJ:#ma-=r•3tt4#A9A,••Mm•m5tt46A97ffioJt-BJ:非常重视给孩子取名，因为名字往往会伴随孩子一生。 89-ntmtitfiM-rllti, ª««•tttt¬f*IDfH­-=f-®o2019.12L7（第3套）. 2019. 12 / 7 (ffi 3 If)",
+    "referenceEn": "The full name of a Han Chinese consists of a family name and a given name. A characteristic of Chinese names is that the family name always comes first, followed by the given name. For thousands of years, the father's family name has been passed down from generation to generation. Today, however, it's not uncommon for a child to take the mother's family name. Generally speaking, each given name includes one or two Chinese characters, which usually reflects the parents' expectations of the child. From children's names, it can be inferred what kind of people the parents want their children to be or what kind of life they expect their children to live. Parents attach great importance to naming their children for the reason that names will be the children's lifelong company.",
+    "keyPhrases": [
+      "传统美德 traditional virtues",
+      "象征 symbolize",
+      "签名 signature",
+      "成名 make a name for oneself",
+      "用户名 user name",
+      "望子成龙 be highly ambitious for one's children",
+      "吉祥的 auspicious"
+    ],
+    "analysis": "1.第一句中，“中国汉族人的”为定语，修饰主语“全名”,可用of引出，译为 of a Han Chinese。“由 A 和 B 组成”一般译为 consist of Aand B(主动语态)或 be made up of A and B(被动语态）。“全名”有固定的译法 The full name。2.第二句中的“姓总是在前，名跟在其后”可以处理为 that 引导的表语从句。3.第三句中的“一直”暗示本句用现在完成时。父姓是被人们世代相传，因此应选用被动语态。“世代相传”有多种译法，常见的有bepassed down from generation to generation/from one generation tothe next.4.第四句中，“.….…并不罕见”可保留原有的双重否定,译为 it's not uncommon... 。“跟...姓\"可译为 take one's family name/surname。5.第五句句首的“一般来说”常用Generally speaking来表达,也可更简单地译为 generally,其后用逗号与句子主干隔开。句子主干是两个小分句，可直接译成两个并列分句，用and连接，即each given name includes one or two Chinese characters and it often reflects the说明。6.第六句没有主语,需要增译主语 we/people 或译成被动语态 it can be inferred... .」7.第七句中，“非常重视给孩子取名”可译为 attach great importance/much significance to naming their children."
+  }
+}

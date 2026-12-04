@@ -1,0 +1,1670 @@
+{
+  "id": "2017-12-set3",
+  "title": "2017年12月英语四级真题（第3套）",
+  "year": 2017,
+  "month": 12,
+  "set": 3,
+  "audioPath": "audio/2017-12-set1.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to write a short essay on how to best handle the relationship between doctors and patients. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "Mutual Understanding Is Most Important\n\nWhen we talk about the relationship between doctors and patients, what comes into my mind is generally negative news. However, I believe there is a way for doctors and patients to get along harmoniously—that is mutual understanding.\n\nOn the one hand, patients are helpless and worried when they go to hospital. So doctor's attitude or response is critically important for them and their family. On the other hand, doctors have to face so many patients every day that they even have no time to take a rest. Such a high intensity of work could drive a man crazy. Thus, if they can stand in each other's shoes, most problems could be solved. Otherwise, a doctor's brief conclusion about the condition of patients might be regarded as cold blood and result in conflicts.\n\nNowadays, much effort has been made to ease the tension of doctor-patient relationship. But I think the most effective one is mutual understanding and trust.",
+    "sampleTranslation": "相互理解最重要\n\n当我们谈论医患关系时，进入我脑海的多是负面新闻。然而，我相信医生和患者是可以做到和谐相处的，那就是靠相互理解。\n\n一方面病人到医院看病的时候是无助的、忧虑的。因此，医生的态度或反馈对他们及其家人而言至关重要。另一方面，医生每天要面对太多病人，以至于连休息的时间都没有。这种高强度的工作会把人逼疯。因此，如果他们能够站在对方的立场上思考问题，大多数问题就会迎刃而解。否则，医生对患者病情的简短结论可能会被患者认为是冷血，从而导致冲突。\n\n当今社会为了缓和医患关系已经做出了很多努力。但是，我认为最有效的办法就是相互理解与信任。",
+    "scoringPoints": [
+      "近年来关于医患关系问题的讨论非常热烈，学生对这一话题并不陌生。对于如何处理好医患关系（how to best",
+      "handle the relationship between doctors and patients）可以从宏观角度进行讨论，如政府应该如何做；也可以从微观角",
+      "度入手，即医生和患者应该怎么做，从而进一步转化成人与人之间的相处之道，如理解、信任等，再结合医患关系",
+      "讨论即可。这样处理，相对前者要简单许多。当然，考生可以根据自己的认知和英语水平等实际情况，使自己的文",
+      "章最大可能地出彩。"
+    ],
+    "usefulExpressions": []
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              157.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A 9-year-old girl in New Mexico has raised more than $500 for her little brother who needs heart surgery in Houston, Texas this July. Addison Witulski's grandmother Kim Allred, said Addison probably overheard a conversation between family members talking about the funds needed to get her little brother to treatment. \"I guess she overheard her grandfather and me talking about how we're worried about how we're going to get to Houston, for my grandson's heart surgery,\" said Allred. \"She decided to go outside and have a lemonade stand and make some drawings and pictures and sell them.\" That's when Addison and her friends Erika and Emily Borden decided to sell lemonade for 50 cents a cup and sell pictures for 25 cents each. Before Allred knew it, New Mexico State Police Officers were among the many stopping by helping them reach a total of $568. The family turned to social media expressing their gratitude saying, \"From the bottom of our hearts, we would like to deeply thank each and every person that stopped by!\"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "Who did Addison raise the money for?",
+                "options": {
+                  "A": "Her grandfather.",
+                  "B": "Her grandmother.",
+                  "C": "Her friend Erika.",
+                  "D": "Her little brother."
+                },
+                "answer": "D",
+                "analysis": "新闻开头提到，新墨西哥州一个9 岁的女孩已经为需要做心脏手术的弟弟筹集了500 多美元。从新闻接下来的讲述中可知，这个女孩名叫Addison，因此 答案为D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻开头提到，新墨西哥州一个9 岁的女孩已经为需要做心脏手术的弟弟筹集了500 多美元。从新闻接下来的讲述中可知，这个女孩名叫Addison，因此 答案为D。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "How did Addison raise the money?",
+                "options": {
+                  "A": "By taking pictures for passers-by.",
+                  "B": "By selling lemonade and pictures.",
+                  "C": "By working part time at a hospital.",
+                  "D": "By asking for help on social media."
+                },
+                "answer": "B",
+                "analysis": "新闻中，Addison 的奶奶讲述了Addison 筹钱的经过：她或许是听到了家人讨论弟弟手术需要钱的事情，于是决定外出摆摊卖柠檬水，并且画一些画卖掉。由此可知，女孩Addison 是通过卖柠檬水和画为弟弟筹钱的，因此 答案为B。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻中，Addison 的奶奶讲述了Addison 筹钱的经过：她或许是听到了家人讨论弟弟手术需要钱的事情，于是决定外出摆摊卖柠檬水，并且画一些画卖掉。由此可知，女孩Addison 是通过卖柠檬水和画为弟弟筹钱的，因此 答案为B。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              157.8,
+              284.9
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Last week, France announced that the country will pave 621 miles of road with solar panels over the next five years，with the goal of providing cheap, renewable energy to five million people. Called \"the Ward Way,\" the roads will be built through joint efforts with the French road building company Colas and the National Institute of Solar Energy. The company spent the last five years developing solar panels that are only about a quarter of inch thick and are strong enough to stand up to heavy highway traffic without breaking or making the roads more slippery. The panels are also designed so that they can be installed directly on top of the existing roadways, making them relatively cheap and easy to install. France is the first country to kick around the idea of paving its roads with solar panels. In November 2015, the Netherlands completed a 229-foot long bike path paved with solar panels as a test for future projects. However, this is the first time a panel has been designed to be laid directly on top existing roads and the first project to install the panels on public highways.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3,
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What was France's purpose of constructing the Ward Way?",
+                "options": {
+                  "A": "Testing the efficiency of the new solar panel.",
+                  "B": "Providing clean energy to five million people.",
+                  "C": "Generating electric power for passing vehicles.",
+                  "D": "Finding cheaper ways of highway construction."
+                },
+                "answer": "B",
+                "analysis": "新闻开头提到，上周法国宣布将在接下来的五年里用太阳能电池板铺设621 英里长的公路，目的是为五百万人提供廉价的可再生能源。从接下来的内容可知，这条路叫作“the Wattway”，因此 答案为B。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻开头提到，上周法国宣布将在接下来的五年里用太阳能电池板铺设621 英里长的公路，目的是为五百万人提供廉价的可再生能源。从接下来的内容可知，这条路叫作“the Wattway”，因此 答案为B。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What is special about the solar panels used in the Ward Way?",
+                "options": {
+                  "A": "They are only about half an inch thick.",
+                  "B": "They are made from cheap materials.",
+                  "C": "They can be laid right on top of existing highways.",
+                  "D": "They can stand the wear and tear of natural elements."
+                },
+                "answer": "C",
+                "analysis": "新闻中提到即将修建的the Wattway 的一些特征：太阳能电池板厚度只有四分之一英尺，但足以满足繁忙的交通使用，也不会使路面变滑；电池板可以直接装在原有的公路上面，这样不但节约了成本而且容易安装。新闻末尾又提到，这是第一次把电池板装在原有公路上，也是第一个把电池板装在公用道路上的项目。对比选项可知，C为答案。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻中提到即将修建的the Wattway 的一些特征：太阳能电池板厚度只有四分之一英尺，但足以满足繁忙的交通使用，也不会使路面变滑；电池板可以直接装在原有的公路上面，这样不但节约了成本而且容易安装。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              284.9,
+              431.7
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Lions have disappeared from much of Africa, but for the past few years scientists have wondered if the big cats were hanging on in remote parts of Sudan and Ethiopia. Continuous fighting in the region has made surveys difficult. But scientists released a report Monday documenting with hard evidence the discovery of \"lost lions.\" A team with Oxford University's Wildlife Conservation Research Unit, supported by a charity organization, spent two nights in November camping in a national park in northwest Ethiopia on the Ethiopia-Sudan border. The researchers set out six camera traps, capturing images of lions, and the identified lion tracks. The scientists concluded that lions are also likely to live in a neighboring national park across the border in Sudan. The International Union for Conservation of Nature had previously considered the area a \"possible range\" for the species, and local people had reported seeing lions in the area, but no one presented convincing evidence.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What has made it difficult to survey lions in remote parts of Sudan and Ethiopia?",
+                "options": {
+                  "A": "The lack of clues about the species.",
+                  "B": "Inadequate funding for research.",
+                  "C": "Endless fighting in the region.",
+                  "D": "The hazards from the desert."
+                },
+                "answer": "C",
+                "analysis": "新闻开头提到，狮子在非洲大部分地区已经消失，但是在过去的几年，科学家们曾经猜想，在苏丹和埃塞俄比亚的偏远地区是否会有狮子活动的迹象。然后，新闻提到这一地区战乱频繁，使科学家们的调查举步维艰，因此 答案为C。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻开头提到，狮子在非洲大部分地区已经消失，但是在过去的几年，科学家们曾经猜想，在苏丹和埃塞俄比亚的偏远地区是否会有狮子活动的迹象。然后，新闻提到这一地区战乱频繁，使科学家们的调查举步维艰，因此 答案为C。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What was the main purpose of the research?",
+                "options": {
+                  "A": "To observe the wildlife in the two national parks.",
+                  "B": "To study the habitat of lions in Sudan and Ethiopia.",
+                  "C": "To identify the reasons for the lions' disappearance.",
+                  "D": "To find evidence of the existence of the \"lost lions\"."
+                },
+                "answer": "D",
+                "analysis": "新闻中提到，科学家在周一发布了一份报告，用强有力的证据证明发现了“消失的狮子”。接下来描述了发现的过程：牛津大学野生动物保护与研究团队在位于苏埃边境的埃塞俄比亚西北部的国家公园守候了两个晚上，发现了狮子的踪迹。由此可知，这一研究的主要目的就是找到“消失的狮子”存在的证据，因此 答案为D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻中提到，科学家在周一发布了一份报告，用强有力的证据证明发现了“消失的狮子”。接下来描述了发现的过程：牛津大学野生动物保护与研究团队在位于苏埃边境的埃塞俄比亚西北部的国家公园守候了两个晚上，发现了狮子的踪迹。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What did the researchers find in the national park?",
+                "options": {
+                  "A": "Lions' tracks.",
+                  "B": "Lions walking.",
+                  "C": "Some camping facilities.",
+                  "D": "Traps set by local hunters."
+                },
+                "answer": "A",
+                "analysis": "新闻中提到，研究者们在国家公园设置了6 个相机陷阱，捕捉到了狮子的图像，发现了狮子的踪迹，因此 答案为A。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻中提到，研究者们在国家公园设置了6 个相机陷阱，捕捉到了狮子的图像，发现了狮子的踪迹，因此 答案为A。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C), and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              431.7,
+              647.9
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "I beg you're looking forward to the end of this month， Aren't you?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Yes, I am. How did you know?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "David told me you had a special birthday coming up.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Oh, yes. That's right. This year would be my golden birthday.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "What does that mean? I've never heard of a golden birthday.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "I've actually just learned of this concept myself. Fortunately, just in time to celebrate. A golden or lucky birthday is when one turns the age of their birth date. So, for example, my sister's birthday is December 9th and her golden birthday would have been the year she turns 9 years old. Come to think of it, my parents did throw her a surprise party that year.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8,
+                  9
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Interesting. Too bad I missed mine. My golden birthday would've been four years ago. I assumedly got a big plan then.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Actually yes. My husband is planning a surprise holiday for the two of us next week. I have no idea what he's gotten in mind, but I'm excited to find out. Has he mentioned anything to you?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "He might have.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Anything you'd like to share? I'm dying to know what kind of trip he has planned where we're going.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Yeah, nothing at all.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Not a clue. Hard to imagine, isn't it! Though I must say, I think it has been even more fun keeping the secret for me the past few weeks.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I'm sure both of you will have a fantastic time. Happy golden birthday! I can't wait to hear all about it when you get back.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "What does the woman looking forward to?",
+                "options": {
+                  "A": "A special gift from the man.",
+                  "B": "Her wedding anniversary.",
+                  "C": "A call from her dad.",
+                  "D": "Her 'lucky birthday'."
+                },
+                "answer": "D",
+                "analysis": "对话开头，男士说女士一定在期盼月末的到来，女士表示肯定，并问男士是怎么知道的，男士回答因为David曾跟他说过女士快要过一个特殊的生日了。结合下文可知，生日特殊是因为它是golden birthday,也叫lucky birthday。由此可知，女士期待的是她的lucky birthday，答案为D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：对话开头，男士说女士一定在期盼月末的到来，女士表示肯定，并问男士是怎么知道的，男士回答因为David曾跟他说过女士快要过一个特殊的生日了。结合下文可知，生日特殊是因为它是golden birthday,也叫lucky birthday。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "What did the woman's parents do on her sister's lucky birthday?",
+                "options": {
+                  "A": "Threw her a surprise party.",
+                  "B": "Took her on a trip overseas.",
+                  "C": "Bought her a gold necklace.",
+                  "D": "Gave her a big model plane."
+                },
+                "answer": "A",
+                "analysis": "对话中女士提到，她妹妹的生日是12 月9 日，那么她的golden birthday 就是她九岁的生日，并且回想起当时她的父母给她妹妹举办了一场惊喜派对，因此 答案为A。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话中女士提到，她妹妹的生日是12 月9 日，那么她的golden birthday 就是她九岁的生日，并且回想起当时她的父母给她妹妹举办了一场惊喜派对，因此 答案为A。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "What is the woman eager to find out about?",
+                "options": {
+                  "A": "What her husband and the man are up to.",
+                  "B": "What has been troubling her husband.",
+                  "C": "The trip her husband has planned.",
+                  "D": "The gift her husband has bought."
+                },
+                "answer": "C",
+                "analysis": "女士说她的丈夫正准备下周给她一个惊喜之旅，她非常想知道是一个什么样的旅行或者是去哪里旅行。由此可知，女士想知道的是她丈夫制订的旅行计划，因此 答案为C。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：女士说她的丈夫正准备下周给她一个惊喜之旅，她非常想知道是一个什么样的旅行或者是去哪里旅行。由此可知，女士想知道的是她丈夫制订的旅行计划，因此 答案为C。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "What does the man say at the end of the conversation?",
+                "options": {
+                  "A": "He wants to find out about the couple's holiday plan.",
+                  "B": "He is eager to learn how the couple's holiday turns out.",
+                  "C": "He will tell the women the secret if her husband agrees.",
+                  "D": "He will be glad to be a guide for the couple's holiday trip."
+                },
+                "answer": "B",
+                "analysis": "对话末尾，男士向女士表达生日祝贺，并说自己迫不及待地想要知道他们的旅途故事，因此 答案为B。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：对话末尾，男士向女士表达生日祝贺，并说自己迫不及待地想要知道他们的旅途故事，因此 答案为B。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              647.9,
+              856.3
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Mr. Green, What do you think makes a successful negotiator?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Well, It does hard to define, but I think successful negotiators have several things in common. They are always polite and rational people, they are firm, but flexible. They can recognize power and know how to use it. They are sensitive to the dynamics in the negotiation, the way it raises and falls, and how may change the direction. They project the image of confidence. And perhaps most importantly, they know when to stop.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12,
+                  13
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "And what about an unsuccessful negotiator?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Well, this probably all of us when we start out. We are probably immature and over-trusting, too emotional or aggressive. We are unsure of ourselves and want to be liked by everyone. Good negotiators learn fast, pool negotiators remain like that and go on losing negotiations.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "In your opinion, can the skills of negotiation be taught?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Well, you can teach someone how to prepare for negotiation. There're perhaps six stages in every negotiation: get to know the other side; stay your goals; start the process; clarify there is a disagreement or conflict; reassess your position, making acceptable compromises; and finally reach some agreement in principals. These stages can be studied, and strategies to be used in each can be planned before-hand. But I think the really successful negotiator is probably born with the sixth sense that may respond properly to the situation at hand.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "The artistic sense you just described?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Yes, that's right",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "What's the man say about good negotiators?",
+                "options": {
+                  "A": "They take the rival's attitude into account.",
+                  "B": "They know when to adopt a tough attitude.",
+                  "C": "They see the importance of making compromises.",
+                  "D": "They are sensitive to the dynamics of a negotiation."
+                },
+                "answer": "D",
+                "analysis": "对话开头，女士询问男士什么造就了一个成功的谈判者。男士说成功的谈判者有一些共同特征：他们礼貌而且有理性；他们立场坚定又不失灵活；他们知道着力点在哪里而且知道如何去运用；他们知道谈判的力度以及这种力度会如何改变话题方向。因此 答案为D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：对话开头，女士询问男士什么造就了一个成功的谈判者。男士说成功的谈判者有一些共同特征：他们礼貌而且有理性；他们立场坚定又不失灵活；他们知道着力点在哪里而且知道如何去运用；他们知道谈判的力度以及这种力度会如何改变话题方向。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What does the man say, maybe the most important thing to a successful negotiator?",
+                "options": {
+                  "A": "They know when to stop.",
+                  "B": "They know how to adapt.",
+                  "C": "They know when to make compromises.",
+                  "D": "They know how to control their emotion."
+                },
+                "answer": "A",
+                "analysis": "男士在讲述成功谈判者的特点时提到，最重要的是他们知道何时停下来。因此 答案为A。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：男士在讲述成功谈判者的特点时提到，最重要的是他们知道何时停下来。因此 答案为A。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "How is a good negotiator different from a poor one?",
+                "options": {
+                  "A": "They are patient.",
+                  "B": "They learn quickly.",
+                  "C": "They are good at expression.",
+                  "D": "They uphold their principles."
+                },
+                "answer": "B",
+                "analysis": "对话中女士询问一个失败的谈判者是什么样子，男士说可能我们刚涉足谈判时都是失败的谈判者，我们不成熟、过度信任、太过感情用事、咄咄逼人。后来善于学习的人成为成功的谈判者，而原地踏步的人成为失败者。由此可知，成功的谈判者与失败的谈判者之间最大的区别在于成功者善于学习，因此 答案为B。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：对话中女士询问一个失败的谈判者是什么样子，男士说可能我们刚涉足谈判时都是失败的谈判者，我们不成熟、过度信任、太过感情用事、咄咄逼人。后来善于学习的人成为成功的谈判者，而原地踏步的人成为失败者。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What's the first stage of a negation according to the man?",
+                "options": {
+                  "A": "Clarify items of negotiation.",
+                  "B": "Make clear one's intentions.",
+                  "C": "Get to know the other side.",
+                  "D": "Formulate one's strategy."
+                },
+                "answer": "C",
+                "analysis": "对话中，女士询问谈判的技巧是否可以学会，男士回答说你可以教一个人如何准备一场谈判，并将谈判过程分为六个阶段：了解堆放；说明自己的目标；开始谈判；明确双方冲突；重新评估自己的立场适当让步；在原则上达成一致。由此可见，谈判的第一个环节是了解对方，因此 答案为C。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话中，女士询问谈判的技巧是否可以学会，男士回答说你可以教一个人如何准备一场谈判，并将谈判过程分为六个阶段：了解堆放；说明自己的目标；开始谈判；明确双方冲突；重新评估自己的立场适当让步；在原则上达成一致。由此可见，谈判的第一个环节是了解对方，因此 答案为C。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C), D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              856.3,
+              1063.6
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Some people wonder why countries spend millions of dollars on space projects. They want to know how space research helps people on Earth. Actually, space technology helps people on earth every day. This is called \"spin-off technology.\" Spin-off technology is space technology that is now used on Earth. In early space programs, such as the Apollo missions of the 1960s and 1970s, and in the space shuttle missions today, scientists developed objects for the astronauts to use on the moon and in space. We now use some of these objects every day. For example, we have quartz crystal clocks and watches accurate to within one minute a year. We purify the water we drink with the water filter designed for the astronauts' use in space. The cordless hand-held tools we use in our homes, such as vacuum cleaners, flashlights, drills and saws came from the technology of these early space programs. On cold winter days, we can stay warm with battery-operated gloves and socks, and specially-made coats and jackets. All these clothes are similar to the spacesuit designs that kept astronauts comfortable in the temperatures of the moon, and are spin-offs from space technology. These products are only a few examples of the many ways space technology helps us in our everyday lives. No one knows how new spin-off technology from the International Space Station will help us in the future.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What do some people want to know about space exploration?",
+                "options": {
+                  "A": "How space research benefits people on Earth.",
+                  "B": "When the International Space Station was built.",
+                  "C": "How many space shuttle missions there will be.",
+                  "D": "When America's earliest space program started."
+                },
+                "answer": "A",
+                "analysis": "短文开头提到，有些人想知道为什么国家在太空项目上花费数百万美元，他们想知道太空研究如何能帮助到在地球哈桑的人们。录音中的helps 与A 选项中的benefits 是同义转述，因此 答案为A。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文开头提到，有些人想知道为什么国家在太空项目上花费数百万美元，他们想知道太空研究如何能帮助到在地球哈桑的人们。录音中的helps 与A 选项中的benefits 是同义转述，因此 答案为A。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What did scientist do for the space shuttle missions?",
+                "options": {
+                  "A": "They tried to make best use of the latest technology.",
+                  "B": "They tried to meet astronauts' specific requirements.",
+                  "C": "They developed objects for astronauts to use in outer space.",
+                  "D": "They accurately calculated the speed of the orbiting shuttles."
+                },
+                "answer": "C",
+                "analysis": "短文中提到，在早期的太空项目中，如在20 世纪60 年代和70 年代的阿波罗任务以及今天的航天飞机任务中，科学家们开发了供宇航员们在月球上和太空中使用的物品。因此 答案为C。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文中提到，在早期的太空项目中，如在20 世纪60 年代和70 年代的阿波罗任务以及今天的航天飞机任务中，科学家们开发了供宇航员们在月球上和太空中使用的物品。因此 答案为C。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What does the speaker say about the quartz crystal clocks and watches?",
+                "options": {
+                  "A": "They are expensive to make.",
+                  "B": "They are extremely accurate.",
+                  "C": "They were first made in space.",
+                  "D": "They were invented in the 1970s."
+                },
+                "answer": "B",
+                "analysis": "短文提到，我们现在使用的石英钟和石英表的精确度达到了一年误差在一分钟以内，因此 答案为B。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文提到，我们现在使用的石英钟和石英表的精确度达到了一年误差在一分钟以内，因此 答案为B。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1063.6,
+              1231.0
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Well, if I could go back in history and live, I'd like to go back to the 18th century and perhaps in colonial America in Yankee New England where one of my ancestors lived, because it was the beginning of something. By the 18th century, there was a feeling of community that had grown. My ancestor was a preacher traveling around the countryside. People lived in small communities. There were fisherman and farmers who provided fresh food that tasted and looked like food. unlike that in today's supermarkets, and there were small towns and New York wasn't that far away. I'm deeply attached to the Puritan tradition, not in a religious sense, but they believed in working for something, working for goals, and I like that. They worked hard at whatever they did, but they had a sense of achievement. They believed in goodness, in community, and helping one another. I love it. the colonial fabrics, all the silver work, the furnishings, the combination of elegance simplicity. I love it. The printing, the books, I'm very attached to all that kind of thing. That may not all be very entertaining in the modern sense of the world, but I would have enjoyed spending my evenings in that environment, discussing new ideas, building a new world, And I can see myself sitting on a small chair by the fire doing needlework.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19,
+                  20,
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "Why does the speaker say she would like to go back and live in the 18th century America?",
+                "options": {
+                  "A": "Everything was natural and genuine then.",
+                  "B": "People had plenty of land to cultivate then.",
+                  "C": "It marked the beginning of something new.",
+                  "D": "It was when her ancestors came to America."
+                },
+                "answer": "C",
+                "analysis": "讲话者在短文开头表示，如果能回到历史中生活，她愿意回到18 世纪的美国，因为这个时期标志着一些东西的开始，因此 答案为C。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：讲话者在短文开头表示，如果能回到历史中生活，她愿意回到18 世纪的美国，因为这个时期标志着一些东西的开始，因此 答案为C。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What does the speaker say about the Puritans?",
+                "options": {
+                  "A": "They were known to be creative.",
+                  "B": "They enjoyed living a living a life of ease.",
+                  "C": "They had all kinds of entertainment.",
+                  "D": "They believed in working for goals."
+                },
+                "answer": "D",
+                "analysis": "讲话者提到，她非常喜欢清教徒的传统并非是宗教信仰的缘故，而是清教徒认为工作是有意义的，他们为了目标而工作，因此 答案为D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：讲话者提到，她非常喜欢清教徒的传统并非是宗教信仰的缘故，而是清教徒认为工作是有意义的，他们为了目标而工作，因此 答案为D。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What would the speaker like doing if she could go back to the past?",
+                "options": {
+                  "A": "Chatting with her ancestors.",
+                  "B": "Doing needlework by the fire.",
+                  "C": "Furnishing her country house.",
+                  "D": "Polishing all the silver work."
+                },
+                "answer": "B",
+                "analysis": "讲话者在短文末尾提到，如果能够回到从前，她喜欢在那样的环境里这样度过夜晚：讨论新的想法，建立一个新的世界，坐在炉火旁的小椅子上做针线活，因此 答案为B。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：讲话者在短文末尾提到，如果能够回到从前，她喜欢在那样的环境里这样度过夜晚：讨论新的想法，建立一个新的世界，坐在炉火旁的小椅子上做针线活，因此 答案为B。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1231.0,
+              1416.6
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "If you are lost in the woods, a little knowledge can turn what some people call a hardship into an enjoyable stay away from the troubles of modern society. When you think you're lost, sit down on the log or rock, or lean against the tree, and recite something you have memorized to bring your mind to a point where it is under control. Don't run blindly. If you must move, don't follow a stream unless you know it, and in that case you're not lost. Streams normally flow through wetland before they reach a lake or a river. Though there are more eatable plants, there may also be wild animals, poisonous snakes, and other hazards. Many experts feel it's wisest to walk uphill. At the top of most hills and mountains are trails leading back to civilization. If there are no trails, you're much easier to be seen on top of a hill. and you may even spot a highway or a railroad from this point. Nowadays, the first way someone will search for you is by air. In a wetland or in dense growth, you're very hard to spot. Anytime you go into the woods, somebody should know where you're going, and when you're expected to return. Also when someone comes looking, you should be able to signal to them.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23,
+                  24,
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What does the speaker advise you to do first if you are lost in the woods?",
+                "options": {
+                  "A": "Sit down and try to calm yourself.",
+                  "B": "Call your family or friends for help.",
+                  "C": "Use a map to identify your location.",
+                  "D": "Try to follow your footprints back."
+                },
+                "answer": "A",
+                "analysis": "短文开头提到，当你觉得自己迷路了的时候，要坐在一块木头或石头上，或者靠在一棵树上，回忆一些你记住的东西，把思想带到你能控制的地方。不要盲目地跑。由此可知，讲话者建议迷路的时候首先要坐下来冷静一下，因此 答案为A。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文开头提到，当你觉得自己迷路了的时候，要坐在一块木头或石头上，或者靠在一棵树上，回忆一些你记住的东西，把思想带到你能控制的地方。不要盲目地跑。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What will happen if you follow an unknown stream in the woods?",
+                "options": {
+                  "A": "You may end up entering a wonderland.",
+                  "B": "You may get drowned in a sudden flood.",
+                  "C": "You may expose yourself to unexpected dangers.",
+                  "D": "You may find a way out without your knowing it."
+                },
+                "answer": "C",
+                "analysis": "短文中提到，小溪一般经过湿地后才会汇入湖泊或河流，如果跟着不熟悉的小溪走，你也许会遇到更多可吃的植物，但也会碰到野生动物、毒蛇以及其他危险。由此可知，沿着不了解的小溪走可能会使自己置身于意想不到的危险中，因此 答案为C。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文中提到，小溪一般经过湿地后才会汇入湖泊或河流，如果跟着不熟悉的小溪走，你也许会遇到更多可吃的植物，但也会碰到野生动物、毒蛇以及其他危险。由此可知，沿着不了解的小溪走可能会使自己置身于意想不到的危险中，因此 答案为C。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "What do many experts think is the wisest thing to do if you're lost in the woods?",
+                "options": {
+                  "A": "Wait patiently.",
+                  "B": "Look for food.",
+                  "C": "Start a fire.",
+                  "D": "Walk uphill."
+                },
+                "answer": "A",
+                "analysis": "短文中明确提到，很多专家认为，迷路的时候往山上走是最明智的选择。因此 答案为A。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文中明确提到，很多专家认为，迷路的时候往山上走是最明智的选择。因此 答案为A。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What should you do before you go into the woods?",
+                "options": {
+                  "A": "Check the local weather.",
+                  "B": "Find a map and a compass.",
+                  "C": "Prepare enough food and drink.",
+                  "D": "Inform somebody of your plan."
+                },
+                "answer": "D",
+                "analysis": "短文结尾处提到，任何时候你要进入森林，都应该有人知道你要去哪里，预计什么时候回来。由此可知，在进入森林之前，应该让别人知道你的计划，因此 答案为D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文结尾处提到，任何时候你要进入森林，都应该有人知道你要去哪里，预计什么时候回来。由此可知，在进入森林之前，应该让别人知道你的计划，因此 答案为D。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "We all know there exists a great void(空白)in the public educational system when it comes to {{26}} to STEM(Science,Technology,EngineeringandMathematics)courses. One educator named Dori Roberts decided to do something to change this system. Dori taught high school engineering for 11 years. She noticed there was a real void in quality STEM education at all {{27}} of the public educational system. She said, \"I started Engineering For Kids (EFK)after noticing a real lack of math, science and engineering programs to {{28}} my own kids in\"\n\nShe decided to start an afterschool program where children {{29}} in STEM-based competitions. The club grew quickly and when it reached 180 members and the kids in the program won several state {{30}}, she decided to devote all her time to cultivating and {{31}} it. The global business EFK was born.\n\nDori began operating EFK out of her Virginia home, which she then expanded to {{32}} recreation centers. Today, the EFK program {{33}} over 144 branches in 32 states within the United States and in 21 countries. Sales have doubled from $5 million in 2014 to $10 million in 2015, with 25 new branches planned for 2016. The EFK website states, \"Our nation is not {{34}} enough engineers. Our philosophy is to inspire kids at a young age to understand that engineering is a great {{35}}.\"",
+      "passageZh": "众所周知，当提到接触STEM（科学、技术、工程学、数学）课程时，公共教育体系存在巨大的空白。一个名为多丽·罗伯茨的教育者决心做些什么改变这一体系。多丽在高中教了11 年的工程学。她注意到，各个等级的公共教育体系都存在着优质STEM 教育的巨大空白。她说，“在发现缺少数学、科学、工程学课程后，我创办了‘儿童工程学（EFK）’，让我的学生可以报名。”\n\n她决定开办一项课外活动，孩子们可以参与以STEM 为基础的竞赛。该社团很快发展壮大，成员达到180 人，参加的孩子们获得了好几个州的冠军，这时她决定全身心的投入到发展和开发该课程中。全球企业EFK 由此诞生了。\n\n多丽一开始在弗吉尼亚州自己的家里运营EFK，而后扩展到当地的娱乐中心。如今，EFK 在美国32 个州及21 个国家经营着超过144 家分公司。销售额已经从2014 年的500 万美元翻倍至2015 年的1，000 美元，而且2016 年计划新开设25 家分公司。EFK 网站上写道，“我们国家毕业的工程师并不够。我们的理念是从小就启迪孩子们，让他们理解工程师是一个伟大的职业。”",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "attracted",
+          "pos": "v.",
+          "meaning": "吸引；引起；vi. 吸引；有吸引力"
+        },
+        {
+          "letter": "B",
+          "word": "career",
+          "pos": "n.",
+          "meaning": "生涯；职业；事业；速度，全速；adj. 作为毕生职业的；vi. 全速前进，猛冲"
+        },
+        {
+          "letter": "C",
+          "word": "championships",
+          "pos": "",
+          "meaning": ""
+        },
+        {
+          "letter": "D",
+          "word": "degrees",
+          "pos": "n.",
+          "meaning": "程度，等级；度；学位；阶层"
+        },
+        {
+          "letter": "E",
+          "word": "developing",
+          "pos": "v.",
+          "meaning": "开发；进步；使成长；使显影；vi. 发育；生长；进化；显露"
+        },
+        {
+          "letter": "F",
+          "word": "enroll",
+          "pos": "v.",
+          "meaning": "登记；使加入；把...记入名册；使入伍；vi. 参加；登记；注册；记入名册"
+        },
+        {
+          "letter": "G",
+          "word": "exposure",
+          "pos": "n.",
+          "meaning": "暴露；曝光；揭露；陈列"
+        },
+        {
+          "letter": "H",
+          "word": "feasible",
+          "pos": "adj.",
+          "meaning": "可行的；可能的；可实行的"
+        },
+        {
+          "letter": "I",
+          "word": "feeding",
+          "pos": "n.",
+          "meaning": "饲养,饲料,(动物或婴儿的)一餐；vt. 喂养,饲养,放牧,靠...为生；vi. 吃东西,流入"
+        },
+        {
+          "letter": "J",
+          "word": "graduating",
+          "pos": "n.",
+          "meaning": "(大学)毕业生,研究生；v. (使)(大学)毕业"
+        },
+        {
+          "letter": "K",
+          "word": "interest",
+          "pos": "n.",
+          "meaning": "兴趣，爱好；利息；利益；趣味；同行；vt. 使……感兴趣；引起……的关心；使……参与"
+        },
+        {
+          "letter": "L",
+          "word": "levels",
+          "pos": "n.",
+          "meaning": "水平；标准；水平面；adj. 水平的；平坦的；同高的；vi. 瞄准；拉平；变得平坦；vt. 使同等；对准；弄平"
+        },
+        {
+          "letter": "M",
+          "word": "local",
+          "pos": "adj.",
+          "meaning": "当地的，地方性的；局部的；局域的；本地通话的；（火车）慢车的；n. 当地人；附近的小酒馆；慢车；当地的分支机构；炒股散户；本地新闻；局部"
+        },
+        {
+          "letter": "N",
+          "word": "operates",
+          "pos": "v.",
+          "meaning": "运转；动手术；起作用；vt. 操作；经营；引起；对…开刀；行动"
+        },
+        {
+          "letter": "O",
+          "word": "participated",
+          "pos": "v.",
+          "meaning": ""
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "G",
+          "analysis": "名词辨析题。空格之前有固定表达when it comes to，其中to 是介词，故此处应填入名词或动名词。本句意为“众所周知，当提到______STEM（科学、技术、工程学、数学）课程时，公共教育体系存在巨大的空白。”也就是说，公共教育体系没有为学生提供足够的STEM 课程，学生接触不到，因此应填入G）exposure“接触，暴露”。",
+          "analysisStructured": {
+            "conclusion": "选 G (exposure · n. 暴露；曝光；揭露；陈列)：名词辨析题。空格之前有固定表达when it comes to，其中to 是介词，故此处应填入名词或动名词。",
+            "locate": "第 26 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 exposure）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "L",
+          "analysis": "名词辨析题。空格位于形容词all 与介词of 之间，应填入名词。前一句提到，多丽在高中教了11 年的工程学。本句进一步提到，她注意到，所有的公共教育体系都存在着优质STEM 教育的巨大空白。“all”说明不只是高中存在ATEM 教育空白，初中、小学等也存在空白，由此可知本空应填入含有“等级”含义的名词，故 答案为L）levels“等级，级别”。",
+          "analysisStructured": {
+            "conclusion": "选 L (levels · n. 水平；标准；水平面；adj. 水平的；平坦的；同高的；vi. 瞄准；拉平；变得平坦；vt. 使同等；对准；弄平)：名词辨析题。空格位于形容词all 与介词of 之间，应填入名词。",
+            "locate": "第 27 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：形容词 + [名词]（形容词后面缺被修饰的名词）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "F",
+          "analysis": "动词辨析题。分析句子结构可知，本空前的to 是动词不定式的标志，因此填入动词原形。本句意为“在发现缺少数学、科学、工程学课程后，我创办了‘儿童工程学（EFK）’，让我的学生可以_______。”由前一句可知，所有级别的公共教育体系都缺少STEM 课程，也就是说没有这方面的课程供多丽的学生参加、学习，因此本空应填F）enroll“报名，注册”。",
+          "analysisStructured": {
+            "conclusion": "选 F (enroll · v. 登记；使加入；把...记入名册；使入伍；vi. 参加；登记；注册；记入名册)：动词辨析题。分析句子结构可知，本空前的to 是动词不定式的标志，因此填入动词原形。",
+            "locate": "第 28 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：decide to + [动词原形]（看到不定式 to，后面直接填动词原形）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "O",
+          "analysis": "动词辨析题。分析句子结构可知，children 是where 引导的定语从句的主语，该从句缺少谓语，再根据主句时态判断，从句的时态为过去时，因此应填入动词过去式。本句意为“她决定开办一项课外活动，孩子们可以_____以STEM 为基础的竞赛。”综合下一句可知，参加该课程的孩子们在好几个州的竞赛中获胜，因此本空应填入含有“参与”意思的动词，故 答案为O）participated。",
+          "analysisStructured": {
+            "conclusion": "选 O (participated · v. )：动词辨析题。分析句子结构可知，children 是where 引导的定语从句的主语，该从句缺少谓语，再根据主句时态判断，从句的时态为过去时，因此应填入动词过去式。",
+            "locate": "第 29 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词过去式]（从句缺谓语动词，且上下文讲过去的事，用过去式）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "C",
+          "analysis": "名词辨析题。本空前有不定代词several，因此应填入名词。结合前一句可知，孩子们通过此课程参加竞赛，而且赢得了好几个州的________。由句意可推断，孩子们获得了冠军，因此应填入C）champion ships。",
+          "analysisStructured": {
+            "conclusion": "选 C (championships ·  )：名词辨析题。本空前有不定代词several，因此应填入名词。",
+            "locate": "第 30 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "E",
+          "analysis": "动词辨析题。分析句子结构可知，本空与cultivating 是to 的并列宾语，因此应填入动名词。本句大意是，由于课外社团发展得很快，她决定全身心地投入到发展和_______该课程中。其中it 指的是The club。结合下一句可知，多丽决定将该课外社团发展壮大，才诞生了全球企业EFK，因此本空应填入含有“发展，扩大”含义的词，故 答案为E）developing。",
+          "analysisStructured": {
+            "conclusion": "选 E (developing · v. 开发；进步；使成长；使显影；vi. 发育；生长；进化；显露)：动词辨析题。分析句子结构可知，本空与cultivating 是to 的并列宾语，因此应填入动名词。",
+            "locate": "第 31 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 developing）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "M",
+          "analysis": "形容词辨析题。本空位于名词词组recreation centers 之前，应填入形容词作定语。本段在介绍EFK 的发展过程。本句提到，多丽一开始在弗吉尼亚州自己的家里运营EFK，而后扩展到娱乐中心。而下一句提到，EFK 课程遍及美国32 个州及全球21 个国家。根据事物由小变大的发展规律，EFK 应该是先在当地发展起来，再扩展到其他州，乃至其他国家，因此空格处应填入含有“本地”意义的形容词，故 答案为M）local“当地的，局部的”。",
+          "analysisStructured": {
+            "conclusion": "选 M (local · adj. 当地的，地方性的；局部的；局域的；本地通话的；（火车）慢车的；n. 当地人；附近的小酒馆；慢车；当地的分支机构；炒股散户；本地新闻；局部)：形容词辨析题。本空位于名词词组recreation centers 之前，应填入形容词作定语。",
+            "locate": "第 32 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 local）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "N",
+          "analysis": "动词辨析题。由句子结构可知，本空位于主语the EFK program 之后，应填入动词作谓语。本句意为“EFK在美国32 个州及21 个国家_______超过144 家分公司。”由此推测，EFK 拥有超过144 家分公司，故 答案为N）operates“经营，运行”。",
+          "analysisStructured": {
+            "conclusion": "选 N (operates · v. 运转；动手术；起作用；vt. 操作；经营；引起；对…开刀；行动)：动词辨析题。由句子结构可知，本空位于主语the EFK program 之后，应填入动词作谓语。",
+            "locate": "第 33 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词原形/谓语]（从句缺真正能做谓语的动词，不能填 -ing）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "J",
+          "analysis": "动词辨析题。分析句子结构可知，本句有主语Our nation，宾语engineers，应填入动词与is 一起作谓语。本句意为“我们国家没有______足够多的工程师。”结合第一段提到的公共教育体系没有提供足够多的STEM 课程可以推断，学校没有培养出足够多的工程师毕业生，因此本空应填入与学校相关、含有“培养”含义的词，故 答案为J）graduating“毕业”。",
+          "analysisStructured": {
+            "conclusion": "选 J (graduating · n. (大学)毕业生,研究生；v. (使)(大学)毕业)：动词辨析题。分析句子结构可知，本句有主语Our nation，宾语engineers，应填入动词与is 一起作谓语。",
+            "locate": "第 34 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词原形/谓语]（从句缺真正能做谓语的动词，不能填 -ing）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "B",
+          "analysis": "名词辨析题。本空位于形容词great 之后，应填入名词。本句意为“我们的理念是从小就启迪孩子们，让他们理解工程师是一份伟大的_______。”前一句提到，我们国家没有足够多的工程师。因此可推断，该课程的理念是让孩子们长达后成为工程师，让他们认为工程师是一份伟大的工作，因此本空应填B）career“职业，事业”。",
+          "analysisStructured": {
+            "conclusion": "选 B (career · n. 生涯；职业；事业；速度，全速；adj. 作为毕生职业的；vi. 全速前进，猛冲)：名词辨析题。本空位于形容词great 之后，应填入名词。",
+            "locate": "第 35 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：形容词 + [名词]（形容词后面缺被修饰的名词）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "Why aren't you curious about what happened?",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "\"You suspended Ray Rice after our video,\" a reporter from TMZ challenged National Football League Commissioner Roger Goodell the other day. \"Why didn't you have the curiosity to go to the casino (赌场) yourself?\" The implication of the question is that a more curious. commissioner would have found a way to get the tape.",
+          "zh": "“在我们的视频公布之后你就禁赛了德·赖斯，”TMZ 的一位记者几天前对全国橄榄球联盟理事长罗杰·古德尔质疑道。“你为什么没有亲自去趟赌场的好奇心？”这个问题暗示出一个好奇心更强的理事长应该会设法拿到"
+        },
+        {
+          "label": "B",
+          "en": "The accusation of incuriosity is one that we hear often, carrying the suggestion that there is something wrong with not wanting to search out the truth. \"I have been bothered for a long time about the curious lack of curiosity,\" said a Democratic member of the New Jersey legislature back in July, referring to an insufficiently inquiring attitude on the part of an assistant to New Jersey Governor Chris Christie who chose not to ask hard questions about the George Washington Bridge traffic scandal. \"Isn't the mainstream media the least bit curious about what happened?\" wrote conservative writer Jennifer Rubin earlier this year, referring to the attack on Americans in Benghazi, Libya.",
+          "zh": "我们经常听到对于缺乏好奇心的指责，这暗示出不想去寻找真相是不对的。“很长时间以来，我都被奇怪的缺乏好奇心而困扰，”七月份时新泽西州立法机构的一个民主党成员说，他指的是新泽西州州长克里斯·克里斯蒂的助理不够刨根问底的态度，后者选择了不对乔治·华盛顿大桥交通丑闻提出尖锐的问题。“难道主流媒体对他升了什么一点儿也不好奇吗？”保守派作家詹妮弗·鲁宾今年早些时候这样写道，她暗指在利比亚班加西的美国人遭受袭击的事件。"
+        },
+        {
+          "label": "C",
+          "en": "The implication, in each case, is that curiosity is a good thing, and a lack of curiosity is a problem. Are such accusations simply efforts to score political points for one's party? Or is there something of particular value about curiosity in and of itself?",
+          "zh": "以上每个例子都说明，好奇是一件好事，而缺乏好奇心是一个问题。这样的指责仅仅是为自己的党派争取政治得分的努力吗？或者好奇心本身就具有某种特殊的价值呢？"
+        },
+        {
+          "label": "D",
+          "en": "The journalist Ian Leslie, in his new and enjoyable book Curious: The Desire to Know and Why Your Fatter Depends on It, insists that the answer to that last question is 'Yes.' Leslie argues that curiosity is a much-overlooked human virtue, crucial to our success, and that we are losing it.",
+          "zh": "记者伊恩·莱斯利在他有趣的新书《好奇：求知的欲望以及为什么它决定了你的未来》中，坚持认为以上最后一个问题的答案是“有”。莱斯利认为，好奇心是一个被过度忽视的人类优点，对我们的成功十分重要，但是我们正在失去好奇心。"
+        },
+        {
+          "label": "E",
+          "en": "We are suffering, he writes, from a \"serendipity deficit.\" The word \"serendipity\" was coined by Horace Walpole in an 1854 letter, from a tale of three princes who \"were always making discoveries, by accident, of things they were not in search of,\" Leslie worries that the rise of the Internet, among other social and technological changes, has reduced our appetite for aimless adventures. No longer have we the inclination to let ourselves wander through fields of know ledges, ready to be surprised. Instead, we seek only the information we want.",
+          "zh": "他写道，我们正在经历“意外之得缺失”。“意外之得”这个词是贺瑞斯·沃波尔在一封1854 年的书信中创造的，他讲述了三个王子的故事，他们“总是碰巧发现不在他们寻找之列的事物”。莱斯利担心，因特网的兴起以及其他社会和科技的变化已经降低了我们对漫无目的探险的欲望。我们不再愿意徜徉在知识的田野中，准备好大吃一惊。相反，我们只寻找我们需要的信息。"
+        },
+        {
+          "label": "F",
+          "en": "Why is this a problem? Because without curiosity we will lose the spirit of innovation and entrepreneurship. We will see unimaginative governments and dying corporations make disastrous decisions. We will lose a vital part of what has made humanity as a whole so successful as a species.",
+          "zh": "为什么这是一个问题呢？因为没有好奇心，我们就会失去创新精神和企业家精神。我们会看到毫无想象力的政府和死气沉沉的企业做出灾难性的决策。人类整体作为一个物种如此成功，我们也将会丢失这成功背后一个重要的部分。"
+        },
+        {
+          "label": "G",
+          "en": "Leslie presents considerable evidence for the proposition that the society as a whole is growing less curious. In the U.S. and Europe, for example, the rise of the Internet has led to a declining consumption of news from outside the reader's borders. But not everything is to be blamed on technology. The decline in interest in literary fiction is also one of the causes identified by Leslie. Reading literary fiction, he says, make us more curious.",
+          "zh": "莱斯利认为，社会整体上变得越来越不好奇，他也提出了相当多的证据。例如，在美国和欧洲，因特网的兴起导致读者对自己国家之外的新闻关注度下降。但是，并非一切都要怪罪于技术。对文学小说的兴趣下降也是莱斯利发现的原因之一。他说，阅读文学小说会让我们更加好奇。"
+        },
+        {
+          "label": "H",
+          "en": "Moreover, in order to be curious, \"you have to be aware of a gap in your knowledge in the first place.\" Although Leslie perhaps paints a bit broadly in contending that most of us are unaware of how much we don't know, he's surely right to point out that the problem is growing: \"Google can give us the powerful illusion that all questions have definite answers.\"",
+          "zh": "另外，为了变得好奇，“你首先应该认识到自身知识的欠缺。”莱斯利声称我们中大多数人都没有意识到我们有多么无知，虽然这么说有点夸张，但是他指出这一问题正在加剧是无比正确的：“谷歌给我给了我们一个巨大的错觉，即所有问题都有确定的答案。”"
+        },
+        {
+          "label": "I",
+          "en": "Indeed, Google, for which Leslie expresses admiration, is also his frequent whipping body(替罪羊). He quotes Google co-founder Larry Page to the effect that the \"perfect search engine\" will \"understand exactly what I mean and give me back exactly what I want.\" Elsewhere in the book, Leslie writes: \"Google aims to save you from the thirst of curiosity altogether.\"",
+          "zh": "确实，尽管莱斯利喜欢谷歌，谷歌也是他经常用的替罪羊。他引用了谷歌的共同创始人拉里·佩奇的话，大意是“完美的搜索引频”会“正确理解我的意思，而且反馈给我的也正是我想要的。”莱斯利在书中某处写道：“谷歌的目的是完全免除你好奇的欲望。”"
+        },
+        {
+          "label": "J",
+          "en": "Somewhat nostalgically(怀旧地), he quotes John Maynard Keynes's justly famous words of praise to the bookstore: \"One should enter it vaguely, almost in a dream, and allow what is there freely to attract and influence the eye. To walk the rounds of the bookshops, dipping in as curiosity dictates, should be an afternoons entertainment.\" If only!",
+          "zh": "带着点儿怀旧情绪，莱斯利引用了约翰·梅纳德·凯恩斯对书店著名的褒扬之词：“人们应该迷迷糊糊的走进书店，仿佛置身于梦境之中，让书店里的东西自由的吸引、影响眼球。在书店里信步漫游、随好奇心浏览书籍可以成为一个下午的消遣。”要是能做到这样多好啊！"
+        },
+        {
+          "label": "K",
+          "en": "Citing the work of psychologists and cognitive(认知的)scientists, Leslie criticizes the received wisdom that academic success is the result of a combination of intellectual talent and hard work. Curiosity, he argues, is the third key factor--and a difficult one to preserve. If not cultivated, it will not survive: \"Childhood curiosity is a collaboration between child and adult. The surest way to kill it is to leave it alone.\"",
+          "zh": "通过引用心理学家和认知科学家的成果，莱斯利批评了公认的观点，即学业成功是智力和努力相结合的结果。他认为，好奇心是第三个关键因素——也是一个很难保持的因素。如果不加以培养，人们很难保持好奇：“儿童时期的好奇心是儿童和成人合作获得的。一定能杀死好奇心的方法就是放任自流。”"
+        },
+        {
+          "label": "L",
+          "en": "School education, he warns, is often conducted in a way that makes children incurious. Children of educated and upper-middle-class parents turn out to be far more curious, even at early ages, than children of working class and lower class families. That lack of curiosity produces a relative lack of knowledge, and the lack of knowledge is difficult if not impossible to compensate for later on.",
+          "zh": "莱斯利警告说，学校教育通常是孩子们变得没有好奇心。父母是受过教育和中上阶层者，其孩子远比工人阶层和下层家庭的孩子们更好奇，甚至在很小的时候就有这样的差距。缺乏好奇心导致知识的相对缺乏，知识的缺乏在后期虽然并非不可名能弥补，但是很难弥补。"
+        },
+        {
+          "label": "M",
+          "en": "Although Leslie's book isn't about politics, he doesn't entirely shy away from the problem. Political leaders, like leader of other organizations, should be curious. They should ask questions at crucial moments. There serious consequences, he warns, in not wanting to know.",
+          "zh": "虽然莱斯利的书与政治无关，但是他也没有完全回避这个问题，政治领导人，同其他组织的领导人一样，也应该具有好奇心。在关键时刻他们应该提出问题。他警告说，不想知道会带来严重的后果。"
+        },
+        {
+          "label": "N",
+          "en": "He presents as an example the failure of the George W. Bush administration to prepare properly for the after-effects of the invasion of Iraq. According to Leslie, those who ridiculed former. Defense Secretary Donald Rumsfeld for his 2002 remark that we have to be wary of the \"unknown unknowns\" were mistaken. Rumsfeld's idea, Leslie writes, \"wasn't absurd-it was smart.\" He adds, \"The tragedy is that he didn't follow his own advice.\"",
+          "zh": "他举了一个例子，乔治·沃克·布什政府的失败就在于没有为入侵伊拉克的后果做好准备。莱斯利认为，前国防部长唐纳德·拉姆斯菲尔德在2002 年说，我们要警惕那些“未知的未知”，那些因此而嘲笑他的人是错误的。莱斯利写道，拉姆斯菲尔德的观点“并非荒谬——而是聪明的”。他补充道，“悲剧在于他没有听从自己的建"
+        },
+        {
+          "label": "O",
+          "en": "All of which brings us back to Goodell and the Christie case and Benghazi. Each critic in those examples is charging, in a different way, that someone in authority is intentionally being incurious. I leave it to the reader's political preference to decide which, if any, charges should stick. But let's be careful about demanding curiosity about the other side's weaknesses and remaining determinedly incurious about our own. We should be delighted to pursue knowledge for its own sake--even when what we find out is something we didn't particularly want to know.",
+          "zh": "以上这些让我们回想起古德尔、克里斯蒂和班加西的例子。每个例子中的批评者都在以不同的方式指责某个权威人士故意不去探索探究。我想让读者根据自己的政治喜好来决定哪些职责（如果有的话）是可以成立的。但是我们要警惕，不要对待另一方的缺点时坚决要求具备好奇心，而对我们自身的缺点却固执地不加探索。我们应该乐于为了知识本身而去追求知识——甚至是当我们所发现的是我们不太想知道的事情的时候。详解详析："
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "To be curious, we need to realize first of all that there are many things we don't know.",
+          "answer": "H",
+          "evidenceQuote": "Moreover, in order to be curious, \"you have to be aware of a gap in your knowledge in the first place.\" Although Leslie perhaps paints a bit broadly in contending that most of us are unaware of how much we don't know, he's surely right to p",
+          "analysis": "H)Moreover in order to be curious, “you have to be aware of a gap译文：为了保持好奇，我们首先需要认知有很多我们不知道的事情。定位：由题干中的to be curious 和first 定位至原文画线处。详解：H 段第一句指出，为了变得好奇，“你首先应该认识到自身知识的欠缺。”原文中的a gap in your knowledge指的就是things we don’t know；题干中的first of all 与原文中的in the first place 是同义词组，故 答案为H。",
+          "analysisStructured": {
+            "conclusion": "选 H：H)Moreover in order to be curious, “you have to be aware of a gap译文：为了保持好奇，我们首先需要认知有很多我们不知道的事情。",
+            "locate": "文章 H) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "According to Leslie, curiosity is essential to one's success.",
+          "answer": "D",
+          "evidenceQuote": "The journalist Ian Leslie, in his new and enjoyable book Curious: The Desire to Know and Why Your Fatter Depends on It, insists that the answer to that last question is 'Yes.' Leslie argues that curiosity is a much-overlooked human virtue, ",
+          "analysis": "译文：莱斯利认为，好奇心对一个人的成功至关重要。定位：由题干中的to one’s success 定位至原文画线处。D) The journalist Ian Leslie in his new and enjoyable book Curious:详解：D 段开始介绍了伊恩·莱斯利对好奇心的观点，他认为好奇心本身就具有特殊的价值。本段最后一句总结了莱斯利的看法，他认为好奇心是一个被过度忽视的人类优点，对我们的成功十分重要，但是我们正在失去好奇心。题干中的essential 与原文中的crucial 是同义词，故 答案为D。",
+          "analysisStructured": {
+            "conclusion": "选 D：译文：莱斯利认为，好奇心对一个人的成功至关重要。定位：由题干中的to one’s success 定位至原文画线处。",
+            "locate": "文章 D) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "We should feel happy when we pursue knowledge for knowledge's sake.",
+          "answer": "O",
+          "evidenceQuote": "We should be delighted to pursue knowledge for its own sake--even when what we find out is something we didn't particularly want to know.",
+          "analysis": "译文：当我们为了知识而追求知识的时候应该感到高兴。定位：由题干中的pursue knowledge for knowledge’s sake 定位至原文画线处。O) All of which brings us back to Goodell and the Christie case and Benghazi. Each详解：O 段是对全文的总结。作者在此提醒读者，不要以双重标准去判断对方和己方的优缺点，即不能指责对方缺乏探寻真想的好奇心，而对己方好奇心的缺失视而不见。最后一句指出，我们应该乐于为了知识本身而去追求知识——甚至是当我们所发现的是我们不太想知道的事情的时候。原文pursue knowledge for its own sake 中的its own即指的是knowledge’s，题干中的happy 与原文中的delighted 是同义词，故 答案为O。",
+          "analysisStructured": {
+            "conclusion": "选 O：译文：当我们为了知识而追求知识的时候应该感到高兴。定位：由题干中的pursue knowledge for knowledge’s sake 定位至原文画线处。",
+            "locate": "文章 O) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "Political leaders' lack of curiosity will result in bad consequences.",
+          "answer": "M",
+          "evidenceQuote": "Political leaders, like leader of other organizations, should be curious.",
+          "analysis": "译文：政治领导人缺乏好奇心会导致严重的后果。定位：由题干中的Political leaders 和consequences 定位至原文画线处。M）Although Leslie’s book isn’t about politics, he doesn’t详解：M 段定位句提到，政治领导人也应该具有好奇心，不想知道会带来严重的后果。原文中的not wanting to know指的就是不具有好奇心，即题干中的lack of curiosity，故 答案为M。",
+          "analysisStructured": {
+            "conclusion": "选 M：译文：政治领导人缺乏好奇心会导致严重的后果。定位：由题干中的Political leaders 和consequences 定位至原文画线处。",
+            "locate": "文章 M) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "There are often accusations about politicians' and the media's lack of curiosity to find out the truth.",
+          "answer": "B",
+          "evidenceQuote": "The accusation of incuriosity is one that we hear often, carrying the suggestion that there is something wrong with not wanting to search out the truth.",
+          "analysis": "译文：经常有人指责政客和媒体缺乏寻找真相的好奇心。定位：由题干中的accusations、media 和find out the truth 定位至原文画线处。B) The accusation of incuriosity is one that we hear often, carrying the suggestion详解：文章前两段举例说明现在人们变得越来越不好奇。B 段承接上文，继续举例，一个是对新泽西州州长里斯·克里斯蒂助理的指责，另一个是对主流媒体的指责，两个例子中都是指责他们不去探寻真相，因此题干是对该段的概括总结，故 答案为B。",
+          "analysisStructured": {
+            "conclusion": "选 B：译文：经常有人指责政客和媒体缺乏寻找真相的好奇心。定位：由题干中的accusations、media 和find out the truth 定位至原文画线处。",
+            "locate": "文章 B) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "The less curious a child is, the less knowledge the child may turn out to have.",
+          "answer": "L",
+          "evidenceQuote": "Children of educated and upper-middle-class parents turn out to be far more curious, even at early ages, than children of working class and lower class families.",
+          "analysis": "L) School education he warns is often conducted in a way that makes译文：一个孩子越不好奇，结果他学到的知识就越少。定位：由题干中的less curious 和less knowledge定位至原文画线处。详解：L 段指出了好奇心和教育之间的相互关系。本段第一句是莱斯利对学校教育的看法，他认为学校教育容易让孩子们失去好奇心。第二句接着指出受过教育的父母的孩子和中上阶层家庭的孩子远比工人阶层和下层家庭的孩子更好奇。第三句仍是莱斯利的观点，他认为缺乏好奇心会导致知识的相对缺乏，而知识的缺乏日后是很难弥补的。题干是对定位句的同义转述，故 答案为L。",
+          "analysisStructured": {
+            "conclusion": "选 L：L) School education he warns is often conducted in a way that makes译文：一个孩子越不好奇，结果他学到的知识就越少。",
+            "locate": "文章 L) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "It is widely accepted that academic accomplishment lies in both intelligence and diligence.",
+          "answer": "K",
+          "evidenceQuote": "Citing the work of psychologists and cognitive(认知的)scientists, Leslie criticizes the received wisdom that academic success is the result of a combination of intellectual talent and hard work.",
+          "analysis": "译文：人们普遍承认，取得学业成就需要智力和勤奋。定位：由题干中的academic 和intelligence 定位至原文画线处。K) Citing the work of psychologists and cognitive( 认知的)scientists,详解：K 段主要讨论了好奇心在学业方面的作用。第一句指出，大家普遍认为学业成功是智力天赋和勤奋努力相结合的产物，而莱斯利批评了这一观点。原文中的the received wisdom 意为“公认的观点”，题干中的widely accepted是对它的同义转述；题干中的intelligence 对应原文中的intellectual talent；diligence 对应hard work，故 答案为K。",
+          "analysisStructured": {
+            "conclusion": "选 K：译文：人们普遍承认，取得学业成就需要智力和勤奋。定位：由题干中的academic 和intelligence 定位至原文画线处。",
+            "locate": "文章 K) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "intellectual talent",
+                "target": "intelligence",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "Visiting a bookshop as curiosity leads us can be a good way to entertain ourselves.",
+          "answer": "J",
+          "evidenceQuote": "To walk the rounds of the bookshops, dipping in as curiosity dictates, should be an afternoons entertainment.\" If only!",
+          "analysis": "译文：随好奇心的指引在书店中翻阅是一个很好的娱乐方式。定位：由题干中的bookshop、as curiosity leads us和entertain 定位至原文画线处。J) Somewhat nostalgically(怀旧地), he quotes John Maynard详解：J 段主要是引用了约翰·梅纳德·凯恩斯对书店的褒扬之词，即人们应该迷迷糊糊地走进书店，任凭书店里的书吸引自己。而且在书店里信步漫游、随好奇心而浏览书籍可以成为一个下午的消遣。题干中的Visiting a bookshop对应原文中的To walk the rounds of the bookshops；as curiosity leads us 是对原文中as curiosity dictates 的同义转述，故 答案为J。",
+          "analysisStructured": {
+            "conclusion": "选 J：译文：随好奇心的指引在书店中翻阅是一个很好的娱乐方式。定位：由题干中的bookshop、as curiosity leads us和entertain 定位至原文画线处。",
+            "locate": "文章 J) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "To walk the rounds of the bookshops",
+                "target": "Visiting a bookshop",
+                "note": "同义替换"
+              },
+              {
+                "source": "as curiosity dictates",
+                "target": "as curiosity leads us",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "Both the rise of the Internet and reduced appetite for literary fiction contribute to people's declining curiosity.",
+          "answer": "G",
+          "evidenceQuote": "In the U.S. and Europe, for example, the rise of the Internet has led to a declining consumption of news from outside the reader's borders.",
+          "analysis": "译文：因特网的兴起以及人们对文学小说阅读兴趣的下降消弱了人们的好奇心。定位：由题干中的the rise of the Internet 和literary fiction 定位至原文画线处。G) Leslie presents considerable evidence for the proposition that the详解：G 段总结了莱斯利眼中导致人们好奇心缺失的原因。第二句是一个例证，由于因特网的兴起，美国和欧洲的读者对自己国家之外的新闻的关注度下降。但是，技术并非所有的罪魁祸首，第四句接着提到了另外一个原因，即人们对文学小说的兴趣下降。题干是对本段的概括总结，题干中的reduced appetite 对应原文中的decline in interest，故 答案为G。",
+          "analysisStructured": {
+            "conclusion": "选 G：译文：因特网的兴起以及人们对文学小说阅读兴趣的下降消弱了人们的好奇心。定位：由题干中的the rise of the Internet 和literary fiction 定位至原文画线处。",
+            "locate": "文章 G) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "decline in interest",
+                "target": "reduced appetite",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "Mankind wouldn't be so innovative without curiosity.",
+          "answer": "F",
+          "evidenceQuote": "Because without curiosity we will lose the spirit of innovation and entrepreneurship.",
+          "analysis": "译文：没有好奇心，人类就不会如此有创新精神。定位：由题干中的innovative 和without curiosity定位至原文画线处。F) Why is this a problem? Because without curiosity we will lose the详解：F 段首句提出了一个问题，即缺乏好奇心为什么会成为一个问题。第二句提供了答案；因为没有好奇心，我们就会失去创新精神和企业家精神。题干是对定位句的同义转述，故 答案为F。",
+          "analysisStructured": {
+            "conclusion": "选 F：译文：没有好奇心，人类就不会如此有创新精神。定位：由题干中的innovative 和without curiosity定位至原文画线处。",
+            "locate": "文章 F) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "Aging happens to all of us, and is generally thought of as a natural part of life. It would seem silly to call such a thing a \"disease.\"",
+            "On the other hand, scientists are increasingly learning that aging and biological age are two different things, and that the former is a key risk factor for conditions such as heart disease, cancer and many more. In that light, aging itself might be seen as something treatable, the way you would treat high blood pressure or a vitamin deficiency.",
+            "Biophysicist Alex Zhavoronkov believes that aging should be considered a disease. He said that describing aging as a disease creates incentives to develop treatments.",
+            "\"It unties the hands of the pharmaceutical(制药的)industry so that they can begin treating the disease and not just the side effects,\" he said.",
+            "\"Right now, people think of aging as natural and something you can't control,\" he said. \"In academic circles, people take aging research as just an interest area where they can try to develop interventions. The medical community also takes aging for granted, and can do nothing about it except keep people within a certain health range.\"",
+            "But if aging were recognized as a disease, he said, \"It would attract funding and change the way we do health care. What matters is understanding that aging is curable.\"",
+            "\"It was always known that the body accumulates damage,\" he added. \"The only way to cure aging is to find ways to repair that damage. I think of it as preventive medicine for age-related conditions.\"",
+            "Leonard Hayflick, a professor at the University of California, San Francisco, said the idea that aging can be cured implies the human lifespan can be increased, which some researchers suggest is possible. Hayflick is not among them.",
+            "\"There're many people who recover from cancer, stroke, or heart disease. But they continue to age, because aging is separate from their disease,\" Hayflick said. \"Even if those causes of death were eliminated, life expectancy would still not go much beyond 92 years.\""
+          ],
+          "paragraphsZh": [
+            "衰老发生在我们所有人身上，通常被认为是生命的自然组成部分。将衰老称作“疾病”似乎很愚蠢。",
+            "另一方面，科学家越来越认识到衰老和生物学年龄是两码事，前者是诸如心脏病、癌症等多种疾病的主要风险因素。这样看来，衰老本身或许可以看作是能治疗的，就像治疗高血压或维生素缺乏一样。",
+            "生物物理学家亚历克斯·扎沃洛科夫认为衰老应该被视为一种疾病。他说将衰老描述为一种疾病会促使人们研发治疗方法。",
+            "“它为制药行业松绑，使他们能够开始治疗衰老这种疾病，而不仅仅是治疗其种种副作用，”他说。",
+            "“现在，人们认为衰老是自然而且无法控制的事情”，他说。“在学术界，人们把衰老研究作为一个兴趣领域，在其中尝试开发干预措施。医学界也认为衰老是理所当然的，除了让人们保持在一定的健康范围内之外，他们对此无能为力。”",
+            "但如果把衰老看作是一种疾病，他说，“这会吸引资金，并改变我们的医疗方式。重要的是认识到衰老是可以",
+            "“过去人们一直都知道身体会累积损伤，”他补充道。“治疗衰老的唯一方法就是找到修复损伤的方法。我认为它是与衰老相关的疾病的预防药物。”",
+            "旧金山加利福尼亚大学的伦纳德·海弗里克教授说，衰老可以被治愈这一想法意味着人类的寿命可以延长，一些研究人员认为这是可能的。但海弗里克并不这么认为。",
+            "“有许多人从癌症、中风或心脏病重得以康复。但他们继续衰老，因为衰老与疾病是分开的，”海弗里克说。“即使这些死因被消除，预期寿命也不会大大超过92 岁。”"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What do people generally believe about aging?",
+              "options": {
+                "A": "It should cause no alarm whatsoever.",
+                "B": "They just cannot do anything about it.",
+                "C": "It should be regarded as a kind of disease.",
+                "D": "They can delay it with advances in science."
+              },
+              "answer": "B",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的generally believe about aging 定位到第一段第一句：Aging happens to all of us, and is generally thought of as a natural part of life.【精析】推理判断题。文章开篇指出，衰老发生在我们所有人身上，通常被认为是生命的自然组成部分。既然是生命的自然组成部分，也就是说衰老无法改变，人们无计可施。由此推断，人们通常认为他们对衰老无能为力，故 答案为B。",
+              "analysisStructured": {
+                "conclusion": "选 B：文章开篇指出，衰老发生在我们所有人身上，通常被认为是生命的自然组成部分。既然是生命的自然组成部分，也就是说衰老无法改变，人们无计可施。",
+                "locate": "由题干中的generally believe about aging 定位到第一段第一句：Aging happens to all of us, and is generally thought of as a natural part of life.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 47,
+              "stem": "How do many scientists view aging now?",
+              "options": {
+                "A": "It might be prevented and treated.",
+                "B": "It can be as risky as heart disease.",
+                "C": "It results from a vitamin deficiency.",
+                "D": "It is an irreversible biological process."
+              },
+              "answer": "A",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的scientists 定位到第而段：On the other hand, scientists are increasingly learning that aging and biological age are two different things, and that the former is a key risk factor for conditions such as heart disease, cancer and many more. In that light, aging itself might be seen as something treatable, the way you would treat high blood pressure or a vitamin deficiency.【精析】实施细节题。文章第二段提到，另一方面，科学家越来越认识到衰老和生物学年龄是两码事，前者是诸如心脏病、癌症等多种疾病的主要风险因素。这样看来，衰老本身或许可以看作是能治疗的，就像治疗高血压或维生素缺乏一样。由此可见，现在有许多科学家认为衰老可能被预防和治疗，故 答案为A。",
+              "analysisStructured": {
+                "conclusion": "选 A：实施细节题。文章第二段提到，另一方面，科学家越来越认识到衰老和生物学年龄是两码事，前者是诸如心脏病、癌症等多种疾病的主要风险因素。",
+                "locate": "由题干中的scientists 定位到第而段：On the other hand, scientists are increasingly learning that aging and biological age are two different things, and that the former is a key risk factor for conditions such as heart disease, cancer and many more. In that light, aging itself might be seen as something treatable, the way you would treat high blood pressure or a vitamin deficiency.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What does Alex Zhavoronkov think of \"describing aging as a disease\"?",
+              "options": {
+                "A": "It will prompt people to take aging more seriously.",
+                "B": "It will greatly help reduce the side effects of aging.",
+                "C": "It will free pharmacists from the conventional beliefs about aging.",
+                "D": "It will motivate doctors and pharmacists to find ways to treat aging."
+              },
+              "answer": "D",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的Alex Zhavoronkov 和describing aging as a disease 定位到第三段：Biophysicist Alex Zhavoronkov believes that aging should be considered a disease. He said that describing aging as a disease creates incentives to develop treatments.【精析】语义理解题。文章第三段指出，生物物理学家亚历克斯·扎沃洛科夫认为衰老应该被视为一种疾病。他说将衰老描述为一种疾病会促使人们研发治疗方法。换句话说，它将促使医生和药剂师找到治疗衰老的方法，故 答案为D。",
+              "analysisStructured": {
+                "conclusion": "选 D：语义理解题。文章第三段指出，生物物理学家亚历克斯·扎沃洛科夫认为衰老应该被视为一种疾病。",
+                "locate": "由题干中的Alex Zhavoronkov 和describing aging as a disease 定位到第三段：Biophysicist Alex Zhavoronkov believes that aging should be considered a disease. He said that describing aging as a disease creates incentives to develop treatments.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What do we learn about the medical community?",
+              "options": {
+                "A": "They now have a strong interest in research on aging.",
+                "B": "They differ from the academic circles in their view on aging.",
+                "C": "They can contribute to people's health only to a limited extent.",
+                "D": "They have ways to intervene in people's aging process."
+              },
+              "answer": "C",
+              "evidencePara": 5,
+              "analysis": "答案：【定位】由题干中的medical community 定位到第五段最后一句：The medical community also takes aging for granted,and can do nothing about it except keep people within a certain health range.【精析】推理判断题。第五段最后一句提到，医学界也认为衰老是理所当然的，除了让人们保持在一定的健康范围内之外，他们对此无能为力。由此可见，他们只能在有限的程度上促进入们的健康，故 答案为C。",
+              "analysisStructured": {
+                "conclusion": "选 C：答案：【精析】推理判断题。第五段最后一句提到，医学界也认为衰老是理所当然的，除了让人们保持在一定的健康范围内之外，他们对此无能为力。",
+                "locate": "由题干中的medical community 定位到第五段最后一句：The medical community also takes aging for granted,and can do nothing about it except keep people within a certain health range.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What does Professor Leonard Hayflick believe?",
+              "options": {
+                "A": "The human lifespan cannot be prolonged.",
+                "B": "Aging is hardly separable from disease.",
+                "C": "Few people can live up to the age of 92.",
+                "D": "Heart disease is the major cause of aging."
+              },
+              "answer": "A",
+              "evidencePara": 8,
+              "analysis": "【定位】由题干中的Professor Leonard Hayflick 定位到第八段：Leonard Hayflick, a professor at the University of California, San Francisco, said the idea that aging can be cured implies the human lifespan can be increased, which some researchers suggest is possible. Hayflick is not among them.【精析】观点态度题。第八段提到，旧金山加利福尼亚大学的伦纳德·海弗里克教授说，衰老可以被治愈这一想法意味着人类的寿命可以延长，一些研究人员认为这是可能的。但海弗里克并不这么认为。由此可见，伦纳德·海弗里克教授认为人的寿命不能被延长。A 项中的be prolonged 是对原文中be increased 的同义转述，故为答案。",
+              "analysisStructured": {
+                "conclusion": "选 A：观点态度题。第八段提到，旧金山加利福尼亚大学的伦纳德·海弗里克教授说，衰老可以被治愈这一想法意味着人类的寿命可以延长，一些研究人员认为这是可能的。",
+                "locate": "由题干中的Professor Leonard Hayflick 定位到第八段：Leonard Hayflick, a professor at the University of California, San Francisco, said the idea that aging can be cured implies the human lifespan can be increased, which some researchers suggest is possible. Hayflick is not among them.",
+                "stemZh": "",
+                "paraphrases": [
+                  {
+                    "source": "be increased",
+                    "target": "be prolonged",
+                    "note": "同义替换"
+                  }
+                ],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "Female applicants to postdoctoral positions in geosciences were nearly half as likely to receive excellent letters of recommendation, compared with their male counterparts. Christopher Intagliata reports.",
+            "As in many other fields, gender bias is widespread in the sciences. Men score higher starting salaries, have more mentoring (指导), and have better odds of being hired. Studies show they're also perceived as more competent than women in STEM(Science, Technology, Engineering, and Mathematics) fields. And new research reveals that men are more likely to receive excellent letters of recommendation, too.",
+            "\"Say, you know, this is the best student I've ever had,\" says Kuheli Dutt, a social scientist and diversity officer at Columbia University's Lamont campus. \"Compare those excellent letters with a merely good letter: 'The candidate was productive, or intelligent, or a solid scientist or something that's clearly solid praise,' but nothing that singles out the candidate as exceptional or one of a kind.\"",
+            "Dutt and her colleagues studied more than 1,200 letters of recommendation for postdoctoral positions in geoscience. They were all edited for gender and other identifying information, so Dutt and her team could assign them a score without knowing the gender of the student. They found that female applicants were only half as likely to get outstanding letters, compared with their male counterparts. That includes letters of recommendation from all over the world, and written by, yes, men and women. The findings are in the journal Nature Geoscience.",
+            "Dutt says they were not able to evaluate the actual scientific qualifications of the applicants using the data in the files. But she says the results still suggest women in geoscience are at a potential disadvantage from the very beginning of their careers starting with those less than outstanding letters of recommendation.",
+            "\"We're not trying to assign blame or criticize anyone or call anyone conscious sexist. Rather, the point is to use the results of this study to open up meaningful dialogues on implicit gender bias, be it at a departmental level or an institutional level or even a discipline level.\" Which may lead to some recommendations for the letter writers themselves."
+          ],
+          "paragraphsZh": [
+            "据克里斯托弗·因塔格利亚报道，和男性申请者相比，女性在申请地球科学博士后时，其获得优秀推荐信的几率大概是男性的一半。",
+            "与许多其他领域一样，性别偏见在科学界普遍存在。男性的起薪更高，会得到更多的指导，也有更大的受雇几率。研究表明，在STEM（科学、技术、工程和数学）领域，他们也被认为比女性更有能力。最新的研究表明，男性也更有可能收到优秀的推荐信。",
+            "“比方说，这是我带过的最好的学生，”哥伦比亚大学拉蒙特校区的社会科学家、多元融合战略师凯海琳·达特说。“与那些优秀的推荐信相比，一封还不错的推荐信则会写：‘该申请者效率高或很聪明，是个理智的科学家等这种明显生硬的赞扬，’但这并没有让申请者从众多申请人中脱颖而出。”",
+            "达特和同事们研究了1，200 多封申请地球科学博士后的推荐信。这些推荐信中所有有关性别和其他的识别信息都被编辑过，这样达特和她的团队在不知道学生性别的情况下为推荐信打分数。他们发现，与男性相比，女性申请者只有一半的可能性得到优秀推荐信。这些推荐信来自世界各地，当然，既有男性写的，也有女性写的。这些研究结果发表在《自然地球科学》期刊上。",
+            "达特说，他们不能仅通过档案数据就来评定申请者的实际科研素质。但是她说研究结果仍然表明，在地球科学领域，女性申请者在职业生涯初期就因为得不到优秀的推荐信而处于潜在的不利地位。",
+            "“我们不想指责或批评任何人，或者说有人是故意性别歧视者。相反，我们的研究的目的是利用这项研究结果对隐含的性别偏见开启有意义的对话，无论是在部门层面，还是在机构层面，甚至是在学科层面。”这可以给写推荐信的人提供一些建议。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What do we learn about applicants to postdoctoral positions in geosciences?",
+              "options": {
+                "A": "There are many more men applying than women.",
+                "B": "Chances for women to get the positions are scare.",
+                "C": "More males than females are likely to get outstanding letters of recommendation.",
+                "D": "Male applicants have more interest in these positions than their female counterparts."
+              },
+              "answer": "C",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的applicants to postdoctoral positions in geosciences 定位到第一段第一句：Female applicants to postdoctoral positions in geosciences were nearly half as likely to receive excellent letters of recommendation, compared with their male counterparts. Christopher Intagliata reports.【精析】实施细节题。第一段第一句指出，和男性申请者相比，女性在申请地球科学博士后时，其获得优秀推荐信的几率大概是男性的一半。也就是说，男性比女性更可能获得优秀的推荐信，故 答案为C。",
+              "analysisStructured": {
+                "conclusion": "选 C：实施细节题。第一段第一句指出，和男性申请者相比，女性在申请地球科学博士后时，其获得优秀推荐信的几率大概是男性的一半。",
+                "locate": "由题干中的applicants to postdoctoral positions in geosciences 定位到第一段第一句：Female applicants to postdoctoral positions in geosciences were nearly half as likely to receive excellent letters of recommendation, compared with their male counterparts. Christopher Intagliata reports.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What do studies about men and women in scientific research show?",
+              "options": {
+                "A": "Women engaged in postdoctoral work are quickly catching up.",
+                "B": "Fewer women are applying for postdoctoral positions due to gender bias.",
+                "C": "Men are believed to be better able to excel in STEM disciplines.",
+                "D": "Women who are keenly interested in STEM fields are often exceptional."
+              },
+              "answer": "C",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的studies 和show 定位到第二段第三句：Studies show they’re also perceived as more competent than women in STEM(Science Technology EngineeringandMathematics) fields.【精析】实施细节题。文章第二段第三句明确指出，研究表明，在STEM（科学、技术、工程和数学）领域，他们也被认为比女性更有能力。由此可见，研究表明男性更擅长STEM 学科，C 项中的better able to excel 是对原文more competent 的同义改写，故为答案。",
+              "analysisStructured": {
+                "conclusion": "选 C：实施细节题。文章第二段第三句明确指出，研究表明，在STEM（科学、技术、工程和数学）领域，他们也被认为比女性更有能力。",
+                "locate": "由题干中的studies 和show 定位到第二段第三句：Studies show they’re also perceived as more competent than women in STEM(Science Technology EngineeringandMathematics) fields.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What do the studies find about the recommendation letters for women applicants?",
+              "options": {
+                "A": "They are hardly ever supported by concrete examples.",
+                "B": "They contain nothing that distinguishes the applicants.",
+                "C": "They provide objective information without exaggerate.",
+                "D": "They are often filled with praise for exceptional applicants."
+              },
+              "answer": "B",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干和各选项定位到第三段：“…Compare those excellent letters with a merely good letter: ‘The candidate was productive, or intelligent, or a solid scientist or something that’s clearly solid praise,’ but nothing that singles out The candidate as exceptional or one of a kind.”【精析】推理判断题。第三段第一句提到凯海琳·达特说，优秀的推荐信一般会这样写：这是我带过的最好的学生。第二句接着将优秀的推荐信与一封“还不错”的推荐信进行对比，后者会写：该申请者效率高或很聪明，是个理智的科学家等这种明显生硬的赞扬，但这并没有让申请者从众多申请人中脱颖而出。题干问有关给女性申请者写的推荐信，研究发现了什么。结合上文女性获得优秀推荐信的几率大概是男性的一半这一研究结果可以推断，女性收到的往往不是优秀的推荐信，而是“还不错”的推荐信，这些推荐信没有包含使她们脱颖而出的内容，故 答案为B。",
+              "analysisStructured": {
+                "conclusion": "选 B：第三段第一句提到凯海琳·达特说，优秀的推荐信一般会这样写：这是我带过的最好的学生。第二句接着将优秀的推荐信与一封“还不错”的推荐信进行对比，后者会写：该申请者效率高或很聪明，是个理智的科学家等这种明显生硬的赞扬，但这并没有让申请者从众多申请人中脱颖而出。",
+                "locate": "由题干和各选项定位到第三段：“…Compare those excellent letters with a merely good letter: ‘The candidate was productive, or intelligent, or a solid scientist or something that’s clearly solid praise,’ but nothing that singles out The candidate as exceptional or one of a kind.”",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What did Dutt and her colleagues do with the more than 1,200 letters of recommendation?",
+              "options": {
+                "A": "They asked unbiased scholars to evaluate them.",
+                "B": "They invited women professionals to edit them.",
+                "C": "Them assigned them randomly to reviewers.",
+                "D": "They deleted all information about gender."
+              },
+              "answer": "D",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的Dutt and her colleagues 和 more than 1 200 letters of recommendation 定位到第四段第一、二句：Dutt and her colleagues studied more than 1,200 letters of recommendation for postdoctoral positions in geoscience. they were all edited for gender and other identifying information, so Dutt and her team could assign them a score without knowing the gender of the student.【精析】实施细节题。本题提问达特和同事们如何处理这1,200 多封推荐信。文章第四段前两句指出，达特和同事们研究了1,200 多封申请地球科学博士后的推荐信。这些推荐信中所有有关性别和其他的识别信息都被编辑过，这样达特和她的团队在不知道学生性别的情况下为推荐信打分数。由此可见，他们删除了所有关于性别的信息，故 答案为D。",
+              "analysisStructured": {
+                "conclusion": "选 D：实施细节题。本题提问达特和同事们如何处理这1,200 多封推荐信。",
+                "locate": "由题干中的Dutt and her colleagues 和 more than 1 200 letters of recommendation 定位到第四段第一、二句：Dutt and her colleagues studied more than 1,200 letters of recommendation for postdoctoral positions in geoscience. they were all edited for gender and other identifying information, so Dutt and her team could assign them a score without knowing the gender of the student.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What does Dutt aim to do with her study?",
+              "options": {
+                "A": "Raise recommendation writers' awareness of gender bias in their letters.",
+                "B": "Open up fresh avenues for women post-doctors to join in research work.",
+                "C": "Alert women researchers to all types of gender bias in the STEM disciplines.",
+                "D": "Start a public discussion on how to raise women's status in academic circles."
+              },
+              "answer": "A",
+              "evidencePara": 6,
+              "analysis": "【定位】由题干中的aim 定位到文章最后一段：“…the point is to use the results of this study to open up meaningful dialogues on implicit gender bias, be it at a depart mental level or an institutional level or even a discipline level.” Which may lead to some recommendations for the letter writers themselves.【精析】推理判断题。最后一段提到，达特的研究目的是利用这项研究结果对隐含的性别偏见开启有意义的对话，无论是在部门层面，还是在机构层面，甚至是学科层面。这可以给写推荐信的人提供一些建议。由此可见，达特的研究是为了提高写推荐信的人对性别偏见的认识，故 答案为A。",
+              "analysisStructured": {
+                "conclusion": "选 A：最后一段提到，达特的研究目的是利用这项研究结果对隐含的性别偏见开启有意义的对话，无论是在部门层面，还是在机构层面，甚至是学科层面。这可以给写推荐信的人提供一些建议。",
+                "locate": "由题干中的aim 定位到文章最后一段：“…the point is to use the results of this study to open up meaningful dialogues on implicit gender bias, be it at a depart mental level or an institutional level or even a discipline level.” Which may lead to some recommendations for the letter writers themselves.",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "黄山位于安徽省南部。它风景独特，尤以其日出和云海著称。要欣赏大山的宏伟壮丽，通常得向上看。但要欣赏黄山美景，得向下看。黄山的湿润气候有利于茶树生成，是中国主要产茶地之一。这里还有许多温泉，其泉水有助于防治皮肤病。黄山是中国主要旅游目的地之一，也是摄影和传统国画最受欢迎的主题。",
+    "referenceEn": "Located in southern Anhui province in eastern China, Huangshan or literally Yellow Mountain is known for its unique natural scenery, particularly sunrises and sea of clouds. To appreciate the magnificence of the mountain, you have to look upward in most cases while to enjoy the fascinating landscape of Huangshan, you've got to look downward. The humid climate of the area offers favorable conditions for tea trees to grow, which makes the surrounding area of Huangshan one of the major producers of teas. The mountain is also home to numerous hot springs, which is helpful for preventing skin disease. As one of the top tourist destinations in China, Huangshan represents one of the most popular themes of photographic works and traditional Chinese paintings. Huangshan(Yellow Mountain) is located in southern Anhui Province. The area is well known for its unique scenery, especially sunrise and sea of clouds. To enjoy the magnificence of a mountain, you have to look upwards in most cases. To enjoy Huangshan, however, you've got to look downward. Furthermore, Huangshan's moist climate facilitates the growing of tea trees, thereforethe mountain is one of China's premier tea-growing areas. In addition, Huangshan has multiple hot springswhich help prevent and cure skin illness. Huangshan is one of China's major tourist destinations and the most frequent subject of photography and traditional Chinese painting.",
+    "keyPhrases": [],
+    "analysis": ""
+  }
+}

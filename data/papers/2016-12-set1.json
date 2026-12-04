@@ -1,0 +1,1801 @@
+{
+  "id": "2016-12-set1",
+  "title": "2016年12月英语四级真题（第1套）",
+  "year": 2016,
+  "month": 12,
+  "set": 1,
+  "audioPath": "audio/2016-12-set1.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to write an essay. Suppose you have two options upon graduation: one is to take a job in a company and the other to go to a graduate school. You are to make a choice between the two. Write an essay to explain the reasons for your choice. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "Upon graduation, every college student is facing such a difficult problem as what to do next. For some students, they hold the idea that they should give priority to taking a job. For others, they believe going to a graduate school will benefit them more. For me, I would like to pursue postgraduate studies.\n\nFor one thing, I don't think what I have learned during my college years is enough. I cherish the opportunity to learn more before stepping into society. So I prefer to continue my studies as a postgraduate student. For another, it is common that undergraduates have difficulty in finding a good job after their graduation nowadays. With a master degree I could have a better chance to land an ideal job, thus winning a brighter future.\n\nAll in all, I believe that it would be better for me to attend graduate school after I graduate from my college instead of taking a job immediately. cherish 珍惜 a brighter future 1. Upon graduation, every college student is facing such a difficult problem as what to do next. 2. For others, they believe going to a graduate school will benefit them more. 3. I don't think what I have learned during my college years is enough. 4...it is common that undergraduates have difficulty in finding a good job after their graduation nowadays.",
+    "sampleTranslation": "",
+    "scoringPoints": [
+      "审题切题、结构三段清晰",
+      "论点明确、衔接自然"
+    ],
+    "usefulExpressions": []
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end o f each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A ), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              271.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A 16th century castle in Scotland is close to collapsing after lumps of soil were washed away by floods, threatening its foundations.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "On Sunday, the castle's owner John Gordon, 76, was forced to move out of his property after the River Dee swept away about 60 feet of land, leaving the castle dangerously close to the river, according to the Scottish Daily Record.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Abergeldie Castle, located in Aberdeenshire, Scotland, was built by Sir Alexander Gordon of Midmar, who later became the Earl of Huntly.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The castle, which is located on 1l,700 acres, was leased to members of the royal family between 1848 and 1970, including King Edward VII and George V.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The Scottish Environment Protection Agency has issued more than 35 flood warnings covering several regions, as Scotland continues to clean up after Storm Frank hit the country last Wednesday. \"This means that rivers will rise more slowly, but then stay high for much longer,\" the environmental agency said.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "",
+                "options": {
+                  "A": "It was going to be renovated.",
+                  "B": "He could no longer pay the rent.",
+                  "C": "It was dangerous to live in.",
+                  "D": "He had sold it to the royal family."
+                },
+                "answer": "C",
+                "analysis": "A) It was going to be renovated.B) He could no longer pay the rent.C) It was dangerous to live in.D) He had sold it to the royal family.Q: Why did John Gordon move out of Abergeldie Castle?A）它即将被翻新。B）他再也无法支付租金。C）住在里面很危险。D)他将其卖给了王室。问：为什么约翰·戈登搬出了阿伯杰尔迪城堡？■做题提示：两项以it作主语，两项以he作主语，且描述的是某个住所出现的问题。听问题时应先明确it和he的指代对象，回忆所听新闻内容，结合选项作答。解析：新闻中提到，迪河冲毁了约60英尺的土壤，使该城堡面临危险，城堡主人约翰·戈登不得不搬出城堡。因此本题选C。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：A) It was going to be renovated.B) He could no longer pay the rent.C) It was dangerous to live in.D) He had sold it to the royal family.Q: Why did John Gordon move out of Abergeldie Castle?A）它即将被翻新。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "",
+                "options": {
+                  "A": "A storm.",
+                  "B": "A strike.",
+                  "C": "A forest fire.",
+                  "D": "A terrorist attack."
+                },
+                "answer": "A",
+                "analysis": "A) A storm.B) A strike.C) A forest fire.D) A terrorist attack.Q: What happened in Scotland last Wednesday?A）一场风暴。B)一次罢工。C）一次森林火灾。D）一次恐怖袭击。问：上周三苏格兰发生了什么？做题提示：四个选项均是名词或名词短语，指的都是灾害或者事故，可推测本题以what提问。听到问题后立刻回忆所听新闻内容，结合选项作答。解析：新闻中提到，自上周三风暴“弗兰克”袭击英国之后，苏格兰就一直在进行清理工作，可知上周三苏格兰遭到风暴的袭击。故本题选A。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：A) A storm.B) A strike.C) A forest fire.D) A terrorist attack.Q: What happened in Scotland last Wednesday?A）一场风暴。B)一次罢工。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              271.5,
+              387.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Rescue efforts were underway Thursday morning for 17 miners who were stuck in an elevator below ground at Cargill Rock Salt Mine near Lansing, New York, according to Marcia Lynch, public information officer with Tompkins County's emergency response department.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Emergency workers made contact with the miners via a radio. And they all appear to be uninjured, said Jessica Verfuss, the emergency department's assistant director. Crews have managed to provide heat packs and blankets to the miners so that they can keep warm during the rescue operation, Verfuss said. Details about what led to the workers' being trapped in the elevator weren't immediately available. The mine, along New York's Cayuga Lake, processes salt used for road treatment. It produces about two million tons of salt that is shipped to more than 1,500 places in the northeastern United States. The rock salt mine is one of three operated by Cargill, with the other two in Louisiana and Ohio.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  4
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "JessicaVerfuss称，他们似乎都没有受伤。",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "",
+                "options": {
+                  "A": "They lost contact with the emergency department.",
+                  "B": "They were injured by suddenly falling rocks.",
+                  "C": "They sent calls for help via a portable radio.",
+                  "D": "They were trapped in an underground elevator."
+                },
+                "answer": "D",
+                "analysis": "A) They lost contact with the emergency department.B) They were injured by suddenly falling rocks.C) They sent calls for help via a portable radioQ: What does the news report say about the salt miners?A）他们与紧急救援部门失去了联系。B）他们被突然坠落的石头砸伤。C）他们通过便携式无线电发送求救信号。D）他们被困在地下升降梯中。问：关于盐矿矿工，新闻中说了什么?做题提示：四个选项均以they作主语，所描述的内容均与事故相关。听到问题后立刻回忆所听新闻内容，确定they的指代对象，结合选项作答。■解析：新闻开头提到，17名矿工被困在纽约州兰辛的嘉吉岩盐矿地下的升降梯中。故本题选D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：A) They lost contact with the emergency department.B) They were injured by suddenly falling rocks.C) They sent calls for help via a portable radioQ: What does the news report say about the salt miners?A）他们与紧急救援部门失去了联系。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "",
+                "options": {
+                  "A": "They provided the miners with food and water.",
+                  "B": "They sent supplies to keep the miners warm.",
+                  "C": "They released the details of the accident.",
+                  "D": "They tried hard to repair the elevator."
+                },
+                "answer": "B",
+                "analysis": "A) They provided the miners with food and water.B) They sent supplies to keep the miners warm.C) They released the details of the accident.D) They tried hard to repair the elevator.Q: What did the rescue team do?A）他们给矿工提供食物和水。B）他们提供补给品，供矿工保暖。C)他们发布了事故细节D）他们努力维修升降梯。问：救援队做了什么？做题提示：四个选项均以they开头，并描述了事故发生后所采取的措施，推测本题应该是关于某次事故的应对措施。听到问题后立刻回忆所听新闻内容，结合选项作答。解析：新闻中提到，救援人员设法给矿工提供了暖水袋和毯子，供他们在救援期间保暖。因此本题选B。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：A) They provided the miners with food and water.B) They sent supplies to keep the miners warm.C) They released the details of the accident.D) They tried hard to repair the elevator.Q: What did the rescue team do?A）他们给矿工提供食物和水。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              387.8,
+              520.6
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "The U.S. Postal Service announced today that it is considering closing about 3,7o0 post offices over the next year because of falling revenues.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Facing an $8.3 billion budget deficit this year, closing post offices is one of several proposals the Postal Service has put forth recently to cut costs. Last week, for example, Postmaster General Pat Donahoe announced plans to stop mail delivery on Saturdays, a move he says could save s$3 billion annually. \"We are losing revenue as we speak,\" Donahoe said. \"We do not want taxpayers' money. We want to be self-sufficient. So like any other business you have to make choices.\"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  6
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Dean Granholm, the vice president for delivery and post office operations, said the first wave of closings would begin this fall. He estimated that about 3,000 postmasters, 500 station managers and between 500 and 1,000 postal clerks could lose their jobs.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "",
+                "options": {
+                  "A": "Raise postage rates.",
+                  "B": "Improve its services.",
+                  "C": "Close some of its post offices.",
+                  "D": "Redesign delivery routes."
+                },
+                "answer": "C",
+                "analysis": "A) Raise postage rates.B) Improve its services.C) Close some of its post offices.D) Redesign delivery routes.Q: What is the U.S. Postal Service planning to do?A）提高邮费。B）改善服务。C）关闭一些邮局。D）重新设计配送路线。问：美国邮政服务公司正计划做什么？做题提示：四个选项均是动词短语，可推测本题应该涉及相关对象所采取的举措或要做的事情。听到问题后立刻回忆所听新闻内容，结合选项作答。■解析：新闻开头提到，美国邮政服务公司宣布正在考虑明年关闭约3700家邮局，故本题选C。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：A) Raise postage rates.B) Improve its services.C) Close some of its post offices.D) Redesign delivery routes.Q: What is the U.S. Postal Service planning to do?A）提高邮费。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "",
+                "options": {
+                  "A": "Closing offices on holidays.",
+                  "B": "Shortening business hours.",
+                  "C": "Computerizing mail sorting processes.",
+                  "D": "Stopping mail delivery on Saturdays."
+                },
+                "answer": "D",
+                "analysis": "A) Closing offices on holidays.B) Shortening business hours.C) Computerizing mail sorting processes.D) Stopping mail delivery on Saturdays.Q: What measure has been planned to save costs?.. A）在假期关闭邮局。B）缩短营业时间。C）用计算机分栋邮件。D）停止周六的邮递业务。问：已经计划采取什么措施来节约成本?做题提示：四个选项均是动名词短语，可推测本题很可能涉及相关对象所采取的举措。听到问题后立刻回忆所听新闻内容，结合选项作答。■解析：新闻中间部分提到，邮政部长宣布了停止周六邮递业务的计划，此举每年可节省30亿美元。因此，本题选D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：A) Closing offices on holidays.B) Shortening business hours.C) Computerizing mail sorting processes.D) Stopping mail delivery on Saturdays.Q: What measure has been planned to save costs?.. A）在假期关闭邮局。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "",
+                "options": {
+                  "A": "A lot of controversy will arise.",
+                  "B": "Taxpayers will be very pleased.",
+                  "C": "Many people will begin to complain.",
+                  "D": "Many post office staff will lose their jobs."
+                },
+                "answer": "D",
+                "analysis": "A) A lot of controversy will arise.B) Taxpayers will be very pleased.C) Many people will begin to complain.A）会出现许多争议。B）纳税人会很满意。C）许多人会开始抱怨。D) Many post office staff will lose their jobsQ: What will happen when the proposed measure comes into effect?D）许多邮局的员工将会失去他们的工作问：提议的措施生效后，会发生什么情况?做题提示：四个选项均为一般将来时的陈述句，可推测本题很可能有关某件事情带来的结果。听到问题后立刻回忆所听新闻内容，结合选项作答。解析：新闻最后提到，投递和邮局业务的副总裁估计，大约3000名邮政局长、500名揽投站站长和500～1000名邮政职员可能会失去他们的工作。因此本题选D。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：A) A lot of controversy will arise.B) Taxpayers will be very pleased.C) Many people will begin to complain.A）会出现许多争议。B）纳税人会很满意。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end o f each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A ), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. •2016年12月四级真题(第一套),",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              520.6,
+              719.9
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Mrs. Hampton, we've got trouble in the press room this morning.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Oh, dear. What about?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "One of the press operators arrived an hour and a half late.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "But that's a straightforward affair. He'll simply lose part of his pay. That's why we have a clock-in system.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "But the point is the man was clocked-in at 8 o'clock. We have John standing by the time clock, and he swears he saw nothing irregular.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Is John reliable?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Yes, he is. That's why we chose him for the job.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Have you spoken to the man who was late?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Not yet. I thought I'd have a word with you first. He's a difficult man, and I think there's been some trouble on the shop floor. I've got a feeling that trade union representative is behind this. The manager told me that Jack Green's been very active around the shop the last few days.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well, what do you want me to do?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "I was wondering if you'd see Smith, the man who was late, [1o] because you are so much better at handling things like this.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Oh, alright. I'll see him. I must say I agree with you about there being bad feelings in the works. I've had the idea for some time that Jack Green's been busy stirring things up in connection with the latest wage claim. He's always trying to make trouble. Well, I'll get the manager to send Smith up here.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "",
+                "options": {
+                  "A": "He will lose part of his pay.",
+                  "B": "He will go through retraining.",
+                  "C": "He will be given a warning.",
+                  "D": "He will be kept from promotion."
+                },
+                "answer": "A",
+                "analysis": "A) He will lose part of his pay.B) He will go through retraining.C) He will be given a warning.D) He will be kept from promotion.Q: What will happen to the press operator who was late for work according to the woman?男：汉普顿女士，今天我们在印刷车间遇到了麻烦。女：哦，天哪！发生什么了？男：一名印刷工人迟到了一个半小时。女：但这只是一件简单的事情。[8］他只不过会失去一部分工资。这就是我们设立打卡制度的原因。男：但问题是这个人的打卡记录是八点钟。负责监督打卡机的工作人员约翰断定说他没有看到什么异常情况。女：［9］约翰可靠吗？男：[9]］是的，他可以信赖。这就是我们选他做那项工作的原因。女：你找那位迟到的员工谈话了吗？男：还没有。我想我应该先把情况跟您说一下。他是个难以相处的人，而且我认为最近车间里有一些麻烦。我能感觉到工会代表是背后的主使者。经理告诉我，在过去的几天里，杰克·格林在车间里非常活跃。女：哦，那你希望我做点什么呢？男：我在想您是否能和迟到的史密斯谈谈，[10]因为您更擅长处理这种情况。女：哦，好吧。我会见见他。我得说我和你一样，对车间有不好的感觉。一段时间以来我感觉杰克·格林一直在忙着鼓动众人，与最近的涨薪诉求有关。[11］他总是试图制造麻烦。嗯，我会让经理把史密斯带来谈谈。A）他会失去一部分工资。B）他将会经历再培训。C）他会受到一次警告。D）他将没有晋升机会。问：根据女士所说，迟到的印刷工人将会面临什么？听前预测：四个选项都以he开头，且都是一般将来时的句子，描述未来的某种情况。结论：本题很可能考查某人未来会经历的某种情况，听录音时需要重点关注he所指代的对象，注意听与选项相关的情况。解析：对话中男士向女士反映有员工迟到了一个半小时，女士认为这是一件简单的事情，他只不过会失去一部分工资而已，并补充说这就是公司设立打卡制度的原因。由此可见，根据女士所说，迟到的印刷工人会失去一部分工资，故 答案为A。B、C和D三项在原文中均未提及，故可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：A) He will lose part of his pay.B) He will go through retraining.C) He will be given a warning.D) He will be kept from promotion.Q: What will happen to the press operator who was late for work according to the woman?男：汉普顿女士，今天我们在印刷车间遇到了麻烦。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "",
+                "options": {
+                  "A": "He is an experienced press operator.",
+                  "B": "He is a trustworthy guy.",
+                  "C": "He is always on time.",
+                  "D": "He is on good terms with his workmates."
+                },
+                "answer": "B",
+                "analysis": "A) He is an experienced press operator.B) He is a trustworthy guy.C) He is always on time.D) He is on good terms with his workmates.Q: What does the man say about John who stands bythe time clock?A）他是一名有经验的印刷工人B）他是一个值得信赖的人。C)他总是很守时。D）他与同事们相处得很好。问：对于监督打卡机的约翰，男士说了什么？听前预测：四个选项均以he开头，并且都是主系表结构，描述的是he的某种特点。结论：本题很可能考查对某位男士的评价，因此应先明确he所指代的对象，然后结合录音中关于他的具体信息做出选择。解析：对话中女士问男士约翰是否可靠，男士给予了肯定的回答，B项与录音内容一致，因此本题应选B项。对话中提到约翰是监督打卡机的员工，并不是印刷工人，所以【避错】排除A项。C项和D项在原文中均未提及，故可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：A) He is an experienced press operator.B) He is a trustworthy guy.C) He is always on time.D) He is on good terms with his workmates.Q: What does the man say about John who stands bythe time clock?A）他是一名有经验的印刷工人B）他是一个值得信赖的人。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "排除A项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "C项和D项在原文中均未提及，故可排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "C项和D项在原文中均未提及，故可排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "",
+                "options": {
+                  "A": "She is a trade union representative.",
+                  "B": "She is a senior manager of the shop.",
+                  "C": "She is better at handling such matters.",
+                  "D": "She is in charge of public relations."
+                },
+                "answer": "C",
+                "analysis": "A) She is a trade union representative.B) She is a senior manager of the shop.C) She is better at handling such matters.D) She is in charge of public relations.Q: Why does the man suggest the woman see the worker who was late?A）她是一名工会代表。B）她是车间的高级经理。C）她更擅长处理这类问题，D)她负责公共关系。问：男士为什么建议女士见一见那名迟到的工人?√听前预测：四个选项均以she开头，一项直接反映身份（trade union representative），三项与“管理”有关(manager、handling、in charge of)。结论：本题很可能考查she的身份或与“管理”有关的特质，因此应明确she所指代的对象，注意描述其特质的内容，听到问题后，再结合选项作答。解析：男士建议女士见一见迟到的史密斯，并补充说她更擅长处理这类问题，C项符合录音内容，因此为正确答案。对话中提到了trade union representative，但从两人之间的对话可以判断Jack Green是工会代表，而他是一位男士，故【避错】排除A。虽然通过对话可以得出与B项类似的结论，但是这并不是男士提出建议的直接原因，故需排除。D项在对话中未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：A) She is a trade union representative.B) She is a senior manager of the shop.C) She is better at handling such matters.D) She is in charge of public relations.Q: Why does the man suggest the woman see the worker who was late?A）她是一名工会代表。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "排除A"
+                    },
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "虽然通过对话可以得出与B项类似的结论，但是这并不是男士提出建议的直接原因，故需排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "D项在对话中未提及，故排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "",
+                "options": {
+                  "A": "He is always trying to stir up trouble.",
+                  "B": "He is skilled and experienced.",
+                  "C": "He is very close to the manager.",
+                  "D": "He is always complaining about low wages."
+                },
+                "answer": "A",
+                "analysis": "A) He is always trying to stir up trouble.B) He is skilled and experienced.C) He is very close to the manager.D) He is always complaining about low wages.Q: What does the woman say about Jack Green?A）他总是试图引起麻烦B)他技术娴熟并且经验丰富。C）他与经理关系很亲近。D）他总是抱怨工资低。问：关于杰克·格林，女士说了什么？>听前预测：四个选项均以he开头，均是描述he的某种特点，两项涉及负面的描述（stir up trouble、complaining about low wages)。结论：本题很可能考查对某位男士的评价，听音时应首先明确he的指代对象，并将听音重点放在四个选项的关键词上。解析：女士在对话中明确表示她认为杰克·格林总是试图制造麻烦，因此A项正确。男士在对话中提到杰克·格林最近总是很活跃，并没有说他技术娴熟并且经验丰富，所以【避错】排除B项。女士提到她一段时间以来感觉杰克·格林一直在忙着鼓动众人，与最近的涨薪诉求有关，而并不是说他抱怨工资低，D项是一个干扰项，需排除。C项在原文中未提及，也需排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：A) He is always trying to stir up trouble.B) He is skilled and experienced.C) He is very close to the manager.D) He is always complaining about low wages.Q: What does the woman say about Jack Green?A）他总是试图引起麻烦B)他技术娴熟并且经验丰富。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "干扰项",
+                      "reason": "排除B项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "原文未提",
+                      "reason": "C项在原文中未提及，也需排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "女士提到她一段时间以来感觉杰克·格林一直在忙着鼓动众人，与最近的涨薪诉求有关，而并不是说他抱怨工资低，D项是一个干扰项，需排除"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              719.9,
+              908.9
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Our topic today is about something that foreigners nearly the British so cold?\" and they're talking about the British we aren't very friendly, we aren't very open.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "So do you think it's true?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "It's a difficult one. So many people who visit Britain say it's difficult to make friends with British people. They say we're cold, reserved, unfriendly...",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "I think it's true. Look at Americans or Australians. They speak the same language, but they're much more open. strangersspeak to you on the street or on the train. British people seldom speak on the train, or the bus. Not in London, anyway.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "\"Not in London.\" That's it. Capital cities are full of tourists and are never friendly. People are different in other parts of the country.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Not completely. I met a woman once, an Italian. She's been working in Manchester for two years, [14」 and no their home. They were friendly to her at work, but nothing else. She couldn't believe it. She said that would never happen in Italy.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "You know what they sayAn Englishman's home is his castle. It's really difficult to get inside.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Yeah. It's about being private. You go home to your house and your garden and you close the door. It's your place.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "That's why the British don't like flats. They prefer to live in houses.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "That's true.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "",
+                "options": {
+                  "A": "Open.",
+                  "B": "Reserved.",
+                  "C": "Selfish.",
+                  "D": "Friendly."
+                },
+                "answer": "B",
+                "analysis": "A) Open.B) Reserved.C) Selfish.D) Friendly.Q: What do foreigners generally think of British people according to the woman?女：我们今天的话题是一个来英国的外国游客基本上总会谈到的问题。［12」那就是“英国人为什么如此冷漠？”他们说的是英国人的性格——著名的英式“持”。意思是我们不是非常友好，不是非常开放。男：那么，你认为这种说法正确吗？女：这很难说。那么多来英国旅行的人都说很难和英国人交朋友。［12」他们说我们冷漠、持、不友好······男：我认为这种说法是对的。看看美国人或澳大利亚人吧。他们同样说英语，但是他们要开放得多。当你去这些国家旅行的时候就会发现，人们——我说的是陌生人——会在街上或者火车上和你聊天。[13］英国人则很少在火车或者公交车上讲话。至少在伦敦是这样。女：“至少在伦敦是这样”。是的。首都到处都是游客，从来都不友善。英国其他地方的人会有所不同。男：并不完全是这样。我曾遇见过一位意大利女士。她在曼彻斯特工作了两年，[14］从没有一位同事邀请她到自己家做客。同事们只有在工作时对她很友好。她难以相信这一点。她说这种情况在意大利永远不会发生。女：你知道他们这样说——英国人的家就是他们的城堡。确实很难进入。男：[15」是的。这关乎私密性。你回家时，进入房屋和花园，关上门，那就是你自己的空间了。女：这就是英国人不喜欢公寓的原因。他们喜欢住在独立的房屋里。男：是的。A）开放的。B）持的。C)自私的。D）友好的。问：根据女士所说，外国人普遍认为英国人是怎么样的？√听前预测：四个选项均为描述人物性格的形容词，两项为褒义词（open、friendly），另外两项为贬义词(reserved、selfish)。结论：本题很可能考查对某类人或某个人的看法或评价，听音时应重点关注对人物性格的描述，注意语气中的褒贬，听到问题后，结合选项作进一步判断。解析：女士在对话中提到去英国旅行的外国游客基本上总会说英国人冷漠、黔持、不友好，B项reserved是女士使用的原话，故为正确答案。男士认为美国人和澳大利亚人是友好的，还举例说英国人只是在上班的时候对同事友好，但除此以外却难言友好，因此需【避错】排除A项和D项。对话中提到英国人喜欢独立的空间，并不是说他们自私，所以C项也需排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：A) Open.B) Reserved.C) Selfish.D) Friendly.Q: What do foreigners generally think of British people according to the woman?女：我们今天的话题是一个来英国的外国游客基本上总会谈到的问题。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "干扰项",
+                      "reason": "排除A项和D项"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "干扰项",
+                      "reason": "对话中提到英国人喜欢独立的空间，并不是说他们自私，所以C项也需排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "干扰项",
+                      "reason": "排除A项和D项"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "",
+                "options": {
+                  "A": "They read a book.",
+                  "B": "They talk about the weather.",
+                  "C": "They stay quiet.",
+                  "D": "They chat with fellow passengers."
+                },
+                "answer": "C",
+                "analysis": "A) They read a book.B) They talk about the weather.C) They stay quiet.D) They chat with fellow passengers.Q: What may British people typically do on the train according to the man?听前预测：四个选项均以they开头，都是一般现在时，且都是对行为的描述。A）他们读书。B）他们谈论天气。C）他们保持沉默。D）他们和同行的乘客聊天。问：根据男士的话，英国人在火车上通常可能做什么？结论：本题考查they的相关信息，可能涉及they的惯常行为，听音时应重点关注某类人群在特定的时间或者地点通常做什么等信息。听到问题后，结合选项关键词进行判断。解析：男士在对话中提到，英国人很少在火车或者公交车上讲话，至少在伦敦是那样，所以C项为正确答案。男士还提到去美国和澳大利亚这些国家的时候，会有当地的陌生人在街上或者火车上和你聊天，因此D项说的不是英国人在火车上可能做的事情，而是美国人或澳大利亚人，属于干扰项，需排除。A项和【避错】B项在对话中未提及，也可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：A) They read a book.B) They talk about the weather.C) They stay quiet.D) They chat with fellow passengers.Q: What may British people typically do on the train according to the man?听前预测：四个选项均以they开头，都是一般现在时，且都是对行为的描述。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "B项在对话中未提及，也可排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "",
+                "options": {
+                  "A": "She was unwilling to make friends with workmates.",
+                  "B": "She was never invited to a colleague's home.",
+                  "C": "She was eager to visit an English castle.",
+                  "D": "She was always treated as a foreigner."
+                },
+                "answer": "B",
+                "analysis": "A) She was unwilling to make friends with workmates.B) She was never invited to a colleague's home.C) She was eager to visit an English castle.D) She was always treated as a foreigner.Q: What does the man say about the Italian woman working in Man chester?A）她不愿意和同事们交朋友。B）她从未被同事邀请到家里做客C)她渴望参观英国城堡。D）她总是被当作外国人。问：关于在曼彻斯特工作的那位意大利女士，男士说了什么？听前预测：四个选项均以she开头，都为过去时态，且都为对she的某些细节的描述。结论：本题可能考查对某位女士的描述或评价，听音时应重点关注与四个选项相关的描述性语言，确定she的指代对象。解析：男士在对话中提到，一位在曼彻斯特工作过两年的意大利女士告诉他，两年期间没有一个同事请她到家里做客，B项描述与对话内容吻合，故为答案。A、C和【避错】D项在对话中均未提及，都可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：A) She was unwilling to make friends with workmates.B) She was never invited to a colleague's home.C) She was eager to visit an English castle.D) She was always treated as a foreigner.Q: What does the man say about the Italian woman working in Man chester?A）她不愿意和同事们交朋友。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "D项在对话中均未提及，都可排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "",
+                "options": {
+                  "A": "Houses are much more quiet.",
+                  "B": "They want to have more space.",
+                  "C": "They want a garden of their own.",
+                  "D": "Houses provide more privacy."
+                },
+                "answer": "D",
+                "analysis": "A) Houses are much more quiet.B) They want to have more space.C) They want a garden of their own.D) Houses provide more privacy.Q: Why do British people prefer houses to flats?A）（独立的）房屋要安静得多。B）他们想要更多的空间。C）他们想要属于自己的花园。D）（独立的)房屋更具有私密性问：比起公寓，英国人为什么更喜欢(独立的)房屋？√听前预测：三个选项中包含表示“更....”的词语（much more、more），两项以houses开头，另外两项以they开头。结论：本题很可能考查they选择houses的原因，因此听音时应重点关注they的指代对象以及houses与某物相比的优势。■解析：男士在对话中提到，这关乎私密性，英国人回到家喜欢进入房屋，关上房门，享受自己的空间，然后女士补充道，那就是英国人不喜欢公寓的原因，他们喜欢独立房屋。由此可见，（独立的）房屋更具有私密性，这是英国人更喜欢（独立的）房屋的原因，因此D项为正确答案。对话中虽提到英国人家中的花园，但并没有说这是英国人喜欢独立房屋的原因，故C项排除。A项和【避错】B项在对话中未提及，也可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：A) Houses are much more quiet.B) They want to have more space.C) They want a garden of their own.D) Houses provide more privacy.Q: Why do British people prefer houses to flats?A）（独立的）房屋要安静得多。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "B",
+                      "tag": "原文未提",
+                      "reason": "B项在对话中未提及，也可排除"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end o f each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A ), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              908.9,
+              1118.9
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "In college, time is scarce, and consequently, very precious. At the same time, expenses in college pile up surprisingly quickly. A part-time job is a good way to balance costs while ensuring there is enough time left over for both academic subjects and after-class activities.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "If you are a college student looking for a part-time job, the best place to start your job search is right on campus. There are tons of on-campus job opportunities, and as a student, you'll automatically be given hiring priority. Plus, on-campus jobs eliminate commuting time, and could be a great way to connect with academic and professional resources at your university. Check with your school's career service or employment office for help to find a campus job. Of course, there are opportunities for part-time work off campus, too. If you spend a little time digging for the right part-time jobs, you'll save yourself time when you find a job that leaves you with enough time to get your school work done, too. If you are a college student looking for work but worry you won't have enough time to devote to academic subjects, consider working as a study hall or a library monitor. Responsibilities generally include supervising study spaces to ensure that a quiet atmosphere is maintained.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17,
+                  18
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "It's a pretty easy job, but one with lots of downtime, which means you will have plenty of time to catch up on reading. do homework or study for an exam. 快速浏览本部分所有选项，由其中的关键词hiring、job、school careers service可大致推断，该听力文章",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "",
+                "options": {
+                  "A": "They will automatically be given hiring priority.",
+                  "B": "They don't have to go through job interviews.",
+                  "C": "They are likely to get much higher pay.",
+                  "D": "They doɪft have much choice ofjobs."
+                },
+                "answer": "A",
+                "analysis": "A) They will automatically be given hiring priority.B) They don't have to go through job interviews.C) They are likely to get much higher pay.D) They don't have much choice of jobs.Q: What does the speaker say about college students applying for on campus jobs?A）他们会自然享有被录用的优先权B）他们不用参加工作面试。C）他们有可能得到高得多的报酬。D）他们没有太多的工作选择。问：关于大学生申请校内工作，讲话者说了些什么？■解题思路：四项均为以they为主语的描述性句子；四项均提到与“工作”有关的内容。结论：四个选项分别提到hiring priority、job interviews、higher pay和choice ofjobs，都与找工作有关，可大致推测本题考查与工作和就业有关的内容，听音时应先判断they的指代对象，再有针对性地作答。■解析：录音提到，大学中有非常多的校内工作机会，并且大学生自然享有被录用的优先权。【避错】选项A与原文内容一致，因此为正确答案。其余三项录音中并未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：A) They will automatically be given hiring priority.B) They don't have to go through job interviews.C) They are likely to get much higher pay.D) They don't have much choice of jobs.Q: What does the speaker say about college students applying for on campus jobs?A）他们会自然享有被录用的优先权B）他们不用参加工作面试。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "",
+                "options": {
+                  "A": "Visit the school careers service.",
+                  "B": "Ask their professors for help.",
+                  "C": "Look at school bulletin boards.",
+                  "D": "Go through campus newspapers."
+                },
+                "answer": "A",
+                "analysis": "A) Visit the school careers service.B) Ask their professors for helpA）去学校的就业服务中心。B）向教授寻求帮助。C) Look at school bulletin boards.D) Go through campus newspapers.Q: What can students do to find a campus job according to the speaker?C）看学校的公告栏。D）浏览校园报纸。问：根据讲话者的表述，学生们怎样可以找到一份校内工作?解题思路：四项均为动词短语；四项均表示某种途径或方式，其中有一项明确提到学校就业服务中心。结论：选项中分别提到 school careers service、professors for help、school bulletin boards 和 campus newspapers，都表示在学校范围内的活动，其中一项与找工作有关，可推测本题可能考查在学校找工作的信息，听音时应重点关注相关内容。解析：录音在介绍校内工作时提到，应与学校的就业服务中心或职业介绍办公室联系，请他们帮忙找一份校内工作。school careers service是原词重现，故选项A为正确答案。【避错】其余三项录音中并未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：A) Visit the school careers service.B) Ask their professors for helpA）去学校的就业服务中心。B）向教授寻求帮助。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "",
+                "options": {
+                  "A": "Providing students with information about the library.",
+                  "B": "Helping students arrange appointments with librarians.",
+                  "C": "Supervising study spaces to ensure a quiet atmosphere.",
+                  "D": "Helping students find the books and journals they need."
+                },
+                "answer": "C",
+                "analysis": "A） Providing students with information about the library.B) Helping students arrange appointments with librarians.C) Supervising study spaces to ensure a ( quiet atmosphere.D) Helping students find the books and journals they need.Q: What does the speaker say is a library monitor'sresponsibility?A）为学生们提供图书馆的信息。B）帮助学生们安排与图书管理员的预约。C）监督学习区域以确保安静的氛围。D）帮助学生们找到他们需要的书和期刊。问：根据讲话者的表述，图书馆监督员的职责是什么？解题思路：四项均为动名词短语，三项提到的内容与图书馆有关，一项与图书馆或者学习区域有关。结论：选项中分别提到library、librarians、study spaces和books and journals，与图书馆或者学习区域有关，并且都是对某种工作职责的描述，可推测本题考查与工作职责有关的内容，听音时应重点听此类信息。解析：录音最后提到，自习室或者图书馆的监督员的工作职责大概就是监管学习区域，确保那里安静的学习氛围，【避错】选项C与原文表述基本一致，故为正确答案。其余三项文中并未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：A） Providing students with information about the library.B) Helping students arrange appointments with librarians.C) Supervising study spaces to ensure a ( quiet atmosphere.D) Helping students find the books and journals they need.Q: What does the speaker say is a library monitor'sresponsibility?A）为学生们提供图书馆的信息。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1118.9,
+              1276.4
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Agricultural workers in green tea fields near Mt. Kenya are gathering the tea leaves. It is beautiful to see. The rows of farmers who planted the bushes are worried. Nelson Kibara is one of them. He has been growing tea in the Kerugoya area for 40 years. He says the prices this year have been so low that he has made almost no profit. He says he must grow different kinds of tea if he is to survive.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Mr. Kibara and hundreds of other farmers have been removing some of their tea bushes and planting a new kind of tea developed by the Tea Research Foundation of Kenya. Its leaves are purple and brown. When the tea is boiled, the drink has a purple color. Medical researchers have studied the health benefits of the new tea. They say it is healthier than green tea and could be sold for a price that is three to four times higher than the price of green tea. But Mr. Kibara says he has not received a higher price for his purple tea crop. He says the market for the tea is unstable and he is often forced to sell his purple tea for the same price as green tea leaves. He says there are not enough buyers willing to pay more for the purple tea. 快速浏览本部分所有选项，由各选项描述的内容以及关键词tastes、sold、price、grow、tea、tea farmers",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19,
+                  20,
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "",
+                "options": {
+                  "A": "It tastes better.",
+                  "B": "It may be sold at a higher price.",
+                  "C": "It is easier to grow.",
+                  "D": "It can better survive extreme weathers."
+                },
+                "answer": "B",
+                "analysis": "A) It tastes better.B) It may be sold at a higher price.C) It is easier to grow.D) It can better survive extreme weathers.Q: Why have tea farmers in Kenya decided to grow purple tea?A）它的味道更好。B）它可能卖到更高的价格C)它更容易种植。D）它在极端天气下更容易存活。问：肯尼亚的茶农们为什么决定种植紫茶？解题思路：四项均为以t为主语的描述性句子；四项提到的内容都是某种事物的优点。结论：四个选项分别提到tastes better、higher price、easier to grow和better survive，尤其是关键词grow，可以得知四项描述的都是某种植物的优点，也正是本题所要考查的内容，听音时应首先判断出it的指代对象，并重点听与其优点有关的信息。解析：录音提到该地的绿茶收益不好，肯尼亚茶叶研究基金会研发了一种新型茶叶“紫茶”，而医学研究人员经过研究后声称，这种茶叶比绿茶更加健康，并且其售价可能要比绿茶的价格高出三到四倍，由此可判断，茶农决定种紫茶是因为紫茶可能卖出更高的价格，故选项B为正确答案。【避错】其余三项文中并未提及，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：A) It tastes better.B) It may be sold at a higher price.C) It is easier to grow.D) It can better survive extreme weathers.Q: Why have tea farmers in Kenya decided to grow purple tea?A）它的味道更好。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "",
+                "options": {
+                  "A": "It can grow in drier soil.",
+                  "B": "It is immune to various diseases.",
+                  "C": "It will replace green tea one day.",
+                  "D": "It is healthier than green tea."
+                },
+                "answer": "D",
+                "analysis": "A) It can grow in drier soil.B) It is immune to various diseases.C) It will replace green tea one day.D) it is healthier than green tea.Q: What do researchers say about purple tea?A）它可以在更干燥的土壤中生长。B）它对各种疾病有免疫力。C）它有一天会取代绿茶。D）它比绿茶更加健康。问：关于紫茶，研究人员说了件么？■解题思路：四项均为以it为主语的描述性句子；三项提到的内容是某种事物的优点，一项提及它可以取代绿茶。结论：本题思路与上一题相似。四个选项描述的仍然都是某种植物的优点或积极方面，并且有两项都在与“绿茶”做比较，因此可以推断本题考查另一种茶叶的特点，听音时应首先判断出it的指代对象，并重点听与其相关的信息。■解析：录音明确提到，研究人员称这种新型茶叶（紫茶）比绿茶更健康，故选项D为正确答案。选项B虽然在内容上与选项D有一些关联，但文中并未提及，属于对文章细节的过分解读和猜想，故排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：A) It can grow in drier soil.B) It is immune to various diseases.C) It will replace green tea one day.D) it is healthier than green tea.Q: What do researchers say about purple tea?A）它可以在更干燥的土壤中生长。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "",
+                "options": {
+                  "A": "It does not have a stable market.",
+                  "B": "It has made tea farmers5 life easier.",
+                  "C": "It does not bring the promised health benefits.",
+                  "D": "It has been well received by many tea drinkers."
+                },
+                "answer": "A",
+                "analysis": ": A) It does not have a stable market.B) It has made tea farmers' life easier.C) It does not bring the promised health benefits.D) It has been well received by many tea drinkers.Q: What does Mr. Kibara find about purple tea?A）它没有稳定的市场。B）它使茶农的生活变得更轻松了C）它没有产生预期的健康功效。D）它深受许多喝茶人士的好评。问：关于紫茶，基巴拉先生有什么发现？■解题思路：四项均为以i为主语的描述性句子；四项描述了某种事物的特点或作用。结论：本题四个选项仍然是对某种事物特点的描述，但其中两项描述的是它的优点，另外两项描述的是其缺点。可大致推测本题考查人们对这种事物的评价。听音时应首先判断it的指代对象，并重点听相关信息。■解析：录音最后明确提到，基巴拉先生说他并没有从这种紫茶作物中获得更高的售价，并表示这种茶叶的市场不稳定，没有足够多的买家愿意出更多钱来买这种紫茶，因此选项A为正确答案。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：: A) It does not have a stable market.B) It has made tea farmers' life easier.C) It does not bring the promised health benefits.D) It has been well received by many tea drinkers.Q: What does Mr. Kibara find about purple tea?A）它没有稳定的市场。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1276.4,
+              1476.9
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Today's consumers want beautiful handcrafted objects to wear and to have for their home environment. They prefer something unique and they demand quality. Craftsmen today are meeting this demand. People and homes are showing great change as more and more unique handcrafted items become available. Handcrafts are big business. No longer does a good craftsman have to work in a job he dislikes all day and then try to create at night. He has earned his professional status. He is now a respected member of society. Parts of the fun of being a craftsman is meeting other craftsmen. They love to share their ideas and materials and help others find markets for their work. L24」 Craftsmen have helped educate consumers to make wise choices. They help them become aware of design and technique. They help them relate their choice to its intended use. They often involve consumers in trying the craft themselves. When a group of craftsmen expand to include more members, a small craft organization is formed. Such an organization does a lot in training workshops in special media, crafts marketing techniques, crafts fairs and sales, festivals, TV appearances and demonstrations. State art councils help sponsor local arts and crafts festivals which draw crowds of tourist consumers. This boosts the local economy considerably because tourists not only buy crafts, but they also use the restaurants and hotels and other services of the area. 快速浏览本部分各题的所有选项，根据decorate、decorations、create、creations、crafts、design、 handicrafts可大致推断该听力文章与手工艺品设计相关。此外，根据attract foreign investments、arouse public interest、boost the local economy等可推断内容很可能涉及消费者、投资或者经济与手工艺品的关系。",
+                "zh": "如今的消费者喜欢漂亮的手工制品，用来佩戴和装饰家庭居所。L22」他们喜欢独特的东西，对品质有要求。如今的手工艺人正迎合着这种需求。随着越来越多独特手工制品的出现，人们自身和家中展现出了巨大的变化。手工艺品是大生意。技艺精湛的手工艺人再也不用整天做着他不喜欢的工作，而努力在晚上创作了。他已经获得了自己的职业地位。他现在是社会上受尊敬的一员。作为一名手工艺人，部分乐趣在于认识其他艺人。他们愿意分享各自的想法以及创作材料，帮助别人为作品寻找市场。手工艺人帮助教导消费者做出明智的选择；帮助他们了解（物品的）设计和工艺技巧；帮助他们将自己的选择与预期的用途联系起来。他们经常引导消费者自己尝试这些工艺。当一个手工艺小组扩张容纳更多的成员时，一个小型的手工艺组织就形成了。这样的一个组织在特殊媒体、工艺营销技巧、工艺展销会、节庆、电视展示和示范表演方面做了大量的培训工作。州艺术委员会帮助主办可吸引大批旅游消费者的地方性工艺美术节。由于游客不仅会购买手工艺品，还会去当地的餐馆就餐，酒店住宿，同时会使用此区域的其他服务，所以此举会在很大程度上振兴当地经济。听录音时需特别注意相关信息，把握重点细节。",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23,
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "",
+                "options": {
+                  "A": "They care more about environment.",
+                  "B": "They decorate their homes themselves.",
+                  "C": "They prefer unique objects of high quality.",
+                  "D": "They need decorations to show their status. • 2016年12月四级真题(第一套)•"
+                },
+                "answer": "C",
+                "analysis": "A) They care more about environment.B) They decorate their homes themselves.C) They prefer unique objects of high quality.D) They need decorations to show their status.consumers?A）他们更关心环境问题。B）他们自己装饰家庭居所。C）他们更喜欢独一无二且高品质的东西。D）他们需要装饰品来彰显自己的地位。问：关于如今的消费者，讲话者说了什么？解题思路：四个选项均以they开头，三项都涉及they的喜好或者需求（care、prefer、need...to）。结论：本题很可能考查they的某些喜好或者需求，听音时应重点关注与选项关键词相关的信息，明确they的指代对象。答案。A、B和D项所反映的信息在讲话中都未提到，因此可以排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：A) They care more about environment.B) They decorate their homes themselves.C) They prefer unique objects of high quality.D) They need decorations to show their status.consumers?A）他们更关心环境问题。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "",
+                "options": {
+                  "A": "They made great contributions to society.",
+                  "B": "They could only try to create at night.",
+                  "C": "They were proud of their creations.",
+                  "D": "They focused on the quality of their products."
+                },
+                "answer": "B",
+                "analysis": "A) They made great contributions to society.B) They could only try to create at night.C) They were proud of their creations.D) They focused on the quality of their products.Q: What does the speaker say about good crafts men in the past?A）他们为社会做出了巨大的贡献。B）他们只能努力在夜晚进行创作。C)他们为自己的作品感到骄傲。D）他们专注于自己产品的质量。问：关于过去技艺精湛的手工艺人，讲话者说了什么？解题思路：四个选项均以they开头，且都为描述性语言，三项涉及褒义描述（contributions、proud、focused on the quality )。结论：本题很可能考查讲话者对某一类有突出贡献或者品质高尚的人群的细节描述或评价，听音时应确定they的指代对象，重点关注与选项关键词相关的细节。■解析：讲话者提到，技艺精湛的手工艺人再也不用整天做着他不喜欢的工作，而努力在晚上创作了，言外之意是，过去技艺精湛的手工艺者迫于生计，只能利用晚上的时间进行创作，B项含义与讲话内容一致，故为答案。A、C和D三项在讲话中均未提及，故可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：A) They made great contributions to society.B) They could only try to create at night.C) They were proud of their creations.D) They focused on the quality of their products.Q: What does the speaker say about good crafts men in the past?A）他们为社会做出了巨大的贡献。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "",
+                "options": {
+                  "A": "Identify fake crafts.",
+                  "B": "Make wise choices.",
+                  "C": "Design handicrafts themselves.",
+                  "D": "Learn the importance of creation."
+                },
+                "answer": "B",
+                "analysis": "A)Identify fake craftsB) make wise choices.C) Design handicrafts themselves.D) Learn the importance of creation.Q: What do crafts men help consumers do?A）辨别伪造的工艺品。B）做出明智的选择。C)自己设计手工艺品D）认识到创作的重要性。问：手工艺人帮助消费者做什么？解题思路：四个选项均以动词原形开头，三项涉及积极的行为（Identify fake...、make wise...、Learn the importance... )。结论：本题可能考查某类人的积极影响或者是帮助他人更好地做某事。解析：讲话者提到，手工艺人给消费者提供了很多帮助，其中一条是帮助教导他们做出明智的选择，B项的描述与原文一致，因此B项为正确答案。【避错】C项不是手工艺人帮消费者做的事情，而是消费者自己的行为，因此可以排除。A项和D项在讲话中未提及，因此也可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：A)Identify fake craftsB) make wise choices.C) Design handicrafts themselves.D) Learn the importance of creation.Q: What do crafts men help consumers do?A）辨别伪造的工艺品。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": [
+                    {
+                      "option": "A",
+                      "tag": "原文未提",
+                      "reason": "A项和D项在讲话中未提及，因此也可排除"
+                    },
+                    {
+                      "option": "C",
+                      "tag": "干扰项",
+                      "reason": "C项不是手工艺人帮消费者做的事情，而是消费者自己的行为，因此可以排除"
+                    },
+                    {
+                      "option": "D",
+                      "tag": "原文未提",
+                      "reason": "A项和D项在讲话中未提及，因此也可排除"
+                    }
+                  ]
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "",
+                "options": {
+                  "A": "To attract foreign investments.",
+                  "B": "To preserve the traditional culture.",
+                  "C": "To arouse public interest in crafts.",
+                  "D": "To boost the local economy."
+                },
+                "answer": "D",
+                "analysis": "A) To attract foreign investments.B) To preserve the traditional culture.C) To arouse public interest in crafts.D) To boost the local economy.Q: Why do state art councils help sponsor local arts and crafts festivals?解题思路：四个选项均是以to开头的不定式短语，表目的。A）为了吸引国外投资。B）为了保留传统文化。C）为了激发公众对工艺品的兴趣。D）为了振兴当地经济。问：州艺术委员会为什么帮助主办当地的工艺美术节？结论：本题很可能考查做某事的目的，听音时应重点关注某机构或者团体做某事的目的或出发点。■解析：讲话者提到，州艺术委员会帮助主办可吸引大批旅游消费者的地方性工艺美术节，此举可吸引消费者购买手工艺品，同时促进当地的餐馆、酒店和其他服务业的发展，从而振兴当地经济，即帮助主办该活动的目的是振兴当地经济，D项为正确答案。A、B和C项在讲话中均未提及，故可排除。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：A) To attract foreign investments.B) To preserve the traditional culture.C) To arouse public interest in crafts.D) To boost the local economy.Q: Why do state art councils help sponsor local arts and crafts festivals?解题思路：四个选项均是以to开头的不定式短语，表目的。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "Many men and women have long bought into the idea that there are \"male\" and u femalen brains, believing that explains just about every difference between the sexes. A new study {{26}} that belief questioning whether brains really can be distinguished by gender. In the study, Tel Aviv University researchers {{27}} for sex differences throughout the entire human brain. And what did they find? Not much. Rather than offer evidence for {{28}} brains as \"male\" or u female research shows that brains fall into a wide range, with most people falling right in the middle. Daphna Joel, who led the study, said her research found that while there are some gender-based {{29}}, many different types of brain can't always be distinguished by gender. While the \"average\" male and \"average\" female brains were {{30}} different, you couldn't tell it by looking at individual brain scans. Only a small {{31}} of people had \"all-male\" or u all-femalen characteristics.\n\nLarry Cahill, an American neuroscientist (神经科学家)，said the study is an important addition to a growing body of research questioning {{32}} beliefs about gender and brain function. But he cautioned against concluding from this study that all brains are the same, {{33}} of gender. \"There's a mountain of evidence {{34}} the importance of sex influences at all levels of brain function, n he told The Seattle Times. If anything, he said, the study {{35}} that gender plays a very important role in the brain一\"even when we are not clear exactly how.\"",
+      "passageZh": "",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "abnormal",
+          "pos": "adj.",
+          "meaning": "反常的，不规则的；变态的"
+        },
+        {
+          "letter": "B",
+          "word": "applied",
+          "pos": "v.",
+          "meaning": "申请；涂，敷；应用；vi. 申请；涂，敷；适用；请求"
+        },
+        {
+          "letter": "C",
+          "word": "briefly",
+          "pos": "adv.",
+          "meaning": "简短的，简洁的；短暂的，草率的；n. 摘要，简报；概要，诉书；vt. 简报，摘要；作…的提要"
+        },
+        {
+          "letter": "D",
+          "word": "categorizing",
+          "pos": "v.",
+          "meaning": ""
+        },
+        {
+          "letter": "E",
+          "word": "challenges",
+          "pos": "n.",
+          "meaning": "挑战；vt. 向...挑战"
+        },
+        {
+          "letter": "F",
+          "word": "figure",
+          "pos": "n.",
+          "meaning": "数字；人物；图形；价格；（人的）体形；画像；vi. 计算；出现；扮演角色；vt. 计算；认为；描绘；象征"
+        },
+        {
+          "letter": "G",
+          "word": "percentage",
+          "pos": "",
+          "meaning": ""
+        },
+        {
+          "letter": "H",
+          "word": "proving",
+          "pos": "v.",
+          "meaning": "证明；检验；显示；vi. 证明是"
+        },
+        {
+          "letter": "I",
+          "word": "regardless",
+          "pos": "adj.",
+          "meaning": "不管的，不顾的；不注意的；adv. 不顾后果地；不加理会；不管怎样，无论如何"
+        },
+        {
+          "letter": "J",
+          "word": "searched",
+          "pos": "v.",
+          "meaning": "搜索，搜寻；调查，搜查；搜身；探求；思索；（在计算机上）搜索；n. 搜寻；探究，查究；检索"
+        },
+        {
+          "letter": "K",
+          "word": "similarities",
+          "pos": "",
+          "meaning": ""
+        },
+        {
+          "letter": "L",
+          "word": "slightly",
+          "pos": "adv.",
+          "meaning": "些微地，轻微地；纤细地，瘦小的"
+        },
+        {
+          "letter": "M",
+          "word": "suggests",
+          "pos": "v.",
+          "meaning": "提议，建议；启发；使人想起；显示；暗示"
+        },
+        {
+          "letter": "N",
+          "word": "tastes",
+          "pos": "n.",
+          "meaning": "味道；品味；审美；vt. 尝；体验；vi. 尝起来；有…的味道"
+        },
+        {
+          "letter": "O",
+          "word": "traditional",
+          "pos": "adj.",
+          "meaning": "传统的；惯例的"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "E",
+          "analysis": "【语法判断】：空格前是名词短语A new study，空格后是指示代词that修饰的名词belief，后面紧跟questioning分词结构，补充说明前面的小句内容，因此可知空格处应填入谓语动词，由于主语A new study是单数形式，且此句为陈述现在的事实，因此应用一般现在时，空格处应填入动词的第三人称单数形式。语意判断：选项中的动词的第三人称单数形式有challenges（挑战）、suggests（表明）和tastes（品尝）。根据本句句意“一项新的研究这一观念，质疑大脑是否真的能够用性别区分”可知，应该是新的研究“挑战”这一观念，故选E。",
+          "analysisStructured": {
+            "conclusion": "选 E (challenges · n. 挑战；vt. 向...挑战)：",
+            "locate": "：空格前是名词短语A new study，空格后是指示代词that修饰的名词belief，后面紧跟questioning分词结构，补充说明前面的小句内容，因此可知空格处应填入谓语动词，由于主语A new study是单数形式，且此句为陈述现在的事实，因此应用一般现在时，空格处应填入动词的第三人称单数形式。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 challenges）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "J",
+          "analysis": "【语法判断】：空格前是名词researchers，空格后是介词for引导的宾语sex differences，分析本句语法结构可知，本句主语为Tel Aviv University researchers，而for sex differences为介词引导的宾语成分，throughout the entire human brain作状语，本句缺少谓语动词。此句描述研究人员已经完成的动作，发生在过去，应填入动词的一般过去式。语意判断：符合语法条件的选项有applied（应用）和searched（搜寻）。结合本句句意“特拉维夫大学的研究人员研究了整个人脑，以性别间的差异”以及文章主题可知，特拉维夫大学的研究人员应该是“寻找”大脑性别间的差异，search for意为“搜寻，寻找”，符合句意。故本题选J。",
+          "analysisStructured": {
+            "conclusion": "选 J (searched · v. 搜索，搜寻；调查，搜查；搜身；探求；思索；（在计算机上）搜索；n. 搜寻；探究，查究；检索)：",
+            "locate": "：空格前是名词researchers，空格后是介词for引导的宾语sex differences，分析本句语法结构可知，本句主语为Tel Aviv University researchers，而for sex differences为介词引导的宾语成分，throughout the entire human brain作状语，本句缺少谓语动词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 searched）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "D",
+          "analysis": "【语法判断】：空格前为介词for，空格后为名词brains，分析本句语法结构可知，空格所在小句为Rather than引导的状语，空格处应填入可与as搭配的动词，构成...sth.assth.结构。由此可知，空格处应填入动名词。语意判断：符合语法条件的选项有categorizing（归类，划分）和proving（证明）。根据本句句意，“这一研究并未提供将大脑为‘男'或‘女'的证据，而是表明大脑的类型很广，大部分人正好属于中间类型。”此处小句的意思应该是“并未提供将大脑划分为‘男'或‘女'的证据”，categorizing符合句意，因此选D。",
+          "analysisStructured": {
+            "conclusion": "选 D (categorizing · v. )：",
+            "locate": "：空格前为介词for，空格后为名词brains，分析本句语法结构可知，空格所在小句为Rather than引导的状语，空格处应填入可与as搭配的动词，构成...sth.assth.结构。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 categorizing）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "K",
+          "analysis": "【语法判断】：空格处为while引导的让步状语从句。分析小句句法结构可知，本句为therebe句型，表示“有.…….”，空格前的gender-based为形容词性成分，小句缺少名词。小句的系动词为are，且空格前有some修饰，根据主谓一致原则，空格处应填入可数名词的复数形式。语意判断：符合语法条件的复数名词选项还剩下similar i ties（相似性）和tastes（味道；嗜好）。本句意为：“尽管存在一些性别基础上的一，许多不同类型的大脑不能总是用性别标准加以区分。”此处填入similar i ties符合句意，表示“性别基础上的相似性”。故选K。",
+          "analysisStructured": {
+            "conclusion": "选 K (similarities ·  )：",
+            "locate": "：空格处为while引导的让步状语从句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：to be + [形容词]（系动词 be 后接形容词；to be exact = 确切地说）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "L",
+          "analysis": "【语法判断】：空格前为系动词were，空格后为形容词different。分析本句句法结构可知，名词性短语the“average”male and“average”female brains作主语，were为系动词，different为表语。本句并不缺少主干成分，因此，空格处应填入副词，修饰后面的形容词different。语意判断：符合语法条件的副词有briefly（简短地）、regardless（不管怎样）和slightly（轻微地）。根据此句的上下文，本句意为：虽然“普通”男性和“普通”女性的大脑有一差别，但你无法通过察看个人头部扫描结果去辨别这种差异。因此可知差别应该是较小的，所以头部扫描不能辨别出来。此处填入slightly符合句意，表示“轻微地”。故选L。",
+          "analysisStructured": {
+            "conclusion": "选 L (slightly · adv. 些微地，轻微地；纤细地，瘦小的)：",
+            "locate": "：空格前为系动词were，空格后为形容词different。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：to be + [形容词]（系动词 be 后接形容词；to be exact = 确切地说）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "G",
+          "analysis": "【语法判断】：空格前为形容词small，空格后为介词of。分析空格所在小句结构可知，a small of people作主语，had作谓语，“all-male”or“all-female”characteristics作宾语，空格处应对people起修饰限定作用，且能构成由small修饰的名词性短语，又因为前面有定冠词a修饰，故空格处应填入单数可数名词。语意判断：符合语法条件的选项有figure（数字；体型）和percentage（百分比）。根据句意，只有很小的人拥有“全部男性”或“全部女性”的特征。名词percentage代入原文符合语境，故应选G。",
+          "analysisStructured": {
+            "conclusion": "选 G (percentage ·  )：",
+            "locate": "：空格前为形容词small，空格后为介词of。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词原形/谓语]（从句缺真正能做谓语的动词，不能填 -ing）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "O",
+          "analysis": "【语法判断】：空格前为动词question的-ing形式，空格后为名词beliefs。分析句子结构可知，questioning和beliefs构成动宾结构，后面的介词短语about gender and brain function补充说明beliefs，由此可知，空格处是名词beliefs的修饰性成分，故此处应填入形容词或分词。语意判断：备选形容词有abnormal（不正常的）和traditional（传统的），备选分词还剩下applied（应用的）和proving（证明的）。本句意为“质疑性别和大脑功能观念的研究日益增加，而该研究发现为其增添了重要支撑。”此处填入traditional符合句意，表示“传统的”，与beliefs搭配最为恰当。故选O。",
+          "analysisStructured": {
+            "conclusion": "选 O (traditional · adj. 传统的；惯例的)：",
+            "locate": "：空格前为动词question的-ing形式，空格后为名词beliefs。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：介词 (from/by/in) + [动词-ing]（介词后面如果跟动词，必须变成 -ing 形式）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "I",
+          "analysis": "【语法判断】：空格前为小句，空格后为介词of 及名词宾语gender，根据本句语法结构，判断空格处所在位置应为独立性成分，且可与of构成..of搭配。故空格处应填入副词。语意判断：符合条件的副词还剩下briefly（简短地）和regardless（不管怎样）。此句意为：“但他告诚人们，不要因此得出结论，认为所有大脑都相同，而性别之分。”代入备选副词，只有regardless符合句意，表示“不顾性别之分”，故选I。regardless of为固定搭配，意为“不顾，不管”。",
+          "analysisStructured": {
+            "conclusion": "选 I (regardless · adj. 不管的，不顾的；不注意的；adv. 不顾后果地；不加理会；不管怎样，无论如何)：",
+            "locate": "：空格前为小句，空格后为介词of 及名词宾语gender，根据本句语法结构，判断空格处所在位置应为独立性成分，且可与of构成..of搭配。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 regardless）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "H",
+          "analysis": "【语法判断】：空格前为名词性短语a mountain of evidence，空格后为名词性短语the importance of sex influences。分析空格处所在句子结构可知，本句主句为there be句型，a mountain of evidence为主语，the importance of...小句修饰evidence，且缺少动词，故空格处应填入动词的现在分词形式。语意判断：剩余的备选选项只有proving（证明）。本句意为：他对《西雅图时报》表示：“大量证据性别因素在各个层面对大脑功能有影响的重要性”，故选H。",
+          "analysisStructured": {
+            "conclusion": "选 H (proving · v. 证明；检验；显示；vi. 证明是)：",
+            "locate": "：空格前为名词性短语a mountain of evidence，空格后为名词性短语the importance of sex influences。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 proving）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "M",
+          "analysis": "【语法判断】：空格前为名词study，空格后that引导的从句，且空格所在小句为主句。分析句子结构可知，主句中缺少谓语动词，且主语study为第三人称单数形式，故空格处可填入动词过去式或第三人称单数形式的动词。语意判断：剩余符合语法条件的选项还剩下applied（应用）、suggests（表明）和tastes（品尝）。此句意为：他说，如果说有什么发现，那就是这一研究性别对大脑起着非常重要的作用——“虽然我们并不确切地了解是如何起作用的。”将三个动词分别代入原文，可知suggests符合句意，意为“表明”，故本题选M。",
+          "analysisStructured": {
+            "conclusion": "选 M (suggests · v. 提议，建议；启发；使人想起；显示；暗示)：",
+            "locate": "：空格前为名词study，空格后that引导的从句，且空格所在小句为主句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词过去式]（从句缺谓语动词，且上下文讲过去的事，用过去式）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "•2016年12月四级真题(第一套), Can Burglars Jam Your Wireless Security System?",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "Any product that promises to protect your home deserves careful examination. So it isn't surprising that you'll find plenty of strong opinions about the potential vulnerabilities of popular home-security systems.",
+          "zh": "任何一种承诺会保护你住宅安全的产品都应该得到细致的检验。所以，如果你发现人们对于广为流行的家庭安全系统所存在的潜在漏洞有很多强烈的意见，这也并不为怪。"
+        },
+        {
+          "label": "B",
+          "en": "The most likely type of (入室盗窃) by far is the unsophisticated crime of opportunity, usually involving a broken window or some forced entry. According to the FBI, crimes like these accounted for roughly two-thirds of all household burglaries in the US in 2013. The wide majority of the rest were illegal, unforced entries that resulted from something like a window being left open. The odds of criminal using technical means to bypass a security system are so small that the FBI doesn't even track those statistics.",
+          "zh": "迄今为止，发生频率最高的一种入室盗窃是单纯的机会主义犯罪行为，通常包括破坏性入室盗窃或者是某种强行性入室盗窃。根据美国联邦调查局所说，像这样的犯罪行为大约占2013年美国所有家庭入室盗窃的三分之二。剩下的三分之一家庭盗窃当中，大多数属于由类似一扇窗户忘记关等原因而导致的非强行入室盗窃的非法行为。［40］罪犯使用科技手段来规避安全系统的概率非常小，美国联邦调查局甚至都不跟踪这些统计数据。"
+        },
+        {
+          "label": "C",
+          "en": "One of the main theoretical home-security concerns is whether or not a given system is vulnerable to being blocked from working altogether. With wired setups, the fear is that a burglar (入室盗贼)might be able to shut your system down simply by cutting the right cable. With a wireless setup, you stick battery-powered sensors up around your home that keep an eye on windows, doors, motion, and more. If they detect something wrong while the system is armed, they'll transmit a wireless alert signal to a base station that will then raise the alarm. That approach will eliminate most cord-cutting concerns-but what about their wireless equivalent, jamming? With the right device tuned to the right frequency, whafs to stop a thief from jamming your setup and blocking that alert signal from ever reaching the base station?",
+          "zh": "理论上，家庭安全的一个主要问题在于一个给定的系统是否容易被完全封锁。对于有线安全装置来说，令人担心的问题是，一个入室盗贼可能仅仅通过切断正确的电缆就能够关闭你的安全系统。对于无线安全装置来说，你在你家周围安装靠电池供电的传感器以使其对窗户、门、移动装置等进行监控。当这个系统配有防卫装置时，如果它们（靠电池供电的传感器）发现有什么异常，就会向一个基站传输无线警报信号，然后基站就会发出警报。这种方法将消除大多数的“掐线”问题，但是与其相对应的无线干扰，情况是怎样的呢？如果使用正确的设备并调到正确的频率，用什么来阻止盗贼干扰你的安全装置并阻止警报信号到达基站呢？"
+        },
+        {
+          "label": "D",
+          "en": "Jamming concerns are nothing new, and they're not unique to security systems. Any device thafs built to receive a wireless signal at a specific frequency can be overwhelmed by a stronger signal coming in on the same frequency. For comparison, lefs say you wanted to \"jam \" a conversation between two people一all you'd need to do is yell in the listener's ear.",
+          "zh": "干扰问题并不是什么新鲜事，而且它们也不是安全系统所独有的。任何被设定在某个特定频率下接收无线信号的装置都能被来自同一频率更强大的信号击垮。打个比方来说，假设你想“干扰”两个人之间的谈话，你需要做的就是在听者的耳边大声叫喊。要了解的事情。然而，他们需要知道自己正在寻找的是什么系统。如果你家院子里有一个标志说明你使用的是什么设置，那会给他们（盗贼）指明正确的方向，尽管就此而言，我们正在谈论的是一个具有高度针对性、半精密的攻击，而不是类似强行入室盗窃这种构成了大多数盗窃行为的攻击。某些频率比其他频率更容易被找到并获得干扰设备。"
+        },
+        {
+          "label": "E",
+          "en": "Security devices are required to list the frequencies they broadcast on-that means that a potential thief can find what they need to know with minimal Googling. They will, however, need to know what system they're looking for. If you have a sign in your yard declaring what setup you use, thafd point them in the right direction, though at that point, we5re talking about a highly targeted, semi-sophisticated attack, and not the sort of forced-entry attack that makes up the majority of burglaries. It's easier to find and acquire jamming equipment for some frequencies than it is for others.",
+          "zh": ""
+        },
+        {
+          "label": "F",
+          "en": "Wireless security providers will often take steps to help combat the threat of jamming attacks. SimpliSafe, winner of our Editors5 Choice distinction, utilizes a special system thafs capable of separating incidental RF interference from targeted jamming attacks. When the system thinks it's being jammed, ifll notify you via push alert (推送警报ɔ. From there, it's up to you to sound the alarm manually.",
+          "zh": "无线安全供应商通常会采取措施来帮助对抗干扰性攻击的威胁。SimpliSafe是我们的“编辑选择奖”荣誉产品得主，它使用了一个特殊的系统，能够将偶发的射频干扰与有针对性的干扰攻击区分开。当该系统认为自己正在被干扰的时候，就会通过推送警报的方式来通知你。然后将由你来决定是否手动发出警报。"
+        },
+        {
+          "label": "G",
+          "en": "SimpliSafe was singled out in one recent article on jamming, complete with a video showing the entire system being effectively bypassed with handheld jamming equipment. After taking appropriate measure to contain the RF interference to our test lab, we tested the attack out for ourselves, and were able to verify that if is possible with the right equipment. However, we also verified that SimpliSafe5s antijamming system works. It caught us in the act, sent an alert to my smartphone, and also listed our RF interference on the system's event log. The team behind the article and video in question make no mention of the system, or whether or not it detected them.",
+          "zh": "SimpliSafe在最近的一篇有关干扰的文章中被选拔出来，文章附有显示整个系统被手持干扰设备有效规避的视频。在采取适当的措施将射频干扰引入到我们的测试实验室之后，我们为自己测试了这种攻击，而且我们能够验证，利用合适的设备，这种攻击是可能的。［44］然而，我们也验证了SimpliSafe的抗干扰系统是有效的。它把我们抓了个现行，并将警报发送到我的智能手机上，而且还在系统事件日志中列出了我们的射频干扰。我们所谈到的那篇附视频的文章背后的团队并未提到该系统，也未提到该系统是否检测到了它们。"
+        },
+        {
+          "label": "H",
+          "en": "We like the unique nature of that software. It means that a thief likely wouldn't be able to Google how the system works, then figure out a way around it. Even if they could, SimpliSafe claims that its system is always evolving, and that it varies slightly from system to system, which means there wouldn't be a universal magic formula for cracking it. Other systems also seem confident on the subject of jamming. The team at Frontpoint addresses the issue in a blog on its site, citing their own jam protection software and claiming that there aren't any documented cases of a successful jam attack since the company began offering wireless security sensors in the 1980s.",
+          "zh": "我们喜欢这一软件的独特性质。这意味着一个盗贼很可能无法在谷歌上搜索出该系统的运作方式并找出破解它的方法。L41」即使他们可以做到这些，SimpliSafe声称其系统总是会不断发展的，而且每个系统和系统之间也会有细微的差异，这就意味着不会有一个普遍的魔法公式来攻破它。其他系统在（信号）干扰这一问题上似乎也充满了信心。Frontpoint团队在其网站的一篇博客中谈到了这一问题，文章提到了他们自己己的千扰保护软件，并声称自从20世纪80年代该公司开始提供无线安全传感器以来，就没有过任何成功的干扰攻击案件的记录。"
+        },
+        {
+          "label": "I",
+          "en": "Jamming attacks are absolutely possible. As said before, with the right equipment and the right know-how, it's possible to jam any wireless transmission. But how probable is it that someone will successfully jam their way into your home and steal your stuff? • 2016年12月四级真题(第一套)*",
+          "zh": "干扰攻击绝对是可能发生的。正如之前提到的，有了合适的设备和正确的技术，任何无线传输都有可能被干扰。但盗贼有多大几率能成功地进入你家并偷走你的财物呢？"
+        },
+        {
+          "label": "J",
+          "en": "Lefs imagine that you live in a small home with a wireless security setup that offers a functional antijamming system. First, a thief is going to need to target your home, specifically. Then, he's going to need to know the technical details of your system and acquire the specific equipment necessary for jamming your specific setup. Presumably, you keep your doors locked at night and while you're away, so the thief will still need to break in. That means defeating the lock somehow, or breaking a window. He'll need to be jamming you at this point, as a broken window or opened door would normally release the alarm. So, too, would the motion detectors in your home, so the thief will need to continue jamming once he's inside and searching for things to steal. However, he'll need to do so without tripping the anti-jamming system, the details of which he almost certainly does not have access to.",
+          "zh": "让我们设想一下：你住在一个小房子里并安装了抗干扰功能的无线安全装置。首先，盗贼需要锁定你家为其盗窃目标，而且是明确锁定。接下来他需要了解你家里安装的安全系统的技术细节并获取特定的器材，这对于干扰你家里的特定防盗设备来说是必要的。假设你在晚上或者外出的时候会锁门，那么盗贼仍旧需要强行进入。这就意味着要么通过什么方法把锁弄开，要么打破一扇窗户。这个时候他就需要干扰你，因为打破窗户或者撬开门通常会触发警报装置。同样，你家里的移动检测器也会触发警报装置，因此一旦盗贼入室并翻找财物的话，他就需要继续进行干扰。然而，盗贼需要在未断开抗干扰系统电闸的情况下来实施干扰，而对于抗干扰系统的细节他几乎肯定是无法获取的。"
+        },
+        {
+          "label": "K",
+          "en": "At the end of the day, these kinds of systems are primarily designed to protect against the sort of opportunistic smash-and-grab attack that makes up the majority of burglaries. They're also only a single layer in what should ideally be a many-sided approach to securing your home, one that includes common sense things like sound locks and proper exterior lighting at night. No system is impenetrable, and none can promise to eliminate the worst case completely. Every one of them has vulnerabilities that a knowledgeable thief could theoretically exploit. A good system is one that keeps that worst-case setting as improbable as possible while also offering strong protection in the event of a less-extraordinary attack.",
+          "zh": "总之，设计这些类型的系统主要是为了防范随机性的打砸抢攻击，而这类攻击构成了入室盗窃案件的大多数。43」它们（这些系统）仅仅是保障你居住安全的一个方面，理想情况下安全应靠多方面的措施来保障，包括常见的诸如声锁和适当的夜间室外照明。没有什么系统是不可攻破的，而且没有人能保证完全排除最糟糕的情况。每个系统都有自身的漏洞，而从理论上来说高智商的盗贼恰好可以利用这些漏洞（来攻破系统）。一个好的系统既要尽可能不使最坏的情况发生，也要能在不出奇的攻击下提供强大的保护。有了必要的设备和技术，盗贼就有可能进行干扰性攻击。√解析：注意抓住题干中的关键信息make jamming attacks with the necessary equipment and skill。文中论及有了必要的设备和技术，盗贼就可能进行干扰性攻击的内容出现在I段，该段第二句提到，正如之前提到的，有了合适的设备和正确的技术，任何无线传输都有可能被干扰。由此可知，题干是对原文的同义转述。题中It is possible for burglars to make jamming attacks对应原文中的it's possible to jam any wirelesstransmission，而with the necessary equipment and skill对应原文中的with the right equipment and the rightknow-how，故答案为I。干扰一个无线安全系统和干扰一次对话很解析：注意抓住题干中的关键信息Interfering with a wireless security system和similar to interfering with aconversation。文中段落论及干扰一个无线安全系统和干扰一个对话很相似的内容出现在D段，该段前两句提到，干扰问题并不是什么新鲜事，而且它们也不是安全系统所独有的。任何被设定在某个特定频率下接收无线信号的装置都能被来自同一频率更强大的信号击垮。接着最后一句提到，打个比方来说，假设你想“干扰”两个人之间的谈话，你需要做的就是在听者的耳边大声叫喊。由此可见，题干是对D段内容的概括总结，故答案为D。题中is similar to对应原文中的for comparison，而to interfering with a conversation对应原文中的 to “jam\" a conversation between two people。盗贼必须不断地干扰无线安全装置从而避免触发房屋内外的警报器。√解析：注意抓住题干中的关键信息continuously jam the wireless security device to avoid triggering thealarm。文中段落论及盗贼必须不断地干扰无线安全装置从而避免触发房屋内外的警报器的内容出现在J段，该段前半部分主要讲述盗贼在进行干扰之前需要做的事情，接下来倒数第二、三句提到，这个时候他就需要干扰你，因为打破窗户或者撬开门通常会触发警报装置。同样，你家里的移动检测器也会触发警报装置，因此一旦盗贼入室并翻找财物的话，他就需要继续进行干扰。由此可见，题干是对原文的概括总结，故答案为J。题中A burglar has to continuously jam the wireless security device对应原文中的the thief willSimpliSafe提供能够将偶发的射频干扰和有针对性的干扰攻击区分开的装置。√解析：注意抓住题干中的关键信息 SimpliSafe和distinguish incidental radio interference from targetedjamming attacks。文中段落论及SimpliSafe提供能够将偶发的射频干扰和有针对性的干扰攻击区分开的装置的内容出现在F段。该段第二句提到，SimpliSafe是我们的“编辑选择奖”荣誉产品得主，它使用了一个特殊的系统，能够将偶发的射频干扰与有针对性的干扰攻击区分开。由此可见，题干是对原文的同义转述，故答案为F。题中SimpliSafe provides devices对应原文中的SimpliSafe...utilizes a special system，而that are ableto distinguish incidental radio interference from targeted jamming attacks 对应原文中的 that's capable of只有非常少的一部分入室盗窃是通过技术手段实施的。√解析：注意抓住题干中的关键信息burglaries are committed by technical means。文中段落论及极少数入室盗窃是通过技术手段实施的内容出现在B段，该段前两句提到，迄今为止，发生频率最高的一种入室盗窃是单纯的机会主义犯罪行为，通常包括破坏性入室盗窃或者是某种强行性入室盗窃。根据美国联邦调查局所说，像这样的犯罪行为大约占2013年美国所有家庭入室盗窃的三分之二。紧接着第三句提到，剩下的三分之一家庭盗窃当中，大多数是属于由类似一扇窗户忘记关等原因而导致的非强行入室盗窃的非法行为。而这两种入室盗窃行为都没有涉及技术手段。最后一句提到，罪犯使用科技手段来规避安全系统的概率非常小，也就是说只有非常少的一部分入室盗窃是通过技术手段实施的。由此可见，题干是对原文的同义转述，故答案为B，题中Only a very small proportion of burglaries对应原文中的are so small，而bytechnical means对应原文中的using technical means 。要想破解SimpliSafe很难，因为它的系统是不断变化的。√解析：注意抓住题干中的关键信息It is difficult to crack SimpliSafe和its system keeps changing。文中段落谈到因为SimpliSafe的系统不断变化所以很难被破解的内容出现在H段，该段前两句提到，我们喜欢这一软件的独特性质。这意味着一个盗贼很可能无法在谷歌上搜索出该系统的运作方式并找出破解它的方法。接下来第三句提到，即使他们可以做到这些，SimpliSafe声称其系统总是会不断发展的，而且每个系统和系统之间也会有细微的差异，这就意味着不会有一个普遍的魔法公式来攻破它。换句话说，由于SimpliSafe的系统是不断变化的，所以要想破解它很难。由此可见，题干是对原文的同义转述，故答案为H。题中Itisdifficult to crack SimpliSafe对应原文中的there wouldn't be a universal magic formula for cracking it，而itssystem keeps changing对应原文中的its system is always evolving。一旦检测到有什么异常，无线装置将会传输信号以便激活警报器。√解析：注意抓住题干中的关键信息Wireless devices will transmit signals和activate the alarm once somethingWrong is detected。文中段落论及一旦检测到有什么异常，无线装置将会传输信号以便激活警报器的内容出现在C段，该段首句是主题句，表明了本段的主要内容，即理论上，家庭安全的一个主要问题在于一个给定的系统是否容易被完全封锁。接下来开始具体介绍有线和无线装置的情况。第三和第四句提到，对于无线安全装置来说，你在你家周围安装靠电池供电的传感器以使其对窗户、门、移动装置等进行监控。当这个系统配有防卫装置时，如果它们（靠电池供电的传感器）发现有什么异常，就会向一个基站传输无线警报信号，然后基站就会发出警报。由此可见，题干是对原文的同义转述，故答案为C。题中Wirelessdevices对应原文中的a wireless setup, 而transmit signals so as to activate the alarm once something wrong is detected对应原文中的If they detect something wrong..they'll transmit a wireless alert signal to a base station that will除了无线安全系统外，还应该采取不同的措施来防止人们的住所被盗窃。解析：注意抓住题干中的关键信息Different measures should be taken to protect one's home fromburglary。文中段落论及除了无线安全系统外，还应该采取不同的措施来防止人们的住所被盗窃的内容出现在K段，该段第二句提到，它们（这些系统）仅仅是保障你居住安全的一个方面，理想情况下安全应靠多方面的措施来保障，包括常见的诸如声锁和适当的夜间室外照明。由此可见，题干是对原文的同义转述，故答案为K。题中Different measures should be taken to protect one's home from burglary对应原文中的a many-SimpliSafe的装置可以把警报发送到业主的手√解析：注意抓住题干中的关键信息SimpliSafe's device和send a warning to the house owner's cellphone。文中段落论及SimpliSafe的装置可以把警报发送到业主的手机上的内容出现在G段，该段第三和第四句提到，然而，我们也验证了SimpliSafe的抗干扰系统是有效的。它把我们抓了个现行，并将警报发送到我的智能手机上，而且还在系统事件日志中列出了我们的射频干扰。由此可见，题干是对原文的同义转述，故答案为G。题中 SimpliSafe's device对应原文中的 SimpliSafe's anti-jamming system，而 send a warning to the houseowner's cellphone对应原文中的sent an alert to my smartphone。盗贼们通过网络搜索可以很容易就获得一个安全装置的频率。√解析：注意抓住题干中的关键信息a security device's frequency和Internet search。文中段落论及盗贼们通过网络搜索可以很容易就获得一个安全装置的频率的内容出现在E段，该段第一句提到，安全装置需要列出信号播送频率，这意味着一个潜在的盗贼可以通过最小限度的搜索找到他们需要了解的事情。由此可见，题干是对原文的同义转述，故答案为E。题中burglars can easily get a security device's frequency对应原文中的a potential thief can find what they need to know，而by Internet search对应原文中的 with minimal"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "It is possible for burglars to make jamming attacks with the necessary equipment and skill.",
+          "answer": "I",
+          "evidenceQuote": "Jamming attacks are absolutely possible.",
+          "analysis": "",
+          "analysisStructured": {
+            "conclusion": "正确答案为 I。",
+            "locate": "文章 I) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "Interfering with a wireless security system is similar to interfering with a conversation.",
+          "answer": "D",
+          "evidenceQuote": "Jamming concerns are nothing new, and they're not unique to security systems.",
+          "analysis": "",
+          "analysisStructured": {
+            "conclusion": "正确答案为 D。",
+            "locate": "文章 D) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "A burglar has to continuously jam the wireless security device to avoid triggering the alarm, both inside and outside the house.",
+          "answer": "J",
+          "evidenceQuote": "Lefs imagine that you live in a small home with a wireless security setup that offers a functional antijamming system.",
+          "analysis": "",
+          "analysisStructured": {
+            "conclusion": "正确答案为 J。",
+            "locate": "文章 J) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "SimpliSafe provides devices that are able to distinguish incidental radio interference from targeted jamming attacks.",
+          "answer": "F",
+          "evidenceQuote": "SimpliSafe, winner of our Editors5 Choice distinction, utilizes a special system thafs capable of separating incidental RF interference from targeted jamming attacks.",
+          "analysis": "",
+          "analysisStructured": {
+            "conclusion": "正确答案为 F。",
+            "locate": "文章 F) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "Only a very small proportion of burglaries are committed by technical means.",
+          "answer": "B",
+          "evidenceQuote": "The odds of criminal using technical means to bypass a security system are so small that the FBI doesn't even track those statistics.",
+          "analysis": "",
+          "analysisStructured": {
+            "conclusion": "正确答案为 B。",
+            "locate": "文章 B) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "It is difficult to crack SimpliSafe as its system keeps changing.",
+          "answer": "H",
+          "evidenceQuote": "Even if they could, SimpliSafe claims that its system is always evolving, and that it varies slightly from system to system, which means there wouldn't be a universal magic formula for cracking it.",
+          "analysis": "",
+          "analysisStructured": {
+            "conclusion": "正确答案为 H。",
+            "locate": "文章 H) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "Wireless devices will transmit signals so as to activate the alarm once something wrong is detected.",
+          "answer": "C",
+          "evidenceQuote": "If they detect something wrong while the system is armed, they'll transmit a wireless alert signal to a base station that will then raise the alarm.",
+          "analysis": "",
+          "analysisStructured": {
+            "conclusion": "正确答案为 C。",
+            "locate": "文章 C) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "Different measures should be taken to protect one's home from burglary in addition to the wireless security system.",
+          "answer": "K",
+          "evidenceQuote": "At the end of the day, these kinds of systems are primarily designed to protect against the sort of opportunistic smash-and-grab attack that makes up the majority of burglaries.",
+          "analysis": "",
+          "analysisStructured": {
+            "conclusion": "正确答案为 K。",
+            "locate": "文章 K) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "SimpliSafe's device can send a warning to the house owner's cellphone.",
+          "answer": "G",
+          "evidenceQuote": "SimpliSafe was singled out in one recent article on jamming, complete with a video showing the entire system being effectively bypassed with handheld jamming equipment.",
+          "analysis": "",
+          "analysisStructured": {
+            "conclusion": "正确答案为 G。",
+            "locate": "文章 G) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "Burglars can easily get a security device's frequency by Internet search.",
+          "answer": "E",
+          "evidenceQuote": "Security devices are required to list the frequencies they broadcast on-that means that a potential thief can find what they need to know with minimal Googling.",
+          "analysis": "",
+          "analysisStructured": {
+            "conclusion": "正确答案为 E。",
+            "locate": "文章 E) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "As a person who writes about food and drink for a living, I couldn't tell you the first thing about Bill Perry or whether the beers he sells are that great. But I can tell you that I like this guy. Thafs because he plans to ban tipping in favor of paying his servers an actual living wage.",
+            "I hate tipping.",
+            "I hate it because it's an obligation disguised as an option. I hate it for the post-dinner math it requires of me. But mostly, I hate tipping because I believe I would be in a better place if pay decisions regarding employees were simply left up to their employers, as is the custom in virtually every other industry.",
+            "Most of you probably think that you hate tipping, too. Research suggests otherwise. You actually love tipping! You like to feel that you have a voice in how much money your server makes. No matter how the math works out, •2016年12月四级真题(第一套), you persistently view restaurants with voluntary tipping systems as being a better value, which makes it extremely difficult for restaurants and bars to do away with the tipping system.",
+            "One argument that you tend to hear a lot from the pro-tipping crowd seems logical enough: the service is better when waiters depend on tips, presumably because they see a benefit to successfully veiling their contempt for you. Well, if this were true, we would all be slipping a few 100-dollar bills to our doctors on the way out their doors, too. But as it turns out, waiters see only a tiny bump in tips when they do an exceptional job compared to a passable one. Waiters, keen observers of humanity that they are, are catching on to this; in one poll, a full 30% said they didn't believe the job they did had any impact on the tips they received.",
+            "So come on, folks: get on board with ditching the outdated tip system. Pay a little more up-front for your beer or burger. Support Bill Perry5s pub, and any other bar or restaurant that doesn't ask you to do drunken math."
+          ],
+          "paragraphsZh": [
+            "作为一个靠写食物和酒水评论为生的人，我无法告诉你对于比尔·佩里的第一印象，也不能说他那里卖的啤酒是否很棒。但是我可以告诉你，我喜欢这个人。46」因为他打算取消小费，然后给他那里的服务人员发足够生活的工资。",
+            "我讨厌小费。",
+            "我讨厌小费，因为小费明明是必须要付的，却伪装成可以选择的。我讨厌小费，因为它要求我在吃完饭之后还要算算术。但最主要地，我讨厌小费是因为，50」我认为如果给员工多少钱只留给老板决定，就像几乎所有其他行业的做法那样，我的处境会更好些。",
+            "大部分人可能会觉得自己也讨厌小费。但是研究结果表明事实正好相反。［48］你实际上爱给小费！在为自己提供服务的人赚多少钱的问题上，你喜欢拥有发言权。不管算术的结果是怎么样的，你坚持认为有自愿付小费制度的饭店更好，这使得饭店和酒吧想要取消小费制度十分困难。",
+            "从支持小费的人那里经常听到的一个观点似乎很有逻辑：当服务员的收入依靠小费的时候，他们的服务更好，大概是因为他们看到了成功隐藏对你的轻视所带来的好处。那么，如果这是真的，我们在看完医生出门的时候也要给医生塞几张百元大钞了。但事实证明，当服务员非常出色地完成了自己的工作而不是做得仅仅说得过去时，他们得到的小费只比平时多一点点。L49」服务员对人性的观察非常敏锐，他们察觉到这种情况。在一次民意调查中，有30%的服务员称他们认为自己的工作情况对收到多少小费没有任何影响。",
+            "所以，来吧，朋友们：加入淘汰这个过时的小费制度的行列吧。买啤酒或者汉堡的时候提前多付一点。支持比尔·佩里的酒吧，以及所有其他不要求你喝醉了之后还要算算术的饭店和酒吧。"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What can we learn about Bill Perry from the passage?",
+              "options": {
+                "A": "He runs a pub that serves excellent beer.",
+                "B": "He intends to get rid of the tipping practice.",
+                "C": "He gives his staff a considerable sum for tips.",
+                "D": "He lives comfortably without getting any tips."
+              },
+              "answer": "B",
+              "evidencePara": 1,
+              "analysis": "√定位：根据题干关键词Bill Perry可以将答案定位在第一段。关于比尔·佩里，我们能从文章中得知什么？解析：文章第一段对比尔·佩里进行了描述，第三句话指出作者为什么喜欢这个人，因为他打算取消小费，然后给他那里的服务员发足够生活的工资，由此可知本题选B。选项中的intends to get rid of同义替换了原文中的plans to ban。选项C和D的内容文章中没有提及，可以直接排除。选项A比较有迷惑性，从原文第一句我们可以得知比尔·佩里是开酒吧的老板，但是作者明确表示，因为职业身份的缘故，他不能说那里卖的啤酒是否很棒，故应该排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：√定位：根据题干关键词Bill Perry可以将答案定位在第一段。关于比尔·佩里，我们能从文章中得知什么？",
+                "locate": "文章第 1 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What is the main reason why the author hates tipping?",
+              "options": {
+                "A": "It sets a bad example for other industries.",
+                "B": "It adds to the burden of ordinary customers.",
+                "C": "It forces the customer to compensate the waiter.",
+                "D": "It poses a great challenge for customers to do math."
+              },
+              "answer": "C",
+              "evidencePara": 3,
+              "analysis": "√定位：根题干中的关键词the main reason和the author hates tipping可以将答案定位在第三段第三句。解析：文章第三段第三句指出：“但最主要地，我讨厌小费是因为，我认为如果给员工多少钱只留给老板决定，就像几乎所有其他行业的做法那样，我的处境会更好些。”由此可知，作者讨厌小费，实际上是讨厌这种做法，该给员工多少薪酬由老板自己来决定就好了，可是迫于小费的习俗，顾客还得替雇主来对员工进行补偿，使顾客卷入进来，处于尴尬境地，换句话说，作者讨厌小费就是因为小费制度迫使顾客对服务员进行补偿，C选项正是此意，故为答案。作者的话中虽然能够体现出小费几乎是餐饮业所独有的，但不能就此引申出它为其他行业树立了负面榜样，因此A项可排除。作者在陈述自己憎恨小费制度的理由时并未提及“普通顾客”，因此B项可排除。吃完饭要算算术是作者讨厌小费的原因之一，但不是最主要原因，而且原文也没有说算算术是“极大的挑战”，故选项D也可以排除。（注：本道题答案颇有争议：有人认为应该选A或者B，但是我们更倾向于本题选C，因为本题问的是“作者”讨厌小费的原因，而A项是从行业角度来说的，显然这不像是作者讨厌小费的出发点；而B项从某种意义上来说似乎能够解释得通，但是作者在文章结尾处呼吁：“来吧，朋友们：加入淘汰这个过时的小费制度的行列吧。买啤酒或者汉堡的时候提前多付一点。”由此可见，作者并不会认为给小费会增加顾客负担,他只是觉得应该换一种方式，因此B项也应排除。）",
+              "analysisStructured": {
+                "conclusion": "选 C：√定位：根题干中的关键词the main reason和the author hates tipping可以将答案定位在第三段第三句。",
+                "locate": "文章第 3 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 48,
+              "stem": "Why do many people love tipping according to the author?",
+              "options": {
+                "A": "They help improve the quality of the restaurants they dine in.",
+                "B": "They believe waiters deserve such rewards for good service.",
+                "C": "They want to preserve a wonderful tradition of the industry.",
+                "D": "They can have some say in how much their servers earn."
+              },
+              "answer": "D",
+              "evidencePara": 4,
+              "analysis": "√定位：根据题干关键词many people love tipping可以将答案定位在第四段第三句。根据作者的观点，为什么很多人喜欢给小费？的奖励。有一定的发言权。解析：第四段第三句提到，大多数人实际上喜欢给小费。第四句提到，人们喜欢在为自己提供服务的人赚多少钱的问题上拥有发言权。这与选项D的意思一致，故本题选D。选项A、B和C的内容文章中均没有提及，故均排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：√定位：根据题干关键词many people love tipping可以将答案定位在第四段第三句。根据作者的观点，为什么很多人喜欢给小费？",
+                "locate": "文章第 4 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What have some waiters come to realize according to a survey?",
+              "options": {
+                "A": "Service quality has little effect on tip size.",
+                "B": "It is in human nature to try to save on tips.",
+                "C": "Tips make it more difficult to please customers.",
+                "D": "Tips benefit the boss rather than the employees."
+              },
+              "answer": "A",
+              "evidencePara": 5,
+              "analysis": "【定位】：根据题干关键词some waiters come to realize可以将答案定位在第五段最后一句。解析：第五段最后一句指出：“服务员对人性的观察非常敏锐，他们察觉到这种情况。在一次民意调查中，有30%的服务员称他们认为自己的工作情况对收到多少小费没有任何影响。”其中的“他们察觉到这种情况”指的是上一句话所说的，当服务员非常出色地完成了自己的工作而不是做得仅仅说得过去时，他们得到的小费只比平时多一点点。由此可知，有些服务员已经意识到自己的工作是否出色几乎不影响能拿到多少小费，故本题选A。选项B、C和D的内容文章中均没有提及，可以排除。",
+              "analysisStructured": {
+                "conclusion": "正确答案为 A。",
+                "locate": "：根据题干关键词some waiters come to realize可以将答案定位在第五段最后一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What does the author argue for in the passage?",
+              "options": {
+                "A": "Restaurants should calculate the tips for customers.",
+                "B": "Customers should pay more tips to help improve service.",
+                "C": "Waiters deserve better than just relying on tips for a living.",
+                "D": "Waiters should be paid by employers instead of customers."
+              },
+              "answer": "D",
+              "evidencePara": 1,
+              "analysis": "【定位】：这道题不能根据题干在文章中直接定位，因为这是一道没有明确关键词的推断题，问作者支持的观点，需要考生理解全文之后作答。■解析：这篇文章作者很明显地表达了自己对于小费的厌恶，但是由此并不能直接选出答案，我们需要结合选项排查相关信息。作者在第一段表示了对比尔·佩里的做法的认同，佩里决定取消小费，自己给员工付工资。第三段第三句作者再次表示，应该由老板自己决定给员工发多少工资。由此可知，本题应选D。选项A过度推断，作者讨厌小费，但并不仅仅因为要算算术，而且未提到需要饭店帮顾客算小费这一观点。【避错】选项B与原文不符，原文提到，服务质量好坏与小费的多少几乎无关，而且这也不是作者支持的论点，故排除。选项C很明显也不是作者要表达的观点，文章并未提及服务员不应仅仅依靠小费为生的问题，故也排除。",
+              "analysisStructured": {
+                "conclusion": "正确答案为 D。",
+                "locate": "：这道题不能根据题干在文章中直接定位，因为这是一道没有明确关键词的推断题，问作者支持的观点，需要考生理解全文之后作答。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "In the past, falling oil prices have given a boost to the world economy, but recent forecasts for global growth have been toned down, even as oil prices sink lower and lower. Does that mean the link between lower oil prices and growth has weakened?",
+            "Some experts say there are still good reasons to believe cheap oil should heat up the world economy. Consumers have more money in their pockets when they're paying less at the pump. They spend that money on other things, which stimulates the economy.",
+            "The biggest gains go to countries that import most of their oil like China, Japan, and India. But doesn't the extra money in the pockets of those countries5 consumers mean an equal loss in oil-producing countries, cancelling out the gains? Not necessarily, says economic researcher Sara Johnson. uMany oil producers built up huge reserve funds when prices were high, so when prices fall they will draw on their reserves to support government spending and subsidies (未卜贝占)for their consumers",
+            "But not all oil producers have big reserves. In Venezuela, collapsing oil prices have sent its economy into free­ fall.",
+            "Economist Carl Weinberg believes the negative effects of plunging oil prices are overwhelming the positive • 2016年12月四级真题(第一套)* effects of cheaper oil. The implication is a sharp decline in global trade, which has plunged partly because oil-producing nations can't afford to import as much as they used to.",
+            "Sara Johnson acknowledges that the global economic benefit from a fall in oil prices today is likely lower than it was in the past. One reason is that more countries are big oil producers now, so the nations suffering from the prices drop account for a larger share of the global economy.",
+            "Consumers, in the U.S. at least, are acting cautiously with the savings they're getting at the gas pump, as the memory of the recent great recession is still fresh in their mind. And a number of oil-producing countries are trimming their gasoline subsidies and raising taxes, so the net savings for global consumers is not as big as the oil price plunge might suggest."
+          ],
+          "paragraphsZh": [
+            "在过去，石油价格的下跌促使全球经济繁荣发展，但是最近的预测表明，即使石油价格越降越低，全球经济增长速度依然放缓。这是否意味着石油价格下降和经济增长之间的联系已经减弱了？",
+            "一些专家称，仍然有理由相信廉价石油会促使世界经济增长。当消费者支付汽油的钱变少时，他们兜里的钱就变多了。他们会把那些钱花在其他事物上，这样就刺激了经济。",
+            "获益最多的是像中国、日本和印度这样主要靠石油进口的国家。但是，难到这些国家消费者口袋里多余的钱不意味着那些石油生产国数量相当的损失，从而抵消了获利吗？经济研究员萨拉·约翰逊称，并不一定如此，她表示：“53」许多石油生产国在石油价格高时储备了大量资金，所以在石油价格下跌时它会调用储备资金以支持政府开支并补贴消费者。”",
+            "但并不是所有石油生产国都有大量的资金储备。在委内瑞拉，石油价格的大幅下降令其经济一落千丈。",
+            "54」经济学家卡尔·温伯格认为，油价暴跌带来的负面影响远远超过了廉价石油带来的积极影响。这将意味着全球贸易急剧下降，部分原因在于石油生产国不能像以前那样进口那么多商品了。",
+            "萨拉·约翰逊承认，如今全球经济从石油价格下跌中的获益很可能不如从前了。原因之一是，现在有更多的国家加入到石油生产大国的行列，所以受到石油价格下降影响的国家占全球经济的份额更大了。",
+            "L55」消费者，至少是美国消费者，非常谨慎地对待他们从汽油上节省下来的钱，因为不久之前的经济大衰退在他们的脑海中还记忆犹新。并且许多石油生产国正在削减汽油补贴，增加赋税，所以对于全球的消费者而言，净存储额并没有像油价暴跌所暗示的那么多。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What does the author mainly discuss in the passage?",
+              "options": {
+                "A": "The reasons behind the plunge of oil prices.",
+                "B": "Possible ways to stimulate the global economy.",
+                "C": "The impact of cheap oil on global economic growth.",
+                "D": "The effect of falling oil prices on consumer spending."
+              },
+              "answer": "C",
+              "evidencePara": null,
+              "analysis": "",
+              "analysisStructured": {
+                "conclusion": "正确答案为 C。",
+                "locate": "原文定位段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 52,
+              "stem": "Why do some experts believe cheap oil will stimulate the global economy?",
+              "options": {
+                "A": "Manufacturers can produce consumer goods at a much lower cost.",
+                "B": "Lower oil prices have always given a big boost to the global economy.",
+                "C": "Oil prices may rise or fall but economic laws are not subject to change.",
+                "D": "Consumers will spend their savings from cheap oil on other commodities."
+              },
+              "answer": "D",
+              "evidencePara": null,
+              "analysis": "",
+              "analysisStructured": {
+                "conclusion": "正确答案为 D。",
+                "locate": "原文定位段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What happens in many oil-exporting countries when oil prices go down?",
+              "options": {
+                "A": "They suspend import of necessities from overseas.",
+                "B": "They reduce production drastically to boost oil prices.",
+                "C": "They use their money reserves to back up consumption.",
+                "D": "They try to stop their economy from going into free-fall."
+              },
+              "answer": "C",
+              "evidencePara": null,
+              "analysis": "",
+              "analysisStructured": {
+                "conclusion": "正确答案为 C。",
+                "locate": "原文定位段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 54,
+              "stem": "How does Carl Weinberg view the current oil price plunge?",
+              "options": {
+                "A": "It is one that has seen no parallel in economic history.",
+                "B": "Its negative effects more than cancel out its positive effects.",
+                "C": "It still has a chance to give rise to a boom in the global economy.",
+                "D": "Its effects on the global economy go against existing economic laws."
+              },
+              "answer": "B",
+              "evidencePara": null,
+              "analysis": "",
+              "analysisStructured": {
+                "conclusion": "正确答案为 B。",
+                "locate": "原文定位段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 55,
+              "stem": "Why haven't falling oil prices boosted the global economy as they did before?",
+              "options": {
+                "A": "People are not spending all the money they save on gas.",
+                "B": "The global economy is likely to undergo another recession.",
+                "C": "Oil importers account for a larger portion of the global economy.",
+                "D": "People the world over are afraid of a further plunge in oil prices."
+              },
+              "answer": "A",
+              "evidencePara": null,
+              "analysis": "",
+              "analysisStructured": {
+                "conclusion": "正确答案为 A。",
+                "locate": "原文定位段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "在中国文化中，红色通常象征着好运、长寿和幸福。在春节和其他喜庆场合，红色到处可见。人们把现金作为礼物送给家人或亲密朋友时，通常放在红信封里。红色在中国流行的另一个原因是人们把它与中国革命和共产党相联系。然而，红色并不总是代表好运和快乐。因为从前死者的名字常用红色书写，用红墨水书写中国人名被看成是一种冒犯行为。•2016年12月四级真题（第一套）,",
+    "referenceEn": "In Chinese culture, red generally symbolizes good luck, longevity and well-being.1 The color of red can be found everywhere during the Spring Festival and other festive occasions.2 Cash given to family members or close friends as a gift is usually wrapped in a red envelop. Another reason accounting for the popularity of red in China is that people associate it with Chinese revolution and the Communist Party of China.4 Red, however, does not always represent good luck and happiness.5 Since the names of the dead were usually written in red in the past, it is regarded as an offense to write down the name of a Chinese in red ink.6",
+    "keyPhrases": [
+      "幸福 happiness",
+      "在春节和其他喜庆场合 during the Spring Festival and",
+      "喜庆 joyous",
+      "现金通常放在红信封里 cash is usually",
+      "冒犯行为 offense"
+    ],
+    "analysis": "l．在中国文化中，红色通常象征着好运、长寿和幸福：“红色”即red，受汉语思维影响，一般我们会认为“好运、长寿和幸福”分别翻译为good luck，longevity和well-being，当然，“幸福”也可翻译为happiness。2．在春节和其他喜庆场合，红色到处可见：“在春节和其他喜庆场合”翻译为during the Spring Festival and other festive occasions，其中“喜庆”还可翻译为joyous或happy，“场合”即occasions；“到处可见”翻译为can be found everywhere。3．人们把现金作为礼物送给家人或亲密朋友时，通常放在红信封里：翻译这个句子前要先理清一下前后关系，通过分析可知，此处要表达的主要意思是“现金通常放在红信封里”，因此翻译为cash is usually wrapped ina red envelop；“人们把现金作为礼物送给家人或亲密朋友时”可以翻译为过去分词短语，修饰Cash given to family members or close friends as a gift。因是人们把它与中国革命和共产党相联系”，应翻译为Another reason is that people associate it with Chinese revolution and the Communist Party of China，“把.....与·...·相联系”翻译为固定短语associate..with..，应注意“中国革命（Chinese revolution）”和“共产党（Communist Party of China）”的英文表达方式；“红色在中国流行的”充当“另一个原因”的定语，可翻译为分词形式accounting for the popularity of red in China，其中account for为固定表达，意为“构成……·原因，促成，导致…….”。means。6．因为从前死者的名字常用红色书写，用红墨水书写中国人名被看成是一种冒犯行为：此处的“因为”并不表示强烈的因果关系，只是起到补充说明作用，因此宜翻译为since；“从前死者的名字常用红色书是一种冒犯行为”宜翻译为it代替不定式充当形式主语的结构，即it is regarded as...to write down the name of a Chinese..，“冒犯行为”翻译为offense即可。：2016年12月四级真题（第一套）·"
+  }
+}

@@ -1,0 +1,1818 @@
+{
+  "id": "2017-06-set3",
+  "title": "2017年6月英语四级真题（第3套）",
+  "year": 2017,
+  "month": 6,
+  "set": 3,
+  "audioPath": "audio/2017-06-set2.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to write an advertisement on your campus website to sell a computer you used at college. Your advertisement may include its brand, specifications/features, condition and price, and your contact information. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "A Well-maintained Computer on Sale D Do you have the plan to purchase a computer in this new semester? If the answer is yes, then I have good news for you! Here is a computer available which will meet all of your needs. ② This is a second-hand computer. Although it was bought a year ago, it is still in good condition. ③ I assure you that you will be fascinated by the brand of my computer, Apple. @ All software and hardware of this computer function smoothly and quickly. What's more, it is the latest design released by Apple Inc. The storage space is big enough for you to complete any assignments, including editing and drawing. The computer @ may also be suitable for business use since it is light and convenient to carry. @ If you are in need of a computer, this could be the best choice for you! Right now, I could offer a 20% discount to you. @ I guarantee that it would be the cheapest computer in such condition you have ever bought. Please contact me at the number 1234886.",
+    "sampleTranslation": "出售维护良好的电脑",
+    "scoringPoints": [
+      "虽然这是一篇四级考试中比较罕见的广告,但此次话题sell a computer（卖电脑）是考生日常生活中非常熟",
+      "悉的，因此写起来并不难。写作的重点应是介绍电脑的品牌、基本配置和性能等，以此激发同学们的购买欲。这",
+      "里要注意用词的选择，避开那些专业难懂的电脑术语，用已掌握并能熟练应用的词汇将意思表达清楚。",
+      "写作提纲",
+      "一、开门见山：出售电脑（a computer，available）",
+      "rl．电脑整体情况、品牌（second-hand，in good condition，fascinated by the brand)"
+    ],
+    "usefulExpressions": [
+      "available 可用的,可购得的",
+      "in good condition 状况良好",
+      "fascinate 吸弓引",
+      "release 发布",
+      "convenient 方便的",
+      "discount 折扣",
+      "for sale 待售",
+      "requirement 要求",
+      "delicate 精致的",
+      "exquisite 精美的"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and questions will be spoken only once. After you hear questions, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              174.1
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Automakers and tech companies are working hard to offer the first true self-driving car. But 75% of drivers say they wouldn't feel safe in such a vehicle. Still, 60% of drivers would like to get some kind of self-driving feature, such as automatic braking or self-parking, the next time they buy a new car. The attitudes are published in a new AAA survey of 1,800 drivers.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Advocates of self-driving cars argue they would be safer than in cars driven by humans because they wouldn't get distracted or drive when tired.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "But those surveyed by AAA say they trust their own driving skills. Many feel the technology is too new and unproven. John Nielsen, AAA's managing director of automotive engineering and repair, said tests suggest drivers may be overestimating their own abilities. He also believes they will be more likely to trust self-driving cars as they become more familiar with features such as automatic braking or parking. He estimated that the \" comfort level\" will increase considerably in five to ten years. Questions l and 2 are based on the news report you have just heard.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What is the finding of the AAA survey?",
+                "options": {
+                  "A": "The majority of drivers prefer to drive and park themselves.",
+                  "B": "Human drivers become easily distracted or tired while driving.",
+                  "C": "Most drivers feel uncertain about the safety of self-driving cars.",
+                  "D": "Most drivers have test driven cars with automatic braking features."
+                },
+                "answer": "C",
+                "analysis": "驾驶汽车里会感觉不安全，但是有60%的驾驶员表示在下次购买新汽车的时候想要一些自动驾驶的功能,比如自动刹车和自动停车。因此 答案为C）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：驾驶汽车里会感觉不安全，但是有60%的驾驶员表示在下次购买新汽车的时候想要一些自动驾驶的功能,比如自动刹车和自动停车。因此 答案为C）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What does John Nielsen say about self-driving cars?",
+                "options": {
+                  "A": "Their drivers would feel safe after getting used to the automatic devices.",
+                  "B": "They would be unpopular with drivers who only trust their own skills.",
+                  "C": "Their increased comfort levels have boosted their sales.",
+                  "D": "They are not actually as safe as automakers advertise."
+                },
+                "answer": "A",
+                "analysis": "新闻结尾提到,约翰·尼尔森说,测试表明,驾驶员可能高估了他们自己的驾驶能力，他还认案为A）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻结尾提到,约翰·尼尔森说,测试表明,驾驶员可能高估了他们自己的驾驶能力，他还认案为A）。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              174.1,
+              300.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "One dog has been killed and multiple dogs have been injured by a snowmobile driver in what appears to be an intentional attack on competitors in the Iditarod Race in Alaska.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Aliy Zirkle was the first to report an attack.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "A snowmobile driver had repeatedly attempted to harm her and her team, and one of Zirkle's dogs had received a non-life-threatening injury.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Zirkle reported the attack when she arrived in Nulato, Alaska, in the early hours of the morning. Then Jeff King, a four-time champion, reported a similar attack.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  4
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "His team was hit by a snowmobile driver, injuring several dogs and killing a 3-year-old male dog. Reporter Zachariah Hughes says that neither King nor Zirkle was injured.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Although this incident very much alters the race of the two participants competing for a win, both are going to continue on their way toward the finishing line.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Alaska State Troopers released a statement saying they've arrested Arnold Demoski, 26. He faces trial on several charges.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What is the news report mainly about?",
+                "options": {
+                  "A": "Thefts of snowmobile dogs in Alaska.",
+                  "B": "A series of injuries to snowmobile drivers.",
+                  "C": "Attacks on some Iditarod Race competitors.",
+                  "D": "A serious accident in the Alaska sports event."
+                },
+                "answer": "C",
+                "analysis": "新闻开头提到,在阿拉斯加一次似乎针对艾迪塔罗德雪撬比赛选手的故意袭击事件中，一条狗被一名摩托雪撬手杀死，多条狗受伤。接下来,新闻对此次袭击事件进行了详细讲述。因此 答案为C）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻开头提到,在阿拉斯加一次似乎针对艾迪塔罗德雪撬比赛选手的故意袭击事件中，一条狗被一名摩托雪撬手杀死，多条狗受伤。接下来,新闻对此次袭击事件进行了详细讲述。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What do we learn about Jeff King?",
+                "options": {
+                  "A": "He stayed behind to look after his injured dogs.",
+                  "B": "He has won the Alaska Iditarod Race four times.",
+                  "C": "He received a minor injury in the Iditarod Race.",
+                  "D": "He has quit the competition in Alaska for good."
+                },
+                "answer": "B",
+                "analysis": "新闻中提到,获得过四次冠军的杰夫·金报告说遭遇了相似的袭击。由此可知,杰夫·金获得了四次阿拉斯加艾迪塔罗德雪撬比赛的冠军,故 答案为B）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻中提到,获得过四次冠军的杰夫·金报告说遭遇了相似的袭击。由此可知,杰夫·金获得了四次阿拉斯加艾迪塔罗德雪撬比赛的冠军,故 答案为B）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              300.3,
+              445.4
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A tour boat turned over off the coast of Nicaragua, killing at least 13 people and leaving more passengers missing, official said. The boat was carrying 32 people-25 Costa Ricans, four Americans and three Nicaraguans. The 13 dead were all Costa Rican, the Foreign Ministry said.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The boat, traveling between Nicaragua's Big Corn Island and Little Corn Island, turned over Saturday near the larger island.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Some passengers remain missing, the Costa Rican Foreign Ministry said, but did not specify how many. A local radio said an unspecified number of people were rescued, including the tour boat's owner, Hilario Blandon. Nicaraguan naval authorities had banned sea travel in the area because of bad weather and strong winds, but the tour boat proceeded anyway. Blandon, the boat's owner, has been arrested by Nicaraguan authorities, the state-run news agency said. Both he and a crew member are being investigated for unintentional murder and exposing people to danger, according to police.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What happened to the tour boat sailing off the Nicaraguan coast?",
+                "options": {
+                  "A": "It sank into the sea due to overloading.",
+                  "B": "It ran into Nicaragua's Big Corn Island.",
+                  "C": "It disappeared between two large islands.",
+                  "D": "It turned over because of strong winds."
+                },
+                "answer": "D",
+                "analysis": ")新闻开头提到,在离尼加拉瓜海岸不远处，一艘观光船翻了。接下来新闻又提到,由于恶劣的天气和大风，尼加拉瓜海军当局已经禁止在这片海域进行海上旅行，但这艘观光船对此置若周闻。由此可知,观光船翻船是大风导致的,故 答案为D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：)新闻开头提到,在离尼加拉瓜海岸不远处，一艘观光船翻了。接下来新闻又提到,由于恶劣的天气和大风，尼加拉瓜海军当局已经禁止在这片海域进行海上旅行，但这艘观光船对此置若周闻。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "How many people was the boat carrying?",
+                "options": {
+                  "A": "13.",
+                  "B": "25.",
+                  "C": "30.",
+                  "D": "32."
+                },
+                "answer": "D",
+                "analysis": "）新闻中提到,这艘观光船当时载客32名。因此 答案为D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：）新闻中提到,这艘观光船当时载客32名。因此 答案为D）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What do we know about the owner of the boat?",
+                "options": {
+                  "A": "He has helped with the rescue effort.",
+                  "B": "He is being investigated by the police.",
+                  "C": "He was drowned with the passengers.",
+                  "D": "He is among those people missing."
+                },
+                "answer": "B",
+                "analysis": "新闻结尾提到,船主布兰登已被尼加拉瓜当局逮捕,并将接受审讯。因此 答案为B）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻结尾提到,船主布兰登已被尼加拉瓜当局逮捕,并将接受审讯。因此 答案为B）。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              445.4,
+              676.8
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Hi, Susan, you're looking very smart today.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "I always look smart, James. Actually, I'm on my way to a job interview.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "What job? Oh, you mean, for the summer holidays?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Yeah. There's only two weeks to go. I've got a second interview with that big foreign accountancy firm in the city center. You know the one.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "That's fantastic.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "The work is just helping out with data input, you know, but the pay isn't too bad. It might suit you too. I know they have at least two temporary positions available. And I don't think they have anyone else yet.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Hmm.. If they take you on, tell them you know a friend who'd be really good too. (1o) I really need the money and the experience would look good on my resume. Maybe we'll be working together. The dream team.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "OK. We'll do. If the boss likes me, I'll mention it. It'll be good to have someone around who I know. I'll phone you afterwards. But perhaps you should put in an application anyway.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Thanks, Susan. That's great. Listen, do you want a lift to the city? I have my dad's car today, and nothing else to do this morning.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Sure. Thanks, James.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Let's go then. The car's over there.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "By the way, how's your knowledge of accountancy? The interviewer may ask you about it.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "No problem. I think I can survive. I might just have to review a few accountancy terms. Maybe you can give me a practice interview first.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Of course. Let's go then. Don't want to be late.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "Where will Susan probably get a job?",
+                "options": {
+                  "A": "At a shopping centre.",
+                  "B": "At a community college.",
+                  "C": "At an accountancy firm.",
+                  "D": "At an IT company."
+                },
+                "answer": "C",
+                "analysis": "对话中女士提到,她在市中心一家大型外资会计公司得到了第二次面试的机会。由此可推断，女士可能会在这家会计公司得到一份工作,故 答案为C）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话中女士提到,她在市中心一家大型外资会计公司得到了第二次面试的机会。由此可推断，女士可能会在这家会计公司得到一份工作,故 答案为C）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "What will Susan's future job involve?",
+                "options": {
+                  "A": "Helping out with data input.",
+                  "B": "Arranging interviews.",
+                  "C": "Sorting application forms.",
+                  "D": "Making phone calls."
+                },
+                "answer": "A",
+                "analysis": "对话中女士提到,她将要得到的这份工作只是帮忙输人数据。因此 答案为A）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话中女士提到,她将要得到的这份工作只是帮忙输人数据。因此 答案为A）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "Why does James want the job in that company?",
+                "options": {
+                  "A": "He enjoys using computers.",
+                  "B": "He needs the money badly.",
+                  "C": "He wants to work in the city centre.",
+                  "D": "He has relevant working experience."
+                },
+                "answer": "B",
+                "analysis": "对话中男士提到,他也想要女士提到的这份工作,是因为他很需要钱，,而且这个工作经验会给他的简历增色添彩。因此 答案为B）。ll. What does James say he will have to do to prepare for the interview?D)。详解对话结尾,当女士问及男士在会计方面的知识时，男士说他没问题，只需要复习一些会计术语。因此 答案为D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：对话中男士提到,他也想要女士提到的这份工作,是因为他很需要钱，,而且这个工作经验会给他的简历增色添彩。因此 答案为B）。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "",
+                "options": {
+                  "A": "Purchase some business suits.",
+                  "B": "Learn some computer language.",
+                  "C": "Improve his programming skills.",
+                  "D": "Review some accountancy terms."
+                },
+                "answer": "",
+                "analysis": "",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "正确答案为 。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              676.8,
+              886.2
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "There's new data out today that confirms that many Americans are not good at math, and when it comes to everyday technology skills, we are dead last when compared to other developed countries. Here's Gabrielle Emanuel of National Public Radio.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Let's start with the bad news that Americans are terrible at technology skills, using email, naming a file on a computer, using a link on a webpage, or just texting someone.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "No country scored below the U. S.?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Only one country. Poland performed as poorly as we did. Who came out the first? Japan did the best and then Finland. If you look at data about reading and math, you'll notice something interesting. Younger adults who went to college or graduate school were doing pretty well. In literacy, they were actually doing better than their peers in other countries.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13,
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "So that's a bit of good news.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "But when you look at Americans who have a high school diploma, they look a lot like other countries' high school dropouts. We have a lot of work to do. That is especially true when it comes to math. You go to the store and there's a sale. Buy one, get the second one half off. You decide to buy two. How much do you pay?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "You mean high school graduates can't do this task in general?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "You're right. What does that tell us about our education system? Well, it tells us that we need to think about the preparedness of our students as they are leaving high school.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Right. And schools, employers, in fact we all need to do something about it. Thank you, Gabrielle.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "What does the man say about Americans?",
+                "options": {
+                  "A": "They are keen on high technology.",
+                  "B": "They are poor at technology skills.",
+                  "C": "They often listen to National Public Radio.",
+                  "D": "They feel superior in science and technology."
+                },
+                "answer": "B",
+                "analysis": "对话中男士提到,美国人对科技技能的掌握非常糟糕,他们不擅长使用电子邮件,不擅长命名电脑上的文件夹，不擅长使用网页上的链接，甚至不擅长给他人发短信。因此 答案为B）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：对话中男士提到,美国人对科技技能的掌握非常糟糕,他们不擅长使用电子邮件,不擅长命名电脑上的文件夹，不擅长使用网页上的链接，甚至不擅长给他人发短信。因此 答案为B）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "Who performed the best in technology skills according to the man?",
+                "options": {
+                  "A": "Japanese.",
+                  "B": "Germans.",
+                  "C": "Poles.",
+                  "D": "Americans."
+                },
+                "answer": "A",
+                "analysis": "）对话中男士提到,对科技技能掌握最好的是日本,芬兰次之。因此 答案为A）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：）对话中男士提到,对科技技能掌握最好的是日本,芬兰次之。因此 答案为A）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "In what aspect did American college students perform well?",
+                "options": {
+                  "A": "Emailing.",
+                  "B": "Texting.",
+                  "C": "Science.",
+                  "D": "Literacy."
+                },
+                "answer": "D",
+                "analysis": "对话中男士提到,在读写能力方面,美国大学生实际上比其他国家的同龄人更优秀。因此 答案为D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：对话中男士提到,在读写能力方面,美国大学生实际上比其他国家的同龄人更优秀。因此 答案为D）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What do we learn from the conversation about American high school education?",
+                "options": {
+                  "A": "It is undergoing a drastic reform.",
+                  "B": "It lays emphasis on creative thinking.",
+                  "C": "It has much room for improvement.",
+                  "D": "It prioritizes training of practical skills."
+                },
+                "answer": "C",
+                "analysis": "对话中男士说：“美国拥有高中学历的人看起来很像其他国家高中毂学的人,因此我们有许多工作要做”。由此可知,美国的高中教育有很大的提升空间，故 答案为C）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话中男士说：“美国拥有高中学历的人看起来很像其他国家高中毂学的人,因此我们有许多工作要做”。由此可知,美国的高中教育有很大的提升空间，故 答案为C）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              886.2,
+              1099.7
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Wild carrots probably evolved with the other flowering plants about 360 million years ago. Like apples, carrots are native to Central Asia. That's why horses, which also come from Central Asia, like both apples and carrots so much. With wild carrots, the roots are white, small and skinny, so you'd have to pick a lot of wild carrots to get enough to eat. Doctors used carrot seeds and roots as medicine, on the theory that foods that taste bad must be good for you.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Around 8o0 AD, people in Central Asia managed to develop a new kind of carrota purple carrotthat attracted more interest from international traders. Then, in the late 1500s, food scientists in the Netherlands cultivated large, straight, sweet, red carrots like the ones we eat today. But people still mostly fed carrots to horses, donkeys and pigs, and didn't eat them themselves. In the 1600s, people in China used carrots as medicine, but they also ate carrots boiled in soup. The red color was popular for Chinese New Year celebrations. But carrots got their biggest boost during the two world wars, when food shortages forced people to eat them, and governments told everyone how healthy carrots were. Today, cooler countries grow most of the world's carrots. Machines do most of the planting and picking, and carrots are easy to store and ship, so they are cheap almost everywhere.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  17,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What do we learn from the talk about wild carrots?",
+                "options": {
+                  "A": "They have small roots.",
+                  "B": "They grow white flowers.",
+                  "C": "They taste like apples.",
+                  "D": "They come from Central Africa."
+                },
+                "answer": "A",
+                "analysis": "短文中提到,野生胡萝卜的根是白色的,又小又细。因此 答案为A）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文中提到,野生胡萝卜的根是白色的,又小又细。因此 答案为A）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What does the speaker say about carrots in the late 1500s?",
+                "options": {
+                  "A": "They turned from white to purple in color.",
+                  "B": "They became popular on the world market.",
+                  "C": "They became an important food for humans.",
+                  "D": "They began to look like modern-day carrots."
+                },
+                "answer": "D",
+                "analysis": "们今天所吃的胡萝卜相似。因此 答案为D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：们今天所吃的胡萝卜相似。因此 答案为D）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "Why did people turn to carrots for food during the two world wars?",
+                "options": {
+                  "A": "They were found quite nutritious.",
+                  "B": "There were serious food shortages.",
+                  "C": "People discovered their medicinal value.",
+                  "D": "Farm machines helped lower their prices."
+                },
+                "answer": "B",
+                "analysis": "短文中提到,两次世界大战期间,食物匮乏迫使人们食用胡萝卜,政府告诉人们胡萝卜如何有益健康,胡萝下数量得到了最大的增长。由此可知，两次世界大战期间的食物匮乏使得人们转向食用胡萝卜下,答案为B）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文中提到,两次世界大战期间,食物匮乏迫使人们食用胡萝卜,政府告诉人们胡萝卜如何有益健康,胡萝下数量得到了最大的增长。由此可知，两次世界大战期间的食物匮乏使得人们转向食用胡萝卜下,答案为B）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1099.7,
+              1271.9
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Katherine loved Facebook. With Facebook, she could stay connected with her family no matter how far away they were. She could see their photos and read their status updates. With Facebook, she could keep her relatives up-to-date on what she was doing. Another thing Katherine loved about Facebook was that she didn't have to think about time zones when updating family. Whenever she called her parents or other relatives, she always had to think about the time difference so that she wouldn't wake someone up or call when she knew they were at church. Facebook was so convenient.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "When Katherine joined Facebook, some of her classmates at high school started to add her as a friend. At first, this didn't bother her. She loved learning about the success of people she knew when she was just a teenager. She loved finding out people were getting married, having babies, and traveling. Soon, however, Katherine found herself comparing herself with the people she was reading about on Facebook. It began to make her feel bad that some people seemed to be doing so much better than she was. She was also spending a lot of time on Facebook. It took a lot of time and energy to keep up with everyone's status updates.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  20,
+                  21
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Katherine started to think. She looked at the list of over 500 friends she had on Facebook and realized some of them were not really friends at all.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What was one particular convenience Katherine loved about Facebook?",
+                "options": {
+                  "A": "She could update her family any time she liked.",
+                  "B": "She could call up her family whenever she liked",
+                  "C": "She could locate her friends wherever they were.",
+                  "D": "She could download as many pictures as she liked."
+                },
+                "answer": "A",
+                "analysis": "（详解）短文开头提到,凯瑟琳喜欢Facebook的另一方面是当她向家人提供自己的最新动态时不需要考虑时区。因此 答案为A）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：（详解）短文开头提到,凯瑟琳喜欢Facebook的另一方面是当她向家人提供自己的最新动态时不需要考虑时区。因此 答案为A）。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "How did Katherine feel when her classmates added her as a Facebook friend?",
+                "options": {
+                  "A": "She liked to inform her friends about her success.",
+                  "B": "She enjoyed reading her friends' status updates.",
+                  "C": "She felt quite popular among them.",
+                  "D": "She felt she was a teenager again."
+                },
+                "answer": "B",
+                "analysis": "短文中提到,凯瑟琳开始使用 Facebook时,她的一些高中同学就加她为好友。她喜欢了解青少年时期认识的人所取得的成功，喜欢得知他们结婚、生子和旅行的情况。由此可知,凯瑟琳喜欢看朋友们更新动态，故 答案为B）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文中提到,凯瑟琳开始使用 Facebook时,她的一些高中同学就加她为好友。她喜欢了解青少年时期认识的人所取得的成功，喜欢得知他们结婚、生子和旅行的情况。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What made Katherine feel bad about herself later on?",
+                "options": {
+                  "A": "She could barely respond to all her 500 Facebook friends.",
+                  "B": "She spent more time updating her friends than her family.",
+                  "C": "She could barely balance Facebook updates and her work.",
+                  "D": "She didn't seem to be doing as well as her Facebook friends."
+                },
+                "answer": "D",
+                "analysis": "短文中提到,很快凯瑟琳就发现自己会拿自己与在Facebook上看到的人进行比较，当Facebook上有人看起来比自己过得好太多的时候,她会感觉自己很糟糕。因此 答案为D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文中提到,很快凯瑟琳就发现自己会拿自己与在Facebook上看到的人进行比较，当Facebook上有人看起来比自己过得好太多的时候,她会感觉自己很糟糕。因此 答案为D）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1271.9,
+              1480.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Do you know where a mule comes from? It is the child of a donkey and a horse. Mules have strong muscles like horses, but they eat less, can work longer, and are gentler, like donkeys. George Washington was the first person in the United States to own mules. He had heard that mules made good farm animals and he contacted the U. S. ambassador in Spain to ask about them. In 1785, King Charles Il of Spain sent Washington a male donkey as a gift. That male donkey became the father of the mule industry in the U. S.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Every April, Maury County holds a Mule Day celebration. Held in Columbia, Tennessee, Mule Day had its to market every April to show, buy, and trade. This was an important business before the days of tractors, when many families made a living from farming and mules were used as work animals. Eventually, tractors began to replace mules, making them less in demand.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  25
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "A parade was added to Mule Day in 1934 to attract more people. Over the years other activities have been added, and today more than 200,000 people show up each year to watch and participate. If you visit during Mule Day celebrations, you might see mule-driving contests, square dances, horse shows or even tree-cutting competitions.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What does the speaker say about mules?",
+                "options": {
+                  "A": "They have strong muscles.",
+                  "B": "They live a longer life than horses.",
+                  "C": "They eat much less in winter.",
+                  "D": "They can work longer than donkeys."
+                },
+                "answer": "A",
+                "analysis": "而且像驴一样，比马更加温和。因此 答案为A）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：而且像驴一样，比马更加温和。因此 答案为A）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What do we learn about the donkey which is said to be the father of the U. S. mule industry?",
+                "options": {
+                  "A": "It was a pet of a Spanish king.",
+                  "B": "It was bought by George Washington.",
+                  "C": "It was brought over from Spain.",
+                  "D": "It was donated by a U.S. Ambassador."
+                },
+                "answer": "C",
+                "analysis": "短文中提到,1785年西班牙国王查尔斯三世送给了华盛顿一头公驴作为礼物,这头公驴成了美国的骤界之父。因此 答案为C）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文中提到,1785年西班牙国王查尔斯三世送给了华盛顿一头公驴作为礼物,这头公驴成了美国的骤界之父。因此 答案为C）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "What did farmers usually do on Mule Day in the 1840s?",
+                "options": {
+                  "A": "They met and exchanged ideas on animal breeding.",
+                  "B": "They participated in a mule-driving competition.",
+                  "C": "They showed and traded animals in the market.",
+                  "D": "They fed mules with the best food they could find."
+                },
+                "answer": "C",
+                "analysis": "短文中提到,19世纪40年代,每年四月骤子节时,农民和农畜饲养员会将他们的牲畜带到市场上展出、购买和交易。因此 答案为C）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文中提到,19世纪40年代,每年四月骤子节时,农民和农畜饲养员会将他们的牲畜带到市场上展出、购买和交易。因此 答案为C）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What made mules less in demand in America?",
+                "options": {
+                  "A": "The wider use of horses.",
+                  "B": "The arrival of tractors.",
+                  "C": "A shrinking animal trade.",
+                  "D": "A growing donkey population."
+                },
+                "answer": "B",
+                "analysis": "）短文中提到,最后拖拉机开始替代骤子,这让骤子的需求量变少了。因此 答案为B）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：）短文中提到,最后拖拉机开始替代骤子,这让骤子的需求量变少了。因此 答案为B）。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices, Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "America's Internet is fester than ever before, but people still complain about their Internet being too slow.\n\nNew York's Attorney General's office {{26}} an investigation in the fall into whether or not Verizon, Cablevision and Time Warner are delivering broadband that's as fast as the providers {{27}} it is. Earlier this month, the office asked for the public's help to measure their speed results, saying consumers {{28}} to get the speeds they were promised. \"Too many of us may be paying for one thing, and getting another，\" the Attorney General said.\n\nIf the investigation uncovers anything, it wouldn't be the first time a telecom provider got into {{29}} over the broadband speeds it promised and delivered customers. Back in June, the Federal Communications Commission fined AT& T $100 million over {{30}} that the carrier secretly reduced wireless speeds after customers consumed a certain amount of {{31}}.\n\nEven when they stay on the right side of the law, Internet providers arouse customers' anger over bandwidth speed and cost. Just this week, an investigation found that media and telecom giant Comcast is\n\nthe most {{32}} provider. Over 10 months, Comcast received nearly 12,000 customer complaints, many {{33}} to its monthly data cap and overage (超过额度的）charges.\n\nSome Americans are getting so {{34}} with Internet providers they're just giving up. A recent\n\nstudy found that the number of Americans with high-speed Internet at home today {{35}} fell during the last two years, and 15% of people now consider themselves to be \"cord-cutters.\"",
+      "passageZh": "美国的网络比以往任何时候都要快，但是人们仍然抱怨网速太慢了。\n\n纽约总检察长办公室于秋天发起了一项调查，以查明威瑞森公司、有线电视公司和时代华纳公司提供的宽带速度与其声称的是否一致。本月早些时候，总检察长办公室呼吁公众帮助测试网速，称消费者理应享受到服务商承诺的网速。“我们中的太多人付的钱和买到的产品完全是两码事，”总检察长说道。\n\n如果该调查有所发现的话，这也不会是电信服务商第一次因为其承诺的宽带速度和实际提供给顾客的网速不一致而陷入麻烦中。在6月份，联邦通讯委员会对美国电话电报公司处以1亿美元的罚款，指控该公司在顾客使用一定数量的数据后私自降低无线网速。\n\n即使网络服务商没有犯法，也会因为带宽速度和收费激起消费者的怒气。就在本周，一项调查发现，媒体和投诉，很多都与其每月数据限额和超额收费有关。\n\n有些美国人对网络服务商感到十分失望，他们直接放弃了。一项最近的研究表明，在过去两年里，家中有高速网络的美国人的数量实际上下降了，并且15%的人现在认为自己是“剪线族”。名词：A）accusations 指控,控告；C）claim 宣称,要求；F）data 数据；L）times 时代；M）trouble 麻烦,烦恼\n\n得；H）frustrated 使沮丧；I）hated 憎恨；J）launched 发起，发射；K）relating 与·有关，讲述;M）trouble使烦恼，扰乱；O）worried担心，焦虑形容词：H）frustrated 失望的，,噢丧的；I）hated 令人憎恨的；O）worried 担忧的副词：B）actually 实际上；N）usually 通常",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "accusations",
+          "pos": "",
+          "meaning": ""
+        },
+        {
+          "letter": "B",
+          "word": "actually",
+          "pos": "adv.",
+          "meaning": "实际上；事实上"
+        },
+        {
+          "letter": "C",
+          "word": "claim",
+          "pos": "n.",
+          "meaning": "(根据权利提出)要求,要求权,主张,要求而得到的东西；vt. (根据权利)要求,认领,声称,主张,需要"
+        },
+        {
+          "letter": "D",
+          "word": "communicating",
+          "pos": "v.",
+          "meaning": "通讯，传达；相通；交流；感染；vt. 传达；感染；显露"
+        },
+        {
+          "letter": "E",
+          "word": "complain",
+          "pos": "v.",
+          "meaning": "投诉；发牢骚；诉说；vt. 抱怨；控诉"
+        },
+        {
+          "letter": "F",
+          "word": "data",
+          "pos": "n.",
+          "meaning": "数据（datum 的复数）；资料；n. （Data）（日）驮太（姓）"
+        },
+        {
+          "letter": "G",
+          "word": "deserved",
+          "pos": "v.",
+          "meaning": "应受，应得；vt. 应受，应得"
+        },
+        {
+          "letter": "H",
+          "word": "frustrated",
+          "pos": "v.",
+          "meaning": "挫败；阻挠；使感到灰心；vi. 失败；受挫；adj. 挫败的；无益的"
+        },
+        {
+          "letter": "I",
+          "word": "hated",
+          "pos": "n.",
+          "meaning": "帽子；vt. 给……戴上帽子；vi. 供应帽子；制造帽子"
+        },
+        {
+          "letter": "J",
+          "word": "launched",
+          "pos": "v.",
+          "meaning": "发射（导弹、火箭等）；发起，发动；使……下水；开始；起飞；n. 发射；发行，投放市场；下水；汽艇"
+        },
+        {
+          "letter": "K",
+          "word": "relating",
+          "pos": "v.",
+          "meaning": "叙述；使…有联系；vi. 涉及；认同；符合；与…有某种联系"
+        },
+        {
+          "letter": "L",
+          "word": "times",
+          "pos": "n.",
+          "meaning": "时间；时代；次数；节拍；倍数；vt. 计时；测定…的时间；安排…的速度；adj. 定时的；定期的；分期的"
+        },
+        {
+          "letter": "M",
+          "word": "trouble",
+          "pos": "n.",
+          "meaning": "麻烦；烦恼；故障；动乱；vt. 麻烦；使烦恼；折磨；vi. 费心，烦恼"
+        },
+        {
+          "letter": "N",
+          "word": "usually",
+          "pos": "adv.",
+          "meaning": "通常，经常"
+        },
+        {
+          "letter": "O",
+          "word": "worried",
+          "pos": "v.",
+          "meaning": "（使）担心,（使）发愁；骚扰，烦扰；撕咬（动物）；n. 担心；让人发愁的事（或人）"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "J",
+          "analysis": "J) launched。( 详解动词辨析题。空格位于主语之后名词 an investigation 之前,应填入动词作谓语。本句意为：纽约总检察长办公室于秋天一项调查。由此推断,空格处填含有“开展”含义的动词，2017. 6／7（第3 套）故本题 答案为J）。分析句子成分可知，空格处作谓语动词，故排除动词的现在分词形式。如果空格处动词用一般现在时的话，主语是office，因此排除动词原形。剩下的备选动词中，G）deserved、H）frustrated、I）hated和O）worried都不能与investigation搭配，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 J (launched · v. 发射（导弹、火箭等）；发起，发动；使……下水；开始；起飞；n. 发射；发行，投放市场；下水；汽艇)：J) launched。( 详解动词辨析题。",
+            "locate": "第 26 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词原形/谓语]（从句缺真正能做谓语的动词，不能填 -ing）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "C",
+          "analysis": "C）claim。详解动词辨析题。空格位于从句it is之前,应填入动词。本句意为：威瑞森公司、有线电视公司和时代华纳公司提供的网速是否与他们的一样快。由本段最后一句可知,许多消费者花的钱和买到的东西并不一致，所以这些网络服务商真实提供的网速与他们所说的可能不一致，故本题 答案为C）。空格后的从句用的是一般现在时，且前面的providers是复数形式，所以空格处应填入动词原形。备选动词原形中E）complain和M）trouble 均与句意不符，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 C (claim · n. (根据权利提出)要求,要求权,主张,要求而得到的东西；vt. (根据权利)要求,认领,声称,主张,需要)：C）claim。详解动词辨析题。",
+            "locate": "第 27 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 claim）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "G",
+          "analysis": "G）deserved。详解）动词辨析题。空格所在部分是 saying 的宾语从句,而且空格位于主语 consumers之后,应填入动词。由本句中 asked 和were promised 可推断,空格处应填入动词的过去式。本句意为：本月早些时候，总检察长办公室呼吁公众帮助测试网速，说消费者享受到服务商承诺的网速。由本段大意可知，纽约总检察长办公室认为网络服务商存在欺诈消费者的嫌疑，而消费者既然已经花钱了，就有权享受服务商承诺的网速。由此推断，空格处应填入“有权获得、应得”等含义的动词，故 答案为G）。备选项中的H）frustrated、I）hated、J）launched和O）worried都不符合句意，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 G (deserved · v. 应受，应得；vt. 应受，应得)：G）deserved。详解）动词辨析题。",
+            "locate": "第 28 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 deserved）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "M",
+          "analysis": "M）trouble。详解）名词辨析题。空格位于介词into 之后,应填入名词。本句意为:如果该调查有所发现的话,这也不会是电信服务商第一次因为其承诺的宽带速度和实际提供给顾客的网速不一致而陷入中。结合本段第二句美国电话电报公司被罚款的例子可知,如果该调查有所发现,第二段提到的这几家公司肯定会遭受麻烦，故 答案为M）。备选名词中，A）accusations程度过重了，电信服务商不一定会因此被指控,而C）claim、F）data 和L）times 都不符合句意，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 M (trouble · n. 麻烦；烦恼；故障；动乱；vt. 麻烦；使烦恼；折磨；vi. 费心，烦恼)：M）trouble。详解）名词辨析题。",
+            "locate": "第 29 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 trouble）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "A",
+          "analysis": "A）accusations。（详解）名词辨析题。空格位于介词over之后,应填入名词。本句意为：在6月份,联邦通讯委员会对美国电话电报公司处以1亿美元的罚款，该公司在顾客使用一定数量的 _后私自降低无线网速。由此可知，美国电话电报公司被政府监管部门处以巨额罚款，应该是触犯了法律。那么L）times 都不符合句意,可以排除。",
+          "analysisStructured": {
+            "conclusion": "选 A (accusations ·  )：A）accusations。（详解）名词辨析题。",
+            "locate": "第 30 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "F",
+          "analysis": "F) data。详解）名词辨析题。空格位于介词of之后,应填入名词。本句意为:该公司在顾客使用一定数量的后私自降低无线网速。结合全文可知，顾客在此使用的是网络，进一步说是网络中的数据，故本题 答案为F）。a certain amount of后面接不可数名词，在备选名词中，只有F）data和M）trouble是不可数名词，而trouble明显不符合句意且已被选用，故排除。",
+          "analysisStructured": {
+            "conclusion": "选 F (data · n. 数据（datum 的复数）；资料；n. （Data）（日）驮太（姓）)：F) data。详解）名词辨析题。",
+            "locate": "第 31 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 data）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "I",
+          "analysis": "I）hated。详解）形容词辨析题。空格位于 the most之后,名词 provider 之前,应填入形容词。本句意为：就在本周，一项调查发现，媒体和电信巨头康卡斯特公司是最的服务商。而前一句提到,即使不触犯法律，网络服务商也会因为宽带速度和收费激起消费者的怒气。下一句提到康卡斯特公司收到很多消费者投诉。结合这两句可以推断，康卡斯特公司并不受消费者欢迎，故 答案为I）。备选形容词中，H）frustrated和O）worried都不符合句意，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 I (hated · n. 帽子；vt. 给……戴上帽子；vi. 供应帽子；制造帽子)：I）hated。详解）形容词辨析题。",
+            "locate": "第 32 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 hated）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "K",
+          "analysis": "K）relating。详解）动词辨析题。空格所在部分与前面的句子用逗号隔开,而且位于代词many之后，因此应填入动词的现在分词形式。本句意为：历经10个多月，康卡斯特公司收到了近12000份消费者投诉，很多都与其每月数据限额和超额收费一。前一句提到,康卡斯特公司是电信业巨头,因此得知消费者投诉肯定是与数据限额有关的,故答案为 K）。备选动词中，只有 D）communicating 和K）relating是现在分词形式,而communicating 不能与 to 连用,因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 K (relating · v. 叙述；使…有联系；vi. 涉及；认同；符合；与…有某种联系)：K）relating。详解）动词辨析题。",
+            "locate": "第 33 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 relating）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "H",
+          "analysis": "H) frustrated。( 详解)形容词辨析题。空格位于副词SO之后,应填入形容词。本句意为：有些美国人对网络服务商感到十分，他们直接放弃了。由句意可知，人们因为失望、不满才会放弃，故本题 答案为H）。备选形容词中,I）hated 和O）worried都不能与 with连用，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 H (frustrated · v. 挫败；阻挠；使感到灰心；vi. 失败；受挫；adj. 挫败的；无益的)：H) frustrated。( 详解)形容词辨析题。",
+            "locate": "第 34 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 frustrated）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "B",
+          "analysis": "B) actually。 ( 详解副词辨析题。分析空格所在句的句子成分可知,本句有完整的主谓结构,而且空格处文位于动词fell之前，因此应填入副词。本句意为：一项最近的研究表明，在过去两年里，家中有高速网络的美国人的数量下降了。结合前一句可知,美国人放弃使用网络，因此使用人数实际上是下降的，故本题 答案为B）。在备选副词中,N）usually不符合句意，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 B (actually · adv. 实际上；事实上)：B) actually。( 详解副词辨析题。",
+            "locate": "第 35 空上下文",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 actually）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "From Accountant to Yogi: Making a Radical Career Change",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "At some point, almost all of us will experience a period of radical professional change. Some of us will seek it out; for others it will feel like an unwelcome intrusion into otherwise stable careers. Either way, we have choices about how we respond to it when it comes.",
+          "zh": "在某种程度上,几乎所有人都将经历一段职业生涯彻底改变的时期。我们中的一些人会去追求这种改变；而对其他人来说，这种改变感觉就像是不受欢迎地入侵了原本稳定的职业。无论哪种方式，当它到来时，我们可以选择如何应对它。"
+        },
+        {
+          "label": "B",
+          "en": "We recently caught up with yoga entrepreneur Leah Zaccaria, who put herself through the fire of change to completely reinvent herself. In her search to live a life of purpose, Leah left her high-paying accounting job, her husband, and her home, hi the process, she built a radically new life and career. Since then, she has founded two yoga studios, met a new life partner, and formed a new community of people. Even if your personal reinvention is less drastic, we think there are lessons from her experience that apply.",
+          "zh": "我们最近跟瑜伽创业者LeahZaccaria聊了聊，她经受了改变的火焰，彻底重塑了自我。为了追求有意义的生活,Leah放弃了高薪的会计工作，离开了她的丈夫和家。在这个过程中，她开启了全新的生活和事业。从那时起,她创办了两家瑜伽工作室，结识了一个新的生活伴侣，并组建了一个新的社区。即使你的个人重塑不那么彻底，我们认为她的经历也有可以借鉴的地方。"
+        },
+        {
+          "label": "C",
+          "en": "Where do the seeds of change come from? the Native American Indians have a saying: \"Pay attention to the whispers so you won't have to hear the screams.\" Often the best ideas for big changes come from unexpected places — it's just a matter of tuning in. Great leaders recognize the weak signals or slight signs that point to big changes to come. Leah reflects on a time she listened to the whispers: \"About the time my daughter was five years old. I started having a sense that 'this isn't right.\" She then realized that her life no longer matched her vision for it.",
+          "zh": "改变的种子来自哪里呢？土著美洲印第安人有句谚语：“注意耳语,这样你就不用去听尖叫声了。”一些大变化的最好想法经常来自意想不到的地方——关键在于能否注意到。伟大的领导者可以辨认出指向大变化到来的微弱信号或微妙迹象。Leah认真考虑了她有一次听到的耳语：“那是我女儿五岁的时候，我开始有种感觉‘这是不对的。，”然后她意识到当时的生活与自己的人生愿景不再匹配。"
+        },
+        {
+          "label": "D",
+          "en": "Up until that point, Leah had followed traditional measures of success. After graduating with a degree in business and accounting, she joined a public accounting firm, married, bought a house, put lots of stuff in it, and had a baby. \"I did what everybody else thought looked successful,\" she says. Leah easily could have fallen into a trap of feeling content; instead, her energy sparked a period of experimentation and renewal.",
+          "zh": "直到那时,Leah一直遵循着衡量成功与否的传统标准。大学毕业获得商务和会计学位后,她加入了一个公共会计师事务所,结了婚,买了房子,家里放了很多东西，生了孩子。“我做了在其他人看来是成功的事情，”她说。Leah很容易陷入安于现状的陷阱；然而,她的活力激发了尝试和重新开始的一个新阶段。"
+        },
+        {
+          "label": "E",
+          "en": "Feeling the need to change, Leah started playing with future possibilities by exploring her interests and developing new capabilities. First trying physical exercise and dieting, she lost some weight and discovered an inner strength. \"1 felt powerful because 1 broke through my own limitations,\" she recalls.",
+          "zh": "感觉到需要改变,Leah开始尝试未来的各种可能，她探索自己的兴趣，并开发新的能力。第一次尝试体育锻炼和节食后,她减轻了些体重,并发现了一种内在的力量。“由于突破了自身的局限,我感觉自己非常强大，”她回忆说。"
+        },
+        {
+          "label": "F",
+          "en": "However, it was another interest that led Leah to radically reinvent herself. \"I remember sitting on a bench with my aunt at a yoga studio,'' she said, having a moment of clarity right then and there: Yoga is saving my life. Yoga is waking me up. I'm not happy and I want to change and I'm done with this.\" In that moment of clarity Leah made an important leap, conquering her inner resistance to change and making a firm commitment to take bigger steps.",
+          "zh": "不过,导致Leah彻底重塑自我的却是另外一个兴趣。“我记得我和阿姨一起坐在一个瑜伽室的长椅上，”她说，“当即就有了清晰的一刹那：瑜伽正在挽救我的生命。瑜伽正在把我唤醒。我并不快乐，我想要改更大脚步的坚定承诺。"
+        },
+        {
+          "label": "G",
+          "en": "Creating the future you want is a lot easier if you are ready to exploit the opportunities that come your way. When Leah made the commitment to change, she primed herself to new opportunities she may otherwise have overlooked. She recalls:",
+          "zh": "如果你准备好利用降临到你头上的机会，那么创造你想要的未来就容易多了。当Leah做出改变的承诺时，她准备好利用各种她本可能忽略的新机会。她回忆道："
+        },
+        {
+          "label": "H",
+          "en": "One day a man I worked with, Ryan, who had his office next to mine, said, \"Leah, let's go look at this space on Queen Anne.\" He knew my love for yoga and had seen a space close to where he lived that he thought might be good to serve as a yoga studio. As soon as I saw the location, I knew this was it. Of course I was scared, yet I had this strong sense of \"I have to do this.\" Only a few months later Leah opened her first yoga studio, but success was not instant.",
+          "zh": "有一天，我的一位男同事Ryan——他的办公室就在我的隔壁——说，“Leah,我们去看看昆安妮的一块空地吧。”他知道我对瑜伽的热爱，看到离他住的地方很近的一块空地时，他觉得可能正好适合做瑜伽工作室。我一看到这个地方,就知道是它了。当然我有点害怕,但是我有一种强烈的感觉——“我一定要这样做。”仅仅几个月之后,Leah就开经营她的第一家瑜伽工作室，然而成功并非一而就。"
+        },
+        {
+          "label": "I",
+          "en": "Creating the future takes time. That's why leaders continue to manage the present while building toward the big changes of the future. When it's time to make the leap, they take action and immediately drop what's no longer serving their purpose. Initially Leah stayed with her accounting job while starting up the yoga studio to make it all work.",
+          "zh": "创造未来需要时间。这就是为什么领导者在向未来的巨大变化迈进的同时，继续管理现在。当飞跃的时刻到来时，他们采取行动，立即放弃不再能让他们实现目标的事情。最初，为了让一切正常运转,Leah在开瑜伽工作室的时候，仍然在做会计的工作。"
+        },
+        {
+          "label": "J",
+          "en": "Soon after, she knew she had to make a bold move to fully commit to her new future. Within two years, Leah shed the safety of her accounting job and made the switch complete. Such drastic change is not easy.",
+          "zh": "不久之后，她意识到为了全身心地投入到薪新的未来中，自己必须采取大胆的行动。在两年的时间里，Leah放弃了安稳的会计工作,彻底完成了改变。完成这么重大的转变并不容易。"
+        },
+        {
+          "label": "K",
+          "en": "Steering through change and facing obstacles brings us face to face with our fears. Leah reflects on one incident that triggered her fears, when her investors threatened to shut her down: \"I was probably up against the most fear I've ever had，\" she says. \"I had spent two years cultivating this community, and it had become successful very fast, but within six months I was facing the prospect of losing it all.\"",
+          "zh": "应对改变以及这一过程中遇到的障碍让我们直面自己的恐惧。Leah反思了一件触发她恐惧的事情,那时她的投资人威胁要关掉她的工作室：“我当时要应对的可能是我人生当中最大的恐惧，她说。“我花了两年时间建立了这个社区,并迅速获得了成功,可是在六个月的时间里,我要面对完全失去它的可能。”"
+        },
+        {
+          "label": "L",
+          "en": "She connected with her sense of purpose and dug deep, cultivating a tremendous sense of strength. \"I was feeling so intentional and strong that I wasn't going to let fear just take over. I was thinking, 'OK, guys, if you want to try to shut me down, shut me down.'And I knew it was a negotiation scheme, so I was able to say to myself, 'This is not real.'\" By naming her fears and facing them head-on, Leah gained confidence. For most of us, letting go of the safety and security of the past gives us great fear. Calling out our fears explicitly, as Leah did, can help us act decisively.",
+          "zh": "她结合自己的人生目标，并对自己深入挖掘，培养起坚强的意志。“我当时的感觉既明确又强烈，我绝不能让恐惧占据我的心。我那时在想：‘好吧，各位，你们想关就关了吧。’我知道这是一个谈判策略，因此我可以对自己说：‘这不是真的。，”通过说出自己的恐惧,并积极地面对它们,Leah获得了信心。对我们大部分人来说，放下昔日的安全和保障给我们造成了很大的恐惧。像Leah那样直截了当地呼唤出我们的恐惧可以帮助我们果断采取行动。"
+        },
+        {
+          "label": "M",
+          "en": "The cycle of renewal never ends. Leah's growth spurred her to open her second studio— and it wasn't for the money.",
+          "zh": "重新开始的循环永远不会结束。Leah的成长激励她开了第二家工作室——这并不是为了钱。"
+        },
+        {
+          "label": "N",
+          "en": "I have no desire to make millions of dollars. It's not about that; it's about growth for me. Honestly, I didn't need to open a second studio. I was making as much money as I was as an accountant. But I know if you don't grow, you stand still, and that doesn't work for me.",
+          "zh": "我不想赚几百万美元。这并不是为了钱，而是为了我的成长。老实说，我并不需要再开一家工作室。我跟做会计时挣得一样多。但是我知道，如果你不成长，就会止步不前，那对我来说行不通。"
+        },
+        {
+          "label": "O",
+          "en": "Consider the current moment in your own life, your team or your organization. Where are you in the cycle of renewal: Are you actively preserving the present, or selectively forgetting the past, or boldly creating the future? What advice would Leah give you to move you ahead on your journey? Once we're on the path of growth, we can continually move through the seasons of transformation and renewal.",
+          "zh": "想一想你的生活里、团队里、公司里当下的时刻。你是在重新开始这一循环的哪个地方呢：你是在积极地维持现状，选择性地遗忘过去，还是大胆地创造未来呢？Leah会给你什么建议，让你在人生旅程中前进呢？一旦我们踏上成长的道路，我们就会不断地经历变革和重新开始的时期。日详解详析"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "Readiness to take advantage of new opportunities will make it easier to create one's desired future.",
+          "answer": "G",
+          "evidenceQuote": "Creating the future you want is a lot easier if you are ready to exploit the opportunities that come your way.",
+          "analysis": "译文准备好利用新的机会能使人更容易地创造自己想要的未来。定位由题干中的Readiness，opportunities，easier 和 create one's desired future 定位到原文画线处。G) Creating the future you want is a lot easier详解）该段第一句指出,如果你准备好利用降临到你头上的机会,那么创造你想要的未来就容易多了。题干中的 Readiness to take advantage of new opportunities 对应原文中的 ready to exploit the opportunities that come your way;create one's desired future 对应原文中的 Creating the future you want,题干是对该句的同义转述,故答案为 G）。",
+          "analysisStructured": {
+            "conclusion": "选 G：译文准备好利用新的机会能使人更容易地创造自己想要的未来。定位由题干中的Readiness，opportunities，easier 和 create one's desired future 定位到原文画线处。",
+            "locate": "文章 G) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "ready to exploit the opportunities that come your way",
+                "target": "Readiness to take advantage of new opportunities",
+                "note": "同义替换"
+              },
+              {
+                "source": "Creating the future you want",
+                "target": "create one's desired future",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "By conventional standards, Leah was a typical successful woman before she changed her career.",
+          "answer": "D",
+          "evidenceQuote": "Up until that point, Leah had followed traditional measures of success.",
+          "analysis": "译文按照传统的标准,在改变职业之前,Leah 是一个典型的成功女性。定位由题干中的‧conventional standards 和 successful 定位到原文画线处。D) Up until that point Leah had followed traditional详解定位句提到,直到那时,Leah一直遵循着衡量成功与否的传统标准。大学毕业,她获得了商务和会计学位后,加入了一个公共会计师事务所,结了婚,买了房子,家里放了很多东西,生了孩子。“我做了在其他人看来是成功的事情，”她说。题干是对定位句的概括,故 答案为D）。",
+          "analysisStructured": {
+            "conclusion": "选 D：译文按照传统的标准,在改变职业之前,Leah 是一个典型的成功女性。定位由题干中的‧conventional standards 和 successful 定位到原文画线处。",
+            "locate": "文章 D) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "Leah gained confidence by laying out her fears and confronting them directly.",
+          "answer": "L",
+          "evidenceQuote": "I was thinking, 'OK, guys, if you want to try to shut me down, shut me down.'And I knew it was a negotiation scheme, so I was able to say to myself, 'This is not real.'\" By naming her fears and facing them head-on, Leah gained confidence.",
+          "analysis": "译文通过清晰地描述自己的恐惧，并直接面对它们，使Leah获得了信心。定位由题干中的 gained confidence和fears 定位到原文画线处。详解）定位句提到,通过说出自己的恐惧,并积极地面对它们,Leah 获得了信心。题干中的 laying out her fears and confronting them directly 是对原文中 naming her fears and facing them head-on 的同义转述,故答案为 L）。",
+          "analysisStructured": {
+            "conclusion": "选 L：译文通过清晰地描述自己的恐惧，并直接面对它们，使Leah获得了信心。定位由题干中的 gained confidence和fears 定位到原文画线处。",
+            "locate": "文章 L) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "naming her fears and facing them head-on",
+                "target": "aying out her fears and confronting them directly",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "In search of a meaningful life, Leah gave up what she had and set up her own yoga studios.",
+          "answer": "B",
+          "evidenceQuote": "In her search to live a life of purpose, Leah left her high-paying accounting job, her husband, and her home, hi the process, she built a radically new life and career.",
+          "analysis": "译文为了寻求有意义的生活,Leah放弃了她所拥有的一切,并建立了自己的瑜伽工作室。定位由题干中的‧search，astudios定位到原文画线处。B） We recently caught up with yoga entrepreneur Leah详解定位句提到,为了追求有意义的生活,Leah 放弃了高薪的会计工作,离开了她的丈夫和家。在这个过程中,她开启了全新的生活和事业。从那时起,她创办了两家瑜伽工作室，结识了一个新的生活伴侣，并组建了一个新的社区。题干中的 gave up what she had 是对原文中 left her high-paying accounting job，her husband，and her home 的归纳。题干是对画线处这三句的总结,故答案为 B）。",
+          "analysisStructured": {
+            "conclusion": "选 B：译文为了寻求有意义的生活,Leah放弃了她所拥有的一切,并建立了自己的瑜伽工作室。定位由题干中的‧search，astudios定位到原文画线处。",
+            "locate": "文章 B) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "left her high-paying accounting job",
+                "target": "gave up what she had",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "Leah's interest in yoga prompted her to make a firm decision to reshape her life.",
+          "answer": "F",
+          "evidenceQuote": "However, it was another interest that led Leah to radically reinvent herself.",
+          "analysis": "译文Leah对瑜伽的兴趣促使她做出了一个坚定的决定,即重塑自己的生定位由题干中的 interest 和make a firm decision定位到原文画线处。详解）该段提到，Leah 觉得瑜伽正在挽救她的生命,把她唤醒,正是对瑜伽的热爱促使她迈出了坚定的步伐,重塑自我。题干是对该段内容的总结,故 答案为F）。",
+          "analysisStructured": {
+            "conclusion": "选 F：译文Leah对瑜伽的兴趣促使她做出了一个坚定的决定,即重塑自己的生定位由题干中的 interest 和make a firm decision定位到原文画线处。",
+            "locate": "文章 F) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "Small signs may indicate great changes to come and therefore merit attention.",
+          "answer": "C",
+          "evidenceQuote": "Great leaders recognize the weak signals or slight signs that point to big changes to come.",
+          "analysis": "译文小迹象可能预示着巨大变化的到来,因此值得注意。定位)由题干中的 Small定位到原文画线处。C) Where do the seeds of change come from? the Native American详解）定位句提到，一些大变化的最好想法经常来自意想不到的地方——关键在于能否注意到。伟大的领导者可以辨认出指向大变化到来的微弱信号或微妙迹象。题干中的 indicate 是对原文中 point to 的同义转述,题干是对定位句的概括,故 答案为C）。",
+          "analysisStructured": {
+            "conclusion": "选 C：译文小迹象可能预示着巨大变化的到来,因此值得注意。定位)由题干中的 Small定位到原文画线处。",
+            "locate": "文章 C) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "point to",
+                "target": "indicate",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "Leah's first yoga studio was by no means an immediate success.",
+          "answer": "H",
+          "evidenceQuote": "Of course I was scared, yet I had this strong sense of \"I have to do this.\" Only a few months later Leah opened her first yoga studio, but success was not instant.",
+          "analysis": "译文Leah 的第一家瑜伽工作室并不是立即就取得了成功。H) One day a man I worked with Ryan who had his office定位由题干中的 first yoga studio 和 an immediate success 定位到原文画线处。详解）定位句提到,仅仅几个月之后,Leah 就开了她的第一家瑜伽工作室,然而成功并非一而就。题干中的 was by no means an immediate success 对应原文中的 success was not instant,故答案为 H）。",
+          "analysisStructured": {
+            "conclusion": "选 H：译文Leah 的第一家瑜伽工作室并不是立即就取得了成功。",
+            "locate": "文章 H) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "success was not instant",
+                "target": "was by no means an immediate success",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "Some people regard professional change as an unpleasant experience that disturbs their stable careers.",
+          "answer": "A",
+          "evidenceQuote": "At some point, almost all of us will experience a period of radical professional change.",
+          "analysis": "译文有些人认为职业改变是一种不愉快的经历，会影响他们稳定的职业生涯。定位由题干中的 professional change 和stable careers定位到原文画线处。A) At some point almost all of us will experience详解定位句提到,在某种程度上,几乎所有人都将经历一段职业生涯彻底改变的时期。我们中的一些人会去追求这种改变;而对其他人来说,这种改变感觉就像是不受欢迎地人侵了原本稳定的职业。题干中的an unpleasant experience that disturbs their stable careers 与原文中的 an unwelcome intrusion into otherwise stable careers 意思相近,故答案为 A）。",
+          "analysisStructured": {
+            "conclusion": "选 A：译文有些人认为职业改变是一种不愉快的经历，会影响他们稳定的职业生涯。定位由题干中的 professional change 和stable careers定位到原文画线处。",
+            "locate": "文章 A) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "The worst fear Leah ever had was the prospect of losing her yoga business.",
+          "answer": "K",
+          "evidenceQuote": "Leah reflects on one incident that triggered her fears, when her investors threatened to shut her down: \"I was probably up against the most fear I've ever had，\" she says.",
+          "analysis": "译文Leah 曾经遇到的最大恐惧就是可能失去她的瑜伽事业。定位由题干中的 The worst fear 和定位到原文画线处。K) Steering through change and facing obstacles brings us详解）定位句提到,Leah 觉得当时要应对的可能是她人生当中最大的恐惧。她花了两年的时间建立了这个社区,并迅速获得了成功,可是在这六个月的时间里,她就要面对完全失去它的可能。题干中的 The worst fear that Leah ever had 是对原文中 the most fear I've ever had 的同义转述,故答案为 K）。",
+          "analysisStructured": {
+            "conclusion": "选 K：译文Leah 曾经遇到的最大恐惧就是可能失去她的瑜伽事业。定位由题干中的 The worst fear 和定位到原文画线处。",
+            "locate": "文章 K) 段",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "the most fear I've ever had",
+                "target": "The worst fear that Leah ever had",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "As she explored new interests and developed new potentials，Leah felt powerful internally.",
+          "answer": "E",
+          "evidenceQuote": "Feeling the need to change, Leah started playing with future possibilities by exploring her interests and developing new capabilities.",
+          "analysis": "译文Leah 探索新的兴趣和发展新的潜力时，内心感到无比强大。定位由题干中的 explored new interests,internally 定位到原文画线处。E) Feeling the need to change Leah started playing详解）该段提到,Leah开始尝试各种可能,她探索自己的兴趣,开发新的能力。第一次尝试体育锻炼和节食后,她减轻了些体重,并发现了一种内在的力量。由于突破了自身的局限,她感觉自己非常强大。题干是对该段内容的整合,故 答案为E）。",
+          "analysisStructured": {
+            "conclusion": "选 E：译文Leah 探索新的兴趣和发展新的潜力时，内心感到无比强大。定位由题干中的 explored new interests,internally 定位到原文画线处。",
+            "locate": "文章 E) 段",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "Urbanization — migration away from the suburbs to the city center — will be the biggest real estate trend in 2015, according to a new report.",
+            "The report says America's urbanization will continue to be the most significant issue affecting the industry, as cities across the country imitate the walkability and transit-oriented development making cities like New York and San Francisco so successful.",
+            "As smaller cities copy the model of these \"24-hour cities，'' tfiore affordable versions of these places will be created. The report refers to this as the coming of the \"18-hour city，\"，and uses the term to refer to cities like Houston, Austin, Charlotte, and Nashville, which are \"positioning themselves as highly competitive, in terms of livability, employment offerings, and recreational and cultural facilities.\"",
+            "Another trend that looks significant in 2015 is that America's largest population group, Millennials (千禧一代)，will continue to put off buying a house. Apartments will retain their appeal for a while for Millennials, haunted by what happened to home-owning parents.",
+            "This trend will continue into the 2020s, the report projects. After that, survey respondents disagree over whether this generation will follow in their parents，footsteps, moving to the suburbs to raise families, or will choose to remain in the city center.",
+            "Another issue affecting real estate in the coming year will be America's failing infrastructure. Most roads, bridges, transit, water systems, the electric grid, and communications networks were installed 50 to 100 years ago, and they are largely taken for granted until they fail.",
+            "The report's writers state that America's failure to invest in infrastructure impacts not only the health of the real-estate market, but also our ability to remain globally competitive.",
+            "Apart from the specific trends highlighted above, which cause some investors to worry, the report portrays an overall optimism borne by the recent healthy real-estate \"upcycle\" and improving economy. Seventy-four percent of the respondents surveyed report a \"good to excellent\" expectation of real-estate profitability in 2015. While excessive optimism can promote bad investment patterns, resulting in a real-estate \"bubble,\" the report's writers downplay that potential outcome in that it has not yet occurred."
+          ],
+          "paragraphsZh": [
+            "根据一篇新报道,以从郊区迁往市中心为特色的城市化进程将会成为2015年房地产领域最大的发展",
+            "报道指出,随着美国的城市效仿舒适行走以及公共交通导向的发展，在此方面纽约和旧金山等城市已经很成功。该国的城市化进程将会继续成为影响工业的最重要因素。",
+            "随着小型城市效仿这种“24小时城市”模式，人们可以负担得起的城市居住模式将越来越多。报道将其称之为即将到来的“18小时城市”，并用这一称呼指代像休斯敦、奥斯丁、夏洛特和耐斯维尔之类的城市。这些城市“认为自己在宜居、就业、娱乐和文化设施方面具有很强的竞争力”。",
+            "2015年另一个看起来重要的趋势就是美国最大的人口群体——千禧一代，将会继续推迟买房。困扰于父母买房时的经历,公寓在一段时间内还是他们的首选。",
+            "报道预测，该趋势将持续到21世纪20年代。就此之后，受访群众对千禧一代是否会延续父母的做法，移居到郊区养家糊口,或是继续留在城市中心存在分歧。",
+            "在来年影响房地产业的另一个因素是美国年久失修的基础设施。大多数道路、桥梁、交通、排水设施、电力网络以及通信设施都是50年前甚至100年前配置的，它们理所当然会被用到不能使用。",
+            "报道的作者指出，美国对改善基础设施的不作为不仅会影响房地产市场的健康发展,还会影响其国际",
+            "除了以上所强调的令投资者担心的具体趋势外，由于近来房地产行业的“升级改造”以及经济向好，报道勾画出了一幅总体乐观的画面。74%的受访者对2015年房地产行业的营利状况持看好态度。虽然盲目乐观会造成不良的投资模式，引起房地产行业泡沫的滋生，但是报道的作者对这一潜在发生的状况并不是特别重视，因为这还并未发生。"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "According to the new report, real estate development in 2015 will witness_______.",
+              "options": {
+                "A": "an accelerating speed",
+                "B": "a shift to city centers",
+                "C": "a new focus on small cities",
+                "D": "an ever-increasing demand"
+              },
+              "answer": "B",
+              "evidencePara": 1,
+              "analysis": "B）。定位）由题干中的 the new report 和 real estate development in 2015 定位到首段:Urbanization一migration away from the suburbs to the city center will be the biggest real estate trend in 2o15,according to a new report.详解)事实细节题。文章开篇指出,根据一篇新报道,以从郊区迁往市中心为特色的城市化进程将会成为2015年房地产领域最大的发展趋势。由此可见，2015年房地产行业的发展将见证人们向市中心迁移的动态，故 答案为B）。点睛）A）“加快的速度”,定位段中明确指出城市化进程将是2015年房地产领域最大的发展趋势,第四段第一句指出,2015年另一重要趋势就是千禧一代继续推迟购房，由此可见，文中并未提及房地产行业发展速度的内容，可以排除；C）“对小城市新的关注”，第三段第一句提到，随着小型城市效仿这种“24小时城市”模式，人们可以负担得起的城市居住模式将越来越多，而不是说人们越来越多地关注小城市，是小城市越来越注重提供便捷的生活模式，可以排除;D）“需求的不断增加”，文中未提及，可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：B）。",
+                "locate": "文章第 1 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What characterizes \"24-hour cities\" like New York?",
+              "options": {
+                "A": "People can live without private cars.",
+                "B": "People are generally more competitive.",
+                "C": "People can enjoy services around the clock.",
+                "D": "People are in harmony with the environment."
+              },
+              "answer": "A",
+              "evidencePara": 2,
+              "analysis": "A）。定位）由题干中的 New York 定位到第二段:The report says America's urbanization will continue to be the most significant issue affecting the industry, as cities across the country imitate the walkability and transit-oriented development making cities like New York and San Francisco so successful.详解推理判断题。定位段提到,随着美国的城市效仿舒适行走以及公共交通导向的发展,在此方面纽约和旧金山等城市已经很成功，该国的城市化进程将会继续成为影响工业的最重要因素。由此可见，“24小时城市”的特点是可步行和公交优先发展的模式，故 答案为A）。点睛B)“一般来说人们更具有竞争力”和D）“人们与环境和平共处”文中均未提及，可以排除；C）“人们可以长时间地享受服务”，第三段虽提到宜居、就业机会等服务内容，但是说未来“18小时城市”模式在这几方面的竞争力，可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：A）。",
+                "locate": "文章第 2 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 48,
+              "stem": "Why are Millennials reluctant to buy a house?",
+              "options": {
+                "A": "They can only afford small apartments.",
+                "B": "The house prices are currently too high.",
+                "C": "Their parents' bad experience still haunts them.",
+                "D": "They feel attached to the suburban environment."
+              },
+              "answer": "C",
+              "evidencePara": 4,
+              "analysis": "C)。定位）由题干中的 Millennials reluctant to buy a house 定位到第四段第二句：Apartments will retain their appeal for a while for Millennials, haunted by what happened to home-owning parents.们的首选。由此可见，父母们买房后所承担的压力以及生活品质的下降时刻提醒着千禧一代，使他们不敢贸然做出购房的决定，故 答案为C）。点睛A）“他们只能支付得起小公寓”文中未提及,可以排除;B）“目前的房价太高”，文章最后一段第二句提到2015年大多数人都看好房地产行业可以盈利，但并未提及房价问题，可以排除；D）“他们喜欢郊区的环境”,第四段第二句指出公寓在一段时间内是千禧一代的首选，而公寓一般都是在城市里,该选项与文意不符,可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：C)。",
+                "locate": "文章第 4 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What might hinder real estate development in the U.S.?",
+              "options": {
+                "A": "The continuing economic recession in the country.",
+                "B": "The lack of confidence on the part of investors.",
+                "C": "The fierce global competition.",
+                "D": "The worsening infrastructure."
+              },
+              "answer": "D",
+              "evidencePara": 7,
+              "analysis": "D)。( 定位）由题干中的 hinder 和 real estate development in the U.S.定位到第七段：The report's writers state that America's failure to invest in infrastructure impacts not only the health of the real estate market, but also our ability to remain globally competitive.详解）事实细节题。第七段提到,美国对改善基础设施的不作为不仅会影响房地产市场的健康发展，还会影响其国际竞争力。由此可见，影响美国房地产行业发展的因素之一就是日渐恶化的基础设施,故 答案为D）。点睛）A)“该国持续的经济萧条”,文中最后一段第一句指出，由于近来房地产行业的“升级改造”以及经济向好，报道勾画出了一幅总体乐观的画面。可见，近来美国的经济是有所好转的，该选项与文意不符,可以排除;B）“投资者的信心缺失”，由最后一段第一句可知,投资者虽有一定的担心，但并不",
+              "analysisStructured": {
+                "conclusion": "选 D：D)。",
+                "locate": "文章第 7 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 50,
+              "stem": "How do most of the respondents in the survey feel about the U.S. real-estate market in 2015?",
+              "options": {
+                "A": "Pessimistic.",
+                "B": "Hopeful.",
+                "C": "Cautious.",
+                "D": "Uncertain."
+              },
+              "answer": "B",
+              "evidencePara": 8,
+              "analysis": "B)。定位）由题干中的 most of the respondents 和 U.S.real-estate market in 2015 定位到最后一段第二句: Seventy-four percent of the respondents surveyed report a “good to excellent\" expectation of real-estate profitability in 2015.此可见，人们对2015年美国房地产市场还是充满希望的，故 答案为B）。点睛A）“悲观的”、C）“小心谨慎的”以及D）“不确定的”均与原文不符，可以排除。?高频词汇及短语issue［'ifu］」n．问题,议题affect［a'fekt］.影响，作用imitate［'imiteit］.效仿,模仿put off 推迟,延期haunt［hoint］.受到困扰,出没于.....take...for granted 认为.....理所应当impact［'impaekt］.对....·产生影响highlight［‘hailait］.强调,使....·显得重要potential［pa'tenfal]」adj.潜在的,可能的",
+              "analysisStructured": {
+                "conclusion": "选 B：B)。",
+                "locate": "文章第 8 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "The brain is a seemingly endless library, whose shelves house our most precious memories as well as our lifetime's knowledge. But is there a point where it reaches capacity?",
+            "The answer is no, because brains are more sophisticated than that. Instead of just crowding in, old information is sometimes pushed out of the brain for new memories to form.",
+            "Previous behavioural studies have shown that learning new information can lead to forgetting. But in a new study, researchers demonstrated for the first time how this effect occurs in the brain.",
+            "In daily life, forgetting actually has clear advantages. Imagine, for instance, that you lost your bank card. The new card you receive will come with a new personal identificatipn number (PIN). Each time you remember the new PIN, you gradually forget the old one. This process improves access to relevant information, without old memories interfering.",
+            "And most of us may sometimes feel the frustration of having old memories interfere with new, relevant memories. Consider trying to remember where you parked your car in the same car park you were at a week earlier. This type of memory (where you are trying to remember new, but similar information) is particularly vulnerable to interference.",
+            "When we acquire new information, the brain automatically tries to incorporate (合并)it within existing information by forming associations. And when we retrieve (检索) information, both the desired and associated but irrelevant information is recalled.,",
+            "The majority of previous research has focused on how we learn and remember new information. But current studies are beginning to place greater emphasis on the conditions under which we forget, as its importance begins to be more appreciated.",
+            "A very small number of people are able to remember almost every detail of their life. While it may sound like an advantage to many, people with this rare condition often find their unusual ability burdensome.",
+            "In a sense, forgetting is our brain's way of sorting memories, so the most relevant memories are ready for retrieval. Normal forgetting may even be a safety mechanism to ensure our brain doesn't become too full."
+          ],
+          "paragraphsZh": [
+            "大脑看起来像一个无边无际的图书馆，它的架子上存放着我们最珍贵的记忆和我们毕生的知识。但是，它有没有装不下的时候呢？答案是否定的，因为大脑的功能远比那要复杂得多。",
+            "信息并不只是挤进大脑，旧的信息有时候会被挤出大脑以形成的新的记忆。先前的行为学研究已经表明,学习新的知识可以导致遗忘。但是在一个新的研究中,研究人员第一次展示了这种作用是如何在大脑中产生的。",
+            "在日常生活中,遗忘实际上有着鲜明的优点。例如,设想你丢了银行卡。然后你会收到一张新的卡片，写着新的个人识别号码。每一次当你记住新卡的个人识别号码时，你就会逐渐忘记旧卡的。在没有旧记忆的干扰下,这个过程改善了你对相关信息的获取。",
+            "有的时候，令我们大多数人感到沮丧的是旧记忆会千扰新的相关记忆。试想，你尝试记住一周前在同一个停车场你停车的位置。这种类型的记忆（当你努力记住新的却是类似的信息时）尤其易受干扰。当我们获取新的信息时，大脑会自动通过关联将新旧知识合并。当我们检索信息时，我们会记起想要的信息，以及相关但是无用的信息。以前大多数的研究都聚焦在我们如何学习并记住新的信息。",
+            "但是,现在的研究开始更多地关注我们在什么情况下会遗忘。其重要性也开始受到人们越来越多的认可。有一小部分人能够记住一生中几乎所有的细节。对于大多数人来说,这可能听起来是一种优势,但是拥有这种罕见能力的人却认为这是一种负担。从这方面来看，遗忘是我们大脑整理记忆的一种方式，所以我们可以检索到最相关的记忆。正常的遗忘甚至是一种可以确保避免大脑过度饱和的安全机制。5l．D）。",
+            "（定位）由题干中的 past behavioural studies 定位到第二段第二句：Instead of just crowding in...与第三段第一句: Previous behavioural studies have shown that learning new information can lead to详解）事实细节题。",
+            "第二段第二句指出，信息并不只是挤进大脑，旧的信息有时候会被挤出大脑以形成的新的记忆。接着第三段第一句指出，先前的行为学研究已经表明，学习新的知识可以导致遗忘。",
+            "简而言之，以前的行为学研究发现学习新信息会导致大脑遗忘旧信息，故答案为D）。",
+            "点睛）A）“事实上，脑容量没有极限”,虽然文章一开始就提到我们的大脑看起来像一个无边无际的图书馆，但这只能说明大脑功能强大，并不能说明它的容量真的没有极限，故排除；B）“通过训练，它变得复杂”，文章并没有提及，故排除；C）“它会把我们最珍贵的记忆一直保留到终老”，文章第一段第一句提到,我们的大脑看起来像一个无边无际的图书馆，它的架子上存放着我们最珍贵的记忆和毕生的知识，但这并不是先前行为学研究的成果，故排除。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What have past behavioural studies found about our brain?",
+              "options": {
+                "A": "Its capacity actually knows no limits.",
+                "B": "It grows sophisticated with practice.",
+                "C": "It keeps our most precious memories until life's end.",
+                "D": "New information learned pushes old information out."
+              },
+              "answer": "",
+              "evidencePara": null,
+              "analysis": "",
+              "analysisStructured": {
+                "conclusion": "正确答案为 。",
+                "locate": "原文定位段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What is the benefit of forgetting?",
+              "options": {
+                "A": "It frees us from painful memories.",
+                "B": "It helps slow down our aging process.",
+                "C": "It facilitates our access to relevant information.",
+                "D": "It prevents old information from forming associations."
+              },
+              "answer": "C",
+              "evidencePara": 4,
+              "analysis": "C）。定位由题干中的 the benefit of forgetting 定位到第四段：In daily life，forgetting actually has clear advantages...详解推理判断题。文章第四段首先指出,在日常生活中,遗忘实际上有着鲜明的优点。接下来作者通过举例说明，在没有旧记忆的干扰下，这个过程改善了你对相关信息的获取。换句话说，大脑有选择的遗忘,是为了更专注的获取一些新信息,故 答案为C）。信息，而不是因为某些记忆痛苦，就会自主地选择忘记，该选项是对原文的曲解，故排除；B）“帮助我们延缓衰老”，文中并未提及,故排除;D）“阻止旧的信息形成联系”，文中第六段第一句提到，当我们获取新的信息时，大脑会自动通过联系将新旧知识合成，由此可见，这种方法用于合成新的知识，该选项与原文不符,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：C）。定位由题干中的 the benefit of forgetting 定位到第四段：In daily life，forgetting actually has clear advantages...详解推理判断题。",
+                "locate": "文章第 4 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What is the emphasis of current studies of memory?",
+              "options": {
+                "A": "When people tend to forget.",
+                "B": "What contributes to forgetting.",
+                "C": "How new technology hinders memory capacity.",
+                "D": "Why learning and forgetting arc complementary."
+              },
+              "answer": "B",
+              "evidencePara": 7,
+              "analysis": "B)。定位由题干中的 emphasis of current studies 定位到第七段第二句：But current studies are beginning to place greater emphasis on the conditions under which we forget...详解)事实细节题。第七段第一句提到，以前大多数的研究都聚焦在我们如何学习并记住新的信息。定位句指出，但是，现在的研究开始更多地关注我们在什么情况下会遗忘，其重要性也开始受到人们越来越多的认可。由此可见，越来越多的新研究更关注什么情况促使大脑选择忘记，故 答案为B）。点睛）A）“什么时候人们倾向于遗忘”，定位句指的是什么情况促使大脑选择遗忘，而不是遗忘的时间，故排除；C）“新技术如何妨碍大脑的记忆能力”，原文中并没有提到新的科学技术，故排除；D）“为什么学习与遗忘是相辅相成的”,定位句明确指出,最近的研究开始更多地关注我们在什么情况下会遗忘，与学习和遗忘的关系无关，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：B)。",
+                "locate": "文章第 7 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What do people find about their rare ability to remember every detail of their life?",
+              "options": {
+                "A": "It adds to the burden of their memory.",
+                "B": "It makes their life more complicated.",
+                "C": "It contributes to their success in life.",
+                "D": "It constitutes a rare object of envy."
+              },
+              "answer": "B",
+              "evidencePara": 8,
+              "analysis": "B)。定位由题干中的 rare ability to remember every detail of their life 定位到第八段：A very small number of people...find their unusual ability burdensome.详解)事实细节题。第八段第一句提到,有一小部分人能够记住一生中几乎所有的细节,第二句进一步指出具有这种特殊能力的人认为这是一种负担。由此可见，能够记起生命中每一个细节的人，并不会因此感到高兴，而认为是一种负担,这里指的是生活方面的负担,并非记忆负担，故 答案为B）。点睛A）“增加了记忆负担”，由第八段第二句可知,这种罕见能力只是加重了生活的负担,并非记忆的负担，故排除；C）“促成生活中的成功”，文中并未提及具有这种记忆能力的人是否更为成功，故排除;D）“使得这样的人成为被羡慕的对象”，第八段提到，一小部分人能够将一生的生活细节记住，这种记忆能力对于大多数人来说或许是一种优势，但是这不能表明不具有这种能力的人就对他们非常羡慕,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：B)。",
+                "locate": "文章第 8 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What does the passage say about forgetting?",
+              "options": {
+                "A": "It can enlarge our brain capacity.",
+                "B": "It helps get rid of negative memories.",
+                "C": "It is a way of organising our memories.",
+                "D": "It should not cause any alarm in any way."
+              },
+              "answer": "C",
+              "evidencePara": 9,
+              "analysis": "C)。定位）由题干中的passage 和 forgetting 定位到文章最后一段：In a sense，forgetting is our brain's way of sorting memories...详解)推理判断题。最后一段第一句提到,从这方面来看,遗忘是我们大脑整理记忆的一种方式,所以我们可以检索到最相关的记忆；第二句进一步指出，正常的遗忘甚至是一种可以确保避免大脑过度饱和的安全机制。由此可见，遗忘是人类大脑整理记忆的一种方式，故 答案为C）。点睛）A）“可以扩大人类的脑容量”，遗忘不会扩大人类的脑容量，只是忘记一些旧的内容给新的一些新信息，而不是因为某些记忆是负面的，就会自主地选择忘记，该选项是对原文的曲解，故排除；D）“任何情况下都不会产生预警”,文中未提及,故排除。?高频词汇及短语sophisticated［sa'fistikeitid］adj.复杂的，精细的demonstrate［'demanstreit］v.证明，演示access［'aekses」n．接近的机会，人口relevant［'relivant」adj.相关的，切题的vulnerable［'valnarabal」adj.易受伤害的，有弱点的automatically［ioita'maetikli] adv.自动地place emphasis on 强调,重视In a sense 从某种意义上说sort［soit」.整理,分类ensureLin'fua」.确保,保证",
+              "analysisStructured": {
+                "conclusion": "选 C：C)。定位）由题干中的passage 和 forgetting 定位到文章最后一段：In a sense，forgetting is our brain's way of sorting memories...详解)推理判断题。",
+                "locate": "文章第 9 段",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "珠江是华南一大河系，流经广州市，是中国第三长的河流，仅次于长江和黄河。珠江三角洲（delta）是中国最发达的地区之一，面积约11,000平方公里。它在面积和人口方面也是世界上最大的城市聚集区。珠江三角洲九个最大城市共有5,700多万人口。上世纪70年代末中国改革开放以来，珠江三角洲已成为中国和世界主要经济区域和制造中心之一。",
+    "referenceEn": "As a major river system in southern China that runs through Guangzhou, capital of Guangdong Province, the Pearl River is the third longest in China, after the Yangtze River and the Yellow River. The Pearl River Delta, which covers an area of 11,000 square kilometers, represents one of the most developed regions in cities in the Delta are home to a combined population of over 57 million. Since reform and opening up was initiated in the late 1970s, the Pearl River Delta has become one of the leading regional economies and manufacturing centers in China and around the world.",
+    "keyPhrases": [],
+    "analysis": "目难点注释1．翻译第一句中的“广州”时最好进行说明,指出是广东省的省会。“第三长”或者“第八大”都是一个行文方式，即序数词加形容词最高级，可译为 the third longest/the eighth largest。但要注意如果是“第一大”，就要译为the largest,也可以加修饰词变为the single largest,意思与前者完全一样，只是读起来语感更好。single 可以修饰最高级。2．翻译第二句时，“是中国最发达的地区之一”属于陈述事实，带有数字或者时间的信息往往都属于事实背景。组句的原则是,事实背景作为从句或者非主干成分,事实本身作为主句。还要掌握“之一”的处理,注意单复数和最高级的使用。3．翻译第三句时,既可按照字面来翻译,译为 the world's largest city cluster in terms of/when it comes to/in/by size and population。同时，也可以把“面积最大和人口最多”这两个信息作为前置修饰语来处理，译为the4.翻译第四句时,在表示“某地有/居住着多少人口”这个概念时,英语中很少用have这个词，地道的说法是硬套英文。5.翻译最后一句时，“自·以来”可译为since引导的时间状语从句，时态则要使用现在完成时。"
+  }
+}

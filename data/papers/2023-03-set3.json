@@ -1,0 +1,1932 @@
+{
+  "id": "2023-03-set3",
+  "title": "2023年3月英语四级真题（第3套）",
+  "year": 2023,
+  "month": 3,
+  "set": 3,
+  "audioPath": "audio/2023-03-set1.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "Suppose you have taken part in a career planning seminar. Write an account of the seminar and summarize what you have learned from it. You will have 30 minutes for this task and should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "An AccolDlt and Summary of Career Planning Seminar\n\nWith the rising number of graduates in recent years, and the increasing difficulty of employment right after graduation, it seems that a clear career planning will be of substantial help for students. Therefore, I attended the seminar on career planning organized by the University Career Service Center last Saturday.\n\nIn the seminar, students were firstly asked to explore themselves, such as their values, personality, interest and passion before planning their career. What's more, some strategies for making effective career decisions and responding to new opportunities were also shared in it. As for me, the benefits of taking part in the seminar include a better understanding of myself and a clearer perspective of my future job choice.\n\nIt is never too early to plan our future. I suggest that more seminars be offered to boost students' competitiveness in the job market.",
+    "sampleTranslation": "",
+    "scoringPoints": [
+      "审题切题、结构三段清晰",
+      "论点明确、衔接自然"
+    ],
+    "usefulExpressions": []
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              155.9
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "African leaders plan to turn the continent into a continent without borders. They will introduce a single passport policy, allowing free movement between countries.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The idea from the African Union has been modelled on the EU Schengen free movement deal. Europe has abolished many internal borders. This enables visa-free movement across the continent. Currently, 13 African countries have visa-free deals in place with each other. These allow citizens to visit another country without a visa. Some countries offer visas on arrival.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "In contrast, Americans are able to travel to 20 of the continent's countries without a visa, or secure a visa on arrival. The African Union, which represents 54 states, wants to abolish the requirement of a visa for Africans visiting other African countries. It also wants to establish a free-trade deal across the continent in the near future, as trade within the African continent costs more than any other region.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What is the news report mainly about?",
+                "options": {
+                  "A": "A proposed policy allowing Africans to travel in Africa without a visa.",
+                  "B": "An agreement among 13 African countries to set up a free-trade zone.",
+                  "C": "A plan to invite all African countries to join the African Union.",
+                  "D": "An important initiative to permit tourists to visit Africa without a visa."
+                },
+                "answer": "A",
+                "analysis": "主旨大意题。新闻开头指出，非洲领导人计划把非洲大陆变成一个没有边界的大陆，他们将引入单一护照政策，允许各国之间自由通行。下文中提到，非洲联盟希望废除非洲人访问其他非洲国家的签证要求。由此可知,新闻围绕一项能使非洲人无须签证即可在非洲各国之间旅行的政策展开。因此,答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：主旨大意题。新闻开头指出，非洲领导人计划把非洲大陆变成一个没有边界的大陆，他们将引入单一护照政策，允许各国之间自由通行。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What benefit will a free-trade deal bring to African economy?",
+                "options": {
+                  "A": "It will attract more investments from all over the world.",
+                  "B": "It will help many African countries reduce trade deficits.",
+                  "C": "It will reduce the cost of trade between African countries.",
+                  "D": "It will allow Africans to play a bigger role in world trade."
+                },
+                "answer": "C",
+                "analysis": "细节推断题。新闻结尾处提到,非洲联盟计划在非洲大陆建立一项自由贸易协定,因为非洲大陆的贸易成本高于任何其他地区。由此推断，自由贸易协定可以降低非洲大陆贸易的成本。因此，答案为 C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻结尾处提到,非洲联盟计划在非洲大陆建立一项自由贸易协定,因为非洲大陆的贸易成本高于任何其他地区。由此推断，自由贸易协定可以降低非洲大陆贸易的成本。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              155.9,
+              284.0
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Researchers in Iceland found a new way of tackling climate change by pumping carbon dioxide underground and turning it into stone.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Other carbon capture and storage methods store carbon dioxide as a gas, but problems include a high cost and concern about leaks. This new method of burying carbon dioxide and turning it into stone is cheaper and more secure, the Guardian reports.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "To turn carbon dioxide into stone, researchers with the Carbfix project pumped the gas into volcanic rock and sped up the natural process in which the volcanic rock reacts with gas and forms carbon minerals. The gas turned into solid in just two years, much faster than the hundreds or thousands of years researchers had predicted.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The research took place at Iceland's Hellisheidi power plant. Already, the project in Iceland has been increased in scale to bury 10,000 tons of carbon dioxide each year. One potential difficulty is that for each ton of carbon dioxide buried, the technique requires 25 tons of water. However, the lead researcher said sea water could be used.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What new method has been developed to help fight climate change?",
+                "options": {
+                  "A": "Cooling down volcanic rock with sea water.",
+                  "B": "Storing carbon dioxide underground as a gas.",
+                  "C": "Capturing carbon dioxide and burying it under the sea.",
+                  "D": "Pumping carbon dioxide underground to form stone."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。新闻开头指出，冰岛的研究人员发现了一种应对气候变化的新方法，即将二氧化碳用泵输送到地下，并将其变成石头。因此，答案为 D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻开头指出，冰岛的研究人员发现了一种应对气候变化的新方法，即将二氧化碳用泵输送到地下，并将其变成石头。因此，答案为 D)。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What is a potential difficulty in applying the new technique?",
+                "options": {
+                  "A": "Lack of burying ground.",
+                  "B": "Long time for processing.",
+                  "C": "High consumption of water.",
+                  "D": "Enormous cost of energy."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。新闻最后提到,这种掩埋二氧化碳并将其变成石头的新技术有一个潜在的困难,每掩埋一吨二氧化碳需要二十五吨水。由此可知,这项新技术耗水量高，因此 答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻最后提到,这种掩埋二氧化碳并将其变成石头的新技术有一个潜在的困难,每掩埋一吨二氧化碳需要二十五吨水。由此可知,这项新技术耗水量高，因此 答案为C)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              284.0,
+              437.9
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "People in France are keeping away from the narrow French stick loaf in favor of healthier, cheaper options, a millers association has said. The National Association of French Millers says bread consumption is on the decline, with French people eating nine grams less than in the previous year.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The association is concerned about the effects this trend will have on their trade, and suggests three reasons why this happening. Firstly, the association cited changing diets, in particular the switch to those low in calories, as a factor in the reduction of bread consumption. This could explain why the difference in consumption between genders is so big. Nowadays, men eat an approximate average of 140 grams of bread daily, whereas women eat 80 to 90 grams. The second reason, they say, is lifestyle changes in the country, with people dedicating less time to breakfast when bread would traditionally be eaten with butter and jam, Finally, the rising cost of bread is considered to be a factor, with the price of a French stick loaf increasing by nearly 25% in the last 10 years.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  6,
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What does the news report say about French people's bread consumption?",
+                "options": {
+                  "A": "It varies with the seasons.",
+                  "B": "It has been on the decline.",
+                  "C": "It has caused nationwide concern.",
+                  "D": "It is ninety grams daily on average."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。新闻开头提到，法国全国磨坊主协会表示，法国人的面包消费量正在下降，他们比前年少吃了九克。因此，答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻开头提到，法国全国磨坊主协会表示，法国人的面包消费量正在下降，他们比前年少吃了九克。因此，答案为B)。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What do we learn about French women from the report?",
+                "options": {
+                  "A": "They emphasize food variety.",
+                  "B": "They prefer French stick loaves.",
+                  "C": "They do more cooking than men.",
+                  "D": "They favor diets lower in calories."
+                },
+                "answer": "D",
+                "analysis": "细节推断题。新闻中提到,法国面包消费量下降的第一个原因是饮食的改变，尤其是向低热量饮食的转变。这可以解释为什么不同性别之间的消费差异如此之大。现在，男性平均每天大约吃140克面包，而女性每天大约吃80至90克。由此推断,法国女性喜欢低热量的饮食。因此，答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻中提到,法国面包消费量下降的第一个原因是饮食的改变，尤其是向低热量饮食的转变。这可以解释为什么不同性别之间的消费差异如此之大。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What is said about lifestyle changes of the French people?",
+                "options": {
+                  "A": "They bake more bread at home.",
+                  "B": "They spend less time eating breakfast.",
+                  "C": "They eat more fruit than they used to.",
+                  "D": "They put jam instead of butter on bread."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。新闻中提到，法国面包消费量下降的第二个原因是这个国家的生活方式发生了变化，人们花在早餐上的时间减少了。因此，答案为 B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻中提到，法国面包消费量下降的第二个原因是这个国家的生活方式发生了变化，人们花在早餐上的时间减少了。因此，答案为 B)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversations and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              437.9,
+              637.6
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Next, please.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Yes, I'd like to book two train tickets to London tomorrow morning, please.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Okay. What time would you like to go?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Well, after the rush hour, I think. We'd like to avoid the crowds if possible. So probably sometime around 10 o'clock.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "No problem. Just give me a minute. There's one here at 9:47, then one at 10:12 and then a third at 10:26.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "The one at 12 minutes past 10 sounds good.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "All right. Would you like to sit in first or second class?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Second class is fine. Thanks. Is there any chance we could have a window seat for one of those?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "No problem. And I've booked those seats next to each other for you. The total price is 36 pounds 50 cents. Is there anything else?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Yes, actually, we'll be taking our bicycles with us. What is the arrangement for that? And will it cost extra?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "It's no extra cost. The price will be the same. All you need to do is wait at the far end of the platform. When the train arrives, tell the train guard where you're going, and he will help you secure the bicycles in the last carriage and give you a ticket. Then you can walk down through the train to your carriage and.take your seats. When you arrive in London, hand the ticket to the guard and he will return the bicycles to you.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10,
+                  11
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Thank you for the information. That's very helpful.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "When would the man like to leave for London?",
+                "options": {
+                  "A": "After the rush hour.",
+                  "B": "Early in the morning.",
+                  "C": "As soon as possible.",
+                  "D": "Around lunch time."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。对话中，女士询问男士什么时候出发去伦敦，男士说想在高峰时间过后，如果可能的话他想避开人群，大概在10点钟左右。由此可知，男士想动身去伦敦的时间是高峰时段后。因此,答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话中，女士询问男士什么时候出发去伦敦，男士说想在高峰时间过后，如果可能的话他想避开人群，大概在10点钟左右。由此可知，男士想动身去伦敦的时间是高峰时段后。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "What is the man's other request?",
+                "options": {
+                  "A": "Two first class seats.",
+                  "B": "Two seats together.",
+                  "C": "One window seat.",
+                  "D": "One seat near the exit."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。女士询问男士想要一等座还是二等座后，男士选择二等座，并询问是否可以找个靠窗的座位。女士表示同意，并为他预订了相邻的座位。由此可知,男士的其他要求是找个靠窗的座位。因此,答案为 C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：女士询问男士想要一等座还是二等座后，男士选择二等座，并询问是否可以找个靠窗的座位。女士表示同意，并为他预订了相邻的座位。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "Where should the man wait for the train?",
+                "options": {
+                  "A": "In the middle of the platform.",
+                  "B": "At the far end of the platform.",
+                  "C": "Behind the yellow line.",
+                  "D": "In the waiting room."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。男士出行要带自行车,询问女士如何处理和是否额外收费的问题，女士表示不会额外收费，但需要在站台的尽头等车。因此，答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：男士出行要带自行车,询问女士如何处理和是否额外收费的问题，女士表示不会额外收费，但需要在站台的尽头等车。因此，答案为B)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "What should the man do to collect the bicycles?",
+                "options": {
+                  "A": "Wait in a queue for his turn.",
+                  "B": "Go to the baggage claim area.",
+                  "C": "Pay an extra fee for the service.",
+                  "D": "Give the ticket to the train guard."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。对话中,女士告知男士到达伦敦时，把票交给列车长，列车长就会把自行车还给男士。因此,答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：对话中,女士告知男士到达伦敦时，把票交给列车长，列车长就会把自行车还给男士。因此,答案为D)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              637.6,
+              825.5
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Good morning. Our guest today is Karen Brooke. Karen is the managing director of Cube Movie Theatre located on Underhill Road. Thank you for coming, Karen.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Thank you for having me.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "So tell us about your cinema, Cube Movie Theatre.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Sure: Cube Movie Theatre has been around now for 11 years. It's located in what used to be a hat factory.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Oh, really?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Yeah. There used to be many hat factories in Britain until around the 1950s. But fashion changed and most people stopped wearing hats. So practically all of those factories had to close down. This one in particular was closed for 47 years before we transformed it into a movie theatre.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "I see. I hear there's something else that makes your theatre special. What is it that sets you apart from other theatres?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "We're the only movie theatre in the whole country that only shows foreign movies.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Is there enough demand for that? I would have thought that in London most people don't speak foreign languages.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Sure, there's enough demand. The fact that we have been open and in business for all these years proves that. London is a very large and international city. There are lots of people interested in watching such movies. Furthermore, I might add, all movies come with English text at the bottom of the screen. So even if you don't understand what the actors say, you can still read it.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Of course. What movie are you showing right now?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "This week, we're showing a musical from Pakistan. It's very popular.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "What do we learn about hat factories in Britain?",
+                "options": {
+                  "A": "Almost all of them were operating at a deficit.",
+                  "B": "They have all been turned into movie theatres.",
+                  "C": "Nearly all of them closed down decades ago.",
+                  "D": "They have adapted to meet fashion changes."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。对话开头，女士指出20世纪50年代之前英国曾经有很多帽子工厂。但时尚改变了，大多数人不再戴帽子。因此，几乎所有这些工厂都不得不关闭。由此可知,英国的帽子工厂几十年前就倒闭了。因此，答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话开头，女士指出20世纪50年代之前英国曾经有很多帽子工厂。但时尚改变了，大多数人不再戴帽子。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What is special about Cube Movie Theatre?",
+                "options": {
+                  "A": "It shows foreign movies exclusively.",
+                  "B": "It shows movies from the 1950s.",
+                  "C": "It is the oldest theatre in London.",
+                  "D": "It is located next to a hat factory."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。对话中男士询问女士是什么让她经营的影院与众不同，女士回答说她的影院是英国唯——家只放映外语电影的电影院。因此,答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话中男士询问女士是什么让她经营的影院与众不同，女士回答说她的影院是英国唯——家只放映外语电影的电影院。因此,答案为A)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "What does the man say about most people in London?",
+                "options": {
+                  "A": "They wear hats on social occasions.",
+                  "B": "They don't speak foreign languages.",
+                  "C": "They enjoy watching foreign movies.",
+                  "D": "They don't go to movie theatres often."
+                },
+                "answer": "B",
+                "analysis": "细节辨辨认题。男士得知女士的电影院只放映外语电影时询问看外语电影的需求量，因为在他看来，大多数伦敦人不会说外语。因此，答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：细节辨辨认题。男士得知女士的电影院只放映外语电影时询问看外语电影的需求量，因为在他看来，大多数伦敦人不会说外语。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What does the woman say about foreign movies shown in London?",
+                "options": {
+                  "A": "They are meant mostly for immigrants.",
+                  "B": "They attract large crowds of young Londoners.",
+                  "C": "They are hard for English people to appreciate.",
+                  "D": "They have an English translation on the screen."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。对话末尾，女士表示很多人对外语电影感兴趣，并补充道，所有电影的屏幕底部都有英文字幕，即使听不懂演员们说的话，仍然可以读懂。因此,答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：对话末尾，女士表示很多人对外语电影感兴趣，并补充道，所有电影的屏幕底部都有英文字幕，即使听不懂演员们说的话，仍然可以读懂。因此,答案为D)。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passages and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              825.5,
+              1023.2
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Love them or hate them, smartphones have become an integral part of our daily lives. But should they be left outside the classroom?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Nick Gibb, minister for school standards in England, believes schools should ban their pupils from bringing in smartphones. Astrid Natley, a secondary school math teacher, incorporates phones into her classroom. \"My school doesn't have money for tablets,\" she says. \"When students use their phones for research, they learn they have a powerful tool in their hands. If we stop children using phones, we are rejecting something they care about.\" Meanwhile, Helen Lockhart, a registered nurse working for community education, supports a complete ban. \"I'm banned from mobile use at work, and my phone must be handed in. If I am caught with it in my how to behave like the professionals they are striving to become.\" Richard Stone, an English teacher, thinks there should be a clear separation between school and home. \"Students should do things differently in the two environments. Children are getting more than enough screen time in their lives without the need to bring their phone into the classroom. The internet is too easy and too unreliable a research tool, so let's leave phones and laptops at home, and show them a different world in their lessons -one of books and pens,\" he says.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What do we learn about Astrid Natley, a secondary school math teacher?",
+                "options": {
+                  "A": "She doesn't think smartphones can replace tablets.",
+                  "B": "She incorporates smartphones into her teaching.",
+                  "C": "She cannot stop children using smartphones.",
+                  "D": "She regards smartphones as a distraction."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。短文中指出，中学数学教师阿斯特丽德·纳特利将智能手机融入教学。她认为当学生使用手机进行研究时，他们会发现手中有一个强大的工具，如果我们阻止孩子使用手机，我们就是在拒绝他们关心的东西。由此可知，答案为 B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文中指出，中学数学教师阿斯特丽德·纳特利将智能手机融入教学。她认为当学生使用手机进行研究时，他们会发现手中有一个强大的工具，如果我们阻止孩子使用手机，我们就是在拒绝他们关心的东西。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "Why does Helen Lockhart, a registered nurse, support a complete ban on smartphone use in the classroom?",
+                "options": {
+                  "A": "To enforce school discipline.",
+                  "B": "To make students concentrate.",
+                  "C": "To help children grow up to be professionals.",
+                  "D": "To cultivate children's good study habits."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。短文提到,注册护士海伦·洛克哈特支持全面禁止在课堂上使用智能手机。她在工作中不允许使用手机，而且必须上交手机，否则就会受到纪律处分，从而影响她的职业生涯。她认为我们需要教孩子们如何努力成为他们心目中的职业人士。因此,答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文提到,注册护士海伦·洛克哈特支持全面禁止在课堂上使用智能手机。她在工作中不允许使用手机，而且必须上交手机，否则就会受到纪律处分，从而影响她的职业生涯。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What should students do' in the classroom according to Richard Stone, an English teacher?",
+                "options": {
+                  "A": "Use books and pens only.",
+                  "B": "Cut down their screen time.",
+                  "C": "Make full use of electronic devices.",
+                  "D": "Learn to use the internet for research."
+                },
+                "answer": "A",
+                "analysis": "细节推断题。短文末尾提到,英语教师理查德·斯通认为学校和家庭应该区分明确，学生应该在这两种环境中做不同的事情。应该把手机和平板放在家里，在课堂上展示一个不同的世界——只有书本和钢笔的世界。因此,答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文末尾提到,英语教师理查德·斯通认为学校和家庭应该区分明确，学生应该在这两种环境中做不同的事情。应该把手机和平板放在家里，在课堂上展示一个不同的世界——只有书本和钢笔的世界。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1023.2,
+              1181.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Kate, a six-year-old girl, helped her brother wash windows to get a reward promised by her mother, a purple doll that she wanted.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "She watched her mother order the doll online. The next day, Kate asked if she could check the shipping status, so her mom clicked on the web page and then walked out of the room. Kate saw that her doll would be arriving the next afternoon, but then she noticed something else: suggestions about other dolls and toys she could order. Fifteen minutes and a few clicks later, with more than $350 worth of dolls in her cart, Kate placed the order and ran off to play.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  20
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The next day, while checking on another online order, her mother noticed the long list of dolls on the way. She was able to cancel two of them, but it was too late to cancel the rest. She told her daughter that they were going to be returned.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "When the packages arrived, Kate wanted to open them, but her parents said no. Instead of sending back the dolls, her father suggested giving them to the local children's hospital. So the next week, Kate's family loaded up their car and took all the dolls to the playroom at the children's hospital. Kate was depressed at first, but then she sat with some girl patients and they opened up all the boxes together, laughing and playing. She had a lot of fun and learned a really good lesson.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "How did Kate earn the reward from her mother?",
+                "options": {
+                  "A": "By cleaning the kitchen floor.",
+                  "B": "By looking after her baby brother.",
+                  "C": "By helping her mother do the dishes.",
+                  "D": "By helping her brother wash windows."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。短文开头提到，一个六岁的女孩凯特帮助哥哥清洗窗户，获得了母亲承诺的奖励——一个她想要的紫色玩偶。因此，答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文开头提到，一个六岁的女孩凯特帮助哥哥清洗窗户，获得了母亲承诺的奖励——一个她想要的紫色玩偶。因此，答案为D)。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What did Kate do after her mother left the room?",
+                "options": {
+                  "A": "She ordered a large number of dolls.",
+                  "B": "She checked if a purple doll was ordered.",
+                  "C": "She mistakenly canceled her mom's order.",
+                  "D": "She ordered a more expensive doll instead."
+                },
+                "answer": "A",
+                "analysis": "细节推断题。短文中提到,凯特想了解发货状态，母亲打开网页后便走出了房间。凯特在查看网页时注意到一些可订购的其他玩偶的建议，她点了几下鼠标，将价值350多美元的玩偶下单后就跑去玩了。由此可知，凯特在母亲离开房间后从网上订购了大量的玩偶。因此,答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文中提到,凯特想了解发货状态，母亲打开网页后便走出了房间。凯特在查看网页时注意到一些可订购的其他玩偶的建议，她点了几下鼠标，将价值350多美元的玩偶下单后就跑去玩了。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What did Kate's family do after the packages arrived?",
+                "options": {
+                  "A": "They asked the children's hospital to pick them.",
+                  "B": "They took all of them to the children's hospital.",
+                  "C": "They opened all of them one by one.",
+                  "D": "They discussed where to keep them."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。短文中提到，凯特的父亲建议把这些玩偶送给当地的儿童医院，而不是退回。所以第二周凯特的家人把玩偶装车上，带到了儿童医院的游戏室。因此，答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文中提到，凯特的父亲建议把这些玩偶送给当地的儿童医院，而不是退回。所以第二周凯特的家人把玩偶装车上，带到了儿童医院的游戏室。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1181.3,
+              1388.0
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Can the date you were born affect how successful your life is? According to recent research done in Australia, the answer is yes. The researchers found that the time when a person starts school has an enduring impact on their lives. Those who are relatively old compared to their classmates have certain advantages over them.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Previous research has found older students achieve better results. They are also more likely to attend university and become professional athletes, chief executives and even important politicians. But the Australian researchers wanted to discover what was driving these differences. They suspected older, more mature students obtained more self-confidence than their peers because they achieved better grades. To test this out, they conducted two studies. One was with high-school students and the other with more than 1,000 Australian adults aged between 24 and 60 years old. In the first study, more than 600 high-school students were surveyed about their tendency to take risks and feel confident.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  23,
+                  24
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "In the second study, those born on both sides of the cutoff date for starting school, were asked to complete online math questions and rate their performance.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "They were also asked about the risks they took while riding bicycles and managing their finances. The researchers found that older students displayed greater risk-taking tendencies. While risk-taking can be considered a negative attribute, it's also a characteristic of successful people, including athletes, political leaders and entrepreneurs.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "According to recent research conducted in Australia, what has a lasting impact on one's life?",
+                "options": {
+                  "A": "The time one starts school.",
+                  "B": "The classroom atmosphere.",
+                  "C": "The school that one attends.",
+                  "D": "The relationship with classmates."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。短文开头提到,澳大利亚的一项研究表明，一个人的出生日期会影响其有多成功。一个人开始上学的时间对他们的生活有着持久的影响。因此,答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文开头提到,澳大利亚的一项研究表明，一个人的出生日期会影响其有多成功。一个人开始上学的时间对他们的生活有着持久的影响。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What was the purpose of the Australian research?",
+                "options": {
+                  "A": "To help parents decide when to send their children to school.",
+                  "B": "To find causes for differences in the participants' performance.",
+                  "C": "To identify students having potential to be professional athletes.",
+                  "D": "To offer constructive suggestions for making educational policies."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。短文中提到，之前的研究发现，年龄大的学生成绩更好，他们也更有可能上大学，成为职业运动员、首席执行官甚至有名的政治家。但澳大利亚的研究人员希望发现是什么导致了这些差异。因此,答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文中提到，之前的研究发现，年龄大的学生成绩更好，他们也更有可能上大学，成为职业运动员、首席执行官甚至有名的政治家。但澳大利亚的研究人员希望发现是什么导致了这些差异。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "Who were the participants in the researchers' first study?",
+                "options": {
+                  "A": "Political leaders.",
+                  "B": "Financial analysts.",
+                  "C": "Professional athletes.",
+                  "D": "High-school students."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。短文中提到,在第一项研究中,600多名高中生接受了关于他们的冒险倾向和自信倾向的调查。因此,答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文中提到,在第一项研究中,600多名高中生接受了关于他们的冒险倾向和自信倾向的调查。因此,答案为D)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "According to the researchers, what is one characteristic of successful people?",
+                "options": {
+                  "A": "Leadership ability.",
+                  "B": "Commitment to work.",
+                  "C": "Risk-taking.",
+                  "D": "Self-confidence."
+                },
+                "answer": "C",
+                "analysis": "细节推断题。短文最后提到,尽管冒险可能被认为是一种负面特征，但这也是成功人士的一个特征。由此可知，冒险是成功人士的一个特征。因此,答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文最后提到,尽管冒险可能被认为是一种负面特征，但这也是成功人士的一个特征。由此可知，冒险是成功人士的一个特征。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "It's a fantasy that goes back centuries: a message in a bottle, carried ashore from far-off lands. Authors, artists and children {{26}} have dreamed of such a gift from the sea. This time, though, it's not a bottle that washes ashore. It's eggs—thousands of little toy eggs. That's what happened on the German island of Langegoog this week.\n\nLying just off the North Sea coast, it found itself {{27}} by an invasion of colored plastic eggs-much to the {{28}} of local children, because the eggs contained toys. Police {{29}} the eggs came from a freighter that lost part of its cargo during an unusually {{30}} storm, the worst to hit Germany's northeastern coast since 2006. At any rate, what was lost has now been found by many of the community's littlest residents. \"The surprise eggs have found their way to freedom,\" said Mayor Uwe Garrels. However, the joy of the moment {{31}} off soon. \"At first I thought this was a wonder, because everything was so {{32}}, but then we realized that this is a huge {{33}} in the end,\" said the mayor. He also noted the plastic bags and other materials that have washed ashore on the island can cause serious problems for {{34}} Still, all these little eggs contained an extra treat with their toys. They {{35}} notes from afar. There was just one problem for the German children who received them: They were written in Russian.",
+      "passageZh": "这是一个可以追溯到数世纪以前的幻想：一条装在瓶子里的消息，从遥远的地方被带上岸。作家、艺术家和儿童都梦想着这样一份来自大海的礼物。然而，这一次，被冲上岸的不是一个瓶子。而是蛋——成千上万的小玩具蛋。这就是本周发生在德国朗格岛的事情。该岛位于北海海岸附近，发现自己被大量涌人的彩色塑料蛋包围了——这让当地的孩子非常高兴，因为蛋里有玩具。警方怀疑这些玩具蛋来自一艘货船，这艘货船在一场异常强烈的风暴中丢失了部分货物，这是自2006年以来袭击德国东北海岸的最严重的风暴。无论如何，丢失的东西现在已经被社区里许多最小的居民找到了。市长乌维·加勒尔斯说：“这些惊喜蛋找到了自由之路。”然而，这一刻的喜悦很快就消失了。市长说：“起初我认为这是一个奇迹，因为一切都是如此丰富多彩，但后来我们意识到,这最终会是一个巨大的麻烦。”他还指出，被冲到岛上的塑料袋和其他材料会对野生动物造成严重问题。尽管如此，所有这些小蛋除玩具外还有额外的乐趣。他们带着来自远方的消息。对于收到玩具蛋的德国孩子来说，问题只有一个：它们是用俄语写的。",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "wore",
+          "pos": "v.",
+          "meaning": "（wear的过去式）磨损"
+        },
+        {
+          "letter": "B",
+          "word": "wildlife",
+          "pos": "n.",
+          "meaning": "野生生物"
+        },
+        {
+          "letter": "C",
+          "word": "suspect",
+          "pos": "n./v./adj.",
+          "meaning": "嫌疑人"
+        },
+        {
+          "letter": "D",
+          "word": "struck",
+          "pos": "v.",
+          "meaning": "突然袭击"
+        },
+        {
+          "letter": "E",
+          "word": "similar",
+          "pos": "adj.",
+          "meaning": "相似的"
+        },
+        {
+          "letter": "F",
+          "word": "quantity",
+          "pos": "n.",
+          "meaning": "数量"
+        },
+        {
+          "letter": "G",
+          "word": "overthrown",
+          "pos": "v.",
+          "meaning": "n"
+        },
+        {
+          "letter": "H",
+          "word": "mess",
+          "pos": "n./v.",
+          "meaning": "麻烦"
+        },
+        {
+          "letter": "I",
+          "word": "intense",
+          "pos": "adj.",
+          "meaning": "强烈的"
+        },
+        {
+          "letter": "J",
+          "word": "human",
+          "pos": "n./adj.",
+          "meaning": "人"
+        },
+        {
+          "letter": "K",
+          "word": "effective",
+          "pos": "adj.",
+          "meaning": "有"
+        },
+        {
+          "letter": "L",
+          "word": "delight",
+          "pos": "n./v.",
+          "meaning": "高兴，快乐"
+        },
+        {
+          "letter": "M",
+          "word": "colorful",
+          "pos": "adj.",
+          "meaning": "色彩丰富的"
+        },
+        {
+          "letter": "N",
+          "word": "bore",
+          "pos": "n./v.",
+          "meaning": "令人厌烦的事"
+        },
+        {
+          "letter": "O",
+          "word": "alike",
+          "pos": "adj./adv.",
+          "meaning": "相似的"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "O",
+          "analysis": "【考点】副词辨析题。【语法判断】空格前是本句的主语，空格后是谓语动词，本句成分完整，因此空格处应填入副词作状语。【语义判断】空格所在句的意思是：作家、艺术家和儿童梦想着这样一份来自大海的礼物。由前一句可知,来自大海的礼物指的是含有消息的漂流瓶，而作家、艺术家和儿童都擅长想象，具有相似之处,而且他们都想要这样一份礼物，因此本空应填入含有“相似地，同样地”意义的副词，由此确定答案为 O）alike。且备选词中只有一个副词,由此也可确定答案。",
+          "analysisStructured": {
+            "conclusion": "选 O (alike · adj./adv. 相似的)：空格所在句的意思是：作家、艺术家和儿童梦想着这样一份来自大海的礼物。",
+            "locate": "空格前是本句的主语，空格后是谓语动词，本句成分完整，因此空格处应填入副词作状语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj./adv.（本题选 alike）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "D",
+          "analysis": "【考点】动词辨析题。【语法判断】空格前的itself是宾语，后面是by引导的介词短语，因此本空应填入动词的过去分词。【语义判断】空格所在句的意思是：该岛位于北海海岸附近，发现自己被大量涌人的彩色塑料蛋。invasion本意为“人侵，侵略”，为了语义协调一致，所以本空应填入含有“袭击”等意义的动词过去分词，由此确定 答案为D）struck。备选的其他动词过去分词均没有此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 D (struck · v. 突然袭击)：空格所在句的意思是：该岛位于北海海岸附近，发现自己被大量涌人的彩色塑料蛋。invasion本意为“人侵，侵略”，为了语义协调一致，所以本空应填入含有“袭击”等意义的动词过去分词，由此确定 答案为D）struck。",
+            "locate": "空格前的itself是宾语，后面是by引导的介词短语，因此本空应填入动词的过去分词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 struck）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "L",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前有定冠词 the,后面是 of 引导的介词短语，因此本空应填入名词。【语义判断】空格所在句的意思是：该岛位于北海海岸附近，发现自己被大量涌入的彩色塑料蛋包围了——这让当地的孩子们非常 ,因为蛋里有玩具。由句意可知，玩具会让孩子们高兴，因此本空应填入含有“高兴，欢喜”意义的名词，由此确定 答案为L）delight。备选的其他名词均没有此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 L (delight · n./v. 高兴，快乐)：空格所在句的意思是：该岛位于北海海岸附近，发现自己被大量涌入的彩色塑料蛋包围了——这让当地的孩子们非常 ,因为蛋里有玩具。由句意可知，玩具会让孩子们高兴，因此本空应填入含有“高兴，欢喜”意义的名词，由此确定 答案为L）delight。",
+            "locate": "空格前有定冠词 the,后面是 of 引导的介词短语，因此本空应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：the + [名词] + and + 名词（冠词 the 后面一定跟名词，并与后面并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "C",
+          "analysis": "【考点】动词辨析题。【语法判断】空格前的 police 是主语,后面是宾语从句，因此本空应填入动词作谓语。【语义判断】空格所在句的意思是：警方这些玩具蛋来自一艘货船，这艘货船在一场风暴中丢失了部分货物，这是自2006年以来袭击德国东北海岸的最严重的风暴。由句意可知，货船在风暴中丢失了货物，但文中并未提到确切的证据，所以警方猜测这些玩具蛋来自该货船，因此本空应填入含有“猜测，怀疑”意义的动词，由此确定答案为 C)suspect。备选的其他动词均没有此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 C (suspect · n./v./adj. 嫌疑人)：空格所在句的意思是：警方这些玩具蛋来自一艘货船，这艘货船在一场风暴中丢失了部分货物，这是自2006年以来袭击德国东北海岸的最严重的风暴。",
+            "locate": "空格前的 police 是主语,后面是宾语从句，因此本空应填入动词作谓语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词原形/谓语]（从句缺真正能做谓语的动词，不能填 -ing）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "I",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前有副词unusually，后有名词storm，因此本空应填入形容词。【语义判断】空格所在句的意思是：警方怀疑这些玩具蛋来自一艘货船，这艘货船在一场异常风暴中丢失了部分货物，这是自2006年以来袭击德国东北海岸的最严重的风暴。由句意可知，本空应填入表明风暴强烈程度的形容词，由此确定 答案为I）intense。其他备选形容词均不能修饰storm，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 I (intense · adj. 强烈的)：空格所在句的意思是：警方怀疑这些玩具蛋来自一艘货船，这艘货船在一场异常风暴中丢失了部分货物，这是自2006年以来袭击德国东北海岸的最严重的风暴。由句意可知，本空应填入表明风暴强烈程度的形容词，由此确定 答案为I）intense。",
+            "locate": "空格前有副词unusually，后有名词storm，因此本空应填入形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 intense）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "A",
+          "analysis": "【考点】动词辨析题。【语法判断】空格前的 the joy of the moment 是主语，因此本空应填入动词作谓语。【语义判断】空格所在句的意思是：然而，这一刻的喜悦很快就了。上文提到，这些玩具彩蛋让孩子们很高兴，而本句中的However说明与前一句构成转折,因此本空应填入含有“消失，没有”意义的动词，由此确定 答案为A）wore。wore的原形是wear，wear off 是动词词组，意为“逐渐消失”。备选的其他动词均不能与off 连用，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 A (wore · v. （wear的过去式）磨损)：空格所在句的意思是：然而，这一刻的喜悦很快就了。上文提到，这些玩具彩蛋让孩子们很高兴，而本句中的However说明与前一句构成转折,因此本空应填入含有“消失，没有”意义的动词，由此确定 答案为A）wore。",
+            "locate": "空格前的 the joy of the moment 是主语，因此本空应填入动词作谓语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词原形/谓语]（从句缺真正能做谓语的动词，不能填 -ing）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "M",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前有系动词was 和副词 so,因此本空应填入形容词。【语义判断】空格所在句的意思是：起初我认为这是一个奇迹,因为一切都是如此。本句中的 everything 指的是被冲上岸的玩具蛋，而第四段中提到colored plastic eggs，由此可知本空应填入含有“多彩的”意义的形容词，由此确定 答案为M）colorful。备选的其他形容词均没有此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 M (colorful · adj. 色彩丰富的)：空格所在句的意思是：起初我认为这是一个奇迹,因为一切都是如此。本句中的 everything 指的是被冲上岸的玩具蛋，而第四段中提到colored plastic eggs，由此可知本空应填入含有“多彩的”意义的形容词，由此确定 答案为M）colorful。",
+            "locate": "空格前有系动词was 和副词 so,因此本空应填入形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：to be + [形容词]（系动词 be 后接形容词；to be exact = 确切地说）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "H",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前有冠词a 和形容词 huge,因此本空应填入名词。【语义判断】空格所在句的意思是：但后来我们意识到，最终这是一个巨大的一。本句中的but说明与前一句构成转折,前一句是对冲上小岛的玩具蛋的正面评价，因此本句是负面评价，所以本空应填入含有负面色彩的名词，由此确定 答案为H)mess“麻烦；脏乱”。bore“令人厌烦的事”虽然含负面意义，但是与文义不符，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 H (mess · n./v. 麻烦)：空格所在句的意思是：但后来我们意识到，最终这是一个巨大的一。本句中的but说明与前一句构成转折,前一句是对冲上小岛的玩具蛋的正面评价，因此本句是负面评价，所以本空应填入含有负面色彩的名词，由此确定 答案为H)mess“麻烦；脏乱”。",
+            "locate": "空格前有冠词a 和形容词 huge,因此本空应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：形容词 + [名词]（形容词后面缺被修饰的名词）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "B",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前有介词for，因此本空应填入名词。【语义判断】空格所在句的意思是：他还指出，被冲到岛上的塑料袋和其他材料会对造成严重问题。由常识可知，塑料袋对环境、对野生生物有恶劣影响，因此本空应填入含有“环境”或“生物”意义的名词，由此确定 答案为B）wildlife“野生生物”。备选的其他名词均没有此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 B (wildlife · n. 野生生物)：空格所在句的意思是：他还指出，被冲到岛上的塑料袋和其他材料会对造成严重问题。由常识可知，塑料袋对环境、对野生生物有恶劣影响，因此本空应填入含有“环境”或“生物”意义的名词，由此确定 答案为B）wildlife“野生生物”。",
+            "locate": "空格前有介词for，因此本空应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 wildlife）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "N",
+          "analysis": "【考点】动词辨析题。【语法判断】空格前的They是主语，后面的notes是宾语，因此本空应填入动词作谓语。【语义判断】空格所在句的意思是：他们来自远方的消息。本句中They指的是前一句的all these little eggs，由句意可知，这些玩具蛋里包含着来自远方的消息，因此本空应填入含有“包含，含有”意义的动词，由此确定 答案为N）bore。bore的原形是bear,意为“带有，携带”。备选的其他动词均没有此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 N (bore · n./v. 令人厌烦的事)：空格所在句的意思是：他们来自远方的消息。本句中They指的是前一句的all these little eggs，由句意可知，这些玩具蛋里包含着来自远方的消息，因此本空应填入含有“包含，含有”意义的动词，由此确定 答案为N）bore。",
+            "locate": "空格前的They是主语，后面的notes是宾语，因此本空应填入动词作谓语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词原形/谓语]（从句缺真正能做谓语的动词，不能填 -ing）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by making the corresponding letter on Answer Sheet 2.",
+      "title": "Hyphenating your last name after marriage?",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "Congratulations on deciding to get married! While being married is great and wonderful, the act of getting married can be quite stressful. There is the planning of the ceremony itself, the merging (合并) of two households and all of the details involved in that. You also have to take the time to apply for your marriage license and then decide whether or not you are going to keep your last name or change it.",
+          "zh": "恭喜你决定要结婚了！尽管结婚很美好，但过程可能非常紧张。要策划婚礼，两个家庭要合并，以及与此相关的所有细节。你还需要抽出时间领结婚证，然后决定是否保留自己的姓氏或改变姓氏。"
+        },
+        {
+          "label": "B",
+          "en": "This is where a lot of people have trouble. Once upon a time, it was just customary for a bride to take her groom's last name as her own and abandon her maiden name completely. The act of keeping her own last name was considered taboo (禁忌) and people's eyebrows would raise right off their faces when they found out that the bride was even considering something so radical. Over time, though, more and more women are deciding to keep their last names.",
+          "zh": "这也是很多人觉得困难的地方。很久以前，新娘只需按照传统习俗，完全抛弃自己的婚前姓氏,将新郎的姓氏作为自己的姓氏。那时，保留自己的姓氏被人们视为禁忌，一旦人们发现新娘有这种激进的想法，就会瞬间皱起眉毛。然而，随着时间的推移，越来越多的女性决定保留自己已的姓氏。"
+        },
+        {
+          "label": "C",
+          "en": "There are a lot of reasons to want to keep your own last name. Hopefully you have a supportive groom who understands why this idea is the most appealing to you. A lot of times, though, the act of keeping your name is still something that causes concern. Even if your groom is fine with it, his family (or your own) might not be so understanding.",
+          "zh": "想要保留自己的姓氏的理由有很多。希望你的新郎能够理解为什么这个想法对你最有吸引力。然而很多时候，这种保留自己姓氏的行为仍然会引起关注。即使新郎没有问题，他的家人(或你自己的家人)也可能不太理解。"
+        },
+        {
+          "label": "D",
+          "en": "There are a couple of ways to compromise on the issue. You could choose an entirely new last name for the two of you to share. This way neither of you gets \"your\" way and you both have to deal with the legalities of going through a name change. Most of the time, though, the most popular compromise is to hyphenate your last name and the last name of your groom. For example, if your groom's name is John Smith and your name is Kate Jones, you would name yourself Kate Jones-Smith or Kate Smith-Jones. This allows you to keep going by your own last name while legally adopting your husband's last name at the same time.",
+          "zh": "关于这个问题有几种妥协的方式。你可以选择一个全新的姓氏，二位新人共用。这样你们两个都没保留自己之前的姓氏，都要处理更名的法律事务。但是大多数情况下，最流行的妥协方式是用连字符连接你的姓氏和新郎的姓氏。例如,新郎的名字是约翰·史密斯，你的名字是凯特·琼斯，你可以把自己命名为凯特·琼斯-史密斯或凯特·史密斯-琼斯。这使得你可以继续使用自己的姓氏，同时在法律上采用丈夫的姓氏。"
+        },
+        {
+          "label": "E",
+          "en": "The compromise is the biggest reason that so many women choose to hyphenate their last names. It is a way of you keeping your own identity while also making your future husband happy. It allows you to stay connected to accomplishments that you achieved before you got married. For example, many women who choose to hyphenate do so partially because they have earned higher educational degrees and certifications under their maiden names. They might have also had things published or publicized and want to stay connected to that identity. Hyphenating your last name can help you bridge the gap between your personal and professional lives. Many women who opt to simply keep their own names do so because they don't want to give up all that they have accomplished professionally. Adopting their husband's last name makes it hard for them to claim ownership of these accomplishments personally because they happened under their \"other\" name.",
+          "zh": "许多女性选择用连字符连接姓氏的最大原因就是要妥协。这种方式可以让你保持原有身份，同时还让未来的丈夫开心。这种方式也能让你与婚前取得的成就保持联系。例如，许多选择用连字符连接姓氏的女性这么做，部分原因是在未婚时，获得了高等教育的学位和证书。她们可能还发表了文章或受到了宣传，所以希望婚后能和婚前的身份保持联系。用连字符连接姓氏可以帮助你搭建个人和职业生活之间的桥梁。许多选择保留自己姓氏的女性之所以这样做，是因为她们不想放弃在职业上取得的成就。采用丈夫的姓氏会使她们难以宣称这些是自己的成就，因为这些成就都是她们用“其他”名字取得的。"
+        },
+        {
+          "label": "F",
+          "en": "While tradition is one thing, there isn't any logical reason to completely change your name. Keeping your name and joining it to your husband's through hyphenation is as legal as simply adopting his name or as simply keeping your own and leaving his out of the picture entirely.",
+          "zh": "传统固然重要，但完全改变自己的名字并没有任何逻辑上的理由。保留自己的名字,同时通过连字符将自己的姓氏和丈夫的姓氏合并在一起，这在法律上和简单地采用他的姓氏或保留自己的姓氏、完全忽略他的姓氏一样，都是合法的。"
+        },
+        {
+          "label": "G",
+          "en": "Probably the most important reason to consider hyphenation is your identity. You've spent your whole life building your identity under a certain name. Obviously you will still be you even if you've taken on your husband's last name and omitted yours entirely. At the same time, your name is associated with the identity you've built up and hyphenation allows you to respect that while also respecting tradition and your husband's family's identity.",
+          "zh": "考虑使用连字符的最重要的原因可能是你的身份。你花了一生的时间,在某个名字下建立自己的身份。显然，即使你采用了丈夫的姓氏，完全不用自己的姓氏，你还是你。与此同时，你的名字与你建立起来的身份相关，而连字符让你既尊重这一点，还尊重传统以及你丈夫家族的身份。"
+        },
+        {
+          "label": "H",
+          "en": "If you care about outside opinions on your name, you should know that a large portion of today's society is annoyed by the hyphenated name. Some people find it \"snobby\" (势利的) and others simply find it irritating because they have a hard time remembering which last name they are supposed to say first. Some people even believe that not simply adopting your husband's last name is a huge sign of disrespect and a lack of commitment.",
+          "zh": "如果你在意外界对你名字的看法，一定要知道，当今社会有很大一部分人很讨厌连字符名字。有些人认为这种名字很“势利”,有些人就是单纯认为这种名字很烦人，因为他们很难记住应该先用哪个姓称呼。一些人甚至认为，没有简单地采用丈夫的姓氏，就是一种极大的不尊重，缺少承诺。"
+        },
+        {
+          "label": "I",
+          "en": "It is possible that your future husband will find this choice offensive. Some men, regardless of how you might feel about such things, are traditionalists and feel that it is simply \"right\" for the woman to take the man's last name as her own. Whether your future husband insisting on your adopting his last name is a red flag to you or not, it is still something that you should take into consideration.",
+          "zh": "1 你未来的丈夫也可能会觉得你的选择冒犯了他。无论你对此怎么想，有些男人就是很传统，他们认为女人就应该把男人的姓氏作为自己的姓氏。无论你未来的丈夫是否坚持要你使用他的姓氏，这对你来说都是一个危险的信号，这件事仍然得慎重考虑。"
+        },
+        {
+          "label": "J",
+          "en": "There are all sorts of reasons to hyphenate your name or not to hyphenate your name. The basis for each of these things, however, is whether or not you are willing to make a compromise when it comes to changing your name. The hyphenation is the epitome (体现) of a compromise. One spouse wants a complete name change. The other spouse wants no name change. Hyphenating the two names is a way for each person to, at least a little bit, \"win\" the argument.",
+          "zh": "i 连接姓氏与否,各有其原因。然而,这些决定的基础在于,在改变自己的姓氏时,你是否愿意做出妥协。连字符就是妥协的体现。一方想要完全更改姓名。另一方则不想更改。把这两个姓氏连接起来，在一定程度上是一种双“赢”的方式。"
+        },
+        {
+          "label": "K",
+          "en": "And don't forget the legal stuff! Making the decision is just part of the process. From there you are going to have to legally change your name all over the place. You'll need to change your name at the bank, with social security, with your credit cards, on your driver's license, at the gym...everywhere. It's easy to get overwhelmed just thinking about it.",
+          "zh": "别忘了法律问题！做出决定只是过程的一部分。接下来，你需要在各个地方合法地更改姓名。你需要在银行、社保、信用卡、驾驶执照、健身房等所有地方更改你的姓名。想想就会感到不知所措。"
+        },
+        {
+          "label": "L",
+          "en": "What matters, of course, is that the two of you are going to be happily married-hopefully for the rest of your lives. At the end of the day, whether you each keep your names, whether you come up with an entirely new name for the two of you to share or whether you hyphenate your current last names, what matters is that you love each other and are going to be joining your lives together. Try to remember that as you are staring at the application for your marriage license and filling out the portion that reads \"name after you get married\" (or whatever the legalese for that might be).",
+          "zh": "当然,最重要的是，你们将会幸福地结婚——希望余生也都能幸福。在那一天结束时,无论你们是否保留各自的姓氏，是否想出一个全新的姓氏供两个人使用，还是想用连字符连接你们目前的姓氏，最重要的是你们彼此相爱,共度余生。在填写结婚证申请表并填写“婚后姓名”（或任何类似的法律术语）时，请记住这一点。"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "Many people today still find name hyphenation upon marriage unacceptable.",
+          "answer": "H",
+          "evidenceQuote": "Some people find it \"snobby\" (势利的) and others simply find it irritating because they have a hard time remembering which last name they are supposed to say first.",
+          "analysis": "【定位】由题干中的Many people today、name hyphenation和unacceptable定位到文章H)段第一句。【精析】同义转述题。定位句提到，如果你在意外界对你名字的看法，一定要知道，当今社会有很大一部分人很讨厌连字符名字。题干中的Many people today是对定位句中 a large portion of today's society的同义转述，题干中的name hyphenation对应定位句中的hyphenated name，题干中的unacceptable是对定位句中 annoyed的同义转述，故 答案为H)。",
+          "analysisStructured": {
+            "conclusion": "选 H：定位句提到，如果你在意外界对你名字的看法，一定要知道，当今社会有很大一部分人很讨厌连字符名字。",
+            "locate": "由题干中的Many people today、name hyphenation和unacceptable定位到文章H)段第一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "a large portion of today's society",
+                "target": "Many people today",
+                "note": "同义替换"
+              },
+              {
+                "source": "hyphenated name",
+                "target": "name hyphenation",
+                "note": "同义替换"
+              },
+              {
+                "source": "annoyed",
+                "target": "unacceptable",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "As a compromise, a bride will in most cases adopt a name that combines the couple's last names.",
+          "answer": "D",
+          "evidenceQuote": "Most of the time, though, the most popular compromise is to hyphenate your last name and the last name of your groom.",
+          "analysis": "【定位】由题干中的compromise、in most cases和combines the couple's last names定位到文章D)段第四句。【精析】同义转述题。定位句指出，大多数情况下，最流行的妥协方式是用连字符连接你的姓氏和新郎的姓氏。题干中的 compromise在定位句中直接出现，题干中的 in most cases 是对定位句中Most of the time的同义转述,题干中的 combines the couple's last names 是对定位句中 hyphenate your last name and the last name of your groom的同义转述，故 答案为D）。",
+          "analysisStructured": {
+            "conclusion": "选 D：定位句指出，大多数情况下，最流行的妥协方式是用连字符连接你的姓氏和新郎的姓氏。",
+            "locate": "由题干中的compromise、in most cases和combines the couple's last names定位到文章D)段第四句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "Most of the time",
+                "target": "in most cases",
+                "note": "同义替换"
+              },
+              {
+                "source": "hyphenate your last name and the last name of your groom",
+                "target": "combines the couple's last names",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "The bride should consider adopting her groom's last name whether he feels strongly about it or not.",
+          "answer": "I",
+          "evidenceQuote": "Whether your future husband insisting on your adopting his last name is a red flag to you or not, it is still something that you should take into consideration.",
+          "analysis": "【定位】由题干中的 consider adopting her groom's last name 和 feels strongly定位到文章 I)段最后一句。【精析】同义转述题。定位句指出，无论你未来的丈夫是否坚持要你使用他的姓氏，这对你来说都是一个危险的信号，这件事仍然得慎重考虑。题干中的 consider 和 he feels strongly分别对应定位句中的 take into consideration 和 insisting on,故答案为 I)。",
+          "analysisStructured": {
+            "conclusion": "选 I：定位句指出，无论你未来的丈夫是否坚持要你使用他的姓氏，这对你来说都是一个危险的信号，这件事仍然得慎重考虑。",
+            "locate": "由题干中的 consider adopting her groom's last name 和 feels strongly定位到文章 I)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "Making preparations for marriage causes a lot of stress.",
+          "answer": "A",
+          "evidenceQuote": "While being married is great and wonderful, the act of getting married can be quite stressful.",
+          "analysis": "【定位】由题干中的 preparations for marriage 和stress 定位到文章A)段第二、三句。【精析】细节归纳题。定位句指出，尽管结婚很美好,但过程可能非常紧张。要策划婚礼,两个家庭要合并,以及与此相关的所有细节。题干中的Making preparations for marriage 是对定位段第三句的总结,题干中的 causes a lot of stress 对应定位句中的stressful,故 答案为A)。",
+          "analysisStructured": {
+            "conclusion": "选 A：定位句指出，尽管结婚很美好,但过程可能非常紧张。要策划婚礼,两个家庭要合并,以及与此相关的所有细节。",
+            "locate": "由题干中的 preparations for marriage 和stress 定位到文章A)段第二、三句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "stressful",
+                "target": "causes a lot of stress",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "Hyphenating the last names could be a win-win solution should arguments arise about what name to adopt upon marriage.",
+          "answer": "J",
+          "evidenceQuote": "Hyphenating the two names is a way for each person to, at least a little bit, \"win\" the argument.",
+          "analysis": "【定位】由题干中的 win-win solution 和 arguments定位到文章J)段最后一句。【精析】同义转述题。定位句指出，把这两个姓氏连接起来,在一定程度上是一种双“赢”的方式。题干中的 a win-win solution 和 arguments arisethe argument,故答案为 J)。其中要注意题干中的should arguments arise about what name to adopt upon marriage为省略if的倒装句，其完整句式为if arguments should arise about what name to adopt upon marriage.",
+          "analysisStructured": {
+            "conclusion": "选 J：定位句指出，把这两个姓氏连接起来,在一定程度上是一种双“赢”的方式。题干中的 a win-win solution 和 arguments arisethe argument,故答案为 J)。",
+            "locate": "由题干中的 win-win solution 和 arguments定位到文章J)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "It used to be considered socially unacceptable for a bride to retain her maiden name.",
+          "answer": "B",
+          "evidenceQuote": "Once upon a time, it was just customary for a bride to take her groom's last name as her own and abandon her maiden name completely.",
+          "analysis": "【定位】由题干中的 socially unacceptable和retain her maiden name 定位到文章 B)段第二、三句。【精析】细节归纳题。定位句指出，很久以前，新娘只需按照传统习俗，完全抛弃自己的婚前姓氏，将新郎的姓氏作为自己的姓氏。那时，保留自己的姓氏被人们视为禁忌，一旦人们发现新娘有这种激进的想法，就会瞬间皱起眉毛。题干是对定位句的总结概括，故 答案为B)。",
+          "analysisStructured": {
+            "conclusion": "选 B：定位句指出，很久以前，新娘只需按照传统习俗，完全抛弃自己的婚前姓氏，将新郎的姓氏作为自己的姓氏。那时，保留自己的姓氏被人们视为禁忌，一旦人们发现新娘有这种激进的想法，就会瞬间皱起眉毛。",
+            "locate": "由题干中的 socially unacceptable和retain her maiden name 定位到文章 B)段第二、三句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "The bride who adopts a hyphenated last name after marriage can maintain connections with their past achievements.",
+          "answer": "E",
+          "evidenceQuote": "The compromise is the biggest reason that so many women choose to hyphenate their last names.",
+          "analysis": "【定位】由题干中的maintain connections和past achievements定位到文章E)段第三句。【精析】同义转述题。定位句指出，这种方式也能让你与婚前取得的成就保持联系。题干中的maintain connections with their past achievements对应定位句中的 stay connected to accomplishments that you achieved before you got married,故答案为 E)。",
+          "analysisStructured": {
+            "conclusion": "选 E：定位句指出，这种方式也能让你与婚前取得的成就保持联系。",
+            "locate": "由题干中的maintain connections和past achievements定位到文章E)段第三句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "Hyphenating names allows the bride to preserve her own identity while respecting tradition.",
+          "answer": "G",
+          "evidenceQuote": "At the same time, your name is associated with the identity you've built up and hyphenation allows you to respect that while also respecting tradition and your husband's family's identity.",
+          "analysis": "【定位】由题干中的preserve her own identity和respecting tradition定位到文章 G)段最后一句。【精析】细节归纳题。定位句指出,与此同时,你的名字与你建立起来的身份相关，而连字符让你既尊重这一点，还尊重传统以及你丈夫家族的身份。题干是对定位句的总结归纳,故 答案为G)。",
+          "analysisStructured": {
+            "conclusion": "选 G：定位句指出,与此同时,你的名字与你建立起来的身份相关，而连字符让你既尊重这一点，还尊重传统以及你丈夫家族的身份。题干是对定位句的总结归纳,故 答案为G)。",
+            "locate": "由题干中的preserve her own identity和respecting tradition定位到文章 G)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "No matter what name the bride adopts, it is most important that the newly weds truly love each other.",
+          "answer": "L",
+          "evidenceQuote": "At the end of the day, whether you each keep your names, whether you come up with an entirely new name for the two of you to share or whether you hyphenate your current last names, what matters is that you love each other and are going to be joining your lives together.",
+          "analysis": "【定位】由题干中的 most important 和 love each other定位到文章 L)段第二句。【精析】细节归纳题。定位句指出,在那一天结束时,无论你们是否保留各自的姓氏，是否想出一个全新的姓氏供两个人使用，还是想用连字符连接你们目前的姓氏，最重要的是你们彼此相爱，共度余生。题干中的 No matter what name the bride adopts是对定位句whether you each keep your names, whether you come up with an entirely new name for the two of you to share or whether you hyphenate your current last names 的总结。题干中的 it is most important 对应定位句中的What matters,题干中的 love each other在定位句中直接出现,故 答案为L)。",
+          "analysisStructured": {
+            "conclusion": "选 L：定位句指出,在那一天结束时,无论你们是否保留各自的姓氏，是否想出一个全新的姓氏供两个人使用，还是想用连字符连接你们目前的姓氏，最重要的是你们彼此相爱，共度余生。",
+            "locate": "由题干中的 most important 和 love each other定位到文章 L)段第二句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "What matters",
+                "target": "it is most important",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "Legally speaking, the bride is free to choose whatever name she prefers.",
+          "answer": "F",
+          "evidenceQuote": "While tradition is one thing, there isn't any logical reason to completely change your name.",
+          "analysis": "【定位】由题干中的,Legally和free to choose whatever name she prefers 定位到文章 F)段最后一句。【精析】细节归纳题。定位句指出，保留自己的名字，同时通过连字符将自己的姓氏和丈夫的姓氏合并在一起，这在法律上和简单地采用他的姓氏或保留自己的姓氏、完全忽略他的姓氏一样，都是合法的。题干是对定位句内容的总结概括，故答案为 F)。",
+          "analysisStructured": {
+            "conclusion": "选 F：定位句指出，保留自己的名字，同时通过连字符将自己的姓氏和丈夫的姓氏合并在一起，这在法律上和简单地采用他的姓氏或保留自己的姓氏、完全忽略他的姓氏一样，都是合法的。题干是对定位句内容的总结概括，故答案为 F)。",
+            "locate": "由题干中的,Legally和free to choose whatever name she prefers 定位到文章 F)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C)and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "It's good to be smart. After all, intelligent people earn more money, accumulate more wealth, and even live longer. But there's another side to the story. The brightest people and strongest leaders sometimes make errors others don't, especially in situations that require common sense.",
+            "Travis Bradberry, president at TalentSmart, explained in his post Why Smart People Act So Stupid that \"Rational thinking and intelligence don't tend to go hand in hand. Intelligent people are more prone to silly mistakes because of blind spots in how they use logic. These blind spots exist because smart people tend to be overconfident in their reasoning abilities.\" They are so used to being right and having quick answers that they don't even realise when they're making a mess by answering without thinking things through.",
+            "A lifetime of praise leads smart people to develop too much faith in their intelligence and abilities. They often fail to recognise when they need help, and when they do recognise it, they tend to believe that no one else is capable of providing it.",
+            "\"It's hard for anyone to graciously accept the fact that they're wrong. It's even harder for smart people because they grow so used to being right all the time that it becomes a part of their identity,\" Bradberry wrote. \"For smart people, being wrong can feel like a personal attack, and being right, a necessity.",
+            "Smart people also have a hard time accepting feedback. They tend to undervalue the opinions of others, which means they have trouble believing that anyone is qualified to give them useful feedback. Not only does this tendency hinder their growth and performance, it can lead to harmful relationships, both personally and professionally.",
+            "Smart people develop overachieving personalities because things come so easily to them. They simply don't understand how hard some people have to work to accomplish the same things, and because of that, they push people too hard. They set the bar too high, and when people take too long or don't get things quite right, they assume it's due to a lack of effort. So they push even harder."
+          ],
+          "paragraphsZh": [
+            "聪明是好事。毕竟,聪明的人赚更多的钱,积累更多的财富,甚至寿命更长。但故事还有另一面。最聪明的人和最强的领导者有时会犯别人不犯的错误，特别是在需要常识的情况下。",
+            "TalentSmart总裁特拉维斯·布拉德贝里在《为什么聪明人如此愚蠢》一文中解释道，“理性思维和智力并非密切相关的。聪明人更容易犯愚蠢的错误，因为他们使用逻辑的方式存在盲点。这些盲点之所以存在，是因为聪明人往往对自己的推理能力过于自信。他们太习惯于正确和快速回答，以至于他们甚至没有意识到在没有考虑清楚的情况下回答会把事情搞得一团糟。",
+            "一辈子都在接受赞美会让聪明人对自己的智力和能力产生过多的信心。他们往往意识不到自己何时需要帮助，而当他们确实意识到需要时，他们往往认为没有其他人能够提供帮助。",
+            "布拉德贝里写道：“任何人都很难优雅地接受自己错了的事实。聪明人更难接受，因为他们已经习惯了一直正确，这成为他们身份的一部分，对于聪明人来说，犯错可能会感觉像是人身攻击，而正确则是必需品。”",
+            "聪明人也很难接受反馈。他们往往低估他人的意见，这意味着他们很难相信任何人都有资格向他们提供有用的反馈。这种倾向不仅会阻碍他们的成长和表现，还会对各种关系造成伤害，包括个人关系和职业关系。",
+            "聪明的人会发展出一味追求成功的性格，因为事情对他们来说很容易。他们根本不明白有些人为了完成同样的事情需要付出多大的努力，因此，他们把别人逼得太紧了。他们把标准定得太高，当别人花了太长时间或没有把事情做好时，他们会认为这是由于不够努力。所以他们逼得更紧了。"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What do we learn from the passage about the brightest people?",
+              "options": {
+                "A": "They can make silly mistakes in straightforward situations.",
+                "B": "They usually turn a blind eye to their own weaknesses.",
+                "C": "They are admired by people around them.",
+                "D": "They can differ in their personalities."
+              },
+              "answer": "A",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的The brightest people定位到首段最后一句。【精析】推理判断题。定位句指出，最聪明的人和最强的领导者有时会犯别人不犯的错误，特别是在需要常识的情况下。换言之，最聪明的人有时候会在一些简单的情况下犯错误，故 答案为A)。【避错】文章第二段第三句提到，聪明人往往对自己的推理能力过于自信，并非对自己的弱点视而不见,故可以排除B)项；文章最后一段第一句提到,聪明的人会发展出一味追求成功的性格，但没有提及聪明人是否性格各有不同，故可以排除D)项；C)项在文中没有提及，故可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句指出，最聪明的人和最强的领导者有时会犯别人不犯的错误，特别是在需要常识的情况下。换言之，最聪明的人有时候会在一些简单的情况下犯错误，故 答案为A)。",
+                "locate": "由题干中的The brightest people定位到首段最后一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "文章第二段第三句提到，聪明人往往对自己的推理能力过于自信，并非对自己的弱点视而不见,故可以排除B)项"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "C)项在文中没有提及，故可以排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "文章最后一段第一句提到,聪明的人会发展出一味追求成功的性格，但没有提及聪明人是否性格各有不同，故可以排除D)项"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What accounts for the existence of intelligent people's logical blind spots?",
+              "options": {
+                "A": "Their irrational way of thinking.",
+                "B": "Too much faith in their ability to think.",
+                "C": "Their ignorance of behavioural science.",
+                "D": "Too much concern about their work."
+              },
+              "answer": "B",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的 intelligent people's logical blind spots定位到第二段第三句。【精析】细节辨认题。定位句提到，这些盲点之所以存在，是因为聪明人往往对自己的推理能力过于自信。由此可知，过于相信自己的思考能力导致了聪明人逻辑盲点的存在，故 答案为B）。【避错】文章第二段第一句提到，理性思维和智力并非密切相关的，并没有提及聪明人不理性，故排除A)项；C)项和D)项在文中没有提及，故可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句提到，这些盲点之所以存在，是因为聪明人往往对自己的推理能力过于自信。由此可知，过于相信自己的思考能力导致了聪明人逻辑盲点的存在，故 答案为B）。",
+                "locate": "由题干中的 intelligent people's logical blind spots定位到第二段第三句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "文章第二段第一句提到，理性思维和智力并非密切相关的，并没有提及聪明人不理性，故排除A)项"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "C)项和D)项在文中没有提及，故可以排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "C)项和D)项在文中没有提及，故可以排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 48,
+              "stem": "How do smart people react when they are found to be wrong?",
+              "options": {
+                "A": "They shift the blame to others.",
+                "B": "They graciously accept the facts.",
+                "C": "They may feel shocked.",
+                "D": "They may get offended."
+              },
+              "answer": "D",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的 Smart People、they are found to be wrong定位到第四段最后一句。：【精析】推理判断题。定位句指出，对于聪明人来说，犯错可能会感觉像是人身攻击，而正确则是必需品。由此可见，聪明人如果被发现犯错，可能会觉得被冒犯了，故 答案为D)。【避错】第四段第一、二句提到，任何人都很难优雅地接受自己错了的事实。聪明人更难接受。即聪明人也很难优雅地接受自己错了的事实，故排除B)。A)项和C)项在文中没有提及，故可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句指出，对于聪明人来说，犯错可能会感觉像是人身攻击，而正确则是必需品。由此可见，聪明人如果被发现犯错，可能会觉得被冒犯了，故 答案为D)。",
+                "locate": "由题干中的 Smart People、they are found to be wrong定位到第四段最后一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "A)项和C)项在文中没有提及，故可以排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "第四段第一、二句提到，任何人都很难优雅地接受自己错了的事实。聪明人更难接受。即聪明人也很难优雅地接受自己错了的事实，故排除B)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "A)项和C)项在文中没有提及，故可以排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What may happen to smart people who find it difficult to accept suggestions?",
+              "options": {
+                "A": "They may suffer in their professional and private life.",
+                "B": "They may lose faith in their administrative abilities.",
+                "C": "They may commit more errors than ever before.",
+                "D": "They may experience a lot of emotional stress."
+              },
+              "answer": "A",
+              "evidencePara": 5,
+              "analysis": "【定位】由题干中的Smart People、find it difficult定位到第五段第二、三句。【精析】推理判断题。定位句提到,聪明人很难相信任何人都有资格向他们提供有用的反馈。这种倾向不仅会阻碍他们的成长和表现，还会对各种关系造成伤害，包括个人关系和职业关系。换言之，那些很难接受建议的聪明人可能会在职业和私人生活中吃苦头，故 答案为A）。【避错】文章第五段最后一句提到，这种倾向不仅会阻碍聪明人的成长和表现，还会对个人关系和职业关系造成伤害，但没有提及管理能力，也没有提及聪明人是否会犯更多的错误，故排除B)项和C项。文章第四段最后一句提到，对于聪明人来说，犯错可能会感觉像是人身攻击，而正确则是必需品。即聪明人被发现犯错时可能会有情绪压力，而非别人给予意见时，故D)项不符合文义，可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句提到,聪明人很难相信任何人都有资格向他们提供有用的反馈。这种倾向不仅会阻碍他们的成长和表现，还会对各种关系造成伤害，包括个人关系和职业关系。",
+                "locate": "由题干中的Smart People、find it difficult定位到第五段第二、三句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "文章第五段最后一句提到，这种倾向不仅会阻碍聪明人的成长和表现，还会对个人关系和职业关系造成伤害，但没有提及管理能力，也没有提及聪明人是否会犯更多的错误，故排除B)项和C项"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "文章第五段最后一句提到，这种倾向不仅会阻碍聪明人的成长和表现，还会对个人关系和职业关系造成伤害，但没有提及管理能力，也没有提及聪明人是否会犯更多的错误，故排除B)项和C项"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "文章第四段最后一句提到，对于聪明人来说，犯错可能会感觉像是人身攻击，而正确则是必需品。即聪明人被发现犯错时可能会有情绪压力，而非别人给予意见时，故D)项不符合文义，可以排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What is said about those working with or under overachieving people?",
+              "options": {
+                "A": "They put a lot of effort into their work.",
+                "B": "They set higher goals for themselves.",
+                "C": "They are under increasing pressure.",
+                "D": "They take less time to get things done."
+              },
+              "answer": "C",
+              "evidencePara": 6,
+              "analysis": "【定位】由题干中的those working with or under overachieving people定位到最后一段。【精析】推理判断题。最后一段指出，聪明的人会发展出一味追求成功的性格，因为事情对他们来说很容易。他们把别人逼得很紧，把标准定得很高。当别人花了太长时间或没有把事情做好时，他们会认为这是由于不够努力。所以他们会逼得更紧。由此可以推知,对于那些和一味追求成功的人一起工作，或在这样的人手下工作的人而言，他们面临着越来越大的压力。故 答案为C)。【避错】文章最后一段第二句提到，聪明人根本不明白有些人为了完成同样的事情需要付出多大的努力，但没有提及与聪明人一起工作或在聪明人手下工作的人是否真的付出了努力，故可以排除A)项；最后一段倒数第二句提到，他们把标准定得太高，这里的They指的是Smart People，故可以排除B)项；最后一段倒数第二句提到，别人花了太长时间或没有把事情做好，并非花的时间更少，故排除D)项。",
+              "analysisStructured": {
+                "conclusion": "选 C：最后一段指出，聪明的人会发展出一味追求成功的性格，因为事情对他们来说很容易。他们把别人逼得很紧，把标准定得很高。",
+                "locate": "由题干中的those working with or under overachieving people定位到最后一段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "文章最后一段第二句提到，聪明人根本不明白有些人为了完成同样的事情需要付出多大的努力，但没有提及与聪明人一起工作或在聪明人手下工作的人是否真的付出了努力，故可以排除A)项"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "最后一段倒数第二句提到，他们把标准定得太高，这里的They指的是Smart People，故可以排除B)项"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "最后一段倒数第二句提到，别人花了太长时间或没有把事情做好，并非花的时间更少，故排除D)项"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "Of the endless troubles that come with being driven from one's home country, losing educational certificates may seem small. But it isn't. Refugees who settle in other countries often find themselves unable to continue on their previous career path due to a new set of employer standards or skills requirements. To solve this problem, the U.S. State Department is posing a solution: online learning.",
+            "The State Department will announce a partnership with an online education platform called Coursera. The platform will allow refugees worldwide to take thousands of online courses for free. \"Coursera for Refugees\" will be available for any non-profit group that supports refugees in any country, as well as individual refugees. They can apply for fully funded access to Coursera's course catalog, which means they can take all of the platform's classes and obtain professional certificates for free. The platform currently offers professor-led lectures on a broad range of topics, from data science to fashion design.",
+            "As the world migrant crisis intensifies, employment is becoming a global concern. The new program aims to aid refugees by offering \"important skills that will help them in the global economy,\" Evan Ryan, U.S. assistant secretary of state for educational and cultural affairs, said on a press call last week. \"What we don't want to do is not act,\" added Coursera chief operations officer Lila Ibrahim.",
+            "The idea isn't without problems. For one, starting a new career path isn't as simple as watching a few videos and obtaining an online certificate; even those looking to continue previous careers can't simply rely on an online lecture to get them up-to-date on standards, policies, and practices. For another, most of the classes on Coursera are in English, and though there are plans to add translations, language barriers can be a big obstacle. Then there are the questions over the value of massive open online courses (MOOCs) themselves—both for refugees and for average learners.",
+            "But it's still early days and there are signs of hope. In 2015, a joint study found 72% of people taking the MOOCs saw career benefits afterwards."
+          ],
+          "paragraphsZh": [
+            "在被赶出祖国所带来的无穷无尽的麻烦中,失去学历证书似乎微不足道。但事实并非如此。在其他国家定居的难民往往发现，由于新的雇主标准或技能要求，他们无法继续之前的职业道路。为了解决这个问题，美国国务院提出了一个解决方案：在线学习。",
+            "美国国务院将宣布与名为 Coursera 的在线教育平台建立合作关系。该平台将允许来自世界各地的难民免费参加数以千计的在线课程。“难民免费在线公开课”将面向所有国家支持难民的非营利性组织，以及难民个人开放。他们可以申请获得 Coursera课程目录的全额资助,这意味着他们可以免费参加该平台的所有课程并获得专业证书。该平台目前提供教授主导的讲座,主题广泛,从数据科学到服装设计都有。",
+            "随着世界移民危机的加剧,就业正成为全球关注的问题。美国负责教育和文化事务的助理国务卿埃文·瑞安上周在新闻发布会上表示,新计划旨在通过提供“有助于他们在全球经济中发挥作用的重要技能”来帮助难民。Coursera首席运营官莉拉·易卜拉欣补充道：“我们不想做的就是不行动。”",
+            "这个想法并非没有问题。首先，开始一条新的职业道路并不像观看几段视频和获得在线证书那么简单；即使是那些希望继续之前职业生涯的人，也不能简单地依靠在线讲座让自己来了解最新的标准、政策和实践。另一方面,Coursera上的大部分课程都是英语的,尽管有增加翻译的计划,但语言障碍可能是一个很大的障碍。还有一个问题是,大型开放式网络课程(慕课)本身对难民和普通学习者的价值。",
+            "但现在仍处于早期阶段，有希望的迹象。2015年，一项联合研究发现,72%的参加慕课的人在之后看到了职业发展的好处。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "Why is the U.S. State Department launching an online learning program for refugees?",
+              "options": {
+                "A": "To enable them to settle down in host countries.",
+                "B": "To allow them to learn as many job skills as possible.",
+                "C": "To offer them a platform to pursue advanced degrees.",
+                "D": "To help them to meet new employment standards."
+              },
+              "answer": "D",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的 the U.S.State Department、an online learning program for refugees 定位到首段最后两句。【精析】推理判断题。定位句指出，在其他国家定居的难民往往发现，由于新的雇主标准或技能要求，他们无法继续之前的职业道路。为了解决这个问题，美国国务院提出了一个解决方案：在线学习。换言之，美国国务院要为难民推出在线学习项目，目的是帮助他们达到新的就业标准，故 答案为D）。【避错】文章首段倒数第二句提到，难民在其他国家定居，但这并不是美国国务院推出在线学习项目的目的，故可以排除A)项；文章第二段第二句提到，难民可以免费参加数以千计的在线课程，但没有提及是否越多越好,故可以排除B)项;结合文章首段和第三段可知，美国国务院为难民推出在线课程的目的是帮助他们达到新的就业标准，而不是为他们提供追求更高学位的平台，故可以排除C)。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句指出，在其他国家定居的难民往往发现，由于新的雇主标准或技能要求，他们无法继续之前的职业道路。为了解决这个问题，美国国务院提出了一个解决方案：在线学习。",
+                "locate": "由题干中的 the U.S.State Department、an online learning program for refugees 定位到首段最后两句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "文章首段倒数第二句提到，难民在其他国家定居，但这并不是美国国务院推出在线学习项目的目的，故可以排除A)项"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "文章第二段第二句提到，难民可以免费参加数以千计的在线课程，但没有提及是否越多越好,故可以排除B)项"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "结合文章首段和第三段可知，美国国务院为难民推出在线课程的目的是帮助他们达到新的就业标准，而不是为他们提供追求更高学位的平台，故可以排除C)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What do we know about \"Coursera for Refugees\"?",
+              "options": {
+                "A": "It provides refugees with a wide range of courses free of charge.",
+                "B": "It offers free online data services for refugees around the world.",
+                "C": "It allows refugees to obtain degrees in various academic fields.",
+                "D": "It supplies refugees with a great variety of job opportunities."
+              },
+              "answer": "A",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的Coursera for Refugees定位到第二段第三到五句。【精析】细节辨认题。定位句指出，“难民免费在线公开课”将面向所有国家支持难民的非营利性组织，以及难民个人开放。他们可以免费参加该平台的所有课程并获得专业证书，该平台目前提供教授主导的讲座，主题广泛,故 答案为A)。【避错】文章第二段最后一句提到,该平台目前提供教授主导的讲座，主题从数据科学到服装设计都有，即该平台有数据科学的相关课程，并非提供在线数据服务，故可以排除B)项;文章第二段最后一句提到，该平台目前提供教授主导的讲座，主题很广泛，并非允许难民获得不同学术领域的学位，故可以排除C)项;结合文章第一段和第二段可知，该平台只是向难民提供各类免费课程，帮助他们达到新的就业标准，并非提供就业机会，故可以排除D)项。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句指出，“难民免费在线公开课”将面向所有国家支持难民的非营利性组织，以及难民个人开放。他们可以免费参加该平台的所有课程并获得专业证书，该平台目前提供教授主导的讲座，主题广泛,故 答案为A)。",
+                "locate": "由题干中的Coursera for Refugees定位到第二段第三到五句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "文章第二段最后一句提到,该平台目前提供教授主导的讲座，主题从数据科学到服装设计都有，即该平台有数据科学的相关课程，并非提供在线数据服务，故可以排除B)项"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "文章第二段最后一句提到，该平台目前提供教授主导的讲座，主题很广泛，并非允许难民获得不同学术领域的学位，故可以排除C)项"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "结合文章第一段和第二段可知，该平台只是向难民提供各类免费课程，帮助他们达到新的就业标准，并非提供就业机会，故可以排除D)项"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What does the passage say is a consequence of the global migrant crisis?",
+              "options": {
+                "A": "Instability increases in host countries.",
+                "B": "The global economic crisis intensifies.",
+                "C": "A lot more refugees die during migration.",
+                "D": "Refugees find it more difficult to get a job."
+              },
+              "answer": "D",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的 a consequence of the global migrant crisis定位到第三段第一句。【精析】细节辨认题。定位句指出，随着世界移民危机的加剧，就业正成为全球关注的问题，换言之，全球移民危机导致难民找工作更难，故 答案为D)。【避错】A)项、B)项和C)项在文中都没有提及，故可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句指出，随着世界移民危机的加剧，就业正成为全球关注的问题，换言之，全球移民危机导致难民找工作更难，故 答案为D)。",
+                "locate": "由题干中的 a consequence of the global migrant crisis定位到第三段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "A)项、B)项和C)项在文中都没有提及，故可以排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "A)项、B)项和C)项在文中都没有提及，故可以排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "A)项、B)项和C)项在文中都没有提及，故可以排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What does the author say causes refugees' difficulty in taking online courses?",
+              "options": {
+                "A": "Cultural environment.",
+                "B": "Changed academic requirements.",
+                "C": "Lack of language skills.",
+                "D": "Difference in teaching platforms."
+              },
+              "answer": "C",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的refugees' difficulty in taking online courses定位到第四段倒数第二句。「【精析】细节辨认题。定位句指出，Coursera上的大部分课程都是英语的,尽管有增加翻译的计划，但语言障碍可能是一个很大的障碍。即难民难以参加在线课程是因为缺少语言技能,故答案为 C)。【避错】A)项、B)项和D)项在文中没有提及,故可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句指出，Coursera上的大部分课程都是英语的,尽管有增加翻译的计划，但语言障碍可能是一个很大的障碍。即难民难以参加在线课程是因为缺少语言技能,故答案为 C)。",
+                "locate": "由题干中的refugees' difficulty in taking online courses定位到第四段倒数第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "A)项、B)项和D)项在文中没有提及,故可以排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "A)项、B)项和D)项在文中没有提及,故可以排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "A)项、B)项和D)项在文中没有提及,故可以排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What did the joint study find about the MOOCs several years ago?",
+              "options": {
+                "A": "They helped solve learners' financial problems.",
+                "B": "They benefited most of the learners.",
+                "C": "They changed some learners' career path.",
+                "D": "They provided the most needed vocational skills."
+              },
+              "answer": "B",
+              "evidencePara": 5,
+              "analysis": "【定位】 由题干中的 the joint study、the MOOCs、several years ago 定位到最后一段最后一句。【精析】推理判断题。定位句指出,2015年，一项联合研究发现，72%的参加大型开放式网络课程的人在之后看到了职业发展的好处。由“72%”可推知，大型开放式网络课程使大多数学习者受益，故答案为 B)。【避错】文章最后→段最后一句提到,2015年，一项联合研究发现，72%的参加大型开放式网络课程的人在之后看到了职业发展的好处，即对他们的职业发展有帮助，并非改变了他们的职业道路，故可以排除C)项；A)项和D)项在文中没有提及,故可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句指出,2015年，一项联合研究发现，72%的参加大型开放式网络课程的人在之后看到了职业发展的好处。由“72%”可推知，大型开放式网络课程使大多数学习者受益，故答案为 B)。",
+                "locate": "由题干中的 the joint study、the MOOCs、several years ago 定位到最后一段最后一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "A)项和D)项在文中没有提及,故可以排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "文章最后→段最后一句提到,2015年，一项联合研究发现，72%的参加大型开放式网络课程的人在之后看到了职业发展的好处，即对他们的职业发展有帮助，并非改变了他们的职业道路，故可以排除C)项"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "A)项和D)项在文中没有提及,故可以排除"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "近年来，越来越多的城市居民为农村的田园风光所吸引,利用节假日到乡村旅游。他们住在农民家中,品尝具有当地风味的农家饭菜。有些游客还参与采摘瓜果等活动,亲身感受收获的喜悦。乡村旅游能够有效地帮助游客舒缓压力,放松心情,增进身心健康。实际上,这种旅游形式不仅能使城市游客受益,同时也能增加农民的收入,促进农村经济发展。",
+    "referenceEn": "i! t Jf-*,, t!*, t! j (rlJ ~ _; Ii; it# (rlJ ro ~ A, l:, rli' ~ 5 I, ~, J Jfl ~ -ffl a J~ ~ # • •. -fl!, 111 ft., ff.; it ~ ~ t, AeA*~~A~(rlJ*~••·*••s~•~*~£••~•.•~•~a•(rlJ$~. ~.tt••• ~*3tt~~ Jl/J•S-tNt~.11, ju,,},,.:..•tt.~i¼~•.:..-'1t.hl. ~ ~J:, i!.#••-RJJZ.~-(sl•~~ rfi\"•S~.ii, liiJ ll'f -lt ~l~.J-t; IJP; it~ (rlJ aA, 1'li¼; lt# ~ * In recent years, an increasing number of city dwellers, attracted by the rural idyllic scenery, travel to the countryside during the holidays. They stay in the farmers' houses, tasting farm dishes with local flavor. Some travelers also take part in activities like picking melons and fruits in order to feel the joy of harvest personally. Rural tourism can effectively help travelers relieve their stress, relax their mind and improve their physical and mental health. In fact, this form of traveling can not only benefit travelers from the city, but also increase the income of farmers, thus promoting the economic development of the countryside.",
+    "keyPhrases": [],
+    "analysis": ""
+  }
+}

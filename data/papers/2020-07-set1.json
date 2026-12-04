@@ -1,0 +1,1762 @@
+{
+  "id": "2020-07-set1",
+  "title": "2020年7月英语四级真题（第1套）",
+  "year": 2020,
+  "month": 7,
+  "set": 1,
+  "audioPath": "audio/2020-07-set1.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to write an essay on the use of translation apps. You can start your essay with the sentence \"The use of translation apps is becoming increasingly popular.\" You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "My View on the Popularity of Translation Apps The use of translation apps is becoming increasingly popular. Translation apps have become an essential part of people's life, especially among people who are learning English and other foreign languages. Just as a coin has two sides, translation apps also have their advantages and disadvantages.\n\nOn the one hand, they have made language learning much more convenient and can help people who do not speak the same language communicate smoothly. On the other hand, many people are not willing to learn to improve their language ability because the apps are easy to use. Besides, the translation given by many translation apps is full of grammatical errors, which is bound to seriously mislead people's learning and communication. they also lead to some negative consequences. People should discern good from bad when using translation apps and use them reasonably and flexibly. Only in this way can translation apps better serve people and not the other way around.",
+    "sampleTranslation": "【1】严格按照题目要求，开篇指出文章主旨：翻译应用程序越来越受欢迎。 【2】用明喻法指出翻译应用程序有其优点和缺点。 【3】【4】 用 On the one hand 和 On the other hand 指出翻译应用程序的优缺点，文章层次分明，论证有理有据。 【5】用Besides补充说明翻译应用程序存在的另一缺点：许多译文充满了语法错误，这势必会严重误导人们的学习和交流。 【6】末段首句总结观点，回扣主题。 【7】【8】提出建议并展望未来，是四级作文的经典结尾方式。",
+    "scoringPoints": [
+      "第1段开篇明义，指出翻译应用程序越来越受欢迎，这些应用程序有其优点和缺点。",
+      "My View on the 第2段从正反两方面具体分析翻译应用程序的优缺点：一方面，它们使语言学习和Popularity of 人际交流变得更加方便；另一方面，它们使人们放弃提高自己的语言能力，并且Translation Apps 它们给出的翻译有很多语法错误。",
+      "第3段总结文章观点，用提出建议法和预测展望法结束全文。"
+    ],
+    "usefulExpressions": [
+      "fluent 语言表达流利的",
+      "advances in science and technology 科技的进步",
+      "simultaneous interpretation 同声传译",
+      "machine translation 机器翻译",
+      "human translation 人工翻译",
+      "the official language 官方语言",
+      "group purchase app 团购应用程序",
+      "online translation 在线翻译",
+      "common language 通用语言"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              174.7
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Good morning. In today's headlines, Scotland's transport minister has warned of potentially extreme weather conditions as heavy snow is forecast across the country later this week. Orange warnings are in force for many areas for Wednesday and Thursday. The transport minister advised people in parts of Scotland covered by the orange alert to avoid travel on Wednesday. This is what he said to us: \"The orange warning may be raised to red in some areas. That is a warning for snow that has never been seen since the modern system came into place in Scotland. \" The orange warning has been extended until 6 p. m. on Thursday. Trains, planes and ferries are also likely to be affected, with a wind chill that could see parts of Britain feeling as cold as minus 15 degrees Celsius. The head of road policing said, \"I would urge drivers to take extra care on the roads for their journeys. Drivers should make sure they're prepared for their journey with warm clothing, food and drink, sufficient fuel and a charged mobile phone. There could be significant traffic delays, so please start to plan your journey now and consider if you really need to travel when conditions are this poor. \"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1,
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What were people in parts of Scotland advised to do?",
+                "options": {
+                  "A": "Watch the weather forecast.",
+                  "B": "Evacuate the area with the orange alert.",
+                  "C": "Avoid travel on Wednesday.",
+                  "D": "Prepare enough food and drink."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。新闻中提到，交通部长建议受橙色预警影响的苏格兰部分地区的民众避免在周三出行。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：新闻中提到，交通部长建议受橙色预警影响的苏格兰部分地区的民众避免在周三出行。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What did the head of road policing urge drivers to do?",
+                "options": {
+                  "A": "Pay more attention to the roads.",
+                  "B": "Stay at a safer place.",
+                  "C": "Bring more mobile phones.",
+                  "D": "Take a train home."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。新闻最后提到，道路警察负责人会敦促司机在旅途中格外关注路面状况。司机们出门应做好充分准备，要有御寒的衣服、食物和饮料，要有足够的燃料，并确保手机充满电。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻最后提到，道路警察负责人会敦促司机在旅途中格外关注路面状况。司机们出门应做好充分准备，要有御寒的衣服、食物和饮料，要有足够的燃料，并确保手机充满电。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              174.7,
+              289.9
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Romania's wetlands are coming back to life thanks to help from local communities, the World Wildlife Fund, and funding from the European Union. Roughly 2,224 acres of the picturesque Danube Deltahome to 3o0 species of birdshave filled with wildlife. The land has been connected to the network of lakes and streams in the area. \" A lot of birds have migrated to the area, and one doesn't need to travel long hours anymore or go to other lakes to watch the birds,\" says Ion Meuta, Deputy Mayor of Mahmudia.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The area around Mahmudia, which is a UNESCO World Heritage site, is the third-most bio-diverse in the world, after Australia's Great Barrier Reef and the Galapagos Islands. Groups used earth-moving equipment to restore the waterways. Government officials proposed to protect the area's endangered wild fish by issuing a fishing ban over the next decade.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What is the news report mainly about?",
+                "options": {
+                  "A": "There is only one ecosystem in Europe.",
+                  "B": "Romania's wetlands thrive again.",
+                  "C": "The wildlife in Romania isn't well protected.",
+                  "D": "There are 200 species of birds in Romania's wetlands."
+                },
+                "answer": "B",
+                "analysis": "主旨大意题。新闻开头提到，在当地社区、世界野生动物基金会和欧盟的资助下，罗马尼亚的湿地正在恢复生机。接下来新闻讲述了该湿地的恢复状况。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：主旨大意题。新闻开头提到，在当地社区、世界野生动物基金会和欧盟的资助下，罗马尼亚的湿地正在恢复生机。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What did government officials propose to do to protect the endangered fish?",
+                "options": {
+                  "A": "Block the waterways.",
+                  "B": "Restore the fishing ban.",
+                  "C": "Use monitoring equipment.",
+                  "D": "Prohibit fishing in the next 10 years."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。新闻最后提到,政府官员提议在未来十年颁布禁渔令，以保护该地区濒危的野生鱼类。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻最后提到,政府官员提议在未来十年颁布禁渔令，以保护该地区濒危的野生鱼类。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              289.9,
+              448.1
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Scott Dunn recently awoke from a medically-induced sleep he'd been in after a car accident. He was heartbroken after realizing he'd missed his high school graduation. So his classmates decided to give him another chance. It was just a month ago that East Juniata High School seniors met in the school's auditorium for graduation. And last week, they did it again. Scott's car accident was on May 22nd, just three days before called Scott's mom Karen and said that everybody wanted to do something special for him. Students wore their caps and gowns and sat in the front of the auditorium. Scott's parents, Karen and Scott Senior, sat front and center. After brief speeches, Scott's name was called, only Scott's name. He walked across the stage as the audience cheered. A graduation for one. \"I'm speechless,\" Scott said. \"I don't know how to even explain it. I'm speechless to know that so many people are behind me.\"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What happened to Scott a month ago?",
+                "options": {
+                  "A": "He had a car accident.",
+                  "B": "He attended his graduation ceremony.",
+                  "C": "He had a heart attack.",
+                  "D": "He gave a performance in the auditorium."
+                },
+                "answer": "A",
+                "analysis": "推理判断题。新闻开头提到，一个月前Scott的高中举行了毕业典礼，而且上周他们又举办了一次。因为 Scott 的车祸是在5 月 22 日,正好在毕业典礼之前三天。由此可知，一个月前 Scott出了车祸。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：新闻开头提到，一个月前Scott的高中举行了毕业典礼，而且上周他们又举办了一次。因为 Scott 的车祸是在5 月 22 日,正好在毕业典礼之前三天。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What did Scott ask about when he regained consciousness?",
+                "options": {
+                  "A": "What happened to him.",
+                  "B": "What date it was.",
+                  "C": "When the graduation ceremony was.",
+                  "D": "Where he was."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。新闻中提到,Scott 在医院醒来后向妈妈问了一下日期。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻中提到,Scott 在医院醒来后向妈妈问了一下日期。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "Why was Scott speechless at the graduation ceremony?",
+                "options": {
+                  "A": "He was really touched by his classmates.",
+                  "B": "He didn't know what happened at all.",
+                  "C": "He couldn't remember what to say.",
+                  "D": "His parents wore caps and gowns."
+                },
+                "answer": "A",
+                "analysis": "目的原因题。新闻最后提到，在毕业典礼上，Scott激动得说不出话来，因为他发现有这么多人在支持他。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：目的原因题。新闻最后提到，在毕业典礼上，Scott激动得说不出话来，因为他发现有这么多人在支持他。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              448.1,
+              678.3
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "How do you like your new flexible working arrangement? Do you enjoy working from home?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Yes and no. I find an isolation challenging at times. Apart from my mother, not too many people I know have time for phone chats during working hours. I tried the library, but found I wasn't really keen on working there.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "No, neither would I. I find the library a bit too quiet. I'd lack inspiration or stimulation, which would be counterproductive to getting a lot of work done.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "I find the same thing. So, lately I've been going out to cafés occasionally. I love the noise, the people, the busyness of the café, the sense of being out in the world.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Coffee shops seem to have affectively become office spaces for so many people in this digital age, though I'm not sure how café owners feel about ithaving so many people who go to their places to work rather than drink and eat.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Yes, some people seem to spend a lot of time there and not order much. The most annoying ones for café owners must surely be those usually only two of them who occupy a table for six with their laptops and paperwork.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "They should sit at a table for two, not the table for six. Some obviously stay so long. They need to plug the laptops into a power outlet. I nearly tripped over someone's computer electrical lead the other day in my local café.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "It's a double-edged sword. No doubt about that for a café owner. While remote workers help to keep the café full in quiet times, they can take up the valuable table space in busy periods.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "What does the woman say is the disadvantage of $ working from home?",
+                "options": {
+                  "A": "Her children's disruption.",
+                  "B": "Quiet atmosphere.",
+                  "C": "A sense of isolation.",
+                  "D": "Longer working hours."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。对话开头女士提到，她发现独处有时很有挑战性，即在家工作有种与世隔绝之感。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话开头女士提到，她发现独处有时很有挑战性，即在家工作有种与世隔绝之感。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "What does the man say is counterproductive to getting work done in the library?",
+                "options": {
+                  "A": "It doesn't offer coffee.",
+                  "B": "It's too quiet.",
+                  "C": "It doesn't have free Wi-Fi.",
+                  "D": "It lacks the materials he needs."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。对话中男士提到，图书馆有点太安静了，会让他缺乏灵感或激励，这对完成大量工作会产生适得其反的效果。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：对话中男士提到，图书馆有点太安静了，会让他缺乏灵感或激励，这对完成大量工作会产生适得其反的效果。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "What does the woman like about doing one's work in a café?",
+                "options": {
+                  "A": "The sense of being out in the world.",
+                  "B": "The coffee it provides.",
+                  "C": "The coffee table.",
+                  "D": "The comfortable working condition."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。对话中女士提到，她喜欢咖啡馆的噜杂、那里的人、忙碌的气氛，以及那种置身于外面世界的感觉。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话中女士提到，她喜欢咖啡馆的噜杂、那里的人、忙碌的气氛，以及那种置身于外面世界的感觉。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "What is most annoying for café owners according to the woman?",
+                "options": {
+                  "A": "People don't order anything.",
+                  "B": "People bring their laptops and paperwork.",
+                  "C": "People occupy valuable table space in quiet times.",
+                  "D": "People of two occupy a table for six."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。对话中女士提到，咖啡馆的老板们最讨厌的肯定是那些两个人因为办公占用六人桌的情况，他们带着笔记本电脑和文件。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：对话中女士提到，咖啡馆的老板们最讨厌的肯定是那些两个人因为办公占用六人桌的情况，他们带着笔记本电脑和文件。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              678.3,
+              865.8
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "I'm going to start looking for another job. I can't see myself getting an opportunity to progress at my company anytime in the near future. And I really think my skills and abilities deserve a higher salary.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "You're not going to quit, are you?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "I'm thinking I might as well. Then I can devote more time and energy to finding a better position at another company.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "But you've been at your present company less than two years, haven't you? This will be the third time you've left a job in the last five years. If you do several jobs in a relatively short span of time, prospective employers might perceive that you lack loyalty. That could make them wary and reluctant to employ you.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Unfortunately, loyalty doesn't pay. Even if I get a promotion at my company, it's likely to be less sizable than if I were to get a job elsewhere. And even if I get a promotion, I'm not guaranteed to get a raise. I had that experience at another company I worked at.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "They wanted you to take on more work and responsibility but for the same amount of money?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "More or less, yes. The way I see it, through having different jobs, I've gathered a lot of experience in different jobs and in different industries.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "But potential employers might worry that, that experience is not deep, or thorough enough. brave. \"",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "What makes the woman think about changing her job?",
+                "options": {
+                  "A": "She is not satisfied with the salary.",
+                  "B": "She is not capable of the job.",
+                  "C": "She often works overtime.",
+                  "D": "She's received a job offer from another company."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。女士在对话开头指出，她要找份新工作，因为自己在公司短期内不会有晋升的机会，她认为自己的能力应该得到更高的薪水。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：女士在对话开头指出，她要找份新工作，因为自己在公司短期内不会有晋升的机会，她认为自己的能力应该得到更高的薪水。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What does the man say about people who keep changing their jobs?",
+                "options": {
+                  "A": "They may be considered as less loyal.",
+                  "B": "They won't get the promotion opportunities.",
+                  "C": "They should take more responsibility at work.",
+                  "D": "They will be given hiring priority."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。对话中男士提到,这是女士在过去五年里第三次离职。如果一个人频繁换工作，未来的雇主可能会认为这种人缺乏忠诚度。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话中男士提到,这是女士在过去五年里第三次离职。如果一个人频繁换工作，未来的雇主可能会认为这种人缺乏忠诚度。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "What does the woman say would happen even if she got promoted in her current company?",
+                "options": {
+                  "A": "She might have to do extra work every day.",
+                  "B": "She might not get a pay rise.",
+                  "C": "She might not get enough vacation.",
+                  "D": "She might not gain more experience."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。对话中女士提到,即使她在自己的公司得到了晋升，也不能保证她一定会加薪。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：对话中女士提到,即使她在自己的公司得到了晋升，也不能保证她一定会加薪。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What benefit has the woman gained from changing her jobs frequently?",
+                "options": {
+                  "A": "Experience.",
+                  "B": "Confidence.",
+                  "C": "Fortune.",
+                  "D": "Opportunity."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。对话中女士提到,通过做不同的工作，女士在各行业中积累了丰富的经验。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：对话中女士提到,通过做不同的工作，女士在各行业中积累了丰富的经验。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              865.8,
+              1060.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "There is a saying that goes something along the lines of \"You must love yourself first before you can love someone else.\" Similarly, I personally believe that you must be comfortable and happy in your own company before you can truly be yourself in the company of others. There is a massive difference between being lonely and being alone. Loneliness is a horrible feeling. However, you don't have to actually be alone to feel that way. Many times, I've felt lonely when surrounded by a big group of people. In contrast, being alone can actually be a blessing, particularly when you've actively chosen it. In my experience, being bored and alone is dangerous and can easily lead to the feeling of loneliness. The trick is to be active. Get outside, stretch your legs, do something cultural, buy yourself something tasty to eat or something pretty to wear. You don't have to take anyone else into consideration and can do whatever you please. Spending time alone also allows you to more efficiently take care of problems. And then, when it's time to be social and meet up with your friends, you will be fully there, because you won't have too much other stuff floating around in your mind. Having been alone for a bit, you will also appreciate your friends' company more, and chances are, your time spent together will be more worthwhile.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What does the speaker say about being alone?",
+                "options": {
+                  "A": "It's a horrible feeling.",
+                  "B": "It can be a blessing.",
+                  "C": "It's boring and dangerous.",
+                  "D": "It's the most comfortable state."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。短文中指出,独处实际上是一种好事，尤其是当你主动选择独处的时候。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文中指出,独处实际上是一种好事，尤其是当你主动选择独处的时候。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What does the speaker say helps reduce one's feeling of loneliness?",
+                "options": {
+                  "A": "To be active.",
+                  "B": "To meet up with your friends.",
+                  "C": "To travel abroad.",
+                  "D": "To seek advice from others."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。讲话者指出,减少孤独感关键是要活跃起来。出去走走，伸展一下你的腿，参加一些文化活动，给自己买一些美味的食物或漂亮的衣服。你不必考虑其他任何人，你可以做任何你喜欢的事情。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：讲话者指出,减少孤独感关键是要活跃起来。出去走走，伸展一下你的腿，参加一些文化活动，给自己买一些美味的食物或漂亮的衣服。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What is an advantage of spending one's time alone?",
+                "options": {
+                  "A": "It provides a chance for people to think deeply.",
+                  "B": "It makes us treasure the time.",
+                  "C": "It enables one to identify true friends.",
+                  "D": "It helps us take care of problems more efficiently."
+                },
+                "answer": "D",
+                "analysis": "细节辨认题。短文最后提到,独处能让人更有效地处理问题。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文最后提到,独处能让人更有效地处理问题。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1060.8,
+              1242.2
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "When I turned 12, I worked summers at my father's small brick cleaning business. I remember the harsh acid smell of the cleaning solution and the scraping sound of stiff iron brushes against rough brick. It was tempting to hurry a jobjust finish. But anybody who worked for Thomas Kahoon had to meet his standards, and that included me. If I messed up, he made me stay late until I got it right. My father wasn't being mean. He demanded the same of himself. Every brick he cleaned on a house stood out like a red jewel in a white setting. It was his signature. In 1970, when I was 20, I got married and moved out of my parents\" modest place into a housing project. Drugs and gang violence were just beginning to plague the projects. Some of my friends went to jail. Some were killed. My wife Verllen was 18 and nobody gave our marriage a chance. But we believed in each other and our faith made us strong. When we married, I worked as a stock clerk at Southwest Super Foods. It was hard, tedious work. Each Friday night a truck came, with cases of food that had to be unloaded, priced, and placed on shelves. Most of stock clerks try to get Friday night off. But I was always ready to work. By Saturday morning, all the cans and jars in my aisle were replaced with the labels facing smartly out, like a line of soldiers on review. That was my signature. I took pride in the job nobody wanted.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19,
+                  20,
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What do we learn about the speaker's father?",
+                "options": {
+                  "A": "He is a harsh person.",
+                  "B": "He is mean to others.",
+                  "C": "He is very demanding in his work.",
+                  "D": "He usually works very late."
+                },
+                "answer": "C",
+                "analysis": "推理判断题。短文中提到，任何为讲话者的父亲工作的人都必须符合他的标准，这也包括讲话者。如果讲话者搞砸了，他就让讲话者做到很晚，直到讲话者把事情做好。讲话者的父亲并不刻薄，他对自己也有同样的要求，他清扫的每一块砖，都像一颗在白色背景下闪闪发光的红宝石。由此可知,讲话者的父亲对工作要求很高。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文中提到，任何为讲话者的父亲工作的人都必须符合他的标准，这也包括讲话者。如果讲话者搞砸了，他就让讲话者做到很晚，直到讲话者把事情做好。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What does the speaker say about the housing project?",
+                "options": {
+                  "A": "He moved out and divorced.",
+                  "B": "He was plagued by drugs and gang violence.",
+                  "C": "He lived there for 20 years.",
+                  "D": "His parents would move into his new house."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。短文中提到,讲话者20岁的时候结婚了，并从父母简陋的住所搬到了一个住宅区。住宅区开始饱受毒品和帮派暴力的困扰。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文中提到,讲话者20岁的时候结婚了，并从父母简陋的住所搬到了一个住宅区。住宅区开始饱受毒品和帮派暴力的困扰。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What do we learn about the speaker as a stock clerk?",
+                "options": {
+                  "A": "He was only responsible for unloading food.",
+                  "B": "He had to sign his name on every label.",
+                  "C": "It was a hard and tedious job.",
+                  "D": "He was required to work at Friday night."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。短文最后提到，讲话者结婚时在一家食品公司做仓库管理员。这项工作艰苦而乏味。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文最后提到，讲话者结婚时在一家食品公司做仓库管理员。这项工作艰苦而乏味。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1242.2,
+              1441.8
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Watching more than three hours of television a day doubles memory loss in older people, a new study of more than 3,000 adults suggests. Scientists at University College London used memory and fluency tests on the same group of people six years apart. They found that those who watched on average less than three hours\" television a day showed a decline of around four to five percent, while those who tended to watch more than three hours a day declined by an average of eight to ten percent. The research team say they believe the \"alert-but-passive\" nature of television watching may be creating stress on the mind which contributes to memory decline. Older people who watch more television are also less likely to undertake activities known to preserve mental functioning such as reading, or interactive screen-based pursuits such as using the Internet or playing video games. The researchers say that television viewing may be a risk factor for Alzheimer's disease, but more research is needed to establish a link. While watching television may have educational benefits and relaxation benefits, the researchers advise that adults over the age of 50 should try and ensure that television viewing is balanced with other contrasting activities. If you're concerned that the amount of television you're watching could have a negative impact on your health, you should limit the amount of TV you watch each day and undertake some healthy hobbies.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23,
+                  24,
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "By what means did scientists at University College London measure memory loss?",
+                "options": {
+                  "A": "By recording the time people spend on TV.",
+                  "B": "By tracking people's living habits.",
+                  "C": "By using memory and fluency tests.",
+                  "D": "By scanning people's brains."
+                },
+                "answer": "C",
+                "analysis": "细节辨认题。短文开头提到，一项针对3000多名成年人的新研究分析了看电视的时长对老年人记忆力衰退的影响。伦敦大学学院的科学家们对同一组人进行了记忆和流利度测试。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文开头提到，一项针对3000多名成年人的新研究分析了看电视的时长对老年人记忆力衰退的影响。伦敦大学学院的科学家们对同一组人进行了记忆和流利度测试。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What contributed to memory decline in the participants?",
+                "options": {
+                  "A": "Watching television for hours.",
+                  "B": "Playing video games.",
+                  "C": "Reading books and magazines.",
+                  "D": "Surfing the Internet."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。短文中提到,研究小组表示看电视的“警觉而被动”的特性可能会给大脑造成压力，从而导致记忆力衰退。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：短文中提到,研究小组表示看电视的“警觉而被动”的特性可能会给大脑造成压力，从而导致记忆力衰退。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "What do the researchers say about their finding concerning the link between TV viewing and Alzheimer's disease?",
+                "options": {
+                  "A": "Television viewing may be a potential factor for Alzheimer's disease.",
+                  "B": "Alzheimer's patients tend to watch television more than 3 hours a day.",
+                  "C": "Some research has confirmed the link between them.",
+                  "D": "Television watching is beneficial to Alzheimer's patients."
+                },
+                "answer": "A",
+                "analysis": "细节辨认题。研究人员表示,看电视可能是患老年痴呆症的一个风险因素，但需要更多的研究来确定两者之间的联系。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：研究人员表示,看电视可能是患老年痴呆症的一个风险因素，但需要更多的研究来确定两者之间的联系。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What dotheresearcherssuggest older people do?",
+                "options": {
+                  "A": "Watch television no more than 3 hours each day.",
+                  "B": "Balance television viewing with other contrasting activities.",
+                  "C": "Watch some educational TV programs.",
+                  "D": "Take more physical exercise."
+                },
+                "answer": "B",
+                "analysis": "细节辨认题。短文最后提到，研究人员建议50岁以上的成年人应该努力确保看电视和其他不同活动之间的平衡。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：短文最后提到，研究人员建议50岁以上的成年人应该努力确保看电视和其他不同活动之间的平衡。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "\"Science and everyday life cannot and should not be separated.\" Those were the words uttered by pioneering British scientist Rosalind Franklin, who firmly believed that the pursuit of science should be {{26}} to all.\n\nAs a woman working in the first half of the 20th century, Franklin's contributions to some of the greatest scientific discoveries of our time including the structure of DNA were sadly {{27}} in her lifetime.\n\nMore than 60 years after Franklin's death, we are {{28}} living in a different world, where women play an important part in every echelon (阶层) of our society—not least in science, innovation, higher education and research. UK universities are world leaders when it comes to advancing and {{29}} gender equality.\n\nIn the past decade, we have seen a {{30}} increase in England in the number of women accepted on to full-time undergraduate degrees in science, technology, engineering and maths (Stem subjects). And in the last academic year, women {{31}} for more than half of all Stem postgraduates at UK universities.\n\nData shows us the {{32}} to success gets harder for women to climb the further up they go. Although women make up the majority of undergraduates in our universities, just under half of academic staff are female. At {{33}} levels, only a quarter of professors are women, and black women make up less than 2% of all female academic staff.\n\nThere are also stark differences in pay across grades. The gender pay gap based on median salaries across the sector in 2016-2017 was 13. 7%, {{34}} there is still some way to go to ensure women are rising through the ranks to higher grade positions and being paid {{35}}",
+      "passageZh": "所有人都可以追求科学。\n\n说来遗憾，作为20世纪上半叶的职业女性，富兰克林对我们这个时代一些最伟大的科学发现所做的贡献（包括DNA结构)在她的一生中都被忽视了。\n\n富兰克林去世60多年后，我们很幸运地生活在一个不同的世界，女性在我们社会的各个阶层都发挥着重要作用——尤其是在科学、创新、高等教育和研究领域。英国大学在推进和促进性别平等方面处于世界领先地位。\n\n在过去的十年里，我们看到英国攻读科学、技术、工程和数学（Stem学科)全日制本科学位的女性人数显著增加。在上一学年，女性人数占了英国大学Stem学科所有研究生人数的一半以上。\n\n数据显示，越往上，攀登通往成功的阶梯对女性来说就越艰难。虽然在大学的本科生中女性占大多数，但在学术人员中，只有不到一半是女性。在高级职位上，只有四分之一的教授是女性，黑人女性在所有女性学术人员中所占比例不到2%。\n\n不同级别的薪酬也存在明显差异。2016年至2017年，基于全行业薪酬中位数的性别薪酬差距为13.7%，这表明，要确保女性普升到更高级别的职位，并获得合适的薪酬，还有很长的路要走。",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "accessible",
+          "pos": "adj.",
+          "meaning": "易进入的"
+        },
+        {
+          "letter": "B",
+          "word": "accounted",
+          "pos": "v.",
+          "meaning": "（for）占（一定数量或比例）"
+        },
+        {
+          "letter": "C",
+          "word": "adaptation",
+          "pos": "n.",
+          "meaning": "改编版"
+        },
+        {
+          "letter": "D",
+          "word": "appropriately",
+          "pos": "adv.",
+          "meaning": "合适地，恰当地"
+        },
+        {
+          "letter": "E",
+          "word": "considerable",
+          "pos": "adj.",
+          "meaning": "相当大的"
+        },
+        {
+          "letter": "F",
+          "word": "effective",
+          "pos": "adj.",
+          "meaning": "有效的，产生预期效果的"
+        },
+        {
+          "letter": "G",
+          "word": "ladder",
+          "pos": "n.",
+          "meaning": "（在机构、专业或社会中晋升的）)阶梯，途径"
+        },
+        {
+          "letter": "H",
+          "word": "misread",
+          "pos": "v.",
+          "meaning": "对.判断错误"
+        },
+        {
+          "letter": "I",
+          "word": "nomination",
+          "pos": "n.",
+          "meaning": "n"
+        },
+        {
+          "letter": "J",
+          "word": "overlooked",
+          "pos": "v.",
+          "meaning": "忽视，忽"
+        },
+        {
+          "letter": "K",
+          "word": "promoting",
+          "pos": "v.",
+          "meaning": "促进,增进"
+        },
+        {
+          "letter": "L",
+          "word": "senior",
+          "pos": "n./adj.",
+          "meaning": "最高年级的学生"
+        },
+        {
+          "letter": "M",
+          "word": "submission",
+          "pos": "n.",
+          "meaning": "屈服，屈从"
+        },
+        {
+          "letter": "N",
+          "word": "suggesting",
+          "pos": "v.",
+          "meaning": "显示，表明"
+        },
+        {
+          "letter": "O",
+          "word": "thankfully",
+          "pos": "adv.",
+          "meaning": "庆幸地，满怀感激地"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "A",
+          "analysis": "【考点】语义推断题。【语法判断】空格位于that引导的宾语从句中，从句的主语是 the pursuit of science，谓语是 should be ，因此应填入动词的过去分词构成被动语态或者填入形容词。【语义判断》】文章首句是富兰克林的观点：科学和日常生活不能也不应该被分开。空格所在宾语从句表达的是富兰克林坚信的观点。sth．beaccessibletoall表示“所有人都可以使用/获得某物”，将accessible填入空格符合语义，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 A (accessible · adj. 易进入的)：【语义判断》】文章首句是富兰克林的观点：科学和日常生活不能也不应该被分开。空格所在宾语从句表达的是富兰克林坚信的观点。",
+            "locate": "空格位于that引导的宾语从句中，从句的主语是 the pursuit of science，谓语是 should be ，因此应填入动词的过去分词构成被动语态或者填入形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 accessible）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "J",
+          "analysis": "【考点】语义推断题。【语法判断】空格所在句的主语为Franklin's contributions，主语后面的 to some of the greatest scientific discoveries of our time 和 including the structure of DNA均为后置定语，修饰主语。空格位于谓语 were sadly 中，因此应填入动词的过去分词构成被动语态或者填入形容词。【语义判断】空格所在句的主干指出，说来遗憾，富兰克林的贡献在她的一生中都被了。空格前的sadly表示“不幸地，遗憾感地”，有负面含义。备选项中的overlooked填入空格，表示她的贡献被忽视了，符合句意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 J (overlooked · v. 忽视，忽)：空格所在句的主干指出，说来遗憾，富兰克林的贡献在她的一生中都被了。空格前的sadly表示“不幸地，遗憾感地”，有负面含义。",
+            "locate": "空格所在句的主语为Franklin's contributions，主语后面的 to some of the greatest scientific discoveries of our time 和 including the structure of DNA均为后置定语，修饰主语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：名词 + [动词-ed 过去分词]（表被动“被挣得的钱”，与后面 adjusted 并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "O",
+          "analysis": "【考点】副词辨析题。【语法判断】空格位于be动词are之后，现在分词living之前，且句子基本成分完整，因此空格处需要填入一个副词来修饰living。【语义判断】由上一段可知，富兰克林生活在她的贡献被忽视的年代，而空格所在句指出我们生活在不同的世界，女性在各个阶层发挥着重要作用，由此可知空格处应填入正向的词。结合备选副词可知，thankfully“庆幸地，满怀感激地”符合文义。",
+          "analysisStructured": {
+            "conclusion": "选 O (thankfully · adv. 庆幸地，满怀感激地)：由上一段可知，富兰克林生活在她的贡献被忽视的年代，而空格所在句指出我们生活在不同的世界，女性在各个阶层发挥着重要作用，由此可知空格处应填入正向的词。结合备选副词可知，thankfully“庆幸地，满怀感激地”符合文义。",
+            "locate": "空格位于be动词are之后，现在分词living之前，且句子基本成分完整，因此空格处需要填入一个副词来修饰living。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 thankfully）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "K",
+          "analysis": "【考点】动词辨析题。【语法判断】and 连接advancing“推进”和空格所填单词，表示并列，因此推断空格处应填入动词的-ing 形式。【语义判断】本句中的 advancing.··gender equality表示“推进·..性别平等”，因此空格处应填入一个与“推进”意思相关的词，表达英国大学为推进性别平等所做的努力。结合备选项可知，promoting\"促进,增进”符合句意。",
+          "analysisStructured": {
+            "conclusion": "选 K (promoting · v. 促进,增进)：本句中的 advancing.··gender equality表示“推进·..性别平等”，因此空格处应填入一个与“推进”意思相关的词，表达英国大学为推进性别平等所做的努力。结合备选项可知，promoting\"促进,增进”符合句意。",
+            "locate": "and 连接advancing“推进”和空格所填单词，表示并列，因此推断空格处应填入动词的-ing 形式。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 promoting）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "E",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格位于不定冠词a 和名词 increase之间，应填入形容词性的词来修饰increase。【语义判断】上一段提到英国大学在推进和促进性别平等方面处于世界领先地位，并列举了其取得的成就。此处提到，在过去的十年里，我们看到英国攻读科学、技术、工程和数学（Stem学科）全日制本科学位的女性人数增加。结合所给形容词性选项，considerable“相当大的”符合语义，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 E (considerable · adj. 相当大的)：上一段提到英国大学在推进和促进性别平等方面处于世界领先地位，并列举了其取得的成就。此处提到，在过去的十年里，我们看到英国攻读科学、技术、工程和数学（Stem学科）全日制本科学位的女性人数增加。",
+            "locate": "空格位于不定冠词a 和名词 increase之间，应填入形容词性的词来修饰increase。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：a / an + 形容词 + [单数名词]（缺中心名词作宾语）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "B",
+          "analysis": "【考点】动词辨析题。【语法判断】空格所在句缺少谓语动词，故判断应填入动词。由句首的时间状语in the last academic year可推断本句时态是一般过去时，故此处应填入动词的过去式。【语义判断】句首And说明本句句意与上句是并列或顺承的关系。上一句提到，在过去的十年里，英国攻读Stem学科的女性人数增加。由此可推断本句顺承上一句指出 Stem学科女性研究生在英国大学中的占比。空格填入accounted与空后的for搭配，account for占（一定数量或比例）”符合句意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 B (accounted · v. （for）占（一定数量或比例）)：句首And说明本句句意与上句是并列或顺承的关系。上一句提到，在过去的十年里，英国攻读Stem学科的女性人数增加。",
+            "locate": "空格所在句缺少谓语动词，故判断应填入动词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 accounted）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "G",
+          "analysis": "【考点】名词辨析题。【语法判断】由空格前的定冠词the 可推断空格处应填入名词。【语义判断】分析句子结构可知，空格处作climb的宾语，即 to climb to success gets harder。结合备选名词选项可知，ladder既可以作“梯子”讲，又可以意为“（在机构、专业或社会中晋升的）阶梯，途径”，代入原文符合语境，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 G (ladder · n. （在机构、专业或社会中晋升的）)阶梯，途径)：分析句子结构可知，空格处作climb的宾语，即 to climb to success gets harder。结合备选名词选项可知，ladder既可以作“梯子”讲，又可以意为“（在机构、专业或社会中晋升的）阶梯，途径”，代入原文符合语境，故为答案。",
+            "locate": "由空格前的定冠词the 可推断空格处应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：the + [名词] + and + 名词（冠词 the 后面一定跟名词，并与后面并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "L",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格位于介词At和复数名词levels之间，应填入形容词性的词修饰levels。【语义判断】本段旨在说明越往上，攀登通往成功的阶梯对女性来说就越艰难。空格前一句指出，女性虽然在本科生中占大多数，但在学术人员中占比不到一半。接下来应该是讲在另一个层面上，女性人数不多，由professors可知，这个层次是更高的层次，故选senior。",
+          "analysisStructured": {
+            "conclusion": "选 L (senior · n./adj. 最高年级的学生)：本段旨在说明越往上，攀登通往成功的阶梯对女性来说就越艰难。空格前一句指出，女性虽然在本科生中占大多数，但在学术人员中占比不到一半。",
+            "locate": "空格位于介词At和复数名词levels之间，应填入形容词性的词修饰levels。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n./adj.（本题选 senior）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "N",
+          "analysis": "【考点】语义推断题。【语法判断】空格前后句子基本成分均完整，因此空格处应填入连词或分词形式。【语义判断】空前句意为：2016年至2017年，基于全行业薪酬中位数的性别薪酬差距为13.7%。空格后是要说明该数据所表明的问题或意义，结合所给选项，suggesting“显示，表明”符合此处语境，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 N (suggesting · v. 显示，表明)：空前句意为：2016年至2017年，基于全行业薪酬中位数的性别薪酬差距为13.7%。空格后是要说明该数据所表明的问题或意义，结合所给选项，suggesting“显示，表明”符合此处语境，故为答案。",
+            "locate": "空格前后句子基本成分均完整，因此空格处应填入连词或分词形式。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 suggesting）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "D",
+          "analysis": "【考点】副词辨析题。【语法判断】空格所在分句句子基本成分完整，应该填入副词修饰being paid。【语义判断】分析句子结构可知，rising through the ranks to higher grade positions 和 being paid语法和语义上是并列的，即社会应给予女性的权利，一个是普升到更高级别的职位，一个是获得薪酬。结合所给选项可知，appropriately符合句意，故为答案。",
+          "analysisStructured": {
+            "conclusion": "选 D (appropriately · adv. 合适地，恰当地)：分析句子结构可知，rising through the ranks to higher grade positions 和 being paid语法和语义上是并列的，即社会应给予女性的权利，一个是普升到更高级别的职位，一个是获得薪酬。",
+            "locate": "空格所在分句句子基本成分完整，应该填入副词修饰being paid。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adv.（本题选 appropriately）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "How to Eat Well",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "Why do so many Americans eat tons of processed food, the stuff that is correctly called junk (垃圾) and should really carry warning labels?",
+          "zh": "为什么那么多美国人在食用数以吨计的加工食品呢？这些加工食品确切地说是垃圾食品，应该被贴上警示标签。"
+        },
+        {
+          "label": "B",
+          "en": "It's not because fresh ingredients are hard to come by. Supermarkets offer more variety than ever, and there are over four times as many farmers markets in the US as there were 20 years ago. Nor is it for lack of available information. There are plenty of recipes (食谱), how-to videos and cooking classes available to anyone who has a computer, smartphone or television. If anything, the information is overwhelming.",
+          "zh": "这不是因为难以获得新鲜的食材。超市所提供的品种空前繁多，现在美国农贸市场的数量是20年前的四倍还多。信息不足也不是问题所在。只要有电脑、智能手机或是电视，任何人都能接触到大量的食谱、教学视频和烹饪课程。应该说，这些信息铺天盖地。然而，我们就是不自己做饭吃。如果你每天吃三顿饭，并且饮食习惯与大多数美国人相同，那么，你每日的卡路里摄人量中，可能至少有三分之一不是来自家常饭菜。有将近三分之二的人一周吃一次快餐，我们日常卡路里摄入量的将近25%是从零食中获取的。所以，我们不是出去吃，就是叫外卖，就是不能好好坐下来吃饭——就算能坐下来，我们也在赶时间。"
+        },
+        {
+          "label": "C",
+          "en": "And yet we aren't cooking. If you eat three meals a day and behave like most Americans, you probably get at least a third of your daily calories (卡路里) outside the home. Nearly two-thirds of us grab fast food once a week, and we get almost 25% of our daily calories from snacks. So we're eating out or taking in, and we don't sit down—or we do, but we hurry.",
+          "zh": ""
+        },
+        {
+          "label": "D",
+          "en": "Shouldn't preparing—and consuming—food be a source of comfort, pride, health, well-being, relaxation, sociability? Something that connects us to other humans? Why would we want to outsource(外包)this basic task, especially when outsourcing it is so harmful?",
+          "zh": "烹饪和享用食物不应该是舒适、骄傲、健康、幸福、休闲以及社交的一种源泉吗？不应该是将我们与他人联系在一起的事情吗？为什么我们想把这种基本工作都外包出去呢，尤其是这种外包非常有害？"
+        },
+        {
+          "label": "E",
+          "en": "When I talk about cooking, I'm not talking about creating elaborate dinner parties or three-day science projects. I'm talking about simple, easy, everyday meals. My mission is to encourage green hands and those lacking time or memory to feed themselves. That means we need modest, realistic expectations, and we need to teach people to cook food that's good enough to share with family and friends.",
+          "zh": "我所说的做饭，并不是指制作精致的晚宴或是完成耗时三天的科学项目。我说的是简单的、易做的日常饭菜。我的任务是鼓励新手和那些没时间或没钱的人自己喂饱自己。这意味着我们的期望值要适度且切合实际，我们需要教会人们烹饪足以与家人和朋友分享的食物。"
+        },
+        {
+          "label": "F",
+          "en": "Perhaps a return to real cooking needn't be far off. A recent Harris poll revealed that 79% of Americans say they enjoy cooking and 30% \"love it\"; 14% admit to not enjoying kitchen work and just 7% won't go near the stove at all. But this doesn't necessarily translate to real cooking, and the result of this survey shouldn't surprise anyone: 52% of those 65 or older cook at home five or more times per week; only a third of young people do.",
+          "zh": "或许回归真正的烹饪不是那么遥不可及。最近的一项哈里斯民意调查显示，有79%的美国人说他们喜欢烹饪，30%的人用了“爱”这个词；14%的人承认他们不怎么喜欢做饭，只有7%的人根本就不会去靠近炉灶。但这也不一定能转化为真正的烹饪，而这次的调查结果也不应该令任何人惊：在65岁及以上年龄的人群中，有52%的人每周至少在家做五次饭；而年轻人中，只有三分之一的人这样做。"
+        },
+        {
+          "label": "G",
+          "en": "Back in the 1950s most of us grew up in households where Mom cooked virtually every night. The intention to put a home-cooked meal on the table was pretty much universal. Most people couldn't afford to do otherwise.",
+          "zh": "20世纪50年代，在我们大多数人成长的家庭中，妈妈几乎每天晚上都会做饭。将家常饭菜摆上桌是非常普遍的想法。当时大多数人没有出去吃的经济能力。"
+        },
+        {
+          "label": "H",
+          "en": "Although frozen dinners were invented in the '40s, their popularity didn't boom until televisions became popular a decade or so later. Since then, packaged, pre-prepared meals have been what's for dinner. The microwave and fast-food chains were the biggest catalysts(催化剂), but the big food companies—which want to sell anything except the raw ingredients that go into cooking—made the home cook an endangered species.",
+          "zh": "虽然在20世纪40年代就发明了冷冻食品，但直到十几年之后，它们才在电视机普及后受到人们的大肆欢迎。此后，包装食品和预制食品成为晚餐的主流食品。微波炉和快餐连锁店是最大的催化剂，但却是那些除了用于做饭的原材料之外什么都想卖的大型食品公司使烹饪真正陷入危机。"
+        },
+        {
+          "label": "I",
+          "en": "Still, I find it strange that only a third of young people report preparing meals at home regularly. Isn't this the same crowd that rails against processed junk and champions craft cooking? And isn't this the generation who say they're concerned about their health and the well-being of the planet? If these are truly the values of many young people, then their behavior doesn't match their beliefs.",
+          "zh": "不过，我还是对只有三分之一的年轻人说他们经常在家做饭感到奇怪。不正是这一人群对加工食品抱怨不断，对烹饪工艺极力维护吗？不正是这一代人说他们关心自己的健康，也关心地球的福祉吗？如果这真的是众多年轻人的价值观，那么，他们的行为与他们的理念是不符的。"
+        },
+        {
+          "label": "J",
+          "en": "There have been half-hearted but well-publicized efforts by some food companies to reduce calories in their processed foods, but the Standard American Diet is still the polar opposite of the healthy, mostly plant-based diet that just about every expert says we should be eating. Considering that the government's standards are not nearly ambitious enough, the picture is clear: by not cooking at home, we're not eating the right things, and the consequences are hard to overstate.",
+          "zh": "有些食品公司在减少加工食品中的卡路里含量方面做了一些半心半意但广为宣传的努力，但标准美国饮食依然与所有专家都认可的健康的、以植物系食品为主的饮食结构南北辙。考虑到政府标准本身就不怎么雄心勃勃，现状已经十分明确：不在家做饭，我们就吃不到合适的食品，而且再怎么强调其后果的严重性都不过分。"
+        },
+        {
+          "label": "K",
+          "en": "To help quantify (量化) the costs of a poor diet, I recently tried to estimate this impact in terms of a most famous food, the burger(汉堡包). I concluded that the profit from burgers is more than offset by the damage they cause in health problems and environmental harm.",
+          "zh": "为了能够对不良的饮食习惯所造成的危害加以量化，我最近尝试着借助一种最著名的食品汉堡——来对其影响进行估算。我的结论是，汉堡的好处要远远高于它对人类健康和自然环境所带来的问题和伤害。"
+        },
+        {
+          "label": "L",
+          "en": "Cooking real food is the best defense—not to mention that any meal you're likely to eat at home contains about 200 fewer calories than one you would eat in a restaurant.",
+          "zh": "烹调真正的食物是最好的防守——更何况与你在餐厅中食用的食物相比，在家里吃的每顿饭都一定能少摄入大约200卡路里的热量。"
+        },
+        {
+          "label": "M",
+          "en": "To those Americans for whom money is a concern, my advice is simple: Buy what you can afford, and cook it yourself. The common prescription is to primarily shop the grocery store, since that's where fresh produce, meat and seafood, and dairy are. And to save money and still eat well you don't need local, organic ingredients; all you need is real food. I'm not saying local food isn't better; it is. But there is plenty of decent food in the grocery stores.",
+          "zh": "对于那些经济上不怎么宽裕的美国人来说，我的建议很简单：购买那些能买得起的东西，自己做饭。常用方法是把小型杂货店当作主要的购买场所，因为那里能够供应新鲜的农产品、肉类、海鲜和奶制品。想要既省钱又吃好，你并不需要本地的有机食材；你所需要的是真正的食物。我不是说当地的食材不好；当地的食材的确更好。但小型杂货店中的食品已经足够理想了。"
+        },
+        {
+          "label": "N",
+          "en": "The other sections you should get to know are the frozen foods and the canned goods. Frozen produce is still produce; canned tomatoes are still tomatoes. Just make sure you're getting real food without tons of added salt or sugar. Ask yourself, would Grandma consider this food? Does it look like something that might occur in nature? It's pretty much common sense: you want to buy food, not unidentifiable foodlike objects.",
+          "zh": "你还应该对冷冻食品和罐头食品有所了解。冷冻的农产品仍然是农产品；西红柿罐头里面还是西红柿。你需要确认的是这些真正的食物中不含大量的添加的盐或糖。问一下自己，奶奶会考虑这种食品吗？它看起来像是能自然存在的样子吗？这差不多是常识：你想买的是食物，而不是那些身份不明的看起来像食物的东西。0) 你不需要每天都去杂货店，也不需要拥有大量的技巧。只有一小半美国人说他们的做饭水平中等，仅有20%的人说自己的烹饪水平高超，因此这是一种信心危机。唯一的补救办法就是实践。做晚餐一点儿都不神秘。你所做的仅仅是提前想一想，重新定义一下晚餐的概念。与其他技能一样，你做得越多，做饭就会变得越容易；每做一次饭，你的烹饪水平就提高一点。有一天，你甚至连菜谱都不需要。因为操作的步骤和原材料有迷惑性，我建议你不要把注意力放在这些地方。"
+        },
+        {
+          "label": "O",
+          "en": "You don't have to hit the grocery store daily, nor do you need an abundance of skill. Since fewer than half of Americans say they cook at an intermediate level and only 20% describe their cooking skills as advanced, the crisis is one of confidence. And the only remedy for that is practice. There's nothing mysterious about cooking the evening meal. You just have to do a little thinking ahead and redefine what qualifies as dinner. Like any skill, cooking gets easier as you do it more: every time you cook, you advance your level of skills. Someday you won't even need recipes. My advice is that you not pay attention to the number of steps and ingredients, because they can be deceiving.",
+          "zh": ""
+        },
+        {
+          "label": "P",
+          "en": "Time, I realize, is the biggest obstacle to cooking for most people. You must adjust your priorities to find time to cook. For instance, you can move a TV to the kitchen and watch your favorite shows while you're standing at the sink. No one is asking you to give up activities you like, but if you're watching food shows on TV, try cooking instead.",
+          "zh": "我意识到，对于很多人来说，时间是妨碍他们做饭的最大阻力。你必须通过调整优先次序来找到做饭的时间。例如：可以将电视机挪到厨房，一边在水槽边忙碌，一边观看最喜欢的电视节目。没有人要求你放弃自己喜欢的活动，但如果你正在看电视烹饪节目，自己尝试着去做一做吧。"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "Cooking benefits people in many ways and enables them to connect with one another.",
+          "answer": "D",
+          "evidenceQuote": "Something that connects us to other humans?",
+          "analysis": "【定位】由 connect with one another 定位到D)段前两句。【精析】细节归纳题。定位句都是反问句，这两句的真实意思是说，烹饪和享用食物会让人们感到舒适、骄傲、健康、幸福、休闲以及与人交往的快乐，能够将我们与他人联系在一起。题干是对这两句的归纳总结，故 答案为D）。",
+          "analysisStructured": {
+            "conclusion": "选 D：定位句都是反问句，这两句的真实意思是说，烹饪和享用食物会让人们感到舒适、骄傲、健康、幸福、休闲以及与人交往的快乐，能够将我们与他人联系在一起。题干是对这两句的归纳总结，故 答案为D）。",
+            "locate": "由 connect with one another 定位到D)段前两句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "Abundant information about cooking is available either online or on TV.",
+          "answer": "B",
+          "evidenceQuote": "Nor is it for lack of available information.",
+          "analysis": "【定位】由题干中的 information、online 和TV定位到B)段后三句。【精析】细节归纳题。定位段前半部分说明，在美国，购买用于烹饪的食材非常方便。定位句提到，信息也是足够充足，只要有电脑、智能手机或电视，任何人都可以接触到大量的食谱、教学视频和烹饪课程，应该说，此类信息铺天盖地。题干是对这三句的归纳总结，故 答案为B。",
+          "analysisStructured": {
+            "conclusion": "选 B：定位段前半部分说明，在美国，购买用于烹饪的食材非常方便。定位句提到，信息也是足够充足，只要有电脑、智能手机或电视，任何人都可以接触到大量的食谱、教学视频和烹饪课程，应该说，此类信息铺天盖地。",
+            "locate": "由题干中的 information、online 和TV定位到B)段后三句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "Young people do less cooking at home than the elderly these days.",
+          "answer": "F",
+          "evidenceQuote": "But this doesn't necessarily translate to real cooking, and the result of this survey shouldn't surprise anyone: 52% of those 65 or older cook at home five or more times per week; only a third of young people do.",
+          "analysis": "【定位】由题干中的young people和the elderly定位到F)段末句。【精析】同义转述题。定位段中通过数据提示了目前美国人对于在家做饭这件事情的态度，最后涉及年轻人和上年纪的人做饭的不同频率：在65岁及以上年龄的人群中，有52%的人每周至少在家做五次饭；而年轻人中，只有三分之一的人这样做。不到三分之一与52%相比，明显要少。题干是对原文的同义转述，故 答案为F）。",
+          "analysisStructured": {
+            "conclusion": "选 F：定位段中通过数据提示了目前美国人对于在家做饭这件事情的态度，最后涉及年轻人和上年纪的人做饭的不同频率：在65岁及以上年龄的人群中，有52%的人每周至少在家做五次饭；而年轻人中，只有三分之一的人这样做。不到三分之一与52%相比，明显要少。",
+            "locate": "由题干中的young people和the elderly定位到F)段末句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "Cooking skills can be improved with practice.",
+          "answer": "O",
+          "evidenceQuote": "Since fewer than half of Americans say they cook at an intermediate level and only 20% describe their cooking skills as advanced, the crisis is one of confidence.",
+          "analysis": "【定位】由题干中的practice定位到O段第三句。【精析】细节辨认题。定位段开头就指出，做饭不需要拥有大量的技巧，并在定位句中明确指出，唯一的办法就是实践。后面提到，每做一顿饭，烹饪水平就会提高一点，故答案为）。",
+          "analysisStructured": {
+            "conclusion": "选 O：定位段开头就指出，做饭不需要拥有大量的技巧，并在定位句中明确指出，唯一的办法就是实践。后面提到，每做一顿饭，烹饪水平就会提高一点，故答案为）。",
+            "locate": "由题干中的practice定位到O段第三句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "In the mid-20th century, most families ate dinner at home instead of eating out.",
+          "answer": "G",
+          "evidenceQuote": "Back in the 1950s most of us grew up in households where Mom cooked virtually every night.",
+          "analysis": "【定位】由题干中的mid-20th century 定位到G)段。【精析】细节归纳题。定位段中指出，20世纪50年代，在我们大多数人成长的家庭中，妈妈几乎每天晚上都会做饭。将家常饭菜摆上桌是非常普遍的想法。当时大多数人没有出去吃的经济能力。也就是说，那时大多数家庭都不会外出就餐，而是自己在家做饭吃。题干中的mid-20th century是对原文中1950s 的同义转述，题干是对该段的归纳总结，故 答案为G）。",
+          "analysisStructured": {
+            "conclusion": "选 G：定位段中指出，20世纪50年代，在我们大多数人成长的家庭中，妈妈几乎每天晚上都会做饭。将家常饭菜摆上桌是非常普遍的想法。",
+            "locate": "由题干中的mid-20th century 定位到G)段。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "Even those short of time or money should be encouraged to cook for themselves and their family.",
+          "answer": "E",
+          "evidenceQuote": "My mission is to encourage green hands and those lacking time or memory to feed themselves.",
+          "analysis": "【定位】由题干中的 short of time or money、encouraged和family定位到E)段第三、四句。【精析】同义转述题。由定位句可知，对于新手和那些没时间或没钱的人来说，也应该鼓励他们自己喂饱自己，学会烹饪，与家人和朋友分享做好的食物。题干中的 short of 是对原文中 lacking 的同义转述，故 答案为E）。",
+          "analysisStructured": {
+            "conclusion": "选 E：由定位句可知，对于新手和那些没时间或没钱的人来说，也应该鼓励他们自己喂饱自己，学会烹饪，与家人和朋友分享做好的食物。题干中的 short of 是对原文中 lacking 的同义转述，故 答案为E）。",
+            "locate": "由题干中的 short of time or money、encouraged和family定位到E)段第三、四句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "lacking",
+                "target": "short of",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "Eating food not cooked by ourselves can cause serious consequences.",
+          "answer": "J",
+          "evidenceQuote": "There have been half-hearted but well-publicized efforts by some food companies to reduce calories in their processed foods, but the Standard American Diet is still the polar opposite of the healthy, mostly plant-based diet that just about every expert says we should be eating.",
+          "analysis": "【定位】由题干中的consequences 定位到J）段末句。【精析】同义转述题。由定位句可知,政府对于食品安全的标准并不十分严格，如果人们再不注意，还是大量食用非家庭烹制的食品，其后果十分严重，而且再怎么强调后果的严重性都不过分。也就是说，会造成极其严重的后果，题干中的cause serious consequences 是对原文中 the consequences are hard to overstate 的同义转述，故 答案为J）。",
+          "analysisStructured": {
+            "conclusion": "选 J：由定位句可知,政府对于食品安全的标准并不十分严格，如果人们再不注意，还是大量食用非家庭烹制的食品，其后果十分严重，而且再怎么强调后果的严重性都不过分。",
+            "locate": "由题干中的consequences 定位到J）段末句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "the consequences are hard to overstate",
+                "target": "cause serious consequences",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "To eat well and still save money, people should buy fresh food and cook it themselves.",
+          "answer": "M",
+          "evidenceQuote": "And to save money and still eat well you don't need local, organic ingredients; all you need is real food.",
+          "analysis": "【定位】由题干中的 Eat Well、save money 和cook it themselves 定位到 M)段前三句。【精析】细节归纳题。定位段开头就指出，对于那些经济上不怎么宽裕的美国人来说，作者的建议很简单：购买那些能买得起的东西，自己做饭。接下来，作者向人们推荐了销售新鲜食材的小型杂货店，说想要既省钱又吃好，不见得要去购买有机食材，只要是真正的食物就可以了。题干是对这三句的归纳总结，故 答案为M）。",
+          "analysisStructured": {
+            "conclusion": "选 M：定位段开头就指出，对于那些经济上不怎么宽裕的美国人来说，作者的建议很简单：购买那些能买得起的东西，自己做饭。接下来，作者向人们推荐了销售新鲜食材的小型杂货店，说想要既省钱又吃好，不见得要去购买有机食材，只要是真正的食物就可以了。",
+            "locate": "由题干中的 Eat Well、save money 和cook it themselves 定位到 M)段前三句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "We get a fairly large portion of calories from fast food and snacks.",
+          "answer": "C",
+          "evidenceQuote": "Nearly two-thirds of us grab fast food once a week, and we get almost 25% of our daily calories from snacks.",
+          "analysis": "【定位】由题干中的calories和snacks定位到C)段第二、三句。【精析】同义转述题。定位段中通过数字说明了快餐和零食所含的高热量。根据数据，人们每日卡路里摄入量中，可能至少有三分之一不是来自家常饭菜。有将近三分之二的人一周吃一次快餐，我们从零食中获取的卡路里几乎能达到日常卡路里摄入量的将近25%。题干是对定位句的同义转述，故 答案为C）。",
+          "analysisStructured": {
+            "conclusion": "选 C：定位段中通过数字说明了快餐和零食所含的高热量。根据数据，人们每日卡路里摄入量中，可能至少有三分之一不是来自家常饭菜。",
+            "locate": "由题干中的calories和snacks定位到C)段第二、三句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "The popularity of TV led to the popularity of frozen food.",
+          "answer": "H",
+          "evidenceQuote": "Although frozen dinners were invented in the '40s, their popularity didn't boom until televisions became popular a decade or so later.",
+          "analysis": "【定位】由题干中的 popularity、TV和frozen food定位到H)段首句。【精析】同义转述题。由定位句可知，虽然在20世纪40年代就发明了冷冻食品，但直到十几年之后，它们才在电视机普及后受到人们的大肆欢迎。题干是对原文 their popularity didn't boom until televisions became popular 的同义转述，故 答案为H)。",
+          "analysisStructured": {
+            "conclusion": "选 H：由定位句可知，虽然在20世纪40年代就发明了冷冻食品，但直到十几年之后，它们才在电视机普及后受到人们的大肆欢迎。",
+            "locate": "由题干中的 popularity、TV和frozen food定位到H)段首句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "The wallet is heading for extinction. As a day-to-day essential, it will die off with the generation who read print newspapers. The kind of shopping where you hand over notes and count out change in return now happens only in the most minor of our retail encounters, like buying a bar of chocolate or a pint of milk, from a corner shop. At the shops where you spend any real money, that money is increasingly abstracted. And this is more and more true, the higher up the scale you go. At the most cutting-edge retail stores Victoria Beckham on Dover Street, for instance you don't go and stand at any kind of cash register, when you decide to pay. The staff are equipped with ipads to take your payment while you relax on a sofa.",
+            "Which is nothing more or less than excellent service, if you have the money. But across society, the abstraction of the idea of cash makes me uneasy. Maybe I'm just old-fashioned. But earning money isn't quick or easy for most of us. Isn't it a bit weird that spending it should happen in half a blink(眨眼)of an eye? Doesn't a wallet—that time-honoured Friday-night feeling of pleasing, promising fatness—represent something that matters?",
+            "But I'll leave the economics to the experts. What bothers me about the death of the wallet is the change it represents in our physical environment. Everything about the look and feel of a wallet—the way the fastenings and materials wear and tear and loosen with age, the plastic and paper and gold and silver, and handwritten phone numbers and printed cinema tickets—is the very opposite of what our world is becoming. The opposite of a wallet is a smartphone or an iPad. The rounded edges, cool glass, smooth and unknowable as a pebble(鹅卵石). Instead of digging through pieces of paper and peering into corners, we move our fingers left and right. No more counting out coins. Show your wallet, if you still have one. It may not be here much longer."
+          ],
+          "paragraphsZh": [
+            "钱包正在走向灭绝。作为日常生活的必需品，它将与阅读纸质报纸的这一代人相继消失。以前你递过去纸币然后数零钱的购物体验，现在只存在于最小的小卖部，比如从街角的小店买条巧克力或一品脱牛奶。在任何要花现金的商店，金钱正变得愈加抽象。而且商店越上档次，情况愈加如此。例如：在丹佛街的维多利亚·贝克汉姆商店这样最前沿的零售店里，当你决定付钱的时候，不需要站在任何收银台前。员工配有iPad，你在沙发上休息时就可以支付。",
+            "如果你有钱的话，这只是优质的服务。但是纵观整个社会，现金概念的抽象化使我不安。也许我只是太守旧了。但是,对我们中的大多数人来说,挣钱并不是迅速简单的事情。那么，花钱只是一眼的事是不是有点儿奇怪呢？周五晚上钱包里厚厚的一香钱带来的令人愉悦的、令人感到前途光明的感觉由来已久，难道它不是重要的代表吗？",
+            "但是我还是把经济学留给专家吧。钱包的消失给我带来的困扰是关于它所代表的在客观环境中发生的改变。钱包的外表及它带来的感受，包括扣带和材质随着时间的流逝而磨损、破裂、变松，钱包里的银行卡、纸币、金色和银色的硬币，以及手写的电话号码和打印的电影票，恰好与世界变化的方向相反。钱包的对立面是智能手机或Pad,有着圆滑的边角、冰冷的玻璃屏，如同鹅卵石一样光滑而不可知。我们不再在纸堆里找东西，不再细细查看每个角落，而是在屏幕上用手指左右滑动。我们不再清点硬币。如果你还有钱包的话就展示出来吧。它也许不会长存于世了。"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What is happening to the wallet?",
+              "options": {
+                "A": "It is disappearing.",
+                "B": "It is being fattened.",
+                "C": "It is becoming costly.",
+                "D": "It is changing in style."
+              },
+              "answer": "A",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的 happening to the wallet 定位到首段第一句。【精析】细节辨认题。首段开篇点明，钱包正在走向灭绝。因此，A)“它正在消失”符合文义，故 答案为A)。【避错】文章第二段末句提到了fatness，作者在此描述了历来钱包里厚厚的一脊钱所带来的美好感觉，而非钱包的现状，故排除B）；文章指出，钱包正在走向灭绝，即使用的人越来越少，由此可知，钱包的价格应随着销售量减少而降低，不大可能变得昂贵，文中也未提及钱包是否变得昂贵，故排除C)；文中未提及钱包的风格是否发生改变，故排除D)。",
+              "analysisStructured": {
+                "conclusion": "选 A：首段开篇点明，钱包正在走向灭绝。因此，A)“它正在消失”符合文义，故 答案为A)。",
+                "locate": "由题干中的 happening to the wallet 定位到首段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "文章第二段末句提到了fatness，作者在此描述了历来钱包里厚厚的一脊钱所带来的美好感觉，而非钱包的现状，故排除B）"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "文章指出，钱包正在走向灭绝，即使用的人越来越少，由此可知，钱包的价格应随着销售量减少而降低，不大可能变得昂贵，文中也未提及钱包是否变得昂贵，故排除C)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "文中未提及钱包的风格是否发生改变，故排除D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 47,
+              "stem": "How are business transactions done in big modern stores?",
+              "options": {
+                "A": "Individually.",
+                "B": "Electronically.",
+                "C": "In the abstract.",
+                "D": "Via cash register."
+              },
+              "answer": "B",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的 in big modern stores 定位到首段最后两句。【精析】细节辨认题。定位句指出,在高端的维多利亚·贝克汉姆商店里，人们不需要站在收银台前付款，在沙发上休息时用电子设备即可付款。因此,答案为B)。【避错】文中未提及商品交易是否单独完成，故排除A)；C）是根据首段第四句中 money is increasingly abstracted设置的干扰项，这里是说钱变得越来越抽象，而不是商业交易的方式变得抽象，故排除C）；定位句提到，当你决定付钱的时候，不需要站在任何收银台前，即不需要使用收银机，故排除D)。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句指出,在高端的维多利亚·贝克汉姆商店里，人们不需要站在收银台前付款，在沙发上休息时用电子设备即可付款。因此,答案为B)。",
+                "locate": "由题干中的 in big modern stores 定位到首段最后两句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "文中未提及商品交易是否单独完成，故排除A)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "C）是根据首段第四句中 money is increasingly abstracted设置的干扰项，这里是说钱变得越来越抽象，而不是商业交易的方式变得抽象，故排除C）"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "定位句提到，当你决定付钱的时候，不需要站在任何收银台前，即不需要使用收银机，故排除D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What makes the author feel uncomfortable nowadays?",
+              "options": {
+                "A": "Saving money is becoming a thing of the past.",
+                "B": "The pleasing Friday-night feeling is fading.",
+                "C": "Earning money is getting more difficult.",
+                "D": "Spending money is so fast and easy."
+              },
+              "answer": "D",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的uncomfortable定位到第二段第二至五句。【精析】细节辨认题。第二段介绍作者的看法。定位句指出，现金概念的抽象化使作者感到不安。究其原因是作者认为挣钱不容易，而花钱却在一眼的瞬间。D)“花钱如此快速轻松”符合文义，故 答案为D）。【避错】文中未提及存钱的改变，故排除A）；第二段最后一句提到了周五晚上愉快的感觉，但没有指出这种感觉是否在消逝，故排除B)；第二段第四句提到，对于大多数人来说，挣钱并不是迅速简单的事，但没有提及挣钱是否变得更加困难，故排除 C)。",
+              "analysisStructured": {
+                "conclusion": "选 D：第二段介绍作者的看法。定位句指出，现金概念的抽象化使作者感到不安。",
+                "locate": "由题干中的uncomfortable定位到第二段第二至五句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "文中未提及存钱的改变，故排除A）"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "第二段最后一句提到了周五晚上愉快的感觉，但没有指出这种感觉是否在消逝，故排除B)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "第二段第四句提到，对于大多数人来说，挣钱并不是迅速简单的事，但没有提及挣钱是否变得更加困难，故排除 C)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 49,
+              "stem": "Why does the author choose to write about what's happening to the wallet?",
+              "options": {
+                "A": "It represents a change in the modern world.",
+                "B": "It has something to do with everybody's life.",
+                "C": "It marks the end of a time-honoured tradition.",
+                "D": "It is the concern of contemporary economists."
+              },
+              "answer": "A",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的Why和 what's happening to the wallet定位到第三段第二句。【精析】细节辨认题。what's happening to the wallet指的是钱包正在走向灭绝这一趋势。定位句提到，钱包的消失给作者带来的困扰是关于它所代表的在客观环境中发生的改变。因此，A)“它代表现代世界的变化”符合文义，故 答案为A）。【避错】B）“它与每个人的生活有关”和C）“它标志着一个历史悠久的传统的结束”是原文提到的事实，但并不是作者写作的原因，因此排除；第三段首句提到把经济学留给专家，暗指作者要表述的钱包问题不属于经济学范畴,D)“它是当代经济学家所关心的事”是对本句的曲解，因此排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：what's happening to the wallet指的是钱包正在走向灭绝这一趋势。定位句提到，钱包的消失给作者带来的困扰是关于它所代表的在客观环境中发生的改变。",
+                "locate": "由题干中的Why和 what's happening to the wallet定位到第三段第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "B）“它与每个人的生活有关”和C）“它标志着一个历史悠久的传统的结束”是原文提到的事实，但并不是作者写作的原因，因此排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What can we infer from the passage about the author?",
+              "options": {
+                "A": "He is resistant to social changes.",
+                "B": "He is against technological progress.",
+                "C": "He feels reluctant to part with the traditional wallet.",
+                "D": "He feels insecure in the ever-changing modern world."
+              },
+              "answer": "C",
+              "evidencePara": null,
+              "analysis": "【定位】由题干中的infer from the passage定位到整篇文章。【精析】推理判断题。通读全文可知，本文主要介绍了随着科技的发展，钱包逐渐消失的问题。文章最后一句指出，如果你还有钱包的话就展示出来吧。它也许不会长存于世了。这表达了作者不愿意舍弃传统钱包，因此 答案为C）。【避错】通读全文可知，作者只是表达了由于科技迅速发展，传统支付方式被逐渐取代的不安和担忧，并没有抵制社会改变或反对科技进步，也没有表达在瞬息方变的现代社会中没有安全感，故可排除A)、B)和D)。",
+              "analysisStructured": {
+                "conclusion": "选 C：通读全文可知，本文主要介绍了随着科技的发展，钱包逐渐消失的问题。文章最后一句指出，如果你还有钱包的话就展示出来吧。",
+                "locate": "由题干中的infer from the passage定位到整篇文章。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "片面/答非所问",
+                    "reason": "通读全文可知，作者只是表达了由于科技迅速发展，传统支付方式被逐渐取代的不安和担忧，并没有抵制社会改变或反对科技进步，也没有表达在瞬息方变的现代社会中没有安全感，故可排除A)、B)和D)"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "片面/答非所问",
+                    "reason": "通读全文可知，作者只是表达了由于科技迅速发展，传统支付方式被逐渐取代的不安和担忧，并没有抵制社会改变或反对科技进步，也没有表达在瞬息方变的现代社会中没有安全感，故可排除A)、B)和D)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "片面/答非所问",
+                    "reason": "通读全文可知，作者只是表达了由于科技迅速发展，传统支付方式被逐渐取代的不安和担忧，并没有抵制社会改变或反对科技进步，也没有表达在瞬息方变的现代社会中没有安全感，故可排除A)、B)和D)"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "It's late in the evening: time to close the book and turn off the computer. You're done for the day. What you may not realize, however, is that the learning process actually continues—in your dreams.",
+            "It might sound like science fiction, but researchers are increasingly focusing on the relationship between the knowledge and skills our brains absorb during the day and the fragmented, often bizarre imaginings they generate at night. Scientists have found that dreaming about a task we've learned is associated with improved performance in that activity (suggesting that there's some truth to the popular notion that we're \"getting\" a foreign language once we begin dreaming in it). What's more, researchers are coming to recognize that dreaming is an essential part of understanding, organizing and retaining what we learn.",
+            "While we sleep, research indicates, the brain replays the patterns of activity it experienced during waking hours, allowing us to enter what one psychologist calls a neural(神经的)virtual reality. A vivid example of such replay can be seen in a video researchers made recently about sleep disorders. They taught a series of dance moves to a group of patients with conditions like sleepwalking, in which the sleeper engages in the kind physical movement that does not normally occur during sleep. They then videotaped the subjects as they slept, Lying in bed, eyes closed, one female patient on the tape performs the dance moves she learned earlier.",
+            "This shows that while our bodies are at rest, our brains are drawing what's important from the information and events we've recently encountered, then integrating that data into the vast store of what we already know. In a 2010 study, researchers at Harvard Medical School reported that college students who dreamed about a computer maze(迷宫)task they had learned showed a 10-fold improvement in their ability to find their way through the maze compared with participants who did not dream about the task.",
+            "Robert Stickgold, one of the Harvard researchers, suggests that studying right before bedtime or taking a nap following a study session in the afternoon might increase the odds of dreaming about the material. Think about that as your head hits the pillow tonight."
+          ],
+          "paragraphsZh": [
+            "已经是深夜了，该是合上书、关掉电脑的时候了。今天就到此为止。然而，你可能没有意识到的是，学习的过程实际上仍在继续——在你的梦中。",
+            "这听起来可能像科幻小说，但研究人员正越来越关注我们的大脑在白天吸收的知识和技能与它们在夜间产生的零碎的、经常是奇异的想象之间的关系。科学家们发现，梦到我们已经学过的一项任务与在该活动中的表现有所提高有关（这表明，一旦开始梦到外语，我们就正在“掌握”这门外语的流行观点是有一定道理的）。更重要的是，研究人员逐渐认识到，做梦是理解、组织和储存我们所学知识的重要部分。",
+            "研究表明，当我们进入睡眠，大脑回放它在我们清醒时所经历的活动的模式，使我们进入一种某位心理学家称为神经虚拟现实的状态。研究人员最近拍摄的一段关于睡眠障碍的视频就是这种大脑回放的一个生动例子。他们教一组有诸如梦游等症状的病人跳一连串的舞蹈动作。在梦游状态下，病人会做一些在睡眠中通常不会出现的身体动作。然后，研究人员对受试者的睡眠过程进行了录像。录像带上的一位女病人闭着眼晴躺在床上，做着她之前学过的舞蹈动作。",
+            "这表明，当我们的身体处于休息状态时，我们的大脑会从我们最近接触到的信息和事件中提取重要信息，然后将这些信息整合到我们已知的大量信息中。在2010年的一项研究中，哈佛医学院的研究人员报告称，与没有梦到任务的参与者相比，梦见他们所学的计算机迷宫任务的大学生在迷宫中找到路的能力提高了10倍。",
+            "哈佛大学的研究人员之一罗伯特·斯蒂克戈尔德建议,在睡觉前学习或者在下午学习后小睡一会儿，可能会增加梦见这些材料的可能性。今晚，当你的头碰到枕头的时候，想一想这个。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What is scientists' finding about dreaming?",
+              "options": {
+                "A": "It involves disconnected weird images.",
+                "B": "It resembles fragments of science fiction.",
+                "C": "Dreaming about a learned task betters its performance.",
+                "D": "Dreaming about things being learned disturbs one's sleep."
+              },
+              "answer": "C",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的 scientists’finding about dreaming定位到第二段第二句。【精析】细节辨认题。定位句提到,科学家们发现，梦到我们已经学过的一项任务与在该活动中的表现有所提高有关。由此可知，梦到一项学过的任务会改善它的表现，故 答案为C）。【避错】本段第一句提到，研究人员越来越关注我们的大脑在白天吸收的知识和技能与它们在夜间产生的零碎的、经常是奇异的想象之间的关系。由此可知，我们的大脑会在夜间产生零碎的、奇异的想象，而不是梦到不连贯的、奇异的图像，故排除A)“它包括不连贯的、奇异的图像”；本段开头提到，这听起来可能像科幻小说，但研究人员正越来越关注我们的大脑在白天吸收的知识和技能与它们在夜间产生的零碎的、经常是奇异的想象之间的关系。由此可知，作者并不认为做梦像科幻小说，而是指大脑在夜间产生的想象与白天的经历有关这一点像科幻小说，故排除B）“它就像科幻小说的片段”；文中并未提及D)“梦到正在学习的东西会干扰睡眠”,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句提到,科学家们发现，梦到我们已经学过的一项任务与在该活动中的表现有所提高有关。由此可知，梦到一项学过的任务会改善它的表现，故 答案为C）。",
+                "locate": "由题干中的 scientists’finding about dreaming定位到第二段第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "本段第一句提到，研究人员越来越关注我们的大脑在白天吸收的知识和技能与它们在夜间产生的零碎的、经常是奇异的想象之间的关系。由此可知，我们的大脑会在夜间产生零碎的、奇异的想象，而不是梦到不连贯的、奇异的图像，故排除A)“它包括不连贯的、奇异的图像”"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "本段开头提到，这听起来可能像科幻小说，但研究人员正越来越关注我们的大脑在白天吸收的知识和技能与它们在夜间产生的零碎的、经常是奇异的想象之间的关系。由此可知，作者并不认为做梦像科幻小说，而是指大脑在夜间产生的想象与白天的经历有关这一点像科幻小说，故排除B）“它就像科幻小说的片段”"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What happens when one enters a dream state?",
+              "options": {
+                "A": "The body continues to act as if the sleeper were awake.",
+                "B": "The neural activity of the brain will become intensified.",
+                "C": "The brain behaves as if it were playing a virtual reality video game.",
+                "D": "The brain once again experiences the learning activities of the day."
+              },
+              "answer": "D",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的a dream state定位到第三段第一句。【精析】细节辨认题。定位句提到，当我们进入睡眠，大脑回放它在我们清醒时所经历的活动的模式，使我们进入一种某位心理学家称为神经虚拟现实的状态。由此可知，当我们睡着时，大脑会再一次体验白天的学习活动，故 答案为D）。【避错】文中并未提及A)“身体继续像睡眠者醒着一样活动”、B)“大脑的神经活动会变得更加活跃”和C）“大脑像在玩虚拟现实电子游戏”，故均排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句提到，当我们进入睡眠，大脑回放它在我们清醒时所经历的活动的模式，使我们进入一种某位心理学家称为神经虚拟现实的状态。由此可知，当我们睡着时，大脑会再一次体验白天的学习活动，故 答案为D）。",
+                "locate": "由题干中的a dream state定位到第三段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What does the brain do while we are sleeping?",
+              "options": {
+                "A": "It systematizes all the data collected during the day.",
+                "B": "It substitutes old information with new data.",
+                "C": "It processes and absorbs newly acquired data.",
+                "D": "It classifies information and places it in different files."
+              },
+              "answer": "C",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的brain和 sleeping以及选项定位到第四段第一句。【精析】推理判断题。定位句提到，当我们的身体处于休息状态时，我们的大脑会从我们最近接触到的信息和事件中提取重要信息，然后将这些信息整合到我们已知的大量信息中。提取、整合信息的过程也就是处理、吸收信息的过程。由此可推断,在睡眠状态下，大脑处理和吸收新获得的信息，故 答案为C）。【避错】定位句提到，大脑提取重要的新信息，并整合到已有的大量信息中，但并不是将所有信息都系统化，故排除A）；定位句说的是大脑将新信息整合到已知信息中，而不是替代已知信息，故排除B)；文中并没有提到大脑将信息分类并把它放在不同的文件中，故排除D)。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句提到，当我们的身体处于休息状态时，我们的大脑会从我们最近接触到的信息和事件中提取重要信息，然后将这些信息整合到我们已知的大量信息中。提取、整合信息的过程也就是处理、吸收信息的过程。",
+                "locate": "由题干中的brain和 sleeping以及选项定位到第四段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "定位句提到，大脑提取重要的新信息，并整合到已有的大量信息中，但并不是将所有信息都系统化，故排除A）"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "定位句说的是大脑将新信息整合到已知信息中，而不是替代已知信息，故排除B)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "文中并没有提到大脑将信息分类并把它放在不同的文件中，故排除D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What does Robert Stickgold suggest about enhancing learning?",
+              "options": {
+                "A": "Having a little sleep after studying in the day.",
+                "B": "Staying up late before going to bed.",
+                "C": "Having a dream about anything.",
+                "D": "Thinking about the odds of dreaming about the material."
+              },
+              "answer": "A",
+              "evidencePara": 5,
+              "analysis": "【定位】由题干中的Robert Stickgold 和 suggest定位到文章最后一段第一句。【精析】细节辨认题。定位句指出，罗伯特·斯蒂克戈尔德建议，在睡觉前学习或者在下午学习后小睡一会儿，可能会增加梦到这些材料的可能性。由此可知，白天学习后小睡一会儿可能会增加梦到学习材料的可能性，进而提高学习能力，故A)为答案。【避错】定位句说的是在睡觉前学习可能会增加梦到学习材料的可能性，而不是说睡前熬夜到很晚，故排除B)；定位句指出，在学习前或学习后睡觉可能会增加梦到学习材料的可能性，并不是说梦到什么都可以，故排除C)；定位段最后一句顺承前文指出，当你的头碰到枕头的时候，想一想这个，即想一想这个建议，而不是想一想梦到学习材料的可能性，故排除D）。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句指出，罗伯特·斯蒂克戈尔德建议，在睡觉前学习或者在下午学习后小睡一会儿，可能会增加梦到这些材料的可能性。由此可知，白天学习后小睡一会儿可能会增加梦到学习材料的可能性，进而提高学习能力，故A)为答案。",
+                "locate": "由题干中的Robert Stickgold 和 suggest定位到文章最后一段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "定位句说的是在睡觉前学习可能会增加梦到学习材料的可能性，而不是说睡前熬夜到很晚，故排除B)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "定位句指出，在学习前或学习后睡觉可能会增加梦到学习材料的可能性，并不是说梦到什么都可以，故排除C)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "与原文相反",
+                    "reason": "定位段最后一句顺承前文指出，当你的头碰到枕头的时候，想一想这个，即想一想这个建议，而不是想一想梦到学习材料的可能性，故排除D）"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What can be inferred about dreaming from the passage?",
+              "options": {
+                "A": "We may enhance our learning through dreaming.",
+                "B": "Dreaming improves your language ability.",
+                "C": "All sleepwalkers perform dance moves when they are sleeping.",
+                "D": "Taking a nap after learning can help you find the way through the maze."
+              },
+              "answer": "A",
+              "evidencePara": 2,
+              "analysis": "【定位】本题需要统览整篇文章得出答案。【精析】推理判断题。通读全文可知，作者介绍了几个与做梦相关的实验研究，指出做梦可能使人们提高学习能力，故 答案为A）。【避错】文章第二段第二句提到了一个流行观点，即一旦开始梦到外语，我们就正在“掌握”这门外语。作者通过介绍科学家的发现证明这个流行观点是有一定道理的，但并不能证明做梦可以提高语言能力，故排除B）；文章第三段提到了研究人员拍摄的一段关于睡眠障碍的视频，他们教一组有诸如梦游等症状的病人跳一连串的舞蹈动作。在梦游状态下，病人会做一些在睡眠中通常不会出现的身体动作。研究人员对受试者的睡眠过程进行了录像，发现一位女病人闭着眼晴躺在床上，做着她之前学过的舞蹈动作。由此可知，这位病人是在刻意学习了舞蹈动作以后才出现了在睡梦中做舞蹈动作的行为，而非所有梦游者都会出现这一行为，故排除C)；文章最后一段提到罗伯特·斯蒂克戈尔德的建议：在睡觉前学习或者在下午学习后小睡一会儿，可能会增加梦见这些材料的可能性。但并不能由此推出学习后小睡一会儿会帮助你在迷宫中找到路，故排除D）。",
+              "analysisStructured": {
+                "conclusion": "选 A：通读全文可知，作者介绍了几个与做梦相关的实验研究，指出做梦可能使人们提高学习能力，故 答案为A）。",
+                "locate": "本题需要统览整篇文章得出答案。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "文章第二段第二句提到了一个流行观点，即一旦开始梦到外语，我们就正在“掌握”这门外语。作者通过介绍科学家的发现证明这个流行观点是有一定道理的，但并不能证明做梦可以提高语言能力，故排除B）"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "与原文相反",
+                    "reason": "文章第三段提到了研究人员拍摄的一段关于睡眠障碍的视频，他们教一组有诸如梦游等症状的病人跳一连串的舞蹈动作。在梦游状态下，病人会做一些在睡眠中通常不会出现的身体动作。研究人员对受试者的睡眠过程进行了录像，发现一位女病人闭着眼晴躺在床上，做着她之前学过的舞蹈动作。由此可知，这位病人是在刻意学习了舞蹈动作以后才出现了在睡梦中做舞蹈动作的行为，而非所有梦游者都会出现这一行为，故排除C)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "文章最后一段提到罗伯特·斯蒂克戈尔德的建议：在睡觉前学习或者在下午学习后小睡一会儿，可能会增加梦见这些材料的可能性。但并不能由此推出学习后小睡一会儿会帮助你在迷宫中找到路，故排除D）"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "在中国，火锅已有2，000多年的历史，最早流行于最寒冷的地区，然后在很多地区盛行，出现了具有地方特色的种类。吃火锅时，家人和朋友围坐在桌边，桌子中间放着热腾腾的火锅。吃火锅时，人们可以根据自己的口味放肉、海鲜、蔬菜和其他配料，自己烹饪。人们可以一边尽情地聊天，一边享受美食。",
+    "referenceEn": "Hot pot has a history of more than 2,000 years in China. It first enjoyed popularity in the coldest regions， and thenprevailed greatly in many regions with the emergence of many varieties of local features. When having hot pot, family members and friends sit around the table, with a boiling hot pot in the middle. When enjoying hot pot, people can add meat, seafood, vegetables and other ingredients according to their own taste and cook by themselves. People could be free to chat with each other while enjoying a good meal.",
+    "keyPhrases": [
+      "调味品，佐料 condiment",
+      "佳肴 delicious cuisine",
+      "肉片 slices of meat",
+      "厨师 chef",
+      "在火锅里涮一下 swish it around in a hot pot",
+      "食品安全 food safety",
+      "辣椒 chili pepper",
+      "饮食文化 food culture",
+      "鸳鸯火锅 the Yuan Yang Hot Pot",
+      "丰富的文化韵味 rich cultural charm"
+    ],
+    "analysis": "1．第一句较长，可拆译为两句，将“在中国，火锅已有2,000多年的历史”翻译为一个简单句,将“最早流行于最寒冷的地区，然后在很多地区盛行，出现了具有地方特色的种类”翻译为and 连接的并列句。“.…已有多年的历史”这一表达在2019年6月的四级翻译中考查过,考题为“舞狮作为中国传统民间表演已有2，000多年历史”,这就提醒考生要仔细研读真题。这一表达可简单翻译为.·．has a history of more than.··years。“流行”的常用表达为 be popular 或者 enjoy popularity，故“盛行”可翻译为be very popular或者 enjoy great popularity，也可像then 作为副词不可以连接两个句子,而应加一个连词 and。“地方特色”可翻译为 local features/characteristics。2.第二句可翻译为“When引导的时间状语+句子主干+with伴随状语”结构。即“吃火锅时”翻译为 When（family members and friends are）having hot pot，由于“吃火锅”和“围坐在桌边”的动作主体都是“家人和朋友”，所以 When后面的主语和 be动词可以省略，即 When having hot around the table，“热腾腾的火锅”可翻译为 boiling hot pot。3.第三句可沿用第二句的句式，处理为“When引导的时间状语+句子主干”结构。第二句中的“吃火锅”翻译为 having hot pot,为避免重复，此句4．第四句较简单，翻译为“people can/could do sth．while doing sth.”句式即可。“尽情地聊天”可以翻译为be free to chat with each other，“享受美餐”可以翻译为 enjoy a good meal。因此，本句可以翻译为“People could be free to chat with each other while enjoying a good meal. \"。"
+  }
+}

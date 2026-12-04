@@ -1,0 +1,240 @@
+/* ==========================================================================
+   CET-4 Hub Design Tokens
+   3 Reading Themes (light / sepia / dark) + 4 Font Scales (sm / md / lg / xl)
+   Zero external CDN dependencies — refined system typography for 2h reading.
+   ========================================================================== */
+
+:root {
+  /* Typography */
+  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei UI", "Segoe UI", Roboto, system-ui, sans-serif;
+  --font-serif: Georgia, "New York", "Iowan Old Style", "Palatino Linotype",
+    "Times New Roman", "Songti SC", "SimSun", serif;
+  --font-mono: "SF Mono", ui-monospace, "Cascadia Code", "JetBrains Mono",
+    Consolas, "Liberation Mono", monospace;
+
+  /* Fluid UI & Reading Scale (default: md) */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 0.95rem;
+  --text-md: 1.05rem;
+  --text-lg: 1.2rem;
+  --text-xl: 1.45rem;
+  --text-2xl: 1.85rem;
+
+  --passage-font-size: 1.0625rem; /* 17px */
+  --passage-line-height: 1.82;
+  --option-font-size: 0.97rem;
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-pill: 9999px;
+
+  /* Layout metrics */
+  --header-h: 60px;
+  --exam-toolbar-h: 58px;
+  --container-max: 1240px;
+  --touch-target: 44px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 150ms var(--ease-out);
+  --transition-base: 220ms var(--ease-out);
+
+  /* Z-index layers */
+  --z-sticky: 20;
+  --z-header: 40;
+  --z-popover: 60;
+  --z-modal: 80;
+  --z-toast: 100;
+}
+
+/* Font Size Scales */
+html[data-font-size="sm"] {
+  --text-base: 0.875rem;
+  --passage-font-size: 0.9375rem; /* 15px */
+  --passage-line-height: 1.75;
+  --option-font-size: 0.9rem;
+}
+
+html[data-font-size="md"] {
+  --text-base: 0.95rem;
+  --passage-font-size: 1.0625rem; /* 17px */
+  --passage-line-height: 1.82;
+  --option-font-size: 0.97rem;
+}
+
+html[data-font-size="lg"] {
+  --text-base: 1.02rem;
+  --passage-font-size: 1.1875rem; /* 19px */
+  --passage-line-height: 1.86;
+  --option-font-size: 1.05rem;
+}
+
+html[data-font-size="xl"] {
+  --text-base: 1.08rem;
+  --passage-font-size: 1.34rem; /* ~21.5px */
+  --passage-line-height: 1.9;
+  --option-font-size: 1.12rem;
+}
+
+/* ==========================================================================
+   Theme 1: Light (清雅浅色) — Crisp Scholarly Workspace
+   ========================================================================== */
+html[data-theme="light"],
+:root {
+  --bg-page: #f5f6f8;
+  --bg-surface: #ffffff;
+  --bg-surface-2: #f8fafc;
+  --bg-surface-3: #eef2f6;
+  --bg-paper: #ffffff;
+  --bg-header: rgba(255, 255, 255, 0.92);
+  --bg-overlay: rgba(15, 23, 42, 0.45);
+
+  --border-subtle: #e5e9f0;
+  --border-default: #d5dce6;
+  --border-strong: #b4c0d0;
+
+  --text-primary: #172030;
+  --text-secondary: #4a576c;
+  --text-muted: #768499;
+  --text-inverse: #ffffff;
+
+  --accent: #2453c4;
+  --accent-hover: #1b41a1;
+  --accent-soft: #eaf0ff;
+  --accent-border: #bdd0ff;
+
+  --success: #15803d;
+  --success-soft: #e9f8ef;
+  --success-border: #a7e3be;
+
+  --warning: #b45309;
+  --warning-soft: #fef5e7;
+  --warning-border: #f5d29c;
+
+  --danger: #c81e1e;
+  --danger-soft: #fdecec;
+  --danger-border: #f8b4b4;
+
+  --highlight-bg: #fff1a8;
+  --highlight-border: #eab308;
+  --evidence-bg: #dcfce7;
+  --evidence-border: #22c55e;
+
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 18px 44px rgba(15, 23, 42, 0.14);
+
+  --chart-grid: #e5e9f0;
+  --chart-pass: #15803d;
+}
+
+/* ==========================================================================
+   Theme 2: Sepia (护眼暖纸) — Warm Paper for 2-Hour Reading
+   ========================================================================== */
+html[data-theme="sepia"] {
+  --bg-page: #f2ead9;
+  --bg-surface: #faf5e8;
+  --bg-surface-2: #f5eedf;
+  --bg-surface-3: #ebe1cc;
+  --bg-paper: #fcf8ee;
+  --bg-header: rgba(250, 245, 232, 0.94);
+  --bg-overlay: rgba(45, 34, 21, 0.48);
+
+  --border-subtle: #e3d7c0;
+  --border-default: #d3c3a5;
+  --border-strong: #b6a27e;
+
+  --text-primary: #2d2419;
+  --text-secondary: #5c4d3b;
+  --text-muted: #84725c;
+  --text-inverse: #fdfaf2;
+
+  --accent: #2c5b8c;
+  --accent-hover: #21466d;
+  --accent-soft: #e3edf6;
+  --accent-border: #acc6e0;
+
+  --success: #2a6f41;
+  --success-soft: #e4f2e8;
+  --success-border: #a5d3b4;
+
+  --warning: #a65410;
+  --warning-soft: #faecd8;
+  --warning-border: #e7c08e;
+
+  --danger: #b03329;
+  --danger-soft: #f9e6e4;
+  --danger-border: #e5ada8;
+
+  --highlight-bg: #f9e08b;
+  --highlight-border: #c99416;
+  --evidence-bg: #d9edd9;
+  --evidence-border: #3d8b55;
+
+  --shadow-xs: 0 1px 2px rgba(45, 34, 21, 0.05);
+  --shadow-sm: 0 2px 8px rgba(45, 34, 21, 0.07);
+  --shadow-md: 0 8px 24px rgba(45, 34, 21, 0.1);
+  --shadow-lg: 0 18px 44px rgba(45, 34, 21, 0.16);
+
+  --chart-grid: #e3d7c0;
+  --chart-pass: #2a6f41;
+}
+
+/* ==========================================================================
+   Theme 3: Dark (深邃护眼) — Deep Slate Low-Glare Workspace
+   ========================================================================== */
+html[data-theme="dark"] {
+  --bg-page: #0d121a;
+  --bg-surface: #151c27;
+  --bg-surface-2: #1b2433;
+  --bg-surface-3: #232f42;
+  --bg-paper: #131a24;
+  --bg-header: rgba(21, 28, 39, 0.92);
+  --bg-overlay: rgba(2, 6, 14, 0.68);
+
+  --border-subtle: #222d3e;
+  --border-default: #2e3c52;
+  --border-strong: #465874;
+
+  --text-primary: #e8eef7;
+  --text-secondary: #a6b4c9;
+  --text-muted: #76869e;
+  --text-inverse: #0d121a;
+
+  --accent: #60a5fa;
+  --accent-hover: #93c5fd;
+  --accent-soft: rgba(96, 165, 250, 0.15);
+  --accent-border: rgba(96, 165, 250, 0.42);
+
+  --success: #34d399;
+  --success-soft: rgba(52, 211, 153, 0.14);
+  --success-border: rgba(52, 211, 153, 0.38);
+
+  --warning: #fbbf24;
+  --warning-soft: rgba(251, 191, 36, 0.14);
+  --warning-border: rgba(251, 191, 36, 0.38);
+
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.14);
+  --danger-border: rgba(248, 113, 113, 0.38);
+
+  --highlight-bg: rgba(250, 204, 21, 0.28);
+  --highlight-border: #eab308;
+  --evidence-bg: rgba(52, 211, 153, 0.2);
+  --evidence-border: #34d399;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 20px 52px rgba(0, 0, 0, 0.6);
+
+  --chart-grid: #243043;
+  --chart-pass: #34d399;
+}

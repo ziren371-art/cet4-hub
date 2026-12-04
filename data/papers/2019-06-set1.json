@@ -1,0 +1,1694 @@
+{
+  "id": "2019-06-set1",
+  "title": "2019年6月英语四级真题（第1套）",
+  "year": 2019,
+  "month": 6,
+  "set": 1,
+  "audioPath": "audio/2019-06-set1.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to write a news report to your campus newspaper on a visit to a local farm organized by your Student Union. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "Part I Writing Guangming Farm Opens Students5 Eyes 、 A Visit to Guangming Farm Opens Students' Eyes wheat and corn and producing milk and dairy products.13】During this visit, 情况。 agricultural technology and the completely mechanized operation of wheat impressed、culminated in harvest in particular. The trip culminated in a visit to a manufacturing process of dairy products. Mary, a student from the Department of Foreign 的经过。 Languages, said at the thought of agriculture, 【4】what occurred to her was the 【4】使用sth. occur to sb.结 changed her stereotype of Chinese agriculture. by what they have witnessed in person, and the trip of fieldwork will exert an ever-lasting influence upon their future study and work. mechanization 机械化",
+    "sampleTranslation": "A Visit to Guangming Farm Opens Students' Eyes Sponsored by the Student Union, a total of 30 students paid a visit to [ 1 ] 开门见山，介绍新闻要 Guangming Farm, a local farm 50 kilometers away from our university on 素（时间、地点、人物和 June 8, 2019. 事件）。 [21 Guangming Farm is a state-owned farm mainly planted with crops such as 【2】介绍所参观农场的基本 wheat and corn and producing milk and dairy products.13】During this visit, 情况。 the students saw the grand farmland and were deeply impressed by the modern [ 3 ] 介绍活动详情，使用saw、 agricultural technology and the completely mechanized operation of wheat impressed、culminated in 等单词和短语，步步深 harvest in particular. The trip culminated in a visit to a manufacturing process 人,生动报道了参观活动 of dairy products. Mary, a student from the Department of Foreign 的经过。 Languages, said at the thought of agriculture, 【4】what occurred to her was the 【4】使用sth. occur to sb.结 images of sweating peasants laboring in their field. However, this trip totally 构*增加句式的多样性。 changed her stereotype of Chinese agriculture. [51 The students deepen their understanding of the rapid social development 【5】总结该活动的教育意义。 by what they have witnessed in person, and the trip of fieldwork will exert an ever-lasting influence upon their future study and work.",
+    "scoringPoints": [
+      "; 第1段介绍活动的时间、地点和人物：在学生会的组织下，6月8日30名学生参观~0[ 了光明农场。",
+      "，第2段报道活动详情：首先简单介绍参观对象——光明农场的情况，然后介绍参观经过，最后引用一个学生的感受具体说明此次活动对学生的影响。",
+      "© ；第3段总结该活动的教育意义。"
+    ],
+    "usefulExpressions": [
+      "grain 粮食，谷物",
+      "pesticide 杀虫剂;农药",
+      "herbicide 除草剂",
+      "genetically modified crops 转基因作物",
+      "toil 长时间地苦干，辛苦劳作",
+      "lawn mower 割草机",
+      "spectacular 壮观的；惊人的",
+      "impressive 给人深刻印象的",
+      "deep processing 深力口工",
+      "mechanization 机械化"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A）, B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              157.6
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A 9-year-old Central California boy braved strong currents and cold water to swim from San Francisco to Alcatraz Island and back. A California television station in Fresno reported Tuesday that James Savage set a record as the youngest swimmer to make the journey to the former prison. The TV station reported that by completing the swim, the fourth-grade student from Los Banos broke a record previously held by a 10-year-old boy. James said that waves in the San Francisco Bay hitting him in the face 30 minutes into his swim made him want to give up. ⑵His father said he had offered his son $100 as a reword； to encourage his struggling son, he doubled it to $200. James pushed forward, making it to Alcatraz Island and back in a little more than two hours. Alcatraz is over a mile from the mainland.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What did the boy from Central California do according to the report?",
+                "options": {
+                  "A": "He set a record by swimming to and from an island.",
+                  "B": "He celebrated his ninth birthday on a small island.",
+                  "C": "He visited a prison located on a faraway island.",
+                  "D": "He swam around an island near San Francisco."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。新闻开头提到，一位来自加利福尼亚的九岁男孩从旧金山游泳到了恶魔岛并返回，创造了一项新的纪录。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。新闻开头提到，一位来自加利福尼亚的九岁男孩从旧金山游泳到了恶魔岛并返回，创造了一项新的纪录。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What did the father do to encourage his son?",
+                "options": {
+                  "A": "He doubled the reward.",
+                  "B": "He set him an example.",
+                  "C": "He cheered him on all the way.",
+                  "D": "He had the event covered on TV."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。新闻中提到,这位父亲说他给孩子100美元作为奖励，但为了鼓励儿子，他把奖励金额加倍了。由此可知,父亲通过加倍奖励来鼓励儿子游泳。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。新闻中提到,这位父亲说他给孩子100美元作为奖励，但为了鼓励儿子，他把奖励金额加倍了。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              157.6,
+              288.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "On the 1st of January, new regulations will come into effect which eliminate an annual leave bonus for people who put off marrying until the age of 23 for women, and 25 for men, the South China Morning Post reports. The holiday bonus was designed to encourage young people to delay getting married in line with China's one-child policy. But with that policy now being abolished, this holiday incentive is no longer necessary, the government says. In Shanghai, a young couple at a marriage registration office told the paper that they decided to register their marriage as soon as possible to take advantage of the existing policy, because an extra holiday was a big deal for them. In Beijing, one registration office had about 300 couples seeking to get married the day after the changes were announced, rather than the usual number of between 70 and 80. But one lawyer tells the paper that the changes still have to be adopted by local governments and these procedures take time. So people who are rushing to register for marriage can relax.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3,
+                  4
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What was the purpose of the annual leave bonus in China?",
+                "options": {
+                  "A": "To end the one-child policy.",
+                  "B": "To encourage late marriage.",
+                  "C": "To increase working efficiency.",
+                  "D": "To give people more time to travel."
+                },
+                "answer": "B",
+                "analysis": "目的原因题。新闻中提到,1 月1 日新的规定将要开始执行，不再为晚婚夫妻提供年假奖励，当初制定这一政策的目的是为了配合独生子女政策，鼓励年轻人晚婚。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：目的原因题。新闻中提到,1 月1 日新的规定将要开始执行，不再为晚婚夫妻提供年假奖励，当初制定这一政策的目的是为了配合独生子女政策，鼓励年轻人晚婚。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What do we learn about the new regulations?",
+                "options": {
+                  "A": "They will not be welcomed by young people.",
+                  "B": "They will help to popularize early marriage.",
+                  "C": "They will boost China's economic growth.",
+                  "D": "They will not come into immediate effect."
+                },
+                "answer": "D",
+                "analysis": "细节推断题。新闻末尾提到，新规必须经过地方政府批准才能生效,而这一过程需要一些时间。由此推断,新规不会马上生效。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻末尾提到，新规必须经过地方政府批准才能生效,而这一过程需要一些时间。由此推断,新规不会马上生效。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              288.3,
+              422.9
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Everyone loves a good house party, but the cleaning-up the next morning isn't as enjoyable. Now, however, a New Zealand-based start-up company aims to bring messy homes-and even splitting headaches— back to normal. The properly-named start-up Morning-After Maids was launched about a month ago in Auckland by roommates Rebecca Foley and Catherine Ashurst. Aside from cleaning-up, the two will also cook breakfast and even get coffee and painkillers for recovering merrymakers. Although they are both gainfully employed, they fit cleaning jobs into their nights and weekends, which is when their service is in most demand anyway. Besides being flooded with requests from across the country, Foley and Ashurst have also received requests from the U. S. and Canada to provide services there. ⑺They are reportedly meeting with lawyers to see how best to take the business forward.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  6,
+                  5
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What is the news report mainly about?",
+                "options": {
+                  "A": "Cleaning service in great demand all over the world.",
+                  "B": "Two ladies giving up well-paid jobs to do cleaning.",
+                  "C": "A new company to clean up the mess after parties.",
+                  "D": "Cleaners gainfully employed at nights and weekends."
+                },
+                "answer": "C",
+                "analysis": "主旨大意题。新闻开头提到*人们喜欢在家里聚会，但第二天早上的卫生清洁却是令人不快，一家专门负责聚会后卫生清洁的公司应运而生了。接下来新闻围绕这家保洁公司展开，介绍了该公司的服务内容及其发展状况*由此可知,新闻的主旨是一家负责聚会后卫生保洁的公司。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：主旨大意题。新闻开头提到*人们喜欢在家里聚会，但第二天早上的卫生清洁却是令人不快，一家专门负责聚会后卫生清洁的公司应运而生了。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What is a common problem with a house party?",
+                "options": {
+                  "A": "It takes a lot of time to prepare.",
+                  "B": "It leaves the house in a mess.",
+                  "C": "It makes party goers exhausted.",
+                  "D": "It creates noise and misconduct."
+                },
+                "answer": "B",
+                "analysis": "细节推断题。新闻开头说,虽然人们喜欢家庭聚会，但聚会后的卫生清扫会是一大难题。由此推断*在家里聚会的普遍问题是家里会被弄得乱七八糟。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻开头说,虽然人们喜欢家庭聚会，但聚会后的卫生清扫会是一大难题。由此推断*在家里聚会的普遍问题是家里会被弄得乱七八糟。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What are Rebecca Foley and Catherine Ashurst planning to do?",
+                "options": {
+                  "A": "Hire an Australian lawyer.",
+                  "B": "Visit the U.S. and Canada.",
+                  "C": "Settle a legal dispute.",
+                  "D": "Expand their business."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。新闻最后提到，Foley和Ashurst两人的生意很受欢迎*接到了国内外的许多订单，她们正在与律师接洽，商讨如何更好地拓展业务。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。新闻最后提到，Foley和Ashurst两人的生意很受欢迎*接到了国内外的许多订单，她们正在与律师接洽，商讨如何更好地拓展业务。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              422.9,
+              640.9
+            ],
+            "transcript": [
+              {
+                "speaker": "W",
+                "en": "Kyle, ⑻how did your driver's theory exam go? It was yesterday, right?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Yes. I prepared as much as I could, but I was so nervous since it was my second try. The people who worked at the test center were very kind, though. We had a little conversation which calmed me down a bit, and that was just what I needed. Then, after the exam, they printed out my result, but I was afraid to open it until I was outside. It was such a relief to pass.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Congratulations! I knew you could do it! 1 guess you underestimated how difficult it would be the first time, didn't you? I hear a lot of people make that mistake and go in underpeepared, but good job in passing the second time. I'm so proud of you. Now, all you have to do next is your road test. Have you had any lessons yet?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Yes, thanks. I'm so happy to be actually on the road now. Fve only had two driving lessons so far, and my instructor is very understanding. So I'm really enjoying it. And I can't wait for my next session, although the lessons are rather expensive, £20 an hour. And the instructor says Fil need about 30 to 40 lessons in total. That's what-six to eight hundred pounds. So this time I'll need to make a 10t more effort and hopefully will be successful the first time.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10,
+                  11
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Well, good luck.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "What did the man do yesterday?",
+                "options": {
+                  "A": "He had a driving lesson.",
+                  "B": "He got his driver's license.",
+                  "C": "He took the driver's theory exam.",
+                  "D": "He passed the driver's road test."
+                },
+                "answer": "C",
+                "analysis": "细节推断题。对话开头，女士询问男士昨天的驾驶员理论考试怎么样，由此推断，男士昨天参加了驾驶员理论考试。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话开头，女士询问男士昨天的驾驶员理论考试怎么样，由此推断，男士昨天参加了驾驶员理论考试。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "Why did he fail the exam the first time?",
+                "options": {
+                  "A": "He was not well prepared.",
+                  "B": "He did not get to the exam in time.",
+                  "C": "He was not used to the test format.",
+                  "D": "He did not follow the test procedure."
+                },
+                "answer": "A",
+                "analysis": "目的原因题。对话中男士提到自己通过了驾驶员理论考试，女士向他表示祝贺后，猜测男士第一次考试失败的原因是低估了考试的难度，没有做好充分的准备。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：目的原因题。对话中男士提到自己通过了驾驶员理论考试，女士向他表示祝贺后，猜测男士第一次考试失败的原因是低估了考试的难度，没有做好充分的准备。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "What does the man say about his driving lessons?",
+                "options": {
+                  "A": "They are tough.",
+                  "B": "They are costly.",
+                  "C": "They are helpful.",
+                  "D": "They are too short."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。在谈到自己的驾驶员课程时,男士说教练员善解人意,但课程花费高，每小时20英镑，三四十个小时的课程大约需要六百到八百英镑。B ）选项中的costly与原文中的expensive属于同义替换。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。在谈到自己的驾驶员课程时,男士说教练员善解人意,但课程花费高，每小时20英镑，三四十个小时的课程大约需要六百到八百英镑。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "What does the man hope to do next?",
+                "options": {
+                  "A": "Pass his road test the first time.",
+                  "B": "Test-drive a few times on highways.",
+                  "C": "Find an experienced driving instructor.",
+                  "D": "Earn enough money for driving lessons."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。对话结尾男士提到,他会努力学习，希望一次就能通过路考。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。对话结尾男士提到,他会努力学习，希望一次就能通过路考。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              640.9,
+              825.8
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Emma, I got accepted to the University of Leeds. Since you're going to university in England, do you know how much it is for international students to study there?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Congratulations! Yes, I believe for international students, you'll have to pay around £ 13,000 a year. It's just a bit more than the local students.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Okay, so that, s about $17,000 for the tuition and fees. Anyway, I'm only going to be there for a year, doing my master's. So it's pretty good. If I stayed in the U.S., it'd take two years and cost at least $50,000 in tuition alone. Also, I have a good chance of winning a scholarship at Leeds, which would be pretty awesome, the benefits of being a music genius.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13,
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Yeah, 1 heard you're a talented piano player. So you're doing a postgraduate degree now? I'm still in my last year, graduating next June. Finally, Fil be done with my studies, and could go on to earning loads of money.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Are you still planning on being a teacher? No money in that job then.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "YouM be surprised. I'm still going to be a teacher. But the plan is to work at an international school overseas, after I get a year or so of the experience in England. It5s better pay, and I get to travel, which reminds me I'm late for my class and I've got some documents I need to print out first. I'd better run.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "What does the man want to know?",
+                "options": {
+                  "A": "Where the woman studies.",
+                  "B": "The acceptance rate at Leeds.",
+                  "C": "Leeds' tuition for international students.",
+                  "D": "How to apply for studies at a university."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。对话开头男士说自己被利兹大学录取了，然后接着指出女士也去英国上大学，询问女士是否知道留学生的学费问题。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。对话开头男士说自己被利兹大学录取了，然后接着指出女士也去英国上大学，询问女士是否知道留学生的学费问题。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "What is the man going to do?",
+                "options": {
+                  "A": "Apply to an American university.",
+                  "B": "Do research on higher education.",
+                  "C": "Perform in a famous musical.",
+                  "D": "Pursue postgraduate studies."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。对话中女士介绍了学校的收费情况后，男士表示在英国攻读硕士学位一年需要花费17.000美元，并指出无论如何*他只打算在那儿读一年硕士。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。对话中女士介绍了学校的收费情况后，男士表示在英国攻读硕士学位一年需要花费17.000美元，并指出无论如何*他只打算在那儿读一年硕士。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "What might qualify the man for a scholarship at Leeds University?",
+                "options": {
+                  "A": "His favorable recommendations.",
+                  "B": "His outstanding musical talent.",
+                  "C": "His academic excellence.",
+                  "D": "His unique experience."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。对话中男士提到决定去利兹大学攻读硕士学位的原因，一是学费少，二是凭借自己出色的音乐天赋，有可能获得奖学金。女士表示她也听说男士是一名出色的钢琴演奏家。由此可知，男士获得奖学金的资格是他有出色的音乐天赋。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。对话中男士提到决定去利兹大学攻读硕士学位的原因，一是学费少，二是凭借自己出色的音乐天赋，有可能获得奖学金。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What is the woman planning to do after graduation?",
+                "options": {
+                  "A": "Do a master's degree.",
+                  "B": "Settle down in England.",
+                  "C": "Travel widely.",
+                  "D": "Teach overseas."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。对话末尾，男士询问女士是否还在准备从事教师职业，女士给出肯定的答复，并指出她计划去海外的国际学校教学。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。对话末尾，男士询问女士是否还在准备从事教师职业，女士给出肯定的答复，并指出她计划去海外的国际学校教学。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              825.8,
+              1046.3
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Scientists have identified thousands of known ant species around the world—and only a few of them bug humans. Most ants live in the woods or out in nature. There, they keep other creatures in check, distribute seeds, and clean dead and decaying materials from the ground. A very small percentage of ants do harm to humans. But those are incredibly challenging to control. They are small enough to easily slip inside your house, live in colonies that number in the tens of thousands to the hundreds of thousands, and reproduce quickly. That makes them good at getting in, and hard to kick out. Once they settle in, these insects start affecting your home. In addition to biting ants, other species can cause different kinds of damage. Some, like carpenter ants, can undermine a home's structure, while others interfere with electrical units. Unfortunately, our homes are very attractive to ants, because they provide everything the colony needs to survive, such as food, water, and shelter. So how can we prevent ants from getting into our homes? Most important of all, avoid giving ants any access to food, particularly sugary food, because ants have a sweet tooth. We also need to clean up spills as soon as they occur and store food in airtight containers. Even garbage attracts ants, so empty your trash as often as possible, and store your outside garbage in a lidded can, well away from doors and windows.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What does the passage say about ants?",
+                "options": {
+                  "A": "They help farmers keep diseases in check.",
+                  "B": "Many species remain unknown to scientists.",
+                  "C": "Only a few species cause trouble to humans.",
+                  "D": "They live in incredibly well-organized colonies."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。短文开头提到，科学家们已经在世界各地发现了数千种蚂蚁物种，但其中只有少数会让人类厌烦。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。短文开头提到，科学家们已经在世界各地发现了数千种蚂蚁物种，但其中只有少数会让人类厌烦。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What do we learn from the passage about carpenter ants?",
+                "options": {
+                  "A": "They are larger than many other species.",
+                  "B": "They can cause damage to people's homes.",
+                  "C": "They can survive a long time without water.",
+                  "D": "They like to form colonies in electrical units."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。短文中提到,除了咬人的蚂蚁,其他蚂蚁品种也会造成各种破坏。有些蚂蚁，如木蚁，会破坏房屋的结构*而另一些则会干扰电器。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。短文中提到,除了咬人的蚂蚁,其他蚂蚁品种也会造成各种破坏。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What can we do to prevent ants from getting into our homes?",
+                "options": {
+                  "A": "Deny them access to any food.",
+                  "B": "Keep doors and windows shut.",
+                  "C": "Destroy their colonies close by.",
+                  "D": "Refrain from eating sugary food."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。短文末尾提到，家里容易吸引蚂蚁进入，要避免蚂蚁进入，最重要的是不要让蚂蚁接触到食物，尤其是甜食，因为它们嗜好甜食。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。短文末尾提到，家里容易吸引蚂蚁进入，要避免蚂蚁进入，最重要的是不要让蚂蚁接触到食物，尤其是甜食，因为它们嗜好甜食。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1046.3,
+              1211.9
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "My research focus is on what happens to our immune system as we age. So the job of the immune system is to fight infections. It also protects us from viruses and from auto-immune diseases. We know that as we get older, it's easier for us to get infections. So, older adults have more chances of falling ill. This is evidence that our immune system really doesn't function so well when we age. In most of our work when we're looking at older adults who've got an illness, we always have to have health controls. So we work very closely with a great group of volunteers called \"The 1,000 E lders.T hese volunteers are all 65 or over but in good health. They come to the university to provide us with blood samples, to be interviewed and to help us carry out a whole range of research. The real impact of our research is going to be on health in old age. At the moment we5re living much longer, life expectancy is increasing at two years for every decade. That means an extra five hours a day. I want to make sure that older adults are still able to enjoy their old age and that they're not spending time in hospital with infections, feeling unwell and being generally weak. We want people to be healthy even when they are old.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19,
+                  20,
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What is the focus of the speaker's research?",
+                "options": {
+                  "A": "The function of the human immune system.",
+                  "B": "The cause of various auto-immune diseases.",
+                  "C": "The viruses that may infect the human immune system.",
+                  "D": "The change in people's immune system as they get older."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。讲话者在短文开头提到，他的研究焦点是随着年龄的增长，我们的免疫系统会发生什么变化。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。讲话者在短文开头提到，他的研究焦点是随着年龄的增长，我们的免疫系统会发生什么变化。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What are the volunteers asked to do in the research?",
+                "options": {
+                  "A": "Report their illnesses.",
+                  "B": "Offer blood samples.",
+                  "C": "Act as research assistants.",
+                  "D": "Help to interview patients."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。讲话者提到,参与实验的志愿者都是65 岁或65 岁以上的身体健康的老人，他们需提供血样，接受访谈,还配合研究人员做完整个研究。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。讲话者提到,参与实验的志愿者都是65 岁或65 岁以上的身体健康的老人，他们需提供血样，接受访谈,还配合研究人员做完整个研究。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What does the speaker say will be the impact of his research?",
+                "options": {
+                  "A": "Strengthening people's immunity to infection.",
+                  "B": "Better understanding patients' immune system.",
+                  "C": "Helping improve old people's health conditions.",
+                  "D": "Further reducing old patients' medical expenses."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。短文末尾明确提到,研究能够改善老年人的健康状况,让老人安享晚年，不再因为感染或身体虚弱而跑去医院治疗。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。短文末尾明确提到,研究能够改善老年人的健康状况,让老人安享晚年，不再因为感染或身体虚弱而跑去医院治疗。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1211.9,
+              1406.1
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "When Ted Komada started teaching 14 years ago at Killip Elementary, he didn't know how to manage a classroom and was struggling to connect with students. He noticed a couple of days after school that a group of kids would get together to play chess. \"I know how to play chess. Let me go and show these kids how to do it,\" he said. Now Komada coaches the schoofs chess team. The whole program started as a safe place for kids to come after school. And this week dozens of those students are getting ready to head out to Nashville Tennessee, to compete with about 5,000 other young people at the SuperNationals of chess. The competition only happens every four years and the last time the team went, they won the third place in the nation. Komada says chess gives him, and his students, control. The school has the highest number of kids from low-income families. Police frequent the area day and night, as two months ago, a young man was shot just down the street. Komada likes to teach his students that they should think about their move before they do it. The lessons prove valuable outside the classroom as well. Many parents see these lessons translate into the real world. Students are more likely to think about their actions and see whether they will lead to trouble.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23,
+                  24,
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What did Ted Komada notice one day after he started teaching at Killip Elementary?",
+                "options": {
+                  "A": "His students had trouble getting on with each other.",
+                  "B": "A lot of kids stayed at school to do their homework.",
+                  "C": "His students were struggling to follow his lessons.",
+                  "D": "A group of kids were playing chess after school."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。短文开头提到,Ted Komada在14年前来到Killip小学教书时,不知道如何管理学生，不会与学生沟通。他注意到有几天放学后，一群孩子聚在一起下国际象棋。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。短文开头提到,Ted Komada在14年前来到Killip小学教书时,不知道如何管理学生，不会与学生沟通。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What are dozens of students from Komada's school going to do this week?",
+                "options": {
+                  "A": "Visit a chess team in Nashville.",
+                  "B": "Join the school's chess team.",
+                  "C": "Participate in a national chess competition.",
+                  "D": "Receive training for a chess competition."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。短文提到，来自Komada所在学校的数十名同学本周要前往田纳西州的纳什维尔,与大约5,000名其他的孩子在国际象棋超级联赛中竞争。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。短文提到，来自Komada所在学校的数十名同学本周要前往田纳西州的纳什维尔,与大约5,000名其他的孩子在国际象棋超级联赛中竞争。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "What do we learn about the students of Killip Elementary?",
+                "options": {
+                  "A": "Most of them come from low-income families.",
+                  "B": "Many have become national chess champions.",
+                  "C": "A couple of them have got involved in crimes.",
+                  "D": "Many became chess coaches after graduation."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。短文明确提到，学校里来自低收入家庭的孩子数量最多。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。短文明确提到，学校里来自低收入家庭的孩子数量最多。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What have the students learned from Komada?",
+                "options": {
+                  "A": "Actions speak louder than words.",
+                  "B": "Think twice before taking action.",
+                  "C": "Translate their words into action.",
+                  "D": "Take action before it gets too late."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。短文末尾提到，Komada教孩子们三思而后行，这一做法不仅在课堂上起作用，而且课外也同样适用。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。短文末尾提到，Komada教孩子们三思而后行，这一做法不仅在课堂上起作用，而且课外也同样适用。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once．",
+      "passage": "The center of American automobile innovation has in the past decade moved 2,000 miles away. It has {{26}} from Detroit to Silicon Valley, where self-driving vehicles are coming into life.\n\nIn a {{27}} to take production back to Detroit, Michigan lawmakers have introduced {{28}} that could make their state the best place in the country, if not the world, to develop self-driving vehicles and put them on the road.\n\n\"Michigan's {{29}} in auto research and development is under attack from several states and countries which desire to {{30}} our leadership in transportation. We can't let that happen,\" says Senator Mike Kowall, the lead {{31}} of four bills recently introduced.\n\nIf all four bills pass as written, they would {{32}} a substantial update of Michigan's 2013 law that allowed the testing of self-driving vehicles in limited conditions. Manufacturer would have nearly total freedom to test their self-driving technology on public roads. They would be allowed to send groups of self-driving cars on cross-state road trips, and even set up on-demand {{33}} of self-driving cars, like the one General Motors and Lyft are building.\n\nLawmakers in Michigan clearly want to make the state ready for the commercial application of self-driving technology. In {{34}}, California, home of Silicon Valley, recently proposed far more {{35}} rules that would require human drivers be ready to take the wheel, and ban commercial use of self driving technology.",
+      "passageZh": "在过去的十年间，美国汽车创新中心已经搬到了 2,000英里之外。它已经从底特律迁到硅谷，在那里，无人驾驶汽车正在焕发生机。\n\n为了让无人驾驶汽车的生产重返底特律，密歇根州的立法者已经提出法案，该法案可以使该州成为全国一即便不是全世界一开发无人驾驶汽车并将其投入使用的最佳地点。\n\n“密歇根州在汽车研发领域的主导地位受到了几个州和国家的威胁,这些州和国家想要取代我们在交通运输领域的领导地位。我们不能让这种情况发生。”参议员迈克• 康沃尔说，他是最近提出的四项法案的主要发起人。\n\n如果这四项法案都以书面形式通过了,那么它们将意味着密歇根州2013年一项法律的重大更新，该\n\n法律允许在有限条件下测试无人驾驶汽车。（根据四项新法案）制造商将几乎可以完全自由地在公共道\n\n路上测试他们的无人驾驶技术。他们将被允许派遣一批无人驾驶汽车在跨州公路上行驶,甚至可以按需\n\n建立无人驾驶汽车车队*就像通用汽车和来福车正在组建的车队一样。\n\n密歇根州的立法者显然希望该州为无人驾驶技术的商业应用做好准备。相比之下，硅谷之乡加利福\n\n尼亚州最近则提出了更为严格的规定*要求人类驾驶员做好开车的准备，并禁止无人驾驶技术用于商业用途。",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "bid",
+          "pos": "v.",
+          "meaning": "（为争取某物作的）努力"
+        },
+        {
+          "letter": "B",
+          "word": "contrast",
+          "pos": "v.",
+          "meaning": "差异，差别"
+        },
+        {
+          "letter": "C",
+          "word": "deputy",
+          "pos": "",
+          "meaning": "代理人，副手，副职"
+        },
+        {
+          "letter": "D",
+          "word": "dominance",
+          "pos": "n.",
+          "meaning": "优势，显要，突出"
+        },
+        {
+          "letter": "E",
+          "word": "fleets",
+          "pos": "n.",
+          "meaning": "车队"
+        },
+        {
+          "letter": "F",
+          "word": "knots",
+          "pos": "n.",
+          "meaning": "（线、绳、布等打成的）结"
+        },
+        {
+          "letter": "G",
+          "word": "legislation",
+          "pos": "n.",
+          "meaning": "法律,法规"
+        },
+        {
+          "letter": "H",
+          "word": "migrated",
+          "pos": "v.",
+          "meaning": "移"
+        },
+        {
+          "letter": "I",
+          "word": "replace",
+          "pos": "v.",
+          "meaning": "取代，代替；替换，更换；归还，偿还；把…放回原处"
+        },
+        {
+          "letter": "J",
+          "word": "represent",
+          "pos": "v.",
+          "meaning": "等于*相当于，意味着"
+        },
+        {
+          "letter": "K",
+          "word": "restrictive",
+          "pos": "adj.",
+          "meaning": "限制（性）的，约束（性）的"
+        },
+        {
+          "letter": "L",
+          "word": "reward",
+          "pos": "n.",
+          "meaning": "回报，报酬，奖赏"
+        },
+        {
+          "letter": "M",
+          "word": "significant",
+          "pos": "adj.",
+          "meaning": "重要的，影响深远的"
+        },
+        {
+          "letter": "N",
+          "word": "sponsor",
+          "pos": "n.",
+          "meaning": "提案人，发起人,倡议者"
+        },
+        {
+          "letter": "O",
+          "word": "transmitted",
+          "pos": "v.",
+          "meaning": "传输，发送"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "H",
+          "analysis": "【考点】动词辨析题。【语法判断】通过分析句子结构可知*空格位于助动词has之后，介词from 之前，应填入动词的过去分词，且该动词能与from构成合理的搭配。【语义判断】结合上文可知，空格所在句的主语It指的是首句中的 The center of American automobile innovation., 结合首句中的 has...moved 2 000 miles away 和空格后的 from Detroit to Silicon Valley可知，空格所在句表示美国汽车创新中心的位置发生了变化，再结合备选项可知,H） migrated“移居，迁移”符合题意。",
+          "analysisStructured": {
+            "conclusion": "选 H (migrated · v. 移)：结合上文可知，空格所在句的主语It指的是首句中的 The center of American automobile innovation., 结合首句中的 has...moved 2 000 miles away 和空格后的 from Detroit to Silicon Valley可知，空格所在句表示美国汽车创新中心的位置发生了变化，再结合备选项可知,H） migrated“移居，迁移”符合题意。",
+            "locate": "通过分析句子结构可知*空格位于助动词has之后，介词from 之前，应填入动词的过去分词，且该动词能与from构成合理的搭配。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：介词 (from/by/in) + [动词-ing]（介词后面如果跟动词，必须变成 -ing 形式）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "A",
+          "analysis": "【考点】名词辨析题。【语法判断】根据空格前的不定冠词a 可知，空格处应填入可数名词单数。【语义判断】上文提到，美国汽车创新中心已经从底特律迁到硅谷。空格所在句指出，_______ 让无人驾驶汽车的生产重返底特律,密歇根州的立法者采取了行动，即作出了努力。结合备选项可知,A） bid\"（为争取某物作的）努力”符合题意，abid to d。sth.意为“为争取某物而作的努力",
+          "analysisStructured": {
+            "conclusion": "选 A (bid · v. （为争取某物作的）努力)：上文提到，美国汽车创新中心已经从底特律迁到硅谷。空格所在句指出，_______ 让无人驾驶汽车的生产重返底特律,密歇根州的立法者采取了行动，即作出了努力。",
+            "locate": "根据空格前的不定冠词a 可知，空格处应填入可数名词单数。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：a / an + 形容词 + [单数名词]（缺中心名词作宾语）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "G",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前是谓语动词introduced,空格后是that引导的从句，空格处所填词在主句中作introduced的宾语，同时是that引导的从句的先行词，因此应填入名词。【语义判断】根据空格前的关键词lawmakers可推断，密歇根州的立法者通过立法使密歇根州在美国发展无人驾驶汽车方面处于最有利的地位，因此G） legislation“法律，法规”符合题意。",
+          "analysisStructured": {
+            "conclusion": "选 G (legislation · n. 法律,法规)：根据空格前的关键词lawmakers可推断，密歇根州的立法者通过立法使密歇根州在美国发展无人驾驶汽车方面处于最有利的地位，因此G） legislation“法律，法规”符合题意。",
+            "locate": "空格前是谓语动词introduced,空格后是that引导的从句，空格处所填词在主句中作introduced的宾语，同时是that引导的从句的先行词，因此应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 legislation）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "D",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前为所有格,空格后为介词in,因此空格处应填入名词，Michigan's 作句子的主语。【语义判断】空格所在句句意为:密歇根州在汽车研发领域的受到了几个州和国家的威胁。结合本句中 our leadership in transportation可知，空格处也应是指密歇根州在汽车研发方面的领导地位。对比备选项中的名词，dominance“优势，显要*突出”与leadership意思接近，符合句意*故D）为答案。此处表示密歇根州在汽车研发上的主导地位受到了威胁。",
+          "analysisStructured": {
+            "conclusion": "选 D (dominance · n. 优势，显要，突出)：空格所在句句意为:密歇根州在汽车研发领域的受到了几个州和国家的威胁。结合本句中 our leadership in transportation可知，空格处也应是指密歇根州在汽车研发方面的领导地位。",
+            "locate": "空格前为所有格,空格后为介词in,因此空格处应填入名词，Michigan's 作句子的主语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 dominance）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "I",
+          "analysis": "【考点】动词辨析题。【语法判断】分析句子结构可知，空格前是动词短语desire to,其中to 是不定式符号,空格后是名词短语our leadership,因此空格处应填入动词原形。【语义判断】空格位于which引导的定语从句中，which 指代 several states and countries。结合上文可知，密歇根州在汽车研发方面的主导地位受到了威胁，这些威胁来自几个州和国家，它们想要密歇根州在交通运输领域的领导地位。结合备选项可知,D replace\"接替*取代”符合句意。",
+          "analysisStructured": {
+            "conclusion": "选 I (replace · v. 取代，代替；替换，更换；归还，偿还；把…放回原处)：空格位于which引导的定语从句中，which 指代 several states and countries。结合上文可知，密歇根州在汽车研发方面的主导地位受到了威胁，这些威胁来自几个州和国家，它们想要密歇根州在交通运输领域的领导地位。",
+            "locate": "分析句子结构可知，空格前是动词短语desire to,其中to 是不定式符号,空格后是名词短语our leadership,因此空格处应填入动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：decide to + [动词原形]（看到不定式 to，后面直接填动词原形）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "N",
+          "analysis": "【考点】名词辨析题。【语法判断】分析句子结构可知,the leadof four bills recently introduced 在句中作 Senator Mike Kowal 1的同位语。空格前是the lead,作定语修饰空格处所填词，空格后是介词o f,因此空格处应填入表示某种身份的名词，进一步解释说明Senator Mike Kowall,【语义判断】根据four bills recently introduced以及上文的 Michigan lawmakers have introduced.. .可知,Senator Mike Kowall应是最近提出的四项法案的提案人。结合备选项可知*N） sponsor\"提案人，发起人,倡议者”为正确答案。",
+          "analysisStructured": {
+            "conclusion": "选 N (sponsor · n. 提案人，发起人,倡议者)：根据four bills recently introduced以及上文的 Michigan lawmakers have introduced.. .可知,Senator Mike Kowall应是最近提出的四项法案的提案人。",
+            "locate": "分析句子结构可知,the leadof four bills recently introduced 在句中作 Senator Mike Kowal 1的同位语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 sponsor）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "J",
+          "analysis": "【考点】动词辨析题。【语法判断】空格位于情态动词would和名词短语a substantial update之间，应填入动词原形，作主句的谓语。【语义判断】分析句意可知，如果这四项法案都以书面形式通过了，那么它们是对密歇根州2013年一项法律的重大更新。空格处应填入表示“是，等同于“之意的动词，结合备选项，J） represent\"等于，相当于,意味着“符合句意。",
+          "analysisStructured": {
+            "conclusion": "选 J (represent · v. 等于*相当于，意味着)：分析句意可知，如果这四项法案都以书面形式通过了，那么它们是对密歇根州2013年一项法律的重大更新。空格处应填入表示“是，等同于“之意的动词，结合备选项，J） represent\"等于，相当于,意味着“符合句意。",
+            "locate": "空格位于情态动词would和名词短语a substantial update之间，应填入动词原形，作主句的谓语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 represent）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "E",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前是复合形容词on-demand,空格后是介词o f,因此空格处应填入不可数名词或复数名词，作set u p 的宾语。【语义判断】分析句子结构可知，a n d 连接send groups of self-driving cars on cross-state road trips 与 set up on-demand of self­driving cars两个并列成分。根据groups of self­driving cars可知，空格处应填入与groups同义的名词，再结合备选项可知，E） fleets“车队”符合句意。",
+          "analysisStructured": {
+            "conclusion": "选 E (fleets · n. 车队)：分析句子结构可知，a n d 连接send groups of self-driving cars on cross-state road trips 与 set up on-demand of self­driving cars两个并列成分。",
+            "locate": "空格前是复合形容词on-demand,空格后是介词o f,因此空格处应填入不可数名词或复数名词，作set u p 的宾语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 fleets）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "B",
+          "analysis": "【考点】名词辨析题。【语法判断】通过分析句子结构可知，该句主谓宾齐全，成分完整，I n 在句中作状语，空格处应填入名词，作I n 的宾语。【语义判断】空格前一句介绍密歇根州的做法，空格所在句提及加利福尼亚州的做法，前后形成对比。再结合备选项,B） contrast“差异，差别”符合句意。in contrast为固定搭配，意为\"相比之下\"。",
+          "analysisStructured": {
+            "conclusion": "选 B (contrast · v. 差异，差别)：空格前一句介绍密歇根州的做法，空格所在句提及加利福尼亚州的做法，前后形成对比。再结合备选项,B） contrast“差异，差别”符合句意。",
+            "locate": "通过分析句子结构可知，该句主谓宾齐全，成分完整，I n 在句中作状语，空格处应填入名词，作I n 的宾语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 contrast）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "K",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前有比较级标志词far more,空格后有名词rules,空格处应填入形容词作定语修饰 rules.,【语义判断】上文提到*密歇根州出台法律鼓励发展无人驾驶技术。空格所在句则指出，加利福尼亚州提出了各种规定，禁止无人驾驶技术用于商业用途。与密歇根州相比，加利福尼亚州对无人驾驶技术的态度更严格*故空格处应填入表示“严格的”之意的形容词。结合备选项，K） restrictive“限制（性）的，约束（性）的”符合句意。",
+          "analysisStructured": {
+            "conclusion": "选 K (restrictive · adj. 限制（性）的，约束（性）的)：上文提到*密歇根州出台法律鼓励发展无人驾驶技术。空格所在句则指出，加利福尼亚州提出了各种规定，禁止无人驾驶技术用于商业用途。",
+            "locate": "空格前有比较级标志词far more,空格后有名词rules,空格处应填入形容词作定语修饰 rules.,",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 adj.（本题选 restrictive）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2.",
+      "title": "How Work Will Change When Most of Us Live to 100",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "Today in the United States there are 72,000 centenarians(百岁老人). Worldwide, Probably 450,000. If current trends continue, then by 2050 there will be more than a million in the US alone. According to the work of Professor James Vaupel and his co-researchers, 50% of babies born in the US in 2007 have a life expectancy of 104 or more. Broadly the same holds for the UK, Germany, France, Italy and Canada, and for Japan 50% of 2007 babies can expect to live to 107.",
+          "zh": "如今*美国有72*000名百岁老人。全世界大概有4 5 万。如果目前的趋势继续下去*那么到2050年，仅在美国就有超过100万的百岁老人。根据詹姆斯• 沃佩尔教授及其合作研究人员的研究*2007年在美国出生的婴儿中，有50% 的人的预期寿命在104岁及以上。英国、德国、法国、意大利和加拿大的情况大致相同，而日本2007年出生的婴儿中，有50% 的人有望活到107岁。"
+        },
+        {
+          "label": "B",
+          "en": "Understandably, there are concerns about what this means for public finances given the associated health and pension challenges. These challenges are real, and society urgently needs to address them. But it is also important to look at the wider picture of what happens when so many people live for 100 years. It is a mistake to simply equate longevity (长寿) with issues of old age. Longer lives have implications for all of life, not just the end of it.",
+          "zh": "可以理解的是，鉴于给相关医疗和养老金带来的挑战，人们不禁担心这会对公共财政带来什么影响。这些挑战是真实的*社会迫切需要解决它们。但同样重要的是,要从更广阔的角度来看当这么多人活到100岁时会发生什么。把长寿简单地等同于老年问题是错误的。更长的寿命对生命的每个阶段都有影响,而不仅仅是影响生命的最后阶段。"
+        },
+        {
+          "label": "C",
+          "en": "Our view is that if many people are living for longer, and are healthier for longer, then this will result in an inevitable redesign of work and life. When people live longer, they are not only older for longer, but also younger for longer. There is some truth in the saying that \"70 is the new 60\" or \"40 the new 30.\" If you age more slowly over a longer time period, then you are in some sense younger for longer.",
+          "zh": "我们的观点是,如果许多人活得更长、健康的时间更长,那么这将不可避免地导致重新规划工作和生活。当人们活得更长时，他们不仅是老年的时间会更长,而且年轻的时间也会更长。“7 0 岁是新的60岁”或“4 0 岁是新的3 0 岁”，这话有一定的道理。如果你在较长的时间段内变老的速度更慢了，那么从某种意义上说，你年轻的时间就更长了。"
+        },
+        {
+          "label": "D",
+          "en": "But the changes go further than that. Take, for instance, the age at which people make commitments such as buying a house, getting married, having children, or starting a career. These are all fundamental commitments that are now occurring later in life. In 1962, 50% of Americans were married by age 21. By 2014, that milestone(里程碑)had shifted to age 29.",
+          "zh": "但变化远不止于此。以人们承担买房、结婚、生子或步入职场的责任的年龄为例，如今人们都在推迟承担这些基本责任。 1962年,50% 的美国人在2 1 岁之前结婚。到2014年，这一里程碑已经转移到了 29 岁。"
+        },
+        {
+          "label": "E",
+          "en": "While there are numerous factors behind these shifts, one factor is surely a growing realization for the young that they are going to live longer. Options are more valuable the longer they can be held. So if you believe you will live longer, then options become more valuable, and early commitment becomes less attractive. The result is that the commitments that previously characterized the beginning of adulthood are now being delayed, and new patterns of behavior and a new stage of life are emerging for those in their twenties.",
+          "zh": "虽然这些转变背后有很多因素，但其中一个因素肯定是年轻人越来越意识到他们将活得更长久。持有选择的时间越长,该选择就越有价值。所以,如果你相信自己会活得更久，那么选择就会变得更有价值*早早地定下人生大事就会变得不那么有吸引力。其结果是，以前标志着成年开始的人生大事现在正在被推迟,2 0 多岁的人开始有了新的行为模式和新的人生阶段。"
+        },
+        {
+          "label": "F",
+          "en": "Longevity also pushes back the age of retirement, and not only for financial reasons. Yes, unless people are prepared to save a lot more, our calculations suggest that if you are now in your mid-40s, then you are likely to work until your early 70s; and if you are in your early 20s, there is a real chance you will need to work until your late 70s or possibly even into your 80s. But even if people are able to economically support a retirement at 65, over thirty years of potential inactivity is harmful to cognitive(认知的) and emotional vitality. Many people may simply not want to do it.",
+          "zh": "长寿还会推迟退休年龄，这不仅仅是出于经济原因。情况确实如此，除非人们准备存更多的钱，否则就会像我们预测的那样*如果你现在4 5 岁左右，那么你可能会工作到7 0 岁出头;如果你现在2 0 岁出头，你很可能需要工作到将近80岁，甚至可能到8 0 多岁。但即使人们能够在经济上支持自己65岁退休,3 0 多年不工作也会对认知和情感活力造成伤害。许多人可能根本不想这样做。"
+        },
+        {
+          "label": "G",
+          "en": "And yet that does not mean that simply extending our careers is appealing. Just lengthening that second stage of full-time work may secure the financial assets needed for a 100-year life, but such persistent work will inevitably exhaust precious intangible assets such as productive skills, vitality, happiness, and friendship.",
+          "zh": "然而，那并不意味着简单地延长我们的职业生涯是有吸引力的。仅仅延长全职工作的第二个阶段就可以获得活到100岁所需的金融资产,但这种持续不断的工作将不可避免地耗尽宝贵的无形资产*如生产技能、活力、幸福和友谊。"
+        },
+        {
+          "label": "H",
+          "en": "The same is true for education. It is impossible that a single shot of education, administered in childhood and early adulthood, will be able to support a sustained, 60-year career. If you factor in the projected rates of technological change, either your skills will become unnecessary, or your industry outdated. That means that everyone will, at some point in their life, have to make a number of major reinvestments in their skills.",
+          "zh": "教育也是如此。只在童年和成年初期接受的一次教育不可能支撑持续6 0 年的职业生涯。如果将预计的技术变革速度考虑在内，要么你的技能变得没有必要,要么你的行业已经过时了。这意味着,在生命中的某个阶段,每个人都不得不对自己的技能进行一些大的再投资。"
+        },
+        {
+          "label": "I",
+          "en": "It seems likely, then, that the traditional three-stage life will evolve into multiple stages containing two, three, or even more different careers. Each of these stages could potentially be different. In one the focus could be on building financial success and personal achievement, in another on creating a better work/life balance, still another on exploring and understanding options more fully, or becoming an independent producer, yet another on making a social contribution. These stages will span sectors, take people to different cities, and provide foundation for building a wide variety of skills.",
+          "zh": "那么,传统的三阶段人生似乎将演变为包含两个、三个甚至更多不同职业的多阶段人生。每一个阶段都可能是不同的。其中一个阶段的重点可能是建立财务成功和取得个人成就,另一个阶段的重点是更好地平衡工作和生活,还有一个阶段的重点是更全面地探索和理解各种选择*或者成为一个独立的创作者，还有一个阶段的重点是为社会做贡献。这些阶段将跨越各个领域,把人们带到不同的城市，并为培养各种技能提供基础。"
+        },
+        {
+          "label": "J",
+          "en": "Transitions between stages could be marked with sabbaticals (休假) as people find time rest and recharge their health, re-invest in their relationships, or improve their skills. At times, these breaks and transitions will be self-determined, at others they will be forced as existing roles, firms, or industries cease to exist.",
+          "zh": "各个阶段之间的过渡可以用休假来标记，人们可以找到时间休息、恢复健康、重新投资他们的人脉或提高他们的技能。有时*这些休息和过渡是由自己决定的;另一些时候*随着现有职务、公司或行业的消失，这些中断和转变将是被迫的。"
+        },
+        {
+          "label": "K",
+          "en": "A multi-stage life will have profound changes not just in how you manage your career, but also in your approach to life. An increasingly important skill will be your ability to deal with change and even welcome it. A three-stage life has few transitions, while a multi-stage life has many. That is why being self-aware, investing in broader networks of friends, and being open to new ideas will become even more crucial skills.",
+          "zh": "多阶段的人生将不仅导致你管理自己的事业的方式产生深刻变化,而且还会导致你的生活方式产生深刻变化。你应对改变，甚至乐于接受它的能力将日益重要。三阶段的人生很少有转变，而多阶段的人生则变化多端。这就是为什么拥有自我意识、扩展自己的朋友圈、乐于接受新的想法将成为更加关键的技能。"
+        },
+        {
+          "label": "L",
+          "en": "These multi-stage lives will create extraordinary variety across groups of people simply because there are so many ways of sequencing the stages. More stages mean more possible sequences.",
+          "zh": "这些多阶段的人生将在各类人群中创造出非凡的多样性，就是因为有很多方法可以对各个阶段进行排序。更多阶段意味着更多可能的序列。"
+        },
+        {
+          "label": "M",
+          "en": "With this variety will come the end of the close association of age and stage. I n a three-stage life, people leave university at the same time and the same age, they tend to start their careers and family at the same age, they proceed through middle management all roughly the same time, and then move into retirement within a few years of each other. In a multi-stage life, you could be an undergraduate at 20, 40, or 60; a manager at 30, 50, or 70; and become an independent producer at any age.",
+          "zh": "伴随这种多样性，年龄和人生阶段的紧密联系即将结束。在三个阶段的人生中，人们在同一•时间和同一年龄大学毕业,他们往往在相同的年龄开始自己的事业和家庭，他们大致在同一时间做到中层管理,然后在相差不多的年纪陆续退休。在多阶段的人生中，你可以在20岁、40岁或60岁成为本科生,30岁、50岁或70岁成为经理*并可以在任何年龄成为独立的创作者。"
+        },
+        {
+          "label": "N",
+          "en": "Current life structures, career paths, educational choices, and social norms are out of tune with the emerging reality of longer lifespans. The three-stage life of full-time education, followed by continuous work, and then complete retirement may have worked for our parents or even grandparents, but it is not relevant today. We believe that to focus on longevity as primarily an issue of aging is to miss its full implications. Longevity is not necessarily about being older for longer. It is about living longer, being older later, and being younger longer.",
+          "zh": "当前的生活结构、职业道路、教育选择和社会规范与人们日趋长寿的新现实格格不入。全日制教育、然后连续工作直到完全退休*这样三阶段的人生可能适用于我们的父母甚至祖父母*但已经不适用于现在了。我们认为,把长寿的关注点主要放在老龄化问题上*就会错过它的全部含义。长寿并不一定意味着年老的时间更长。它意味着活得更长、衰老得更慢、年轻的时间更长。"
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "An extended lifespan in the future will allow people to have more careers than now.",
+          "answer": "I",
+          "evidenceQuote": "It seems likely, then, that the traditional three-stage life will evolve into multiple stages containing two, three, or even more different careers.",
+          "analysis": "【定位】由题干中的have more careers定位到文章I）段第一句。【精析】同义转述题。定位句提到，传统的三阶段人生似乎将演变为包含两个、三个甚至更多不同职业的多阶段人生。题干中的now对应定位句中的 the traditional three-stage life,题干中的 have more careers 对应定位句中的 multiple stages containing two three or even more different careers.,题干是对定位句的同义转述，故 答案为I）。",
+          "analysisStructured": {
+            "conclusion": "选 I：定位句提到，传统的三阶段人生似乎将演变为包含两个、三个甚至更多不同职业的多阶段人生。",
+            "locate": "由题干中的have more careers定位到文章I）段第一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "the traditional three-stage life",
+                "target": "now",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "Just extending one's career may have both positive and negative effects.",
+          "answer": "G",
+          "evidenceQuote": "And yet that does not mean that simply extending our careers is appealing.",
+          "analysis": "【定位】由题干中的extending one's career,positive 和 negative effects 定位到文章 G）段。【精析】细节归纳题。定位段指出，简单地延长我们的职业生涯并不意味着有吸引力。延长职业生涯可以为我们活到100岁的生活提供经济保障,但同时也会损害我们的友谊、幸福等无形资产。换句话说*延长职业生涯既有积极影响*也有消极影响。题干中的 have both positive and negative effects是对定位段内容的归纳概括，故 答案为G）。",
+          "analysisStructured": {
+            "conclusion": "选 G：定位段指出，简单地延长我们的职业生涯并不意味着有吸引力。延长职业生涯可以为我们活到100岁的生活提供经济保障,但同时也会损害我们的友谊、幸福等无形资产。",
+            "locate": "由题干中的extending one's career,positive 和 negative effects 定位到文章 G）段。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "Nowadays, many Americans have on average delayed their marriage by some eight years.",
+          "answer": "D",
+          "evidenceQuote": "In 1962, 50% of Americans were married by age 21.",
+          "analysis": "【定位】由题干中的Americans和marriage定位到文章D）段最后两句。【精析】细节归纳题。定位句提到，1962年，50%的美国人在2 1 岁之前结婚。到2014年,这一里程碑已经转移到了 29岁。经过简单计算可知，美国人的结婚时间平均推迟了八年。题干是对定位句的归纳概括，故本题正确 答案为D）。",
+          "analysisStructured": {
+            "conclusion": "选 D：定位句提到，1962年，50%的美国人在2 1 岁之前结婚。到2014年,这一里程碑已经转移到了 29岁。",
+            "locate": "由题干中的Americans和marriage定位到文章D）段最后两句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "Because of their longer lifespan, young people today no longer follow the pattern of life of their parents or grandparents.",
+          "answer": "N",
+          "evidenceQuote": "The three-stage life of full-time education, followed by continuous work, and then complete retirement may have worked for our parents or even grandparents, but it is not relevant today.",
+          "analysis": "【定位】由题干中的today和parents or grandparents定位到文章N）段第二句。【精析】同义转述题。定位句提到，全日制教育、然后连续工作直到完全退休,这样三阶段的人生可能适用于我们的父母甚至祖父母，但已经不适用于现在了。由此可知，我们的父母或祖父母可能会遵循传统的三阶段的人生模式,但这并不适用于现在的年轻人，即年轻人不再遵循父母或祖父母的人生模式。题干中的the pattern of life of their parents or grandparents 是对定位句中 The three-stage life of full-time education, followed by continuous work, and then completeretirem ent的同义转述，题干中的no longer follow对应定位句中的not relevant,故本题正确 答案为N）。",
+          "analysisStructured": {
+            "conclusion": "选 N：定位句提到，全日制教育、然后连续工作直到完全退休,这样三阶段的人生可能适用于我们的父母甚至祖父母，但已经不适用于现在了。由此可知，我们的父母或祖父母可能会遵循传统的三阶段的人生模式,但这并不适用于现在的年轻人，即年轻人不再遵循父母或祖父母的人生模式。",
+            "locate": "由题干中的today和parents or grandparents定位到文章N）段第二句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "The three-stage life of full-time education",
+                "target": "pattern of life of their parents or grandparents",
+                "note": "同义替换"
+              },
+              {
+                "source": "not relevant",
+                "target": "no longer follow",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "More people will be expected to live over 100 by the mid-21st century.",
+          "answer": "A",
+          "evidenceQuote": "If current trends continue, then by 2050 there will be more than a million in the US alone.",
+          "analysis": "【定位】由题干中的live over 100 和by the mid-21st century定位到文章A）段。【精析】细节归纳题。定位段提到，如今，美国有72,000名百岁老人。全世界大概有45万。如果目前的趋势继续下去，那么到2050年，仅在美国就有超过100万的百岁老人。英国、德国、法国、意大利和加拿大与美国情况类似。即到21世纪中叶,预计会有更多人活到100多岁。题干是对定位段内容的归纳概括，故本题正确 答案为A）o",
+          "analysisStructured": {
+            "conclusion": "选 A：定位段提到，如今，美国有72,000名百岁老人。全世界大概有45万。",
+            "locate": "由题干中的live over 100 和by the mid-21st century定位到文章A）段。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "A longer life will cause radical changes in people's approach to life.",
+          "answer": "K",
+          "evidenceQuote": "A multi-stage life will have profound changes not just in how you manage your career, but also in your approach to life.",
+          "analysis": "【定位】由题干中的changes和approach to life定位到文章K）段第一句。【精析】同义转述题。定位句提到,多阶段的人生将不仅导致你管理自己的事业的方式产生深刻变化，而且还会导致你的生活方式产生深刻变化。题干中的radical changes是对定位句中profound changes的同义转述，题干中的people's approach to life是对定位句中your approach to life的同义转述，故本题正确 答案为K）o",
+          "analysisStructured": {
+            "conclusion": "选 K：定位句提到,多阶段的人生将不仅导致你管理自己的事业的方式产生深刻变化，而且还会导致你的生活方式产生深刻变化。",
+            "locate": "由题干中的changes和approach to life定位到文章K）段第一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "profound changes",
+                "target": "radical changes",
+                "note": "同义替换"
+              },
+              {
+                "source": "your approach to life",
+                "target": "people's approach to life",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "Fast technological change makes it necessary for one to constantly upgrade their skills.",
+          "answer": "H",
+          "evidenceQuote": "If you factor in the projected rates of technological change, either your skills will become unnecessary, or your industry outdated.",
+          "analysis": "【定位】由题干中的 technological change necessary和skills定位到文章H）段最后两句。【精析】同义转述题。定位句提到,如果将预计的技术变革速度考虑在内，要么你的技能变得没有必要,要么你的行业已经过时了。这意味着,在生命中的某个阶段，每个人都不得不对自己的技能进行一些大的再投资。换句话说,为了适应快速的技术变革，人们必须不断提升自己的技能。题干中的Fast technological change 是对定位句中 the projected rates of technological change 的同义转述，题干中的 constantly upgrade their skills 是对定位句中 make a number of major reinvestments in their skills的同义转述，故本题正确 答案为H）o",
+          "analysisStructured": {
+            "conclusion": "选 H：定位句提到,如果将预计的技术变革速度考虑在内，要么你的技能变得没有必要,要么你的行业已经过时了。这意味着,在生命中的某个阶段，每个人都不得不对自己的技能进行一些大的再投资。",
+            "locate": "由题干中的 technological change necessary和skills定位到文章H）段最后两句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "the projected rates of technological change",
+                "target": "Fast technological change",
+                "note": "同义替换"
+              },
+              {
+                "source": "make a number of major reinvestments in their skills",
+                "target": "constantly upgrade their skills",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "Many people may not want to retire early because it would do harm to their mental and emotional well-being.",
+          "answer": "F",
+          "evidenceQuote": "But even if people are able to economically support a retirement at 65, over thirty years of potential inactivity is harmful to cognitive(认知的) and emotional vitality.",
+          "analysis": "【定位】由题干中的retire early do harm t o 和mental and emotional well-being 定位到文章F）段最后两句。【精析】同义转述题。定位句提到，即使人们能够在经济上支持自己65岁退休,30多年不工作也会对认知和情感活力造成伤害。许多人可能根本不想这样做。由此可知，提前退休，长时间不工作可能会对人们的精神和情感健康造成伤害。题干中的 Many people may not want to retire early 是对定位句中 Many people may simply not want to do it 的同义转述，题干中的do harm to their mental and emotional well-being 是对定位句中 is harmful to cognitive and emotional vitality 的同义转述，故本题正确 答案为F）o",
+          "analysisStructured": {
+            "conclusion": "选 F：定位句提到，即使人们能够在经济上支持自己65岁退休,30多年不工作也会对认知和情感活力造成伤害。许多人可能根本不想这样做。",
+            "locate": "由题干中的retire early do harm t o 和mental and emotional well-being 定位到文章F）段最后两句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "Many people may simply not want to do it",
+                "target": "Many people may not want to retire early",
+                "note": "同义替换"
+              },
+              {
+                "source": "is harmful to cognitive and emotional vitality",
+                "target": "do harm to their mental and emotional well-being",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "The close link between age and stage may cease to exist in a multi-stage life.",
+          "answer": "M",
+          "evidenceQuote": "In a multi-stage life, you could be an undergraduate at 20, 40, or 60; a manager at 30, 50, or 70; and become an independent producer at any age.",
+          "analysis": "【定位】由题干中的close link和age and stage定位到文章M）段第一句。【精析】同义转述题。定位句提到,伴随这种多样性，年龄和人生阶段的紧密联系即将结束。结合上文可知，定位句中的this variety指的是多阶段人生的多样性。题干中的The close link between age and stage 是对定位句中 the close association of age and stage 的同义转述，cease to exist 是对定位句中will come the end of.. .的同义转述，故本题正确 答案为M）o",
+          "analysisStructured": {
+            "conclusion": "选 M：定位句提到,伴随这种多样性，年龄和人生阶段的紧密联系即将结束。结合上文可知，定位句中的this variety指的是多阶段人生的多样性。",
+            "locate": "由题干中的close link和age and stage定位到文章M）段第一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "the close association of age and stage",
+                "target": "The close link between age and stage",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "People living a longer and healthier life will have to rearrange their work and life.",
+          "answer": "C",
+          "evidenceQuote": "Our view is that if many people are living for longer, and are healthier for longer, then this will result in an inevitable redesign of work and life.",
+          "analysis": "【定位】由题干中的 living a longer and healthier life 和 rearrange their work and life 定位到文章C）段第一句。【精析】同义转述题。定位句提到,如果许多人活得更长、健康的时间更长，那么这将不可避免地导致重新规划工作和生活。题干中的People living a longer and healthier life 是对定位句中 many people are living for longer and are healthier for longer的同义转述，题干中的will have to rearrange their work and life 是对定位句中 will result in an inevitable redesign of work and life的同义转述，故本题正确 答案为C）o",
+          "analysisStructured": {
+            "conclusion": "选 C：定位句提到,如果许多人活得更长、健康的时间更长，那么这将不可避免地导致重新规划工作和生活。",
+            "locate": "由题干中的 living a longer and healthier life 和 rearrange their work and life 定位到文章C）段第一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "will result in an inevitable redesign of work and life",
+                "target": "will have to rearrange their work and life",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "In the classic marriage vow(誓约), couples promise to stay together in sickness and in health. But a new study finds that the risk of divorce among older couples rises when the wife-not the husband—becomes seriously ill.",
+            "\"Married women diagnosed with a serious health condition may find themselves struggling with the impact of their disease while also experiencing the stress of divorce,\" said researcher Amelia Karraker.",
+            "Karraker and co-author Kenzie Latham analyzed 20 years of data on 2,717 marriages from a study conducted by Indiana University since 1992. At the time of the first interview, at least one of the partners was over the age of 50.",
+            "The researchers examined how the onset(发生)of four serious physical illnesses affected marriages. They found that, overall, 31% of marriages ended in divorce over the period studied. The incidence of new chronic(慢性的)illness onset increased over time as well, with more husbands than wives developing serious health problems.",
+            "\"We found that women are doubly vulnerable to marital break-up in the face of illness,\" Karraker said. \"They're more likely to be widowed, and if they're the ones who become ill, they're more likely to get divorced.\"",
+            "While the study didn't assess why divorce is more likely when wives but not husbands become seriously ill, Karraker offers a few possible reasons. \"Gender norms and social expectations about caregiving may make it more difficult for men to provide care to sick spouses,\" Karraker said. \"And because of the imbalance in marriage markets, especially in older ages, divorced men have more choices among prospective partners than divorced women.\"",
+            "Given the increasing concern about health care costs for the aging population, Karraker believes policymakers should be aware of the relationship between disease and risk of divorce.",
+            "\"Offering support services to spouses caring for their other halves may reduce marital stress and prevent divorce at older ages,\" she said. \"But it's also important to recognize that the pressure to divorce may be health-related and that sick ex-wives may need additional care and services to prevent worsening health and increased health costs.\""
+          ],
+          "paragraphsZh": [
+            "在经典的结婚誓约中，夫妻双方承诺无论生病还是健康都要在一起。但是一项新的研究发现，当上了年纪的夫妻中的妻子而不是丈夫得了严重的疾病时，离婚的风险会上升。",
+            "研究人员艾米丽• 卡拉克说:“被诊断为健康状况糟糕的已婚妇女也许会发现*她们在与疾病抗争的同时，还承受着离婚的压力。”",
+            "自从1992年以来，印第安纳大学就2,717例婚姻进行了研究。卡拉克和其合著者肯齐• 莱瑟姆分析了这2,717例婚姻的二十年的数据信息。在对研究对象进行首次采访时，夫妻双方至少有一位年龄超过50岁。",
+            "研究人员研究了四种严重的身体疾病的发生对婚姻的影响。他们发现，总的来说,31 % 的婚姻在研究期间以离婚告终。在这一时期*新的慢性疾病的发病率也随之增加*其中丈夫比妻子更容易出现严重的健康问题。",
+            "卡拉克说「我们发现*在面对疾病时*女性更容易遭遇婚姻的破裂,她们更有可能丧偶，如果她们是生病的一方，更有可能被离婚。”",
+            "虽然该研究并没有评估为什么当妻子重病时而非丈夫重病时离婚的可能性更大，但卡拉克提供了一些可能的原因o 她说:“性别准则以及社会对付出关怀的预期可能使得男性更难为重病的配偶提供照顾。而且，由于婚姻市场的不平衡，尤其是年龄较大的人群，使离婚男性比离婚女性有更多选择潜在伴侣的机会",
+            "鉴于人们越来越关注老年人口的健康保健成本问题，卡拉克认为政策制定者应该意识到疾病和离婚风险之间的关系。",
+            "她说:“给照顾另一半的配偶提供支持性服务能够减少婚姻压力，预防在老年时出现离婚情况。但同样重要的是，人们要认识到离婚的压力也许与健康有关，并且重病的前妻们也许需要额外的照顾和服务以防止健康状况日益恶化和健康成本不断增加"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What can we learn about marriage vows from the passage?",
+              "options": {
+                "A": "They may not guarantee a lasting marriage.",
+                "B": "They are as binding as they used to be.",
+                "C": "They are not taken seriously any more.",
+                "D": "They may help couples tide over hard times."
+              },
+              "answer": "A",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的marriage vows定位到首段第一句。【精析】推理判断题。定位句指出，在经典的结婚誓约中*夫妻双方承诺无论生病还是健康都要在一起。接下来一句继而指出，一项新的研究发现,当上了年纪的夫妻中的妻子而不是丈夫得了严重的疾病时，离婚的风险会上升。由此可推断出，结婚誓约并不能保证持续长久的婚姻，故 答案为A )。【避错】首段第二句提到，当妻子而不是丈夫得了严重的疾病时，离婚的风险会上升*可见现在的婚姻状况已经发生了变化，婚姻誓约也失去了其约束作用,故排除B)“它们像过去一样具有约束作用”;文中并未提及C)“它们再也不被重视”*故排除;根据首段第二句可知，当妻子得了严重的疾病时，离婚的风险会上升，即婚姻誓约并不能帮助伴侣们共渡难关，故排除D) “它们会帮助伴侣们共渡难关",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句指出，在经典的结婚誓约中*夫妻双方承诺无论生病还是健康都要在一起。接下来一句继而指出，一项新的研究发现,当上了年纪的夫妻中的妻子而不是丈夫得了严重的疾病时，离婚的风险会上升。",
+                "locate": "由题干中的marriage vows定位到首段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "首段第二句提到，当妻子而不是丈夫得了严重的疾病时，离婚的风险会上升*可见现在的婚姻状况已经发生了变化，婚姻誓约也失去了其约束作用,故排除B)“它们像过去一样具有约束作用”"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "根据首段第二句可知，当妻子得了严重的疾病时，离婚的风险会上升，即婚姻誓约并不能帮助伴侣们共渡难关，故排除D) “它们会帮助伴侣们共渡难关"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What did Karraker and co-author Kenzie Latham find about elderly husbands?",
+              "options": {
+                "A": "They are generally not good at taking care of themselves.",
+                "B": "They can become increasingly vulnerable to serious illnesses.",
+                "C": "They can develop different kinds of illnesses just like their wives.",
+                "D": "They are more likely to contract serious illnesses than their wives."
+              },
+              "answer": "D",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的Karraker and co-author Kenzie Latham find 和 husbands 定位到第四段。【精析】细节辨认题。定位段第一句提到,研究人员研究了四种严重的身体疾病的发生对婚姻的影响。第三句又提到，在这一时期，新的慢性疾病的发生率也会随之增加，其中丈夫比妻子更容易出现严重的健康问题。由此可知，老年男性比他们的妻子更容易患严重疾病*故 答案为D )。【避错】文章第六段第二句提到，性别准则以及社会对付出关怀的预期可能使得男性更难为重病的配偶提供照顾。由此可见,老年男性并不是照顾不了自己，而是很难为患病的配偶提供照料，A) “总的来说，他们不擅长照顾自己”不符合文意，故排除;定位段提到丈夫比妻子更容易出现严重的健康问题*但并没有提到丈夫随着年龄增加而增加患重病的概率,B) “他们会越来越容易患上严重的疾病”属于过度推断，故排除;第四段最后一句提到，在这一时期，新的慢性疾病的发生率也会随之增加，其中丈夫比妻子更容易出现严重的健康问题。由此可见，男性在老年时期更容易患病，但并不能由此推出C)“他们会像他们的妻子一样患上各种疾病”，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位段第一句提到,研究人员研究了四种严重的身体疾病的发生对婚姻的影响。第三句又提到，在这一时期，新的慢性疾病的发生率也会随之增加，其中丈夫比妻子更容易出现严重的健康问题。",
+                "locate": "由题干中的Karraker and co-author Kenzie Latham find 和 husbands 定位到第四段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What does Karraker say about women who fall ill?",
+              "options": {
+                "A": "They are more likely to be widowed.",
+                "B": "They are more likely to get divorced.",
+                "C": "They are less likely to receive good care.",
+                "D": "They are less likely to bother their spouses."
+              },
+              "answer": "B",
+              "evidencePara": 5,
+              "analysis": "【定位】由题干中的Karraker和women who fall ill定位到第五段。【精析】细节辨认题。定位段指出，在面对疾病时，女性更容易遭遇婚姻的破裂*她们有可能丧偶，如果她们是生病的一方，更有可能被离婚。由此可见*老年女性患病时更容易被离婚，故 答案为B )。【避错】第五段第二句指出，女性更容易遭遇婚姻的破裂，如果她们是生病的一方*更有可能被离婚。由此可见，生病的女性面临的主要压力是被离婚,而不是丧偶*故排除A) “她们更有可能丧偶”;文章第六段第二句提到，男性更难为重病的配偶提供照顾，但是并不能由此推出患病女性不太可能得到好的照顾,C) “她们不太可能得到良好的照顾”属于过度推断，故排除；文中未提及D)“她们麻烦配偶的可能性比较小”，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位段指出，在面对疾病时，女性更容易遭遇婚姻的破裂*她们有可能丧偶，如果她们是生病的一方，更有可能被离婚。由此可见*老年女性患病时更容易被离婚，故 答案为B )。",
+                "locate": "由题干中的Karraker和women who fall ill定位到第五段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "第五段第二句指出，女性更容易遭遇婚姻的破裂，如果她们是生病的一方*更有可能被离婚。由此可见，生病的女性面临的主要压力是被离婚,而不是丧偶*故排除A) “她们更有可能丧偶”"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 49,
+              "stem": "Why is it more difficult for men to take care of their sick spouses according to Karraker?",
+              "options": {
+                "A": "They are more accustomed to receiving care.",
+                "B": "They find it more important to make money for the family.",
+                "C": "They think it more urgent to fulfill their social obligations.",
+                "D": "They expect society to do more of the job."
+              },
+              "answer": "A",
+              "evidencePara": 6,
+              "analysis": "【定位】由题干中的 more difficult for men to take care of their sick spouses定位到第六段第二句。【精析】推理判断题。定位句提到*性别准则以及社会对付出关怀的预期可能使得男性更难为重病的配偶提供照顾。由此可见，男性之所以更难照料患病的伴侣是由性别准则以及社会对付出关怀的预期决定的，即不同性别所承担的社会分工不同，而男性更习惯于接受照料，故 答案为A )。【避错】文章没有提及B)“他们发现赚钱养家更重要”、C)“他们认为履行社会义务更为迫切”和D)“他们期待社会做更多的工作”，故均可排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句提到*性别准则以及社会对付出关怀的预期可能使得男性更难为重病的配偶提供照顾。由此可见，男性之所以更难照料患病的伴侣是由性别准则以及社会对付出关怀的预期决定的，即不同性别所承担的社会分工不同，而男性更习惯于接受照料，故 答案为A )。",
+                "locate": "由题干中的 more difficult for men to take care of their sick spouses定位到第六段第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 50,
+              "stem": "What does Karraker think is also important?",
+              "options": {
+                "A": "Reducing marital stress on wives.",
+                "B": "Stabilizing old couples' relations.",
+                "C": "Providing extra care for divorced women.",
+                "D": "Making men pay for their wives' health costs."
+              },
+              "answer": "C",
+              "evidencePara": 8,
+              "analysis": "【定位】由题干中的Karraker和also important定位到最后一■段最后一■句。【精析】细节辨认题。定位句指出，重病的前妻们也许需要额外的照顾和服务以防止健康状况日益恶化和健康成本不断增加。由此可见，人们需要给离婚的女性提供更多的关怀与帮助，定位句中的 ex-wives> additional care 分别对应 C ) 中的divorced women>extra care,故答案为 C) „【避错】最后一段最后一句指出，离婚的压力也许与健康有关,但并不能由此推出要减轻妻子所面临的婚姻压力*故排除A) “减轻妻子们所承受的婚姻压力”；文中未提及B) “稳定老年伴侣的关系”，故排除;由定位句可知，同样重要的是人们要认识到重病的前妻需要更多额外的照顾和服务，这与男性是否支付医药费无关*故排除D )“让男性支付他们妻子的医疗账单”。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句指出，重病的前妻们也许需要额外的照顾和服务以防止健康状况日益恶化和健康成本不断增加。",
+                "locate": "由题干中的Karraker和also important定位到最后一■段最后一■句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "最后一段最后一句指出，离婚的压力也许与健康有关,但并不能由此推出要减轻妻子所面临的婚姻压力*故排除A) “减轻妻子们所承受的婚姻压力”"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "由定位句可知，同样重要的是人们要认识到重病的前妻需要更多额外的照顾和服务，这与男性是否支付医药费无关*故排除D )“让男性支付他们妻子的医疗账单”"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "If you were like most children, you probably got upset when your mother called you by a sibling's (兄弟姐妹的) name. How could she not know you? Did it mean she loved you less?",
+            "Probably not. According to the first research to tackle this topic head-on, misnaming the most familiar people in our life is a common cognitive (认知的)error that has to do with how our memories classify and store familiar names.",
+            "The study, published online in April in the journal Memory and Cognition, found that the \"wrong\" name is not random but is invariably fished out from the same relationship pond: children, siblings, friends. The study did not examine the possibility of deep psychological significance to the mistake, says psychologist David Rubin, \"but it does tell us who's in and who's out of the group.\"",
+            "The study also found that within that group, misnamings occurred where the names shared initial or internal sounds, like Jimmy and Joanie or John and Bob. Physical resemblance between people was not a factor. Nor was gender.",
+            "The researchers conducted five separate surveys of more than 1,700 people. Some of the surveys included only college students; others were done with a mixed-age population. Some asked subjects about incidents where someone close to them—family or friend—had called them by another person's name. The other surveys asked about times when subjects had themselves called someone close to them by the wrong name. All the surveys found that people mixed up names within relationship groups such as grandchildren, friends and siblings but hardly ever crossed these boundaries.",
+            "In general, the study found that undergraduates were almost as likely as old people to make this mistake and men as likely as women. Older people and women made this mistake and men as likely as women. Older people and women made the mistake slightly more often, but that may be because grandparents have more grandchildren to mix up than parents have children. Also, mothers may call on their children more often than fathers, given traditional gender norms. There was no evidence that errors occurred more when the misnamer was frustrated, tired or angry."
+          ],
+          "paragraphsZh": [
+            "如果你和大多数孩子一样，当你的母亲叫你的时候误叫成了你兄弟姐妹的名字，你很有可能感到难过。她怎么会不知道你的名字呢？这是否意味着母亲没那么爱你呢？",
+            "可能并不是这样的。根据首个积极解决这一话题的研究可知，叫错生活中最熟悉的人的名字是一种常见的认知错误，这种错误与我们的记忆如何归类和储存熟悉的名字有关。",
+            "四月份发表在《记忆与认知》线上杂志的研究发现，叫错的名字并不是随机的，而是来自相同的关系群:孩子、兄弟姐妹和朋友。该研究并没有考察这个错误是否具有深刻的心理意义，心理学家大卫• 瑞斌说:“但是这个研究的确告诉我们谁在这个群体中，谁不在这个群体中。”",
+            "该研究还发现*在那个群体中*叫错名字的情况会发生在名字开头或中间的发音相同的人身上,如吉米和乔安妮或是约翰和鲍勃。外表的相似并不是叫错名字的原因，性别也不是。",
+            "研究人员对1,700多人进行了五项独立的调查。一些调查仅仅针对大学生，其他的针对混合年龄的人群。有的调查会问调查对象被叫错名字的事情:和他们关系比较亲近的家人或朋友叫他们的时候错叫成了别人的名字。另外的一些调查会问调查对象自己叫错别人名字的次数。所有的调查都发现*人们对于名字的混淆往往存在于某种关系群体中,如孙子辈的孩子们、朋友和兄弟姐妹，但是很少跨越这些界限。",
+            "总的来说，研究发现大学生们几乎和老年人一样会犯这种错误，而男性和女性的概率也差不多。老年人和女性犯该错误的频率略高一些，但这或许是因为祖父母们的孙子孙女比父母的孩子多，容易混淆。另外,鉴于传统的性别准则，母亲叫孩子名字的次数或许多于父亲。目前,还没有证据可以表明当人们在沮丧、疲劳或生气时会更容易犯这一错误。"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "How might people often feel when they were misnamed?",
+              "options": {
+                "A": "Unwanted.",
+                "B": "Unhappy.",
+                "C": "Confused.",
+                "D": "Indifferent."
+              },
+              "answer": "B",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的f e e l和when they were misnamed定位到首段第一句。【精析】细节辨认题。定位句指出*如果你和大多数孩子一样，当你的母亲叫你的时候误叫成了你兄弟姐妹的名字，你很有可能感到难过。由此可见，当被人叫错名字的时候,人们通常会感到不高兴，故 答案为B）。【避错】首段第一句明确提到，当被别人叫错名字的时候，自己是会难过的，故A ）“不受欢迎的”、C）\"困惑的''和D ）\"冷漠的”均不符合题意，可以排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句指出*如果你和大多数孩子一样，当你的母亲叫你的时候误叫成了你兄弟姐妹的名字，你很有可能感到难过。由此可见，当被人叫错名字的时候,人们通常会感到不高兴，故 答案为B）。",
+                "locate": "由题干中的f e e l和when they were misnamed定位到首段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What did David Rubin's research find about misnaming?",
+              "options": {
+                "A": "It is related to the way our memories work.",
+                "B": "It is a possible indicator of a faulty memory.",
+                "C": "It occurs mostly between kids and their friends.",
+                "D": "It often causes misunderstandings among people."
+              },
+              "answer": "A",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的research和misnaming定位到第二段第二句。【精析】推理判断题。定位句提到,根据首个积极解决这一话题的研究可知，叫错生活中最熟悉的人的名字是一种常见的认知错误,这种错误与我们的记忆如何归类和储存熟悉的名字有关。由此可知，叫错他人姓名的情况与我们记忆的工作模式有关，故 答案为A）。【避错】定位句提到，叫错名字是一种常见的认知错误，而不是错误记忆的提示,故排除B）“它可能是记忆有问题的迹象”;文章第三段第一句指出，叫错的名字并不是随机的，而是来自相同的关系群:孩子、兄弟姐妹和朋友。由此可见，被叫错名字的对象往往是同一个群体成员，而孩子与朋友的名字并不容易混淆，故排除C）“它主要发生在孩子和他们的朋友之间文中并未提及D）“它经常引起人们之间的误解''，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句提到,根据首个积极解决这一话题的研究可知，叫错生活中最熟悉的人的名字是一种常见的认知错误,这种错误与我们的记忆如何归类和储存熟悉的名字有关。由此可知，叫错他人姓名的情况与我们记忆的工作模式有关，故 答案为A）。",
+                "locate": "由题干中的research和misnaming定位到第二段第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "与原文相反",
+                    "reason": "定位句提到，叫错名字是一种常见的认知错误，而不是错误记忆的提示,故排除B）“它可能是记忆有问题的迹象”"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "文章第三段第一句指出，叫错的名字并不是随机的，而是来自相同的关系群:孩子、兄弟姐妹和朋友。由此可见，被叫错名字的对象往往是同一个群体成员，而孩子与朋友的名字并不容易混淆，故排除C）“它主要发生在孩子和他们的朋友之间文中并未提及D）“它经常引起人们之间的误解''，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What is most likely the cause of misnaming?",
+              "options": {
+                "A": "Similar personality traits.",
+                "B": "Similar spellings of names.",
+                "C": "Similar physical appearance.",
+                "D": "Similar pronunciation of names."
+              },
+              "answer": "D",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的the cause of misnaming和题文同序原则定位到第四段。【精析】推理判断题。定位段指出,该研究还发现在那个群体中，叫错名字的情况会发生在名字开头或中间的发音相同的人身上。由此可见，名字中相似的发音会导致叫错姓名的情况发生，故 答案为D )。【避错】文中并未提及A)“相似的性格特点”，故排除;文章第四段第一句明确指出，叫错名字的情况会发生在名字开头或中间的发音相同的人身上，因此这个原因与名字的发音有关，与拼写无关，故排除B)“相似的名字拼写”;文章第四段第二句指出，外表的相似并不是叫错名字的原因，故排除C) “相似的外貌特征",
+              "analysisStructured": {
+                "conclusion": "选 D：定位段指出,该研究还发现在那个群体中，叫错名字的情况会发生在名字开头或中间的发音相同的人身上。由此可见，名字中相似的发音会导致叫错姓名的情况发生，故 答案为D )。",
+                "locate": "由题干中的the cause of misnaming和题文同序原则定位到第四段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "文章第四段第一句明确指出，叫错名字的情况会发生在名字开头或中间的发音相同的人身上，因此这个原因与名字的发音有关，与拼写无关，故排除B)“相似的名字拼写”"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "文章第四段第二句指出，外表的相似并不是叫错名字的原因，故排除C) “相似的外貌特征"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What did the surveys of more than 1,700 subjects find about misnaming?",
+              "options": {
+                "A": "It more often than not hurts relationships.",
+                "B": "It hardly occurs across gender boundaries.",
+                "C": "It is most frequently found in extended families.",
+                "D": "It most often occurs within a relationship group."
+              },
+              "answer": "D",
+              "evidencePara": 5,
+              "analysis": "【定位】由题干中的the surveys of more than 1.700 subjects定位到第五段。【精析】细节辨认题。定位段最后一句提到*所有的调查都发现,人们对于名字的混淆往往存在于某种关系群体中,如孙子辈的孩子们、朋友和兄弟姐妹，但是很少跨越这些界限。由此可见，混淆名字的事情往往发生在某种关系群体中*故 答案为D )。【避错】文中并未提及A) “它往往会伤害人际关系''，故排除;定位段最后一句提到，人们对于名字的混淆往往存在于某种关系群体中，如孙子辈的孩子们、朋友和兄弟姐妹。由此可见，名字的混淆与性别、家庭成员多少都没有太大关系*故排除B)“它几乎不会发生在不同性别之间”和C )“它在大家庭中发生最频繁",
+              "analysisStructured": {
+                "conclusion": "选 D：定位段最后一句提到*所有的调查都发现,人们对于名字的混淆往往存在于某种关系群体中,如孙子辈的孩子们、朋友和兄弟姐妹，但是很少跨越这些界限。由此可见，混淆名字的事情往往发生在某种关系群体中*故 答案为D )。",
+                "locate": "由题干中的the surveys of more than 1.700 subjects定位到第五段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "偷换概念",
+                    "reason": "定位段最后一句提到，人们对于名字的混淆往往存在于某种关系群体中，如孙子辈的孩子们、朋友和兄弟姐妹。由此可见，名字的混淆与性别、家庭成员多少都没有太大关系*故排除B)“它几乎不会发生在不同性别之间”和C )“它在大家庭中发生最频繁"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 55,
+              "stem": "Why do mothers misname their children more often than fathers?",
+              "options": {
+                "A": "They suffer more frustrations.",
+                "B": "They become worn out more often.",
+                "C": "They communicate more with their children.",
+                "D": "They generally take on more work at home."
+              },
+              "answer": "C",
+              "evidencePara": 6,
+              "analysis": "【定位】由题干中的 mothers misname their children more often than fathers 定位至!j最后一段第三句。【精析】推理判断题。定位句指出，鉴于传统的性别准则，母亲叫孩子名字的次数或许多于父亲。传统的性别准则即母亲在家里承担照顾子女的职责，而父亲在外挣钱养家。由此可见，母亲之所以会出现较多的叫错孩子姓名的情况，是因为与孩子们接触的时间较多，故 答案为C )。【避错】文章最后一段最后一句指出，目前还没有证据可以表明当人们在沮丧、疲劳或生气时会更容易犯这一错误。由此可见，沮丧的情绪并不会增加入们犯这一错误的概率，疲倦也同样不会，故排除A )“她们遭受更多的挫折”和B)“她们更容易变得疲倦”;文中并未提及D )“总的来说,她们在家里承担更多的工作”,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句指出，鉴于传统的性别准则，母亲叫孩子名字的次数或许多于父亲。传统的性别准则即母亲在家里承担照顾子女的职责，而父亲在外挣钱养家。",
+                "locate": "由题干中的 mothers misname their children more often than fathers 定位至!j最后一段第三句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "文章最后一段最后一句指出，目前还没有证据可以表明当人们在沮丧、疲劳或生气时会更容易犯这一错误。由此可见，沮丧的情绪并不会增加入们犯这一错误的概率，疲倦也同样不会，故排除A )“她们遭受更多的挫折”和B)“她们更容易变得疲倦”"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "灯笼起源于东汉，最初主要用于照明。在唐代，人们用红灯笼来庆祝安定的生活。从那时起，灯笼在中国的许多地方流行起来。灯笼通常用色彩鲜艳的薄纸制作，形状和尺寸各异。在中国传统文化中，红灯笼象征生活美满和生意兴隆，通常在春节、元宵节和国庆等节日期间悬挂。如今，世界上许多其他地方也能看到红灯笼。",
+    "referenceEn": "The lion dance has been a traditional Chinese folk art for more than 2,000 years. In the lion dance, two performers share a lion costume, one moving the head and the other moving the body and tail. They skillfully cooperate to imitate the various movements of a lion. As the king of beasts, the lion symbolizes happiness and good luck, so people usually perform lion dances during the Spring Festival and other festivals. Lion dances can also be seen on other important occasions, such as store openings and wedding ceremonies, which often attract many people to watch.",
+    "keyPhrases": [
+      "使人想起 suggest",
+      "艺术形式 art form"
+    ],
+    "analysis": "1 . 翻译第一句时，“作为中国传统民间表演”可以用be a traditional Chinese folk art来表达，也可以用“as + 名词短语”来表达;“已有2,000 多年历史”可译为 has been.. . for more than 2,000 yearso2 . 第二句中，“狮子舞”指具体的舞狮表演，可用The lion dance来表达;“一个舞动头部，另一个舞动身体和尾巴”可处理为现在分词短语作状语。3 . 第三句可以有两种处理方式:一是像译文那样将“模仿狮子的各种动作”处理为目的状语，二是将“他们……模仿狮子的各种动作”作为句子的主干，把“熟练配合”处理为方式状语by cooperating skillfully o4 . 第四句中的“狮子是兽中之王”和“象征幸福和好运”是因果关系，可处理成“状语+ 主干”结构，译为“As/Being the king of beasts,the lion symbolizes/is symbolic of/is a symbol of… “。也可以处理成“主干+状语”结构，译为“The lion is the king of beasts,symbolizing... ,, 05 . 第五句相对较长「出现在其他重要场合”可处理为主干,还可译为 is also likely to occur on other important occasions；“往往……”是结果，可处理为非限制性定语从句；“许多人”在此处指很多观众，故后面部分还可译为which tend to attract/more often than not attract a large audience o"
+  }
+}

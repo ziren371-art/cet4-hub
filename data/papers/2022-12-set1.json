@@ -1,0 +1,1996 @@
+{
+  "id": "2022-12-set1",
+  "title": "2022年12月英语四级真题（第1套）",
+  "year": 2022,
+  "month": 12,
+  "set": 1,
+  "audioPath": "audio/2022-12-set1.mp3",
+  "part1_writing": {
+    "durationMin": 30,
+    "directions": "In this task, you are to write an essay on the role of physical exercise in achieving success at college. You will have 30 minutes for the task. You should write at least 120 words but no more than 180 words.",
+    "wordRange": [
+      120,
+      180
+    ],
+    "sampleEssay": "The Role of Physical Exercise in Achieving Success at College Nowadays, the topic of physical exercise has attracted unprecedented public attention. However, a great number of college students still neglect the important role it plays in achieving success.\n\nTo list just a few of the benefits of taking physical exercise. First of all, exercise on a regular basis, such as jogging and swimming, enhances our physical health, which, in turn, keeps us energetic and vigorous in academic learning and future working. In addition, sports, such as football and basketball, can cultivate our team spirit, communicative competence and leadership, and these vital skills will carry us further in career and social life. Last but not least, the sweat from exercise takes away our daily stress and anxiety, and participation in sports brings us the spirit of gritthe perseverance for a long-term goal, even if in adversity. In conclusion, we should never ignore the significance of physical activities. It makes sense when you read the inspiring story of Zhong Nanshan, who keeps the habit of doing exercise from his 2Os until now, 80s. So, why don't we start now?",
+    "sampleTranslation": "【1】利用人们对体育锻炼的关注引出话题。 【2】使用However转至大学生没有充分意识到其重要性这一现象。 【3】总述本段内容。 【4]5]6] 使用 First of all、In addition 和 Last but not least 分别论证3个论点。 【4】论点1有规律的锻炼可以增强体魄，保证活力。 【5】论点2：运动能培养团队精神、沟通能力和领导力。 【6】论点3：运动能释放压力和焦虑,培养坚毅的精神。 【7】结尾段总结全文。以钟南山为例，呼吁大学生开始锻炼身体。",
+    "scoringPoints": [
+      "第1段引入话题：通过人们对体育锻炼的关注，引出大学生忽视了体育锻炼对于取得成功的作用。",
+      "第2段具体论证：大学中体育锻炼有益于个人身心健康以及品质的培养。",
+      "第3段结尾：以钟南山为例，呼吁大学生开始锻炼。"
+    ],
+    "usefulExpressions": [
+      "be conducive to physical fitness 有益于身体健康",
+      "buildmuscles 锻炼肌肉",
+      "fight against obesity 与肥胖作战",
+      "work up an appetite 增进食欲",
+      "enhance immunity 提高免疫力",
+      "refresh 使恢复精力",
+      "be beneficial for mental health 有利于心理健康",
+      "reduce dependence on smart-phone 降低对手机的依赖",
+      "relieve the pressure 缓解压力",
+      "keep self-motivated 保持上进",
+      "stamina 持久力，毅力",
+      "socialize 交际"
+    ]
+  },
+  "part2_listening": {
+    "durationMin": 25,
+    "sections": [
+      {
+        "section": "A",
+        "type": "news_reports",
+        "title": "News Reports",
+        "directions": "In this section, you will hear three news reports. At the end of each news report, you will hear two or three questions. Both the news report and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-A-1",
+            "label": "News Report 1 (Questions 1-2)",
+            "audioRange": [
+              0.0,
+              156.0
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Operations at one of Australia's largest gold mines had to be temporarily suspended on Friday after a partial wall collapse at one of the mine's dams.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  1
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The wall collapse at the Cadia mine came just a few days after two earthquakes hit the area. The damage to the dam wall was noticed in the late afternoon on Friday when workers found a section of the northern dam wall had collapsed into the southern dam.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The dams contain waste products of mining and can contain materials which are harmful to the environment and human health.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The dams are generally constructed using earth-fill and are gradually raised over time. The company was unable to confirm whether the recent earthquakes had contributed to the dam's wall collapse, but said it was conducting a thorough investigation. A company spokesperson said the operations at the site had been halted while the investigation is ongoing and that the break had posed no safety threat to workers.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  2
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 1,
+                "prompt": "What happened at one of Australia's largest gold mines?",
+                "options": {
+                  "A": "Part of its dam wall collapsed.",
+                  "B": "It released a lot of harmful gases.",
+                  "C": "It was destroyed by an earthquake.",
+                  "D": "Some miners were trapped underground."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。新闻开头指出，澳大利亚最大的金矿之一发生部分坝墙倒塌事故，不得不暂时停止运营。因此，答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。新闻开头指出，澳大利亚最大的金矿之一发生部分坝墙倒塌事故，不得不暂时停止运营。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 2,
+                "prompt": "What did the spokesperson say about the incident?",
+                "options": {
+                  "A": "It posed a safety threat to the miners.",
+                  "B": "It caused damage too heavy to assess.",
+                  "C": "It brought the mine's operations to a halt.",
+                  "D": "It was followed by two more earthquakes."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。新闻结尾处提到，公司发言人表示，在事故调查期间，现场作业已经停止，事故未对矿工的安全造成威胁。因此，答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。新闻结尾处提到，公司发言人表示，在事故调查期间，现场作业已经停止，事故未对矿工的安全造成威胁。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-2",
+            "label": "News Report 2 (Questions 3-4)",
+            "audioRange": [
+              156.0,
+              280.9
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Two boys and four girls were born on Monday to the surprise of a young couple and doctors who had expected five babies.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "This was the first record of six babies being born at the same time in that region. The doctors prepared from early in the morning to help deliver five tiny citizens. They were in the operating room with five teams of doctors, one for each baby.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  3
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The first five babies were delivered successfully, and all baby beds were occupied. And then all of a sudden, it turned out there was another waiting to come out. The doctor said the babies were in healthy condition, but could not go home immediately. They needed to stay in the hospital for two to three months for medical supervision.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  4
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The mother who is in stable condition could return home a day later if all physical tests came back normal. The babies' mother commented that they had already prepared room for five babies at home, so they will have to rearrange things for their happy surprise. The new parents have yet to name the sixth baby but are considering either Lily or Rose.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 3,
+                "prompt": "What did the hospital do for the delivery of the babies?",
+                "options": {
+                  "A": "It prepared beds for all the six new citizens.",
+                  "B": "It assigned a team of doctors for each expected baby.",
+                  "C": "It made ample preparations for various possibilities.",
+                  "D": "It brought in the most advanced instruments."
+                },
+                "answer": "B",
+                "analysis": "细节推断题。新闻中指出，医生们从一大早就着手准备帮助接生五个小公民，手术室里有五组医生团队，每个团队负责一个婴儿。因此，答案22年12月四级真题第1套详解第2页，共14页为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：新闻中指出，医生们从一大早就着手准备帮助接生五个小公民，手术室里有五组医生团队，每个团队负责一个婴儿。因此，答案22年12月四级真题第1套详解第2页，共14页为B)。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 4,
+                "prompt": "What did the doctor say about the newborns?",
+                "options": {
+                  "A": "They had to undergo 2-3 physical checkups.",
+                  "B": "They were all of normal size except the sixth.",
+                  "C": "They could go home together with their mother a day later.",
+                  "D": "They needed to stay in the hospital for a couple of months."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。新闻中提到，医生说宝宝们身体健康，但是不能立即回家。他们需要在医院待两三个月接受医疗监护。因此，答案为D）。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。新闻中提到，医生说宝宝们身体健康，但是不能立即回家。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-A-3",
+            "label": "News Report 3 (Questions 5-7)",
+            "audioRange": [
+              280.9,
+              438.0
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A Spanish island called Palmador has been bought by a family from Europe for 18 million euros. The island is often described as heaven on earth by holidaymakers. For decades tourists have been flocking to Palmador, which is located off the southeast coast of Spain. They come to enjoy its unspoiled beaches and crystal clear waters. Its natural beauty is protected as it lies inside a natural park.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Although Palmador is one of the most famous private islands in the world, its seafront is public land and is a favorite destination for famous people. When the island was put up for sale, it was offered to the local government but proved too expensive for the local authorities. It is unclear whether the new owners have the power to ban tourists from the island. But with their newfound luxury comes the responsibility for its protection and maintenance. The island is less than two miles long and half a mile wide. It is said to have a remarkable location that few other private islands of this size can match, according to estate agents. Palmador is the perfect place to retreat to, somewhere to get away from the city noise and relax in beautiful surroundings with zero stress.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  7
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 5,
+                "prompt": "What do we learn from the news report about the Spanish island Palmador?",
+                "options": {
+                  "A": "It is owned by the local government.",
+                  "B": "It has been turned into a public park.",
+                  "C": "It has been bought by an American.",
+                  "D": "It is a perfect tourist destination."
+                },
+                "answer": "D",
+                "analysis": "细节推断题。新闻开头提到，一个欧洲家庭以1，800万欧元买下了一座名为帕尔马多的西班牙岛屿。度假者常将该岛描述为人间天堂。由此可推断，西班牙帕尔马多岛是完美的度假胜地，因此 答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：新闻开头提到，一个欧洲家庭以1，800万欧元买下了一座名为帕尔马多的西班牙岛屿。度假者常将该岛描述为人间天堂。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 6,
+                "prompt": "What do holidaymakers come to Palmador to enjoy?",
+                "options": {
+                  "A": "Its seafood.",
+                  "B": "Its unusual coastline.",
+                  "C": "Its unspoiled beaches.",
+                  "D": "Its architecture."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。新闻中提到,数十年来，游客一直涌向位于西班牙东南海岸的帕尔马多岛，他们来这里享受未受污染的海滩和清澈的海水。因此，答案为 C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。新闻中提到,数十年来，游客一直涌向位于西班牙东南海岸的帕尔马多岛，他们来这里享受未受污染的海滩和清澈的海水。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 7,
+                "prompt": "What do estate agents say about Palmador?",
+                "options": {
+                  "A": "It has an unmatched location.",
+                  "B": "It is worth over 18 million euros.",
+                  "C": "It has beautiful weather all year round.",
+                  "D": "It is an ideal place to meet famous stars."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。新闻最后提到，据房地产经纪人介绍，帕尔马多岛的地理位置非常优越，几乎没有类似面积的私人岛屿能与之媲美。因此，答案为A).",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。新闻最后提到，据房地产经纪人介绍，帕尔马多岛的地理位置非常优越，几乎没有类似面积的私人岛屿能与之媲美。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "B",
+        "type": "long_conversations",
+        "title": "Long Conversations",
+        "directions": "In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversation and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-B-1",
+            "label": "Conversation 1 (Questions 8-11)",
+            "audioRange": [
+              438.0,
+              647.8
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Hi, Christie's Gym Center. How can I help you?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Hi, I'm calling to ask about the newly scheduled gym classes. I'm just wondering if I can get a discount on them.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Are you already a member?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Yes, I signed up two months ago, but I haven't been to any of the group classes yet.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  8
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Can I take your name please?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Yes. My name is Carol Friedman.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Carol Friedman. That's right. And you signed up two months ago. Currently we are offering existing members discounts off two of our brand new classes, hot yoga, and advanced spinning, but the discount doesn't apply to any of our regular classes I'm afraid.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  9
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "I'm only interested in the new classes. So how much of a discount is there on these two new classes?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "The same discount of 20% is being offered to everyone at the door on a \"first come, first served\" basis for the first month. It's a shame you missed out on the general discount.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  10
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "I see.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "But you can get 25% off if you sign up in advance. Which of the two classes are you thinking about?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Well, I guess I am only really interested in hot yoga. Can you sign me up for the 10-week course on Thursday evenings?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Sure. Would you prefer to pay in advance?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "No, I don't like giving my card details over the phone anyway.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  11
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Okay, then. As you are already a member, the fee of the class will just be added to your monthly bill.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "That's perfect. Thanks for your help.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "See you Thursday. 22年12月四级真题第1套详解",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 8,
+                "prompt": "What do we learn about the woman from the conversation?",
+                "options": {
+                  "A": "She has been attending some group classes.",
+                  "B": "She has registered for two new gym classes.",
+                  "C": "She became a member of the gym two months ago.",
+                  "D": "She is entitled to a discount on all the gym exercises."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。对话中,男士询问女士是否是健身中心的会员，女士表示两个月前就报名了，但目前还没有上过任何小组课程。由此可知，女士两个月前已经是健身中心的会员了。因此,答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。对话中,男士询问女士是否是健身中心的会员，女士表示两个月前就报名了，但目前还没有上过任何小组课程。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 9,
+                "prompt": "What is the gym center doing right now?",
+                "options": {
+                  "A": "Considering the promotion of its regular classes.",
+                  "B": "Taking measures to expand its exercise programs.",
+                  "C": "Recruiting coaches for hot yoga and advanced spinning.",
+                  "D": "Offering existing members a discount off two new classes."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。男士了解到女士已经是会员后，告诉女士健身中心正在为现有会员提供热瑜伽和高级动感单车两个全新课程的折扣，但常规课程没有折扣。由此可知，健身中心正在为现有会员提供新课程的折扣。因此,答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。男士了解到女士已经是会员后，告诉女士健身中心正在为现有会员提供热瑜伽和高级动感单车两个全新课程的折扣，但常规课程没有折扣。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 10,
+                "prompt": "What does the man say is a pity for the woman?",
+                "options": {
+                  "A": "She missed the deadline for the 10-week course.",
+                  "B": "She missed out on the gym's general discount.",
+                  "C": "She didn't sign up for membership in time.",
+                  "D": "She wasn't so much interested in hot yoga."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。女士说她只对新课程感兴趣，然后询问这两门新课程的折扣是多少，男士说首月先到先得，每人可享受20%折扣，但很遗憾女士错过了这次普通折扣。因此，答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。女士说她只对新课程感兴趣，然后询问这两门新课程的折扣是多少，男士说首月先到先得，每人可享受20%折扣，但很遗憾女士错过了这次普通折扣。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 11,
+                "prompt": "Why is the woman unwilling to pay in advance?",
+                "options": {
+                  "A": "She doesn't want to reveal her card details over the phone.",
+                  "B": "She doesn't think it wise to pay before attending any class.",
+                  "C": "She might have to cancel her registration any minute.",
+                  "D": "She prefers to have the fee added to her monthly bill."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。对话中，男士问女士是否愿意提前付款，女士表示反对，理由是她不喜欢在电话里提供自己的信用卡详细信息。因此，答案为 A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。对话中，男士问女士是否愿意提前付款，女士表示反对，理由是她不喜欢在电话里提供自己的信用卡详细信息。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-B-2",
+            "label": "Conversation 2 (Questions 12-15)",
+            "audioRange": [
+              647.8,
+              831.6
+            ],
+            "transcript": [
+              {
+                "speaker": "M",
+                "en": "Well, I think that was quite a successful trip in the end. Don't you think, Jenny?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Absolutely. There are lots of great potential markets here in China. So I'm sure that the head office in London will be pleased once we get back and present our research.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  12
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Okay. We've got a bit of spare time now. Can we discuss the return trip to the head office?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "Sure. I've checked the availability of flights from Beijing to London on the 22nd and you have a choice. There's a flight arriving the following morning, with a two-hour stopover in Dubai, or a flight arriving at 11: 30 in the evening, with a five-hour stopover in Amsterdam.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Right. Well, that's obvious then, isn't it?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "Okay, so that's Dubai. I've booked a room in a hotel about a mile from the office. The nearest metro station is Earl's Court.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  13
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Great. Can you find a map that shows where the hotel is and send it to me online? I've never been to the head office, you know. I want to see if I can get one of those rental bicycles and ride to the office just for fun. For the presentation, I'll bring my own laptop and hook it up to their projector. Do you remember the capacity of their meeting room?",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  14
+                ]
+              },
+              {
+                "speaker": "W",
+                "en": "No, but I'll check.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "M",
+                "en": "Just one more thing. I'll pay everything with my own card, right? And I'll submit my claims form afterwards.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "W",
+                "en": "No problem. Just remember to keep all your receipts. You remember the trouble you had last time.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  15
+                ]
+              },
+              {
+                "speaker": "M",
+                "en": "Oh, don't remind me.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              }
+            ],
+            "questions": [
+              {
+                "num": 12,
+                "prompt": "Why are the speakers in China?",
+                "options": {
+                  "A": "To make investments.",
+                  "B": "To sign a business contract.",
+                  "C": "To research new markets.",
+                  "D": "To open a new office."
+                },
+                "answer": "C",
+                "analysis": "细节推断题。对话开头，男士表示这次旅行很成功。女士表示认同，并进一步指出中国有很多巨大的潜在市场，她相信回到伦敦总部汇报调研结果，总部会很高兴。由此推断，说话者来中国的目的是调研新的市场。因此,答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：对话开头，男士表示这次旅行很成功。女士表示认同，并进一步指出中国有很多巨大的潜在市场，她相信回到伦敦总部汇报调研结果，总部会很高兴。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 13,
+                "prompt": "Where will the man stop over on his way to London?",
+                "options": {
+                  "A": "Dubai.",
+                  "B": "Beijing.",
+                  "C": "Amsterdam.",
+                  "D": "Earl's Court."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。对话中两人讨论了回伦敦的航班，女士提供了两种供选择的路线，次日早上抵达的航班需要在迪拜停留两小时，晚上11:30抵达的航班需要在阿姆斯特丹停留五小时。男士表示22年12月四级真题第1套详解结果很明显了，女士确认那就订在迪拜停留的航班。因此,答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。对话中两人讨论了回伦敦的航班，女士提供了两种供选择的路线，次日早上抵达的航班需要在迪拜停留两小时，晚上11:30抵达的航班需要在阿姆斯特丹停留五小时。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 14,
+                "prompt": "What does the man ask the woman to do?",
+                "options": {
+                  "A": "Rent a bike for him to get around the town",
+                  "B": "Reserve a meeting room in the head office.",
+                  "C": "Help him prepare his presentation.",
+                  "D": "Send him a map of the hotel area."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。在确定了返程的路线后，男士请女士找一张显示酒店位置的地图并发送给他。因此,答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。在确定了返程的路线后，男士请女士找一张显示酒店位置的地图并发送给他。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 15,
+                "prompt": "What did the woman remind the man to do at the end of the conversation?",
+                "options": {
+                  "A": "Bring his projector.",
+                  "B": "Keep all his receipts.",
+                  "C": "Submit his claims form.",
+                  "D": "Pay with his credit card."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。对话末尾，男士跟女士确认自己用信用卡支付，之后提交报销申请表。女士表示没问题，并提醒男士记得保留所有收据，避免再出现上次遇到的麻烦。因此,答案为B)。早第4页，共14页",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。对话末尾，男士跟女士确认自己用信用卡支付，之后提交报销申请表。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section": "C",
+        "type": "passages",
+        "title": "Passages",
+        "directions": "In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre.",
+        "groups": [
+          {
+            "groupId": "L-C-1",
+            "label": "Passage 1 (Questions 16-18)",
+            "audioRange": [
+              831.6,
+              1042.1
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "A new study has demonstrated the importance of women's rights. The researchers behind the study state that many parts of the world have made good economic progress, but women's rights are often overlooked. Thus, they wanted to determine if there was a link between protection of women's rights and public health. The researchers analyzed databases which held information from 162 countries for the period 2004 to 2010. Countries were classified according to the respect they gave to women's economic and social rights. There were three categories. They were high, moderate, and poor.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  16
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Analysis of the data showed that countries with strong women's rights had better health than those where women's rights were not as respected.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "The health indicators studied included disease prevention, reproductive health, death rates, and life expectancy.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": []
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Furthermore, in countries where women's rights were most respected, but where access to hospitals and doctors was below average, health outcomes were still better than in countries rated as moderate or poor. This confirms that even with a lack of resources, if a country has strong women's rights, the health outcomes are better.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  17
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Thus, the researchers argued that gender equality is not just a women's rights issue. It is also a development issue. This is because better health aids economic development. They note that the value of women's rights has often been questioned from an economic standpoint. Some have argued that ensuring those rights would limit progress, but this study indicates the opposite.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  18
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 16,
+                "prompt": "What did the researchers of the new study try to determine?",
+                "options": {
+                  "A": "Whether a country's educational level is linked to women's rights.",
+                  "B": "Whether women's rights are making good progress around the world.",
+                  "C": "Whether a country's protection of women's rights is related to its public health.",
+                  "D": "Whether women's rights are more often overlooked in less-developed countries."
+                },
+                "answer": "C",
+                "analysis": "事实细节题。短文开头提到，一项新的研究证明了妇女权利的重要性。研究人员表示，世，界上许多地方都取得了良好的经济进步，但妇女的权利往往被忽视。因此，他们想确定保护妇女权利与公共健康之间是否存在联系。由此可知，答案为 C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：事实细节题。短文开头提到，一项新的研究证明了妇女权利的重要性。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 17,
+                "prompt": "What does the passage say about countries lacking in medical resources?",
+                "options": {
+                  "A": "Their people still have better health if women's rights are respected.",
+                  "B": "They must make efforts to increase women's access to health care.",
+                  "C": "Their people tend to attach importance to women's rights.",
+                  "D": "They need to invest more in hospital staff and facilities."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。短文中提到，在妇女权利最受尊重但医院和医生比例低于平均水平的国家，健康状况仍优于对妇女权利一般尊重或不太重视的国家。这证实了即使在缺乏资源的情况下，如果一个国家重视妇女权利,健康状况也会更好。因此,答案为A)。1",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。短文中提到，在妇女权利最受尊重但医院和医生比例低于平均水平的国家，健康状况仍优于对妇女权利一般尊重或不太重视的国家。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 18,
+                "prompt": "What has often been questioned regarding women's rights?",
+                "options": {
+                  "A": "Their link with a country's public health.",
+                  "B": "Their potential impact on social progress.",
+                  "C": "Their value to a country's international image.",
+                  "D": "Their positive effect on economic development."
+                },
+                "answer": "D",
+                "analysis": "细节推断题。短文末尾提到,研究人员认为，性别平等不仅仅是一个妇女权利问题，这也是一个发展问题，这是因为更好的健康有助于经济发展。他们指出，妇女权利的价值经常从经济的角度受到质疑。因此，答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：短文末尾提到,研究人员认为，性别平等不仅仅是一个妇女权利问题，这也是一个发展问题，这是因为更好的健康有助于经济发展。他们指出，妇女权利的价值经常从经济的角度受到质疑。",
+                  "locate": "听力原文结尾",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-2",
+            "label": "Passage 2 (Questions 19-21)",
+            "audioRange": [
+              1042.1,
+              1210.7
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Sunshine and high temperatures can mean picnics and parks and trips to beaches, but they can make your body react in some strange ways.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  19
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "First, sunshine can actually affect your breath. You may think that summer is the perfect time to go on a date or chat with an attractive boy or girl. But excessive heat can cause you to lose water, which has been proven to have a pretty unattractive side effectbad breath.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  20
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "When you are lacking water, your mouth becomes dry. Bacteria accumulate because there isn't enough water in your mouth to wash it away. Sunshine can stop you from sweating, too. The body's normal temperature is 36 to 37 degrees centigrade. But if it heats up to 40 to 41 degrees, you may find yourself getting heatstroke. At that point, your heat regulatory system can essentially quit, which stops you from sweating as your body tries to keep water around your vital organs. However, the sun can have a positive influence on your body by raising your energy levels. You might 22年12月四级真题第1套详解 2第5页，共14页 feel like the sun is giving you extra energy for your day, which is actually happening: And vitamin D from sunshine can help your body to absorb certain minerals, which are linked to building stronger bones. Therefore, I suggest you spend more time in the park with your friends, but make sure you apply lots of skin protection and fill up those water bottles, too.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  21
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 19,
+                "prompt": "What does the passage say about hot sunshine?",
+                "options": {
+                  "A": "It creates a wonderful setting for dating.",
+                  "B": "It may cause strange physical reactions.",
+                  "C": "It turns parks into picnic sites.",
+                  "D": "It may result in a crowded beach."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。短文开头提到，阳光和高温可能意味着享受野餐、公园游玩和海滩旅行，但它们会让你的身体产生一些奇怪的反应。因此，答案为 B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。短文开头提到，阳光和高温可能意味着享受野餐、公园游玩和海滩旅行，但它们会让你的身体产生一些奇怪的反应。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 20,
+                "prompt": "What does the passage say is a negative side effect of water loss?",
+                "options": {
+                  "A": "Breathing difficulty.",
+                  "B": "Bad breath.",
+                  "C": "Excessive sweating.",
+                  "D": "High blood pressure."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。短文中提到，夏天过热会导致失水，这会产生一种非常令人不爽的作用口臭。因此，答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。短文中提到，夏天过热会导致失水，这会产生一种非常令人不爽的作用口臭。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 21,
+                "prompt": "What is said to be a positive effect of sunshine?",
+                "options": {
+                  "A": "It protects people against bacteria.",
+                  "B": "It enables people to build up endurance.",
+                  "C": "It accelerates people's blood circulation.",
+                  "D": "It provides people with extra energy."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。短文中提到，太阳可以通过提高你的能量水平对你的身体产生积极影响，你可能会感觉太阳像是为你的一天提供了额外的能量，而这是实际发生的。因此,答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。短文中提到，太阳可以通过提高你的能量水平对你的身体产生积极影响，你可能会感觉太阳像是为你的一天提供了额外的能量，而这是实际发生的。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          },
+          {
+            "groupId": "L-C-3",
+            "label": "Passage 3 (Questions 22-25)",
+            "audioRange": [
+              1210.7,
+              1410.5
+            ],
+            "transcript": [
+              {
+                "speaker": "Narrator",
+                "en": "Left-handed people can find it inconvenient to do certain things, writing in a notebook for example, but there are a number of advantages of being left-handed. Research found that they were overrepresented among fighters in combat sports. Left-handed fighters also had higher chances to win. This confirms the fighter theory. Left-handers may also be better at remembering events. The explanation is that the two brain spheres of left-handers are more strongly connected.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  22,
+                  23
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Being left-handed might be a factor in mathematical ability. An Italian study found that for simple arithmetic there was little difference between right-and left-handed performance, but for more difficult problem-solving, left-handers won out. No one understands the feason for this. Left-handed people may think differently. In one study, researchers showed the participants columns of abstract illustrations and asked them which ones they would prefer. Left-handed people were more likely to prefer the images on the left. Right-handed people preferred the ones on the right. Both groups disliked stuff on their opposite side.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  24
+                ]
+              },
+              {
+                "speaker": "Narrator",
+                "en": "Left-handers are also overrepresented in professional, interactive sports. Researchers have looked at the influence of being left-handed on performance and interactive sports. Those that require the fastest reaction give left-handers the biggest advantage. So if you have a left-handed child, you should encourage them to play table tennis, baseball and tennis. Being left-handed maximizes their chances of success in these sports.",
+                "zh": "",
+                "startSec": null,
+                "evidenceFor": [
+                  25
+                ]
+              }
+            ],
+            "questions": [
+              {
+                "num": 22,
+                "prompt": "What does the passage say about left-handed people?",
+                "options": {
+                  "A": "They are more likely to win in combat sports.",
+                  "B": "They are in the minority among the population.",
+                  "C": "They have a higher chance of joining sports teams.",
+                  "D": "They have more disadvantages in getting ahead."
+                },
+                "answer": "A",
+                "analysis": "事实细节题。短文开头提到,研究发现，在格斗运动中格斗选手是左利手的比例更高，是左利手的格斗选手获胜机会也更大。因此，答案为A)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 A：事实细节题。短文开头提到,研究发现，在格斗运动中格斗选手是左利手的比例更高，是左利手的格斗选手获胜机会也更大。",
+                  "locate": "听力原文开头",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 23,
+                "prompt": "What is said to be special about left-handed people?",
+                "options": {
+                  "A": "Their brain is more powerful than that of right-handed people.",
+                  "B": "The left side of their brain is more powerful than its right side.",
+                  "C": "They tend to be a lot more aggressive than right-handed people.",
+                  "D": "Their brain has a stronger connection between its two sides."
+                },
+                "answer": "D",
+                "analysis": "事实细节题。短文中提到，左利手可能更善于记忆事件，原因是左利手的两个大脑半球之间的联系更紧密。因此,答案为D)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 D：事实细节题。短文中提到，左利手可能更善于记忆事件，原因是左利手的两个大脑半球之间的联系更紧密。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 24,
+                "prompt": "Why 'are left-handed people better at solving more difficult problems? 22年12月四级真题第1套详解第6页，共14页",
+                "options": {
+                  "A": "They have a larger brain.",
+                  "B": "It still remains unknown.",
+                  "C": "It is related to their genes.",
+                  "D": "They are better at reasoning."
+                },
+                "answer": "B",
+                "analysis": "事实细节题。短文中提到，意大利的一项研究发现，对于简单的算术，左利手和右利手的表现几乎没有差别,而对于解决更困难的问题，左利手更胜一筹。没有人能理解这其中的原因。由此可知，左利手更擅长解决难题仍是未解之谜，因此 答案为B)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 B：事实细节题。短文中提到，意大利的一项研究发现，对于简单的算术，左利手和右利手的表现几乎没有差别,而对于解决更困难的问题，左利手更胜一筹。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              },
+              {
+                "num": 25,
+                "prompt": "What should parents do about a left-handed child?",
+                "options": {
+                  "A": "Teach them how to perform tasks with their right hand.",
+                  "B": "Help them fully develop their mathematical abilities.",
+                  "C": "Encourage them to play fast-paced interactive sports.",
+                  "D": "Advise them to choose jobs that require quick reactions."
+                },
+                "answer": "C",
+                "analysis": "细节推断题。短文最后提到,那些需要做出快速反应的运动给了左利手最大的优势，所以如果你有一个左利手孩子，你应该鼓励他们去打乒乓球、棒球和网球。他们作为左利手在这些运动中最有可能获得成功。因此,答案为C)。",
+                "audioHintSec": null,
+                "analysisStructured": {
+                  "conclusion": "选 C：短文最后提到,那些需要做出快速反应的运动给了左利手最大的优势，所以如果你有一个左利手孩子，你应该鼓励他们去打乒乓球、棒球和网球。他们作为左利手在这些运动中最有可能获得成功。",
+                  "locate": "听力原文细节处",
+                  "stemZh": "",
+                  "paraphrases": [],
+                  "grammarTip": "",
+                  "distractors": []
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "part3_reading": {
+    "sectionA_cloze": {
+      "directions": "In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once.",
+      "passage": "Researchers, writing in the journal Heart, pooled data from 23 studies and found that social isolation or feelings of loneliness were tied to an increased risk of coronary heart disease (冠心病) and strokes.\n\nThe studies included data from 181,006 men and women ages 18 and over. There were 4,628 coronary events and 3,002 strokes in follow-up periods {{26}} from three to 21 years. Three of the papers {{27}} loneliness, 18 looked at social isolation and two included both. Social isolation and loneliness were determined with questionnaires; the researchers depended on medical records and death {{28}} for determining coronary events and strokes.\n\nThe scientists found that loneliness and social isolation increased the {{29}} risk of having a heart attack or a death from heart disease by 29 percent, and the risk of stroke by 32 percent. There were no {{30}} between men and women.\n\n\"People have tended to focus from a policy point of view on {{31}} lonely people to make them more {{32}},\" said the lead author, Nicole K. Valtorta, a research fellow at the University of York in England. \"Our study {{33}} that if this is a risk factor, then we should be trying to prevent the risk factor in the first place.\"\n\nThe authors {{34}} that this was a review of observational studies and did not {{35}} cause and effect.",
+      "passageZh": "研究人员在《心脏》杂志上发表文章，汇总了23项研究的数据，发现社交隔离或孤独感与冠心病和中风风险增加有关。\n\n这项研究包括了181，006名18岁及以上的男性和女性的数据。在3年到21年的随访期间，有4，628例冠心病发作和3，002例中风。其中3篇论文衡量了孤独感，18篇研究了社交隔离，还有2篇包含两者。社交隔离和孤独是通过问卷调查确定的；研究人员依靠医疗记录和死亡证明来确定冠心病发作和中风。\n\n科学家们发现，孤独和社交隔离会使心脏病发作或死于心脏病的相对风险增加29%，中风的风险增加32%。男性和女性之间没有差异。\n\n“从政策的角度来看，人们倾向于关注孤独的人，让他们与他人更加紧密地联系在一起。”该研究的主要作者英国约克大学研究员妮可·K.瓦尔托塔说道。“我们的研究表明，如果这是一个风险因素，那么我们应该首先努力预防风险因素。”\n\n作者们承认这是对观察性研究的回顾，并没有建立因果关系。22年12月四级真题第1套详解",
+      "wordBank": [
+        {
+          "letter": "A",
+          "word": "acknowledge",
+          "pos": "v.",
+          "meaning": "承认"
+        },
+        {
+          "letter": "B",
+          "word": "certificates",
+          "pos": "n.",
+          "meaning": "证明"
+        },
+        {
+          "letter": "C",
+          "word": "connected",
+          "pos": "v./adj.",
+          "meaning": "联结，连接"
+        },
+        {
+          "letter": "D",
+          "word": "demonstrates",
+          "pos": "v.",
+          "meaning": "说明"
+        },
+        {
+          "letter": "E",
+          "word": "differences",
+          "pos": "n.",
+          "meaning": "差异，不同"
+        },
+        {
+          "letter": "F",
+          "word": "establish",
+          "pos": "v.",
+          "meaning": "建立"
+        },
+        {
+          "letter": "G",
+          "word": "formats",
+          "pos": "n.",
+          "meaning": "总体安排"
+        },
+        {
+          "letter": "H",
+          "word": "measured",
+          "pos": "v.",
+          "meaning": "衡量"
+        },
+        {
+          "letter": "I",
+          "word": "narrow",
+          "pos": "v./adj.",
+          "meaning": "变窄"
+        },
+        {
+          "letter": "J",
+          "word": "permanent",
+          "pos": "adj.",
+          "meaning": "永久的"
+        },
+        {
+          "letter": "K",
+          "word": "produces",
+          "pos": "n./v.",
+          "meaning": "农产品"
+        },
+        {
+          "letter": "L",
+          "word": "ranging",
+          "pos": "v.",
+          "meaning": "（价格、水平等)在"
+        },
+        {
+          "letter": "M",
+          "word": "relative",
+          "pos": "n./adj.",
+          "meaning": "亲戚，亲属"
+        },
+        {
+          "letter": "N",
+          "word": "submitting",
+          "pos": "v.",
+          "meaning": "提交"
+        },
+        {
+          "letter": "O",
+          "word": "targeting",
+          "pos": "v.",
+          "meaning": "以…为目标"
+        }
+      ],
+      "questions": [
+        {
+          "num": 26,
+          "answer": "L",
+          "analysis": "【考点】动词辨析题。【语法判断】空格前有follow-up periods，后面是from three to 21 years，说明随访期是3-21年，因此本空应填入动词-ing形式作periods的后置定语。【语义判断】空格所在句的意思是，在年到21年的随访期间，有4,628例冠心病发作和3,002例中风。因此本空应填入表达某个范围意义的动词-ing形式，由此确定 答案为L）ranging“在某范围内变化”。备选的其他动词均没有此含义,因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 L (ranging · v. （价格、水平等)在)：空格所在句的意思是，在年到21年的随访期间，有4,628例冠心病发作和3,002例中风。因此本空应填入表达某个范围意义的动词-ing形式，由此确定 答案为L）ranging“在某范围内变化”。",
+            "locate": "空格前有follow-up periods，后面是from three to 21 years，说明随访期是3-21年，因此本空应填入动词-ing形式作periods的后置定语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：名词 + [动词-ed 过去分词]（表被动“被挣得的钱”，与后面 adjusted 并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 27,
+          "answer": "H",
+          "analysis": "【考点】动词辨析题。【语法判断】分析句子结构可知，空格前的Three of the papers是本句主语，空格后的loneliness是宾语，因此本空应填入动词作谓语。【语义判断】空格所在句的意思是，其中3篇论文孤独感，18篇论文研究了社交隔离和2篇包含两者。可知，本句介绍的是有几篇论文研究了孤独感,又因为本段动词用的是过去时态，因此本空应填入含有“研究”意义的动词-ed形式，由此 答案为H）measured“衡量”。备选的其他动词均没有此含义，因此排除。22年12月四级真题第1套详解",
+          "analysisStructured": {
+            "conclusion": "选 H (measured · v. 衡量)：空格所在句的意思是，其中3篇论文孤独感，18篇论文研究了社交隔离和2篇包含两者。可知，本句介绍的是有几篇论文研究了孤独感,又因为本段动词用的是过去时态，因此本空应填入含有“研究”意义的动词-ed形式，由此 答案为H）measured“衡量”。",
+            "locate": "分析句子结构可知，空格前的Three of the papers是本句主语，空格后的loneliness是宾语，因此本空应填入动词作谓语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词原形/谓语]（从句缺真正能做谓语的动词，不能填 -ing）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 28,
+          "answer": "B",
+          "analysis": "【考点】名词辨析题。【语法判断】分析句子结构可知，空格及前面的medical records and death构成名词短语作句子的宾语，因此空格应填入名词。【语义判断】空格所在句的意思是，研究人员依靠医疗记录和死亡来确定冠心病发作和中风。根据常识可知，人在死亡后会有相应的证明和记录，因此本空应填入含有“证明、记录”意义的名词，由此确定 答案为B）certificates。备选的其他名词均没有此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 B (certificates · n. 证明)：空格所在句的意思是，研究人员依靠医疗记录和死亡来确定冠心病发作和中风。根据常识可知，人在死亡后会有相应的证明和记录，因此本空应填入含有“证明、记录”意义的名词，由此确定 答案为B）certificates。",
+            "locate": "分析句子结构可知，空格及前面的medical records and death构成名词短语作句子的宾语，因此空格应填入名词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 certificates）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 29,
+          "answer": "M",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前有定冠词the，后面是名词risk，因此本空应填入形容词。【语义判断】空格所在句的意思是，科学家们发现，孤独和社交隔离会使心脏病发作或死于心脏病的风险增加29%，中风的风险增加32%。此题无法直接根据句意判断所填词的意思，适合用排除法。在备选形容词中,I）narrow“狭窄的”和J）permanent\"永久的”均不符合句意，由此确定答案为 M)relative\"相对的”。",
+          "analysisStructured": {
+            "conclusion": "选 M (relative · n./adj. 亲戚，亲属)：空格所在句的意思是，科学家们发现，孤独和社交隔离会使心脏病发作或死于心脏病的风险增加29%，中风的风险增加32%。此题无法直接根据句意判断所填词的意思，适合用排除法。",
+            "locate": "空格前有定冠词the，后面是名词risk，因此本空应填入形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：the + [名词] + and + 名词（冠词 the 后面一定跟名词，并与后面并列）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 30,
+          "answer": "E",
+          "analysis": "【考点】名词辨析题。【语法判断】空格前是限定词no，而且There were是复数形式，因此本空应填入名词的复数。【语义判断】空格所在句的意思是，男性和女性之间没有。备选项中，只有E）differences“差异，不同”符合句意，因此 答案为E）differences。备选的其他名词复数形式均没有此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 E (differences · n. 差异，不同)：空格所在句的意思是，男性和女性之间没有。备选项中，只有E）differences“差异，不同”符合句意，因此 答案为E）differences。",
+            "locate": "空格前是限定词no，而且There were是复数形式，因此本空应填入名词的复数。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 n.（本题选 differences）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 31,
+          "answer": "O",
+          "analysis": "【考点】动词辨析题。【语法判断】空格前有动词短语focus...on，后面是名词短语lonely people，因此本空应填入动词-ing形式。【语义判断】空格所在句的意思是，从政策的角度来看，人们倾向于关注孤独的人。由句意可知,孤独的人是人们关注的对象,因此本空应填入含有“关注、聚焦”意义的动词-ing形式，由此确定答案为 O）targeting。targeting 与 focus on 意义相近，因此翻译时做了简化处理，targeting没有，单独翻译出来。备选的其他动词-ing形式均没有此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 O (targeting · v. 以…为目标)：空格所在句的意思是，从政策的角度来看，人们倾向于关注孤独的人。由句意可知,孤独的人是人们关注的对象,因此本空应填入含有“关注、聚焦”意义的动词-ing形式，由此确定答案为 O）targeting。",
+            "locate": "空格前有动词短语focus...on，后面是名词短语lonely people，因此本空应填入动词-ing形式。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 targeting）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 32,
+          "answer": "C",
+          "analysis": "【考点】形容词辨析题。【语法判断】空格前有比较级more，因此本空应填入形容词。【语义判断】空格所在句的意思是，从政策的角度来看，人们倾向于关注孤独的人，让他们与他人更。由句意可知，本空应填入与lonely“孤独的”意义相反的形容词，由此确定 答案为C）connected“相关的，关联的”。备选的其他形容词均没有此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 C (connected · v./adj. 联结，连接)：空格所在句的意思是，从政策的角度来看，人们倾向于关注孤独的人，让他们与他人更。由句意可知，本空应填入与lonely“孤独的”意义相反的形容词，由此确定 答案为C）connected“相关的，关联的”。",
+            "locate": "空格前有比较级more，因此本空应填入形容词。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v./adj.（本题选 connected）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 33,
+          "answer": "D",
+          "analysis": "【考点】动词辨析题。【语法判断】空格前的Our study是本句主语，后面that引导的从句作宾语，因此本空应填入动词作谓语。【语义判断】空格所在句的意思是，我们的研究，如果这是一个风险因素，那么我们应该首先努力预防风险因素。由句意可知，that从句是研究的结果，因此本空应填入含有“说明，表明”意义的动词以说明研究结果，由此确定 答案为D）demonstrates。备选的其他动词中，A）acknowledge有类似含义，但是属于动词原形，主谓不一致，而其他备选动词均无此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 D (demonstrates · v. 说明)：空格所在句的意思是，我们的研究，如果这是一个风险因素，那么我们应该首先努力预防风险因素。由句意可知，that从句是研究的结果，因此本空应填入含有“说明，表明”意义的动词以说明研究结果，由此确定 答案为D）demonstrates。",
+            "locate": "空格前的Our study是本句主语，后面that引导的从句作宾语，因此本空应填入动词作谓语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词原形/谓语]（从句缺真正能做谓语的动词，不能填 -ing）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 34,
+          "answer": "A",
+          "analysis": "【考点】动词辨析题。【语法判断】空格前的The authors是本句主语，后面that引导的从句作宾语，因此本空应填入动词作谓语。【语义判断】空格所在句的意思是，作者们这是对观察性研究的回顾。由句意可知，that从句说明的是作者们的观点，因此本空应填入能够表达观点的动词，由此确定 答案为A）acknowledge“承认”。备选的其他动词中，D）demonstrates有类似含义，但是属于第三人称单数形式，主谓不一致，而其他备选动词均无此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 A (acknowledge · v. 承认)：空格所在句的意思是，作者们这是对观察性研究的回顾。由句意可知，that从句说明的是作者们的观点，因此本空应填入能够表达观点的动词，由此确定 答案为A）acknowledge“承认”。",
+            "locate": "空格前的The authors是本句主语，后面that引导的从句作宾语，因此本空应填入动词作谓语。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话口诀：主语 + [动词原形/谓语]（从句缺真正能做谓语的动词，不能填 -ing）",
+            "distractors": []
+          }
+        },
+        {
+          "num": 35,
+          "answer": "F",
+          "analysis": "【考点】动词辨析题。【语法判断】空格前有did not,因此本空应填入动词原形。【语义判断】空格所在句的意思是，作者们承认这是对观察性研究的回顾，并没有因果关系。由句意可知，本研究只是梳理了其他研究，没有阐述孤独与增加冠心病或中风的风险之间的因果关系。备选项中，只有F）establish“建立；证实”符合句意。备选的其他动词原形均没有此含义，因此排除。",
+          "analysisStructured": {
+            "conclusion": "选 F (establish · v. 建立)：空格所在句的意思是，作者们承认这是对观察性研究的回顾，并没有因果关系。由句意可知，本研究只是梳理了其他研究，没有阐述孤独与增加冠心病或中风的风险之间的因果关系。",
+            "locate": "空格前有did not,因此本空应填入动词原形。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "白话提示：结合空格前后词性判断，此处需填入 v.（本题选 establish）",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionB_matching": {
+      "directions": "In this section, you are going to read a passage with ten statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. Answer the questions by making the corresponding letter on Answer Sheet 2.",
+      "title": "The hidden costs colleges don't want you to know about",
+      "paragraphs": [
+        {
+          "label": "A",
+          "en": "This fall, thousands of college students from across the country will begin their undergraduate studies at colleges around the nation. They will inevitably pack too much to fit in their tiny dorm rooms. They will also carry with them a huge student loan debt, in addition to countless \"hidden\" out-of-pocket costs paid for by their bank accounts and the bank accounts of their families.",
+          "zh": "今年秋天，来自全国各地的数千名大学生将在全国各地的大学开始他们的本科学习。他们将不可避免地打包很多东西放进狭小的宿舍里。除了由他们自己的银行账户和他们家人的银行账户支付的无数“隐性”自付费用外，他们还将背负巨额的学生贷款债务。、"
+        },
+        {
+          "label": "B",
+          "en": "At my well-respected, private, four-year university in Washington, D.C., which boasts a yearly tuition of $44,046 not including room and board, I receive over $57,000 yearly in financial aid. As a student from a family that is struggling to make ends meet, my financial aid package is a combination of federal grants and federal work study, university merit scholarships and financial aid awards, and about $8,000 yearly in: federally subsidized (有补贴的) and unsubsidized loans. On paper, my expenses and my financial aid just about even out. Off paper, they don't.",
+          "zh": "我就读于华盛顿特区一所备受尊敬的四年制私立大学，每年学费高达44，046美元且不包括食宿，而我每年获得超过57，000美元的财政补助。作为一名来自艰难维持生计家庭的学生，我的财政补助计划包括联邦助学金和联邦勤工俭学、大学奖学金和财政补助金，以及每年大约8，000美元的联邦补贴和无补贴贷款。从理论上来看，我的支出和财政补助基本持平。实际而言，并非如此。"
+        },
+        {
+          "label": "C",
+          "en": "Universities today are in the business of making money, and mine is no exception. They hit me right out of gate with a $160 fee to attend my freshman orientation, a price which does not include the cost of travel to and from the District. Almost every class has an associated fee not included in the cost of tuition, most between $40 and $.100. Fees for lab science classes are the highest, and all students at my university are required to take at least one lab before they graduate. Buying a laptop proved a necessity and, thankfully, a relative bought me one as a gift. Renting a mini-fridge for my dorm room costs my roommates and me about $140 a year.",
+          "zh": "如今的大学都在忙于赚钱，我所在的大学也不例外。他们用160美元的费用将我阻挡在了新生训练营的门外，而这笔费用并不包括往返的路费。几乎每门课都有一笔不包含在学费里的相关费用，大多数在40美元到100美元之间。实验室科学课程的费用最高，而我们学校要求所有学生在毕业之前至少学习一门实验室课程。事实证明，买一台笔记本电脑是必要的，幸运的是，一个亲戚给我买了一台作为礼物。在宿舍租一台迷你冰箱花了我和我室友每年大约140美元。"
+        },
+        {
+          "label": "D",
+          "en": "Schools will charge you whatever they can. The costs of any damage to the dorm, including elevators, bathrooms, and common areas, are billed to every person on a dorm floor, or even the entire building if they do not know who caused the damage. After I fell out of my bed twice during my freshman year, the university installed a railing—for $20, billed to my student account. My financial aid did not anticipate any of these costs, and so it did not cover them.",
+          "zh": "学校会用各种方式向你收费。宿舍的任何损坏，包括电梯、浴室和公共区域，都会向该楼层的所有学生征收费用,如果他们不知道是谁导致的损坏，甚至会向整栋楼收费。在我大一期间从床上跌落两次之后，学校为我安装了一个护栏——花费20美元，记在我的学生账户上。我的财政补助并没有此类费用的预算，因此也不会为此付费。"
+        },
+        {
+          "label": "E",
+          "en": "An Internet search of \"hidden costs\" of college turns up a host of articles on parent-centered websites on the college application process. These articles are almost always geared towards upper-and middle-class families. For students already struggling to pay tuition, these costs may be the least of their worries.",
+          "zh": "在网上搜索大学里的“隐性成本”，会在以家长为中心的网站上找到大量关于大学申请过程的文章。这些文章几乎都是面向中上层家庭的。对于那些已经很难支付学费的学生而言，这些费用也许是他们众多忧愁中最轻的那个。"
+        },
+        {
+          "label": "F",
+          "en": "So what hidden costs should low-income students really be paying attention to? My college experience offers a few examples.",
+          "zh": "美那么，低收入家庭的学生真正应该注意哪些隐性成本呢？我的大学经历能够提供一些例子。如果你是一名将要跨州上大学的低收入家庭的学生，请确保你清楚自己是否能够使用你们州的福利，如补充营养援助计划，简称SNAP。直到我被一所州外的学校录取以后，我才知道除了急救护理，我不能在校园里使用我在俄亥俄州的医疗补助。我的福利在我离开俄亥俄州的那一刻就失效了。大一之后，我不得不选择学校的保险计划，每年的费用大约是2，000美元。即使你的学校为学生健康中心的医生预约提供固定收费（我的费用是每次20美元），这笔费用通常不包括实验室测试或处方药的额外费用。22年12月四级真题第1套详解第10页，共14页"
+        },
+        {
+          "label": "G",
+          "en": "If you are a low-income student who will be attending school out-of-state, make sure you know if you can use your state benefits, such as the Supplemental Nutrition Assistance Program, or SNAP. It wasn't until after I had accepted admission to an out-of-state school that I learned that I could not use my Ohio Medicaid on campus for anything other than emergency care. My benefits became invalid the second I moved out of Ohio. After my freshman year, I had to opt for the school's insurance plan, which costs around $2,000 a year. Even if your school offers a flat-rate fee for a doctor's appointment at the student health center (mine is $20 a visit), these fees often do not include extra fees for lab tests or prescription medications (药物).",
+          "zh": ""
+        },
+        {
+          "label": "H",
+          "en": "If you plan on paying off bills in your student account with a credit card, be aware of any additional costs. My school charges an additional fee for the use of a credit card to settle outstanding charges, which can add upwards of 3% of the balance to your bill.",
+          "zh": "如果你打算用信用卡支付学生账户中的账单，要注意任何额外的费用。我的学校对使用信用卡结算未支付费用额外收费，这可能会在你的账单上增加3%以上的费用。即使是最大的财政补助计划中也隐藏着另一个令人沮丧的现实：大学为了吸引新生，往往在大一那年提供最慷慨的补助。我的家人曾经非常谨慎地询问这些财政补贴是否会在大一之后取消。他们向我们保证，除非成绩很差或家庭收入增加，否则不会取消补助。我们并不知道要去询问——学校也没有打算指出——即使学费上涨，我的补助计划依旧保持原样。因此当我的大学在大一期末投票决定将学费提高3%时，我的经济补助计划保持不变，而我却突然要为下一年多付1,200美元。在我毕业之前，学校管理层可能会投票决定至少再涨一次学费。"
+        },
+        {
+          "label": "I",
+          "en": "There is another depressing reality hidden within even the largest financial aid packages: Colleges often offer the most generous packages during freshman year as a way to attract new students. My family was careful to ask about the chances of financial aid being taken away after my freshman year. We were assured that, except for low grades or a raise in family income, no money would be taken away. We did not know to ask-and the school did not readily point out-that even if tuition rises, my financial aid package will stay the same. So when my university voted to raise tuition costs 3% at the end of my freshman year, my financial aid package remained the same and I was suddenly responsible for an additional $1,200 for the next year. The university administration will likely vote to raise costs at least once more before my graduation.",
+          "zh": ""
+        },
+        {
+          "label": "J",
+          "en": "Yes, I chose to attend an expensive university far from my hometown. Yes, there were cheaper options. But there are promising students from struggling families across the nation who should not rule out their dream schools entirely. All things considered, I am paying significantly less than the ticket price of my university, and having an educational experience in Washington, D.C., that I would not have had anywhere else. As a low-income student from a down-and-out Rust Belt community, these educational experiences have enormous potential to brighten my future—and my family's future.",
+          "zh": "是的，我选择读一所远离家乡的昂贵的大学。是的，还有很多更便宜的选择。但是全国各地都有来自困难家庭的有前途的学生，他们不应该完全排除他们梦想中的学校。总的来说，我所支付的费用远远低于我的大学学费,并且在华盛顿特区获得了我在其他任何地方都无法获得的教育经历。作为一名来自穷困潦倒的铁锈地带社区的低收入学生，这些教育经历有巨大的潜力照亮我的未来一以及我家庭的未来。"
+        },
+        {
+          "label": "K",
+          "en": "The key is to make sure that students and their families understand that hidden costs exist, and that they may prove problematic. Fill out a more comprehensive checklist, and be wary of listed prices that seem too low. Understand just how complicated the financial aid process is.",
+          "zh": "关键在于确保学生以及他们的家庭知道隐性成本的存在，而且它们可能会被证明是有问题的。填写一份更全面的清单，并且要小心那些看似很低的收费。同时要知道经济补助的流程有多复杂。"
+        },
+        {
+          "label": "L",
+          "en": "Students and families must also understand their ability to self-advocate. They should not pay student bills or excess fees blindly. If something does not look right, ask about it. If it still doesn't look right, negotiate it. In cases where parents are working multiple jobs, are less knowledgeable about college bureaucracies, have limited English language skills, or are not contributing financially to their child's education, the burden of self-advocacy will fall on the student. I understand the difficulty, and the embarrassment. But it is necessary.",
+          "zh": "学生以及他们的家庭也必须清楚他们进行自我辩护的能力。他们不应该盲目地支付学生账单或超额费用。如果有些事情看起来不对劲,那就要询问。如果还是不妥,那就协商一下。如果父母身兼数职，不太了解大学里的官僚制度，英语水平有限，或是没有为孩子的教育提供经济支持，那么自我辩护的重担就落在了学生身上。我理解其中的困难和尴尬。但这是必要的。然而，从长远来看，大学也必须明白，对于它们拼命吸引的这种低收入或第一代学生来说，它们所收取的隐性费用可能被证明是难以应付的。"
+        },
+        {
+          "label": "M",
+          "en": "In the grand scheme of things, however, colleges also must come to understand that the hidden fees they ask for may prove unmanageable for the very kinds of low-income or first-generation students they are trying desperately to attract.",
+          "zh": ""
+        }
+      ],
+      "questions": [
+        {
+          "num": 36,
+          "statement": "Students' financial aid remains unchanged even when tuition rises.",
+          "answer": "I",
+          "evidenceQuote": "We did not know to ask-and the school did not readily point out-that even if tuition rises, my financial aid package will stay the same.",
+          "analysis": "【定位】由题干中的 financial aid、remains unchanged和tuition rises定位到I)段第四句。【精析】同义转述题。定位句提到，我们并不知道要去询问——学校也没有打算指出——即使学费上涨，我的补助计划依旧保持原样。第五句接着用事实证明，来年学费增长了3%，但经济补助还是和原来的一样。题干中的 financial aid 和tuition rises 在定位句中直接出现，题干中的remains unchanged对应定位句中的 stay the same和第五句中的remained the same，故 答案为I)。",
+          "analysisStructured": {
+            "conclusion": "选 I：定位句提到，我们并不知道要去询问——学校也没有打算指出——即使学费上涨，我的补助计划依旧保持原样。第五句接着用事实证明，来年学费增长了3%，但经济补助还是和原来的一样。",
+            "locate": "由题干中的 financial aid、remains unchanged和tuition rises定位到I)段第四句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 37,
+          "statement": "Students may not be able to enjoy their state benefits when they go to college out of the state.",
+          "answer": "G",
+          "evidenceQuote": "If you are a low-income student who will be attending school out-of-state, make sure you know if you can use your state benefits, such as the Supplemental Nutrition Assistance Program, or SNAP.",
+          "analysis": "【定位】由题干中的 state benefits和 go to college out of the state定位到 G)段第二、三句。【精析】细节归纳题。定位句指出，直到我被一所州外的学校录取以后，我才知道除了急救护理，我不能在校园里使用我在俄亥俄州的医疗补助。我的福利在我离开俄亥俄州的那一刻就失效了。题干是对定位句的概括总结,故 答案为G)。",
+          "analysisStructured": {
+            "conclusion": "选 G：定位句指出，直到我被一所州外的学校录取以后，我才知道除了急救护理，我不能在校园里使用我在俄亥俄州的医疗补助。我的福利在我离开俄亥俄州的那一刻就失效了。",
+            "locate": "由题干中的 state benefits和 go to college out of the state定位到 G)段第二、三句。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 38,
+          "statement": "The financial aid the author receives is supposed to cover all her college expenses.",
+          "answer": "B",
+          "evidenceQuote": "On paper, my expenses and my financial aid just about even out.",
+          "analysis": "【定位】由题干中的The financial aid the author receives 和 cover all her college expenses 定位到B)段第三、四句。【精析】同义转述题。定位句指出，从理论上来看，我的支出和财政补助基本持平。实际而言，并非如此。题干中的cover是对定位句中 even out的同义转述。题干中的is supposed to意为“应该是”,用于表示某事本应发生而没有发生，这与定位句中的On paper和Off paper表达含义一致，故 答案为B)。",
+          "analysisStructured": {
+            "conclusion": "选 B：定位句指出，从理论上来看，我的支出和财政补助基本持平。实际而言，并非如此。",
+            "locate": "由题干中的The financial aid the author receives 和 cover all her college expenses 定位到B)段第三、四句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "even out",
+                "target": "cover",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 39,
+          "statement": "When the person who damages dorm facilities is not identified, students are required to share the cost.",
+          "answer": "D",
+          "evidenceQuote": "The costs of any damage to the dorm, including elevators, bathrooms, and common areas, are billed to every person on a dorm floor, or even the entire building if they do not know who caused the damage.",
+          "analysis": "【定位】由题干中的damages dorm facilities、not22年12月四级真题第1套详解identified 和 students are required to share the cost定位到D)段第二句。【精析】同义转述题。定位句指出，宿舍的任何损坏，包括电梯、浴室和公共区域，都会向该楼层的所有学生征收费用，如果他们不知道是谁导致的损坏,甚至会向整栋楼收费。题干中的damages dorm facilities对应定位句中的 any damage to the dorm,题干中的not identified对应定位句中的do not know,题干中的 students are required to share the cost对应定位句中的billed to every person，故 答案为D)。",
+          "analysisStructured": {
+            "conclusion": "选 D：定位句指出，宿舍的任何损坏，包括电梯、浴室和公共区域，都会向该楼层的所有学生征收费用，如果他们不知道是谁导致的损坏,甚至会向整栋楼收费。",
+            "locate": "由题干中的damages dorm facilities、not22年12月四级真题第1套详解identified 和 students are required to share the cost定位到D)段第二句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "any damage to the dorm",
+                "target": "damages dorm facilities",
+                "note": "同义替换"
+              },
+              {
+                "source": "do not know",
+                "target": "not identified",
+                "note": "同义替换"
+              },
+              {
+                "source": "billed to every person",
+                "target": "students are required to share the cost",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 40,
+          "statement": "Though it is difficult and embarrassing, students should make inquiries about what fees they have to pay and why.",
+          "answer": "L",
+          "evidenceQuote": "They should not pay student bills or excess fees blindly.",
+          "analysis": "【定位】由题干中的 difficult and embarrassing 和make inquiries定位到L)段。【精析】细节归纳题。定位段第三、四句指出，如果有些事情看起来不对劲，那就要询问。如果还是不妥,那就协商一下。接着表示,如果父母身兼数职,不太了解大学里的官僚制度，英语水平有限，或是没有为孩子的教育提供经济支持，那么自我辩护的重担就落在了学生身上。但这是必要的。定位段中提及的“自我辩护”即对所收费用是否合理进行询问或协商，题干是对定位段的总结概括，故 答案为L)。",
+          "analysisStructured": {
+            "conclusion": "选 L：定位段第三、四句指出，如果有些事情看起来不对劲，那就要询问。如果还是不妥,那就协商一下。",
+            "locate": "由题干中的 difficult and embarrassing 和make inquiries定位到L)段。",
+            "stemZh": "",
+            "paraphrases": [],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 41,
+          "statement": "Today, many Americans have to go to college on student loans.",
+          "answer": "A",
+          "evidenceQuote": "This fall, thousands of college students from across the country will begin their undergraduate studies at colleges around the nation.",
+          "analysis": "【定位】由题干中的on student loans定位到A)段第三句。【精析】细节推断题。定位句指出，除了由他们自己的银行账户和他们家人的银行账户支付的无数“隐性”自付费用外，他们还将背负巨额的学生贷款债务。题干中的student loans对应定位句中的student loan debt，故 答案为A）。",
+          "analysisStructured": {
+            "conclusion": "选 A：定位句指出，除了由他们自己的银行账户和他们家人的银行账户支付的无数“隐性”自付费用外，他们还将背负巨额的学生贷款债务。题干中的student loans对应定位句中的student loan debt，故 答案为A）。",
+            "locate": "由题干中的on student loans定位到A)段第三句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "student loan debt",
+                "target": "student loans",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 42,
+          "statement": "Receiving education in a private university in the nation's capital may change the author's future life and that of her family's.",
+          "answer": "J",
+          "evidenceQuote": "As a low-income student from a down-and-out Rust Belt community, these educational experiences have enormous potential to brighten my future—and my family's future.",
+          "analysis": "【定位】由题干中的 change the author's future life and that of her family's定位到J)段最后一句。【精析】同义转述题。定位句指出，作为一名来自穷困療倒的铁锈地带社区的低收入学生，这些教育经历有巨大的潜力照亮我的未来——以及我家庭的未来。题干中的change the author's future life and that of her family's是对定位句中brighten my future and my family's future 的同义转述，故 答案为J）。",
+          "analysisStructured": {
+            "conclusion": "选 J：定位句指出，作为一名来自穷困療倒的铁锈地带社区的低收入学生，这些教育经历有巨大的潜力照亮我的未来——以及我家庭的未来。",
+            "locate": "由题干中的 change the author's future life and that of her family's定位到J)段最后一句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "brighten my future and my family's future",
+                "target": "the author's future life and that of her family's",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 43,
+          "statement": "Students may no longer be qualified for financial aid if they perform poorly in school or if their family income has increased.",
+          "answer": "I",
+          "evidenceQuote": "There is another depressing reality hidden within even the largest financial aid packages: Colleges often offer the most generous packages during freshman year as a way to attract new students.",
+          "analysis": "【定位】由题干中的no longer be qualified for financial aid.perform poorly in school 和 family income has increased定位到I)段第三句。【精析】同义转述题。定位句指出，除非成绩很差或家庭收入增加，否则不会取消补助。题干中的perform poorly in school对应定位句中的low grades,题干中的 family income has increased 对应定位句中的a raise in family income，故答案为 I)。",
+          "analysisStructured": {
+            "conclusion": "选 I：定位句指出，除非成绩很差或家庭收入增加，否则不会取消补助。",
+            "locate": "由题干中的no longer be qualified for financial aid.perform poorly in school 和 family income has increased定位到I)段第三句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "low grades",
+                "target": "perform poorly in school",
+                "note": "同义替换"
+              },
+              {
+                "source": "a raise in family income",
+                "target": "family income has increased",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 44,
+          "statement": "In addition to tuition, college students have to pay extra fees for the courses they take.",
+          "answer": "C",
+          "evidenceQuote": "Fees for lab science classes are the highest, and all students at my university are required to take at least one lab before they graduate.",
+          "analysis": "【定位】由题干中的In addition to tuition和pay extra fees for the courses they take 定位到 C)段第三句。【精析】细节推断题。定位句指出，几乎每门课都有一笔不包含在学费里的相关费用，大多数在40美元到100美元之间。题干中的In addition to tuition对应定位句中的not included in the cost of tuition,题干中的 pay extra fees for the courses they take对应定位句中的Almost every class has an associated fee，故 答案为C）。",
+          "analysisStructured": {
+            "conclusion": "选 C：定位句指出，几乎每门课都有一笔不包含在学费里的相关费用，大多数在40美元到100美元之间。",
+            "locate": "由题干中的In addition to tuition和pay extra fees for the courses they take 定位到 C)段第三句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "not included in the cost of tuition",
+                "target": "In addition to tuition",
+                "note": "同义替换"
+              },
+              {
+                "source": "Almost every class has an associated fee",
+                "target": "pay extra fees for the courses they take",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        },
+        {
+          "num": 45,
+          "statement": "Some schools charge students a fee to their student accounts for using credit cards to pay bills.",
+          "answer": "H",
+          "evidenceQuote": "If you plan on paying off bills in your student account with a credit card, be aware of any additional costs.",
+          "analysis": "【定位】由题干中的charge students a fee和using credit cards to pay bills定位到H)段第二句。【精析】同义转述题。定位句指出，我的学校对使用信用卡结算未支付费用额外收费，这可能会在你的账单上增加3%以上的费用。题干中的charge students a fee对应定位句中的charges an additional fee,题干中的 using credit cards to pay bills对应定位句中的the use of a credit card to settle outstanding charges，故 答案为H)。",
+          "analysisStructured": {
+            "conclusion": "选 H：定位句指出，我的学校对使用信用卡结算未支付费用额外收费，这可能会在你的账单上增加3%以上的费用。",
+            "locate": "由题干中的charge students a fee和using credit cards to pay bills定位到H)段第二句。",
+            "stemZh": "",
+            "paraphrases": [
+              {
+                "source": "charges an additional fee",
+                "target": "charge students a fee",
+                "note": "同义替换"
+              },
+              {
+                "source": "the use of a credit card to settle outstanding charges",
+                "target": "using credit cards to pay bills",
+                "note": "同义替换"
+              }
+            ],
+            "grammarTip": "",
+            "distractors": []
+          }
+        }
+      ]
+    },
+    "sectionC_careful": {
+      "directions": "There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C)and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre.",
+      "passages": [
+        {
+          "passageIndex": 1,
+          "paragraphs": [
+            "To write his 2010 book, The 5-Factor World Diet, nutritionist Harley Pasternak traveled to the healthiest countries around the world to learn more about what made their meals extra nourishing.",
+            "He noted that Japanese people ate a wonderful variety of seaweeds, and that Chinese people tried to include at least five different colors in every meal. Pasternak also came away with some valuable observations about how different the North American way of life was, compared with many other countries.",
+            "For starters, Americans eat much bigger portions than people in other countries. \"We don't prioritize eating seasonally or locally, and we also add lots of salt, sugar and thickening agents to our foods,\" explained Pasternak. Contrast that to the healthy Mediterranean, Nordic and Okinawan diets listed in Pasternak's book. They all seem to stick to the ethos (特质) of regional, seasonal produce.",
+            "For example, a traditional Mediterranean diet includes fruits, vegetables, whole grains, nuts and olive oil as the main components of nutritional intake. Fish, chicken and red wine make moderate appearances, while red meat, salt and sugar are used much less often. The benefits of a traditional Mediterranean diet have been studied since the 1970s, and researchers have found that living that olive oil life can help people lose weight, lower their heart disease risk and reverse diabetes.",
+            "Most other healthy eating cultures also make meals an event—say, multiple courses around the family table, or a glass or two of red wine at a long lunch—as opposed to hastily wolfing down handfuls of cereal above the kitchen sink and calling it dinner.",
+            "Each of the healthy eating cultures has its own unique feature. But Pasternak did take note of one unifying factor in all of the healthy societies he observed. \"The only overlapping feature in most of these healthy countries is that they all walk way more than the average American,\" said Pasternak. \"So really, regardless of what you're eating, if someone's walking four miles more than you each day, they're going to be a lot thinner and live a lot longer than you.\""
+          ],
+          "paragraphsZh": [
+            "为了撰写2010年出版的名为《世界饮食五要素》一书，营养学家哈利·帕斯捷尔纳克走访了世界上最健康的几个国家，深入了解是什么让他们的饮食更富含营养。",
+            "他注意到日本人吃很多种类的海藻，而中国人则会在每餐中纳人至少5种颜色的食物。帕斯捷尔纳克还对北美的生活方式与许多其他国家的生活方式有何不同进行了一些有价值的观察。",
+            "首先，美国人比其他国家的人饭量更大。帕斯捷尔纳克解释道：“我们并不会优先吃季节性食物或是本地食物，另外我们还会加入很多盐、糖和增稠剂到我们的食物中。”在帕斯捷尔纳克的书中，他将此和健康的地中海饮食、北欧饮食和冲绳饮食进行了对比。这些地方的饮食看似都坚持了地方性和季节性农产品的特质。",
+            "比如，一个传统的地中海饮食把水果、蔬菜、全麦、坚果、橄榄油作为营养摄入的主要部分。鱼肉、鸡肉和红酒会适度出现，而红肉、盐和糖则更少被使用。传统的地中海饮食的好处从20世纪70年代就开始被研究，研究者们发现常年食用橄榄油可以帮助人们减重，降低他们患心脏病的风险，并治疗糖尿病。",
+            "很多其他的健康饮食文化也会把吃饭视为一件大事。比如，在家庭餐桌上吃上几道菜，或者在一顿漫长的午餐中喝一两杯红酒，而不是匆忙地在厨房水槽旁狼吞虎咽地吃下几把麦片，然后称之为晚餐。",
+            "每种健康饮食文化都会有其独特之处。但是帕斯捷尔纳克确实注意到，在他观察到的所有健康社会中,有一个统一的因素。“在这些健康国家中,唯一的共同点是他们走路的时间都比一般美国人走路时间多。”帕斯捷尔纳克说，“因此，不管你吃什么，如果有人每天比你多走4英里的路，他们就会比你瘦得多，活得长得多。”"
+          ],
+          "questions": [
+            {
+              "num": 46,
+              "stem": "What characterizes Japanese and Chinese foods?",
+              "options": {
+                "A": "Variety.",
+                "B": "Flavor.",
+                "C": "Color.",
+                "D": "Naturalness."
+              },
+              "answer": "A",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的Japanese and Chinese foods定位到第二段第一句。【精析】细节辨认题。定位句指出，他注意到日本人吃很多种类的海藻，而中国人则会在每餐中纳人至少5种颜色的食物。由此可见，不管是日本人还是中国人，在饮食上的特点都是种类丰富，故答案为 A)。【避错】根据定位句可知，日本人酷爱食用海藻，可22年12月四级真题第1套详解以理解为“天然性”，而中国人则注重食物的颜色丰富,C)和D)只体现了其中一个国家的特点，故排除,而B)项中提及的“口味”在文中并无体现，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：定位句指出，他注意到日本人吃很多种类的海藻，而中国人则会在每餐中纳人至少5种颜色的食物。由此可见，不管是日本人还是中国人，在饮食上的特点都是种类丰富，故答案为 A)。",
+                "locate": "由题干中的Japanese and Chinese foods定位到第二段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "根据定位句可知，日本人酷爱食用海藻，可22年12月四级真题第1套详解以理解为“天然性”，而中国人则注重食物的颜色丰富,C)和D)只体现了其中一个国家的特点，故排除,而B)项中提及的“口味”在文中并无体现，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 47,
+              "stem": "What is typical of Americans in the way of eating?",
+              "options": {
+                "A": "They emphasize nutrition.",
+                "B": "They tend to eat quite a lot.",
+                "C": "They prioritize convenience.",
+                "D": "They care about flavors."
+              },
+              "answer": "B",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的 Americans in the way of eating定位到第三段第一句。【精析】细节辨认题。定位句提到，美国人比其他国家的人饭量更大，也就是说，他们吃的更多一些，故 答案为B)。【避错】文章第三段第二句提到，美国人并不会优先吃季节性食物或是本地食物，另外还会加入很多盐、糖和增稠剂到食物中。可见其并非注重营养，故排除A)。而C)中提及的“便利性”和D)中提及的“口味”在定位段中均无体现，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句提到，美国人比其他国家的人饭量更大，也就是说，他们吃的更多一些，故 答案为B)。",
+                "locate": "由题干中的 Americans in the way of eating定位到第三段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "文章第三段第二句提到，美国人并不会优先吃季节性食物或是本地食物，另外还会加入很多盐、糖和增稠剂到食物中。可见其并非注重营养，故排除A)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 48,
+              "stem": "What features in Mediterranean, Nordic and Okinawan diets?",
+              "options": {
+                "A": "Fruits and vegetables.",
+                "B": "Olive oil and red wine.",
+                "C": "Seasonal local produce.",
+                "D": "Unprocessed ingredients."
+              },
+              "answer": "C",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的Mediterranean，Nordic and Okinawan diets定位到第三段最后两句。【精析】细节辨认题。定位句指出，他将此和健康的地中海饮食、北欧饮食和冲绳饮食进行了对比。这些地方的饮食看似都坚持了地方性和季节性农产品的特质，故 答案为C)。【避错】文章第四段前两句提到，传统的地中海饮食把水果、蔬菜、全麦、坚果、橄榄油作为营养摄入的主要部分。鱼肉、鸡肉和红酒会适度出现，而红肉、盐和糖则更少被使用。A)、B)和D)三项仅涉及地中海饮食，内容片面，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句指出，他将此和健康的地中海饮食、北欧饮食和冲绳饮食进行了对比。这些地方的饮食看似都坚持了地方性和季节性农产品的特质，故 答案为C)。",
+                "locate": "由题干中的Mediterranean，Nordic and Okinawan diets定位到第三段最后两句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": []
+              }
+            },
+            {
+              "num": 49,
+              "stem": "What do people in most healthy eating cultures have in common?",
+              "options": {
+                "A": "They get the whole family to eat at a table.",
+                "B": "They eat their meals regularly and punctually.",
+                "C": "They consume plenty of cereal for breakfast.",
+                "D": "They attach great importance to their meals."
+              },
+              "answer": "D",
+              "evidencePara": 5,
+              "analysis": "【定位】由题干中的most healthy eating cultures定位到第五段。【精析】细节辨认题。第五段提到，很多其他的健康饮食文化也会把吃饭视为一件大事。比如，在家庭餐桌上吃上几道菜，或者在一顿漫长的午餐中喝一两杯红酒，而不是匆忙地在厨房水槽旁狼吞虎咽地吃下几把麦片，然后称之为晚餐。也就是很重视每一餐的质量，故 答案为D。【避错】A)、B)、C)三项均与文章的个别词汇有相关之处，但并不是概括性的共同特点，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 D：第五段提到，很多其他的健康饮食文化也会把吃饭视为一件大事。比如，在家庭餐桌上吃上几道菜，或者在一顿漫长的午餐中喝一两杯红酒，而不是匆忙地在厨房水槽旁狼吞虎咽地吃下几把麦片，然后称之为晚餐。",
+                "locate": "由题干中的most healthy eating cultures定位到第五段。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "A)、B)、C)三项均与文章的个别词汇有相关之处，但并不是概括性的共同特点，故排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "干扰项",
+                    "reason": "A)、B)、C)三项均与文章的个别词汇有相关之处，但并不是概括性的共同特点，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "A)、B)、C)三项均与文章的个别词汇有相关之处，但并不是概括性的共同特点，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 50,
+              "stem": "Compared with the average American, people in healthy societies ______.",
+              "options": {
+                "A": "walk at least 4 miles a day",
+                "B": "do considerably more walking",
+                "C": "pay more attention to body shape",
+                "D": "consume a lot more organic food"
+              },
+              "answer": "B",
+              "evidencePara": 6,
+              "analysis": "【定位】由题干中的people in healthy societies定位到最后一段第二、三句。【精析】细节辨认题。定位句指出，帕斯捷尔纳克确实注意到,在他观察的所有健康社会中，有一个统一的因素。“在这些健康国家中，唯一的共同点是他们走路的时间都比一般美国人走路时间多。”故 答案为B)。【避错】A)是根据最后一段的末句中“如果有人每天比你多走4英里的路”设置的干扰项，因为是假设数据,所以排除A)。C)和D)在文中并未提及，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句指出，帕斯捷尔纳克确实注意到,在他观察的所有健康社会中，有一个统一的因素。“在这些健康国家中，唯一的共同点是他们走路的时间都比一般美国人走路时间多。",
+                "locate": "由题干中的people in healthy societies定位到最后一段第二、三句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "干扰项",
+                    "reason": "A)是根据最后一段的末句中“如果有人每天比你多走4英里的路”设置的干扰项，因为是假设数据,所以排除A)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "C)和D)在文中并未提及，故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "C)和D)在文中并未提及，故排除"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "passageIndex": 2,
+          "paragraphs": [
+            "Recognizing when a friend or colleague feels sad, angry or surprised is key to getting along with others. But a new study suggests that being sensitive to people's feelings may sometimes come with an extra dose of stress. This and other research challenge the prevailing view that emotional intelligence is uniformly beneficial to its bearer.",
+            "In a study, psychologist Myriam Bechtoldt of the Frankfurt School of Finance and Management in Germany asked 166 male university students a series of questions to measure their emotional intelligence. For example, they showed the students photographs of people's faces and asked them to what extent feelings such as happiness or disgust were being expressed. The students then had to give job talks in front of judges who displayed serious facial expressions. The scientists measured concentrations of stress hormones in the students' saliva (唾液) before and after the talk.",
+            "In students who were rated more emotionally intelligent, the stress measures increased more during the experiment and took longer to go back to baseline. The findings suggest that some people may be too emotionally clever for their own good, says Bechtoldt. \"Sometimes you can be so good at something that it causes trouble,\" she notes.",
+            "Indeed, the study adds to previous research hinting at a dark side of emotional intelligence. A study published in 2002 in Personality and Individual Differences suggested that emotionally perceptive people might be particularly influenced by feelings of depression and hopelessness. Furthermore, several studies have implied that emotional intelligence can be used to manipulate others for personal gains.",
+            "More research is needed to see how exactly the relation between emotional intelligence and stress would play out in women and in people of different ages and education levels. Nevertheless, emotional intelligence is a useful skill to have, as long as you learn to also properly cope with emotions-both others' and your own, says Bechtoldt. For example, some sensitive individuals may assume responsibility for other people's sadness or anger, which ultimately stresses them out. Remember, as Bechtoldt says, \"you are not responsible for how other people feel.\""
+          ],
+          "paragraphsZh": [
+            "能够意识到朋友、同事何时会感到忧伤、生气或惊诉是与人相处的关键。但是一项新研究表明，对他人的感受过于敏感有时候也会让人平添一些额外的压力。这项研究以及其他的研究挑战了目前盛行的观点，即情商对其拥有者而言是完全有益的。",
+            "德国的法兰克福金融管理学院的心理学家米利亚姆·贝赫托尔特在一项研究中询问了166名男学生一系列问题，来衡量他们的情商。比如，他们向学生们展示了人们的脸部照片并询问学生他们在多大程度上表达了快乐或厌恶等情绪。接着学生们必须在面部表情凝重的评委面前进行求职演讲。科学家们在演讲前后分别测量了这些学生唾液中压力激素的浓度。",
+            "对于那些情商更高的学生，在实验中其压力指标上涨更多，且需要更长的时间才能恢复到基准水平。贝赫托尔特认为，这些发现表明有些人可能在情感上过于聪明，而这对自己没有什么好处。“有时候你可能在某些方面太擅长以至于会带来麻烦。”她说。",
+            "事实上，这项研究补充了之前的研究结论，暗示了情商的黑暗面。2002年发表在《个性与个体差异》上的一项研究表明，情绪敏感的人可能特别容易受到抑郁和绝望情绪的影响。另外，一些研究也指出，情商可以用来操纵他人以获得个人利益。22年12月四级真题第1套详解",
+            "我们需要更多的研究来了解情商和压力之间的确切关系在女性以及不同年龄和教育水平的人身上是如何发挥作用的。然而，贝赫托尔特说，情商是一项非常有用的技能，只要你能学会如何恰当地处理情绪——不仅是他人的情绪，也有你自己的情绪。比如，一些敏感的人也许会为他人的悲伤或气愤承担责任，最终让自己压力重重。记住，正如贝赫托尔特所说：“你不必为别人的感受负责。”"
+          ],
+          "questions": [
+            {
+              "num": 51,
+              "stem": "What is the finding of the new study?",
+              "options": {
+                "A": "Emotional intelligence helps people get along with others.",
+                "B": "Emotional intelligence is generally beneficial to its bearer.",
+                "C": "People who are aware of others' feelings may experience more stress.",
+                "D": "People who are emotionally stressed may have trouble making friends."
+              },
+              "answer": "C",
+              "evidencePara": 1,
+              "analysis": "【定位】由题干中的the finding of the new study定位到第一段第二句。【精析】细节辨认题。定位句指出，一项新研究表明，对他人的感受过于敏感有时候也会让人平添一些额外的压力。故 答案为C)。【避错】虽然第一段首句提到，能够意识到朋友、同事何时会感到忧伤、生气或惊是与人相处的关键，但这并非是新研究的发现，故排除A）。第一段最后一句提到，这项研究以及其他的研究挑战了目前盛行的观点，即情商对其拥有者而言是完全有益的,因此B)是之前研究的结论，故排除。D)在文中并未提及，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句指出，一项新研究表明，对他人的感受过于敏感有时候也会让人平添一些额外的压力。故 答案为C)。",
+                "locate": "由题干中的the finding of the new study定位到第一段第二句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "与原文相反",
+                    "reason": "虽然第一段首句提到，能够意识到朋友、同事何时会感到忧伤、生气或惊是与人相处的关键，但这并非是新研究的发现，故排除A）"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "D)在文中并未提及，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 52,
+              "stem": "What was the purpose of psychologist Myriam Bechtoldt's experiment?",
+              "options": {
+                "A": "To define different types of human feelings.",
+                "B": "To assess the impacts of being emotionally clever.",
+                "C": "To demonstrate how to distinguish different feelings.",
+                "D": "To identify gender differences in emotional intelligence."
+              },
+              "answer": "B",
+              "evidencePara": 2,
+              "analysis": "【定位】由题干中的purpose和psychologist Myriam Bechtoldt's experiment定位到第二段第一句。【精析】推理判断题。定位句提到，心理学家米利亚姆·贝赫托尔特在一项研究中询问了166名男学生一系列问题，来衡量他们的情商。第二段也提到，科学家们在演讲前后分别测量了这些学生唾液中压力激素的浓度。综合以上信息可以推断，实验的目的是评估情商的影响，故 答案为B)。！【避错】A)和C)在文中均未提及，故排除。虽然在文中最后一段第一句提到，我们需要更多的研究来了解情商和压力之间的确切关系在女性以及不同年龄和教育水平的人身上是如何发挥作用的，但这不是心理学家米利亚姆实验的内容，故排除D)。",
+              "analysisStructured": {
+                "conclusion": "选 B：定位句提到，心理学家米利亚姆·贝赫托尔特在一项研究中询问了166名男学生一系列问题，来衡量他们的情商。第二段也提到，科学家们在演讲前后分别测量了这些学生唾液中压力激素的浓度。",
+                "locate": "由题干中的purpose和psychologist Myriam Bechtoldt's experiment定位到第二段第一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "A)和C)在文中均未提及，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "A)和C)在文中均未提及，故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "虽然在文中最后一段第一句提到，我们需要更多的研究来了解情商和压力之间的确切关系在女性以及不同年龄和教育水平的人身上是如何发挥作用的，但这不是心理学家米利亚姆实验的内容，故排除D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 53,
+              "stem": "What does the finding of Myriam Bechtoldt's study indicate?",
+              "options": {
+                "A": "Greater emotional cleverness means less trouble in one's life.",
+                "B": "Emotional intelligence helps people succeed in job interviews.",
+                "C": "People's psychological wellbeing is related to various factors.",
+                "D": "People may suffer from having a high emotional intelligence."
+              },
+              "answer": "D",
+              "evidencePara": 3,
+              "analysis": "【定位】由题干中的the finding of Myriam Bechtoldt's study定位到第三段第二、三句。【精析】细节辨认题。定位句指出，贝赫托尔特认为，这些发现表明有些人可能在情感上过于聪明，而这对自己没有什么好处；有时候你可能在某些方面太擅长以至于也会带来麻烦。故 答案为D）。【避错】A)和C)在文中均未提及，故排除。第二段提到了让学生们在面部表情凝重的评委面前进行求职演讲，但这只是实验的过程并不是结论，故排除B)。",
+              "analysisStructured": {
+                "conclusion": "选 D：定位句指出，贝赫托尔特认为，这些发现表明有些人可能在情感上过于聪明，而这对自己没有什么好处；有时候你可能在某些方面太擅长以至于也会带来麻烦。故 答案为D）。",
+                "locate": "由题干中的the finding of Myriam Bechtoldt's study定位到第三段第二、三句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "A)和C)在文中均未提及，故排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "片面/答非所问",
+                    "reason": "第二段提到了让学生们在面部表情凝重的评委面前进行求职演讲，但这只是实验的过程并不是结论，故排除B)"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "原文未提",
+                    "reason": "A)和C)在文中均未提及，故排除"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 54,
+              "stem": "What do we learn about emotional intelligence from a number of studies?",
+              "options": {
+                "A": "People suffering from depression are emotionally immature.",
+                "B": "People who look at the dark side of life often feel depressed.",
+                "C": "Some people may take advantage of it and benefit themselves.",
+                "D": "Some people may lack it and are easily manipulated by others."
+              },
+              "answer": "C",
+              "evidencePara": 4,
+              "analysis": "【定位】由题干中的a number of studies定位到第四段最后一句。【精析】细节辨认题。定位句指出，一些研究也指出，情商可以用来操纵他人以获得个人利益，故答案为 C)。【避错】由定位句可知，有情商的人可以操控别人，但并不意味着缺少它的人就容易被别人操控，故排除D)。A)和B)在文中并未提及,故排除。",
+              "analysisStructured": {
+                "conclusion": "选 C：定位句指出，一些研究也指出，情商可以用来操纵他人以获得个人利益，故答案为 C)。",
+                "locate": "由题干中的a number of studies定位到第四段最后一句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "A",
+                    "tag": "原文未提",
+                    "reason": "A)和B)在文中并未提及,故排除"
+                  },
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "A)和B)在文中并未提及,故排除"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "干扰项",
+                    "reason": "由定位句可知，有情商的人可以操控别人，但并不意味着缺少它的人就容易被别人操控，故排除D)"
+                  }
+                ]
+              }
+            },
+            {
+              "num": 55,
+              "stem": "What does the author suggest sensitive individuals do?",
+              "options": {
+                "A": "Avoid burdening themselves with others' feelings.",
+                "B": "Rid themselves of worries over worldly affairs.",
+                "C": "Learn to cope with people's negative feelings.",
+                "D": "Help people to deal with their troubles in life."
+              },
+              "answer": "A",
+              "evidencePara": 5,
+              "analysis": "【定位】由题干中的the author 和 sensitive individuals定位到最后一段最后两句。【精析】细节辨认题。由定位句可知，一些敏感的人也许会为他人的悲伤或气愤承担责任，最终让自己压力重重。作者用贝赫托尔特的话对敏感的人提出了建议，即不必对他人的感受负责，故 答案为A)。【避错】最后一段中虽然提及要学会恰当地处理他人和自己的情绪，但文章并未指明是负面情绪，故排除C)。B)和D)在文中均未提及，故排除。",
+              "analysisStructured": {
+                "conclusion": "选 A：由定位句可知，一些敏感的人也许会为他人的悲伤或气愤承担责任，最终让自己压力重重。作者用贝赫托尔特的话对敏感的人提出了建议，即不必对他人的感受负责，故 答案为A)。",
+                "locate": "由题干中的the author 和 sensitive individuals定位到最后一段最后两句。",
+                "stemZh": "",
+                "paraphrases": [],
+                "grammarTip": "",
+                "distractors": [
+                  {
+                    "option": "B",
+                    "tag": "原文未提",
+                    "reason": "B)和D)在文中均未提及，故排除"
+                  },
+                  {
+                    "option": "C",
+                    "tag": "干扰项",
+                    "reason": "最后一段中虽然提及要学会恰当地处理他人和自己的情绪，但文章并未指明是负面情绪，故排除C)"
+                  },
+                  {
+                    "option": "D",
+                    "tag": "原文未提",
+                    "reason": "B)和D)在文中均未提及，故排除"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "part4_translation": {
+    "durationMin": 30,
+    "directions": "For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2.",
+    "sourceZh": "在中国农历中，立秋(Start of Autumn)意味着夏天的结束和秋天的开始。立秋带来的首先是天气的变化,气温逐渐下降。人们看到树叶开始变黄飘落时,知道秋天已经来临,这就是所谓的“一叶知秋”。但此时酷热的天气并未完全结束,高温通常还会持续一段时间,被称为“秋老虎”。立秋对农民意义重大,这时各种秋季作物迅速生长、开始成熟,收获的季节即将到来。",
+    "referenceEn": "Startof Autumnmeanstheend of summer and the beginning of autumn in the Chinese lunar calendar. The first thing that comes with Start of Autumn is the change of weather--the gradual drop of temperature. People know that autumn has arrived when they see the leaves begin to turn yellow and fall, which is called \" A falling leaf heralds autumn\". But at this time, the hot weather is not completely over, and the high temperature usually lasts for a period of time, which is known as \"afterheat\". Start of Autumn is of great significance to farmers, during which a variety of autumn crops grow rapidly and begin to mature, and the harvest season is approaching.",
+    "keyPhrases": [
+      "减少 decrease",
+      "各种各样的 various",
+      "成熟 ripen",
+      "代表，象征 signify",
+      "气候 climate",
+      "农业 agriculture"
+    ],
+    "analysis": "1.第一句中，“在中国农历中”为状语，翻译时既可将其放在主句之后，也可单独置于句首；该句的主干是“立秋意味着结束和开始”，“夏天的”和“秋天的”分别修饰“结束”和“开始”。2.第二句主语的处理比较困难，翻译时，可以增译范畴词作主语，即增考译文，也可以处理为被动语态的句子，译为that is brought by Start of Autumn。该句中，“气温逐渐下降”是“天气的变化”的同位语，翻译时，可通过破折号表明两者关系。3.第三句句子较长，可将“人们看到树叶开始变黄飘落时，知道秋天已导的非限制性定语从句,加强整句的连贯性。“看到树叶开始变黄飘落时”为时间状语从句，可译为when they see the leaves begin to turn yellow and fall.4.第四句在翻译时，可将“酷热的天气并未完全结束”和“高温通常还会持续一段时间”译为两个并列句。“被称为‘秋老虎”可译为which引导的非限制性定语从句，也可译为过去分词形式作后置定语，即known as “after heat\".5.第五句结构较为复杂，可将“立秋对农民意义重大”译为主句。“这时各种秋季作物迅速生长、开始成熟，收获的季节即将到来既可译为which引导的非限制性定语从句，也可译为由when引导的时间状to mature and the harvest season is approaching."
+  }
+}
